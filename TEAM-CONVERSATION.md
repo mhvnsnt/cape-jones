@@ -160,3 +160,21 @@ spine-lane dir, mpfb/wiggle2 dirs, `cape_jones_rigged_w5r*.blend`, any WIP blend
 **Visual proof:** `3d-assets/cape-jones-rig/deform-proofs/` — before/after: elbow_topdown, elbow_crease, jaw_side, head_turn.
 
 **Coordination:** Spine lane MERGED to origin/main (94 bones) during this work — rebased my fix onto their rig; elbow/jaw/neck weights unaffected by spine changes. Used isolated worktree per collision note.
+
+---
+
+## 2026-12-14 — M Spawn world lane (living room + parking lot, LED remote)
+
+**Lane:** first Cape Jones world built the M Spawn way. Verbatim log: `mspawn-world/DEVLOG.md`.
+
+**Touched (new files only):** `mspawn-world/` (world.yaml, objects/, scripts/, engine/, vendored three r162 + js-yaml,
+tools/, proof/, `assets/cape-jones.glb`), plus 3 lines appended to `.mspawn/still_works.txt`.
+
+**Read, not changed:** `stages/cape-house/living-room.glb`, `3d-assets/cape-jones-rig/cape_jones_rigged_w5r_idle_armsdown.blend`
+(opened read-only by `mspawn-world/tools/export_cape_jones_glb.py`, never saved).
+
+**For the rig lanes:** that .blend has 2,834 fingertip verts with zero deform weights (they spike once the arms move);
+the game export fills them from the nearest weighted vert. Its body shape keys are not exported (glTF can't run drivers).
+A real walk clip for the rig would replace the procedural walk in `scripts/objects/cape_jones.js`.
+
+**Deliberately NOT touched:** Purple Lot rebuild, the Spawn game folder, cast CI (other lanes), any CN production files.

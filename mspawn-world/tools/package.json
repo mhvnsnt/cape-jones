@@ -1,0 +1,7 @@
+{
+  "name": "cape-jones-mspawn-world-tools",
+  "private": true,
+  "type": "module",
+  "description": "Headless capture for the M Spawn world: renders the world in its own engine to PNG and MP4.",
+  "dependencies": { "gl": "8.1.6", "pngjs": "7.0.0", "jpeg-js": "0.4.4" }
+}

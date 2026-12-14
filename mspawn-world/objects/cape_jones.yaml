@@ -1,0 +1,10 @@
+# Cape Jones: his own mesh and 85-bone CapeJones_Rig, exported from
+# 3d-assets/cape-jones-rig/cape_jones_rigged_w5r_idle_armsdown.blend by tools/export_cape_jones_glb.py.
+# Native 0.925 m: scale locked (RIG-DOCS.md), never rescaled.
+id: cape_jones
+kind: model
+src: assets/cape-jones.glb
+body: character
+radius: 0.22
+script: scripts/objects/cape_jones.js
+clips: {idle: idle_heroic_breathe, press: led_press_R}

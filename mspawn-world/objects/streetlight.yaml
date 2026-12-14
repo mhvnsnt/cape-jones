@@ -1,0 +1,12 @@
+# The one streetlight. Starts as the dim orange sodium lamp; the remote fixes it.
+id: streetlight
+kind: group
+body: static
+pos: [2.2, 0, 10.5]
+parts:
+  - {shape: cylinder, size: [0.09, 6.0], at: [0, 3.0, 0], color: "#5E6166"}
+  - {shape: box, size: [1.4, 0.08, 0.08], at: [-0.65, 5.95, 0], color: "#5E6166"}
+  - {name: lamp_head, shape: box, size: [0.55, 0.14, 0.28], at: [-1.25, 5.88, 0], color: "#202024"}
+  - {name: lamp_lens, shape: box, size: [0.46, 0.03, 0.22], at: [-1.25, 5.80, 0], color: "#111111", emissive: "#FF8A2B", emissive_strength: 3.0}
+light: {type: spot, at: [-1.25, 5.75, 0], target: [-1.25, 0, 0], color: "#FF8A2B", intensity: 240, distance: 24, angle_deg: 62, penumbra: 0.6}
+script: scripts/objects/streetlight.js

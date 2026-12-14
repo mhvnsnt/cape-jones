@@ -1,2 +1,5 @@
 # One command per line. Each must pass before a change lands.
 test -f .mspawn/MSPAWN.md
+# M Spawn world (mspawn-world/): every object row valid, canon colors intact, his clips present
+test -f mspawn-world/world.yaml
+node mspawn-world/tools/check_world.mjs

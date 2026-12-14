@@ -1,0 +1,65 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Cape Jones - M Spawn world</title>
+<style>
+  html, body { margin: 0; height: 100%; background: #07060D; overflow: hidden; }
+  canvas { display: block; width: 100vw; height: 100vh; }
+  /* HUD: the remote's current color, nothing else (no on-screen text). */
+  #remote { position: fixed; left: 18px; bottom: 18px; width: 22px; height: 22px; border-radius: 50%;
+            border: 2px solid #111; box-shadow: 0 0 14px currentColor; }
+</style>
+</head>
+<body>
+<canvas id="c"></canvas>
+<div id="remote"></div>
+<script type="module">
+// Keys: WASD / arrows walk, Space or E presses the remote, V switches 3D and 2D.
+import { createWorld, THREE } from './engine/runtime.js';
+import { cameraFor } from './engine/cameras.js';
+
+const params = new URLSearchParams(location.search);
+const view = params.get('view') === '2d' ? '2d' : '3d';
+const canvas = document.getElementById('c');
+const renderer = new THREE.WebGLRenderer({ canvas, antialias: true });
+renderer.setPixelRatio(Math.min(2, devicePixelRatio));
+const game = await createWorld({ base: new URL('./', location.href).href, view });
+const { world } = game;
+const cam = cameraFor(world, innerWidth / innerHeight, renderer);
+function fit() { renderer.setSize(innerWidth, innerHeight, false); cam.resize(innerWidth / innerHeight); }
+addEventListener('resize', fit); fit();
+
+const held = new Set();
+addEventListener('keydown', (e) => {
+  const k = e.key.toLowerCase();
+  if (k === ' ' || k === 'e') { game.input({ press: true }); e.preventDefault(); }
+  if (k === 'v') { params.set('view', view === '3d' ? '2d' : '3d'); location.search = params; }
+  held.add(k);
+});
+addEventListener('keyup', (e) => held.delete(e.key.toLowerCase()));
+const fwdV = new THREE.Vector3();
+function readMove() {
+  const f = (held.has('w') || held.has('arrowup') ? 1 : 0) - (held.has('s') || held.has('arrowdown') ? 1 : 0);
+  const r = (held.has('d') || held.has('arrowright') ? 1 : 0) - (held.has('a') || held.has('arrowleft') ? 1 : 0);
+  if (view === '2d') return { x: 0, z: r };                       // 2D: right = toward the lot
+  cam.camera.getWorldDirection(fwdV); fwdV.y = 0; fwdV.normalize();
+  const x = fwdV.x * f - fwdV.z * r, z = fwdV.z * f + fwdV.x * r, n = Math.hypot(x, z) || 1;
+  return { x: x / n * Math.min(1, Math.hypot(f, r)), z: z / n * Math.min(1, Math.hypot(f, r)) };
+}
+
+const swatch = document.getElementById('remote');
+let last = performance.now();
+renderer.setAnimationLoop((now) => {
+  const dt = Math.min(0.05, (now - last) / 1000); last = now;
+  game.input({ move: readMove() });
+  game.step(dt);
+  cam.update(dt);
+  const c = world.state.show.remote.getStyle();
+  swatch.style.background = c; swatch.style.color = c;
+  renderer.render(world.scene, cam.camera);
+});
+</script>
+</body>
+</html>

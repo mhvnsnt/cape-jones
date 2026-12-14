@@ -1,0 +1,10 @@
+# Marq's canon living room, as exported for the stage (stages/cape-house/living-room.glb).
+# SCENE-CANON.md locks its colors and furniture: loaded as-is, nothing recolored.
+id: living_room
+kind: model
+src: ../stages/cape-house/living-room.glb
+body: static
+hide: [VolumeBox_Room, sky_backdrop,           # Cycles-only volume box (god rays) is an opaque box in real time; the day sky behind the window is hidden because this world is at night
+       LEDRemote, RemoteBtn_0, RemoteBtn_1, RemoteBtn_2, RemoteBtn_3, RemoteBtn_4, RemoteBtn_5]  # he carries the remote here, so the table copy is hidden (file unchanged)
+script: scripts/objects/room_leds.js
+hide_2d: [ext_baffle_L, ext_baffle_R, ext_baffle_top, ext_baffle_bot]   # window-diorama boxes poke past the wall in the side cutaway
