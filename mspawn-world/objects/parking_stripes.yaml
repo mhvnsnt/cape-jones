@@ -1,0 +1,8 @@
+# Painted bays. One row, many stripes: the engine repeats the part.
+id: parking_stripes
+kind: repeat
+body: none
+part: {shape: box, size: [0.1, 0.012, 4.6], color: "#E9E4D8"}
+from: [-9, 0.006, 8.0]
+step: [2.6, 0, 0]
+count: 8

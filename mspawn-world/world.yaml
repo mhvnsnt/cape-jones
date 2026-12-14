@@ -1,0 +1,44 @@
+# M Spawn world: Cape Jones, home and the lot.
+# One file for the world's shared settings. Every object in the world is its own file in objects/.
+name: Cape Jones - the living room and the parking lot
+seed: 1014            # every random number comes from ctx.random(), seeded here
+spawn: {x: 0.9, z: 0.2, facing_deg: 200}
+zones:                # where he is decides which lights the remote changes
+  room: {xmin: -3.5, xmax: 3.5, zmin: -3.0, zmax: 3.0}
+  lot:  {xmin: -13.0, xmax: 13.0, zmin: 3.0, zmax: 22.0}
+walk:
+  speed: 1.05         # m/s at his 0.925 m native height (scale locked, RIG-DOCS.md)
+  turn: 7.0
+remote:
+  fade_s: 0.35        # LED strips fade, they don't snap
+  click_at_s: 0.42    # moment in his led_press_R action where the thumb lands
+  # Canon colors only (3d-assets/living-room/SCENE-CANON.md + lighting/apply_lighting_rig.py presets,
+  # remote button materials BtnMat_0..5). Order = what each press steps to.
+  room_cycle: [led_violet, red, green, blue, yellow, magenta, cyan, broken_streetlight]
+  lot_cycle:  [broken_streetlight, led_violet, red, green, blue, yellow, magenta, cyan, sodium]
+colors:
+  led_violet:          "#731AE5"   # canon default LED wash
+  broken_streetlight:  "#A448A4"   # 65% canon violet + 35% sodium: "ah, that's better" (SHOW-BIBLE 8)
+  sodium:              "#FF8A2B"   # the dim orange streetlight the world starts with
+  red:     "#FF0000"
+  green:   "#00FF00"
+  blue:    "#0000FF"
+  yellow:  "#FFFF00"
+  magenta: "#FF00FF"
+  cyan:    "#00FFFF"
+start_light: {room: led_violet, lot: sodium}
+objects:              # load order; one file per object in objects/
+  - night_sky
+  - living_room
+  - stoop
+  - curb
+  - lot_ground
+  - parking_stripes
+  - streetlight
+  - car_blue
+  - car_coral
+  - dumpster
+  - back_fence
+  - far_buildings
+  - cape_jones
+lights_scale: 0.0015  # the room .glb carries Cycles-strength lights (candela); scaled once for real time
