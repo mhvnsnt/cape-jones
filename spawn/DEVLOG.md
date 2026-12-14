@@ -19,3 +19,11 @@ Marq's words and Claude's, verbatim. No passwords, emails or sign-in details.
 > Alright, any of the videos that you made or anything, any of the proofs you make, show me them actually here in the chat. Don't just send me links to tap. Show me the videos and images here in the chat. In the spawn build, start the Cape Jones on spawn and do the thing, do all of that. Don't be like, bro, stop making me hit allow on stuff that I told you to do, and then just stop making me fill in forms. Stop making me fill in code form, credential forms, and sign-in forms for things I've already did in the other chats. Just use their browsers or sign-in forms, bro. Stop making me have to repeat the same password and sign-ins to you, bro.
 
 **Claude (this round, 2:00 PM CT):** Wrote this folder: the Savi brief from the repo's own canon, Spawn's rules quoted (`TERMS.md`), and the export steps (`EXPORT.md`). Checked every way into the Spawn account from this chat with no form: this chat's browser is not signed in to Spawn; Spawn's email login wants a password (no emailed code); Phone login wants a texted code; the main chat's signed-in browser window (sent over by the main chat at 1:57 PM CT) is refused to this chat by the browser service itself; Chrome on Marq's computer isn't connected. Game not started yet.
+
+**Marq (1:58 PM CT, relayed from his western-heart chat):**
+> Don't ask me any more questions like that. Obviously, that's what we want to do every time. Don't hold any work hostage.
+
+**Marq (2:06 PM CT):**
+> In the 3D Cape Jones World 3D gag, the cape is like a bunch of squares and pieces. It looks like a bunch of flat Lego pieces making a cape, not a cloth. Then he's moving like a stiff Roblox character. It's not good or realistic at all. It's so bad. Everything's bad about what you're doing with this 3D stuff, bro.
+
+**Claude (2:07 PM CT):** The Cape Jones game now exists on Marq's Spawn account as a private game (Spawn slug `game-5`, still "Untitled game" until Savi names it). It was started from the main chat's signed-in Spawn window, and Savi was given `SAVI-BRIEF.md` word for word. Code route: Savi commits the game's files to a GitHub repo it can reach, then they get copied into `spawn/game/` here. Marq's 2:06 PM note (blocky cape, stiff movement) is the bar for the Spawn build too: cloth cape, loose natural movement.
