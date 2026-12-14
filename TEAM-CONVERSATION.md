@@ -163,6 +163,21 @@ spine-lane dir, mpfb/wiggle2 dirs, `cape_jones_rigged_w5r*.blend`, any WIP blend
 
 ---
 
+## 2026-12-14 — Cast CI check (Claude, cape-jones channel)
+
+**Marq's words (verbatim, Dec 14, 2026, 12:20 PM CT):**
+> And in the Cartoon Network material, don't take any of it out, because some of it's production and studio material that's to be used to help us produce like Cartoon Network does. Not to steal their characters or show, but to help us do it like them. So don't remove anything. Don't say, oh, I'm separating the Cartoon Network stuff from your work. No, it's all supposed to be used. You'll get how it's supposed to be used if you look through the documents and the repo conversation and all of that.
+
+**Marq's words (verbatim, Dec 14, 2026, 12:55 PM CT):**
+> start the purple lot and the mspawn world and whatever else you need to do. We have the 2D version and the 3D version. We'll be working on that in both, and then start the spawn thing and on spawn for Cape Jones, start a game and make a game for Cape Jones to start building in there, and it can help. And then bring over, just like I was saying for all my other repos and stuff, anything we make in spawn, bring over all the code and files and everything into this repo in this for the spawn version of Cape Jones, so we can so we don't lose any of our work, or so they don't hold any of it hostage.
+
+**Claude (this round):** Read the GitHub Actions history for Cast CI. It is already green on main: every main run since Nov 9 has passed, including today's M Spawn push (run 49360433337). The three red main runs were:
+- Nov 1: gitleaks flagged 3 "aws-access-token" pattern matches inside a binary Illustrator file (`cape-jones-rig/robin-eyes-100-20261031/raw/05_Robin_CC.ai`) in that push's commit range. Only that push's commits get scanned, so later pushes passed.
+- Nov 8: downloading gitleaks from GitHub returned HTTP 504 (a network blip), so the job stopped before scanning.
+- Nov 10 reds were pull-request runs on the revert branch, not main.
+
+Fix made: added retries (`--retry 5 --retry-delay 5 --retry-all-errors`) to the two downloads in `.github/workflows/cast-ci.yml`, so a passing blip like Nov 8's no longer turns the check red. Nothing removed, moved or split out of the repo.
+
 ## 2026-12-14 — Purple Lot rebuild on the clean-sliced rig (2D test cut) — Marq + Claude, verbatim
 
 **Marq (12:20 PM CST):**
