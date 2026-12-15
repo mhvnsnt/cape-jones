@@ -2,6 +2,11 @@
   "name": "cape-jones-mspawn-world-tools",
   "private": true,
   "type": "module",
-  "description": "Headless capture for the M Spawn world: renders the world in its own engine to PNG and MP4.",
-  "dependencies": { "gl": "8.1.6", "pngjs": "7.0.0", "jpeg-js": "0.4.4" }
+  "description": "Headless capture for the M Spawn world: renders the 3D view (three + headless-gl) and the 2D view (2D canvas) to PNG and MP4, and runs the 2D gate.",
+  "dependencies": {
+    "gl": "8.1.6",
+    "pngjs": "7.0.0",
+    "jpeg-js": "0.4.4",
+    "@napi-rs/canvas": "0.1.65"
+  }
 }

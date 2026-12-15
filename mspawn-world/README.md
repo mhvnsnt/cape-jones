@@ -13,7 +13,7 @@ First mechanic: the **LED remote** changes the light.
 # from the repo root
 python3 -m http.server 8000
 # 3D:  http://localhost:8000/mspawn-world/
-# 2D:  http://localhost:8000/mspawn-world/?view=2d
+# 2D:  http://localhost:8000/mspawn-world/?view=2d   (the 2D rig on 2D plates)
 ```
 
 - **WASD / arrows**: walk. **Space or E**: press the remote. **V**: switch 3D and 2D.
@@ -55,6 +55,26 @@ tools/export_cape_jones_glb.py   his .blend -> game GLB (opens the .blend read-o
 proof/                     stills and videos from the capture tool
 ```
 
+## The 2D view (rebuilt Dec 15, 2026 after Marq rejected round 1)
+
+Round 1's 2D view was the 3D model in a side camera. Marq rejected it: 2D shots come only from
+his **2D rig** and **2D art**. The 2D view is now its own engine with no three.js in it:
+
+| Piece | Where it comes from |
+|---|---|
+| Cape Jones | `cape-jones-rig/sliced/` + `cape-jones-rig/cut-limbs-v7c/`, joint-locked-v6 positions, knee-feet FootIn pieces |
+| Walk | his owner-corrected coming-forward walk keys (contact / passing / contact) |
+| Living room | `cape-jones-rig/canonical-main-room-10-angles-20261101/canonical-main-room-approved-2d-20261101.png` (approved Nov 1) |
+| Parking lot | `production/2d-parking-lot/purple-lot-layered-v2/composite-sodium.png` and `composite-purple.png` |
+| Remote | `production/2d-parking-lot/v2/rig-parts/remote_small.png` |
+
+- Code: `engine/rig2d.js` (the rig, in his layer order), `engine/world2d.js` (zones, light, walking, remote).
+- Layer order: `docs/2D-RIG-LAYER-ORDER.md`. The cape collar is behind the torso.
+- Gate: `node mspawn-world/tools/check_2d.mjs` fails the build if anything 3D gets into the 2D path or the collar covers the torso.
+- Proof: `proof/2d-rig/` (video, stills, draw log). The old `proof/cape-jones-world-2d-gag.mp4`, `07-2d-room.png`, `08-2d-lot-fixed.png` are the **rejected** round-1 2D and are kept only as history.
+
+Re-render: `node mspawn-world/tools/capture2d.mjs --take gag` (needs `@napi-rs/canvas`, in `tools/package.json`).
+
 ## Re-render the proof
 
 ```bash
@@ -64,7 +84,7 @@ xvfb-run -a node mspawn-world/tools/capture.mjs --take room --view 3d
 xvfb-run -a node mspawn-world/tools/capture.mjs --take gag  --view 2d
 ```
 
-## Honest status (Dec 14, 2026)
+## Honest status (Dec 14, 2026, round 1; Marq rejected the 3D motion and cape and the 2D view the same day)
 
 **Solid (seen in the renders)**
 - Room + lot are one space; he walks from the living room out under the streetlight.
@@ -83,5 +103,5 @@ xvfb-run -a node mspawn-world/tools/capture.mjs --take gag  --view 2d
 - Export drops the body's shape keys (most likely the elbow/jaw/neck correctives), so those don't run in game.
 - His source .blend has 2,834 fingertip vertices with no bone weights (they spike when the arms move).
   The export fills them from the nearest weighted vertex; the .blend itself is unchanged.
-- 2D is the same world with toon shading and a side cutaway. In the lot it zooms out to fit the lamp, so he reads small.
+- (Round 1, rejected) 2D was the 3D world in a side view. Replaced on Dec 15, see "The 2D view".
 - No voice: the "ah, that's better" line is left for your own recording.
