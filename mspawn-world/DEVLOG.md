@@ -78,3 +78,20 @@ parking lot as one space, the LED remote changing the light as the first mechani
 - Proof: `proof/2d-rig/` (video, six stills, draw log).
 - Found: the Purple Lot clean-rig renderer (`production/2d-parking-lot/clean-rig-cut/render_clean_rig_cut.py`)
   draws `Cape_Collar` after `Torso_Chest`, the same layer error. Not changed here (another thread's file); flagged in the report.
+
+**Claude's report to Marq (2D), verbatim (Dec 15):**
+> The 2D world is rebuilt from your 2D rig and your 2D backgrounds, with no 3D anywhere in it. It's merged to main.
+>
+> He starts in the approved living room under the violet LEDs and raises the remote, and the room goes red. Then he walks out into the Purple Lot under the sodium light, clicks the remote, and the lot goes broken-streetlight purple. The cape collar sits behind the torso in every frame.
+>
+> - The check: a new gate fails the build if any 3D file or the 3D engine gets into the 2D view, or if the collar draws over the torso. It passes now, with the collar over 0 torso pixels, and it runs on every change.
+> - Layer order: I wrote it into the repo as docs/2D-RIG-LAYER-ORDER.md, from the Oct 31 cape correction and the v6 locked rig, so no agent needs to ask you again.
+> - Found along the way: the Purple Lot clean-rig render script draws the collar after the torso, which is the same mistake. I didn't change that thread's file.
+>
+> Where each part stands:
+> - 2D rig and layering: 85%. He walks off the room's edge straight into the lot with no door moment yet. The room's other LED colors are tints of your approved plate, not painted. I couldn't test the page in a browser here.
+> - 3D rig: 15%. The elbow-only bend came from a known arm-chain defect in the rig file I used, and the repo has a fixed version. I'm moving him onto it now.
+> - 3D motion (retargeting and animation): 5%. Next is real mocap from the repo for idle, walk and the arm raise, retargeted onto that skeleton.
+> - Cloth cape: 0%. A real cloth cape pinned at the collar comes after the skeleton.
+>
+> The 3D won't reach you until its gate shows the shoulders, clavicles, spine and hips actually moving.
