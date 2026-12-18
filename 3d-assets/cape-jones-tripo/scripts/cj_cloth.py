@@ -89,6 +89,33 @@ for c in range(NC):
 ci=np.array([[a[0]*NR+a[1],b[0]*NR+b[1]] for a,b,_ in cons]); cl=np.array([l for *_,l in cons])
 CNT=np.bincount(ci.ravel(),minlength=NC*NR).astype(float)
 SUB=10; ITER=10; g=np.array([0,0,-9.81])
+# ---- body-surface collision (Dec 18): the capsules alone let the cape sink into his back when the arms come down.
+# Sample the back half of the posed body (linear-blend skinned here from the body's weights) and keep every
+# particle at least MARGIN outside it, along the surface normal.
+body=bpy.data.objects['CapeJones_Body']; bme=body.data; BMW=np.array(body.matrix_world)
+bco=np.array([BMW@np.append(np.array(v.co),1) for v in bme.vertices])[:,:3]
+bno=np.array([BMW[:3,:3]@np.array(v.normal) for v in bme.vertices]); bno/=np.linalg.norm(bno,axis=1,keepdims=True)+1e-9
+rng=np.random.default_rng(3); cand=np.where((bco[:,1]<0.06)&(bco[:,2]>0.35)&(bco[:,2]<1.52))[0]
+SI=rng.choice(cand,min(4000,len(cand)),replace=False); SP=bco[SI]; SN=bno[SI]
+dbones=[b.name for b in arm.data.bones if b.use_deform and not b.name.startswith('cape_')]
+bgi={g.name:g.index for g in body.vertex_groups}; SW=np.zeros((len(SI),len(dbones)))
+for k,i in enumerate(SI):
+    for gg in bme.vertices[i].groups:
+        nm=body.vertex_groups[gg.group].name
+        if nm in dbones: SW[k,dbones.index(nm)]=gg.weight
+SW/=SW.sum(1,keepdims=True)+1e-9
+AMi=np.linalg.inv(AM); RESTI=[np.linalg.inv(np.array(arm.data.bones[n].matrix_local)) for n in dbones]
+def body_samples():
+    D=np.array([AM@np.array(arm.pose.bones[n].matrix)@RESTI[j]@AMi for j,n in enumerate(dbones)])   # B x4x4 world deform
+    M=np.einsum('kb,bij->kij',SW,D)
+    P=np.einsum('kij,kj->ki',M[:,:3,:3],SP)+M[:,:3,3]; N=np.einsum('kij,kj->ki',M[:,:3,:3],SN); N/=np.linalg.norm(N,axis=1,keepdims=True)+1e-9
+    return P,N
+MARGIN=0.035
+def push_out(X,P,N):
+    d2=((X[:,None,:]-P[None,:,:])**2).sum(-1); j=d2.argmin(1); s=P[j]; n=N[j]
+    dn=((X-s)*n).sum(1); tang=np.linalg.norm((X-s)-dn[:,None]*n,axis=1)
+    hit=(dn<MARGIN)&(dn>-0.08)&(tang<0.05); hit[0::NR]=False
+    D=np.zeros_like(X); D[hit]=(MARGIN-dn[hit])[:,None]*n[hit]; return X+D, D
 report={}
 for act in [a for a in bpy.data.actions if 'cj_frames' in a]:
     arm.animation_data.action=act; nf=int(act['cj_frames']); speed=float(act.get('cj_speed_mps',0)); dt=1/30/SUB
@@ -97,13 +124,13 @@ for act in [a for a in bpy.data.actions if 'cj_frames' in a]:
     for f in range(1,nf+1):
         sc.frame_set(f)
         S2=bonemat('Spine2'); caps=[(np.array(seg(a)[0]),np.array(seg(b)[0])) for a,b,_ in CAPS]
-        frames.append((S2,caps,np.array(arm.pose.bones['Spine2'].matrix)))
+        frames.append((S2,caps,np.array(arm.pose.bones['Spine2'].matrix),body_samples()))
     X=X0.reshape(-1,3).copy(); Xp=X.copy()
     rec=[]
     loops=3
     for L in range(loops):
         for f in range(nf):
-            S2,caps,_=frames[f]; S2n,capsn,_=frames[(f+1)%nf]
+            S2,caps,_,(BP,BN_)=frames[f]; S2n,capsn,_,(BPn,BNn)=frames[(f+1)%nf]
             for s in range(SUB):
                 a=s/SUB; tt=(L*nf+f+a)/30.0; off=np.array([0,speed*tt,0])
                 S=S2*(1-a)+S2n*a
@@ -120,6 +147,7 @@ for act in [a for a in bpy.data.actions if 'cj_frames' in a]:
                         t=np.clip(((X-ca2)@dd)/(dd@dd),0,1); q=ca2+t[:,None]*dd; w=X-q; dist=np.linalg.norm(w,axis=1)+1e-9
                         hit=dist<RADII[k]; hit[0::NR]=False
                         X[hit]=q[hit]+w[hit]/dist[hit,None]*RADII[k]
+                X,Dp=push_out(X,BP*(1-a)+BPn*a+off,BN_*(1-a)+BNn*a); Xp=Xp+Dp   # move, don't launch
                 X[0::NR]=pin
             if L==loops-1: rec.append((X-np.array([0,speed*(L*nf+f+1)/30.0,0])).reshape(NC,NR,3).copy())
     # loop seam: blend the last 8 frames toward the first

@@ -43,6 +43,10 @@ arm.animation_data.action = None
 for pb in arm.pose.bones: pb.matrix_basis.identity()
 sc.frame_set(1); dg.update(); rest = coords(); L0 = np.linalg.norm(rest[E[:, 0]] - rest[E[:, 1]], axis=1) + 1e-7
 res['clips'] = {}
+cape_obj = meshes.get('CapeJones_Cape')
+back_idx = np.where((rest[:, :] @ np.array(body.matrix_world.to_3x3()).T + np.array(body.matrix_world.translation))[:, 2] > 1.0)[0]
+rw = rest @ np.array(body.matrix_world.to_3x3()).T + np.array(body.matrix_world.translation)
+back_idx = np.where((rw[:, 2] > 1.0) & (rw[:, 2] < 1.42) & (rw[:, 1] < -0.04) & (np.abs(rw[:, 0]) < 0.16))[0]
 for c in T['required_clips']:
     if c not in acts: continue
     f0, f1 = use(c); frames = list(np.linspace(f0, f1, 16).astype(int)); r = {}
@@ -71,6 +75,29 @@ for c in T['required_clips']:
         bad = max(bad, float(np.mean(torn))); worst = max(worst, float((L - L0).max()))
     r['tear_gap_edge_fraction'] = bad; r['tear_worst_open_m'] = worst
     need(bad <= T['tear']['max_gap_edge_fraction'], '%s: %.3f%% of body edges tear open (> %.1fx and > %.1f cm)' % (c, bad * 100, T['tear']['stretch_ratio'], T['tear']['min_gap_m'] * 100))
+    # cape poke-through: upper-back body points that end up behind (outside) the cape at the same spot
+    if cape_obj is not None:
+        worstp = 0.0
+        for f in np.linspace(f0, f1, 4).astype(int):
+            sc.frame_set(int(f)); dg.update(); M = np.array((arm.matrix_world @ arm.pose.bones['Spine2'].matrix).inverted())
+            bp = coords()[back_idx] @ np.array(body.matrix_world.to_3x3()).T + np.array(body.matrix_world.translation)
+            ev = cape_obj.evaluated_get(dg); m = ev.to_mesh(); cc = np.empty(len(m.vertices) * 3); m.vertices.foreach_get('co', cc); ev.to_mesh_clear()
+            cp = cc.reshape(-1, 3) @ np.array(cape_obj.matrix_world.to_3x3()).T + np.array(cape_obj.matrix_world.translation)
+            bl = bp @ M[:3, :3].T + M[:3, 3]; cl = cp @ M[:3, :3].T + M[:3, 3]   # Spine2 space
+            ax = int(np.argmax(np.abs((np.array([0, -1.0, 0]) @ np.array(arm.matrix_world.to_3x3()).T @ M[:3, :3].T))))  # 'back' axis
+            sgn = np.sign((np.array([0, -1.0, 0]) @ np.array(arm.matrix_world.to_3x3()).T @ M[:3, :3].T)[ax])
+            other = [i for i in range(3) if i != ax]
+            grid = {}
+            for k, q in enumerate(np.floor(cl[:, other] / 0.03).astype(int)):
+                key = (q[0], q[1]); grid[key] = max(grid.get(key, -9), sgn * cl[k, ax])
+            poke = 0; tot = 0
+            for k, q in enumerate(np.floor(bl[:, other] / 0.03).astype(int)):
+                cv = grid.get((q[0], q[1]))
+                if cv is None: continue
+                tot += 1; poke += sgn * bl[k, ax] > cv + 0.005
+            worstp = max(worstp, poke / max(tot, 1))
+        r['cape_poke_fraction'] = worstp
+        need(worstp <= T['cape_poke_max_fraction'], '%s: %.1f%% of the upper back pokes through the cape' % (c, worstp * 100))
     res['clips'][c] = {k: round(v, 4) for k, v in r.items()}
 eyes = meshes.get('CapeJones_Eyes')
 if need(eyes is not None and eyes.data.shape_keys is not None, 'eyes have no shape keys'):
