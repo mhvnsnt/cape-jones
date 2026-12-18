@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Cape Jones turnaround rig controller</title>
-<meta name="claude:search" content="A controller for a 2D cartoon character turnaround rig. Drag sliders to turn the body through front, three-quarter, side and back drawings, turn the head on its own, scroll the eyes on a pad and blink. A dark studio stage with the figure and a control panel beside it.">
+<meta name="claude:search" content="A controller for a 2D cartoon character turnaround rig. Drag sliders to turn the body through front, three-quarter, side and back drawings, turn the head on its own, scroll the eyes on a pad, blink and pick a mouth shape. A dark studio stage with the figure and a control panel beside it.">
 <style>
   body { margin: 0; background: #2a2830; color: #eee; font: 14px system-ui, sans-serif; display: flex; flex-wrap: wrap; }
   #stage { flex: 1 1 520px; display: flex; justify-content: center; align-items: center; }
@@ -29,6 +29,8 @@
   <input id="head" type="range" min="-100" max="100" value="0">
   <label>Eye scroller <small>(drag; switch Eyes to pupils first. White eyes are his default, pupils only for a beat)</small></label>
   <div id="pad"><div id="dot"></div></div>
+  <label>Mouth <small>(his drawn mouth set, turned with the head)</small></label>
+  <select id="mouth"><option>rest</option><option>closed</option><option>halfsmile</option><option>A</option><option>E</option><option>O</option><option>TH</option></select>
   <label>Blink <span id="kv">0</span></label>
   <input id="blink" type="range" min="0" max="100" value="0">
   <div class="row">
@@ -41,7 +43,7 @@
 </div>
 <script>
 const R = {};
-let rig, imgs = {}, state = { body: 0, head: 0, lx: 0, ly: 0, blink: 0, eyes: "white" }, SET = "A";
+let rig, imgs = {}, state = { body: 0, head: 0, lx: 0, ly: 0, blink: 0, eyes: "white", mouth: "rest" }, SET = "A";
 const c = document.getElementById("c"), g = c.getContext("2d");
 
 function load(src) { return new Promise((ok, no) => { const i = new Image(); i.onload = () => ok(i); i.onerror = no; i.src = src; }); }
@@ -54,6 +56,7 @@ async function init() {
   for (const s in rig.bodies) jobs.push(ld(rig.bodies[s].file).then(i => imgs["b" + s] = i));
   for (const n in rig.heads) {
     jobs.push(ld(rig.heads[n].file).then(i => imgs["h" + n] = i));
+    for (const m in (rig.heads[n].mouths || {})) jobs.push(ld(rig.heads[n].mouths[m]).then(i => imgs["m" + n + m] = i));
     rig.heads[n].eyes.forEach((e, k) => {
       jobs.push(ld(e.mask).then(i => imgs["e" + n + k] = i));
       jobs.push(ld(e.lid).then(i => imgs["l" + n + k] = i));
@@ -81,7 +84,7 @@ function bodySlot(angle) {
 
 // head drawing with eye controls (mirrors dress_head)
 function dressHead(name, lx, ly, blink, eyes) {
-  const H = rig.heads[name], im = imgs["h" + name];
+  const H = rig.heads[name], im = imgs["m" + name + state.mouth] || imgs["h" + name];
   const cv = document.createElement("canvas"); cv.width = H.w; cv.height = H.h;
   const x = cv.getContext("2d"); x.drawImage(im, 0, 0);
   H.eyes.forEach((e, k) => {
@@ -156,9 +159,10 @@ function draw() {
 const $ = id => document.getElementById(id);
 $("body").oninput = e => { state.body = +e.target.value; draw(); };
 $("head").oninput = e => { state.head = +e.target.value; draw(); };
+$("mouth").onchange = e => { state.mouth = e.target.value; draw(); };
 $("blink").oninput = e => { state.blink = e.target.value / 100; draw(); };
 $("eyes").onclick = () => { state.eyes = state.eyes === "pupils" ? "white" : "pupils"; $("eyes").textContent = "Eyes: " + state.eyes; draw(); };
-$("reset").onclick = () => { state = { body: 0, head: 0, lx: 0, ly: 0, blink: 0, eyes: "white" };
+$("reset").onclick = () => { state = { body: 0, head: 0, lx: 0, ly: 0, blink: 0, eyes: "white", mouth: "rest" }; $("mouth").value = "rest";
   ["body", "head", "blink"].forEach(i => $(i).value = 0); placeDot(); draw(); };
 $("set").onclick = () => { SET = SET === "A" ? "B" : "A"; $("set").textContent = "Pieces: set " + SET; init(); };
 let spinning = null;

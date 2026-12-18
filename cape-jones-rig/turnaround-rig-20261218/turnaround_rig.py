@@ -193,11 +193,137 @@ def eye_set(name):
     return eyes
 
 
+# ------------------------------------------------------------ turned mouths
+# Round 4: the front rig's drawn mouth set (render_clean_rig_cut.mouth_shape:
+# closed, halfsmile, A, E, O, TH, in the head's own ink line, no lips piece
+# pasted on) on the turned heads. Each head's painted mouth is found in the
+# drawing (the widest dark line across the lower face, inside the skin), so
+# nothing is placed by hand. The shape is turned with the same cylinder warp
+# as the body (x' = v * (A + B * v), v = +1 at the corner on the cheek side):
+# at 3/4 the corner nearer the cheek stays wide and the far corner tucks in
+# toward the front of the face; in profile the far half folds onto the lip
+# line and only the near half shows, clipped to the face outline.
+MOUTH_TURN = {"Q": (0.75, 0.25), "S": (0.5, 0.5)}
+FRONT_SKIN_H = 65.0          # Head_Front.png skin height (rows 96..161)
+_mouths = {}
+
+
+def mouth_spot(name):
+    """Sensor: (x0, x1, y, skin_h, face mask) of the head drawing's painted
+    mouth, or None. The front head reads 39..77 at y 120.2, the rig's own
+    MOUTH_C (58, 121) and width."""
+    key = HEADS[name][0]
+    if key in _mouths:
+        return _mouths[key]
+    a = np.array(load(key)).astype(int)
+    r, g, b, al = a[..., 0], a[..., 1], a[..., 2], a[..., 3]
+    skin = (al > 200) & (r > 170) & (r > g + 25) & (g > b + 15)
+    out = None
+    if skin.sum() > 200:
+        ys = np.nonzero(skin)[0]
+        sy0, sy1 = ys.min(), ys.max()
+        hull = ndimage.binary_fill_holes(ndimage.binary_closing(skin, iterations=4))
+        dark = (a[..., :3].max(2) < 140) & (al > 200) & hull & ~skin
+        lab, n = ndimage.label(dark)
+        best = None
+        for i in range(1, n + 1):
+            yy, xx = np.nonzero(lab == i)
+            w, h = np.ptp(xx) + 1, np.ptp(yy) + 1
+            cy = yy.mean()
+            if w < 6 or w < 1.5 * h or not (sy0 + 0.35 * (sy1 - sy0) < cy < sy0 + 0.85 * (sy1 - sy0)):
+                continue
+            if best is None or w > best[1] - best[0] + 1:
+                best = (xx.min(), xx.max(), float(cy))
+        if best:
+            out = best + (float(sy1 - sy0), hull)
+    _mouths[key] = out
+    return out
+
+
+def draw_mouth_turned(im, name, mouth):
+    """pl.mouth_shape drawn on a turned head (Q or S), in its native px."""
+    spot = mouth_spot(name)
+    if mouth in (None, "rest") or spot is None or name not in MOUTH_TURN:
+        return im
+    x0, x1, my, skin_h, hull = spot
+    faces = HEADS[name][1] or 1
+    A_, B_ = MOUTH_TURN[name]
+    sc = skin_h / FRONT_SKIN_H
+    a = np.array(im).copy()
+    # 1. cover the painted mouth with the face's own skin (column blend
+    #    between the rows just above and below it), inside the face only
+    py0, py1 = int(my - 8 * sc), int(my + 17 * sc)
+    face = ndimage.binary_erosion(hull, iterations=2)
+    patched = np.zeros(face.shape, bool)
+    for x in range(max(0, x0 - 3), min(a.shape[1] - 1, x1 + 4)):
+        col = np.nonzero(face[:, x])[0]
+        if not len(col):
+            continue
+        y0, y1 = max(py0, col.min() + 1), min(py1, col.max() - 1)
+        if y1 <= y0:
+            continue
+        top, bot = a[y0 - 1, x, :3].astype(float), a[y1 + 1, x, :3].astype(float)
+        for y in range(y0, y1 + 1):
+            if face[y, x]:
+                t = (y - y0) / max(1, y1 - y0)
+                a[y, x, :3] = (top * (1 - t) + bot * t).astype(np.uint8)
+                patched[y, x] = True
+    # soften the column seams of the patch (only inside it, so no ink moves)
+    soft = np.stack([ndimage.uniform_filter(a[..., c].astype(float), size=(1, 7)) for c in range(3)], -1)
+    a[patched, :3] = soft[patched].astype(np.uint8)
+    im = Image.fromarray(a)
+    # 2. the shape, turned: v = +1 is the cheek-side corner (away from the
+    #    way the head faces); mapped so the turned shape spans the painted one
+    poly, lines = pl.mouth_shape(mouth)
+
+    def turn(x):
+        v = -faces * x / 18.0
+        return -faces * 18.0 * v * (A_ + B_ * v)
+    lo, hi = sorted((turn(-18.0), turn(18.0)))
+    kx = (x1 - x0 + 1) / (hi - lo)
+    SS = pl.MOUTH_SS
+
+    def pts(seq):
+        return [((x0 + (turn(x) - lo) * kx) * SS, (my + y * sc) * SS) for x, y in seq]
+    ov = Image.new("RGBA", (im.width * SS, im.height * SS), (0, 0, 0, 0))
+    d = ImageDraw.Draw(ov)
+    if poly:
+        d.polygon(pts(poly), fill=pl.GUM)
+        inner = Image.new("L", ov.size, 0)
+        ImageDraw.Draw(inner).polygon(pts(poly), fill=255)
+        det = Image.new("RGBA", ov.size, (0, 0, 0, 0))
+        dd = ImageDraw.Draw(det)
+        ys = [y for _, y in poly]
+        ytop, ybot = min(ys), max(ys)
+        if mouth in ("A", "E", "TH"):
+            dd.polygon(pts([(-20, ytop - 1), (20, ytop - 1), (20, ytop + (ybot - ytop) * (0.4 if mouth != "A" else 0.22)),
+                            (-20, ytop + (ybot - ytop) * (0.4 if mouth != "A" else 0.22))]), fill=pl.TEETH)
+        if mouth in ("A", "O"):
+            q = pts([(-6, ybot - 3.5), (6, ybot + 4)])
+            dd.ellipse((min(q[0][0], q[1][0]), q[0][1], max(q[0][0], q[1][0]), q[1][1]), fill=pl.TONGUE)
+        if mouth == "TH":
+            q = pts([(-4, ytop + 2.5), (4, ybot + 3)])
+            dd.ellipse((min(q[0][0], q[1][0]), q[0][1], max(q[0][0], q[1][0]), q[1][1]), fill=pl.TONGUE)
+        det.putalpha(Image.fromarray(np.minimum(np.array(det.getchannel("A")), np.array(inner))))
+        ov.alpha_composite(det)
+    for ln in lines:
+        d.line(pts(ln), fill=pl.INK, width=max(2, round(1.8 * sc * SS)), joint="curve")
+    ov = ov.resize(im.size, Image.LANCZOS)
+    # clipped to the face: in profile nothing crosses the lip outline
+    clip = ndimage.binary_dilation(hull, iterations=1)
+    oa = np.array(ov)
+    oa[~clip, 3] = 0
+    im.alpha_composite(Image.fromarray(oa))
+    return im
+
+
 def dress_head(name, look=(0.0, 0.0), blink=0.0, eyes="pupils", mouth=None):
     """The head drawing with its eye controls applied (native px)."""
     im = load(HEADS[name][0])
     if name == "F" and mouth:
         im = pl.draw_mouth(im, mouth, 1.0)
+    elif mouth:
+        im = draw_mouth_turned(im, name, mouth)
     es = eye_set(name)
     if not es:
         return im

@@ -67,11 +67,13 @@ and perfect both piece sets):
     width at 90% height at most 0.70 of the width at 50%; round 3 was 0.96);
     set A's 3/4 belt is the front rig's standing belt, not the sitting-pose
     piece; the 3/4 back faces the turn (cape on the side the back faces);
+    the drawn mouth set works on the 3/4 and profile heads, inside the face;
     no cloth bunched behind the neck (at most 20 px past the back
     at neck height; round 3 was 61)
 
 Usage: python3 check_turnaround.py
 """
+import json
 import os
 import re
 import sys
@@ -114,7 +116,8 @@ def main():
         print("TURNAROUND GATE FAILED: %d check(s)" % len(FAIL))
         sys.exit(1)
     print("TURNAROUND GATE PASSED (floor: both rig sets, 8 angles, head turn locked to round 1, "
-          "eye scroller, blink, centre line, balance, proportions, back arms, side cape)")
+          "eye scroller, blink, centre line, balance, proportions, back arms, side cape, "
+          "even hood, 3/4 back faces the turn, standing 3/4 belt, mouths on turned heads)")
 
 
 def head_turn_gate():
@@ -179,6 +182,24 @@ def run_set(setname):
         fig = arr[band, :, 3] > 40
         cxm = np.nonzero(dark[band])[1].mean() - np.nonzero(fig)[1].mean()
         check(cxm * sgn > 8, "set %s body %+d: cape on the side the back faces (%+.0f px from the figure's middle)" % (setname, ang, cxm))
+    # round 4: mouths on turned heads. Every head that shows a mouth (front,
+    # 3/4, profile) takes the rig's drawn mouth set; on a turned head the
+    # painted mouth is found in the drawing, covered with the face's own skin,
+    # and the shape is drawn inside the face only (nothing past the outline)
+    for hn in ("Q", "S"):
+        spot = T.mouth_spot(hn)
+        check(spot is not None, "set %s %s head: painted mouth found in the drawing" % (setname, hn))
+        if spot is None:
+            continue
+        base = np.array(T.dress_head(hn, eyes="white")).astype(int)
+        hull = ndimage.binary_dilation(spot[4], iterations=1)
+        for m in ("closed", "halfsmile", "A", "E", "O", "TH"):
+            im = np.array(T.dress_head(hn, eyes="white", mouth=m)).astype(int)
+            ch = np.abs(im - base).sum(2) > 30
+            out = (ch & ~hull).sum()
+            ys = np.nonzero(ch)[0]
+            check(ch.sum() > 20 and out == 0 and ys.min() > spot[2] - 12 * spot[3] / 65.0,
+                  "set %s %s head mouth %s drawn on the face only (%d px changed, %d outside)" % (setname, hn, m, ch.sum(), out))
     if setname == "A":
         check(T.view(45)["solve"].get("belt") == "Belt_Overlay",
               "set A 3/4 belt is the front rig's standing belt (not the sitting-pose belt piece)")
@@ -333,6 +354,12 @@ def run_set(setname):
     for fn in ["rig.json"] + ["body_%03d.png" % s for s in T.SLOTS] + \
               ["head_%s.png" % n for n in T.HEADS]:
         check(os.path.exists(os.path.join(v, fn)), "controller file %s" % fn)
+    if os.path.exists(os.path.join(v, "rig.json")):
+        rj = json.load(open(os.path.join(v, "rig.json")))
+        for n in ("F", "Q", "S"):
+            ms = rj["heads"].get(n, {}).get("mouths", {})
+            check(len(ms) == 6 and all(os.path.exists(os.path.join(v, f)) for f in ms.values()),
+                  "controller head %s carries the 6 mouth shapes" % n)
 
 
 if __name__ == "__main__":
