@@ -88,6 +88,48 @@ def check_pixels(pose):
     return over, collar_seen
 
 
+def check_swaps():
+    """Owner 2026-12-18: (1) the glove gag is a hand-piece swap on his own
+    wrist inside the shot, never a full-screen hand insert; (2) the mouth is
+    the drawn mouth set, never a lips piece pasted over his mouth."""
+    bad = 0
+    loaded = []
+    real_sl = R.sl
+
+    def spy(name, *a, **k):
+        loaded.append(name)
+        return real_sl(name, *a, **k)
+    R.sl = spy
+    try:
+        for f in (171, 185, 197, 205):
+            if R.shot_of(f) != "GAG":
+                continue
+            pose = R.pose_at(f)
+            pose["bare_hand"] = True
+            info = {}
+            R.figure(pose, info=info)
+            hb = info["hand_L"].getbbox()
+            fb = R.figure(R.pose_at(f)).getbbox()
+            share = (hb[2] - hb[0]) * (hb[3] - hb[1]) / float((fb[2] - fb[0]) * (fb[3] - fb[1]))
+            ok = share < 0.10
+            print("f%04d %s  glove gag: bare hand swapped at his wrist, %.1f%% of the figure" % (f, "PASS" if ok else "FAIL", 100 * share))
+            bad += not ok
+        src = open(R.__file__).read()
+        if "hand_bare_gag" in src.split("def gag_frame", 1)[1].split("def render", 1)[0]:
+            print("FAIL  gag frame still uses the full-screen hand insert")
+            bad += 1
+        loaded.clear()
+        for f in (360, 385, 397, 401, 411, 430):
+            R.figure(R.pose_at(f))
+        lips = sorted({n for n in loaded if n.startswith("Mouth_")})
+        ok = not lips
+        print("mouth %s  drawn mouth set only%s" % ("PASS" if ok else "FAIL", "" if ok else ", lips piece pasted: " + ", ".join(lips)))
+        bad += not ok
+    finally:
+        R.sl = real_sl
+    return bad
+
+
 def main():
     bad = 0
     for f in POSES:
@@ -101,6 +143,7 @@ def main():
         status = "FAIL" if errs else "PASS"
         print("f%04d %s  collar px visible beside the torso: %d  %s" % (f, status, seen, "; ".join(errs)))
         bad += bool(errs)
+    bad += check_swaps()
     if bad:
         print("LAYER GATE FAILED on %d pose(s)" % bad)
         sys.exit(1)
