@@ -1,0 +1,51 @@
+name: Influence Gate Self-Test
+
+# Proves the five-influence gate (docs/influences/INFLUENCE-STANDARDS.md) still
+# tells a live, relit, hard-out cut from a freeze and a fade.
+on:
+  pull_request:
+    paths:
+      - "production/standards/**"
+      - ".github/workflows/influence-gate.yml"
+  push:
+    branches:
+      - main
+    paths:
+      - "production/standards/**"
+      - ".github/workflows/influence-gate.yml"
+
+permissions:
+  contents: read
+
+jobs:
+  self-test:
+    name: Influence gate self-test
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - name: Check out only the gate (read-only, no commits)
+        uses: actions/checkout@v4
+        with:
+          sparse-checkout: |
+            production/standards
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - name: Install ffmpeg and numpy
+        run: |
+          sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg
+          pip install numpy
+      - name: Run self-test
+        run: python production/standards/influence_gate.py --self-test
+      - name: Floor file is valid and only holds owner-approved tracks
+        run: |
+          python - <<'PY'
+          import json
+          d = json.load(open("production/standards/influence-floor.json"))
+          for k, v in d["tracks"].items():
+              assert v.get("approved"), f"{k}: floor without owner approval note"
+              for key in ("moving_pct", "max_dead_run_s", "max_key_shift"):
+                  assert key in v["metrics"], f"{k}: missing {key}"
+          print("floors ok:", ", ".join(d["tracks"]))
+          PY

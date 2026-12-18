@@ -233,3 +233,13 @@ Tools/accounts registry: docs/higgsfield-anime-pipeline/TOOLS_AND_ACCOUNTS.md in
 ## Spawn game and the rigged Tripo model (added 2026-12-18)
 - Spawn game: Cape Jones, private, https://www.spawn.co/@mhvnsnt/cape-jones. Its home here: `spawn/` (handoff: `spawn/HANDOFF_2026-12-14.md`, dev log: `spawn/DEVLOG.md`).
 - Marq's Tripo 3D Cape Jones, rigged for real-time (full skeleton, mocap clips, cloth cape, blinks, jaw, mouth cavity): `3d-assets/cape-jones-tripo/cape-jones-tripo-rigged.glb`, process and gate in `3d-assets/cape-jones-tripo/README.md`.
+
+<!-- INFLUENCE-STANDARDS-2026-12-18 -->
+## THE FIVE INFLUENCES + INFLUENCE GATE (owner 2026-12-18) — run before any cut is shown as done
+
+Owner: Metalocalypse, Aqua Teen Hunger Force, Gumball, JoJo's Bizarre Adventure, $UPEREGO are the bar ("get us towards their levels or better ... wire it up into the repo"). JoJo = universe languages only (canon §6).
+- Study: `docs/influences/INFLUENCES-STUDY.md` (sourced, labelled fact / analogy / hypothesis; tool map to what this repo already has).
+- Standards IS-01..IS-12: `docs/influences/INFLUENCE-STANDARDS.md`.
+- Gate: `python3 production/standards/influence_gate.py CUT.mp4 --manifest production/standards/manifests/CUT.json --stage picture|delivery`. A FAIL is never shown to Marq as done. It sits on top of the rig gates (2D layer order, 3D full-skeleton motion), never instead of them.
+- Floors: `production/standards/influence-floor.json`. When Marq approves a cut, run with `--approve "his words, time"`. The floor only rises; never edit a floor down by hand.
+<!-- /INFLUENCE-STANDARDS-2026-12-18 -->
