@@ -29,7 +29,9 @@
   "LeftHandMiddle1",
   "RightHandThumb1",
   "RightHandIndex1",
-  "RightHandMiddle1"
+  "RightHandMiddle1",
+  "LeftShoulderHelper",
+  "RightShoulderHelper"
  ],
  "min_cape_bones": 40,
  "required_clips": [
@@ -78,5 +80,13 @@
  },
  "min_base_color_px": 1024,
  "cape_poke_max_fraction": 0.02,
- "_cape_poke_note": "share of upper-back body points that end up outside the cape (Dec 18: the back poked through at idle before body collision)"
+ "_cape_poke_note": "share of upper-back body points that end up outside the cape (Dec 18: the back poked through at idle before body collision)",
+ "shoulder": {
+  "_why": "Dec 18: chest/shoulder squash on high arm raises. Before the shoulder helpers + collarbone lift: laugh lost 13% of shoulder-area skin and wave 15%, with ~4.6% of triangles collapsing below half size. After: 7% / 8% and 2.7%. The floor sits between, so the old rig fails.",
+  "min_elev_deg": 30,
+  "radius_m": 0.16,
+  "collapse_ratio": 0.5,
+  "max_collapse_fraction": 0.035,
+  "max_area_loss": 0.1
+ }
 }

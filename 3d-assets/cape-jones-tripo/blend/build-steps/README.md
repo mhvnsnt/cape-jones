@@ -9,3 +9,6 @@ Each file is the scene after one pipeline step (see ../../README.md for the orde
 - step4 / step4b: earlier cloth passes (kept for history)
 - step4c: cloth baked with body collision (input to export)
 The final scene is ../cape-jones-tripo-rigged.blend (step5).
+- step3c_r: shoulder rhythm (collarbone lift) added to the clips
+- step3c: shoulder helper bones, weights and keys
+- step4d: cloth re-baked on the step3c skin (input to export, replaces step4c)

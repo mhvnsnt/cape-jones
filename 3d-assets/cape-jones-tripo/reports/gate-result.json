@@ -8,7 +8,7 @@
    "hips": 2.5536,
    "jaw": 0.0,
    "tear_gap_edge_fraction": 0.0018,
-   "tear_worst_open_m": 0.0838,
+   "tear_worst_open_m": 0.0836,
    "cape_poke_fraction": 0.0
   },
   "walk": {
@@ -17,7 +17,7 @@
    "spine_total": 22.2558,
    "hips": 16.502,
    "jaw": 0.0,
-   "cape_hem_m": 0.2765,
+   "cape_hem_m": 0.2735,
    "tear_gap_edge_fraction": 0.0019,
    "tear_worst_open_m": 0.1096,
    "cape_poke_fraction": 0.0
@@ -28,19 +28,19 @@
    "spine_total": 29.1378,
    "hips": 14.4184,
    "jaw": 0.0,
-   "cape_hem_m": 0.4374,
-   "tear_gap_edge_fraction": 0.0022,
+   "cape_hem_m": 0.374,
+   "tear_gap_edge_fraction": 0.0023,
    "tear_worst_open_m": 0.1431,
    "cape_poke_fraction": 0.0
   },
   "wave": {
-   "clavicle": 43.0828,
-   "upper_arm": 98.9741,
+   "clavicle": 45.4362,
+   "upper_arm": 96.1866,
    "spine_total": 26.4849,
    "hips": 13.6461,
    "jaw": 0.0,
-   "tear_gap_edge_fraction": 0.0025,
-   "tear_worst_open_m": 0.203,
+   "tear_gap_edge_fraction": 0.003,
+   "tear_worst_open_m": 0.2144,
    "cape_poke_fraction": 0.0032
   },
   "talk_gesture": {
@@ -50,18 +50,50 @@
    "hips": 4.6097,
    "jaw": 7.1168,
    "tear_gap_edge_fraction": 0.0015,
-   "tear_worst_open_m": 0.1129,
+   "tear_worst_open_m": 0.1125,
    "cape_poke_fraction": 0.0
   },
   "react_laugh": {
-   "clavicle": 41.6129,
-   "upper_arm": 95.9335,
+   "clavicle": 47.7084,
+   "upper_arm": 94.7898,
    "spine_total": 27.9862,
    "hips": 38.9552,
    "jaw": 14.5698,
    "tear_gap_edge_fraction": 0.0023,
-   "tear_worst_open_m": 0.158,
+   "tear_worst_open_m": 0.1577,
    "cape_poke_fraction": 0.0064
+  }
+ },
+ "shoulder": {
+  "idle": {
+   "raised_frames": 0,
+   "collapse_fraction": 0.0,
+   "area_loss": 0.0
+  },
+  "walk": {
+   "raised_frames": 0,
+   "collapse_fraction": 0.0,
+   "area_loss": 0.0
+  },
+  "run": {
+   "raised_frames": 0,
+   "collapse_fraction": 0.0,
+   "area_loss": 0.0
+  },
+  "wave": {
+   "raised_frames": 15,
+   "collapse_fraction": 0.0255,
+   "area_loss": 0.0817
+  },
+  "talk_gesture": {
+   "raised_frames": 0,
+   "collapse_fraction": 0.0,
+   "area_loss": 0.0
+  },
+  "react_laugh": {
+   "raised_frames": 9,
+   "collapse_fraction": 0.0268,
+   "area_loss": 0.0675
   }
  },
  "blink": {
