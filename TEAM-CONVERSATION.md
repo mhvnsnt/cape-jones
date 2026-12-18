@@ -283,6 +283,36 @@ Files: `production/2d-parking-lot/clean-rig-cut/` (render_clean_rig_cut.py, make
 
 Files: `cape-jones-rig/turnaround-rig-20261218/` (turnaround_rig.py, make_turn_test.py, export_viewer.py, viewer/, check_turnaround.py, TURNAROUND-RIG.md, proof/); `production/2d-parking-lot/clean-rig-cut/render_clean_rig_cut.py` (optional `skip_head` hook, default unchanged, layer gate still passes).
 
+## 2026-12-18 — Turnaround 2D rig round 2 (Marq's turn-test review)
+
+**Marq, 2026-12-18 11:15 AM CT (verbatim):**
+
+> Okay, the turn test. I can see you have all the pieces and you have a good idea with the rig. Go pull in the top level industry standard stuff to wire up and pull in and use to place all the pieces correctly. Like, okay, from the front, when you turn his head left and right, that was good. And then when he was facing front, but when you started to turn his body, audit those and look at how it's off, how you start to get it off center, how you start to get it not lined up. And then even from the back side, you have his arms like they're bent back and folded behind him over his cape when they're supposed to be out to the side of him. And then his cape would have been the top layer, but his arms, you would have saw his arms just out to his side. You did a lot of things wrong. At the 3/4 angle, you have him like falling over, looking like he's got like some type of dysplasia or like, goddamn, what you call it when those people are like all crippled and stuff like. And I don't want to have to go and hand tool and fix every angle. You got to pull in higher industry standard sensors and actuators and all those other things I mentioned to do better work in general. But the head turn was good. But when you started turning the body and the different angles of the body, you started getting sloppy. You were close though, but I had to give that like a D or a C, like a 60 or 70% to where 100% would be perfect and acceptable.
+
+**Marq, 2026-12-18 11:17 AM CT (verbatim):**
+
+> Make sure you're getting all this work pushed to the repo every turn and merged into main so you don't hold any work hostage. And same for all the other lanes and conversations. I don't want any work held hostage on your computer from the repos or kept out of main. Everything needs to be cleanly merged in and got into the repos and into main.
+
+**Claude (turnaround thread), round 2 report:**
+
+- 3/4 front (45) and 3/4 back (135) are now his own hand-drawn model sheets
+  (`sliced-clean-20261031/B-model/model-sheet-3quarter-*-set2`), cut at the chin
+  into head + body. The round-1 composite that read as falling over is gone.
+- Back view: arms out at his sides at the torso edges, cape layered on top of
+  the back and the inner arm (drawn at 0.82 width so the arms show), relaxed
+  hands show the back of the glove.
+- Auto-registration solve, no hand placement: sensors (neck from the purple
+  cowl at the collar, ground line, stance = midpoint of both boots' ground
+  contacts) drive scale, a balance skew about the ground line, and
+  registration onto one turn axis. Over a full 360 the stance moves 3 px at most.
+- Front view: the right toe was cut off flat by the sliced `Leg_Back.png`
+  canvas; in this rig's front view the right leg is his left leg drawing
+  flipped. Source files untouched; the Purple Lot render still uses the
+  clipped piece.
+- New gates (floor only rises): centre line, 360 drift, balance, back-view
+  arms outside the cape, cape over the arms, whole boots, head turn at +-45 and
+  +-85. `check_turnaround.py` passes; the 2D layer-order gate still passes.
+- Docs: `cape-jones-rig/turnaround-rig-20261218/TURNAROUND-RIG.md`.
 
 ## 2026-12-18 — BROTHERMAN Rig Jones 3 round 1 — Marq + Claude, verbatim
 
@@ -321,6 +351,24 @@ Files: `production/2d-parking-lot/brotherman-v3/` (make_parts_v3.py, make_swaps_
 
 **Claude (cold-open thread, round 2):** First animatic (`animatic/cold-open-animatic.mp4`, shot labels, sound) and first full 1080p cut (`cold-open-pensive-window.mp4`, 30 s) of "The Pensive Window", on the locked sitting 2D rig with the triangle fingers, three dancers, house and room sets, eye-twitch insert, grunt, record scratch, silence, music back, pull-out. Gate `tools/check_cold_open.py` passes 15/15. Merged to main.
 
+**Claude (Purple Lot thread, round 4 report, 2026-12-18):**
+> The Purple Lot 2D cut is now v4: when Cape Jones presses the remote, the purple streetlight relights and color-grades the whole lot, him included. It's merged into main with a standalone cut and a TRIPPEDD version.
+>
+> - Color key: the lot, cars, sky and his suit all go purple, measured from your color-key sheet and the approved LUTs. A gate fails any cut where the light doesn't take over the frame.
+> - Floor: v3's rig, hand swap and mouth are locked by run_gates.sh, so later cuts can't drop below them.
+> - Blender + Grease Pencil: the same 2D rig runs in Blender and matches the Python rig at 99.6% or better.
+> - Tahoma2D: the mouth, hand and eye swaps export as an X-sheet with their drawings.
+> - TRIPPEDD version: 1080p with a Cape Jones / Purple Lot card, black head and tail, and edit markers.
+>
+> Where each area stands: 2D rig 95%; 2D cut 90% (your recorded line is the gap); color key and lighting 90% (needs your look); sound 75% (track done at -14.5 LUFS, your line's slot is at 15.8 seconds); Blender lane 80%; Tahoma2D lane 40% (not opened in Tahoma2D yet); TRIPPEDD drop-in 85% (no episode spec in the repo, so the card and timing are my call); 3D Purple Lot 5%, starting next.
+>
+> Where I looked for the color tools: COLOR-KEY-VFX-STACK-10.md, LIGHTING-LEVELS-0-5.md and your own words file, your color-key lighting sheet, luts-30, the plate's light layers and the board list. No recording of your line is in the repo's audio.
+>
+> Pushed and merged to main: every script, the Blender file and pieces, the Tahoma export, the v4 cut, both deliverables, the track and the proof.
+>
+> Should I download Tahoma2D and run it here to open the X-sheet? That runs a downloaded program on this cloud machine.
+
+Files: `production/2d-parking-lot/clean-rig-cut/` (color_key.py, check_color_key.py, run_gates.sh, APPROVED-FLOOR.md, make_track.py, make_deliverables.py, purple-lot-2d-rig-cut-v4.mp4, deliverables/, proof-v4/, blender/ with bl_cutout_rig.py, the .blend, pieces/, export_tahoma_xdts.py and tahoma/), CLEAN-RIG-CUT.md "Round 4".
 **Marq (2026-12-18 17:32 UTC, cape-jones chat, on the cold open round 2 cut, verbatim):**
 Okay, the cold open pensive window video is really good. The rigs and characters need to be upgraded, and then where he's doing the hands, you don't have the hands connected to the wrist and the forearm very well. They're kind of floating a little loosely. You need to use high level industry standard like computer detection, like I don't know how to word it. You would know what I'm saying, like what would perfect that and what would make it better. We also need to add more detail and more concept, more idea to the girls. Like we may need to generate some AI concept art for them, like how they would look, and then get them different cuts of like dresses. Like one of them can have that full one, but one of them have like more like a tube top and bikini thing, like I don't know, a bandeau type of thing, and then one of them have like a 2-piece bikini, and one of them have like a 1-piece bikini type thing, but it'd be like, real strappy, kind of like more villain in the stuff you made, and then have more detail on them in the sense of quality and conceptualization, like line work and art and identity, like how Cape Jones and Brother Man have, and the art style. And then same for the house, the environment, like upgrading it, making all that better. But you can save everything you're making to the repo and all my opinions and guidance on it. But like I said, the floor is going to keep raising, the ceiling is going to keep raising, the gate and standard is going to keep raising. That was really good though. Like especially seeing through the window and the silhouettes and the color of that. Like how the color you had of the silhouettes, the color you had of the window, all that going on. Bruh, that was great. Honestly, that was really good. We just need to upgrade it more. So it's more quality, the rigs are better, and has better targeting and positioning and placement and stuff. We need to make everything about it better. Cape Jones, his rig is already pretty close to top quality. We can probably clean it up and make it better, but you get what I'm saying. And then the way you had him sitting in the chair, you didn't have him sitting perfectly in the chair. He was kind of sitting a little low in the chair. I can't really explain it. But like I said, the targeting and positioning and computer sensing or whatever you call that shit, you'll be able to fix it with all the shit I'm saying if you pull in top level industry standard shit.
 

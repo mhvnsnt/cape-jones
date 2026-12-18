@@ -1,0 +1,47 @@
+{
+ "what": "BROTHERMAN Rig Jones 3, 2D cutout rig cut from brotherman-v3-exact-bald-top.webp",
+ "accepted": "2026-12-18 11:23 CT, owner: \"push that as the next Rig Jones version of him, the accepted one\"",
+ "rule": "The floor only rises. check_rig_v3.py fails if its FLOOR is looser than this file, or the rig is below its FLOOR.",
+ "history": [
+  {
+   "date": "2026-12-18",
+   "round": 1,
+   "note": "RJ3 accepted by the owner (likeness over Rig Jones 1 and 2)"
+  },
+  {
+   "date": "2026-12-18",
+   "round": 2,
+   "note": "mustache close-up floors added (horseshoe plate -> hair); head swaps fullhair + bandana"
+  }
+ ],
+ "floor": {
+  "rest_mean_abs_diff_max": 1.5,
+  "rest_px_off_frac_max": 0.006,
+  "rest_coverage_min": 0.985,
+  "pieces": 15,
+  "mouths": [
+   "rest",
+   "closed",
+   "smile",
+   "A",
+   "E",
+   "O",
+   "TH"
+  ],
+  "eyelids": [
+   "open",
+   "half",
+   "closed"
+  ],
+  "swaps": [
+   "HandL_point",
+   "Head_fullhair",
+   "Head_bandana"
+  ],
+  "shoulder_rise_max_px": 12,
+  "mustache_plate_px_max": 30,
+  "mustache_nail_holes_max": 0,
+  "mustache_strand_aniso_min": 3.5,
+  "mustache_tip_taper_max": 0.35
+ }
+}
