@@ -161,7 +161,7 @@ def measure(path):
             seg = a[max(0, end - 3 * rate): end]
             win = rate // 3
             q = [np.sqrt(np.mean(seg[i:i + win] ** 2)) for i in range(0, max(1, len(seg) - win), win // 2)] if len(seg) > win else []
-            m["quiet_beat_before_out"] = bool(q) and min(q) < 0.25 * max(m["audio_rms"], 1e-6)
+            m["quiet_beat_before_out"] = bool(q) and bool(min(q) < 0.25 * max(m["audio_rms"], 1e-6))
         else:
             m["audio_rms"] = 0.0
             m["quiet_beat_before_out"] = False
