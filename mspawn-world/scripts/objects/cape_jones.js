@@ -27,8 +27,12 @@ export function init(ctx) {
   self.pressA = self.mixer.clipAction(press);
   self.pressA.setLoop(THREE.LoopOnce); self.pressA.clampWhenFinished = true;
   self.pressA.play(); self.pressA.paused = true; self.pressA.setEffectiveWeight(0);
-  self.pressLen = press.duration;
+  // the arm rises along the real reach, holds while the thumb lands, then plays back down. The reach is
+  // blended at 60% over idle so the hand ends out in front at chest height (the full take goes on up
+  // to head height, which read as a salute; check_3d now fails a press whose hand rises above the head)
   self.clickAt = (pm.click_frame - 1) / pm.fps;
+  self.pressHold = 0.35; self.pressPeak = 0.6; // blend share of the mocap reach at its peak: arm out in front at chest height, not over the head
+  self.pressLen = 2 * self.clickAt + self.pressHold;
   self.walkSpeed = meta[row.clips.walk].speed_rig_units_per_s;          // m/s at his native 0.925 m
   self.walkRate = Math.max(0.8, Math.min(1.6, world.cfg.walk.speed / self.walkSpeed));
   self.button = null;
@@ -53,6 +57,7 @@ export function update(ctx, dt) {
   if (s.press >= 0) {
     s.press += dt;
     pw = Math.min(1, s.press / 0.25) * Math.min(1, Math.max(0, (self.pressLen - s.press) / 0.35));
+    pw *= self.pressPeak;
     if (!s.clicked && s.press >= self.clickAt) { s.clicked = true; world.emit('remote_click', { zone: world.zoneOf(s.pos) }); }
     if (s.press >= self.pressLen) s.press = -1;
   }
@@ -75,7 +80,8 @@ export function update(ctx, dt) {
   self.walkA.timeScale = self.walkRate;
   self.idleA.setEffectiveWeight(1 - s.walk);
   self.walkA.setEffectiveWeight(s.walk);
-  self.pressA.time = Math.max(0, Math.min(self.pressLen - 1e-3, s.press));
+  const tp = self.clickAt, ps = Math.max(0, s.press);
+  self.pressA.time = ps < tp ? ps : ps < tp + self.pressHold ? tp : Math.max(0, 2 * tp + self.pressHold - ps);
   self.pressA.setEffectiveWeight(pw / Math.max(1e-3, 1 - pw));
   self.mixer.update(dt);
   self.node.updateMatrixWorld(true);

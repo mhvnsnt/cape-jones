@@ -4,7 +4,7 @@ Run (pip `bpy` module or Blender 5):
   python3 mspawn-world/tools/export_cape_jones_full.py -- \
       3d-assets/cape-jones-rig/cape_jones_rigged_w5r_clean.blend \
       3d-assets/cape-jones-rig/cape_jones_rigged_w5r_idle_armsdown.blend \
-      <clips.blend from tools/retarget_cmu_clips.py> <clips.json> \
+      <clips.blend> <clips.json> (both from tools/retarget_cmu_clips.py; slimmed copies live in assets/source/) \
       mspawn-world/assets/cape-jones-full.glb mspawn-world/assets/cape-jones-cloth.json
 
 What it does (the .blend files are opened read-only and never saved):

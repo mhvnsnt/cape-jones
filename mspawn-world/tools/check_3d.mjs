@@ -58,6 +58,7 @@ const breakPose = () => {
   if (BREAK === 'harms') for (const b of ['upperarm_L', 'upperarm_R']) N[b].quaternion.identity();
   if (BREAK) cj.node.updateMatrixWorld(true);
 };
+let reach = null;
 const step = (n, tag) => {
   for (let i = 0; i < n; i++) {
     game.step(1 / 30); breakPose(); sample(tag);
@@ -65,6 +66,8 @@ const step = (n, tag) => {
     const R = cape.R, C = cape.C, p = cape.pos, hem = [];
     for (let c = 0; c < C; c += 4) { const k = ((R - 1) * C + c) * 3; hem.push(new THREE.Vector3(p[k], p[k + 1], p[k + 2]).applyMatrix4(inv)); }
     hemLocal.push([tag, hem]);
+    if (tag === 'press') { const h = W('hand_R').applyMatrix4(inv), hd = W('head').applyMatrix4(inv), sh = W('upperarm_R').applyMatrix4(inv);
+      if (!reach || h.y > reach.h.y) reach = { h, hd, sh }; }
     capeAll.push({ tag, pen: cape.stats.maxPen, stretch: cape.stats.maxStretch, pin: pinErr(), hemY: Math.max(...hem.map((h) => h.y)) });
   }
 };
@@ -107,6 +110,10 @@ const WALK = { clavicle_L: 2, clavicle_R: 2, upperarm_L: 10, upperarm_R: 10, spi
 for (const [b, min] of Object.entries(WALK)) { const r = range(track.walk[b]); need(r >= min, `B walk ${b} rotates ${r.toFixed(1)} deg (>= ${min})`); }
 const PRESS = { clavicle_R: 5, upperarm_R: 35, forearm_R: 10 };
 for (const [b, min] of Object.entries(PRESS)) { const r = range(track.press[b]); need(r >= min, `B press ${b} rotates ${r.toFixed(1)} deg (>= ${min})`); }
+// B: the press reaches the remote out in front, not a salute over the head
+{ const { h, hd, sh } = reach;
+  need(h.y < hd.y - 0.02, `B press hand stays below the head at its highest (hand ${(h.y - hd.y).toFixed(3)} m vs head)`);
+  need(h.z - sh.z > 0.12, `B press hand reaches forward of the shoulder (${(h.z - sh.z).toFixed(3)} m >= 0.12)`); }
 // elbow-only guard: in the walk the upper arm must move at least a third as much as the forearm
 { const ua = range(track.walk.upperarm_L), fa = range(track.walk.forearm_L);
   need(ua >= fa / 3, `B walk not elbow-only: upper arm ${ua.toFixed(1)} vs forearm ${fa.toFixed(1)} deg`); }
