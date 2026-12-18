@@ -118,3 +118,21 @@ work can't drop below it.
   Next (round 4): dancer concept sheets and three outfits (Velvet one-piece, Roxie bandeau top
   with bikini bottoms, Sable strappy villain two-piece), dancer line/identity work up to the
   Cape Jones / Brotherman level, house exterior and interior art upgrade.
+
+## Round 4 (Dec 18, 2026)
+
+Marq (17:42 UTC): hands 60-75% of the right scale; forearms must angle toward each other in a
+triangle like the hands, not parallel; "it's his left arm, but it's my right". Marq (17:45 UTC):
+the face close-up showed one eye; show both and blink both. Keep all the sounds and music.
+
+- Hands 124x200 (was 92x148): hand height = 1.02x his head piece.
+- Steeple arms: animator-placed elbows (out and low) with two-bone IK and length-only
+  foreshortening (`ik_arm_posed`); each forearm leans 44-57 deg inward off vertical so the
+  forearms and the hands make one triangle. Forearm bone runs on the piece's own centre line.
+- Sides: rig "L" = screen left = his RIGHT arm; rig "R" = screen right = his LEFT arm. Each
+  forearm feeds the hand on its own side (joint gap 0 px).
+- Face close-up: his whole mask traced from `head_cowl.png` into smoothed vector curves (even
+  outer line, mask edge, both eyes); both eyes share one lid: a full blink, then two twitches.
+- Sound: approved as is. The grunt is a slot: `audio/grunt_marq.wav` replaces the placeholder.
+- Gate: `tools/check_cold_open.py` 37 checks (hand scale, forearm triangle, no crossing,
+  sides, both eyes, smooth outline jitter < 0.05, sound locked), all pass.
