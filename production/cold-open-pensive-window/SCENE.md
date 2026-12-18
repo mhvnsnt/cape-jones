@@ -136,3 +136,9 @@ the face close-up showed one eye; show both and blink both. Keep all the sounds 
 - Sound: approved as is. The grunt is a slot: `audio/grunt_marq.wav` replaces the placeholder.
 - Gate: `tools/check_cold_open.py` 37 checks (hand scale, forearm triangle, no crossing,
   sides, both eyes, smooth outline jitter < 0.05, sound locked), all pass.
+
+## Round 5 (Dec 18): true steeple, fingertips only
+- Review: r4 palms overlapped and a thumb crossed, so it read as crossed hands.
+- Fix: the screen-left hand is mirrored (`flip={"handL"}`) so both thumbs point outward; the contact point is the inner fingertip edge (`hand_tip=(0.12, 0.15)`); wrists spread and lowered so the gap between the palms forms the triangle down to the wrists.
+- New gate (check 20): no hand-piece overlap below the fingertip contact band (contact + 12% of hand height) on any steeple frame; palms at least 8 px apart at mid-hand; both thumbs on their outward side.
+- Everything else from round 4 is unchanged (hand scale, forearm triangle, both-eye blink, sound).

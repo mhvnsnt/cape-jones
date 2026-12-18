@@ -249,4 +249,5 @@ Owner: Metalocalypse, Aqua Teen Hunger Force, Gumball, JoJo's Bizarre Adventure,
 - Folder: `production/cold-open-pensive-window/` (SCENE.md = his words + beat sheet + process, DANCERS.md = dancer sheet, tools/ = sitting-rig posing, dancer rigs, sets). 2D only, from the locked sitting rig.
 
 - Round 3 (Dec 18): IK hands pinned to wrists, seat contact, shaded dancers, rig-traced eye insert; gate 25/25; approved window look locked in `production/cold-open-pensive-window/APPROVED-FLOOR.json`. Round 4 next: dancer concept sheets + outfits, house upgrade.
+- Cold open round 5 (Dec 18): true steeple, only fingertips touch, palms apart, thumbs out; gate check fails on palm overlap below the fingertips. Proof: production/cold-open-pensive-window/proof/r5-*.png
 - Round 4 (Dec 18): hands up to full scale, forearms make a triangle with the hands, sides named (rig L = his right arm), face close-up shows both eyes blinking together, sound locked with a grunt slot (`audio/grunt_marq.wav`); gate 37/37. Dancer concepts: prompts in `production/cold-open-pensive-window/concepts/PROMPTS.md`, concept art + rig cut next.

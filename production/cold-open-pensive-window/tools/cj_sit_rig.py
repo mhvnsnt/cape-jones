@@ -81,7 +81,8 @@ def _mat(pivot_world, rot_deg, pivot_local, scale=(1.0, 1.0), flip_w=None):
 
 
 class SitRig:
-    def __init__(self, hand_file=None, hand_size=None):
+    def __init__(self, hand_file=None, hand_size=None, flip=None):
+        self.flip = set(FLIP if flip is None else flip)
         self.img = {}
         self.defs = {}
         for pid, src, size, pv, z in DEFS:
@@ -103,7 +104,7 @@ class SitRig:
     def _rest_mat(self, pid):
         (w, h), (px, py), _ = self.defs[pid]
         x, y, r = SAVED[pid]
-        return _mat((x + px * w, y + py * h), r, (px * w, py * h), flip_w=w if pid in FLIP else None)
+        return _mat((x + px * w, y + py * h), r, (px * w, py * h), flip_w=w if pid in self.flip else None)
 
     def pose(self, rot=None, shift=None, scale=None):
         """rot: extra degrees per piece (local, accumulates down the chain).
@@ -129,7 +130,7 @@ class SitRig:
             pw = pw + np.array(shift.get(pid, (0, 0)), float)
             acc[pid] = a
             out[pid] = _mat(pw, r + a, (px * w, py * h), scale=scale.get(pid, (1.0, 1.0)),
-                            flip_w=w if pid in FLIP else None)
+                            flip_w=w if pid in self.flip else None)
             return out[pid]
 
         for pid in self.defs:
@@ -208,7 +209,7 @@ def use_clean_forearms(rig, length=180, hand_wrist=(0.45, 0.95)):
         hid = f"hand{side}"
         hs, _, hz = rig.defs[hid]
         # pivot is given in the piece's display space, so a mirrored hand mirrors its pivot
-        rig.defs[hid] = (hs, (1 - hand_wrist[0], hand_wrist[1]) if hid in FLIP else hand_wrist, hz)
+        rig.defs[hid] = (hs, (1 - hand_wrist[0], hand_wrist[1]) if hid in rig.flip else hand_wrist, hz)
         rig.hand_wrist = hand_wrist
         rig.attach[hid] = np.array([wri[0] * w, wri[1] * h, 1.0])
     return rig
@@ -361,9 +362,9 @@ STEEPLE_HAND = f"{RIG}/fight-and-sheets-20261031/hand-library/sheet-08/Row5_19.p
 STEEPLE_HAND_SIZE = (124, 200)  # Dec 18 r4: Marq said the hands were ~60-75% of the right size
 # "L"/"R" here are the rig's piece names = SCREEN left/right. Screen-left is his RIGHT arm, screen-right is
 # his LEFT arm (Marq: "it's his left arm, but it's my right"). Each forearm feeds the hand on its own side.
-STEEPLE = dict(eL=(520, 640), wL=(650, 545), tL=(701, 370), eR=(855, 650), wR=(755, 550), tR=(705, 370),
+STEEPLE = dict(eL=(455, 650), wL=(580, 555), tL=(701, 405), eR=(938, 655), wR=(826, 555), tR=(705, 405),
                fa_len=180, wrist_limit=40.0,
-               hand_wrist=(0.45, 0.95), hand_tip=(0.4, 0.03))
+               hand_wrist=(0.45, 0.95), hand_tip=(0.12, 0.15))
 _STEEPLE_CACHE = {}
 
 
@@ -416,7 +417,10 @@ def ik_arm_posed(rig, side, elbow_target, wrist_target, tip_target, rot, sc, wri
 
 
 def steeple_rig():
-    return use_clean_forearms(SitRig(hand_file=STEEPLE_HAND, hand_size=STEEPLE_HAND_SIZE),
+    # Palms face the camera, so each thumb points OUTWARD (his right hand = screen left has its
+    # thumb on screen left). The library hand has its thumb on the right, so the screen-left hand is
+    # the mirrored one. Only the fingertips touch; the palms stay apart (gate checks the overlap).
+    return use_clean_forearms(SitRig(hand_file=STEEPLE_HAND, hand_size=STEEPLE_HAND_SIZE, flip={"handL"}),
                               STEEPLE["fa_len"], STEEPLE["hand_wrist"])
 
 
