@@ -63,14 +63,52 @@ def load(path, s=1.0, flip=False):
     return im
 
 
+# ------------------------------------------------------------ his model sheets
+# True hand-drawn full-figure model sheets (same family as the back sheet the
+# back pack was cut from, back-art-back-rig-view-field-20261101/REPORT): the
+# 3/4-front and the 3/4-back. Each is cut ONCE at the chin / skull line into a
+# head drawing and a body drawing (parts/). Both sheets face screen LEFT, so
+# both are mirrored to this rig's convention (+ angles turn to screen right).
+MODEL = os.path.join(REPO, "cape-jones-rig", "sliced-clean-20261031", "B-model")
+PARTS = os.path.join(HERE, "parts")
+SHEET_CUTS = {  # name: (sheet folder, cut row on the sheet = neck join)
+    "Q": ("model-sheet-3quarter-front-set2", 142),
+    "BQ": ("model-sheet-3quarter-back-set2", 112),
+}
+
+
+def sheet_parts(name):
+    """parts/head_<name>.png + parts/body_<name>.png from his model sheet."""
+    hp, bp = os.path.join(PARTS, "head_%s.png" % name), os.path.join(PARTS, "body_%s.png" % name)
+    if os.path.exists(hp) and os.path.exists(bp):
+        return hp, bp
+    folder, cut = SHEET_CUTS[name]
+    im = load(os.path.join(MODEL, folder, "Row1_1.png"), flip=True)
+    a = np.array(im)
+    head = a.copy()
+    head[cut:] = 0
+    body = a.copy()
+    body[:cut - 6] = 0            # 6 px overlap under the head drawing
+    os.makedirs(PARTS, exist_ok=True)
+    hb = Image.fromarray(head)
+    hb.crop(hb.getchannel("A").getbbox()).save(hp)
+    Image.fromarray(body).save(bp)
+    return hp, bp
+
+
 # ------------------------------------------------------------ head drawings
 # name -> (file, faces) ; faces = +1 means the face points to screen right
 HEADS = {
     "F": (os.path.join(SL, "Head_Front.png"), 0),
-    "Q": (os.path.join(Q, "piece-01-559x241.png"), -1),
+    "Q": (os.path.join(HERE, "parts", "head_Q.png"), +1),      # his 3/4-front sheet
     "S": (os.path.join(SIDE, "side_head_profile.png"), +1),
+    "BQ": (os.path.join(HERE, "parts", "head_BQ.png"), +1),    # his 3/4-back sheet
     "B": (os.path.join(BACK, "back_cowl_head.png"), 0),
 }
+
+
+for _n in SHEET_CUTS:
+    sheet_parts(_n)
 
 
 def head_slot(total):
@@ -83,6 +121,8 @@ def head_slot(total):
         name = "Q"
     elif a < 112.5:
         name = "S"
+    elif a < 157.5:
+        name = "BQ"
     else:
         name = "B"
     faces = HEADS[name][1]
@@ -174,76 +214,53 @@ def _layer(size):
 def view_front():
     pose = dict(cape_sweep=0.0, cape_flare=0.0, cape_lift=0.0, upper_L=-6, fore_L=10,
                 upper_R=7, fore_R=-9, skip_head=True)
-    body = pl.figure(pose)
+    keep = pl.LIMB["leg_R"]
+    pl.LIMB["leg_R"] = _mirrored_leg()
+    pl._limbs.pop("leg_R", None)
+    try:
+        body = pl.figure(pose)
+    finally:
+        pl.LIMB["leg_R"] = keep
+        pl._limbs.pop("leg_R", None)
     hh = 172 * pl.S
     return {"body": body, "head": (550.0, 250.0 + hh), "axis": 550.0}
 
 
-def _fill_belt_hole(im, scale):
-    """piece-12 is the belt + briefs drawn for a SITTING pose: its top shows
-    the grey inside of the waist band. Standing, the stomach fills that
-    opening, so the opening is painted suit-white (no line art touched)."""
-    a = np.array(im).astype(int)
-    h, w = a.shape[:2]
-    g = (a[..., 3] > 200) & (np.abs(a[..., 0] - a[..., 2]) < 12) & \
-        (a[..., :3].mean(2) > 120) & (a[..., :3].mean(2) < 205)
-    lab, n = ndimage.label(g)
-    for i in range(1, n + 1):
-        ys, xs = np.nonzero(lab == i)
-        if len(ys) > 250 * scale * scale and ys.max() < 0.62 * h:
-            a[ys, xs, :3] = (238, 238, 242)
-    return Image.fromarray(a.astype(np.uint8))
+def _mirrored_leg():
+    """His sliced Leg_Back.png stops at the edge of its own canvas, so the
+    right boot's toe comes out cut off flat in the front view. For this view
+    only, the right leg is his left leg drawing (Leg_Front) flipped, the
+    standard cutout way to draw a symmetric idle stance from one drawing.
+    No source file is touched; the flipped copy lives in parts/."""
+    src = os.path.join(SL, "Leg_Front.png")
+    out = os.path.join(PARTS, "Leg_Front_flipped.png")
+    im = Image.open(src).convert("RGBA")
+    if not os.path.exists(out):
+        im.transpose(Image.FLIP_LEFT_RIGHT).save(out)
+    w = im.width - 1
+    (ax, ay), (bx, by, br) = pl.LIMB["leg_L"][1], pl.LIMB["leg_L"][2]
+    return (out[:-4], (w - ax, ay), (w - bx, by, br), None)
 
 
-def view_quarter():
-    """3/4 front. Upper body = Mars 3/4 sheet (cape, torso, belt, head) in
-    the build_34_rig.py layout, brought to the front rig's scale; arms and
-    standing legs = the approved front rig's own two-piece limb chains, so
-    elbows and knees bend the same way in every angle. The sheet faces
-    screen LEFT, so the finished view is mirrored to face right."""
-    c = _layer((CW, CH))
-    r = (172 * pl.S) / (151 * 1.65)          # 3/4 head height -> front head height
-    dx, dy = 550 - (360 + 225 * 1.65 / 2) * r, 250 - 95 * r
-
-    def piece(name, s):
-        return load(os.path.join(Q, name), s * r)
-
-    def at(x, y):
-        return (round(x * r + dx), round(y * r + dy))
-    cape = piece("piece-13-743x723.png", 1.25)
-    torso = piece("piece-03-500x406.png", 1.65)
-    belt = _fill_belt_hole(piece("piece-12-498x677.png", 1.55), 1.55 * r)
-    tx, ty = at(360, 290)
-    bx_, by_ = at(360, 640)
-    # cape behind everything
-    c.alpha_composite(cape, at(470, 305))
-    # legs: far (screen-left) then near (screen-right), hips under the belt
-    hip_y = by_ + belt.height * 0.72
-    hips = {"L": (tx + torso.width * 0.36, hip_y), "R": (tx + torso.width * 0.70, hip_y)}
-    legs = {s: pl.chain("leg_" + s, hips[s], 0, 0) for s in ("L", "R")}
-    for s in ("L", "R"):
-        c.alpha_composite(legs[s]["upper"])
-        c.alpha_composite(legs[s]["lower"])
-    # front pelvis piece (narrowed for 3/4) covers the leg tops under the belt
-    pel = load(os.path.join(SL, "Pelvis.png"), pl.S)
-    pel = pel.resize((round(pel.width * 0.80), pel.height), Image.LANCZOS)
-    c.alpha_composite(pel, (round(tx + torso.width * 0.53 - pel.width / 2), round(hip_y - 62)))
-    # arms: far arm (screen-left) wholly behind the torso; near arm's upper
-    # piece tucked behind the torso, its forearm + hand in front
-    sh = {"L": (tx + torso.width * 0.14, ty + torso.height * 0.20),
-          "R": (tx + torso.width * 0.86, ty + torso.height * 0.20)}
-    arms = {"L": pl.chain("arm_L", sh["L"], -4, 8), "R": pl.chain("arm_R", sh["R"], 6, -8)}
-    for k in ("upper", "lower", "hand"):
-        c.alpha_composite(arms["L"][k])
-    c.alpha_composite(arms["R"]["upper"])
-    c.alpha_composite(belt, (bx_, by_))
-    c.alpha_composite(torso, (tx, ty))
-    c.alpha_composite(arms["R"]["lower"])
-    c.alpha_composite(arms["R"]["hand"])
-    hd = piece("piece-01-559x241.png", 1.65)
-    hx, hy = at(445, 95)
-    c = c.transpose(Image.FLIP_LEFT_RIGHT)
-    return {"body": c, "head": (CW - (hx + hd.width / 2.0), hy + hd.height), "axis": CW - (tx + torso.width * 0.53)}
+def view_sheet(name):
+    """Whole-figure angle drawing from his model sheet (head cut off; the head
+    is its own control). axis = midway between the boots."""
+    _, bp = sheet_parts(name)
+    body = load(bp)
+    # axis = between the boots: light (suit/boot) pixels in the bottom 6%
+    arr = np.array(body).astype(int)
+    bb = body.getchannel("A").getbbox()
+    h = bb[3] - bb[1]
+    band = arr[bb[3] - int(0.06 * h): bb[3]]
+    light = (band[..., :3].min(axis=2) > 150) & (band[..., 3] > 40)
+    xs = np.nonzero(light.any(axis=0))[0]
+    axis = (xs.min() + xs.max()) / 2.0
+    hd = load(HEADS[name][0])
+    hcx = np.nonzero(np.array(hd)[..., 3].any(axis=0))[0].mean()
+    folder, cut = SHEET_CUTS[name]
+    full = load(os.path.join(MODEL, folder, "Row1_1.png"), flip=True)
+    hbb = Image.fromarray(np.where(np.arange(full.height)[:, None, None] < cut, np.array(full), 0).astype(np.uint8)).getchannel("A").getbbox()
+    return {"body": body, "head": (hbb[0] + hcx, float(cut)), "axis": axis}
 
 
 def view_side():
@@ -279,43 +296,166 @@ def view_side():
     return {"body": c, "head": (600 + hd.width / 2.0, 120.0 + hd.height), "axis": 700.0}
 
 
-BACK_PLANES = [  # (file, centre on 1400x1600, scale 1.2) — batch-b layout of record
+# Back view, back sheet pieces at scale 1.2 on 1400x1700. From behind the
+# cape is the TOP layer over the back; the arms hang at the outer edge of the
+# torso (shoulders at the torso's edges), so they show at his sides with the
+# cape over their inner edge. (Round 1 had the upper arms set inside the
+# torso and drawn over the cape: arms folded behind his back.)
+BACK_PLANES = [  # (file, centre)
     ("back_thigh_left.png", (655, 1085)), ("back_thigh_right.png", (745, 1085)),
     ("back_shin_boot_left.png", (636, 1360)), ("back_shin_boot_right.png", (763, 1360)),
     ("back_belt_pelvis.png", (700, 883)), ("back_torso.png", (700, 659)),
-    ("back_cape_full_SECONDARY.png", (700, 960)),       # cape hangs OVER the back
-    ("back_upper_arm_left.png", (605, 628)), ("back_upper_arm_right.png", (795, 628)),
-    ("back_forearm_gauntlet_hand_left.png", (560, 920)),
-    ("back_forearm_gauntlet_hand_right.png", (841, 920)),
+    ("back_upper_arm_left.png", (494, 636)), ("back_upper_arm_right.png", (906, 636)),
+    ("back_forearm_gauntlet_hand_left.png", (470, 912)),
+    ("back_forearm_gauntlet_hand_right.png", (930, 912)),
+    ("back_cape_full_SECONDARY.png", (700, 960)),       # cape over back + inner arm
     ("back_cape_drape_top.png", (700, 560)), ("back_cowl_neck.png", (700, 437)),
 ]
+BACK_CAPE_W = 0.82   # cape width on the back view so the arms show at his sides
+
+
+WRIST_CUT = 156      # back sheet's gauntlet pieces: narrowest row = wrist
+
+
+def _back_forearm(fn):
+    """Back-sheet forearm with the open palm cut off at the wrist and the
+    front rig's back-of-fist glove (sliced/Hand_2_FistBack) hung under it:
+    from behind, a relaxed idle hand shows its back, not a palm."""
+    fa = load(os.path.join(BACK, fn))
+    a = np.array(fa)
+    a[WRIST_CUT:, :, 3] = 0
+    arm = Image.fromarray(a)
+    rows = np.nonzero(a[WRIST_CUT - 6, :, 3] > 40)[0]
+    wx = (rows.min() + rows.max()) / 2.0
+    left = "left" in fn
+    fist = load(os.path.join(SL, "Hand_2_FistBack.png"), 74.0 / 94.0, flip=left)
+    out = _layer((fa.width + 40, fa.height + 40))
+    out.alpha_composite(fist, (round(20 + wx - fist.width / 2), WRIST_CUT - 14))
+    out.alpha_composite(arm, (20, 0))
+    return out
 
 
 def view_back():
     c = _layer((1400, 1700))
     for fn, (cx, cy) in BACK_PLANES:
+        if "forearm_gauntlet_hand" in fn:
+            im = _back_forearm(fn)
+            im = im.resize((round(im.width * 1.2), round(im.height * 1.2)), Image.LANCZOS)
+            c.alpha_composite(im, (round(cx - (im.width - 48) / 2 - 24), round(cy - (im.height - 48) / 2)))
+            continue
         im = load(os.path.join(BACK, fn), 1.2)
+        if fn == "back_cape_full_SECONDARY.png":
+            im = im.resize((round(im.width * BACK_CAPE_W), im.height), Image.LANCZOS)
         c.alpha_composite(im, (round(cx - im.width / 2), round(cy - im.height / 2)))
     hd = load(HEADS["B"][0], 1.2)
     return {"body": c, "head": (700.0, 288 + hd.height / 2.0), "axis": 700.0}
 
 
-def _normalise(v):
-    """Scale/translate a view so the neck join (bottom of the head drawing)
-    lands on NECK, the feet on FEET and the turn axis on AXIS. Every angle's
-    head is then drawn at the same size HH, so the head never grows or
-    shrinks as he turns."""
+def _feet_centre(img, frac=0.12, contact=14):
+    """Sensor: the stance centre, i.e. the midpoint between where the two
+    boots touch the ground. Boots = the two biggest light (suit/boot) blobs
+    in the bottom `frac` of the figure; each boot's contact point = centre of
+    its lowest `contact` rows. In a 3/4 view the far boot sits higher on the
+    page, so a plain bottom band would only see the near boot (that put the
+    3/4 neck over one foot). Side view: the boots overlap = one blob."""
+    a = np.array(img).astype(int)
+    bb = img.getchannel("A").getbbox()
+    h = bb[3] - bb[1]
+    y0 = bb[3] - max(8, int(frac * h))
+    band = a[y0: bb[3]]
+    light = (band[..., :3].min(axis=2) > 150) & (band[..., 3] > 40)
+    lab, n = ndimage.label(ndimage.binary_closing(light, iterations=2))
+    if not n:
+        xs = np.nonzero(band[..., 3].any(axis=0))[0]
+        return (xs.min() + xs.max()) / 2.0
+    sizes = ndimage.sum(light, lab, range(1, n + 1))
+    blobs = [k + 1 for k in range(n) if sizes[k] >= 0.15 * sizes.max()]
+    # one boot can come out as several blobs (split by its own ink lines):
+    # blobs whose x ranges overlap are the same boot
+    feet = []
+    for k in sorted(blobs, key=lambda k: np.nonzero(lab == k)[1].min()):
+        xs = np.nonzero(lab == k)[1]
+        if feet and xs.min() <= feet[-1][1] + 4:
+            feet[-1] = (feet[-1][0], max(feet[-1][1], xs.max()), feet[-1][2] + [k])
+        else:
+            feet.append((xs.min(), xs.max(), [k]))
+    feet = sorted(feet, key=lambda f: -sum(sizes[k - 1] for k in f[2]))[:2]
+    pts = []
+    for _, _, ks in feet:
+        ys, xs = np.nonzero(np.isin(lab, ks))
+        low = ys >= ys.max() - contact
+        pts.append((xs[low].min() + xs[low].max()) / 2.0)
+    return float(np.mean(pts))
+
+
+def _purple(a):
+    """Cowl purple (his canon cowl colour family), any shade."""
+    r, g, b = a[..., 0].astype(int), a[..., 1].astype(int), a[..., 2].astype(int)
+    return (a[..., 3] > 128) & (b > g + 35) & (r > g + 15)
+
+
+def _neck_x(tmp, anchor_x, head_name, band=(-0.10, 0.06)):
+    """Sensor: the neck. Hang this angle's own head drawing where render()
+    would, then take the centre of the purple cowl neck in a thin band of
+    rows around the collar (NECK). Measured on the picture, so it works the
+    same for the front rig, his model sheets and the side/back packs."""
+    hd = dress_head(head_name, eyes="white")
+    k = HH / float(hd.height)
+    hd = hd.resize((max(1, round(hd.width * k)), round(HH)), Image.LANCZOS)
+    f = HEADS[head_name][1]
+    shift = f * 0.10 * HH if head_name == "S" else f * 0.04 * HH if head_name == "Q" else 0.0
+    probe = tmp.copy()
+    probe.alpha_composite(hd, (round(anchor_x + shift - hd.width / 2), round(NECK - HH)))
+    a = np.array(probe)
+    y0, y1 = round(NECK + band[0] * HH), round(NECK + band[1] * HH)
+    pur = _purple(a[y0:y1])
+    lab, n = ndimage.label(pur)
+    if not n:
+        return anchor_x
+    sizes = ndimage.sum(pur, lab, range(1, n + 1))
+    ys, xs = np.nonzero(lab == int(np.argmax(sizes)) + 1)   # the neck = biggest purple blob there
+    return float(xs.mean())
+
+
+BALANCE_TOL_DEG = 0.25    # after the solve: neck over the stance to within this
+
+
+def _normalise(v, head_name):
+    """Auto-registration solve for one angle drawing (no hand placement).
+    Sensors: the neck (where this angle's own head drawing meets the collar,
+    see head_neck_offset), the ground line (lowest figure pixel) and the
+    stance centre (midpoint of the two boots' ground contacts).
+    Actuators, applied in order:
+      1. scale  - head socket -> NECK, ground -> FEET, so every angle is the
+                  same height and the head is always drawn at HH;
+      2. balance - a skew about the ground line (feet stay flat) that puts
+                  the neck straight over the stance, so no angle leans or
+                  looks like he is falling over (his hand-drawn model-sheet
+                  angles are already balanced, so their skew comes out ~0);
+      3. register - the neck/stance plumb line -> the turn axis AXIS, so the
+                  figure never drifts off centre as he turns.
+    The solve is kept in v["solve"] and checked by check_turnaround.py."""
     body = v["body"]
     hx, hb = v["head"]
     bb = body.getchannel("A").getbbox()
     k = (FEET - NECK) / float(bb[3] - hb)
     nb = body.resize((round(body.width * k), round(body.height * k)), Image.LANCZOS)
-    dx, dy = AXIS - v["axis"] * k, FEET - bb[3] * k
-    out = _layer((CW, CH))
-    out.paste(nb, (round(dx), round(dy)), nb)
-    return {"body": out, "head": (hx * k + dx, hb * k + dy)}
+    dy = FEET - bb[3] * k
+    tmp = _layer((CW + 800, CH))
+    tmp.paste(nb, (400, round(dy)), nb)
+    neck_x = _neck_x(tmp, hx * k + 400, head_name)
+    off = neck_x - (hx * k + 400)          # neck vs the point the head hangs on
+    feet_x = _feet_centre(tmp)
+    lean = (neck_x - feet_x) / float(FEET - NECK)          # x per px of height
+    # out_x = in_x - lean*(FEET - y) + (AXIS - feet_x): neck and stance both land on AXIS
+    out = tmp.transform((CW, CH), Image.AFFINE, (1, -lean, lean * FEET - AXIS + feet_x, 0, 1, 0),
+                        resample=Image.BICUBIC)
+    return {"body": out, "head": (AXIS - off, NECK),
+            "solve": {"scale": k, "lean_px": neck_x - feet_x,
+                      "lean_deg": float(np.degrees(np.arctan(lean))), "neck_offset": off}}
 
 
+SLOT_HEAD = {0: "F", 45: "Q", 90: "S", 135: "BQ", 180: "B"}
 _views = {}
 
 
@@ -324,20 +464,15 @@ def view(slot):
     if slot in _views:
         return _views[slot]
     if slot == 0:
-        v = _normalise(view_front())
+        v = _normalise(view_front(), SLOT_HEAD[0])
     elif slot == 45:
-        v = _normalise(view_quarter())
+        v = _normalise(view_sheet("Q"), SLOT_HEAD[45])
     elif slot == 90:
-        v = _normalise(view_side())
+        v = _normalise(view_side(), SLOT_HEAD[90])
     elif slot == 180:
-        v = _normalise(view_back())
+        v = _normalise(view_back(), SLOT_HEAD[180])
     elif slot == 135:
-        b = view(180)
-        body = b["body"].resize((round(CW * 0.86), CH), Image.LANCZOS)
-        out = _layer((CW, CH))
-        out.alpha_composite(body, (round(AXIS - AXIS * 0.86), 0))
-        hx, hb = b["head"]
-        v = {"body": out, "head": (AXIS + (hx - AXIS) * 0.86 + 0.06 * HH, hb)}
+        v = _normalise(view_sheet("BQ"), SLOT_HEAD[135])
     _views[slot] = v
     return v
 

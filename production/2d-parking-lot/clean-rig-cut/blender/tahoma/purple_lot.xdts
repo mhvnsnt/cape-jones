@@ -1,0 +1,288 @@
+exchangeDigitalTimeSheet Save Data
+{
+ "header": {
+  "cut": "1",
+  "scene": "1"
+ },
+ "timeTables": [
+  {
+   "duration": 480,
+   "name": "purple_lot",
+   "fields": [
+    {
+     "fieldId": 0,
+     "tracks": [
+      {
+       "trackNo": 0,
+       "frames": [
+        {
+         "frame": 0,
+         "data": [
+          {
+           "id": 0,
+           "values": [
+            "1"
+           ]
+          }
+         ]
+        },
+        {
+         "frame": 352,
+         "data": [
+          {
+           "id": 0,
+           "values": [
+            "3"
+           ]
+          }
+         ]
+        },
+        {
+         "frame": 384,
+         "data": [
+          {
+           "id": 0,
+           "values": [
+            "4"
+           ]
+          }
+         ]
+        },
+        {
+         "frame": 390,
+         "data": [
+          {
+           "id": 0,
+           "values": [
+            "2"
+           ]
+          }
+         ]
+        },
+        {
+         "frame": 394,
+         "data": [
+          {
+           "id": 0,
+           "values": [
+            "7"
+           ]
+          }
+         ]
+        },
+        {
+         "frame": 396,
+         "data": [
+          {
+           "id": 0,
+           "values": [
+            "4"
+           ]
+          }
+         ]
+        },
+        {
+         "frame": 400,
+         "data": [
+          {
+           "id": 0,
+           "values": [
+            "5"
+           ]
+          }
+         ]
+        },
+        {
+         "frame": 404,
+         "data": [
+          {
+           "id": 0,
+           "values": [
+            "2"
+           ]
+          }
+         ]
+        },
+        {
+         "frame": 406,
+         "data": [
+          {
+           "id": 0,
+           "values": [
+            "5"
+           ]
+          }
+         ]
+        },
+        {
+         "frame": 408,
+         "data": [
+          {
+           "id": 0,
+           "values": [
+            "7"
+           ]
+          }
+         ]
+        },
+        {
+         "frame": 410,
+         "data": [
+          {
+           "id": 0,
+           "values": [
+            "6"
+           ]
+          }
+         ]
+        },
+        {
+         "frame": 414,
+         "data": [
+          {
+           "id": 0,
+           "values": [
+            "3"
+           ]
+          }
+         ]
+        },
+        {
+         "frame": 468,
+         "data": [
+          {
+           "id": 0,
+           "values": [
+            "SYMBOL_NULL_CELL"
+           ]
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "trackNo": 1,
+       "frames": [
+        {
+         "frame": 0,
+         "data": [
+          {
+           "id": 0,
+           "values": [
+            "1"
+           ]
+          }
+         ]
+        },
+        {
+         "frame": 112,
+         "data": [
+          {
+           "id": 0,
+           "values": [
+            "2"
+           ]
+          }
+         ]
+        },
+        {
+         "frame": 168,
+         "data": [
+          {
+           "id": 0,
+           "values": [
+            "3"
+           ]
+          }
+         ]
+        },
+        {
+         "frame": 206,
+         "data": [
+          {
+           "id": 0,
+           "values": [
+            "2"
+           ]
+          }
+         ]
+        },
+        {
+         "frame": 468,
+         "data": [
+          {
+           "id": 0,
+           "values": [
+            "SYMBOL_NULL_CELL"
+           ]
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "trackNo": 2,
+       "frames": [
+        {
+         "frame": 0,
+         "data": [
+          {
+           "id": 0,
+           "values": [
+            "1"
+           ]
+          }
+         ]
+        },
+        {
+         "frame": 330,
+         "data": [
+          {
+           "id": 0,
+           "values": [
+            "2"
+           ]
+          }
+         ]
+        },
+        {
+         "frame": 418,
+         "data": [
+          {
+           "id": 0,
+           "values": [
+            "3"
+           ]
+          }
+         ]
+        },
+        {
+         "frame": 468,
+         "data": [
+          {
+           "id": 0,
+           "values": [
+            "SYMBOL_NULL_CELL"
+           ]
+          }
+         ]
+        }
+       ]
+      }
+     ]
+    }
+   ],
+   "timeTableHeaders": [
+    {
+     "fieldId": 0,
+     "names": [
+      "MOUTH",
+      "HAND",
+      "EYES"
+     ]
+    }
+   ]
+  }
+ ],
+ "version": 5
+}
