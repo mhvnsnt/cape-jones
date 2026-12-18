@@ -5,6 +5,8 @@ test -f mspawn-world/world.yaml
 node mspawn-world/tools/check_world.mjs
 # 2D view gate: 2D rig + 2D plates only (no 3D anywhere), his layer order (cape collar behind the torso)
 node mspawn-world/tools/check_2d.mjs
+# 2D walk: feet and knees point the way he travels, planted foot locked; feet flush on the floor (Marq, Dec 18)
+node mspawn-world/tools/check_walk2d.mjs
 node mspawn-world/tools/check_3d.mjs
 # lot light takes over the whole frame and him (show grade + color key), 3D and 2D
 node mspawn-world/tools/check_grade.mjs
