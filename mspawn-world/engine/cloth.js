@@ -100,11 +100,16 @@ export function makeCape(THREE, root, spec) {
     const [a, b, cc] = tris[vt[i]];
     A.fromArray(rest, a * 3); B.fromArray(rest, b * 3); Cc.fromArray(rest, cc * 3);
     tmpT.set(A, B, Cc); tmpT.getNormal(nrm);
-    const dn = Q.clone().sub(A).dot(nrm);
-    cp.copy(Q).addScaledVector(nrm, -dn);
+    let dn = Q.clone().sub(A).dot(nrm);
+    if (best > 0.05 * 0.05) {
+      // parts of his cape that sit far off the sheet (the side edge that flares out in the model's rest
+      // pose) ride on the nearest point of the sheet, close to its surface, so they fold with the cloth
+      // instead of staying out stiff at the hip (Dec 18 still showed that as a flat panel)
+      tmpT.closestPointToPoint(Q, cp); dn = Math.max(-0.02, Math.min(0.02, dn));
+    } else cp.copy(Q).addScaledVector(nrm, -dn);
     THREE.Triangle.getBarycoord(cp, A, B, Cc, bary);
+    if (Math.min(bary.x, bary.y, bary.z) < -0.35) { tmpT.closestPointToPoint(Q, cp); THREE.Triangle.getBarycoord(cp, A, B, Cc, bary); } // no long levers off the sheet edge
     vu[i] = bary.y; vv[i] = bary.z; vd[i] = dn;
-    if (best > 0.05 * 0.05) wcl[i] = 0;        // small pieces far from the cape sheet stay on his skin weights
   }
 
   const geo = new THREE.BufferGeometry();
