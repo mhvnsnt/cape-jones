@@ -76,5 +76,7 @@
   "frames_per_clip": 6,
   "_note": "an edge counts as torn when it stretches over 2.5x AND opens more than 1.2 cm. Floor set Dec 18 from re-skin v2 (worst clip 0.31%); lower it as the shoulders get corrective shapes, never raise it."
  },
- "min_base_color_px": 1024
+ "min_base_color_px": 1024,
+ "cape_poke_max_fraction": 0.02,
+ "_cape_poke_note": "share of upper-back body points that end up outside the cape (Dec 18: the back poked through at idle before body collision)"
 }

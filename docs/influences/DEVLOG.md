@@ -23,3 +23,10 @@ Marq's words are copied exactly as he sent them. Agent notes follow each round.
 - Marq's lot-light note: the v3 colour-key number is a floor, not the target; the relight round has to beat it.
 - Wired into: canon §9, show bible §5C, AGENTS.md, HANDOFF.md, the TV-show method study, the 2D animation pipeline (gate before delivery).
 - The pensive window cold open is its own lane; this lane only set the standard it is held to (IS-10, `cold-open` format band).
+
+## 2026-12-18 11:17 CT (17:17 UTC) — Marq
+
+> Make sure you're getting all this work pushed to the repo every turn and merged into main so you don't hold any work hostage. And same for all the other lanes and conversations. I don't want any work held hostage on your computer from the repos or kept out of main. Everything needs to be cleanly merged in and got into the repos and into main.
+
+### Agent (influences lane) — 2026-12-18
+- Checked: no uncommitted or untracked files in this lane's checkout; round 1 already on main. This dev-log entry pushed and merged to main the same turn.
