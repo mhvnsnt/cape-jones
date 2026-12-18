@@ -4,7 +4,7 @@ One base design, reskinned three ways (skin, hair, print, height, build), the wa
 TV cartoon builds a trio. Each rig is a joint hierarchy (hip root -> spine -> chest ->
 neck -> head; shoulders -> upper arm -> forearm -> hand; hips -> thigh -> shin -> foot)
 with pieces drawn back to front. Modes: 'color' for the room, 'silhouette' for the
-window shade. Non-explicit by design: full one-piece costumes, party dancing.
+window shade. Non-explicit by design: covering costumes (one-piece, bandeau set, strappy two-piece), party dancing.
 
 Design sheet: docs/DANCERS.md in this folder.
 """
@@ -75,13 +75,16 @@ DESIGNS = {
     # Dancer names are working labels for the cast sheet, not final names.
     'velvet': dict(label='Velvet', skin='#6b3f2a', skin_shade='#4f2c1d', hair='#2a1a14', hair_hi='#4a3226',
                    hair_style='curls', lips='#8e2f3a', height=1.00, hip_w=1.0, bust_w=1.0, print='cheetah',
-                   suit='#e3ae3a', suit_dark='#3a2410', eyes_hidden=False, seed=3),
+                   suit='#e3ae3a', suit_dark='#3a2410', eyes_hidden=True, seed=3,
+                   outfit='onepiece', trim='#2a1408', hardware='#d8b25a'),
     'roxie': dict(label='Roxie', skin='#f3d3c0', skin_shade='#d9ad97', hair='#c4321f', hair_hi='#e8583a',
                   hair_style='long_bangs', lips='#d0142a', height=1.07, hip_w=0.94, bust_w=0.95, print='tiger',
-                  suit='#ef7d22', suit_dark='#231207', eyes_hidden=True, seed=7),
+                  suit='#ef7d22', suit_dark='#231207', eyes_hidden=True, seed=7,
+                  outfit='bandeau', trim='#1a0a04', hardware='#e8c27a'),
     'sable': dict(label='Sable', skin='#c08a5e', skin_shade='#9c6b45', hair='#5a3520', hair_hi='#7d5133',
                   hair_style='waves', lips='#a8484a', height=0.94, hip_w=1.06, bust_w=1.02, print='snow',
-                  suit='#e9e6ec', suit_dark='#6d6873', eyes_hidden=False, seed=11),
+                  suit='#e9e6ec', suit_dark='#6d6873', eyes_hidden=False, seed=11,
+                  outfit='strappy', trim='#141018', hardware='#c9ccd6'),
 }
 
 
@@ -111,7 +114,7 @@ class Dancer:
         J['head_ang'] = hd
         J['spine'] = spine
         sw = 0.105 * H * self.d['bust_w']
-        hw = 0.085 * H * self.d['hip_w']
+        hw = 0.07 * H * self.d['hip_w']  # hip joints sit inside the body line so the thigh tops hide
         cs, sn = math.cos(spine), math.sin(spine)
         for side, s in (('L', -1), ('R', 1)):
             sh = (J['chest'][0] + s * sw * cs, J['chest'][1] + s * sw * sn + 0.02 * H)
@@ -192,9 +195,15 @@ class Dancer:
                     x, y = math.cos(a) * rr * 1.05 + swing * 0.3, math.sin(a) * rr * 0.95 - r * 0.25
                     c.new_sub_path(); c.arc(x, y, r * (0.55 + 0.1 * rnd.random()), 0, 2 * math.pi)
                 c.new_sub_path(); c.arc(swing * 0.2, -r * 0.25, r * 1.5, 0, 2 * math.pi)
-            else:
+            else:  # curly bangs (Marq, Dec 18): a fringe of curls that falls over both eyes
                 for k, x in enumerate((-0.75, -0.35, 0.05, 0.45, 0.8)):
                     c.new_sub_path(); c.arc(x * r, -r * 0.82 - 0.08 * r * (k % 2), r * 0.33, 0, 2 * math.pi)
+                c.new_sub_path(); c.arc(0, -r * 0.45, r * 0.95, 0, 2 * math.pi)
+                for k, x in enumerate((-0.82, -0.48, -0.15, 0.17, 0.5, 0.84)):
+                    y = r * (0.02 + 0.07 * (k % 2)) + swing * 0.0
+                    c.new_sub_path(); c.arc(x * r, y, r * (0.27 if 0 < k < 5 else 0.24), 0, 2 * math.pi)
+                for k, x in enumerate((-0.6, -0.28, 0.02, 0.32, 0.64)):
+                    c.new_sub_path(); c.arc(x * r, -r * 0.2, r * 0.3, 0, 2 * math.pi)
         elif st == 'long_bangs':
             if not front:
                 c.move_to(-r * 1.15, -r * 0.4)
@@ -272,6 +281,7 @@ class Dancer:
         self._hair_path(c, J, H, False, swing)
         self._hair_fill(c, lw, mode, sil)
         self._arm(c, J, H, 'L', lw, mode, sil)
+        self._arm(c, J, H, 'R', lw, mode, sil)
         self._leg(c, J, H, 'L', lw, mode, sil)
         self._leg(c, J, H, 'R', lw, mode, sil)
         self._torso(c, J, H, lw, mode, sil)
@@ -297,9 +307,27 @@ class Dancer:
             self._face(c, J, H, p, lw)
         self._hair_path(c, J, H, True, swing)
         self._hair_fill(c, lw, mode, sil)
-        self._arm(c, J, H, 'R', lw, mode, sil)
+        if mode == 'color' and self.d['hair_style'] == 'curls':
+            self._curl_marks(c, J, H, lw)
         c.restore()
         return J
+
+    def _curl_marks(self, c, J, H, lw):
+        """Curl swirls inside the bangs so they read as curls, not a solid cap."""
+        hx, hy = J['head']; r = 0.065 * H
+        c.save(); c.translate(hx, hy); c.rotate(J['head_ang'])
+        c.set_line_cap(cairo.LINE_CAP_ROUND)
+        spots = [(-0.82, 0.02), (-0.48, 0.09), (-0.15, 0.02), (0.17, 0.09), (0.5, 0.02), (0.84, 0.09),
+                 (-0.6, -0.2), (-0.28, -0.2), (0.02, -0.2), (0.32, -0.2), (0.64, -0.2),
+                 (-0.75, -0.82), (-0.35, -0.9), (0.05, -0.82), (0.45, -0.9), (0.8, -0.82)]
+        for i, (x, y) in enumerate(spots):
+            cr = r * 0.13
+            a0 = 0.6 + i * 0.9
+            c.new_path(); c.arc(x * r, y * r + r * 0.03, cr, a0, a0 + 4.2)
+            c.set_source_rgba(*self.hair_hi, 0.95); c.set_line_width(lw * 0.55); c.stroke()
+            c.new_path(); c.arc(x * r, y * r + r * 0.1, cr * 1.6, 0.35 * math.pi, 0.75 * math.pi)
+            c.set_source_rgba(*INK, 0.85); c.set_line_width(lw * 0.5); c.stroke()
+        c.restore()
 
     # ---------- anatomy limbs (one continuous outline per limb, cel shade, single ink pass) ----------
     @staticmethod
@@ -372,20 +400,38 @@ class Dancer:
         prof = [(0, 0.024), (0.18, 0.031), (0.6, 0.024), (0.95, 0.017), (1.05, 0.017), (1.35, 0.019), (2.0, 0.0115)]
         self._limb(c, [sh, el, wr], prof, H, lw, mode, sil)
         a = J['fa_ang' + side]
-        # hand: palm + fingers as one mitten, thumb on the inside
+        # hand: palm, fingers held together with two finger lines, thumb lobe on the inside, nails
         c.save(); c.translate(wr[0], wr[1]); c.rotate(-a)
-        hl, hw = 0.062 * H, 0.022 * H
-        c.move_to(-hw * 0.8, 0)
-        c.curve_to(-hw * 1.2, hl * 0.35, -hw * 1.0, hl * 0.85, -hw * 0.2, hl)
-        c.curve_to(hw * 0.6, hl * 1.05, hw * 1.1, hl * 0.8, hw * 0.95, hl * 0.45)
-        c.curve_to(hw * 1.7, hl * 0.35, hw * 1.7, hl * 0.12, hw * 0.9, hl * 0.12)
-        c.curve_to(hw * 0.9, 0.0, hw * 0.4, -hl * 0.05, -hw * 0.8, 0)
-        c.close_path()
+        hl, hw = 0.066 * H, 0.019 * H
+        th = 1 if side == 'R' else -1   # thumb toward the body
+        def hand():
+            c.move_to(-hw * 0.85, -hl * 0.04)
+            c.curve_to(-hw * 1.05, hl * 0.3, -hw * 1.0, hl * 0.7, -hw * 0.55, hl * 0.97)
+            c.curve_to(-hw * 0.2, hl * 1.06, hw * 0.35, hl * 1.06, hw * 0.65, hl * 0.95)
+            c.curve_to(hw * 1.0, hl * 0.7, hw * 1.05, hl * 0.3, hw * 0.85, -hl * 0.04)
+            c.close_path()
+        def thumb():
+            c.move_to(th * hw * 0.7, hl * 0.12)
+            c.curve_to(th * hw * 1.6, hl * 0.2, th * hw * 1.75, hl * 0.45, th * hw * 1.35, hl * 0.6)
+            c.curve_to(th * hw * 1.15, hl * 0.66, th * hw * 0.85, hl * 0.5, th * hw * 0.75, hl * 0.42)
+            c.close_path()
         if mode == 'silhouette':
-            c.set_source_rgba(*sil); c.fill()
+            hand(); c.set_source_rgba(*sil); c.fill(); thumb(); c.fill()
         else:
-            c.set_source_rgb(*self.skin); c.fill_preserve(); c.set_source_rgb(*INK); c.set_line_width(lw * 0.8); c.stroke()
-            c.move_to(-hw * 0.3, hl * 0.62); c.line_to(hw * 0.35, hl * 0.66); c.set_line_width(lw * 0.45); c.stroke()
+            for f_ in (thumb, hand):
+                f_(); c.set_source_rgb(*INK); c.set_line_width(lw * 1.6); c.set_line_join(cairo.LINE_JOIN_ROUND); c.stroke()
+            for f_ in (thumb, hand):
+                f_(); c.set_source_rgb(*self.skin); c.fill()
+            c.save(); hand(); c.clip()
+            g = cairo.LinearGradient(-hw, 0, hw, 0)
+            g.add_color_stop_rgba(0, *self.shade, 0.0); g.add_color_stop_rgba(0.6, *self.shade, 0.0); g.add_color_stop_rgba(1, *self.shade, 0.7)
+            c.set_source(g); c.paint(); c.restore()
+            c.set_source_rgba(*INK, 0.75); c.set_line_width(lw * 0.45)
+            for fx in (-0.3, 0.3):
+                c.move_to(fx * hw, hl * 0.55); c.line_to(fx * hw * 1.05, hl * 0.98); c.stroke()
+            c.set_source_rgb(*self.lips)
+            for fx in (-0.62, -0.02, 0.58):
+                c.arc(fx * hw, hl * 0.95, hw * 0.16, 0, 2 * math.pi); c.fill()
         c.restore()
 
     def _leg(self, c, J, H, side, lw, mode, sil):
@@ -423,14 +469,30 @@ class Dancer:
         bw = 0.095 * H * self.d['bust_w']
         bx, by = ch[0] * 0.8 + hp[0] * 0.2, ch[1] * 0.8 + hp[1] * 0.2
         hw = 0.105 * H * self.d['hip_w']
-        # skin: neck-to-shoulder yoke
-        c.move_to(sl[0], sl[1] - 0.012 * H)
-        c.curve_to(sl[0] + 0.03 * H, sl[1] - 0.03 * H, sr[0] - 0.03 * H, sr[1] - 0.03 * H, sr[0], sr[1] - 0.012 * H)
-        c.line_to(sr[0] - 0.01 * H * cs, sr[1] + 0.05 * H)
-        c.line_to(sl[0] + 0.01 * H * cs, sl[1] + 0.05 * H)
-        c.close_path()
-        self._fill_ink(c, self.skin, lw, mode, sil)
-        # one-piece: straps, scoop neckline, hourglass, modest leg line
+        # shoulder girdle: rounded deltoids over the arm roots (the arm joints are hidden, like the
+        # rig's own shoulder caps), joined by the upper chest; one outer ink line
+        dr = 0.027 * H
+        def girdle():
+            c.new_sub_path(); c.arc(sl[0], sl[1], dr, 0, 2 * math.pi)
+            c.new_sub_path(); c.arc(sr[0], sr[1], dr, 0, 2 * math.pi)
+            c.new_sub_path()
+            c.move_to(sl[0], sl[1] - dr * 0.98)
+            c.curve_to(sl[0] + 0.05 * H, sl[1] - dr * 1.15, sr[0] - 0.05 * H, sr[1] - dr * 1.15, sr[0], sr[1] - dr * 0.98)
+            c.line_to(sr[0] - 0.01 * H * cs, sr[1] + 0.07 * H)
+            c.line_to(sl[0] + 0.01 * H * cs, sl[1] + 0.07 * H)
+            c.close_path()
+        if mode == 'color':
+            girdle(); c.set_source_rgb(*INK); c.set_line_width(lw * 2); c.set_line_join(cairo.LINE_JOIN_ROUND); c.stroke()
+            girdle(); c.set_fill_rule(cairo.FILL_RULE_WINDING); c.set_source_rgb(*self.skin); c.fill()
+            # deltoid shade on the far side of each cap
+            for sp_ in (sl, sr):
+                c.save(); c.new_sub_path(); c.arc(sp_[0], sp_[1], dr, 0, 2 * math.pi); c.clip()
+                g = cairo.RadialGradient(sp_[0] - dr * 0.4, sp_[1] - dr * 0.4, dr * 0.2, sp_[0], sp_[1], dr * 1.1)
+                g.add_color_stop_rgba(0, *self.skin, 0); g.add_color_stop_rgba(0.7, *self.skin, 0); g.add_color_stop_rgba(1, *self.shade, 0.45)
+                c.set_source(g); c.paint(); c.restore()
+        else:
+            girdle(); c.set_source_rgba(*sil); c.fill()
+        # body silhouette (chest to the leg line); the costume pieces are cut from it
         def suit_path():
             c.move_to(sl[0] + 0.035 * H * cs, sl[1] + 0.0 * H)
             c.curve_to(bx - bw * cs, by - bw * sn - 0.02 * H, bx - bw * 1.05 * cs, by + 0.03 * H, mx - ww * cs, my - ww * sn)
@@ -442,21 +504,141 @@ class Dancer:
             c.curve_to(sr[0] - 0.05 * H, sr[1] + 0.05 * H, sl[0] + 0.05 * H, sl[1] + 0.05 * H, sl[0] + 0.035 * H * cs, sl[1])
             c.close_path()
 
-        suit_path()
-        self._fill_ink(c, self.pat if mode == 'color' else None, lw, mode, sil)
-        if mode == 'color':
-            # cel shade + sheen so the suit reads as shaped, like the rig's shading
-            c.save(); suit_path(); c.clip()
+        outfit = self.d.get('outfit', 'onepiece')
+        trim, hw_col = _hex(self.d['trim']), _hex(self.d['hardware'])
+        if mode != 'color':
+            suit_path(); self._fill_ink(c, None, lw, mode, sil)
+            return
+        # torso-local frame: origin at the hip joint, +y down the spine axis (so bands stay level
+        # with the body when she leans)
+        def local():
+            c.translate(hp[0], hp[1]); c.rotate(sp)
+        lb_y = -0.24 * H  # bust line in local units
+        if outfit == 'onepiece':
+            suit_path(); self._fill_ink(c, self.pat, lw, mode, sil)
+            pieces = [suit_path]
+        else:
+            # skin midriff under the pieces, with a soft side shade and a navel mark
+            suit_path(); self._fill_ink(c, self.skin, lw, mode, sil)
+            c.save(); suit_path(); c.clip(); local()
+            g = cairo.LinearGradient(-hw, 0, hw, 0)
+            g.add_color_stop_rgba(0, *self.shade, 0.0); g.add_color_stop_rgba(0.62, *self.shade, 0.0); g.add_color_stop_rgba(1, *self.shade, 0.7)
+            c.set_source(g); c.paint()
+            c.move_to(-0.004 * H, -0.075 * H); c.curve_to(-0.006 * H, -0.065 * H, 0.004 * H, -0.062 * H, 0.004 * H, -0.072 * H)
+            c.set_source_rgba(*INK, 0.55); c.set_line_width(lw * 0.5); c.stroke()
+            c.restore()
+            if outfit == 'bandeau':
+                def top():  # tube top: a level band across the bust, no straps
+                    c.save(); local()
+                    c.move_to(-hw * 1.6, lb_y - 0.042 * H)
+                    c.curve_to(-0.4 * hw, lb_y - 0.052 * H, 0.4 * hw, lb_y - 0.052 * H, hw * 1.6, lb_y - 0.042 * H)
+                    c.line_to(hw * 1.6, lb_y + 0.05 * H)
+                    c.curve_to(0.4 * hw, lb_y + 0.058 * H, -0.4 * hw, lb_y + 0.058 * H, -hw * 1.6, lb_y + 0.05 * H)
+                    c.close_path(); c.restore()
+
+                def bottom():  # bikini bottom, sits on the hip bones, side ties
+                    c.save(); local()
+                    c.move_to(-hw * 1.6, -0.03 * H)
+                    c.curve_to(-0.4 * hw, -0.012 * H, 0.4 * hw, -0.012 * H, hw * 1.6, -0.03 * H)
+                    c.line_to(hw * 1.6, 0.2 * H); c.line_to(-hw * 1.6, 0.2 * H); c.close_path(); c.restore()
+            else:  # strappy villain two-piece: halter cups, crossed straps, high-cut bottom, rings
+                def top():
+                    c.save(); local()
+                    for sd in (-1, 1):
+                        cx0 = sd * bw * 0.48
+                        c.move_to(cx0 - sd * bw * 0.05, lb_y - 0.055 * H)
+                        c.curve_to(cx0 + sd * bw * 0.45, lb_y - 0.02 * H, cx0 + sd * bw * 0.6, lb_y + 0.03 * H, cx0 + sd * bw * 0.5, lb_y + 0.05 * H)
+                        c.line_to(cx0 - sd * bw * 0.5, lb_y + 0.05 * H)
+                        c.curve_to(cx0 - sd * bw * 0.55, lb_y + 0.01 * H, cx0 - sd * bw * 0.35, lb_y - 0.03 * H, cx0 - sd * bw * 0.05, lb_y - 0.055 * H)
+                        c.close_path()
+                    c.restore()
+
+                def bottom():  # high-cut: rises to a point at the hips
+                    c.save(); local()
+                    c.move_to(-hw * 1.6, -0.055 * H)
+                    c.line_to(-hw * 0.55, -0.02 * H)
+                    c.curve_to(-0.2 * hw, -0.012 * H, 0.2 * hw, -0.012 * H, hw * 0.55, -0.02 * H)
+                    c.line_to(hw * 1.6, -0.055 * H)
+                    c.line_to(hw * 1.6, 0.2 * H); c.line_to(-hw * 1.6, 0.2 * H); c.close_path(); c.restore()
+            pieces = [top, bottom]
+            for pc in pieces:
+                c.save(); suit_path(); c.clip(); pc(); c.set_source(self.pat); c.fill_preserve()
+                c.set_source_rgb(*INK); c.set_line_width(lw * 1.6); c.stroke(); c.restore()
+            if outfit == 'strappy':
+                # halter straps to the neck, an under-bust band and crossed straps to the hips (dark trim)
+                c.save(); local()
+                ny = -0.335 * H
+                strap = lambda w: (c.set_line_width(w), c.set_line_cap(cairo.LINE_CAP_ROUND))
+                segs = [((-bw * 0.5, lb_y - 0.052 * H), (-0.018 * H, ny)), ((bw * 0.5, lb_y - 0.052 * H), (0.018 * H, ny)),
+                        ((-bw * 0.62, lb_y + 0.058 * H), (hw * 0.55, -0.026 * H)), ((bw * 0.62, lb_y + 0.058 * H), (-hw * 0.55, -0.026 * H))]
+                for (p0, p1) in segs:
+                    c.move_to(*p0); c.line_to(*p1); c.set_source_rgb(*INK); strap(0.016 * H); c.stroke()
+                    c.move_to(*p0); c.line_to(*p1); c.set_source_rgb(*trim); strap(0.009 * H); c.stroke()
+                c.move_to(-bw * 1.0, lb_y + 0.058 * H); c.line_to(bw * 1.0, lb_y + 0.058 * H)
+                c.set_source_rgb(*INK); strap(0.014 * H); c.stroke()
+                c.move_to(-bw * 1.0, lb_y + 0.058 * H); c.line_to(bw * 1.0, lb_y + 0.058 * H)
+                c.set_source_rgb(*trim); strap(0.007 * H); c.stroke()
+                # double side straps over the hips
+                for sd in (-1, 1):
+                    for k, yy in enumerate((-0.062 * H, -0.08 * H)):
+                        c.move_to(sd * hw * 0.62, -0.03 * H - k * 0.012 * H); c.line_to(sd * hw * 1.15, yy)
+                        c.set_source_rgb(*INK); strap(0.012 * H); c.stroke()
+                        c.move_to(sd * hw * 0.62, -0.03 * H - k * 0.012 * H); c.line_to(sd * hw * 1.15, yy)
+                        c.set_source_rgb(*trim); strap(0.006 * H); c.stroke()
+                # metal rings where the straps meet
+                for (rx, ry) in ((0, ny + 0.004 * H), (-hw * 0.55, -0.026 * H), (hw * 0.55, -0.026 * H), (0, lb_y + 0.058 * H)):
+                    c.arc(rx, ry, 0.011 * H, 0, 2 * math.pi); c.set_source_rgb(*INK); c.set_line_width(0.012 * H); c.stroke_preserve()
+                    c.set_source_rgb(*hw_col); c.set_line_width(0.006 * H); c.stroke()
+                c.restore()
+            elif outfit == 'bandeau':
+                # side ties on the bottom and a gathered knot at the front of the band
+                c.save(); local()
+                for sd in (-1, 1):
+                    kx = sd * hw * 0.98
+                    for dx, dy in ((0.02, 0.03), (0.012, 0.045)):
+                        c.move_to(kx, -0.02 * H); c.curve_to(kx + sd * dx * H, -0.01 * H, kx + sd * dx * H, dy * H * 0.5, kx + sd * dx * 0.6 * H, dy * H)
+                        c.set_source_rgb(*INK); c.set_line_width(0.012 * H); c.set_line_cap(cairo.LINE_CAP_ROUND); c.stroke_preserve()
+                        c.set_source_rgb(*trim); c.set_line_width(0.006 * H); c.stroke()
+                c.move_to(0, lb_y - 0.045 * H); c.curve_to(-0.01 * H, lb_y, 0.01 * H, lb_y + 0.02 * H, 0, lb_y + 0.055 * H)
+                c.set_source_rgba(*INK, 0.7); c.set_line_width(lw * 0.8); c.stroke()
+                c.arc(0, lb_y + 0.005 * H, 0.014 * H, 0, 2 * math.pi); c.set_source_rgb(*hw_col); c.fill_preserve()
+                c.set_source_rgb(*INK); c.set_line_width(lw * 0.8); c.stroke()
+                c.restore()
+            # collarbones on the open neckline
+            c.save(); local()
+            for sd in (-1, 1):
+                c.move_to(sd * 0.012 * H, -0.31 * H); c.curve_to(sd * 0.03 * H, -0.305 * H, sd * 0.05 * H, -0.31 * H, sd * 0.07 * H, -0.305 * H)
+            c.set_source_rgba(*INK, 0.45); c.set_line_width(lw * 0.55); c.stroke(); c.restore()
+        # cel shade + sheen on the costume pieces so they read as shaped, like the rig's shading
+        for pc in pieces:
+            c.save(); suit_path(); c.clip(); pc(); c.clip()
             g = cairo.LinearGradient(hp[0] - hw, 0, hp[0] + hw, 0)
             g.add_color_stop_rgba(0, 1, 1, 1, 0.16); g.add_color_stop_rgba(0.45, 0, 0, 0, 0)
             g.add_color_stop_rgba(0.62, 0, 0, 0, 0.0); g.add_color_stop_rgba(1, 0.05, 0.0, 0.1, 0.38)
             c.set_source(g); c.paint()
-            # under-bust shadow and waist curve
-            c.move_to(bx - bw * 0.85 * cs, by + 0.045 * H); c.curve_to(bx - bw * 0.3, by + 0.07 * H, bx + bw * 0.3, by + 0.07 * H, bx + bw * 0.85 * cs, by + 0.045 * H)
-            c.set_source_rgba(0.05, 0, 0.1, 0.35); c.set_line_width(lw * 1.4); c.stroke()
+            if outfit == 'onepiece':
+                c.move_to(bx - bw * 0.85 * cs, by + 0.045 * H); c.curve_to(bx - bw * 0.3, by + 0.07 * H, bx + bw * 0.3, by + 0.07 * H, bx + bw * 0.85 * cs, by + 0.045 * H)
+                c.set_source_rgba(0.05, 0, 0.1, 0.35); c.set_line_width(lw * 1.4); c.stroke()
             c.restore()
-            suit_path(); c.set_source_rgb(*INK); c.set_line_width(lw); c.set_line_join(cairo.LINE_JOIN_ROUND); c.stroke()
+        if outfit == 'onepiece':
+            # neckline trim and a gold side-ring at the hip cut
+            c.save(); suit_path(); c.clip()
+            c.move_to(sl[0] + 0.035 * H * cs, sl[1]); c.curve_to(sl[0] + 0.05 * H, sl[1] + 0.05 * H, sr[0] - 0.05 * H, sr[1] + 0.05 * H, sr[0] - 0.035 * H * cs, sr[1])
+            c.set_source_rgb(*trim); c.set_line_width(0.014 * H); c.stroke(); c.restore()
+            rx, ry = hp[0] + hw * 0.8 * cs, hp[1] + hw * sn - 0.01 * H
+            c.arc(rx, ry, 0.012 * H, 0, 2 * math.pi); c.set_source_rgb(*INK); c.set_line_width(0.012 * H); c.stroke_preserve()
+            c.set_source_rgb(*hw_col); c.set_line_width(0.006 * H); c.stroke()
+        # one outer ink line around the whole figure's torso, heavier than inner detail
+        suit_path(); c.set_source_rgb(*INK); c.set_line_width(lw * 1.6); c.set_line_join(cairo.LINE_JOIN_ROUND); c.stroke()
 
+    def coverage_points(self, J, H):
+        """Points (figure space) that the costume must cover: both bust points and the hip centre."""
+        hp, sp = J['hip'], J['spine']
+        bw = 0.095 * H * self.d['bust_w']
+        out = []
+        for lx, ly in ((-bw * 0.48, -0.23 * H), (bw * 0.48, -0.23 * H), (0, 0.04 * H), (0, 0.0)):
+            out.append((hp[0] + lx * math.cos(sp) - ly * math.sin(sp), hp[1] + lx * math.sin(sp) + ly * math.cos(sp)))
+        return out
 
 
 def dance_pose(t, phase=0.0, style=0, energy=1.0, freeze=None):

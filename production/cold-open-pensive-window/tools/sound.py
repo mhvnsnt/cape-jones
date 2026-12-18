@@ -1,6 +1,6 @@
 """Synthesized soundtrack for the cold open (no outside audio).
 Party beat 120 BPM, muffled through the wall outside; record scratch; silence; grunt; eye-twitch ticks."""
-import math, wave
+import math, os, wave
 import numpy as np
 
 SR = 48000
@@ -89,6 +89,19 @@ def scratch(rng):
     return x * np.minimum(1, (0.45 - t) * 20) * 0.8
 
 
+GRUNT_WAV = os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))), 'audio', 'grunt_marq.wav')
+
+
+def _load_wav(path):
+    with wave.open(path) as w:
+        x = np.frombuffer(w.readframes(w.getnframes()), np.int16).astype(np.float32) / 32767
+        if w.getnchannels() == 2:
+            x = x.reshape(-1, 2).mean(1)
+        if w.getframerate() != SR:
+            x = np.interp(np.linspace(0, len(x) - 1, int(len(x) * SR / w.getframerate())), np.arange(len(x)), x)
+    return x
+
+
 def grunt(rng):
     n = int(0.42 * SR)
     t = np.arange(n) / SR
@@ -141,7 +154,9 @@ def build():
     def add(x, f, g=1.0):
         s = frame_sample(f); mix[s:s + len(x)] += g * x[: max(0, n - s)]
     add(tick(), 422); add(tick(), 438)
-    add(grunt(rng), 440)
+    # GRUNT slot (frame 440): Marq records this line himself. Drop it in as audio/grunt_marq.wav
+    # and it replaces the placeholder grunt; nothing else in the approved mix changes.
+    add(_load_wav(GRUNT_WAV) if os.path.exists(GRUNT_WAV) else grunt(rng), 440)
     add(scratch(rng), SCRATCH_F - 4)
     # fade out with the picture
     fo = np.clip((t - 696) / 24, 0, 1)

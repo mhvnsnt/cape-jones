@@ -15,7 +15,7 @@ argv = sys.argv[sys.argv.index("--") + 1:] if "--" in sys.argv else sys.argv[1:]
 BLEND, ACTION, OUT = argv[0], argv[1], argv[2]
 def opt(k, d=None):
     return argv[argv.index(k) + 1] if k in argv else d
-YAW = float(opt("--yaw", "127"))
+YAW = float(opt("--yaw", "-53"))   # mesh front is -Y: -53 deg = three-quarter, facing screen-left
 W, H = map(int, opt("--size", "800x1000").split("x"))
 SAMPLES = int(opt("--samples", "48"))
 LIGHT = opt("--light", "sodium")
@@ -43,6 +43,11 @@ else:
 arm.rotation_mode = "XYZ"
 base = arm.rotation_euler.copy()
 arm.rotation_euler = (base.x, base.y, base.z + math.radians(YAW))
+# stand him on the origin: some refits sit his hips a quarter metre off it
+hips = arm.matrix_world @ arm.data.bones["Hips"].head_local
+bpy.context.view_layer.update()
+hips_now = arm.matrix_world @ arm.data.bones["Hips"].head_local
+arm.location = (arm.location.x - hips_now.x, arm.location.y - hips_now.y, arm.location.z)
 
 sc.render.engine = "CYCLES"
 sc.cycles.device = "CPU"
@@ -90,12 +95,27 @@ key_col = (1.0, 0.62, 0.30) if LIGHT == "sodium" else (0.78, 0.50, 1.0)
 light("key", "SUN", 3.2, key_col, (5, 2, 6), Euler((math.radians(55), 0, math.radians(110))))
 light("rim", "SUN", 5.0, key_col, (4, 6, 4), Euler((math.radians(70), 0, math.radians(150))))
 light("fill", "SUN", 0.6, (0.45, 0.55, 1.0), (-5, -3, 3), Euler((math.radians(60), 0, math.radians(-120))))
+# soft front bounce from the lit asphalt toward camera, so faces and light
+# costumes (Leopard King's white fur) still read against the night plate
+light("bounce", "AREA", 260.0, (1.0, 0.78, 0.60), (0.8, -4.0, 0.6),
+      Euler((math.radians(85), 0, math.radians(10))), size=4.0)
 
-# ground catcher for a contact shadow (alpha keeps only the shadow)
-bpy.ops.mesh.primitive_plane_add(size=6, location=(0, 0, 0))
-g = bpy.context.active_object
-g.is_shadow_catcher = True
+# no 3D ground: the contact shadow is drawn in 2D at composite time, the same
+# soft ellipse the 2D cast stands on (a shadow-catcher plane left a hard edge)
+if "--ground" in argv:
+    bpy.ops.mesh.primitive_plane_add(size=40, location=(0, 0, 0))
+    bpy.context.active_object.is_shadow_catcher = True
 
+# where the ground under him lands in the picture, for the 2D composite
+import json
+from bpy_extras.object_utils import world_to_camera_view
+bpy.context.view_layer.update()
+def px(p):
+    v = world_to_camera_view(sc, cam, Vector(p))
+    return [v.x * W, (1 - v.y) * H]
+o0, o1 = px((0, 0, 0)), px((0, 0, 1))
+json.dump({"origin_px": o0, "px_per_m": o0[1] - o1[1], "size": [W, H], "yaw": YAW, "light": LIGHT},
+          open(os.path.join(OUT, "anchor.json"), "w"))
 for f in frames:
     sc.frame_set(f)
     sc.render.filepath = os.path.join(OUT, "%s_%04d.png" % (ACTION, f))

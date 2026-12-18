@@ -299,29 +299,71 @@ def render_int(f, w=W, h=H, label=None):
 _EYE = None
 
 
-def eye_contours():
-    """His own eye, traced from the rig's head piece (head_cowl.png), in head-piece pixels
-    (130x196 space, same as the face pass). Returns dict of contour point lists."""
-    global _EYE
-    if _EYE is None:
+def _smooth_closed(pts, sigma=5.0, step=1.0):
+    """Clean vector curve from a traced contour: periodic Gaussian smoothing of the points, then an
+    even resample, so the line has no pixel stair-steps or wobble (even ink weight when stroked)."""
+    n = len(pts)
+    if n < 8:
+        return pts
+    r = int(3 * sigma) + 1
+    k = np.exp(-0.5 * (np.arange(-r, r + 1) / sigma) ** 2); k /= k.sum()
+    ext = np.concatenate([pts[-r:], pts, pts[:r]])
+    sm = np.stack([np.convolve(ext[:, i], k, mode='same')[r:r + n] for i in (0, 1)], 1)
+    seg = np.hypot(*np.diff(np.vstack([sm, sm[:1]]), axis=0).T)
+    t = np.concatenate([[0], np.cumsum(seg)])
+    m = max(16, int(t[-1] / step))
+    u = np.linspace(0, t[-1], m, endpoint=False)
+    loop = np.vstack([sm, sm[:1]])
+    return np.stack([np.interp(u, t, loop[:, 0]), np.interp(u, t, loop[:, 1])], 1)
+
+
+_FACE = None
+
+
+def face_contours():
+    """His whole mask, traced from the rig's own head piece (head_cowl.png) into smooth vector shapes,
+    in head-piece pixels (100x151). Regions: silhouette, cowl, cowl light, skin, both eye whites, inner ink."""
+    global _FACE
+    if _FACE is None:
         import cv2
         from PIL import Image
-        im = Image.open(f"{R.P34}/head_cowl.png").convert('RGBA').resize((130 * 8, 196 * 8), Image.LANCZOS)
-        a = np.array(im).astype(np.float32)
+        S = 8
+        im = Image.open(f"{R.P34}/head_cowl.png").convert('RGBA')
+        W0, H0 = im.size
+        a = np.array(im.resize((W0 * S, H0 * S), Image.LANCZOS)).astype(np.float32)
         rgb, al = a[..., :3], a[..., 3]
-        masks = dict(white=(rgb.min(-1) > 200) & (al > 200),
-                     skin=(rgb[..., 0] > 180) & (rgb[..., 1] > 120) & (rgb[..., 2] < 170) & (rgb[..., 0] - rgb[..., 2] > 60),
-                     head=al > 128)
+        rr, gg, bb = rgb[..., 0], rgb[..., 1], rgb[..., 2]
+        inside = cv2.erode((al > 128).astype(np.uint8), np.ones((4 * S, 4 * S), np.uint8)) > 0
+        skin0 = (al > 128) & (rr > 150) & (rr - bb > 40) & (gg > 90)
+        near_skin = cv2.dilate(skin0.astype(np.uint8), np.ones((3 * S, 3 * S), np.uint8)) > 0
+        masks = dict(
+            head=al > 128,
+            inner=cv2.erode((al > 128).astype(np.uint8), cv2.getStructuringElement(cv2.MORPH_ELLIPSE, (int(3.4 * S), int(3.4 * S)))) > 0,
+            cowl=(cv2.dilate(((al > 128) & (bb > rr * 0.9) & (bb > gg + 12) & (rgb.max(-1) > 60) & (rgb.min(-1) < 190)).astype(np.uint8),
+                             cv2.getStructuringElement(cv2.MORPH_ELLIPSE, (int(1.6 * S), int(1.6 * S)))) > 0) & (al > 128),
+            light=(al > 128) & (bb > gg + 12) & (rr > 105) & (rgb.min(-1) < 190),
+            skin=(cv2.dilate(skin0.astype(np.uint8), cv2.getStructuringElement(cv2.MORPH_ELLIPSE, (5 * S, 5 * S))) > 0) & (al > 128)
+                 & ~((bb > gg + 12) & (rgb.max(-1) > 60) & (al > 128)),
+            white=(al > 200) & (rgb.min(-1) > 200),
+            ink=inside & near_skin & (rgb.max(-1) < 80))
         out = {}
         for k, m in masks.items():
-            m2 = cv2.GaussianBlur(m.astype(np.float32), (0, 0), 4) > 0.5
+            m2 = cv2.GaussianBlur(m.astype(np.float32), (0, 0), 3) > 0.5
             cs, _ = cv2.findContours(m2.astype(np.uint8), cv2.RETR_EXTERNAL, cv2.CHAIN_APPROX_NONE)
-            cs = sorted(cs, key=cv2.contourArea, reverse=True)
-            out[k] = [c[::3, 0, :].astype(float) / 8.0 for c in cs[:2]]
-        # the screen-left eye (his right eye) is the white blob with the smaller x
-        out['eye'] = min(out['white'], key=lambda c: c[:, 0].mean())
-        _EYE = out
-    return _EYE
+            cs = [c for c in cs if cv2.contourArea(c) > (40 if k == 'ink' else 200)]
+            cs = sorted(cs, key=cv2.contourArea, reverse=True)[:(12 if k == 'ink' else 3)]
+            sig = 2.0 if k in ('ink', 'white') else (8.0 if k in ('head', 'inner') else 4.0)
+            out[k] = [_smooth_closed(c[:, 0, :].astype(float) / S, sigma=sig * 8 / S * 2, step=0.35) for c in cs]
+        out['eyes'] = sorted(out['white'][:2], key=lambda c: c[:, 0].mean())
+        out['size'] = (W0, H0)
+        _FACE = out
+    return _FACE
+
+
+def eye_contours():
+    """Both of his eyes (screen-left first), traced from his own head piece. Kept for the gate."""
+    F = face_contours()
+    return dict(eye=F['eyes'][0], eyes=F['eyes'], skin=F['skin'], white=F['eyes'])
 
 
 def _poly(c, pts):
@@ -331,56 +373,86 @@ def _poly(c, pts):
     c.close_path()
 
 
+INSERT_TWITCHES = (14, 30)   # frames into the insert where both eyes twitch (sound ticks line up)
+
+
+def insert_lid(k):
+    """Lid closure 0..1 for BOTH eyes at insert frame k: a held squint, two twitches, a full blink."""
+    lid, shake = 0.12, 0.0
+    for t0 in INSERT_TWITCHES:
+        if t0 <= k < t0 + 6:
+            lid = [0.55, 0.25, 0.7, 0.2, 0.5, 0.15][k - t0]
+            shake = [0.25, -0.2, 0.15, -0.1, 0.05, 0][k - t0]
+    if 4 <= k < 9:   # a full slow blink before the twitches
+        lid = [0.5, 0.95, 1.0, 0.7, 0.3][k - 4]
+    return lid, shake
+
+
 def render_insert(f, w=W, h=H):
-    """Eye twitch insert: extreme close-up of his eye, traced from his own rig head piece."""
-    E = eye_contours()
+    """Face close-up: his whole mask with BOTH eyes, traced from his own rig head piece into clean
+    vector shapes. Both eyes blink together and twitch together; the grunt tightens the mouth."""
+    F = face_contours()
+    ink = (0.05, 0.02, 0.06)
     surf = cairo.ImageSurface(cairo.FORMAT_ARGB32, w, h)
     c = cairo.Context(surf)
+    # room behind him: dim interior with a magenta party wash
+    c.set_source_rgb(0.12, 0.06, 0.12); c.paint()
     k = f - 408
-    shake, lid = 0.0, 0.08
-    for t0 in (14, 30):  # two twitches
-        if t0 <= k < t0 + 6:
-            lid = [0.55, 0.2, 0.65, 0.15, 0.45, 0.1][k - t0]
-            shake = [0.25, -0.2, 0.15, -0.1, 0.05, 0][k - t0]
-    push = 1 + 0.04 * (k / 48)  # slow creep in
-    x0, y0, x1 = 0.0, 70.0, 71.0
-    sc = w / (x1 - x0) * push
-    c.translate(w / 2, h / 2); c.scale(sc, sc); c.translate(-(x0 + x1) / 2 - shake, -(y0 + 20))
-    # cowl: base purple with the head piece's top-left light and lower-right shade
-    c.rectangle(-10, 40, 100, 100); c.set_source_rgb(*COWL); c.fill()
-    g = cairo.LinearGradient(0, 60, 60, 120)
-    g.add_color_stop_rgba(0, 0.62, 0.42, 0.75, 0.35); g.add_color_stop_rgba(0.5, 0, 0, 0, 0); g.add_color_stop_rgba(1, 0.05, 0, 0.1, 0.35)
-    c.set_source(g); c.rectangle(-10, 40, 100, 100); c.fill()
-    # brow ridge shadow over the eye, as on the head piece
-    ex = E['eye']
-    exl, exr, ext = ex[:, 0].min(), ex[:, 0].max(), ex[:, 1].min()
-    rg = cairo.RadialGradient((exl + exr) / 2, ext - 2, 1, (exl + exr) / 2, ext - 2, 18)
-    rg.add_color_stop_rgba(0, 0.1, 0.02, 0.15, 0.35 + 0.25 * lid); rg.add_color_stop_rgba(1, 0.1, 0.02, 0.15, 0)
-    c.set_source(rg); c.paint()
-    # skin below the mask edge
-    for sk in E['skin'][:1]:
-        _poly(c, sk); c.set_source_rgb(*SKIN); c.fill_preserve()
-        c.set_source_rgb(0.05, 0.02, 0.06); c.set_line_width(1.5); c.set_line_join(cairo.LINE_JOIN_ROUND); c.stroke()
-    # the eye: his white slit, lid comes down on the twitch
-    _poly(c, ex); c.set_source_rgb(0.99, 0.99, 0.98); c.fill()
-    c.save(); _poly(c, ex); c.clip()
-    top, bot = ex[:, 1].min(), ex[:, 1].max()
-    yl = top + (bot - top) * lid * 1.1
-    c.rectangle(exl - 2, top - 2, exr - exl + 4, yl - top + 2); c.set_source_rgb(*COWL); c.fill()
-    c.move_to(exl - 2, yl); c.curve_to(exl + 6, yl + 0.8, exr - 6, yl + 0.8, exr + 2, yl)
-    c.set_source_rgb(0.05, 0.02, 0.06); c.set_line_width(0.9); c.stroke()
+    lid, shake = insert_lid(k)
+    W0, H0 = F['size']
+    push = 1 + 0.12 * ease(k / 48)          # slow creep in toward the eyes
+    sc = h / (H0 * 1.08) * push
+    c.translate(w / 2, h * 0.5); c.scale(sc, sc)
+    c.translate(-W0 / 2 - shake, -(H0 * 0.5) + 40 * (push - 1))
+    c.set_line_join(cairo.LINE_JOIN_ROUND); c.set_line_cap(cairo.LINE_CAP_ROUND)
+    # silhouette = outer ink line (even weight: the fill sits slightly inside it)
+    for hd in F['head'][:1]:       # outer ink: the head silhouette, then an evenly inset fill
+        _poly(c, hd); c.set_source_rgb(*ink); c.fill()
+    c.save()
+    for inn in F['inner'][:1]:
+        _poly(c, inn); c.set_source_rgb(*COWL); c.fill_preserve(); c.clip()
+    for sk in F['skin'][:1]:
+        _poly(c, sk); c.set_source_rgb(*SKIN); c.fill()
+        g = cairo.LinearGradient(0, H0 * 0.6, 0, H0)
+        g.add_color_stop_rgba(0, 0, 0, 0, 0); g.add_color_stop_rgba(1, 0.35, 0.12, 0.08, 0.25)
+        _poly(c, sk); c.set_source(g); c.fill()
+    for cw in F['cowl'][:1]:
+        _poly(c, cw); c.set_source_rgb(*COWL); c.fill()
+        g = cairo.LinearGradient(0, 0, W0, H0 * 0.7)
+        g.add_color_stop_rgba(0, 0.62, 0.42, 0.75, 0.28); g.add_color_stop_rgba(0.55, 0, 0, 0, 0)
+        g.add_color_stop_rgba(1, 0.05, 0, 0.1, 0.35)
+        _poly(c, cw); c.set_source(g); c.fill()
+    for lt in F['light'][:2]:
+        _poly(c, lt); c.set_source_rgba(0.50, 0.30, 0.58, 0.55); c.fill()
+    # inner ink lines (mask edge, nose wedge, mouth, cheek and chin lines) as clean filled shapes
+    for ln in F['ink']:
+        _poly(c, ln); c.set_source_rgb(*ink); c.fill_preserve(); c.set_line_width(0.6); c.stroke()
     c.restore()
-    _poly(c, ex); c.set_source_rgb(0.05, 0.02, 0.06); c.set_line_width(1.4); c.set_line_join(cairo.LINE_JOIN_ROUND); c.stroke()
-    # twitch accent lines beside the eye on each twitch
-    if lid > 0.3:
-        c.set_line_width(0.6); c.set_source_rgba(0.05, 0.02, 0.06, 0.8)
-        for i, (dx, dy) in enumerate(((-5, -3), (-6, 0), (-5, 3))):
-            c.move_to(exl + dx, (top + bot) / 2 + dy); c.line_to(exl + dx - 3, (top + bot) / 2 + dy * 1.6); c.stroke()
+    for hd in F['head'][:1]:       # crisp even outer line over the inset band
+        _poly(c, hd); c.set_source_rgb(0.05, 0.02, 0.06); c.set_line_width(1.6); c.stroke()
+    # both eyes: white slits, lids come down together
+    for ex in F['eyes']:
+        exl, exr = ex[:, 0].min(), ex[:, 0].max()
+        top, bot = ex[:, 1].min(), ex[:, 1].max()
+        _poly(c, ex); c.set_source_rgb(0.99, 0.99, 0.98); c.fill()
+        c.save(); _poly(c, ex); c.clip()
+        yl = top + (bot - top) * lid * 1.15
+        c.rectangle(exl - 2, top - 2, exr - exl + 4, yl - top + 2); c.set_source_rgb(*COWL); c.fill()
+        c.move_to(exl - 2, yl); c.curve_to(exl + 4, yl + 0.6, exr - 4, yl + 0.6, exr + 2, yl)
+        c.set_source_rgb(*ink); c.set_line_width(0.7); c.stroke()
+        c.restore()
+        _poly(c, ex); c.set_source_rgb(*ink); c.set_line_width(0.9); c.stroke()
+        if lid > 0.3 and lid < 0.9:   # twitch accent ticks beside each eye
+            cx = exl - 3 if ex[:, 0].mean() < W0 / 2 else exr + 3
+            d = -1 if ex[:, 0].mean() < W0 / 2 else 1
+            c.set_line_width(0.45); c.set_source_rgba(*ink, 0.85)
+            for dy in (-2.5, 0, 2.5):
+                c.move_to(cx, (top + bot) / 2 + dy); c.line_to(cx + 2.4 * d, (top + bot) / 2 + dy * 1.5); c.stroke()
     # party light spill from the left, moving
     c.identity_matrix()
     cx = w * (0.15 + 0.1 * math.sin(f / 7))
     rg = cairo.RadialGradient(cx, h * 0.3, 0, cx, h * 0.3, w * 0.5)
-    rg.add_color_stop_rgba(0, 1, 0.35, 0.8, 0.25); rg.add_color_stop_rgba(1, 1, 0.35, 0.8, 0)
+    rg.add_color_stop_rgba(0, 1, 0.35, 0.8, 0.22); rg.add_color_stop_rgba(1, 1, 0.35, 0.8, 0)
     c.set_source(rg); c.paint()
     return surf_to_np(surf)
 

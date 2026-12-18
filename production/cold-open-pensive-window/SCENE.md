@@ -118,3 +118,32 @@ work can't drop below it.
   Next (round 4): dancer concept sheets and three outfits (Velvet one-piece, Roxie bandeau top
   with bikini bottoms, Sable strappy villain two-piece), dancer line/identity work up to the
   Cape Jones / Brotherman level, house exterior and interior art upgrade.
+
+## Round 4 (Dec 18, 2026)
+
+Marq (17:42 UTC): hands 60-75% of the right scale; forearms must angle toward each other in a
+triangle like the hands, not parallel; "it's his left arm, but it's my right". Marq (17:45 UTC):
+the face close-up showed one eye; show both and blink both. Keep all the sounds and music.
+
+- Hands 124x200 (was 92x148): hand height = 1.02x his head piece.
+- Steeple arms: animator-placed elbows (out and low) with two-bone IK and length-only
+  foreshortening (`ik_arm_posed`); each forearm leans 44-57 deg inward off vertical so the
+  forearms and the hands make one triangle. Forearm bone runs on the piece's own centre line.
+- Sides: rig "L" = screen left = his RIGHT arm; rig "R" = screen right = his LEFT arm. Each
+  forearm feeds the hand on its own side (joint gap 0 px).
+- Face close-up: his whole mask traced from `head_cowl.png` into smoothed vector curves (even
+  outer line, mask edge, both eyes); both eyes share one lid: a full blink, then two twitches.
+- Sound: approved as is. The grunt is a slot: `audio/grunt_marq.wav` replaces the placeholder.
+- Gate: `tools/check_cold_open.py` 37 checks (hand scale, forearm triangle, no crossing,
+  sides, both eyes, smooth outline jitter < 0.05, sound locked), all pass.
+
+## Round 5 (Dec 18): true steeple, fingertips only
+- Review: r4 palms overlapped and a thumb crossed, so it read as crossed hands.
+- Fix: the screen-left hand is mirrored (`flip={"handL"}`) so both thumbs point outward; the contact point is the inner fingertip edge (`hand_tip=(0.12, 0.15)`); wrists spread and lowered so the gap between the palms forms the triangle down to the wrists.
+- New gate (check 20): no hand-piece overlap below the fingertip contact band (contact + 12% of hand height) on any steeple frame; palms at least 8 px apart at mid-hand; both thumbs on their outward side.
+- Everything else from round 4 is unchanged (hand scale, forearm triangle, both-eye blink, sound).
+
+## Round 5b (Dec 18): Velvet's curly bangs, house upgrade
+- Velvet now has curly bangs that fall over both eyes (Marq, 17:43), drawn as a fringe of curls with curl swirls so it reads as curls, not a cap. Gate 21 holds it.
+- House exterior: lap siding with board highlights and weathering, corner trim, foundation, eave shadow, shingle courses with staggered tabs and a moonlit rim, fascia, gutter, downspout, vent stack, six-panel door with a half-moon light, porch light with a warm pool, house numbers, shutters on the dark window, meter, AC unit, bush shadow and leaves, walkway, grass tufts. Still the plain 80s ranch from docs/environments/HOUSE-DESIGN.md. The approved window glow is unchanged (floor gate 14).
+- Room: wallpaper stripe, crown moulding, baseboard, floorboards in perspective, oval rug, chair shadow and button tufting, poster frame, lamp glow, a small plant, outlet and switch. Gate 22 holds the exterior detail (edge density may only rise; round 4 was 6.9%, now 9.1%).
