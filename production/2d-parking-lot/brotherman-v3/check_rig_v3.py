@@ -22,7 +22,7 @@ FLOOR = {
     "pieces": 15,
     "mouths": ["rest", "closed", "smile", "A", "E", "O", "TH"],
     "eyelids": ["open", "half", "closed"],
-    "swaps": ["HandL_point"],
+    "swaps": ["HandL_point", "Head_fullhair", "Head_bandana"],
     "shoulder_rise_max_px": 12,
     # mustache close-up (round 2): horseshoe plate gone, sides are hair
     # (the raw concept scores plate 1946 px, 10 nail holes, strands 2.29, square heels)
@@ -38,6 +38,28 @@ ORDER_RULE = [  # (lower layer, upper layer) pairs, 2D-RIG-LAYER-ORDER family
     ("UpperArmR", "ForearmR"), ("ForearmR", "HandR"), ("UpperArmL", "ForearmL"),
     ("ForearmL", "HandL"), ("Torso", "Head"), ("HandL", "Head"), ("HandR", "Head")]
 fails = []
+APPROVED = os.path.join(HERE, "APPROVED-FLOOR.json")
+
+
+def floor_not_lowered():
+    """The owner approved Rig Jones 3 on 2026-12-18 11:23 CT. APPROVED-FLOOR.json
+    holds the floor at each approval; the FLOOR in this file may only be the
+    same or stricter."""
+    if not os.path.exists(APPROVED):
+        check(False, "APPROVED-FLOOR.json present")
+        return
+    ap = json.load(open(APPROVED))["floor"]
+    for k, v in ap.items():
+        cur = FLOOR.get(k)
+        if isinstance(v, list):
+            ok = cur is not None and set(v) <= set(cur)
+        elif k.endswith("_max"):
+            ok = cur is not None and cur <= v
+        elif k.endswith("_min"):
+            ok = cur is not None and cur >= v
+        else:
+            ok = cur == v
+        check(ok, "floor %s not lowered below approved (%s vs %s)" % (k, cur, v))
 
 
 def check(ok, msg):
@@ -47,6 +69,7 @@ def check(ok, msg):
 
 
 def main():
+    floor_not_lowered()
     r = Rig()
     spec = r.spec
     src_path = os.path.join(HERE, spec["source"])
@@ -107,9 +130,20 @@ def main():
         check(s is not None and os.path.exists(os.path.join(HERE, s["file"])), "swap %s present" % sw)
         if s:
             im = Image.open(os.path.join(HERE, s["file"]))
-            x0, y0 = s["offset"]; wx, wy = J["wrist_" + s["piece"][-1]]
+            x0, y0 = s["offset"]
+            if s["piece"] == "Head":
+                wx, wy = J["neck"]
+                # a head swap may never open a hole where the rig's Head was
+                hp = P["Head"]; hx, hy = hp["offset"]
+                ha = np.array(Image.open(os.path.join(HERE, hp["file"])).getchannel("A")) > 128
+                sa = np.zeros((H, W), bool); ss = np.array(im.getchannel("A")) > 128
+                sa[y0:y0 + ss.shape[0], x0:x0 + ss.shape[1]] = ss[:H - y0, :W - x0]
+                holes = (ha & ~sa[hy:hy + ha.shape[0], hx:hx + ha.shape[1]]).sum()
+                check(holes == 0, "swap %s covers the whole rig head (%d px open)" % (sw, holes))
+            else:
+                wx, wy = J["wrist_" + s["piece"][-1]]
             check(x0 - 40 <= wx <= x0 + im.size[0] + 40 and y0 - 40 <= wy <= y0 + im.size[1] + 40,
-                  "swap %s sits on the %s wrist pivot" % (sw, s["piece"]))
+                  "swap %s sits on the %s pivot" % (sw, s["piece"]))
 
     # mustache close-up (owner 2026-12-18 11:23 CT: "make it look like hair ...
     # like the top of his mustache"). Checks the rig's own rest render.
