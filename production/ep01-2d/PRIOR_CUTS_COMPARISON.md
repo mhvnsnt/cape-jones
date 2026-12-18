@@ -1,0 +1,8 @@
+# Prior Purple Lot cuts — identification + comparison (2026-12-16)
+Repo history search (mhvnsnt/cape-jones, all mp4 additions Nov-Dec):
+- production/2d-parking-lot/video/purple-lot-v1.mp4 — commit abe8653be, 2026-11-22, 480f/20.0s/24fps/1280x720.
+- production/2d-parking-lot/video/purple-lot-v2.mp4 — commit f891a808f, 2026-11-22, 480f/20.0s/24fps. REJECTED by owner 2026-11-26 (square shoulder crops, missing forearms/hands, unasked rig swap; docs/CANON-MASTER-SHOW.md s8, recorded 75027c77a). NOT the standard.
+- production/2d-parking-lot/clean-rig-cut/purple-lot-clean-rig-test.mp4 — commit aae137f7f, 2026-12-14 (Nov 26 note rebuild), 480f/20s/24fps, poses on twos (240 drawings), clean-sliced rig + background plates composite-sodium->composite-purple.
+No other Nov Purple Lot episode cut exists in repo history; Nov 23 brotheman-v2 files are rig movement tests, not the episode cut. The November same-cuts/photos version is V1/V2 (Nov 22); V2 is the rejected one, so V1 + Dec 14 clean-rig are the prior floor candidates.
+Owner verdict 2026-12-16 14:57: Flow S01-S04 takes are BETTER, likeness close — piece together as first complete version, keep building. Corrections applied in v2: pace tightened 20.0s->15.0s; S04 pupils momentary at end only (~1.0s, 13.5-14.5s) after no-pupil look-over, then black. Generated SFX kept, generated voice removed (owner voice only, recorded by him over authored mouth movement).
+Honest remaining gaps vs boards: S01 walks vs planted idle; S02 remote oversized; S03 gold/starfield sky; no nod/pupil-roll authored yet. Post authoring plan: POST_PRODUCTION_AUTHORING_PLAN.md.

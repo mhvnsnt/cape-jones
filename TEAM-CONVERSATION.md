@@ -211,3 +211,27 @@ the game export fills them from the nearest weighted vert. Its body shape keys a
 A real walk clip for the rig would replace the procedural walk in `scripts/objects/cape_jones.js`.
 
 **Deliberately NOT touched:** Purple Lot rebuild, the Spawn game folder, cast CI (other lanes), any CN production files.
+
+## 2026-12-14/15 — Purple Lot 2D: 2D rig + cape collar on the back layer — Marq + Claude, verbatim
+
+**Marq (2:05 PM CST):**
+> Why are you using the 3D rig to make 2D shots? You should use the 2D rig to make the 2D shots. And then you got the things layered wrong. You have the cape shoulder part, the cape collar. You have it on the layer where it's covering up his torso, when it's supposed to be on the back layer. The cape collar is supposed to be on the back layer above the I shouldn't have to explain this stuff to you because I already told this all to Muse and all my other agents a million times. You should understand the layering of how the 2D rig should go, and bro, you're fucking making me explain stuff I've explained a million times. You're doing everything wrong. I fucking hate this.
+
+**Claude (2:05 PM CST):**
+> Got it. I'll find your 2D rig and its layer order in the repo, put the cape collar on the back layer, re-render the 2D cut with only the 2D rig, and show it here.
+
+**Claude (report, 2026-12-18):**
+> Purple Lot 2D is rebuilt on your 2D rig with the cape collar on the back layer, behind the torso, and it's merged to main.
+>
+> - Rig: your Nov 1 2D rig, with the elbows and knees cut at the joint ball and no caps. No 3D pieces anywhere in the cut.
+> - Layer order: cape back, legs, upper arms, pelvis, cape collar, torso, belt, forearms and hands, neck, head. When his arm goes up past the shoulder, only the upper arm moves above the collar, as your docs say.
+> - Check: a gate now fails any render with the collar over the torso, or a raised arm tucked under the collar.
+>
+> I added one thing: a solid ink line on the edge of each arm and leg piece, because the slices had gaps that showed as a dashed outline when a limb turned.
+>
+> Where each area stands:
+> - 2D rig and layer order: 95%. Left: the remote-hand art has a flat edge.
+> - 2D Purple Lot cut: 65%. Left: the remote hand, the half-smile mouth, your voice line and the track.
+> - 3D Purple Lot: 5%. It waits on your yes to the Blender download, then goes on the full skeleton from your games.
+
+Files: `cape-jones-rig/2D-RIG-LAYER-ORDER.md`, `production/2d-parking-lot/clean-rig-cut/` (render_clean_rig_cut.py, check_layer_order.py, purple-lot-2d-rig-cut-v2.mp4, proof-2d-rig/, CLEAN-RIG-CUT.md round 2).
