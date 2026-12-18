@@ -180,6 +180,7 @@ The owner is tired of this pattern: a good process, then a remake that breaks it
 | Boards / poses / video / V2 work | `production/2d-parking-lot/boards/`, `poses/`, `video/purple-lot-v1.mp4` (SUPERSEDED), `v2/` |
 | Pipeline scripts (LED controller, grades, finish, glow, pupil gag) | `production/pipeline/` |
 | 2D rig docs + dance proofs | `cape-jones-rig/` |
+| Turnaround 2D rig (8 angles, head turn, eye scroller, blink, controller page, gate) | `cape-jones-rig/turnaround-rig-20261218/` (TURNAROUND-RIG.md, check_turnaround.py) |
 | 3D rig (DO NOT TOUCH while renders are in flight) | `3d-assets/cape-jones-rig/` |
 | Releases | `cj-parking-lot-proof-20261122` (scene + CPU proofs + Colab cell/driver), `janction-preview-20261122` (4 JANCTION frames) |
 | Workdirs (durable, not in repo) | `~/workspace/_cape-jones-parking-lot-2d/` (CHECKPOINT.md = 2D record), `~/workspace/_cape-jones-parking-lot-test/` (CHECKPOINT.md = 3D record), `~/workspace/_animlab-wireup-20261120/`, `~/workspace/_superego-study/` |
@@ -227,3 +228,18 @@ The owner is an artist and creative, not a developer. Talk to him the way the wo
 
 Tools/accounts registry: docs/higgsfield-anime-pipeline/TOOLS_AND_ACCOUNTS.md in show repos (Flow Pro primary incl. Marquise Whitaker Gmail Pro pool, Higgsfield free 10cr held). Anti-slop: locked model sheets, storyboard start/end frames, Frames-to-Video + Ingredients, one action per short shot, draft-select-retake, Grease Pencil cleanup, edit/sound/captions; never one-prompt text-to-video as finished shot.
 <!-- /STANDING-RULES-2026-12-16 -->
+
+
+## Spawn game and the rigged Tripo model (added 2026-12-18)
+- Spawn game: Cape Jones, private, https://www.spawn.co/@mhvnsnt/cape-jones. Its home here: `spawn/` (handoff: `spawn/HANDOFF_2026-12-14.md`, dev log: `spawn/DEVLOG.md`).
+- Marq's Tripo 3D Cape Jones, rigged for real-time (full skeleton, mocap clips, cloth cape, blinks, jaw, mouth cavity): `3d-assets/cape-jones-tripo/cape-jones-tripo-rigged.glb`, process and gate in `3d-assets/cape-jones-tripo/README.md`.
+
+<!-- INFLUENCE-STANDARDS-2026-12-18 -->
+## THE FIVE INFLUENCES + INFLUENCE GATE (owner 2026-12-18) — run before any cut is shown as done
+
+Owner: Metalocalypse, Aqua Teen Hunger Force, Gumball, JoJo's Bizarre Adventure, $UPEREGO are the bar ("get us towards their levels or better ... wire it up into the repo"). JoJo = universe languages only (canon §6).
+- Study: `docs/influences/INFLUENCES-STUDY.md` (sourced, labelled fact / analogy / hypothesis; tool map to what this repo already has).
+- Standards IS-01..IS-12: `docs/influences/INFLUENCE-STANDARDS.md`.
+- Gate: `python3 production/standards/influence_gate.py CUT.mp4 --manifest production/standards/manifests/CUT.json --stage picture|delivery`. A FAIL is never shown to Marq as done. It sits on top of the rig gates (2D layer order, 3D full-skeleton motion), never instead of them.
+- Floors: `production/standards/influence-floor.json`. When Marq approves a cut, run with `--approve "his words, time"`. The floor only rises; never edit a floor down by hand.
+<!-- /INFLUENCE-STANDARDS-2026-12-18 -->

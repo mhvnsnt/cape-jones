@@ -1,0 +1,170 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Cape Jones turnaround rig controller</title>
+<meta name="claude:search" content="A controller for a 2D cartoon character turnaround rig. Drag sliders to turn the body through front, three-quarter, side and back drawings, turn the head on its own, scroll the eyes on a pad and blink. A dark studio stage with the figure and a control panel beside it.">
+<style>
+  body { margin: 0; background: #2a2830; color: #eee; font: 14px system-ui, sans-serif; display: flex; flex-wrap: wrap; }
+  #stage { flex: 1 1 520px; display: flex; justify-content: center; align-items: center; }
+  canvas { max-width: 100%; max-height: 96vh; background: #403e48; }
+  #ui { flex: 0 0 300px; padding: 16px; box-sizing: border-box; }
+  label { display: block; margin: 14px 0 4px; }
+  input[type=range] { width: 100%; }
+  .row { display: flex; gap: 8px; margin-top: 10px; flex-wrap: wrap; }
+  button { background: #4b4658; color: #eee; border: 0; padding: 6px 10px; border-radius: 4px; cursor: pointer; }
+  #pad { width: 160px; height: 160px; background: #1c1b20; border-radius: 6px; position: relative; touch-action: none; }
+  #dot { position: absolute; width: 14px; height: 14px; margin: -7px; border-radius: 50%; background: #fff; }
+  small { color: #aaa; }
+</style>
+</head>
+<body>
+<div id="stage"><canvas id="c" width="1100" height="1500"></canvas></div>
+<div id="ui">
+  <b>Cape Jones turnaround rig</b><br><small>2D rig only: his front, 3/4, side and back drawings. Same controls as turnaround_rig.render().</small>
+  <label>Body turn <span id="bv">0</span>&deg;</label>
+  <input id="body" type="range" min="-180" max="180" value="0">
+  <label>Head turn <span id="hv">0</span>&deg; <small>(clamped &plusmn;100 to the body)</small></label>
+  <input id="head" type="range" min="-100" max="100" value="0">
+  <label>Eye scroller <small>(drag; switch Eyes to pupils first. White eyes are his default, pupils only for a beat)</small></label>
+  <div id="pad"><div id="dot"></div></div>
+  <label>Blink <span id="kv">0</span></label>
+  <input id="blink" type="range" min="0" max="100" value="0">
+  <div class="row">
+    <button id="eyes">Eyes: white</button>
+    <button id="spin">Play turn</button>
+    <button id="reset">Reset</button>
+  </div>
+  <p><small>Run from a web server (python3 -m http.server) in this folder or the repo root.</small></p>
+</div>
+<script>
+const R = {};
+let rig, imgs = {}, state = { body: 0, head: 0, lx: 0, ly: 0, blink: 0, eyes: "white" };
+const c = document.getElementById("c"), g = c.getContext("2d");
+
+function load(src) { return new Promise((ok, no) => { const i = new Image(); i.onload = () => ok(i); i.onerror = no; i.src = src; }); }
+
+async function init() {
+  rig = await (await fetch("rig.json")).json();
+  const jobs = [];
+  for (const s in rig.bodies) jobs.push(load(rig.bodies[s].file).then(i => imgs["b" + s] = i));
+  for (const n in rig.heads) {
+    jobs.push(load(rig.heads[n].file).then(i => imgs["h" + n] = i));
+    rig.heads[n].eyes.forEach((e, k) => {
+      jobs.push(load(e.mask).then(i => imgs["e" + n + k] = i));
+      jobs.push(load(e.lid).then(i => imgs["l" + n + k] = i));
+    });
+  }
+  await Promise.all(jobs);
+  draw();
+}
+
+const wrap = t => ((t + 180) % 360 + 360) % 360 - 180;
+
+function headSlot(total) {
+  const t = wrap(total), a = Math.abs(t);
+  const name = a < 22.5 ? "F" : a < 67.5 ? "Q" : a < 112.5 ? "S" : "B";
+  const faces = rig.heads[name].faces;
+  return { name, flip: faces !== 0 && ((t < 0) === (faces > 0)), t };
+}
+
+function bodySlot(angle) {
+  const t = wrap(angle), a = Math.abs(t);
+  let slot = rig.slots[0];
+  for (const s of rig.slots) if (Math.abs(s - a) < Math.abs(slot - a)) slot = s;
+  return { slot, mirror: t < 0 && slot !== 0 && slot !== 180, resid: (a - slot) * (t >= 0 ? 1 : -1), t };
+}
+
+// head drawing with eye controls (mirrors dress_head)
+function dressHead(name, lx, ly, blink, eyes) {
+  const H = rig.heads[name], im = imgs["h" + name];
+  const cv = document.createElement("canvas"); cv.width = H.w; cv.height = H.h;
+  const x = cv.getContext("2d"); x.drawImage(im, 0, 0);
+  H.eyes.forEach((e, k) => {
+    if (eyes === "pupils") {
+      const o = document.createElement("canvas"); o.width = H.w; o.height = H.h;
+      const p = o.getContext("2d");
+      const r = Math.max(1.6, Math.min(e.w, e.h) * 0.42);
+      p.fillStyle = "rgb(12,8,20)";
+      p.beginPath(); p.arc(e.cx + lx * e.w * 0.32, e.cy + ly * e.h * 0.30, r, 0, 7); p.fill();
+      p.globalCompositeOperation = "destination-in"; p.drawImage(imgs["e" + name + k], 0, 0);
+      x.drawImage(o, 0, 0);
+    }
+    if (blink > 0) {
+      const edge = e.y0 - 1 + (e.y1 - e.y0 + 2) * Math.min(1, blink);
+      const o = document.createElement("canvas"); o.width = H.w; o.height = H.h;
+      const p = o.getContext("2d");
+      p.fillStyle = `rgb(${e.cowl.join(",")})`; p.fillRect(0, 0, H.w, edge + 0.5);
+      p.fillStyle = "rgb(14,12,16)"; p.fillRect(0, edge - 1.2, H.w, 2.4);
+      p.globalCompositeOperation = "destination-in"; p.drawImage(imgs["l" + name + k], 0, 0);
+      x.drawImage(o, 0, 0);
+    }
+  });
+  return cv;
+}
+
+function draw() {
+  const W = rig.canvas[0], AX = rig.axis, HH = rig.head_h;
+  g.clearRect(0, 0, c.width, c.height);
+  // floor + contact shadow
+  g.fillStyle = "#37353e"; g.fillRect(0, rig.feet, W, c.height - rig.feet);
+  g.fillStyle = "rgba(0,0,0,0.35)"; g.beginPath(); g.ellipse(AX, rig.feet + 4, 150, 16, 0, 0, 7); g.fill();
+  const head = Math.max(-100, Math.min(100, state.head));
+  const B = bodySlot(state.body), v = rig.bodies[B.slot], bi = imgs["b" + B.slot];
+  const sx = 1 - 0.12 * Math.min(1, Math.abs(B.resid) / 22.5);
+  g.save();
+  if (B.mirror) { g.translate(W, 0); g.scale(-1, 1); }
+  g.translate(AX, 0); g.scale(sx, 1); g.translate(-AX, 0);
+  g.drawImage(bi, v.x, v.y);
+  g.restore();
+  let hx = AX + (v.head[0] - AX) * sx; const hb = v.head[1];
+  if (B.mirror) hx = W - hx;
+  const hs = headSlot(B.t + head);
+  const lx = hs.flip ? -state.lx : state.lx;
+  const hd = dressHead(hs.name, lx, state.ly, state.blink, state.eyes);
+  const k = HH / hd.height;
+  const hres = hs.t - Math.round(hs.t / 45) * 45;
+  const hsx = 1 - 0.08 * Math.min(1, Math.abs(hres) / 22.5);
+  const w = hd.width * k * hsx;
+  const faces = rig.heads[hs.name].faces * (hs.flip ? -1 : 1);
+  const shift = hs.name === "S" ? faces * 0.10 * HH : hs.name === "Q" ? faces * 0.04 * HH : 0;
+  const hx2 = hx + shift + hres * 0.35;
+  g.save();
+  g.translate(hx2, hb - HH);
+  if (hs.flip) g.scale(-1, 1);
+  g.drawImage(hd, -w / 2, 0, w, HH);
+  g.restore();
+  document.getElementById("bv").textContent = Math.round(state.body);
+  document.getElementById("hv").textContent = Math.round(state.head);
+  document.getElementById("kv").textContent = state.blink.toFixed(2);
+}
+
+const $ = id => document.getElementById(id);
+$("body").oninput = e => { state.body = +e.target.value; draw(); };
+$("head").oninput = e => { state.head = +e.target.value; draw(); };
+$("blink").oninput = e => { state.blink = e.target.value / 100; draw(); };
+$("eyes").onclick = () => { state.eyes = state.eyes === "pupils" ? "white" : "pupils"; $("eyes").textContent = "Eyes: " + state.eyes; draw(); };
+$("reset").onclick = () => { state = { body: 0, head: 0, lx: 0, ly: 0, blink: 0, eyes: "white" };
+  ["body", "head", "blink"].forEach(i => $(i).value = 0); placeDot(); draw(); };
+let spinning = null;
+$("spin").onclick = () => {
+  if (spinning) { clearInterval(spinning); spinning = null; return; }
+  spinning = setInterval(() => { state.body = wrap(state.body + 7.5); $("body").value = state.body; draw(); }, 1000 / 12);
+};
+const pad = $("pad"), dot = $("dot");
+function placeDot() { dot.style.left = (state.lx + 1) * 80 + "px"; dot.style.top = (state.ly + 1) * 80 + "px"; }
+function padMove(ev) {
+  const r = pad.getBoundingClientRect();
+  state.lx = Math.max(-1, Math.min(1, (ev.clientX - r.left) / r.width * 2 - 1));
+  state.ly = Math.max(-1, Math.min(1, (ev.clientY - r.top) / r.height * 2 - 1));
+  placeDot(); draw();
+}
+pad.onpointerdown = ev => { pad.setPointerCapture(ev.pointerId); padMove(ev); pad.onpointermove = padMove; };
+pad.onpointerup = () => { pad.onpointermove = null; };
+placeDot();
+window.claude?.hot?.snapshot?.(() => state);
+init();
+</script>
+</body>
+</html>

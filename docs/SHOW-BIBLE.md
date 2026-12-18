@@ -86,6 +86,10 @@ Motivated by the scene, not fixed:
 - Same job everywhere: black cape stays visible in dark settings. 3D = real environment-driven rim/fill rig; 2D = drawn/composited rim. Both versions go hard in their own way.
 - The suit NEVER takes the tint — environment color applies to rim lights and glow only.
 
+## 5C. The Five Influences — the bar (owner 2026-12-18)
+
+Metalocalypse (rig-first, real music), Aqua Teen Hunger Force (voice first, the non-event played straight, hard cut), The Amazing World of Gumball (mixed media on purpose inside a real, layered world; boards and animatic first), JoJo's Bizarre Adventure (universe languages only: whole-frame colour shifts at the feeling's peak, drawn sound-words, the struck pose), $UPEREGO (held poses with life, one sincere beat + one undercut, the song as a single). Study: `docs/influences/INFLUENCES-STUDY.md`. Every cut is measured against `docs/influences/INFLUENCE-STANDARDS.md` by `production/standards/influence_gate.py`, and an approved cut becomes a floor nothing drops below.
+
 ## 6. Premises (first 8)
 
 Formula (Johnny Bravo template): [Jones wants X] + [attempts Y] + [fails due to own flaw] + [tag].

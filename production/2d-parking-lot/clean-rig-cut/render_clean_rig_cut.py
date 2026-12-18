@@ -470,6 +470,10 @@ def figure(p, tint=None, order_log=None, info=None):
     neck = sl("Neck", 1.0)
     head_layer.alpha_composite(neck, (round(550 + bx - neck.size[0] / 2), round(360 + by)))
     put("Neck", head_layer)
+    if p.get("skip_head"):
+        # turnaround rig (cape-jones-rig/turnaround-rig-20261218/) draws its
+        # own head drawing on top so the head can turn apart from the body
+        return c
     head_layer = Image.new("RGBA", (CW, CH), (0, 0, 0, 0))
     head = sl("Head_Front").copy()
     hd = ImageDraw.Draw(head)
