@@ -318,3 +318,22 @@ Files: `production/2d-parking-lot/brotherman-v3/` (make_parts_v3.py, make_swaps_
 (The relay cut the first two messages where `[...]` appears.)
 
 **Claude (cold-open thread, round 1):** Scene written into `production/cold-open-pensive-window/SCENE.md` (his words, beat sheet, where the pose came from), dancer design sheet `DANCERS.md`, steeple pose on the locked sitting rig (`tools/cj_sit_rig.py`), dancer rigs (`tools/dancers.py`), interior and exterior sets (`tools/sets.py`). Pushed and merged to main this turn; animatic and cut next.
+
+**Claude (Purple Lot thread, round 4 report, 2026-12-18):**
+> The Purple Lot 2D cut is now v4: when Cape Jones presses the remote, the purple streetlight relights and color-grades the whole lot, him included. It's merged into main with a standalone cut and a TRIPPEDD version.
+>
+> - Color key: the lot, cars, sky and his suit all go purple, measured from your color-key sheet and the approved LUTs. A gate fails any cut where the light doesn't take over the frame.
+> - Floor: v3's rig, hand swap and mouth are locked by run_gates.sh, so later cuts can't drop below them.
+> - Blender + Grease Pencil: the same 2D rig runs in Blender and matches the Python rig at 99.6% or better.
+> - Tahoma2D: the mouth, hand and eye swaps export as an X-sheet with their drawings.
+> - TRIPPEDD version: 1080p with a Cape Jones / Purple Lot card, black head and tail, and edit markers.
+>
+> Where each area stands: 2D rig 95%; 2D cut 90% (your recorded line is the gap); color key and lighting 90% (needs your look); sound 75% (track done at -14.5 LUFS, your line's slot is at 15.8 seconds); Blender lane 80%; Tahoma2D lane 40% (not opened in Tahoma2D yet); TRIPPEDD drop-in 85% (no episode spec in the repo, so the card and timing are my call); 3D Purple Lot 5%, starting next.
+>
+> Where I looked for the color tools: COLOR-KEY-VFX-STACK-10.md, LIGHTING-LEVELS-0-5.md and your own words file, your color-key lighting sheet, luts-30, the plate's light layers and the board list. No recording of your line is in the repo's audio.
+>
+> Pushed and merged to main: every script, the Blender file and pieces, the Tahoma export, the v4 cut, both deliverables, the track and the proof.
+>
+> Should I download Tahoma2D and run it here to open the X-sheet? That runs a downloaded program on this cloud machine.
+
+Files: `production/2d-parking-lot/clean-rig-cut/` (color_key.py, check_color_key.py, run_gates.sh, APPROVED-FLOOR.md, make_track.py, make_deliverables.py, purple-lot-2d-rig-cut-v4.mp4, deliverables/, proof-v4/, blender/ with bl_cutout_rig.py, the .blend, pieces/, export_tahoma_xdts.py and tahoma/), CLEAN-RIG-CUT.md "Round 4".
