@@ -11,8 +11,9 @@ concept before the rig is cut, changes only what that shape is made of:
    and fills its nail holes;
 2. cuts off the two squared heel ends and paints the skin / jaw back under them
    (OpenCV Telea inpaint);
-3. grows three hair locks per side where the heels were, so each side ends in
-   pointed hair tips instead of a square block;
+3. grows one hair lock per side where the heels were, so each side ends in
+   one clean tapered point instead of a square block (round 2b: the first
+   try's two locks per side read as torn ends);
 4. paints the whole shape as hair in the top mustache's own colours, with
    strand texture made by line-integral convolution of noise along the
    shape's own flow (down the sides, round the arc), darker gold toward the
@@ -35,7 +36,8 @@ BASE = np.array([242, 195, 90.0])
 SHADE = np.array([196, 146, 58.0])
 DEEP = np.array([150, 104, 36.0])
 LIGHT = np.array([253, 226, 146.0])
-INK = np.array([20, 10, 6.0])        # the art's own warm black
+INK = np.array([20, 10, 6.0])
+STROKE = np.array([128, 84, 28.0])   # drawn strand strokes, like the top band's        # the art's own warm black
 # the upper ends of the two arms, where the nail heads sit tight against the top
 # band and the pale test alone cannot find the plate (measured on the concept)
 UPPER = {"R": [(467, 416), (478, 404), (499, 402), (500, 414), (492, 442), (470, 446)],
@@ -43,9 +45,9 @@ UPPER = {"R": [(467, 416), (478, 404), (499, 402), (500, 414), (492, 442), (470,
 # heel ends to replace with hair tips: (box x0,y0,x1,y1), cut line y, locks
 HEELS = {
     "R": dict(box=(458, 488, 514, 518), cut=488,
-              locks=[(0.00, 0.60, 20, 0.6), (0.40, 1.00, 15, 1.4)]),
+              locks=[(0.00, 1.00, 24, -0.8)]),
     "L": dict(box=(578, 484, 630, 516), cut=484,
-              locks=[(0.00, 0.60, 15, -1.4), (0.40, 1.00, 20, -0.6)]),
+              locks=[(0.00, 1.00, 24, 0.8)]),
 }
 
 
@@ -76,10 +78,10 @@ def _plate(a):
     return plate
 
 
-def _lic(mask, tang, rng, steps=26):
+def _lic(mask, tang, rng, steps=40, sigma=1.3):
     h, w = mask.shape
     noise = rng.random((h, w))
-    noise = ndi.gaussian_filter(noise, 0.7)
+    noise = ndi.gaussian_filter(noise, sigma)
     acc = np.zeros((h, w)); cnt = np.zeros((h, w))
     ys, xs = np.mgrid[0:h, 0:w].astype(float)
     for sgn in (1, -1):
@@ -94,6 +96,30 @@ def _lic(mask, tang, rng, steps=26):
     out = acc / cnt
     out = (out - out[mask].mean()) / (out[mask].std() + 1e-6)
     return out
+
+
+def _streams(hair, tang, seeds, steps=400):
+    """Ink strand strokes that start at the top of each side and run down the
+    hair's own flow to the tip, thinning as they go (like the drawn strokes in
+    the top of his mustache)."""
+    h, w = hair.shape
+    out = np.zeros((h, w), np.float32)
+    for (sy, sx, wid) in seeds:
+        py, px = float(sy), float(sx)
+        pts = []
+        for _ in range(steps):
+            iy, ix = int(round(py)), int(round(px))
+            if not (0 <= iy < h and 0 <= ix < w) or not hair[iy, ix]:
+                break
+            pts.append((px, py))
+            py += tang[0][iy, ix]; px += tang[1][iy, ix]
+        n = len(pts)
+        for i in range(1, n):
+            t = i / max(1, n - 1)
+            th = max(1, int(round(wid * np.sin(np.pi * min(1.0, 0.15 + t)) * (1 - 0.6 * t))))
+            a = (int(pts[i - 1][0]), int(pts[i - 1][1])); b = (int(pts[i][0]), int(pts[i][1]))
+            cv2.line(out, a, b, 1.0, th, cv2.LINE_AA)
+    return np.clip(out, 0, 1)
 
 
 def _locks(cut, lx0, lx1, spec, x0, y0, big_w, big_h):
@@ -214,6 +240,14 @@ def fix(src, return_hair=False):
     shade = np.clip(1 - ndi.distance_transform_edt(~toward_mouth) / (10 * S), 0, 1)
     col = BASE[None, None] * np.ones((big_h, big_w, 1))
     col = col * (1 - 0.6 * shade[..., None]) + SHADE * 0.6 * shade[..., None]
+    # volume: each side is round, not a flat slab. Lighter down its middle,
+    # darker toward both edges (the top band reads the same way)
+    loc = ndi.maximum_filter(D, size=int(14 * S))
+    vol = np.clip(D / np.maximum(loc, 1e-6), 0, 1)
+    vol = ndi.gaussian_filter(vol, 1.5 * S)[..., None]
+    col = col * (0.72 + 0.28 * vol) + SHADE * (0.28 * (1 - vol))
+    ridge = np.clip((vol - 0.55) / 0.35, 0, 1) * (1 - shade[..., None])
+    col = col * (1 - 0.35 * ridge) + LIGHT * 0.35 * ridge
     lo = np.clip(-lic - 0.5, 0, 1.5)[..., None]
     hi = np.clip(lic - 0.8, 0, 1.5)[..., None]
     col = col * (1 - 0.5 * lo) + DEEP * 0.5 * lo
@@ -225,6 +259,17 @@ def fix(src, return_hair=False):
     # near the top band, blend toward the band's own nearest colour (never the old plate)
     _, (iy, ix) = ndi.distance_transform_edt(~band, return_indices=True)
     band_fill = base_crop[iy, ix]
+    # a few drawn strand strokes per side, from the top of the side to the tip
+    seeds = []
+    for xa, xb in ((HAIR_X[0], TOP_X[0]), (TOP_X[1], HAIR_X[1])):
+        row = int((452 - y0) * S)
+        cols = np.nonzero(hair_big[row, int((xa - x0) * S):int((xb - x0) * S)])[0]
+        if len(cols):
+            c0 = cols.min() + int((xa - x0) * S); c1 = cols.max() + int((xa - x0) * S)
+            for u, wd in ((0.33, 2.2 * S / 3 * 2), (0.66, 1.8 * S / 3 * 2)):
+                seeds.append((row, c0 + u * (c1 - c0), wd))
+    strokes = _streams(hair_big, (ty / nrm, tx / nrm), seeds)[..., None]
+    col = col * (1 - 0.75 * strokes) + STROKE * 0.75 * strokes
     out[hair_big] = (col * f + band_fill * (1 - f))[hair_big]
     out[ring_big] = INK
     small = np.array(Image.fromarray(np.clip(out, 0, 255).astype(np.uint8)).resize((x1 - x0, y1 - y0), Image.LANCZOS))
