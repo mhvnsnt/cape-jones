@@ -90,3 +90,36 @@ What changed:
 
 Still open: remote hand image has a flat edge; the half-smile mouth reads as lips; voice
 and track are owner-gated. 3D cut waits on Blender + a full skeleton.
+
+# Round 3 — 2026-12-18: glove-gag hand swap + drawn mouth set
+
+Owner's notes on round 2 (verbatim in TEAM-CONVERSATION.md): the rig and the
+animation are good; two things were wrong.
+
+- **Glove gag (CJ-PL-04, f169-205):** no more full-screen hand insert over a
+  darkened background. The gag is now a HAND-PIECE SWAP on his own rig: the
+  gloved remote hand comes off at the wrist and the bare hand holding the same
+  remote goes on, same layer, pivot and angle, while the camera pushes in on
+  his raised arm (zoom 3.6 to 4.2). The hand lifts slowly, the thumb clicks
+  (f196-199), and the glove is back on at the cut to f206.
+  The bare piece is made from the rig's own remote hand by
+  `make_bare_remote_hand.py` -> `parts/hand_bare_remote.png` (glove areas
+  re-shaded to the locked skin #E5B28C, ink and remote untouched).
+- **Mouth:** no lips piece pasted over his mouth. `draw_mouth()` covers the
+  head's painted mouth with its own skin and draws one of six shapes in the
+  head's own ink line: closed (M/B/P), halfsmile, A, E, O, TH.
+  CJ-PL-06 holds the half-smile; CJ-PL-07 speaks "ah, that's better" from the
+  X-sheet `LINE_SHEET` (f384-413, on twos). The line is still unvoiced (owner's
+  recorded voice only); when his read exists, re-time `LINE_SHEET` to it.
+- **Gate:** `check_layer_order.py` now also fails (a) a gag hand bigger than
+  10% of the figure (an insert, not a swap), (b) the old full-screen hand in
+  the gag code, (c) any Mouth_* lips piece loaded for the face.
+- **Output:** `purple-lot-2d-rig-cut-v3.mp4` (480f, 1280x720, 24 fps, silent);
+  proof `proof-2d-rig/glove-gag-before-after.png`, `mouth-before-after.png`.
+
+Next: wire the repo's own Blender / Grease Pencil and Tahoma2D rig lanes
+(cape-jones-rig/afterglow-videos-20261031/blender_layers_punch*,
+cape-jones-rig/wired-100-20261031/wired-tahoma-level,
+cape-jones-rig/clean-100-20261031/stack-tests/tahoma-cape-jones-24f) into this
+cut's process.
+
