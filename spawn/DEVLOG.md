@@ -61,3 +61,6 @@ From my look at the video, the raised-arm shots show clear shoulder and chest sq
 
 ### Dec 18, 2026, 11:58 AM CT, Claude
 Step-by-step Blender build files pushed (blend/build-steps/). Shoulder fix: collarbone lift on high raises (cj_rhythm.py) plus half-rotation shoulder helper bones (cj_helpers.py), cloth re-baked. Shoulder skin lost on high raises: wave 15% to 8%, laugh 13% to 7%. New gate check fails anything over 10% loss or 3.5% collapsed triangles; the old model fails it, the new one passes. Proof re-rendering from the new GLB.
+
+### Dec 18, 2026, 12:25 PM CT, Claude
+Proof video and stills re-rendered from the shoulder-fixed GLB and pushed (proof/). Gate PASS on the new model; the model before the fix fails the new shoulder check.
