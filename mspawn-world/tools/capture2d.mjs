@@ -35,8 +35,8 @@ const TAKES = {
     { s: 1.4, cam: WIDE },                                         // home, the LED room, breathing
     { s: 0.1, cam: WIDE, press: true },
     { s: 2.4, cam: WIDE },                                         // room goes red
-    { s: 3.6, cam: WIDE, move: { x: 1, y: 0.15 } },                // walks out, right side
-    { s: 3.0, cam: WIDE, move: { x: 0.75, y: 0.32 } },             // the lot, dim orange; walks in, toward us
+    { s: 3.6, cam: WIDE, move: { x: 1, y: 0.15 } },                // walks out, right side: the weird dance shuffle walk (house only)
+    { s: 4.2, cam: WIDE, move: { x: 0.85, y: 0.12 } },             // the lot, dim orange; now he walks normal (default walk)
     { s: 0.8, cam: WIDE },
     { s: 0.1, cam: near(1.4, -0.75), press: true },                       // remote up
     { s: 1.7, cam: near(1.4, -0.75) },                                    // click: broken-streetlight purple

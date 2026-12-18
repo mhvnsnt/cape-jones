@@ -156,3 +156,13 @@ Read with his standing rule: push every turn. This thread pushes and merges all 
 > "Okay, the 3D one is actually really good. We need to build a front to his house and a door so it's not just open right there. So it's not just open on the front and then there's a parking lot there that doesn't make any sense, even though it's really funny to see the first time and it would be good for a gag. We need to build an actual front to his house, a front door, windows, like porch lights, stuff around his house, some bushes, stuff like that. And actual inner decor to his house as well. And then when you have him standing idle, you have both his feet facing to the right and both his arms facing to the right and his head facing to the left. It's like he's squashed, like a hieroglyphic squashed between a glass, like some type of thing being looked at through a fucking microscope. You need to have him when he's idling. He needs a clean, realistic, standing there, idle stance, movement, breathing, looking around, blinking, like real, like stuff I've been building in all my other repos and like GTA 6 has and all that stuff. And part of that stuff will already be in my repos, industry standard versions, commercial and retail versions. You can pull in and wire up so he's not getting crushed doing that weird buggy idle stance."
 
 Locked his 3D approval as a level in `APPROVED-FLOOR.json` the same turn.
+
+## Dec 18 2026, ~12:30 CT: the real 2D walk, feet on the floor (Claude)
+
+Built from Marq's 11:25 CT ask (logged above): the old front-rig walk is now the named clip
+"weird dance shuffle walk" (house only, world.yaml walk_clip_2d); the default walk is a real side walk from
+his own side sheet (engine/rig2d_side.js; contact, down, passing, up; planted foot locked; knees and feet
+point the travel way); his soles now sit on the floor with the shadow under him. New gate
+tools/check_walk2d.mjs (self-tests: the shuffle as a default walk fails, the old floating placement fails),
+added to still_works and locked in APPROVED-FLOOR.json. Process: docs/2D-WALK-CYCLE.md. Proof:
+proof/walk-ground-20261218/. The old walk's video is kept as proof/clips/weird-dance-shuffle-walk-20261218.mp4.

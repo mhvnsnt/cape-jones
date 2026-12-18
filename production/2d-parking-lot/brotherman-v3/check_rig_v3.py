@@ -29,7 +29,9 @@ FLOOR = {
     "mustache_plate_px_max": 30,          # today 6
     "mustache_nail_holes_max": 0,         # today 0
     "mustache_strand_aniso_min": 3.5,     # today 4.25 (edges across strands / along them)
-    "mustache_tip_taper_max": 0.35,       # today 0.25 (tip width / mid-side width)           # arms-down pose: deltoid may not spike up (today 9; the old trap tip rose 100+)
+    "mustache_tip_taper_max": 0.35,       # today 0.25 (tip width / mid-side width)
+    "mustache_tip_smudge_px_max": 140,    # round 2b: grey smear where the heels were (blended inpaint 206, two-layer 111)
+    "swap_talk_offset_px_max": 0,         # a talking swap head lands exactly where the swap head does           # arms-down pose: deltoid may not spike up (today 9; the old trap tip rose 100+)
 }
 CONCEPT_SHA = "8879ad707b12"              # brotherman-v3-exact-bald-top.webp (BROTHERMAN.md)
 ORDER_RULE = [  # (lower layer, upper layer) pairs, 2D-RIG-LAYER-ORDER family
@@ -172,9 +174,24 @@ def main():
         rows = np.nonzero(col.any(1))[0]
         mid = col[470].sum(); low = col[rows.max() - 3].sum()
         check(low <= FLOOR["mustache_tip_taper_max"] * mid, "mustache close-up: %s side ends in hair tips (width %d at tip vs %d mid)" % (side, low, mid))
+    # where the old square heels were: skin and jaw ink only, no grey smear
+    zone = mus_region & ~ndi.binary_dilation(mus_hair, iterations=2)
+    lum3 = rest.astype(int).sum(-1) / 3
+    smudge = int(((lum3 > 40) & (lum3 < 110) & zone).sum())
+    check(smudge <= FLOOR["mustache_tip_smudge_px_max"], "mustache close-up: %d grey smear px under the tips <= %d" % (smudge, FLOOR["mustache_tip_smudge_px_max"]))
     band = (yy >= 395) & (yy <= 418) & (xx > MU.TOP_X[0] + 6) & (xx < MU.TOP_X[1] - 6)
     band_d = np.abs(fixed.astype(int) - raw.astype(int)).sum(-1)[band].mean()
     check(band_d <= 1.0, "mustache top stays as drawn (mean change %.2f)" % band_d)
+
+    # a talking swap head (mouth/lids drawn on it) is passed as (image, offset)
+    # and must land exactly where the named swap does
+    for sw in [k for k in FLOOR["swaps"] if k.startswith("Head")]:
+        s = spec["swaps"][sw]
+        sim = Image.open(os.path.join(HERE, s["file"])).convert("RGBA")
+        c1 = Image.new("RGBA", (W, H), (0, 0, 0, 0)); r.draw(c1, {}, at=tuple(J["waist"]), swaps={"Head": sw}, only=["Head"])
+        c2 = Image.new("RGBA", (W, H), (0, 0, 0, 0)); r.draw(c2, {}, at=tuple(J["waist"]), swaps={"Head": (sim, tuple(s["offset"]))}, only=["Head"])
+        d = int((np.abs(np.array(c1, int) - np.array(c2, int)).max(-1) > 2).sum())
+        check(d <= FLOOR["swap_talk_offset_px_max"], "talking %s lands on the swap's own offset (%d px off)" % (sw, d))
 
     # pose stress: arms down must not lift a deltoid tip above its rest height
     def top_of(pose, piece):

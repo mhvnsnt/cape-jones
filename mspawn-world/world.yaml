@@ -47,6 +47,11 @@ grade_strength_2d: {room: 0.35, lot: 0.9}   # 2D plates are painted in their lig
 color_key_2d: {room: 0.15, lot: 0.45}     # 2D: how much of the light's color he takes (multiply, black stays black)
 density_2d: {room: 0.0, lot: 0.3}         # 2D: a night lot is darker than his model-sheet paint
 rim: {room: 0.25, lot: 0.5}               # color key on him: outer rim / light wrap strength per zone (edge only)
+# 2D walk per zone (Marq, Dec 18: "He can do that weird shuffle walk until he gets to the parking lot.
+# Then he needs to walk normal."). walk = the real default walk (engine/rig2d_side.js, feet and knees
+# point the way he travels, tools/check_walk2d.mjs); weird_dance_shuffle_walk = the old front-rig walk,
+# a named gag clip only. Any zone not listed walks the default walk.
+walk_clip_2d: {room: weird_dance_shuffle_walk, lot: walk}
 objects:              # load order; one file per object in objects/
   - night_sky
   - living_room

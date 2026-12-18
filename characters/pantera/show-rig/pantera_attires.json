@@ -1,0 +1,101 @@
+{
+ "schema": "cape-jones/pantera-attires/1",
+ "default": "classic",
+ "why_default": "Marq 2026-12-18: the purple pants + black head King reskin is his default look.",
+ "source_repo": "mhvnsnt/western-heart",
+ "anim_source": {
+  "path": "game/assets/anim/t3/t7_king",
+  "commit": "fb274a6c",
+  "date": "2026-12-09",
+  "format": "wh-anim/1, 60 fps, 21-joint full body (hips, spine, chest, clavicles, arms, legs, feet, toes)",
+  "clips": "all 29 clips in the folder are baked into every show rig at 24 fps"
+ },
+ "attires": [
+  {
+   "id": "classic",
+   "name": "Classic",
+   "look": "purple tights, black panther mask, red PANTERA trunks, black/red boots",
+   "source": "game/assets/models/pantera-weights-v2.glb",
+   "commit": "963a9029",
+   "date": "2026-11-27",
+   "sha256": "64f1e05f232217112915c7cf00143112d966f02d838de529e196af04527ab132",
+   "bytes": 7625912,
+   "mesh_front": "-y",
+   "skeleton_sides_mirrored": true,
+   "toe_bone_reversed": true
+  },
+  {
+   "id": "leo_man",
+   "name": "Leo Man",
+   "look": "lion mane head, fur leg wraps, tail",
+   "source": "roster/pantera/attires/leomon/model.glb",
+   "commit": "2dddc583",
+   "date": "2026-11-08",
+   "sha256": "5c4e1669e040e48e8cbc12cc8865328377a0f2fd96873de6839bef304aefcc3c",
+   "bytes": 4414284,
+   "mesh_front": "-y",
+   "skeleton_sides_mirrored": false,
+   "toe_bone_reversed": false
+  },
+  {
+   "id": "leopard_king",
+   "name": "Leopard King",
+   "look": "snow-leopard head and fur, spotted pants, tail",
+   "source": "roster/pantera/attires/leopard-king/model-refit.glb",
+   "commit": "b6a8cb34",
+   "date": "2026-11-08",
+   "sha256": "f91deef00c9b5b9466b2971fc227ddcf0531cde6731116fbe91f7ed1b5b05d53",
+   "bytes": 32615156,
+   "note": "meshopt-compressed; decoded with gltf-transform copy before import (1,377,762 verts)",
+   "mesh_front": "-y",
+   "skeleton_sides_mirrored": false,
+   "toe_bone_reversed": false,
+   "export_decimate": 0.2
+  },
+  {
+   "id": "snow_leopard",
+   "name": "Snow Leopard",
+   "look": "white cat mask, blue tights with gold crest",
+   "source": "roster/pantera/attires/snow-leopard/pantera-snow-leopard-reweighted.glb",
+   "commit": "963a9029",
+   "date": "2026-11-27",
+   "sha256": "5715a3285a4d167b310cc294649fbfa25b0e48d7e86698028d72b514b456a541",
+   "bytes": 7463976,
+   "mesh_front": "-y",
+   "skeleton_sides_mirrored": true,
+   "toe_bone_reversed": true
+  },
+  {
+   "id": "crimson_rage",
+   "name": "Crimson Rage",
+   "look": "red tights, black mask, tail",
+   "source": "roster/pantera/attires/crimson-rage/pantera-attire5-crimson-rigged.glb",
+   "commit": "963a9029",
+   "date": "2026-11-27",
+   "sha256": "e98d9df0a8fb8888299795b1d56fbac5d045faf70c069b512c45358adf84c34b",
+   "bytes": 15287916,
+   "mesh_front": "-y",
+   "skeleton_sides_mirrored": true,
+   "toe_bone_reversed": true
+  },
+  {
+   "id": "bronze",
+   "name": "Bronze",
+   "look": "black tights with bronze trim, black mask, tail",
+   "source": "roster/pantera/attires/p2-wired/pantera-attire4-p2-rigged.glb",
+   "commit": "963a9029",
+   "date": "2026-11-27",
+   "sha256": "a41688a44b5003ecfb36ac10a1237760fd867271842fe25e24262d61b493886b",
+   "bytes": 15160400,
+   "mesh_front": "-y",
+   "skeleton_sides_mirrored": true,
+   "toe_bone_reversed": true
+  }
+ ],
+ "older_copies_not_used": [
+  "Bannon: assets/characters/pantera/pantera_attire01-03.glb + pantera_tail.glb (2026-11-19, older imports)",
+  "western-heart: roster/pantera/attires/classic/pantera-classic.glb (archive, never wired)",
+  "western-heart: roster/pantera/pantera_rigged.glb and teardown copy (13-joint, scale bug)",
+  "western-heart: game/assets/models/pantera.glb (pre-reweight original of the Classic look)"
+ ]
+}
