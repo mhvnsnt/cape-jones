@@ -111,9 +111,17 @@ def unit(v):
 
 def main():
     src = np.array(Image.open(CONCEPT).convert("RGB")).astype(np.float32)
+    # source fix (owner 2026-12-18 11:23 CT): the concept painted the horseshoe
+    # mustache as a metal horseshoe; it is repainted as hair before cutting.
+    import mustache_v3
+    fixed, mus_region, mus_hair = mustache_v3.fix(src, return_hair=True)
+    Image.fromarray(mus_hair.astype(np.uint8) * 255).save(os.path.join(HERE, "work", "mustache_hair.png"))
+    src = fixed.astype(np.float32)
+    Image.fromarray(mus_region.astype(np.uint8) * 255).save(os.path.join(HERE, "work", "mustache_region.png"))
+    Image.fromarray(fixed).save(os.path.join(HERE, "work", "concept_fixed.png"))
     im = load_matte()
     a = im[..., 3]
-    rgb = src  # colour from the untouched concept, matte only decides alpha
+    rgb = src  # colour from the concept (with the mustache fix), matte only decides alpha
     L = 0.299 * rgb[..., 0] + 0.587 * rgb[..., 1] + 0.114 * rgb[..., 2]
     H, W = a.shape
     fig = a > 128
@@ -306,6 +314,9 @@ def main():
     # ---- write pieces
     rig = {"source": os.path.relpath(CONCEPT, HERE),
            "source_sha256": hashlib.sha256(open(CONCEPT, "rb").read()).hexdigest(),
+           "source_fixes": [{"name": "horseshoe mustache plate repainted as hair", "module": "mustache_v3.py",
+                             "pixels": int(mus_region.sum()), "mask": "work/mustache_region.png",
+                             "owner": "2026-12-18 11:23 CT"}],
            "canvas": [W, H], "units": "concept px", "joints": J, "ball_radius": BALL_R,
            "pieces": {}, "underlap": under}
     pivot = {"Torso": J["waist"], "Head": J["neck"], "Pelvis": J["waist"]}

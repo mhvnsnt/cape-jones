@@ -41,6 +41,13 @@ def _blond(a):
     return (r > 170) & (g > 140) & (b < 150) & (g - b > 50) & (r - g < 70)
 
 
+def _hairish(a):
+    """Blond hair and its gold shading strokes (the mustache's lower edge, the
+    repainted sides). Skin has r-g above ~75; hair stays below."""
+    r, g, b = a[..., 0].astype(int), a[..., 1].astype(int), a[..., 2].astype(int)
+    return (r > 120) & (r - g < 66) & (g - b > 38) & (a[..., 3] > 200)
+
+
 def _line(a):
     return a[..., :3].astype(int).sum(-1) < 200
 
@@ -49,7 +56,7 @@ def _skin_fill(a, zone, keep):
     """Fill `zone` (minus `keep`) with the nearest skin pixel outside it, softened."""
     r, g, b = (a[..., k].astype(int) for k in range(3))
     skin = ((a[..., 3] > 200) & ~zone & ~_blond(a) & (r > 190) & (g > 110) & (g < 185)
-            & (b < 150) & (r - b > 70))
+            & (b < 150) & (r - b > 70) & (r - g > 62))
     _, (iy, ix) = ndimage.distance_transform_edt(~skin, return_indices=True)
     fill = a[iy, ix, :3].astype(float)
     soft = np.stack([ndimage.gaussian_filter(fill[..., k], 5) for k in range(3)], -1)
@@ -93,6 +100,25 @@ def mouth_shape(name):
     return poly, lines
 
 
+_MUS = {}
+
+
+def _mustache_sides(size, off):
+    """The mustache sides as repainted by mustache_v3.py (work/mustache_hair.png),
+    in Head piece coordinates. Mouth shapes never paint over them."""
+    import os
+    key = (size, tuple(off))
+    if key not in _MUS:
+        p = os.path.join(os.path.dirname(os.path.abspath(__file__)), "work", "mustache_hair.png")
+        m = np.zeros((size[1], size[0]), bool)
+        if os.path.exists(p):
+            full = np.array(Image.open(p)) > 127
+            x0, y0 = off
+            m = full[y0:y0 + size[1], x0:x0 + size[0]]
+        _MUS[key] = m
+    return _MUS[key]
+
+
 def apply(head, off, mouth="rest", eyes="open"):
     """Return a copy of the Head piece (RGBA, at concept offset `off`) with the
     mouth shape and eyelid state drawn."""
@@ -105,6 +131,9 @@ def apply(head, off, mouth="rest", eyes="open"):
     # the mustache and its own ink outline stay as drawn, on top of everything
     keep = ndimage.binary_dilation(_blond(a), iterations=5) & (_blond(a) | _line(a))
     keep = ndimage.binary_fill_holes(keep) & ~_mask(head.size, MOUTH_ZONE, off) | _blond(a)
+    keep |= _mustache_sides(head.size, off)          # the repainted hair sides, strands and ink
+    hair = ndimage.binary_opening(_hairish(a), iterations=1)
+    keep |= hair | (ndimage.binary_dilation(hair, iterations=3) & _line(a))
 
     def P(seq, c=(0, 0)):
         return [((c[0] + x - off[0]) * SS, (c[1] + y - off[1]) * SS) for x, y in seq]

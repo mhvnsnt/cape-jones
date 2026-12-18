@@ -25,11 +25,21 @@ SRC, ANIM_DIR, OUT_BLEND = argv[0], argv[1], argv[2]
 EXPORT = argv[argv.index("--export") + 1] if "--export" in argv else None
 REPORT = argv[argv.index("--report") + 1] if "--report" in argv else None
 FIX = "--fixweights" in argv
+# which way the MESH faces in Blender world (-y = the glTF/Tripo default).
+# The skeleton's own bone layout is not trusted for this: the Classic family
+# (pantera-weights-v2 and its reskins) faces -Y but carries a skeleton whose
+# "Left" bones sit on his right side and whose toe bones point back at the heel.
+FRONT = argv[argv.index("--front") + 1] if "--front" in argv else "-y"
 CLIPS = {  # action name in the show rig : wh-anim clip
     "intro_a": "show_kg_s00", "intro_b": "show_kg_s01", "intro_c": "show_kg_s02",
     "win_a": "show_kg_w00", "win_b": "show_kg_w01",
     "neutral": "t3_neutral", "walk": "t3_walk_fwd",
 }
+if "--allclips" in argv:   # every move in the folder, under its own name
+    for fn in sorted(glob.glob(os.path.join(ANIM_DIR, "*.json"))):
+        c = os.path.basename(fn)[:-5]
+        if c != "skeleton" and c not in CLIPS.values():
+            CLIPS[c] = c
 if "--clips" in argv:
     keep = argv[argv.index("--clips") + 1].split(",")
     CLIPS = {k: v for k, v in CLIPS.items() if k in keep}
@@ -55,15 +65,24 @@ def find(*names):
             return n
     return None
 
+front_v = Vector((0, -1, 0)) if FRONT == "-y" else Vector((0, 1, 0))
+char_left = Vector((0, 0, 1)).cross(front_v)          # his left, Blender world
+_lul = find("LeftUpLeg")
+SWAP = _lul is not None and (AW @ B[_lul].head_local).dot(char_left) < 0
+def side(s):  # source side -> target bone prefix
+    return ({"Left": "Right", "Right": "Left"}[s]) if SWAP else s
+
 T = {  # target bone for each source joint
     "Hips": find("Hips"), "Spine": find("Spine"), "Chest": find("Spine2", "Chest"),
     "Neck": find("Neck"), "Head": find("Head"),
 }
-for s in ("Left", "Right"):
-    for p in ("Shoulder", "Arm", "ForeArm", "Hand", "UpLeg", "Leg", "Foot", "ToeBase"):
-        T[s + p] = find(s + p)
+for s_ in ("Left", "Right"):
+    for p_ in ("Shoulder", "Arm", "ForeArm", "Hand", "UpLeg", "Leg", "Foot", "ToeBase"):
+        T[s_ + p_] = find(side(s_) + p_)
 MID = find("Spine1") if T["Chest"] == "Spine2" else None   # gets half spine, half chest
 report["map"] = dict(T, Spine1_mid=MID)
+report["front"] = FRONT
+report["sides_swapped"] = SWAP
 
 # ---------------------------------------------------------------- weights
 CORE = [v for v in T.values() if v] + ([MID] if MID else [])
@@ -97,7 +116,7 @@ def fix_weights():
     if not zero:
         return
     up = Vector((0, 0, 1))
-    fwd_sign = 1.0 if (head(T["LeftToeBase"]) - head(T["LeftFoot"])).y > 0 else -1.0
+    fwd_sign = front_v.y
     for o in meshes:
         mw = o.matrix_world
         G = {g.name: g for g in o.vertex_groups}
@@ -139,7 +158,10 @@ def fix_weights():
                 fz = head(ft).z
                 if ft in zero and w.get(lg, 0) > 0:
                     moves.append((lg, ft, smooth(fz + 0.05, fz - 0.02, p.z)))
-                if toe in zero:
+                toe_fwd = (head(toe) - head(ft)).dot(front_v) > 0.02
+                if ft in zero and not toe_fwd:      # bogus toe bone at the heel: the foot takes it all
+                    pass
+                if toe in zero and toe_fwd:
                     ty = head(toe).y
                     src = ft if ft not in zero else lg
                     if w.get(src, 0) > 0 or (ft in zero and w.get(lg, 0) > 0):
@@ -172,8 +194,7 @@ report["weights_after"] = weight_counts()
 
 # ---------------------------------------------------------------- retarget
 C = Quaternion((1, 0, 0), math.radians(90))          # glTF -> Blender world
-toe_v = head(T["LeftToeBase"]) - head(T["LeftFoot"])
-FACES_PLUS_Y = toe_v.y > 0                           # source faces -Y in Blender
+FACES_PLUS_Y = FRONT == "+y"                         # source faces -Y in Blender
 F = Quaternion((0, 0, 1), math.pi) if FACES_PLUS_Y else Quaternion()
 report["facing_flip"] = FACES_PLUS_Y
 
@@ -197,7 +218,11 @@ for sj, tb in T.items():
     sv = src_rest(CHILD[sj]) - src_rest(sj)
     ang = math.degrees(tv.angle(sv))
     # spine curve and clavicle slope are the sculpt's own shape: keep them
-    if ang > 8 and any(k in sj for k in ("UpLeg", "Leg", "Foot", "Arm")):
+    if "Foot" in sj and tv.dot(front_v) <= 0:
+        continue                                     # reversed foot bone: no rest alignment
+    # arms are left out: Tripo refits put the wrist joint off the straight
+    # T-pose arm (Leopard King: 29 deg), and aligning to it bends the mesh
+    if ang > 8 and any(k in sj for k in ("UpLeg", "Leg", "Foot")):
         ALIGN[sj] = tv.rotation_difference(sv)
     report.setdefault("rest_diff_deg", {})[sj] = round(ang, 1)
 report["aligned"] = sorted(ALIGN)
@@ -334,9 +359,16 @@ for a in acts:
 arm.animation_data.action = acts[0]
 bpy.context.scene.render.fps = OUT_FPS
 bpy.ops.wm.save_as_mainfile(filepath=OUT_BLEND)
+DECIMATE = float(argv[argv.index("--decimate") + 1]) if "--decimate" in argv else 1.0
+if EXPORT and DECIMATE < 1.0:
+    # very dense Tripo refits are thinned for the show file only (the .blend keeps full detail)
+    for o in meshes:
+        m = o.modifiers.new("show_decimate", "DECIMATE"); m.ratio = DECIMATE
+        o.modifiers.move(len(o.modifiers) - 1, 0)
+    report["export_decimate"] = DECIMATE
 if EXPORT:
     bpy.ops.export_scene.gltf(filepath=EXPORT, export_format="GLB", export_animation_mode="ACTIONS",
                               export_force_sampling=True, export_frame_range=False)
 if REPORT:
     json.dump(report, open(REPORT, "w"), indent=1)
-print("REPORT" + json.dumps({k: report[k] for k in ("weights_before", "weights_after", "aligned", "facing_flip")}), flush=True)
+print("REPORT" + json.dumps({k: report[k] for k in ("weights_before", "weights_after", "aligned", "facing_flip", "sides_swapped")}), flush=True)

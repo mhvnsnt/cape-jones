@@ -99,6 +99,33 @@ for c in T['required_clips']:
         r['cape_poke_fraction'] = worstp
         need(worstp <= T['cape_poke_max_fraction'], '%s: %.1f%% of the upper back pokes through the cape' % (c, worstp * 100))
     res['clips'][c] = {k: round(v, 4) for k, v in r.items()}
+# shoulder/chest squash at high arm raises (Dec 18): skin within radius of each shoulder joint, on frames where that
+# upper arm points more than min_elev above horizontal. Fails if too many triangles collapse or the region loses area.
+SH = T['shoulder']; me.calc_loop_triangles()
+TRI = np.empty(len(me.loop_triangles) * 3, int); me.loop_triangles.foreach_get('vertices', TRI); TRI = TRI.reshape(-1, 3)
+BW = np.array(body.matrix_world)
+def tri_area(c): return 0.5 * np.linalg.norm(np.cross(c[TRI[:, 1]] - c[TRI[:, 0]], c[TRI[:, 2]] - c[TRI[:, 0]]), axis=1)
+def world(c): return c @ BW[:3, :3].T + BW[:3, 3]
+arm.animation_data.action = None
+for pb in arm.pose.bones: pb.matrix_basis.identity()
+sc.frame_set(1); dg.update(); cw0 = world(coords()); A0 = tri_area(cw0) + 1e-12; cen0 = cw0[TRI].mean(1)
+REG = {s: np.linalg.norm(cen0 - np.array(arm.matrix_world @ arm.data.bones[s + 'Arm'].head_local), axis=1) < SH['radius_m'] for s in ('Left', 'Right')}
+res['shoulder'] = {}
+for c in T['required_clips']:
+    if c not in acts: continue
+    f0, f1 = use(c); fr_, ls_, n_ = 0.0, 0.0, 0
+    for f in range(f0, f1 + 1, 2):
+        sc.frame_set(f); hit = []
+        for s in ('Left', 'Right'):
+            pb = arm.pose.bones[s + 'Arm']; d = np.array(arm.matrix_world @ pb.tail) - np.array(arm.matrix_world @ pb.head)
+            if math.degrees(math.asin(d[2] / np.linalg.norm(d))) > SH['min_elev_deg']: hit.append(s)
+        if not hit: continue
+        dg.update(); A = tri_area(world(coords())); n_ += 1
+        for s in hit:
+            m = REG[s]; fr_ = max(fr_, float(np.mean(A[m] / A0[m] < SH['collapse_ratio']))); ls_ = max(ls_, float(1 - A[m].sum() / A0[m].sum()))
+    res['shoulder'][c] = {'raised_frames': n_, 'collapse_fraction': round(fr_, 4), 'area_loss': round(ls_, 4)}
+    need(fr_ <= SH['max_collapse_fraction'], '%s: %.1f%% of shoulder triangles collapse on high arm raises (> %.1f%%)' % (c, fr_ * 100, SH['max_collapse_fraction'] * 100))
+    need(ls_ <= SH['max_area_loss'], '%s: shoulder/chest skin loses %.0f%% of its area on high arm raises (> %.0f%%): squash' % (c, ls_ * 100, SH['max_area_loss'] * 100))
 eyes = meshes.get('CapeJones_Eyes')
 if need(eyes is not None and eyes.data.shape_keys is not None, 'eyes have no shape keys'):
     kb = eyes.data.shape_keys.key_blocks

@@ -40,7 +40,8 @@ def lin(x0, y0, x1, y1, stops):
 
 
 # ---------------- interior ----------------
-INT = dict(window=(1330, 560, 2150, 1230), floor_y=1480, chair_cx=2720)
+INT = dict(window=(1330, 560, 2150, 1230), floor_y=1480, chair_cx=2720,
+           seat_top=1400, seat_sink=50)  # seat base top edge; how far a sitter sinks into the cushion
 
 
 def night_panes(c, x0, y0, x1, y1, t=0.0):

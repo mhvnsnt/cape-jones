@@ -21,7 +21,7 @@ const fail = (m) => { fails.push(m); console.log('FAIL ' + m); };
 const pass = (m) => console.log('pass ' + m);
 
 // A. static scan of the 2D pipeline's own files
-const files2d = ['engine/rig2d.js', 'engine/world2d.js', 'tools/capture2d.mjs'];
+const files2d = ['engine/rig2d.js', 'engine/rig2d_side.js', 'engine/world2d.js', 'tools/capture2d.mjs'];
 const banned = [/from\s+['"][^'"]*three[^'"]*['"]/i, /from\s+['"]gl['"]/, /\bTHREE\b/, /WebGL/, /\.glb\b/i, /\.gltf\b/i, /runtime\.js/, /cameras\.js/];
 for (const f of files2d) {
   const src = fs.readFileSync(path.join(WORLD, f), 'utf8').split('\n').filter((l) => !/^\s*\/\//.test(l)).join('\n');
@@ -89,7 +89,15 @@ const dl = process.argv.includes('--drawlog') ? process.argv[process.argv.indexO
 if (dl) {
   const frames = JSON.parse(fs.readFileSync(dl, 'utf8'));
   let bad = 0;
-  for (const f of frames) for (const m of orderProblems(f.log)) { bad++; if (bad < 5) fail(`C capture frame ${f.frame}: ${m}`); }
+  const sideOrder = (await import(pathToFileURL(path.join(WORLD, 'engine/rig2d_side.js')).href)).SIDE_LAYER_ORDER;
+  for (const f of frames) {
+    // side-view walk frames (engine/rig2d_side.js): pieces must follow SIDE_LAYER_ORDER (cape at the back,
+    // far limbs behind the body, pelvis over the thighs, near arm on top)
+    const probs = f.log && f.log.rig === 'side'
+      ? (f.log.order.join() === sideOrder.join() ? [] : ['side walk drawn out of SIDE_LAYER_ORDER'])
+      : orderProblems(f.log);
+    for (const m of probs) { bad++; if (bad < 5) fail(`C capture frame ${f.frame}: ${m}`); }
+  }
   bad ? fail(`C ${bad} problems in the capture's ${frames.length} frames`) : pass(`C capture: all ${frames.length} frames drawn in order`);
 }
 
