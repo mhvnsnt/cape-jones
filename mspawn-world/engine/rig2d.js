@@ -212,6 +212,12 @@ function drawCape(ctx, im, cx, top, c) {
   }
 }
 
+// NAMED CLIP "weird dance shuffle walk" (Marq, Dec 18 2026: "save that walk as weird dance shuffle
+// walk, not an actual default walk"). It is the front rig's coming-forward walk used for sideways
+// travel: the knee-feet FootIn swap turns the toes away from each other while the knees swing in, so
+// it reads as a dance shuffle, not a walk. Kept only under that name (world.yaml walk_clip_2d), for
+// the gag in the house. The default walk is engine/rig2d_side.js (tools/check_walk2d.mjs).
+//
 // Coming-forward walk keys, owner-corrected (cape-jones-rig/
 // coming-forward-walk-elbow-fix-20261031/build_elbow_fix.py: CONTACT-L
 // corrected, PASSING, CONTACT-R; elbows point out, forearms come back in;
@@ -250,3 +256,8 @@ export function pressPose(t, base = restPose()) {
   p.bob = -4 * up;
   return p;
 }
+
+// The named clip "weird dance shuffle walk" (see the note above WALK_KEYS). walkPose stays as its old
+// name for the front-rig layer gate (tools/check_2d.mjs).
+export const shuffleDanceWalkPose = walkPose;
+export const SHUFFLE_CLIP_NAME = 'weird dance shuffle walk';

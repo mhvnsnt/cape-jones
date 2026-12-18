@@ -18,11 +18,18 @@
    "by": "Marq",
    "words": "Okay, the 3D one is actually really good.",
    "what": "The 3D world as on main at 248f655f3: his Tripo model on the full 52-joint rig, retargeted mocap walk and press, cloth cape, show grade take-over. Every check_3d and check_grade line in 'lines' is now his approved floor, not just current best. His same message asks for the house front, interior decor and a clean idle: those raise the bar, they never lower these lines."
+  },
+  {
+   "approved": "2026-12-18 11:25 CT",
+   "by": "Marq's ask (the 2D walk and his feet)",
+   "words": "His feet should point the way he's walking ... both his feet need to point in that direction and both his knees need to point in that direction.",
+   "what": "The 2D default walk (engine/rig2d_side.js, his own side sheet): both feet and both knees point the travel way, the planted foot is locked on the floor, one foot always down, one facing for head/chest/feet; the front-rig walk kept only as 'weird dance shuffle walk'; his soles sit flush on his feet point with the shadow under him and never up on the room's wall. Locked the turn it was built; his look at it is still to come."
   }
  ],
  "still_works": [
   "node mspawn-world/tools/check_world.mjs",
   "node mspawn-world/tools/check_2d.mjs",
+  "node mspawn-world/tools/check_walk2d.mjs",
   "node mspawn-world/tools/check_3d.mjs",
   "node mspawn-world/tools/check_grade.mjs",
   "node mspawn-world/tools/check_floor.mjs"
@@ -62,6 +69,14 @@
    "const ok2d = /^(cape-jones-rig\\/|production\\/2d-parking-lot\\/).+\\.png$/;",
    "if (n > inside * 0.001) { pixBad++; fail(`D ${name}: collar visible over ${n} torso pixels`); }",
    "n > 500 ? pass(`D self-test: a collar-over-torso build is caught (${n} px)`) : fail('D self-test: the pixel gate did not catch a collar-over-torso build');"
+  ],
+  "mspawn-world/tools/check_walk2d.mjs": [
+   "const TOE_MIN = 0.7, LOCK_PX = 1.5, GROUND_PX = 1.5, KNEE_MIN_PX = 3;",
+   "if (Math.abs(off) > 2.5) out.push(`frame ${f.n} (${f.zone}): soles ${off < 0 ? 'float ' + (-off) : 'sink ' + off} px ${off < 0 ? 'above' : 'below'} his feet point`);",
+   "clips.lot === 'walk' ? pass('B the lot uses the default walk (Marq: \"Then he needs to walk normal.\")') : fail(`B the lot uses \"${clips.lot}\", not the default walk`);",
+   "self.length > 50 ? pass(`A self-test: the old front-rig walk used as the default walk is caught (${self.length} problems)`)",
+   "probs.some((m) => /float/.test(m)) ? pass(`C self-test: the old feet placement is caught floating (${probs.length} frames)`) : fail('C self-test: the ground gate did not catch the old floating feet');",
+   "nPl > 20 && worst <= 1.5 ? pass(`C planted foot holds its place in the world (worst drift ${worst.toFixed(2)} plate px over ${nPl} samples, right and left)`)"
   ]
  }
 }

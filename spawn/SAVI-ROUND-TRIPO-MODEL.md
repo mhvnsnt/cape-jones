@@ -11,7 +11,7 @@ https://raw.githubusercontent.com/mhvnsnt/cape-jones/main/3d-assets/cape-jones-t
 
 What is in the file:
 - Meshes: `CapeJones_Body` (his own Tripo textures: colour, normal, ORM), `CapeJones_Cape`, `CapeJones_Eyes`, `CapeJones_MouthCavity`, `CapeJones_TeethUpper`, `CapeJones_TeethLower`, `CapeJones_Tongue`.
-- One skeleton, 138 bones: a full humanoid (Hips, Spine, Spine1, Spine2, Neck, Head, Left/Right Shoulder, Arm, ForeArm, Hand, all fingers, UpLeg, Leg, Foot, ToeBase), a `Jaw` bone, and 88 `cape_*` bones that carry the cloth.
+- One skeleton, 140 bones: a full humanoid (Hips, Spine, Spine1, Spine2, Neck, Head, Left/Right Shoulder, Arm, ForeArm, Hand, all fingers, UpLeg, Leg, Foot, ToeBase), Left/Right ShoulderHelper bones (keyed in every clip, they keep the shoulders from squashing when the arms go up), a `Jaw` bone, and 88 `cape_*` bones that carry the cloth.
 - Six animation clips, all in place and looping: `idle`, `walk`, `run`, `wave`, `talk_gesture`, `react_laugh`. They are real motion capture, so the shoulders, spine and hips move, not just the elbows. The cape's cloth motion is baked into each clip, pinned at the collar.
 - Blinks: morph targets `blink_L` and `blink_R` on `CapeJones_Eyes` (0 open, 1 shut).
 - Mouth: rotate the `Jaw` bone about its local X axis by a negative angle to open (about -6° half open, -12° wide). The talk and laugh clips already move it. The mouth has a dark cavity, teeth and a tongue inside.

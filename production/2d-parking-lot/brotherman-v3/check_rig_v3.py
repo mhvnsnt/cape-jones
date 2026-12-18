@@ -22,14 +22,16 @@ FLOOR = {
     "pieces": 15,
     "mouths": ["rest", "closed", "smile", "A", "E", "O", "TH"],
     "eyelids": ["open", "half", "closed"],
-    "swaps": ["HandL_point"],
+    "swaps": ["HandL_point", "Head_fullhair", "Head_bandana"],
     "shoulder_rise_max_px": 12,
     # mustache close-up (round 2): horseshoe plate gone, sides are hair
     # (the raw concept scores plate 1946 px, 10 nail holes, strands 2.29, square heels)
     "mustache_plate_px_max": 30,          # today 6
     "mustache_nail_holes_max": 0,         # today 0
     "mustache_strand_aniso_min": 3.5,     # today 4.25 (edges across strands / along them)
-    "mustache_tip_taper_max": 0.35,       # today 0.25 (tip width / mid-side width)           # arms-down pose: deltoid may not spike up (today 9; the old trap tip rose 100+)
+    "mustache_tip_taper_max": 0.35,       # today 0.25 (tip width / mid-side width)
+    "mustache_tip_smudge_px_max": 140,    # round 2b: grey smear where the heels were (blended inpaint 206, two-layer 111)
+    "swap_talk_offset_px_max": 0,         # a talking swap head lands exactly where the swap head does           # arms-down pose: deltoid may not spike up (today 9; the old trap tip rose 100+)
 }
 CONCEPT_SHA = "8879ad707b12"              # brotherman-v3-exact-bald-top.webp (BROTHERMAN.md)
 ORDER_RULE = [  # (lower layer, upper layer) pairs, 2D-RIG-LAYER-ORDER family
@@ -38,6 +40,28 @@ ORDER_RULE = [  # (lower layer, upper layer) pairs, 2D-RIG-LAYER-ORDER family
     ("UpperArmR", "ForearmR"), ("ForearmR", "HandR"), ("UpperArmL", "ForearmL"),
     ("ForearmL", "HandL"), ("Torso", "Head"), ("HandL", "Head"), ("HandR", "Head")]
 fails = []
+APPROVED = os.path.join(HERE, "APPROVED-FLOOR.json")
+
+
+def floor_not_lowered():
+    """The owner approved Rig Jones 3 on 2026-12-18 11:23 CT. APPROVED-FLOOR.json
+    holds the floor at each approval; the FLOOR in this file may only be the
+    same or stricter."""
+    if not os.path.exists(APPROVED):
+        check(False, "APPROVED-FLOOR.json present")
+        return
+    ap = json.load(open(APPROVED))["floor"]
+    for k, v in ap.items():
+        cur = FLOOR.get(k)
+        if isinstance(v, list):
+            ok = cur is not None and set(v) <= set(cur)
+        elif k.endswith("_max"):
+            ok = cur is not None and cur <= v
+        elif k.endswith("_min"):
+            ok = cur is not None and cur >= v
+        else:
+            ok = cur == v
+        check(ok, "floor %s not lowered below approved (%s vs %s)" % (k, cur, v))
 
 
 def check(ok, msg):
@@ -47,6 +71,7 @@ def check(ok, msg):
 
 
 def main():
+    floor_not_lowered()
     r = Rig()
     spec = r.spec
     src_path = os.path.join(HERE, spec["source"])
@@ -107,9 +132,20 @@ def main():
         check(s is not None and os.path.exists(os.path.join(HERE, s["file"])), "swap %s present" % sw)
         if s:
             im = Image.open(os.path.join(HERE, s["file"]))
-            x0, y0 = s["offset"]; wx, wy = J["wrist_" + s["piece"][-1]]
+            x0, y0 = s["offset"]
+            if s["piece"] == "Head":
+                wx, wy = J["neck"]
+                # a head swap may never open a hole where the rig's Head was
+                hp = P["Head"]; hx, hy = hp["offset"]
+                ha = np.array(Image.open(os.path.join(HERE, hp["file"])).getchannel("A")) > 128
+                sa = np.zeros((H, W), bool); ss = np.array(im.getchannel("A")) > 128
+                sa[y0:y0 + ss.shape[0], x0:x0 + ss.shape[1]] = ss[:H - y0, :W - x0]
+                holes = (ha & ~sa[hy:hy + ha.shape[0], hx:hx + ha.shape[1]]).sum()
+                check(holes == 0, "swap %s covers the whole rig head (%d px open)" % (sw, holes))
+            else:
+                wx, wy = J["wrist_" + s["piece"][-1]]
             check(x0 - 40 <= wx <= x0 + im.size[0] + 40 and y0 - 40 <= wy <= y0 + im.size[1] + 40,
-                  "swap %s sits on the %s wrist pivot" % (sw, s["piece"]))
+                  "swap %s sits on the %s pivot" % (sw, s["piece"]))
 
     # mustache close-up (owner 2026-12-18 11:23 CT: "make it look like hair ...
     # like the top of his mustache"). Checks the rig's own rest render.
@@ -138,9 +174,24 @@ def main():
         rows = np.nonzero(col.any(1))[0]
         mid = col[470].sum(); low = col[rows.max() - 3].sum()
         check(low <= FLOOR["mustache_tip_taper_max"] * mid, "mustache close-up: %s side ends in hair tips (width %d at tip vs %d mid)" % (side, low, mid))
+    # where the old square heels were: skin and jaw ink only, no grey smear
+    zone = mus_region & ~ndi.binary_dilation(mus_hair, iterations=2)
+    lum3 = rest.astype(int).sum(-1) / 3
+    smudge = int(((lum3 > 40) & (lum3 < 110) & zone).sum())
+    check(smudge <= FLOOR["mustache_tip_smudge_px_max"], "mustache close-up: %d grey smear px under the tips <= %d" % (smudge, FLOOR["mustache_tip_smudge_px_max"]))
     band = (yy >= 395) & (yy <= 418) & (xx > MU.TOP_X[0] + 6) & (xx < MU.TOP_X[1] - 6)
     band_d = np.abs(fixed.astype(int) - raw.astype(int)).sum(-1)[band].mean()
     check(band_d <= 1.0, "mustache top stays as drawn (mean change %.2f)" % band_d)
+
+    # a talking swap head (mouth/lids drawn on it) is passed as (image, offset)
+    # and must land exactly where the named swap does
+    for sw in [k for k in FLOOR["swaps"] if k.startswith("Head")]:
+        s = spec["swaps"][sw]
+        sim = Image.open(os.path.join(HERE, s["file"])).convert("RGBA")
+        c1 = Image.new("RGBA", (W, H), (0, 0, 0, 0)); r.draw(c1, {}, at=tuple(J["waist"]), swaps={"Head": sw}, only=["Head"])
+        c2 = Image.new("RGBA", (W, H), (0, 0, 0, 0)); r.draw(c2, {}, at=tuple(J["waist"]), swaps={"Head": (sim, tuple(s["offset"]))}, only=["Head"])
+        d = int((np.abs(np.array(c1, int) - np.array(c2, int)).max(-1) > 2).sum())
+        check(d <= FLOOR["swap_talk_offset_px_max"], "talking %s lands on the swap's own offset (%d px off)" % (sw, d))
 
     # pose stress: arms down must not lift a deltoid tip above its rest height
     def top_of(pose, piece):
