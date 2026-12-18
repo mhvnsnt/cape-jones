@@ -95,3 +95,19 @@ parking lot as one space, the LED remote changing the light as the first mechani
 > - Cloth cape: 0%. A real cloth cape pinned at the collar comes after the skeleton.
 >
 > The 3D won't reach you until its gate shows the shoulders, clavicles, spine and hips actually moving.
+
+## 2026-12-18 — Marq (relayed from the main chat, verbatim)
+
+> "Yeah, all the stuff that's clean to push, all the work that's on your computer, don't every turn push it, don't hold anything hostage, get it merged into main cleanly, and don't fuck up any work. And do that for all the conversations and all the repos."
+
+Read with his standing rule: push every turn. This thread pushes and merges all clean work each turn.
+
+## 2026-12-18 — Marq (relayed, verbatim)
+
+> "Okay, that's cool and all, but this is the thing. We have we have a Cape Jones model that I made with Tripo 3D if you can get it rigged and set up good and Savvy and SAVI and then Spawn, or pretty much make the Cape Jones in there that they made look more like the Tripo 3D GLB, higher quality, more detailed and less simply made. If you can go find that and either get that file to them for them to use correctly, and they'll need to give it a mouth and mouth cavity and make it blink and all that, which they probably can do easier on the thing they made if they want to try and make theirs match the quality and level of mine. Well, it really just depends, I don't really know which one's easier or which one's the better route, but you get what I'm saying."
+
+### What this thread did (3D, in progress)
+
+- Found it: `CapeJones_Body` in `3d-assets/cape-jones-rig/cape_jones_rigged_w5r_clean.blend` is his Tripo model (material `tripo_material_*`, 910,374 verts), already skinned to the fixed 85-bone rig (52 deform bones, Nov 10 arm fix).
+- `tools/retarget_cmu_clips.py`: real CMU mocap retargeted onto that rig with the repo's `cj_retarget.py` (walk 02_01, upright idle 140_06, right-arm reach 13_14 as the remote press layer). Clavicles follow the source clavicles; hips, spine and chest rotate.
+- `tools/export_cape_jones_full.py` -> `assets/cape-jones-full.glb` + `assets/cape-jones-cloth.json`: his Tripo body (decimated to 55,656 verts, smooth), his own Tripo cape shell cut out as its own mesh (156 islands, repo island rule) so cloth drives it instead of thigh weights; proxy cloth grid 28x15 pinned at the collar; collision capsules measured from his mesh. For the Spawn thread: this GLB is his Tripo model on the full rig, so it doesn't need rigging twice.
