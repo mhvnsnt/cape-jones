@@ -370,6 +370,26 @@ Files: `production/2d-parking-lot/brotherman-v3/` (make_parts_v3.py, make_swaps_
 
 Files: `production/2d-parking-lot/clean-rig-cut/` (color_key.py, check_color_key.py, run_gates.sh, APPROVED-FLOOR.md, make_track.py, make_deliverables.py, purple-lot-2d-rig-cut-v4.mp4, deliverables/, proof-v4/, blender/ with bl_cutout_rig.py, the .blend, pieces/, export_tahoma_xdts.py and tahoma/), CLEAN-RIG-CUT.md "Round 4".
 
+## 2026-12-18 — Turnaround 2D rig round 3 — Marq (relayed), verbatim
+
+**Marq (2026-12-18 17:15 UTC, relayed to the turnaround thread):**
+> Okay, the turn test. I can see you have all the pieces and you have a good idea with the rig. Go pull in the top level industry standard stuff to wire up and pull in and use to place all the pieces correctly. Like, okay, from the front, when you turn his head left and right, that was good. And then when he was facing front, but when you started to turn his body, audit those and look at how it's off, how you start to get it off center, how you start to get it not lined up. And then even from the back side, you have his arms like they're bent back and folded behind him over his cape when they're supposed to be out to the side of him. And then his cape would have been the top layer, but his arms, you would have saw his arms just out to his side. You did a lot of things wrong. At the 3/4 angle, you have him like falling over, looking like he's got like some type of dysplasia or like, goddamn, what you call it when those people are like all crippled and stuff like. And I don't want to h[...]
+
+**Marq (2026-12-18 17:17 UTC, relayed):**
+> Make sure you're getting all this work pushed to the repo every turn and merged into main so you don't hold any work hostage. And same for all the other lanes and conversations. I don't want any work held hostage on your computer from the repos or kept out of main. Everything needs to be cleanly merged in and got into the repos and into main.
+
+**Coordinator note to the turnaround thread (2026-12-18 17:34 UTC):** the back view reads bulkier and wider than the front and the hood narrows to a thin neck; match shoulder width and head size to the front and add a proportion check across all angles; fix the side cape reading as a scarf; then mouths on turned heads and the Grease Pencil / Tahoma2D export.
+
+**Marq (2026-12-18 17:37 UTC, relayed):**
+> Okay, the new turn test, you messed up the head turns. The head turns, I told you the head turns were perfect. Now you have them off. What are you doing wrong? Pull in industry standard stuff to make a gate and to fix that. Also, why do the pieces look different? Why didn't you save the second set of pieces and save the first set of pieces? But why didn't you just use the first set of pieces and correct them? Why did you make a whole new second set of pieces? And it still wasn't perfect, but it's okay for us to have these multiple different rig pieces of them. But I liked the colors and the look on the first one. The second one's good too. I actually like them both. They're not too bad. They're just two slightly different white colors on the suit. But like, they're both good, but neither one of them was perfect on all the angles. You need to perfect them both. And you need to get the head turn, when he turned his head from side to side, perfected like it was on the first one. I didn't want you to change that. You actually broke it.
+
+(The relay cut the 17:15 message where `[...]` appears.)
+
+**Root cause (one line):** round 2 swapped the head turn's 3/4 head for the model-sheet head (which carried a piece of cape) and re-registered the front body, so every head-turn frame moved; fix = set A's head path restored and gated pixel for pixel against the approved round 1 frames.
+
+**Claude (turnaround thread, round 3):** Head turn restored exactly (0 px off round 1 at every head angle, gated). Both piece sets kept as named rig sets: set A = round 1 pieces, set B = model-sheet pieces; both pass the same floor. Back view now matches the front (arm span, stance, shoulder line, skull width within 5%, 50 px of arm outside the cape each side); side cape hangs from the shoulders instead of flying like a scarf; set B's 3/4-back head was 28% too big and is now sized to the 3/4-front skull with a neck. Controller page has a set A / set B button and matches the rig within 1 px. Proof in `cape-jones-rig/turnaround-rig-20261218/proof/round3/` (round 1 vs fixed head-turn side by side, turn tests and angle sheets for both sets, proportion and centre-line audits). Floor raised in `check_turnaround.py`; process in `TURNAROUND-RIG.md`.
+
+Files: `cape-jones-rig/turnaround-rig-20261218/` (turnaround_rig.py, check_turnaround.py, export_viewer.py, make_turn_test.py, make_round3_proof.py, parts/head_Q_clean.png, approved/round1-head-turn/, viewer/A, viewer/B, proof/round3/, TURNAROUND-RIG.md).
 ## 2026-12-18 — Purple Lot v4 floor + Marq's voice line (v5) — Marq (relayed), verbatim
 
 **Marq (2026-12-18 17:36 UTC, relayed to the Purple Lot thread):**
@@ -417,6 +437,11 @@ Okay, the cold open pensive window video is really good. The rigs and characters
 
 **Claude (cold-open thread, round 3):** Hands now sit on his wrists as real joints: clean forearm pieces from the sitting rig, two-bone IK (shoulder, elbow, wrist, elbows down), and each hand pinned to its forearm cuff, so the gap is 0 px on every frame. He sits in the cushion now, 70 px higher. Dancers redrawn with continuous shaded limbs and turn their heads to him on the scratch; the eye insert is traced from his own head piece. The window and silhouette colours you approved are locked as a floor (`APPROVED-FLOOR.json`). Gate 25/25, merged to main. Next: dancer concept sheets and the three outfits, then the house upgrade.
 
+## 2026-12-18 — BROTHERMAN Rig Jones 3, round 3 (3/4 kit, mustache points)
+
+**Marq (2026-12-18 17:23 UTC, re-sent to the Brotherman thread 17:47 UTC, verbatim, logged in full above):** "Oh yeah, push that as the next Rick Jones version of him, the accepted one. Also, why does his mustache look like it's turning into a literal horseshoe? ... You can generate new rig pieces, like new clean alpha FLA pieces of hands, arms, pretty much like full rig pieces, how we're making the Rig Jones and the full gumball, different angled rig and different size, doing different things ..."
+
+**Claude (Brotherman rig thread, round 3):** Mustache sides now end in one clean tapered point each, with volume shading and strand strokes flowing from the top (gate: one point per tip; grey smear 68, floor 100). New 3/4 view kit (`production/2d-parking-lot/brotherman-v3/view34/`), cut from his v4 concept: 8 pieces, rest pose matches the concept (diff 1.70), ball shoulders, every joint gated at both ends of its range for loose bits, holes and dark wedges. The image-model route for flex arms and open/grab hands (sending his concept to a hosted model) was stopped by a safety check and waits on Marq's yes; nothing was sent.
 **Marq (2026-12-18 17:42 UTC, cape-jones chat, on the cold open round 3 cut, verbatim):**
 Okay, the hands are a little too small scale. They're like 75 or 60% of the scale they need to be. And also which arm is it? Because it's his left arm, but it's my right. They should kind of be like going towards each other at a triangle. You have them kind of paralleling each other. They're supposed to be triangling just like the hands, like going towards each other to make the triangle. So you're slopping it up, man. You're getting some things positioned wrong, and it's slopping up a lot of the stuff. So you need to fix that again, and then resend it to me after you fix that.
 
