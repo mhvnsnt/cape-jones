@@ -101,11 +101,140 @@ def rot_vec(v, angle):
     return (x * math.cos(a) + y * math.sin(a), -x * math.sin(a) + y * math.cos(a))
 
 
-SHOULDER = {"L": (430, 445), "R": (670, 445)}      # v7c
-HIP = {"L": (470, 740), "R": (615, 740)}           # v7c
-ARM_PIVOT = (76, 30)                               # shoulder ball, v7c whole-arm anchor
-ARM_WRIST = (80, 418)                              # end of the gauntlet cuff (measured)
-LEG_PIVOT = {"L": (95, 40), "R": (100, 40)}
+SHOULDER = {"L": (430, 445), "R": (670, 445)}      # v7c / Nov 1 rig of record
+HIP = {"L": (470, 740), "R": (615, 740)}           # v7c / Nov 1 rig of record
+
+# ---------------------------------------------------------------- the 2D rig
+# Two-piece limbs (the Nov 1 rig of record: upper arm + forearm + hand,
+# thigh + shin), socket-cut from the sliced one-piece art along the joint
+# ball's OWN outline circle (V3 swap-system method, docs/V3-SWAP-SYSTEM.md,
+# HANDOFF rule 9): the ball belongs to the lower piece, the upper piece ends
+# in a concave socket of the same circle. No caps, no discs, nothing added.
+# Ball circles fitted from these exact files (RANSAC + Kasa on the ball's
+# dark outline, RMS 0.85-0.86 px; fit script: check_layer_order.py --fit).
+LIMB = {
+    # name: (src, shoulder/hip anchor, joint ball (cx, cy, r), wrist row or None)
+    "arm_L": ("Arm_Front", (76, 30), (59.7, 223.1, 32.0), 410),
+    "arm_R": ("Arm_Back", (76, 30), (99.7, 221.9, 31.4), 410),
+    "leg_L": ("Leg_Front", (77, 40), (92.0, 301.2, 37.3), None),
+    "leg_R": ("Leg_Back", (84, 40), (104.4, 300.7, 38.6), None),
+}
+SEAM = 2.0      # upper piece runs this far under the ball so no seam opens on rotation
+
+
+def _wrist_x(alpha, row):
+    xs = np.nonzero(alpha[row] > 128)[0]
+    return (xs.min() + xs.max()) / 2.0
+
+
+def clean_edge(a, band=3, close=11):
+    """The slices have a broken outline in places: a see-through gap between
+    the gauntlet's white edge and its black line, and stray light specks
+    outside it. Once a piece rotates over the white suit that reads as a
+    dashed, broken edge. Fix: the piece's own silhouette (gaps closed) gets
+    a solid ink band `band` px wide at its edge, and the art sits inside it.
+    Nothing is added beyond the outline the art already draws."""
+    alpha = a[..., 3] > 0
+    m = Image.fromarray((alpha * 255).astype(np.uint8))
+    sil = np.array(m.filter(ImageFilter.MaxFilter(close)).filter(ImageFilter.MinFilter(close))) > 0
+    inner = np.array(Image.fromarray((sil * 255).astype(np.uint8)).filter(
+        ImageFilter.MinFilter(2 * band + 1))) > 0
+    out = np.zeros_like(a)
+    out[sil] = (14, 12, 16, 255)
+    keep = alpha & inner
+    out[keep] = a[keep]
+    out[keep, 3] = 255
+    return out
+
+
+_limbs = {}
+
+
+def limb_pieces(key):
+    """Upper / lower (/ hand) pieces at figure scale, plus their pivots in
+    each piece's own pixels. Split at figure scale so the cut is exact."""
+    if key in _limbs:
+        return _limbs[key]
+    src, anchor, (bx, by, br), wrist = LIMB[key]
+    im = sl(src)
+    a = clean_edge(np.array(im))
+    Hh, Ww = a.shape[:2]
+    yy, xx = np.mgrid[0:Hh, 0:Ww]
+    cx, cy, r = bx * S, by * S, br * S
+    dist = np.sqrt((xx - cx) ** 2 + (yy - cy) ** 2)
+    lower_owns = (dist <= r) | (yy > cy)
+    upper_owns = ~((dist <= r - SEAM) | (yy > cy + SEAM))
+    up = a.copy(); up[~upper_owns] = 0
+    lo = a.copy(); lo[~lower_owns] = 0
+    out = {"upper": Image.fromarray(up), "anchor": (anchor[0] * S, anchor[1] * S),
+           "joint": (cx, cy)}
+    if wrist is not None:
+        wy = wrist * S
+        wx = _wrist_x(a[..., 3], round(wy))
+        hand = a.copy(); hand[yy < wy] = 0
+        lo[yy >= wy + SEAM] = 0            # forearm ends at the cuff
+        out["hand"] = Image.fromarray(hand)
+        out["wrist"] = (wx, wy)
+    out["lower"] = Image.fromarray(lo)
+    _limbs[key] = out
+    return out
+
+
+def place(piece, pivot_in_piece, dest, angle):
+    """A full-canvas layer with `piece` placed so its pivot lands on `dest`,
+    rotated `angle` degrees about it (PIL sign: + = counter-clockwise)."""
+    layer = Image.new("RGBA", (CW, CH), (0, 0, 0, 0))
+    layer.paste(piece, (round(dest[0] - pivot_in_piece[0]), round(dest[1] - pivot_in_piece[1])), piece)
+    if angle:
+        # rotate premultiplied, so transparent pixels can't bleed a dark fringe
+        # into the edge of the piece
+        pm = layer.convert("RGBa").rotate(angle, center=dest, resample=Image.BICUBIC)
+        layer = pm.convert("RGBA")
+    return layer
+
+
+def chain(key, root, a_upper, a_lower, a_hand=0.0):
+    """Forward kinematics for one two-piece limb. Returns the layers and the
+    joint positions. The lower piece inherits the upper's rotation; a_lower
+    is the bend at the elbow/knee, a_hand the bend at the wrist."""
+    L = limb_pieces(key)
+    ax, ay = L["anchor"]
+    jx, jy = L["joint"]
+    v = rot_vec((jx - ax, jy - ay), a_upper)
+    joint = (root[0] + v[0], root[1] + v[1])
+    upper = place(L["upper"], L["anchor"], root, a_upper)
+    lower = place(L["lower"], L["joint"], joint, a_upper + a_lower)
+    res = {"upper": upper, "lower": lower, "joint": joint}
+    if "hand" in L:
+        wx, wy = L["wrist"]
+        w = rot_vec((wx - jx, wy - jy), a_upper + a_lower)
+        wrist = (joint[0] + w[0], joint[1] + w[1])
+        res["wrist"] = wrist
+        res["arm_angle"] = a_upper + a_lower
+        res["hand"] = place(L["hand"], L["wrist"], wrist, a_upper + a_lower + a_hand)
+    return res
+
+
+# The 2D rig's layer order, bottom to top. Owner's own words, 2026-10-31
+# (cape-jones-rig/CAPE-LAYER-CORRECTION-20261031.md: "Cape_Collar OVER
+# Cape_Back_Main. Torso_Chest OVER Cape_Collar."), the compositing template
+# (cape-jones-rig/compositing-templates.md) and the Nov 1 rig of record
+# (cape-jones-rig/dance-arm-snap-20261031/build_arm_snap.py). The cape
+# collar is on the BACK side of the torso: only the shoulder band peeks out.
+# check_layer_order.py fails the build if this ever changes.
+LAYER_ORDER = [
+    "Cape_Back_Main",
+    "leg_upper", "leg_lower",
+    "arm_upper",
+    "Pelvis",
+    "Cape_Collar",
+    "Torso_Chest",
+    "Belt_Overlay",
+    "arm_lower", "hand",
+    "Neck", "Head_Front",
+]
+SNAP_PX = 1000   # ARM-FRONT-SNAP-RULE: a forearm over the chest by more than this
+                 # draws its whole arm chain above the torso
 
 
 def cape_warp(cape, sweep, flare, lift):
@@ -137,59 +266,83 @@ def cape_warp(cape, sweep, flare, lift):
     return out, pad_x
 
 
-def figure(p):
-    """Assemble Rig Jones on the clean-sliced parts. p = pose dict."""
+def figure(p, tint=None, order_log=None):
+    """Assemble Jones on the 2D rig in LAYER_ORDER. p = pose dict.
+    tint: {layer name: rgb} paints a layer a flat colour (used by the layer
+    check). order_log: a list that receives each layer name as it is drawn."""
     c = Image.new("RGBA", (CW, CH), (0, 0, 0, 0))
     bx, by = p.get("root_x", 0), p.get("breath", 0)
 
-    # cape (behind everything), one deforming piece pinned at the collar
+    def put(name, layer):
+        if tint and name in tint:
+            arr = np.array(layer)
+            arr[..., :3][arr[..., 3] > 0] = tint[name]
+            layer = Image.fromarray(arr)
+        c.alpha_composite(layer)
+        if order_log is not None:
+            order_log.append(name)
+
+    def body(name, top, scale=S, dx=0):
+        img = sl(name, scale)
+        layer = Image.new("RGBA", (CW, CH), (0, 0, 0, 0))
+        layer.alpha_composite(img, (round(550 + bx + dx - img.size[0] / 2), round(top + by)))
+        return layer
+
+    # 1 cape back: one deforming piece, top pinned at the shoulders
     cape = sl("Cape_Back_Main")
     warped, pad = cape_warp(cape, p["cape_sweep"], p["cape_flare"], p["cape_lift"])
-    cx0 = 550 + bx - cape.size[0] / 2 - pad
-    c.alpha_composite(warped, (round(cx0), round(410 + by * 0.5)))
+    layer = Image.new("RGBA", (CW, CH), (0, 0, 0, 0))
+    layer.alpha_composite(warped, (round(550 + bx - cape.size[0] / 2 - pad), round(410 + by * 0.5)))
+    put("Cape_Back_Main", layer)
 
-    def at(img, top_center_y, dx=0, dy=0):
-        c.alpha_composite(img, (round(550 + bx + dx - img.size[0] / 2), round(top_center_y + by + dy)))
+    # 2 legs: thigh then shin (the knee ball sits on the shin)
+    legs = {}
+    for side in ("R", "L"):
+        hip = (HIP[side][0] + bx * 0.3, HIP[side][1])
+        legs[side] = chain("leg_" + side, hip, p.get("thigh_" + side, 0), p.get("shin_" + side, 0))
+    for side in ("R", "L"):
+        put("leg_upper", legs[side]["upper"])
+        put("leg_lower", legs[side]["lower"])
 
-    # legs, feet planted (hip pivots), drawn behind the pelvis
-    for side, name in (("R", "Leg_Back_CLEAN"), ("L", "Leg_Front_CLEAN")):
-        leg = sl(name)
-        pv = (LEG_PIVOT[side][0] * S, LEG_PIVOT[side][1] * S)
-        rotate_about(leg, pv, p.get("leg_" + side, 0), (HIP[side][0] + bx * 0.3, HIP[side][1]), c)
+    # 3 arms: work out both chains, then decide the front-snap per side
+    lift = p.get("shoulder_lift", {})
+    arms = {}
+    for side in ("R", "L"):
+        sh = (SHOULDER[side][0] + bx, SHOULDER[side][1] + by - lift.get(side, 0))
+        arms[side] = chain("arm_" + side, sh, p["upper_" + side], p["fore_" + side], p.get("wrist_" + side, 0))
+    torso_alpha = np.array(body("Torso_Chest", 400))[..., 3] > 0
+    snap = {s: int(((np.array(arms[s]["lower"])[..., 3] > 0) & torso_alpha).sum()) > SNAP_PX for s in arms}
+    for side in ("R", "L"):
+        if not snap[side]:
+            put("arm_upper", arms[side]["upper"])
 
-    at(sl("Pelvis"), 680)
-    at(sl("Torso_Chest"), 400)
-    at(sl("Belt_Overlay"), 670)
+    # 4 pelvis, 5 cape collar (BACK layer), 6 torso over it, 7 belt
+    put("Pelvis", body("Pelvis", 680))
+    put("Cape_Collar", body("Cape_Collar", 370))
+    put("Torso_Chest", body("Torso_Chest", 400))
+    put("Belt_Overlay", body("Belt_Overlay", 670))
 
-    # arms: ONE piece each, pivot at the shoulder ball, in front of the torso; the top of
-    # the piece tucks under the cape collar, which is drawn after it
-    wrists = {}
-    for side, name in (("R", "Arm_Back"), ("L", "Arm_Front")):
-        arm = sl(name)
-        pv = (ARM_PIVOT[0] * S, ARM_PIVOT[1] * S)
-        sh = (SHOULDER[side][0] + bx, SHOULDER[side][1] + by)
-        ang = p["arm_" + side]
-        rotate_about(arm, pv, ang, sh, c)
-        v = ((ARM_WRIST[0] - ARM_PIVOT[0]) * S, (ARM_WRIST[1] - ARM_PIVOT[1]) * S)
-        rv = rot_vec(v, ang)
-        wrists[side] = ((sh[0] + rv[0], sh[1] + rv[1]), ang)
+    # 8 forearms and hands (front side of the body)
+    for side in ("R", "L"):
+        A = arms[side]
+        if snap[side]:
+            put("arm_upper", A["upper"])
+        put("arm_lower", A["lower"])
+        if side == "L" and p.get("remote"):
+            hand = v2("remote_small", 0.52)
+            hw, hh = hand.size
+            # remote_small: wrist at bottom-centre, fingers up; turn it 180 deg so
+            # its wrist sits on the forearm's cuff and the fingers are at the far end
+            put("hand", place(hand, (hw * 0.46, hh * 0.98), A["wrist"], A["arm_angle"] + 180))
+        else:
+            put("hand", A["hand"])
 
-    at(sl("Cape_Collar"), 370)
-
-    # remote hand laid on top of the arm's own fist, wrist-to-wrist
-    if p.get("remote"):
-        (wx, wy), ang = wrists["L"]
-        hand = v2("remote_small", 0.52)
-        hw, hh = hand.size
-        # remote_small: wrist at bottom-centre, fingers up. The arm runs
-        # shoulder->fist downward, so turn the hand 180 deg to put its wrist
-        # on the arm's wrist and its fingers at the far end.
-        rotate_about(hand, (hw * 0.46, hh * 0.98), ang + 180, (wx, wy - 6 * S), c)
-
-    # neck + head (nod rotates about the skull base)
+    # 9 neck, 10 head (nod moves the head layer)
     head_layer = Image.new("RGBA", (CW, CH), (0, 0, 0, 0))
     neck = sl("Neck", 1.0)
     head_layer.alpha_composite(neck, (round(550 + bx - neck.size[0] / 2), round(360 + by)))
+    put("Neck", head_layer)
+    head_layer = Image.new("RGBA", (CW, CH), (0, 0, 0, 0))
     head = sl("Head_Front").copy()
     hd = ImageDraw.Draw(head)
     sc = S
@@ -209,13 +362,9 @@ def figure(p):
         m = sl(mouth, 0.34)
         head.alpha_composite(m, (round(head.size[0] / 2 - m.size[0] / 2), round(128 * sc - m.size[1] / 2)))
     hx = 550 + bx + p.get("head_x", 0)
-    head_layer.alpha_composite(head, (round(hx - head.size[0] / 2), round(250 + by + p.get("head_y", 0))))
-    nod = p.get("nod", 0)
-    if nod:
-        shifted = Image.new("RGBA", (CW, CH), (0, 0, 0, 0))
-        shifted.alpha_composite(head_layer, (0, round(nod)))
-        head_layer = shifted
-    c.alpha_composite(head_layer)
+    head_layer.alpha_composite(head, (round(hx - head.size[0] / 2),
+                                      round(250 + by + p.get("head_y", 0) + p.get("nod", 0))))
+    put("Head_Front", head_layer)
     return c
 
 
@@ -260,10 +409,21 @@ FIG_TOP, FIG_FEET = 248, 1338       # on the figure canvas
 def pose_at(f):
     """Pose for drawing frame f (already snapped to twos)."""
     breath = 2.2 * math.sin(2 * math.pi * f / 46.0)
-    armL = track([(1, -5), (84, -5), (112, 9), (121, 9), (150, -152), (168, -148),
-                  (206, -150), (312, -146), (346, -5), (480, -5)], f)
-    armL += 1.6 * math.sin(2 * math.pi * f / 37.0)
-    armR = 6 + 1.4 * math.sin(2 * math.pi * (f + 9) / 41.0)
+    # screen-left arm holds the remote. Elbow bends: the forearm swings up to
+    # bring the remote in front of the chest (f84-112), then the whole arm goes
+    # up and over (f121-150), forearm trailing the upper arm by a few frames.
+    upL = track([(1, -6), (84, -6), (104, 10), (121, 12), (146, -150), (168, -146),
+                 (206, -148), (312, -144), (340, -40), (352, -6), (480, -6)], f)
+    foL = track([(1, 10), (84, 10), (112, 118), (124, 118), (138, 40), (152, -6),
+                 (168, -10), (206, -12), (312, -8), (336, 70), (348, 30), (360, 10), (480, 10)], f)
+    upL += 1.6 * math.sin(2 * math.pi * f / 37.0)
+    foL += 2.0 * math.sin(2 * math.pi * (f - 5) / 37.0)
+    upR = 7 + 1.4 * math.sin(2 * math.pi * (f + 9) / 41.0)
+    foR = -9 + 1.8 * math.sin(2 * math.pi * (f + 4) / 41.0)
+    # shoulder rises with the raise (no locked shoulder)
+    liftL = 9.0 * smooth((-(upL) - 20) / 120.0)
+    # weight on the back leg, knees soft, feet stay put (thigh/shin cancel)
+    sway = 1.2 * math.sin(2 * math.pi * f / 46.0)
     # cape leads the arm (cape-first gag): its sweep starts ~6 frames early
     sweep = track([(1, 0.0), (80, 0.0), (100, 0.04), (112, -0.03), (115, -0.10),
                    (136, -0.34), (150, -0.26), (168, -0.22), (206, -0.16),
@@ -273,7 +433,9 @@ def pose_at(f):
                    (206, 0.24), (312, 0.18), (346, 0.04), (372, 0.0)], f)
     lift = track([(1, 0.0), (114, 0.0), (134, 0.20), (160, 0.12), (206, 0.08),
                   (312, 0.06), (346, 0.0)], f)
-    p = dict(breath=breath, arm_L=armL, arm_R=armR, cape_sweep=sweep,
+    p = dict(breath=breath, upper_L=upL, fore_L=foL, upper_R=upR, fore_R=foR,
+             shoulder_lift={"L": liftL}, thigh_L=-1.5 + sway, shin_L=1.5 - sway,
+             thigh_R=1.0 + sway, shin_R=-1.0 - sway, cape_sweep=sweep,
              cape_flare=flare, cape_lift=lift, remote=f >= 112, mouth=None, eyes="white")
     if 313 <= f <= 379:
         p["head_x"] = track([(313, 0), (324, -6), (340, -6), (352, 5), (366, 5), (379, 0)], f)

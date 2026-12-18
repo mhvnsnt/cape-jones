@@ -54,3 +54,32 @@ No Cartoon Network file was opened for this cut.
   installed in this computer).
 - **Silent:** "ah, that's better" is the owner's recorded voice only, never synthesized; no track yet.
 - **Background cars:** the plate keeps its parked cars (board continuity note).
+
+---
+
+# Round 2 — 2026-12-14/15: 2D rig + cape collar layer fix
+
+Owner's correction (verbatim in TEAM-CONVERSATION.md): the 2D shots must use
+the 2D rig, and the cape collar was layered over the torso when it belongs on
+the back layer.
+
+What changed:
+- **Rig:** the Nov 1 2D rig of record — two-piece limbs (upper arm + forearm +
+  hand, thigh + shin) from `cape-jones-rig/sliced/`, socket-cut at the elbow and
+  knee ball along the ball's own outline (V3 method, no caps). Ball circles
+  re-fitted from these exact files (`check_layer_order.py --fit`, RMS ~0.85 px).
+  Elbows bend now, and the shoulder lifts up to 9 px on the big raise.
+- **Layer order:** `cape-jones-rig/2D-RIG-LAYER-ORDER.md` — collar under the
+  torso. `LAYER_ORDER` in `render_clean_rig_cut.py` follows it.
+- **Gate:** `check_layer_order.py` — PASS on 11 poses across the cut; fails on
+  the old order (23,013 collar pixels over the torso).
+- **Added, named:** a 3 px solid ink band on the edge of each limb piece (the
+  slicer left see-through gaps in the outline that read as a dashed edge once
+  the arm rotates). Pieces rotate premultiplied so no dark fringe appears.
+- **Output:** `purple-lot-2d-rig-cut-v2.mp4` (480f, 1280x720, 24fps, silent),
+  proof in `proof-2d-rig/` incl. `collar-before-after.png`. The round-1 cut
+  stays as the rejected one.
+
+Still open: the shoulder ball shows beside the collar at the top of the raise;
+remote hand image has a flat edge; the half-smile mouth reads as lips; voice
+and track are owner-gated. 3D cut waits on Blender + a full skeleton.
