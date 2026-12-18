@@ -80,6 +80,13 @@ What changed:
   proof in `proof-2d-rig/` incl. `collar-before-after.png`. The round-1 cut
   stays as the rejected one.
 
-Still open: the shoulder ball shows beside the collar at the top of the raise;
-remote hand image has a flat edge; the half-smile mouth reads as lips; voice
+- **Cowl pass (2026-12-18):** when an arm is raised past the shoulder
+  (more than 90 deg), its UPPER piece only is drawn after collar/torso/belt, as
+  `docs/2D-RIG-LAYER-ORDER.md` and `kneefeet_figure.py` say. The forearm stays
+  in its normal pass (a whole-chain cowl is banned). This tucks the shoulder
+  ball under the bicep on the big raise. Proof: `proof-2d-rig/cowl-before-after.png`.
+  The gate now also fails a raised arm whose upper piece is under the collar
+  (checked: it fails f146 and f206 with the cowl pass switched off).
+
+Still open: remote hand image has a flat edge; the half-smile mouth reads as lips; voice
 and track are owner-gated. 3D cut waits on Blender + a full skeleton.

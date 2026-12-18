@@ -42,8 +42,18 @@ at the elbow/knee ball along the ball's own outline (no caps, no discs —
 HANDOFF rule 9, `production/2d-parking-lot/v3/prep_art.py`). Never 3D rig
 pieces or 3D renders in a 2D shot.
 
+## Cowl pass (raised arm)
+
+When an arm is raised past the shoulder (more than 90 deg), draw its UPPER
+piece only after the collar, torso and belt. The forearm and hand keep their
+normal place. Never lift the whole chain for a cowl (see
+`docs/2D-RIG-LAYER-ORDER.md`, `cape-jones-rig/coming-forward-walk-kneefeet-fix-20261031/kneefeet_figure.py`).
+
 ## Gate
 `production/2d-parking-lot/clean-rig-cut/check_layer_order.py` paints the
 collar red and the torso green on poses across the whole cut; it fails if a
 single red pixel lands inside the torso, or if the draw order drifts from
 this table. It fails on the old (wrong) order. Run it before any 2D render.
+
+The gate also fails a pose where a raised arm's upper piece is drawn under the
+collar (cowl pass missing).

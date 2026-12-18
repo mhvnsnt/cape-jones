@@ -312,8 +312,13 @@ def figure(p, tint=None, order_log=None):
         arms[side] = chain("arm_" + side, sh, p["upper_" + side], p["fore_" + side], p.get("wrist_" + side, 0))
     torso_alpha = np.array(body("Torso_Chest", 400))[..., 3] > 0
     snap = {s: int(((np.array(arms[s]["lower"])[..., 3] > 0) & torso_alpha).sum()) > SNAP_PX for s in arms}
+    # cowl pass (docs/2D-RIG-LAYER-ORDER.md, kneefeet_figure.py): an arm raised
+    # past the shoulder (>90 deg) draws its UPPER piece only above collar/torso,
+    # so the shoulder ball tucks under the bicep instead of showing beside the
+    # collar. The forearm stays in its normal pass; a whole-chain cowl is banned.
+    cowl = {s: (not snap[s]) and abs(p["upper_" + s]) > 90 for s in arms}
     for side in ("R", "L"):
-        if not snap[side]:
+        if not snap[side] and not cowl[side]:
             put("arm_upper", arms[side]["upper"])
 
     # 4 pelvis, 5 cape collar (BACK layer), 6 torso over it, 7 belt
@@ -321,6 +326,9 @@ def figure(p, tint=None, order_log=None):
     put("Cape_Collar", body("Cape_Collar", 370))
     put("Torso_Chest", body("Torso_Chest", 400))
     put("Belt_Overlay", body("Belt_Overlay", 670))
+    for side in ("R", "L"):
+        if cowl[side]:
+            put("arm_upper", arms[side]["upper"])
 
     # 8 forearms and hands (front side of the body)
     for side in ("R", "L"):

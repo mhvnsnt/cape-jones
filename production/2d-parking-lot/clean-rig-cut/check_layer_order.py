@@ -39,9 +39,18 @@ POSES = [1, 100, 112, 130, 146, 206, 250, 330, 352, 400, 440]
 RED, GREEN = (255, 0, 0), (0, 255, 0)
 
 
-def check_order(log):
+def check_order(log, pose=None):
     order = R.LAYER_ORDER
     errors = []
+    # cowl pass (docs/2D-RIG-LAYER-ORDER.md): an arm raised past the shoulder
+    # (>90 deg) must draw its upper piece above the collar, or the shoulder
+    # ball shows loose beside the collar pad
+    if pose is not None:
+        raised = sum(abs(pose["upper_" + s]) > 90 for s in ("L", "R"))
+        ci0 = log.index("Cape_Collar")
+        above = sum(1 for n in log[ci0:] if n == "arm_upper")
+        if above < raised:
+            errors.append("raised arm's upper piece drawn under the collar (cowl pass missing)")
     ci, ti = log.index("Cape_Collar"), log.index("Torso_Chest")
     if ci > ti:
         errors.append("cape collar drawn AFTER the torso")
@@ -85,7 +94,7 @@ def main():
         pose = R.pose_at(f)
         log = []
         R.figure(pose, order_log=log)
-        errs = check_order(log)
+        errs = check_order(log, pose)
         over, seen = check_pixels(pose)
         if over:
             errs.append("%d collar pixels on top of the torso" % over)
