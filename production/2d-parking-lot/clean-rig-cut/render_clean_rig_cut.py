@@ -266,7 +266,116 @@ def cape_warp(cape, sweep, flare, lift):
     return out, pad_x
 
 
-def figure(p, tint=None, order_log=None):
+# ---------------------------------------------------------------- mouth set
+# Drawn mouth set in the head's own line style (owner 2026-12-18: no lips
+# piece pasted on top of the mouth). The head's painted mouth is covered with
+# its own skin, then the shape is drawn with the head's ink line. Coordinates
+# are on Head_Front.png (native px): mouth line y 120.5, x 39..77.
+MOUTH_C = (58.0, 121.0)
+INK = (40, 6, 2, 255)
+GUM = (52, 10, 16, 255)
+TONGUE = (196, 92, 92, 255)
+TEETH = (250, 247, 240, 255)
+MOUTH_SS = 6                       # supersample for clean lines
+
+
+def _qcurve(p0, p1, p2, n=24):
+    return [((1 - t) ** 2 * p0[0] + 2 * (1 - t) * t * p1[0] + t * t * p2[0],
+             (1 - t) ** 2 * p0[1] + 2 * (1 - t) * t * p1[1] + t * t * p2[1])
+            for t in [i / n for i in range(n + 1)]]
+
+
+def mouth_shape(name):
+    """(open polygon or None, list of ink polylines) in native head px,
+    relative to MOUTH_C. Shapes: closed, halfsmile, A, E, O, TH."""
+    lines, poly = [], None
+    lip = [(-8, 9), (9, 9)]                         # lower-lip shade line
+    if name == "closed":                            # M / B / P: lips pressed
+        lines = [_qcurve((-17, 0.3), (0, 1.0), (17, 0.3)), [(-6, 7.5), (7, 7.5)]]
+    elif name == "halfsmile":                       # satisfied, one corner up
+        lines = [_qcurve((-18, 0.8), (4, 1.6), (18, -3.2)), [(15.5, -4.6), (19.5, -1.4)],
+                 [(-5, 8.5), (8, 8.0)]]
+    elif name == "A":                               # "ah", "a"
+        top = _qcurve((-14, -0.5), (0, -2.5), (14, -0.5))
+        bot = _qcurve((14, -0.5), (0, 27.0), (-14, -0.5))
+        poly, lines = top + bot, [top + bot + [top[0]], [(-6, 17.0), (7, 17.0)]]
+    elif name == "E":                               # "t's", "be"
+        top = _qcurve((-16, 0.0), (0, -1.5), (16, 0.0))
+        bot = _qcurve((16, 0.0), (0, 13.0), (-16, 0.0))
+        poly, lines = top + bot, [top + bot + [top[0]], [(-7, 11.0), (8, 11.0)]]
+    elif name == "O":                               # "-er"
+        top = _qcurve((-9, 1.0), (0, -6.0), (9, 1.0))
+        bot = _qcurve((9, 1.0), (0, 20.0), (-9, 1.0))
+        poly, lines = top + bot, [top + bot + [top[0]], [(-4, 14.0), (5, 14.0)]]
+    elif name == "TH":                              # "th", "tt"
+        top = _qcurve((-13, 0.0), (0, -1.0), (13, 0.0))
+        bot = _qcurve((13, 0.0), (0, 9.0), (-13, 0.0))
+        poly, lines = top + bot, [top + bot + [top[0]], lip]
+    return poly, lines
+
+
+def draw_mouth(head, name, sc):
+    """Cover the painted mouth with the head's own skin and draw `name`."""
+    if name in (None, "rest"):
+        return head
+    a = np.array(head).copy()
+    cx, cy = MOUTH_C[0] * sc, MOUTH_C[1] * sc
+    # skin patch: each column filled top-to-bottom between the skin rows just
+    # above and below the old mouth, so the head's shading carries through
+    x0, x1 = int(cx - 21 * sc), int(cx + 22 * sc)
+    y0, y1 = int(cy - 8 * sc), int(cy + 17 * sc)
+    for x in range(x0, x1 + 1):
+        top, bot = a[y0 - 1, x, :3].astype(float), a[y1 + 1, x, :3].astype(float)
+        for y in range(y0, y1 + 1):
+            t = (y - y0) / max(1, y1 - y0)
+            a[y, x, :3] = (top * (1 - t) + bot * t).astype(np.uint8)
+    head = Image.fromarray(a)
+    poly, lines = mouth_shape(name)
+    k = MOUTH_SS * sc
+    ov = Image.new("RGBA", (head.size[0] * MOUTH_SS, head.size[1] * MOUTH_SS), (0, 0, 0, 0))
+    d = ImageDraw.Draw(ov)
+
+    def pts(seq):
+        return [(cx * MOUTH_SS + x * k, cy * MOUTH_SS + y * k) for x, y in seq]
+    if poly:
+        d.polygon(pts(poly), fill=GUM)
+        inner = Image.new("L", ov.size, 0)
+        ImageDraw.Draw(inner).polygon(pts(poly), fill=255)
+        det = Image.new("RGBA", ov.size, (0, 0, 0, 0))
+        dd = ImageDraw.Draw(det)
+        ys = [y for _, y in poly]
+        ytop, ybot = min(ys), max(ys)
+        if name in ("A", "E", "TH"):               # upper teeth band
+            dd.rectangle(pts([(-20, ytop - 1), (20, ytop + (ybot - ytop) * (0.4 if name != "A" else 0.22))]), fill=TEETH)
+        if name in ("A", "O"):                     # tongue at the floor
+            dd.ellipse(pts([(-6, ybot - 3.5), (6, ybot + 4)]), fill=TONGUE)
+        if name == "TH":                           # tongue tip on the teeth
+            dd.ellipse(pts([(-4, ytop + 2.5), (4, ybot + 3)]), fill=TONGUE)
+        det.putalpha(Image.fromarray(np.minimum(np.array(det.getchannel("A")), np.array(inner))))
+        ov.alpha_composite(det)
+    for ln in lines:
+        d.line(pts(ln), fill=INK, width=max(2, round(1.8 * k)), joint="curve")
+    ov = ov.resize(head.size, Image.LANCZOS)
+    head.alpha_composite(ov)
+    return head
+
+
+# X-sheet for CJ-PL-07's line "ah, that's better" (on twos). The owner's own
+# recorded read replaces this timing when it exists; the shapes stay.
+LINE_SHEET = [(380, "halfsmile"), (384, "A"), (390, "closed"), (394, "TH"),
+              (396, "A"), (400, "E"), (404, "closed"), (406, "E"), (408, "TH"),
+              (410, "O"), (414, "halfsmile")]
+
+
+def line_mouth(f):
+    cur = "halfsmile"
+    for start, shape in LINE_SHEET:
+        if f >= start:
+            cur = shape
+    return cur
+
+
+def figure(p, tint=None, order_log=None, info=None):
     """Assemble Jones on the 2D rig in LAYER_ORDER. p = pose dict.
     tint: {layer name: rgb} paints a layer a flat colour (used by the layer
     check). order_log: a list that receives each layer name as it is drawn."""
@@ -337,11 +446,22 @@ def figure(p, tint=None, order_log=None):
             put("arm_upper", A["upper"])
         put("arm_lower", A["lower"])
         if side == "L" and p.get("remote"):
-            hand = v2("remote_small", 0.52)
+            # glove gag (CJ-PL-04): a HAND-PIECE SWAP on his own wrist. The
+            # bare hand holding the remote replaces the gloved one: same
+            # layer, same pivot, same angle (owner 2026-12-18).
+            if p.get("bare_hand"):
+                hand = part(os.path.join(HERE, "parts", "hand_bare_remote.png"), 0.52)
+            else:
+                hand = v2("remote_small", 0.52)
             hw, hh = hand.size
             # remote_small: wrist at bottom-centre, fingers up; turn it 180 deg so
             # its wrist sits on the forearm's cuff and the fingers are at the far end
-            put("hand", place(hand, (hw * 0.46, hh * 0.98), A["wrist"], A["arm_angle"] + 180))
+            hl = place(hand, (hw * 0.46, hh * 0.98), A["wrist"], A["arm_angle"] + 180)
+            if info is not None:
+                info["wrist_L"] = A["wrist"]
+                info["hand_L"] = hl
+            if not p.get("hide_hand_L"):
+                put("hand", hl)
         else:
             put("hand", A["hand"])
 
@@ -367,8 +487,7 @@ def figure(p, tint=None, order_log=None):
             hd.ellipse((x - r, y - r, x + r, y + r), fill=(12, 8, 20, 255))
     mouth = p.get("mouth")
     if mouth:
-        m = sl(mouth, 0.34)
-        head.alpha_composite(m, (round(head.size[0] / 2 - m.size[0] / 2), round(128 * sc - m.size[1] / 2)))
+        head = draw_mouth(head, mouth, sc)
     hx = 550 + bx + p.get("head_x", 0)
     head_layer.alpha_composite(head, (round(hx - head.size[0] / 2),
                                       round(250 + by + p.get("head_y", 0) + p.get("nod", 0))))
@@ -448,10 +567,10 @@ def pose_at(f):
     if 313 <= f <= 379:
         p["head_x"] = track([(313, 0), (324, -6), (340, -6), (352, 5), (366, 5), (379, 0)], f)
         p["eyes"] = "smug" if f >= 330 else "white"
-        p["mouth"] = "Mouth_Smile" if f >= 352 else None
+        p["mouth"] = "halfsmile" if f >= 352 else None
     if f >= 380:
         p["eyes"] = "smug" if f < 418 else "pupil"
-        p["mouth"] = "Mouth_Smile"
+        p["mouth"] = line_mouth(f)
         p["nod"] = track([(380, 0), (392, 0), (398, 7), (406, 0)], f)
         p["pupil_roll"] = track([(418, 0.0), (440, 1.0)], f)
     return p
@@ -490,7 +609,7 @@ def cam_rect(cam):
     return x0, y0, w, h
 
 
-def comp_shot(f, pose, t, cam):
+def comp_shot(f, pose, t, cam, fig_blur=0.0):
     """Crop the plate for the camera, then draw Jones straight at output
     resolution (so close shots keep the rig's full detail)."""
     x0, y0, w, h = cam_rect(cam)
@@ -499,38 +618,68 @@ def comp_shot(f, pose, t, cam):
     if cam[2] >= 4:
         out = out.filter(ImageFilter.GaussianBlur(2.5))   # shallow focus on close shots
     out = out.convert("RGBA")
-    fig = figure(pose)
+    info = {}
+    fig = figure(pose, info=info)
     light = mix(SODIUM, PURPLE, t)
     fig = rim(fig, light, 0.85 if t > 0 else 0.55, side=-1)
-    s = FIG_PLATE_H / (FIG_FEET - FIG_TOP) * k
-    bb = fig.getbbox()
-    fig = fig.crop(bb)
-    fs = fig.resize((max(1, round(fig.size[0] * s)), max(1, round(fig.size[1] * s))), Image.LANCZOS)
     fx = (FEET[0] - x0) * k
     fy = (FEET[1] - y0) * k
-    ox = fx + (bb[0] - 550) * s
-    oy = fy + (bb[1] - FIG_FEET) * s
     sh = Image.new("RGBA", (W, H), (0, 0, 0, 0))
     d = ImageDraw.Draw(sh)
     d.ellipse((fx - 95 * k, fy - 14 * k, fx + 95 * k, fy + 14 * k), fill=(0, 0, 0, 120))
     out.alpha_composite(sh.filter(ImageFilter.GaussianBlur(max(2, 8 * k))))
-    out.alpha_composite(fs, (round(ox), round(oy)))
+    place_fig(out, fig, k, x0, y0, blur=fig_blur)
+    if pose.get("hide_hand_L") and "hand_L" in info:
+        # the hand stays sharp in front of the soft body (focus on the hand)
+        place_fig(out, rim(info["hand_L"], light, 0.55, side=-1), k, x0, y0)
     return out
+
+
+def place_fig(out, fig, k, x0, y0, blur=0.0):
+    """Draw a figure-canvas layer onto the shot: figure px -> plate px ->
+    output px, the same mapping for every layer so pieces line up."""
+    bb = fig.getbbox()
+    if not bb:
+        return
+    s = FIG_PLATE_H / (FIG_FEET - FIG_TOP) * k
+    fx = (FEET[0] - x0) * k
+    fy = (FEET[1] - y0) * k
+    piece = fig.crop(bb)
+    fs = piece.resize((max(1, round(piece.size[0] * s)), max(1, round(piece.size[1] * s))), Image.LANCZOS)
+    pad = 0
+    if blur:
+        pad = int(blur * 3)
+        big = Image.new("RGBA", (fs.size[0] + 2 * pad, fs.size[1] + 2 * pad), (0, 0, 0, 0))
+        big.alpha_composite(fs, (pad, pad))
+        fs = big.filter(ImageFilter.GaussianBlur(blur))
+    out.alpha_composite(fs, (round(fx + (bb[0] - 550) * s) - pad, round(fy + (bb[1] - FIG_FEET) * s) - pad))
+
+
+def fig_to_plate(pt):
+    s0 = FIG_PLATE_H / (FIG_FEET - FIG_TOP)
+    return FEET[0] + (pt[0] - 550) * s0, FEET[1] + (pt[1] - FIG_FEET) * s0
 
 
 def gag_frame(f):
-    """CJ-PL-04 close-up: bare hand lifts slowly, Jones out of focus behind
-    at frame left, click. Gloves are back on at the next cut (f206)."""
-    pose = pose_at(168)
-    back = comp_shot(f, pose, 0.0, (930, 620, 2.6)).filter(ImageFilter.GaussianBlur(9))
-    out = back.convert("RGBA")
-    hand = v2("hand_bare_gag", 0.62)
-    rise = track([(169, 1.0), (192, 0.0)], f)          # slow lift
-    click = 1 if 196 <= f <= 199 else 0                 # thumb press
-    x = 690
-    y = 150 + rise * 260 + click * 5
-    out.alpha_composite(hand, (round(x), round(y)))
-    return out
+    """CJ-PL-04 glove gag, done on the rig (owner 2026-12-18): CLOSE on his
+    own raised hand. The gloved remote hand is swapped at the wrist for the
+    bare hand holding the same remote; the hand lifts slowly, Jones soft
+    behind it, the thumb clicks. Gloves are back on at the next cut (f206)."""
+    pose = pose_at(f)
+    pose["bare_hand"] = True
+    lift = track([(169, 1.0), (192, 0.0)], f)              # slow lift
+    click = 1.0 if 196 <= f <= 199 else 0.0                # thumb press
+    pose["fore_L"] += 10.0 * lift - 2.0 * click
+    pose["upper_L"] += 4.0 * lift
+    info = {}
+    figure(pose, info=info)
+    bb = info["hand_L"].getbbox()
+    hx, hy = fig_to_plate(((bb[0] + bb[2]) / 2, (bb[1] + bb[3]) / 2))
+    # push in on his raised hand: the swapped hand high in frame, his head
+    # and shoulders under it, so the swap reads on HIS arm (no insert)
+    zoom = 3.6 + 0.6 * smooth((f - 169) / 30.0)
+    cam = (hx + 40, hy + 70 - 8 * lift, zoom)
+    return comp_shot(f, pose, 0.0, cam)
 
 
 def render(f):
