@@ -56,6 +56,8 @@ Everything in Part 1 stays. On top of it:
 | 7 | Mouth chart drawn per head | **One face set for every head:** 7 mouths x 3 lid states draw on all three heads; the mustache always stays on top. `face_v3.py` |
 | 8 | Draw order by habit | **Written layer order** (`docs/2D-RIG-LAYER-ORDER.md`), checked by the gate. |
 | 9 | Review catches regressions, sometimes | **A gate that only rises:** `check_rig_v3.py` runs in CI. When the owner approves a level, `APPROVED-FLOOR.json` records it, and the gate fails if anyone lowers a floor. |
+| 11 | One rig per view, joints by eye | **Per-view kits gated over their range of motion:** the 3/4 kit (`view34/`, `make_34_v3.py`) is cut from his v4 concept the same way, writes each joint's range in `rig_34.json`, and the gate bends every joint to both ends and fails on loose bits, new holes or dark wedges. Past the range, swap a drawing (the Gumball rule), never over-bend. |
+| 12 | Shoulders hidden with a cap | **Ball shoulders measured on the art:** the near deltoid is fitted to a circle round its pivot so the arm turns on its own outline; the far deltoid stays with the torso so a lowered arm never pokes up. Colour rules keep tank on the Body, hair on the Head, eyes on the face. |
 | 10 | Close-ups trusted to the drawing | **Close-up checks:** the mustache is measured at close-up size: plate pixels, nail holes, strand direction, tapered tips, no grey smear. |
 
 ### The gate today (all pass, 2026-12-18)
@@ -68,9 +70,12 @@ Everything in Part 1 stays. On top of it:
   heads cover the whole rig head (0 px open), talking swap heads land on the
   swap's own offset (0 px off).
 - Mustache close-up: 8 plate px (max 30; concept 1,946), 0 nail holes,
-  strands run down the sides (4.25, min 3.5), both sides end in tapered tips
-  (6 px vs 24 px mid), 111 grey smear px under the tips (max 140; the first
-  try had 206), top of the mustache unchanged.
+  strands run down the sides (min 3.5), each side ends in ONE clean point
+  (round 2c; round 2b's two locks read as torn ends), 68 grey smear px under
+  the tips (max 100; the first try had 206), top of the mustache unchanged.
+- 3/4 kit: 8 pieces, rest diff 1.70 (max 2.0), coverage 99.52% (min 99%),
+  every piece one solid shape, every joint at both ends of its range: 8 px
+  loose bits (max 10), 23 px new holes (max 30), 69 px new dark (max 150).
 - Arms down: neither deltoid rises more than 12 px.
 - The floor in this file may never be lower than `APPROVED-FLOOR.json`.
 
@@ -79,9 +84,8 @@ Everything in Part 1 stays. On top of it:
 1. **Flex arms and open / grab hands.** None of his concepts draw them, so
    they need new drawings matched to his line and colours. Each new piece
    enters the library only through the same gate (pivot, no holes, likeness).
-2. **3/4 view kit** cut from `brotherman-v4-bald-top-long-hair.webp` (3/4,
-   pointing), then side and back: one rig per view, Gumball style, with the
-   head turn checked against the front rig's landmarks.
+2. **3/4 view kit: started (round 3).** Next in it: cut the legs (thigh, shin,
+   boot), a 3/4 mouth and blink set, then side and back views.
 3. **Squash and stretch, secondary motion** (hair, belt, tank) as deformers,
    per `docs/JONES-VERSIONS.md` V6.
 4. **Export** of the same rig to Blender / Grease Pencil and Tahoma2D, as the
