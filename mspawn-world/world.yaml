@@ -55,6 +55,8 @@ walk_clip_2d: {room: weird_dance_shuffle_walk, lot: walk}
 objects:              # load order; one file per object in objects/
   - night_sky
   - living_room
+  - room_decor
+  - house_front
   - stoop
   - curb
   - lot_ground
@@ -66,4 +68,9 @@ objects:              # load order; one file per object in objects/
   - back_fence
   - far_buildings
   - cape_jones
+# Variants (index.html?variant=open_front, createWorld({variant})). open_front = the first-time gag Marq liked
+# (Dec 18: "it's really funny to see the first time and it would be good for a gag"): the house with no front
+# wall, the living room open straight onto the lot like a sitcom set. The default world has the real front.
+variants:
+  open_front: {hide: [house_front]}
 lights_scale: 0.0015  # the room .glb carries Cycles-strength lights (candela); scaled once for real time

@@ -1,0 +1,257 @@
+{
+ "what": "BROTHERMAN Rig Jones 3, 3/4 view kit (facing screen right)",
+ "source": "../../brotherman/brotherman-v4-bald-top-long-hair.webp",
+ "source_sha256": "377e61f5d8128b5a39d29542cfb336f12f72bd21aa1d46d056f5096c1a94f23f",
+ "canvas": [
+  1920,
+  1280
+ ],
+ "joints": {
+  "waist": [
+   600,
+   680
+  ],
+  "neck": [
+   655,
+   300
+  ],
+  "shoulder_near": [
+   400,
+   400
+  ],
+  "elbow_near": [
+   300,
+   572
+  ],
+  "wrist_near": [
+   318,
+   772
+  ],
+  "shoulder_far": [
+   866,
+   412
+  ],
+  "hair_end_far": [
+   778,
+   300
+  ],
+  "hair_end_near": [
+   525,
+   285
+  ],
+  "elbow_far": [
+   915,
+   575
+  ],
+  "wrist_far": [
+   1066,
+   480
+  ]
+ },
+ "pieces": {
+  "Body": {
+   "file": "parts/Body.png",
+   "offset": [
+    281,
+    226
+   ],
+   "pivot": [
+    600,
+    680
+   ],
+   "parent": null,
+   "z": 3,
+   "own_pixels": 314931
+  },
+  "Head": {
+   "file": "parts/Head.png",
+   "offset": [
+    456,
+    50
+   ],
+   "pivot": [
+    655,
+    300
+   ],
+   "parent": "Body",
+   "z": 4,
+   "own_pixels": 55833
+  },
+  "HandNear": {
+   "file": "parts/HandNear.png",
+   "offset": [
+    276,
+    751
+   ],
+   "pivot": [
+    318,
+    772
+   ],
+   "parent": "ForearmNear",
+   "z": 7,
+   "own_pixels": 13927
+  },
+  "ForearmNear": {
+   "file": "parts/ForearmNear.png",
+   "offset": [
+    226,
+    559
+   ],
+   "pivot": [
+    300,
+    572
+   ],
+   "parent": "UpperArmNear",
+   "z": 6,
+   "own_pixels": 27590
+  },
+  "UpperArmNear": {
+   "file": "parts/UpperArmNear.png",
+   "offset": [
+    231,
+    259
+   ],
+   "pivot": [
+    400,
+    400
+   ],
+   "parent": "Body",
+   "z": 5,
+   "own_pixels": 46358
+  },
+  "HandFar": {
+   "file": "parts/HandFar.png",
+   "offset": [
+    1031,
+    355
+   ],
+   "pivot": [
+    1066,
+    480
+   ],
+   "parent": "ForearmFar",
+   "z": 2,
+   "own_pixels": 14442
+  },
+  "ForearmFar": {
+   "file": "parts/ForearmFar.png",
+   "offset": [
+    893,
+    417
+   ],
+   "pivot": [
+    915,
+    575
+   ],
+   "parent": "UpperArmFar",
+   "z": 1,
+   "own_pixels": 20707
+  },
+  "UpperArmFar": {
+   "file": "parts/UpperArmFar.png",
+   "offset": [
+    807,
+    353
+   ],
+   "pivot": [
+    866,
+    412
+   ],
+   "parent": "Body",
+   "z": 0,
+   "own_pixels": 11958
+  }
+ },
+ "underlap": [
+  {
+   "name": "Body under Head",
+   "joint": "neck",
+   "pixels": 7967
+  },
+  {
+   "name": "Body under Head",
+   "joint": "hair_end_far",
+   "pixels": 3245
+  },
+  {
+   "name": "Body under Head",
+   "joint": "hair_end_near",
+   "pixels": 4186
+  },
+  {
+   "name": "Body under UpperArmNear",
+   "joint": "shoulder_near",
+   "pixels": 25451,
+   "fill": "limb skin"
+  },
+  {
+   "name": "UpperArmNear under ForearmNear",
+   "joint": "elbow_near",
+   "pixels": 5401
+  },
+  {
+   "name": "ForearmNear under HandNear",
+   "joint": "wrist_near",
+   "pixels": 3299
+  },
+  {
+   "name": "UpperArmFar under Body",
+   "joint": "shoulder_far",
+   "pixels": 5393
+  },
+  {
+   "name": "UpperArmFar under ForearmFar",
+   "joint": "elbow_far",
+   "pixels": 5410
+  },
+  {
+   "name": "ForearmFar under HandFar",
+   "joint": "wrist_far",
+   "pixels": 3611
+  }
+ ],
+ "seam_bleed_px": {
+  "Body": 3121,
+  "Head": 62,
+  "HandNear": 0,
+  "ForearmNear": 573,
+  "UpperArmNear": 906,
+  "HandFar": 0,
+  "ForearmFar": 579,
+  "UpperArmFar": 1905
+ },
+ "rom_deg": {
+  "Head": [
+   -9,
+   6
+  ],
+  "UpperArmNear": [
+   -30,
+   20
+  ],
+  "ForearmNear": [
+   -95,
+   10
+  ],
+  "HandNear": [
+   -10,
+   10
+  ],
+  "UpperArmFar": [
+   -10,
+   25
+  ],
+  "ForearmFar": [
+   0,
+   45
+  ],
+  "HandFar": [
+   -10,
+   10
+  ]
+ },
+ "not_yet": [
+  "legs are in Body (thigh/shin/boot cut next)",
+  "face set for the 3/4 head"
+ ]
+}

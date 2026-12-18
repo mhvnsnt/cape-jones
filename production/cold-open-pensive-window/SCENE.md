@@ -142,3 +142,8 @@ the face close-up showed one eye; show both and blink both. Keep all the sounds 
 - Fix: the screen-left hand is mirrored (`flip={"handL"}`) so both thumbs point outward; the contact point is the inner fingertip edge (`hand_tip=(0.12, 0.15)`); wrists spread and lowered so the gap between the palms forms the triangle down to the wrists.
 - New gate (check 20): no hand-piece overlap below the fingertip contact band (contact + 12% of hand height) on any steeple frame; palms at least 8 px apart at mid-hand; both thumbs on their outward side.
 - Everything else from round 4 is unchanged (hand scale, forearm triangle, both-eye blink, sound).
+
+## Round 5b (Dec 18): Velvet's curly bangs, house upgrade
+- Velvet now has curly bangs that fall over both eyes (Marq, 17:43), drawn as a fringe of curls with curl swirls so it reads as curls, not a cap. Gate 21 holds it.
+- House exterior: lap siding with board highlights and weathering, corner trim, foundation, eave shadow, shingle courses with staggered tabs and a moonlit rim, fascia, gutter, downspout, vent stack, six-panel door with a half-moon light, porch light with a warm pool, house numbers, shutters on the dark window, meter, AC unit, bush shadow and leaves, walkway, grass tufts. Still the plain 80s ranch from docs/environments/HOUSE-DESIGN.md. The approved window glow is unchanged (floor gate 14).
+- Room: wallpaper stripe, crown moulding, baseboard, floorboards in perspective, oval rug, chair shadow and button tufting, poster frame, lamp glow, a small plant, outlet and switch. Gate 22 holds the exterior detail (edge density may only rise; round 4 was 6.9%, now 9.1%).

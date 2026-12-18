@@ -1,0 +1,19 @@
+# The front of Cape Jones's house (Marq, Dec 18: "We need to build an actual front to his house, a front door,
+# windows, like porch lights, stuff around his house, some bushes"). Built by tools/build_house_front.py:
+# gable front wall with lap siding (canon sofa blue, bone trim), coral front door that swings into the room,
+# two windows with coral curtains, porch lanterns, wall mailbox, electric meter, planters, doormat, mulch beds
+# and bushes, pitched roof with gutters and downspouts. The open-front gag is the world variant open_front.
+id: house_front
+kind: model
+src: assets/house-front.glb
+body: static
+views: [3d]
+# the door frame, siding and foundation span the doorway; the door itself swings, so none of them block him
+no_collide: [front_siding, foundation, door_frame, front_door, yard, roof]   # roof: its gutter+downspout mesh spans the whole front, so its box would wall him out of his own house
+door: {node: front_door, open_deg: 100, open_within_m: 1.7, close_beyond_m: 2.4, speed: 2.2}
+fade: [front_wall_L, front_wall_R, front_wall_header, front_siding, foundation, door_frame, front_door, window_L, window_R,
+       porch_light_L, porch_light_R, mailbox, electric_meter, gable, roof]
+lights:   # warm lanterns, the canon lamp amber; dim, so the streetlight still owns the lot
+  - {type: point, at: [0.09, 1.78, 3.34], color: "#FFE996", intensity: 1.4, distance: 7}
+  - {type: point, at: [1.81, 1.78, 3.34], color: "#FFE996", intensity: 1.4, distance: 7}
+script: scripts/objects/house_front.js
