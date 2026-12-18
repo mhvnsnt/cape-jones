@@ -45,6 +45,24 @@ export function init(ctx) {
   world.scene.add(self.cape.mesh);
   self.cape.reset();
   for (let i = 0; i < 60; i++) self.cape.step(1 / 60);              // let it settle before the first frame
+
+  // Color key on him (Lighting Level 2, cape-jones-rig/COMPOSITING-LIGHTING-SPEC.md): an outer rim and
+  // light wrap in the color of the light he's under, on his silhouette edge only, added on top of his
+  // own lit color (never repaints the base). The whole-frame grade (engine/grade.js) is Level 1.
+  self.rim = { color: { value: new THREE.Color(0, 0, 0) }, power: { value: 4.5 } };
+  const keyed = new Set();
+  const addRim = (m) => {
+    if (!m || keyed.has(m)) return; keyed.add(m);
+    m.onBeforeCompile = (sh) => {
+      sh.uniforms.rimColor = self.rim.color; sh.uniforms.rimPower = self.rim.power;
+      sh.fragmentShader = 'uniform vec3 rimColor; uniform float rimPower;\n' + sh.fragmentShader.replace('#include <opaque_fragment>',
+        'float rimF = pow(1.0 - clamp(abs(dot(normalize(normal), normalize(vViewPosition))), 0.0, 1.0), rimPower);\n' +
+        'outgoingLight += rimColor * rimF;\n#include <opaque_fragment>');
+    };
+    m.needsUpdate = true;
+  };
+  self.gltf.scene.traverse((o) => { if (o.isMesh) addRim(o.material); });
+  addRim(self.cape.mesh.material);
 }
 
 export function update(ctx, dt) {
@@ -86,6 +104,8 @@ export function update(ctx, dt) {
   self.mixer.update(dt);
   self.node.updateMatrixWorld(true);
   self.cape.step(dt);
+  { const sh = world.state.show, m = world.state.zoneMix ?? (world.zoneOf(s.pos) === 'lot' ? 1 : 0), r = cfg.rim;
+    self.rim.color.value.copy(sh.room).multiplyScalar((1 - m) * r.room).add(sh.lot.clone().multiplyScalar(m * r.lot)); }
 
   if (self.button) self.button.material.emissive.copy(world.state.show.remote);
 }

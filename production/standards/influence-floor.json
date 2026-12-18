@@ -1,0 +1,36 @@
+{
+  "rule": "floor only rises",
+  "tracks": {
+    "purple-lot-2d": {
+      "approved": "Marq, 2026-12-18 10:52 CT (16:52 UTC), on Purple Lot 2D v3: \"That's way better.\" Same message: the purple light must take over and color-grade the whole lot more, so the key-shift number is a floor, not the target.",
+      "cut": "production/2d-parking-lot/clean-rig-cut/purple-lot-2d-rig-cut-v3.mp4",
+      "metrics": {
+        "moving_pct": 99.8,
+        "max_dead_run_s": 0.042,
+        "max_key_shift": 25.72
+      },
+      "recorded": "2026-12-18T17:10Z",
+      "history": [
+        {
+          "note": "Marq, 2026-12-18 10:52 CT (16:52 UTC), on Purple Lot 2D v3: \"That's way better.\" Same message: the purple light must take over and color-grade the whole lot more, so the key-shift number is a floor, not the target.",
+          "cut": "production/2d-parking-lot/clean-rig-cut/purple-lot-2d-rig-cut-v3.mp4",
+          "measured": {
+            "duration_s": 20.0,
+            "fps": 24.0,
+            "frames": 480,
+            "picture_frames": 468,
+            "max_dead_run_s": 0.042,
+            "moving_pct": 99.8,
+            "black_tail_s": 0.5,
+            "fade_frames": 0,
+            "max_key_shift": 25.72,
+            "shots": 4,
+            "avg_shot_s": 4.88,
+            "longest_shot_s": 7.25,
+            "has_audio": false
+          }
+        }
+      ]
+    }
+  }
+}

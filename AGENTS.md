@@ -357,3 +357,13 @@ The owner is an artist and creative, not a developer. Talk to him the way the wo
 
 Tools/accounts registry: docs/higgsfield-anime-pipeline/TOOLS_AND_ACCOUNTS.md in show repos (Flow Pro primary incl. Marquise Whitaker Gmail Pro pool, Higgsfield free 10cr held). Anti-slop: locked model sheets, storyboard start/end frames, Frames-to-Video + Ingredients, one action per short shot, draft-select-retake, Grease Pencil cleanup, edit/sound/captions; never one-prompt text-to-video as finished shot.
 <!-- /STANDING-RULES-2026-12-16 -->
+
+<!-- INFLUENCE-STANDARDS-2026-12-18 -->
+## THE FIVE INFLUENCES + INFLUENCE GATE (owner 2026-12-18) — run before any cut is shown as done
+
+Owner: Metalocalypse, Aqua Teen Hunger Force, Gumball, JoJo's Bizarre Adventure, $UPEREGO are the bar ("get us towards their levels or better ... wire it up into the repo"). JoJo = universe languages only (canon §6).
+- Study: `docs/influences/INFLUENCES-STUDY.md` (sourced, labelled fact / analogy / hypothesis; tool map to what this repo already has).
+- Standards IS-01..IS-12: `docs/influences/INFLUENCE-STANDARDS.md`.
+- Gate: `python3 production/standards/influence_gate.py CUT.mp4 --manifest production/standards/manifests/CUT.json --stage picture|delivery`. A FAIL is never shown to Marq as done. It sits on top of the rig gates (2D layer order, 3D full-skeleton motion), never instead of them.
+- Floors: `production/standards/influence-floor.json`. When Marq approves a cut, run with `--approve "his words, time"`. The floor only rises; never edit a floor down by hand.
+<!-- /INFLUENCE-STANDARDS-2026-12-18 -->
