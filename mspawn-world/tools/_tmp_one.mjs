@@ -1,0 +1,10 @@
+import { createCanvas, loadImage } from '@napi-rs/canvas';
+import fs from 'node:fs';
+const R='/root/work/cj/';
+const m = await import(R+'mspawn-world/engine/rig2d_side.js');
+const img = await m.loadSideRig(p=>loadImage(R+p));
+const ph=+process.argv[2]; const only=process.argv[3];
+const c=createCanvas(m.SIDE_W,m.SIDE_H), x=c.getContext('2d'); x.fillStyle='#777'; x.fillRect(0,0,1400,1600);
+const pose = ph<0? m.sideIdlePose(0): m.sideWalkPose(ph);
+m.drawSideFigure(x,img,pose);
+fs.writeFileSync('/tmp/one.png', c.toBuffer('image/png'));
