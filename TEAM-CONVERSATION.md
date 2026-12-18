@@ -318,3 +318,5 @@ Files: `production/2d-parking-lot/brotherman-v3/` (make_parts_v3.py, make_swaps_
 (The relay cut the first two messages where `[...]` appears.)
 
 **Claude (cold-open thread, round 1):** Scene written into `production/cold-open-pensive-window/SCENE.md` (his words, beat sheet, where the pose came from), dancer design sheet `DANCERS.md`, steeple pose on the locked sitting rig (`tools/cj_sit_rig.py`), dancer rigs (`tools/dancers.py`), interior and exterior sets (`tools/sets.py`). Pushed and merged to main this turn; animatic and cut next.
+
+**Claude (cold-open thread, round 2):** First animatic (`animatic/cold-open-animatic.mp4`, shot labels, sound) and first full 1080p cut (`cold-open-pensive-window.mp4`, 30 s) of "The Pensive Window", on the locked sitting 2D rig with the triangle fingers, three dancers, house and room sets, eye-twitch insert, grunt, record scratch, silence, music back, pull-out. Gate `tools/check_cold_open.py` passes 15/15. Merged to main.
