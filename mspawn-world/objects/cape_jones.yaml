@@ -1,10 +1,15 @@
-# Cape Jones: his own mesh and 85-bone CapeJones_Rig, exported from
-# 3d-assets/cape-jones-rig/cape_jones_rigged_w5r_idle_armsdown.blend by tools/export_cape_jones_glb.py.
+# Cape Jones: Marq's own Tripo 3D model on the fixed full CapeJones_Rig (85 bones, 52 deform:
+# pelvis, spine_1, spine_2, chest, neck, head, clavicles, upper arms, forearms, hands, fingers,
+# thighs, shins, feet), exported from 3d-assets/cape-jones-rig/cape_jones_rigged_w5r_clean.blend
+# by tools/export_cape_jones_full.py. Motion = real CMU mocap retargeted onto that rig
+# (tools/retarget_cmu_clips.py). Cape = his own Tripo cape shell, driven by cloth (engine/cloth.js).
 # Native 0.925 m: scale locked (RIG-DOCS.md), never rescaled.
+# Round 1 (assets/cape-jones.glb, idle_armsdown blend, procedural walk, 3-bone cape) was rejected Dec 14; kept, not used.
 id: cape_jones
 kind: model
-src: assets/cape-jones.glb
+src: assets/cape-jones-full.glb
+cloth: assets/cape-jones-cloth.json
 body: character
 radius: 0.22
 script: scripts/objects/cape_jones.js
-clips: {idle: idle_heroic_breathe, press: led_press_R}
+clips: {idle: idle_cmu_140_06, walk: walk_cmu_02_01, press: press_arm_cmu_13_14}

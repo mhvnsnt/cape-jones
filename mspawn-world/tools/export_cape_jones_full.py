@@ -151,6 +151,7 @@ view.update()
 for o in (rem, btn):
     w = o.matrix_world.copy(); o.parent = rig; o.parent_type = 'BONE'; o.parent_bone = 'hand_R'; o.matrix_world = w
 view.update()
+rig.data.pose_position = 'POSE'   # back to pose, or every clip exports as the rest pose
 
 # ---- clips ---------------------------------------------------------------------------
 meta = json.load(open(CLIPS_JSON))
@@ -159,6 +160,15 @@ for a in list(D.actions): D.actions.remove(a)
 with D.libraries.load(CLIPS_BLEND, link=False) as (src, dst):
     dst.actions = [n for n in src.actions if n in want]
 for a in D.actions: a.use_fake_user = True
+# Same prep as cj_retarget.prep_target: the clean blend drives its deform bones through
+# COPY_TRANSFORMS constraints from control bones, in Euler mode. The clips key the deform
+# bones directly in quaternions, so mute the constraints and bone drivers, use quaternions.
+for pb in rig.pose.bones:
+    for c in pb.constraints: c.mute = True
+    pb.rotation_mode = 'QUATERNION'
+if rig.animation_data:
+    for d in list(rig.animation_data.drivers):
+        if d.data_path.startswith('pose.bones'): rig.animation_data.drivers.remove(d)
 rig.animation_data_create()
 if D.actions:
     rig.animation_data.action = D.actions[want[0]]
@@ -170,6 +180,7 @@ print('ACTIONS', [a.name for a in D.actions])
 G = lambda p: [round(float(p[0]), 5), round(float(p[2]), 5), round(float(-p[1]), 5)]
 ROWS, COLS = 28, 15
 ZTOP, ZBOT = float(cape_rest[:, 2].max()) - 0.02, float(cape_rest[:, 2].min()) + 0.012
+TORSO = {'pelvis', 'spine_1', 'spine_2', 'chest', 'neck_1', 'clavicle_L', 'clavicle_R'}
 PIN_Z = 0.705     # rows at/above this ride the collar and shoulder blades (skinned to his body weights)
 grid, skin, follow = [], [], []
 ctree = kdtree.KDTree(len(cape_rest))
@@ -180,12 +191,15 @@ for r in range(ROWS):
     band = cape_rest[np.abs(cape_rest[:, 2] - z) < 0.02]
     x0, x1 = np.percentile(band[:, 0], 1), np.percentile(band[:, 0], 99)
     for c in range(COLS):
-        x = x0 + (x1 - x0) * c / (COLS - 1)
+        x = float(x0 + (x1 - x0) * c / (COLS - 1))
         near = band[np.abs(band[:, 0] - x) < max(0.012, (x1 - x0) / COLS)]
         y = float(np.percentile(near[:, 1], 95)) if len(near) else float(band[:, 1].max())
         grid.append((x, y, z))
         if z >= PIN_Z:
-            _, j, _ = ctree.find((x, y, z)); ws = cape_w[j] or [('chest', 1.0)]
+            # pins ride the chest, and toward the shoulders the clavicle too, smoothly across the
+            # row (nearest-vertex weights were too noisy: neighbouring pins tore apart)
+            u = min(1.0, max(0.0, (abs(x) - 0.04) / 0.12)); wc = 0.35 * u * u * (3 - 2 * u)
+            ws = [('chest', 1 - wc), ('clavicle_L' if x > 0 else 'clavicle_R', wc)] if wc > 0 else [('chest', 1.0)]
         else:
             t = min(1.0, max(0.0, (z - 0.40) / (PIN_Z - 0.40)))
             ws = [('chest', t), ('pelvis', 1 - t)] if t > 0 else [('pelvis', 1.0)]

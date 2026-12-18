@@ -7,7 +7,7 @@ zones:                # where he is decides which lights the remote changes
   room: {xmin: -3.5, xmax: 3.5, zmin: -3.0, zmax: 3.0}
   lot:  {xmin: -13.0, xmax: 13.0, zmin: 3.0, zmax: 22.0}
 walk:
-  speed: 1.05         # m/s at his 0.925 m native height (scale locked, RIG-DOCS.md)
+  speed: 0.8          # m/s at his 0.925 m native height; walk clip runs at speed/clip speed so feet match
   turn: 7.0
 remote:
   fade_s: 0.35        # LED strips fade, they don't snap

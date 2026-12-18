@@ -5,3 +5,4 @@ test -f mspawn-world/world.yaml
 node mspawn-world/tools/check_world.mjs
 # 2D view gate: 2D rig + 2D plates only (no 3D anywhere), his layer order (cape collar behind the torso)
 node mspawn-world/tools/check_2d.mjs
+node mspawn-world/tools/check_3d.mjs
