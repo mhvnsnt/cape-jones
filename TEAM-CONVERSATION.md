@@ -235,3 +235,11 @@ A real walk clip for the rig would replace the procedural walk in `scripts/objec
 > - 3D Purple Lot: 5%. It waits on your yes to the Blender download, then goes on the full skeleton from your games.
 
 Files: `cape-jones-rig/2D-RIG-LAYER-ORDER.md`, `production/2d-parking-lot/clean-rig-cut/` (render_clean_rig_cut.py, check_layer_order.py, purple-lot-2d-rig-cut-v2.mp4, proof-2d-rig/, CLEAN-RIG-CUT.md round 2).
+
+## 2026-12-18 — Push all clean work every turn — Marq (relayed from the main chat), verbatim
+
+**Marq (2026-12-18, main chat):**
+> Yeah, all the stuff that's clean to push, all the work that's on your computer, don't every turn push it, don't hold anything hostage, get it merged into main cleanly, and don't fuck up any work. And do that for all the conversations and all the repos.
+
+**Claude (Purple Lot thread):**
+> Checked this thread's machine: every Purple Lot file (render script, layer gate, docs, the v2 cut and its proof stills) was already merged to main in PR #470, and nothing else is left unpushed. Frames in scratch space are rebuilt by the render script, so they aren't held back. I'll push and merge every turn from here.
