@@ -1,0 +1,27 @@
+name: Brotherman rig gate
+
+# No-regress floor for BROTHERMAN Rig Jones 3 (owner 2026-12-18: the floor only rises).
+on:
+  pull_request:
+    paths: ['production/2d-parking-lot/brotherman-v3/**', 'production/2d-parking-lot/brotherman/**']
+  push:
+    branches: [main]
+    paths: ['production/2d-parking-lot/brotherman-v3/**', 'production/2d-parking-lot/brotherman/**']
+
+permissions:
+  contents: read
+
+jobs:
+  rig:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          sparse-checkout: |
+            production/2d-parking-lot/brotherman-v3
+            production/2d-parking-lot/brotherman
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: pip install pillow numpy scipy opencv-python-headless
+      - run: python3 production/2d-parking-lot/brotherman-v3/check_rig_v3.py

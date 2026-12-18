@@ -80,6 +80,7 @@ Production look is high, but Voice 0%, Music 0%, Action 0%, Final 0% (no cut pas
 - **REJECTED v1 (never again):** purple cowl / white suit like Cape Jones.
 - **Continuity — no AI-slop flips:** he always looks like the locked likeness, except (1) old him / flashback — full hair on top, the "this used to be me" gag (shows the full-hair picture, pulls it down, it's just him bald — barely anything different), and (2) bandana on/off ONLY when he visibly takes it off / puts it on, or as a deliberate look-away joke where Cape / people notice when they look back. Never bandana in one scene, gone the next, back the next with no visible change and no joke.
 - **Cape Jones likeness rule (owner, 2026-11-23 07:12 EST):** NEVER make Cape Jones away from his likeness — purple cowl, white eyes, tan lower face, stern mouth, purple collar, white skin-tight suit with small purple V, white belt, long black cape, white gloves/boots. NO suit jacket/lapels, NO black gloves/boots, NO purple bald head, NO black eye-mask alone.
+- **Rig Jones 3 (2026-12-18) is the 2D rig to use:** `production/2d-parking-lot/brotherman-v3/` (cut from the v3 concept, face set, pointing-hand swap, test cut, gate `check_rig_v3.py` + CI `brotherman-rig-gate.yml`). Process and what's left: `BROTHERMAN-2D-RIG-V3.md` there.
 - **References:** `production/2d-parking-lot/brotherman/` — v3 exact bald-top, v3 pink bandana, v3 full-hair (flashback only), v4 with correct Cape Jones. The v2 concept file is NOT in the repo: it had the incorrect Cape Jones (jacket/lapels/black gloves) and the owner said to delete it, not save it (2026-11-23 07:21 EST) — do not re-upload it. BROTHERMAN's locked physique/face is preserved in v4 with the correct Cape Jones. Binary images: see `docs/BROTHERMAN.md` for sha256; if a file is missing from the repo, upload the webp from the workdir `~/workspace/_cape-jones-parking-lot-2d/brotherman/` — do not regenerate a new look.
 
 ### MISTAKES WE DO NOT REPEAT (owner, 2026-11-23 07:23–07:28 EST) — "10 steps forward and 30 steps back"
@@ -233,6 +234,7 @@ Tools/accounts registry: docs/higgsfield-anime-pipeline/TOOLS_AND_ACCOUNTS.md in
 ## Spawn game and the rigged Tripo model (added 2026-12-18)
 - Spawn game: Cape Jones, private, https://www.spawn.co/@mhvnsnt/cape-jones. Its home here: `spawn/` (handoff: `spawn/HANDOFF_2026-12-14.md`, dev log: `spawn/DEVLOG.md`).
 - Marq's Tripo 3D Cape Jones, rigged for real-time (full skeleton, mocap clips, cloth cape, blinks, jaw, mouth cavity): `3d-assets/cape-jones-tripo/cape-jones-tripo-rigged.glb`, process and gate in `3d-assets/cape-jones-tripo/README.md`.
+- The M Spawn world's copy of the same Tripo model (full 52-joint rig, retargeted CMU walk/idle/press, cloth cape data): `mspawn-world/assets/cape-jones-full.glb` + `mspawn-world/assets/cape-jones-cloth.json`. Made by `mspawn-world/tools/export_cape_jones_full.py`; gates in `mspawn-world/README.md`. The world grades the lot with the show's own grades (`production/pipeline/grades.py` -> `mspawn-world/assets/grades.json`).
 
 <!-- INFLUENCE-STANDARDS-2026-12-18 -->
 ## THE FIVE INFLUENCES + INFLUENCE GATE (owner 2026-12-18) — run before any cut is shown as done
@@ -243,3 +245,5 @@ Owner: Metalocalypse, Aqua Teen Hunger Force, Gumball, JoJo's Bizarre Adventure,
 - Gate: `python3 production/standards/influence_gate.py CUT.mp4 --manifest production/standards/manifests/CUT.json --stage picture|delivery`. A FAIL is never shown to Marq as done. It sits on top of the rig gates (2D layer order, 3D full-skeleton motion), never instead of them.
 - Floors: `production/standards/influence-floor.json`. When Marq approves a cut, run with `--approve "his words, time"`. The floor only rises; never edit a floor down by hand.
 <!-- /INFLUENCE-STANDARDS-2026-12-18 -->
+## Cold open "The Pensive Window" (added 2026-12-18)
+- Folder: `production/cold-open-pensive-window/` (SCENE.md = his words + beat sheet + process, DANCERS.md = dancer sheet, tools/ = sitting-rig posing, dancer rigs, sets). 2D only, from the locked sitting rig.

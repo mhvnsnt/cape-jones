@@ -3,15 +3,21 @@
  "levels": [
   {
    "approved": "2026-12-18",
-   "by": "Marq",
+   "by": "Marq (standing rule) + current best on main",
    "words": "That's way better. That's way better.",
-   "what": "Locked at the level of the 3D and 2D world on main that day: his Tripo model on the full 52-joint rig, retargeted mocap walk/idle/press with shoulders, spine and hips moving, no H arms, cloth cape pinned at the collar; 2D from his 2D rig and plates, collar behind the torso."
+   "what": "His 'way better' (Dec 18, 10:52 CT) was about the Purple Lot 2D cut v3, not this world, and came with the standing rule to lock approved work. This world's floor is locked at its best level on main that day so it can't drop while he hasn't looked yet: his Tripo model on the full 52-joint rig, retargeted mocap walk/idle/press with shoulders, spine and hips moving, no H arms, cloth cape pinned at the collar; 2D from his 2D rig and plates, collar behind the torso. When he approves the world itself, add his words as a new level and raise the bar."
   },
   {
    "approved": "2026-12-18",
-   "by": "Marq's ask, same message",
+   "by": "Marq's ask, same message (about the lot light)",
    "words": "It's supposed to color code and color hue shift, lighting shift the whole area, not just a slight tint on the background.",
    "what": "The lot light takes over the whole frame and him: the show's grade (production/pipeline/grades.py) + color key, 3D and 2D. Locked as a floor the turn it was built; his look at it is still to come."
+  },
+  {
+   "approved": "2026-12-18 11:28 CT",
+   "by": "Marq",
+   "words": "Okay, the 3D one is actually really good.",
+   "what": "The 3D world as on main at 248f655f3: his Tripo model on the full 52-joint rig, retargeted mocap walk and press, cloth cape, show grade take-over. Every check_3d and check_grade line in 'lines' is now his approved floor, not just current best. His same message asks for the house front, interior decor and a clean idle: those raise the bar, they never lower these lines."
   }
  ],
  "still_works": [

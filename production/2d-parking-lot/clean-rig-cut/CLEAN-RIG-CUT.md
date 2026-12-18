@@ -123,3 +123,80 @@ cape-jones-rig/wired-100-20261031/wired-tahoma-level,
 cape-jones-rig/clean-100-20261031/stack-tests/tahoma-cape-jones-24f) into this
 cut's process.
 
+
+# Round 4 — 2026-12-18: color key relight, Blender/Grease Pencil lane, Tahoma2D, sound, deliverables
+
+Marq approved v3 ("That's way better") and asked for the purple streetlight to
+relight and color-grade the whole lot when he presses the remote, not tint the
+background. v3 is now the floor: `run_gates.sh` must pass on every later cut.
+
+## Where I looked for the repo's own color/lighting/post tools
+
+- `cape-jones-rig/COLOR-KEY-VFX-STACK-10.md` — compositing order used here:
+  background → color key → character → rim → glow → volumetric → LUT.
+- `cape-jones-rig/LIGHTING-LEVELS-0-5.md` and his own words in
+  `LIGHTING-LEVELS-VERBATIM-MARS-20261031.md` — Level 2 (rim, color bleed,
+  color keying), Level 3 (god rays), Level 5 (finish, audio at −14 LUFS).
+- `cape-jones-rig/showcase/color-key-lighting-conditions.jpg` — his color-key
+  sheet. Purple panel suit (209, 173, 236), background (18, 3, 48), floor
+  (40, 9, 83); night panel suit (131, 131, 148). The keys are measured from it.
+- `cape-jones-rig/showcase/luts-30/` (approved 30/30, 2026-10-31): lut-04-purple,
+  lut-08-warm-lamp. `luts-33-upgraded` is not approved, so it isn't used.
+- `production/2d-parking-lot/purple-lot-layered-v2/light/` — the plate's light
+  pools and glow (they were only faint alpha tints, so they're boosted here).
+- `production/2d-parking-lot/boards/BOARD-LIST.md` — CJ-PL-05 (sky block
+  purple, ground wash purple, broken streetlight), CJ-PL-07 (the line is his
+  recorded voice only; no sting, no music bed under the line; hard cut to black).
+- Audio: searched every audio file in the repo for his read of "ah, that's
+  better". None found, so the line stays an empty slot (no synthesized voice).
+
+## Color key (`color_key.py`, gate `check_color_key.py`)
+
+- Before the click: sodium night key on plate and figure, amber from the lamp side.
+- Click f196 → lamp stutters f206–213 → purple. The purple state gradient-maps
+  the whole plate (ground, cars, sky, buildings) to his purple panel's ramp,
+  adds the purple light pool, a volumetric cone from the lamp head, the halo,
+  and lut-04 at 0.30. Cape Jones is multiplied by the measured purple key light
+  with a lamp-side gradient and light wrap, so his suit reads lilac like his sheet.
+- Gate: purple share ≥ 85% of the frame after the click (f233–455), < 60% before
+  (f61, f145), lamp-side suit lilac. Measured: 99–100% after, 3–6% before, suit
+  (205, 169, 234) vs his (209, 173, 236). v3 scores 25%, so it would fail.
+- `COLOR_KEY = False` in the render script reproduces v3 exactly (diff 0).
+
+## Blender + Grease Pencil lane (`blender/bl_cutout_rig.py`)
+
+The same 2D rig pieces as image planes skinned to an armature (bones per limb,
+remote, head), cape as a grid mesh with sweep/flare/lift shape keys, mouths and
+pupils as Grease Pencil v3 strokes on the head bone, drawing swaps by
+visibility, depth keyed per drawing in the repo layer order (collar behind
+torso, checked on every row). Gate: Blender render vs the PIL rig, IoU ≥ 0.99
+and mean color diff ≤ 8 — passes on 9 frames (IoU 0.9957–0.9983).
+Notes for Blender 5: `use_grease_pencil_lights = False`, colors in linear,
+fills need a non-zero `fill_id`, call `tag_positions_changed()`.
+
+## Tahoma2D lane (`blender/export_tahoma_xdts.py`)
+
+Exports `blender/tahoma/purple_lot.xdts` (XDTS X-sheet, the format Tahoma2D
+imports), a CSV of the same sheet, and the level drawings (MOUTH 7, HAND 3,
+EYES 3). Not yet opened in Tahoma2D: the app isn't installed here, and running
+its downloaded AppImage waits on Marq's yes.
+
+## Sound (`make_track.py`)
+
+Room tone, sodium buzz until the click, cape rustle, the remote click, the
+relight zaps and hum that follow the lamp level, cut to silence at f469.
+`--voice his_read.wav --voice-at 380` lays his recording in. Loudness −14.4 LUFS
+integrated, peak −0.8 dBFS.
+
+## Deliverables (`make_deliverables.py`)
+
+- `purple-lot-standalone.mp4` — 1280x720, 24 fps, with the track.
+- `purple-lot-trippedd.mp4` — 1920x1080, 24 fps: black head, segment card,
+  the cut, black tail, plus `purple-lot-trippedd.edl` markers. The TRIPPEDD
+  episode spec isn't in this repo, so the head/tail and card are a labeled guess.
+
+## Gaps left
+
+- His recorded line (the slot is timed at f380; mouth shapes are keyed there).
+- Tahoma2D opening test.
+- 3D Purple Lot (full skeleton, real cloth) is next.
