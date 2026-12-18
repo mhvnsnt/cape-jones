@@ -75,13 +75,50 @@ his **2D rig** and **2D art**. The 2D view is now its own engine with no three.j
 
 Re-render: `node mspawn-world/tools/capture2d.mjs --take gag` (needs `@napi-rs/canvas`, in `tools/package.json`).
 
+## The 3D, round 2 (Dec 18, 2026, after Marq rejected round 1)
+
+Round 1 bent only at the elbows, the cape was flat pieces and he moved like a stiff figure. Round 2:
+
+| Piece | How |
+|---|---|
+| Model | Marq's Tripo 3D Cape Jones (`CapeJones_Body` in `3d-assets/cape-jones-rig/cape_jones_rigged_w5r_clean.blend`), on the fixed full rig, 52 deform joints. Export: `tools/export_cape_jones_full.py` -> `assets/cape-jones-full.glb`. |
+| Motion | Real CMU mocap retargeted with the repo's `cj_retarget.py` (`tools/retarget_cmu_clips.py`): walk 02_01, idle 140_06, right-arm reach 13_14 as the remote press layer (clavicle, upper arm, forearm, hand). Press is held at 60% of the reach so it lands at chest height, not a salute. |
+| Cape | His own Tripo cape cut out as its own mesh, driven by a cloth sheet (verlet 28x15, pinned at the collar, collision capsules from his body). `engine/cloth.js`. |
+| Gate | `tools/check_3d.mjs`: fails on elbow-only arms, H arms, a stiff or detached cape, a press hand above the head or not forward of the shoulder; self-tests prove each failure is caught. |
+| Proof | `proof/3d-rig-cloth/` (close-up video + 8 stills). |
+
+## The lot light takes over (show grade + color key, Dec 18)
+
+Marq: the purple streetlight has to hue-shift and relight the whole area and him, "not just a slight tint on the background".
+This uses his own system, not a new look:
+
+- **Grade library:** `production/pipeline/grades.py` (the show's ffmpeg grades, incl. `purple-streetlight`, "Defective LED streetlight ... Tints suit (intentional)").
+  `tools/grades_to_json.py` turns it into `assets/grades.json` (32 grades); the gate fails if that copy drifts from grades.py.
+- **Levels:** `cape-jones-rig/LIGHTING-LEVELS-0-5.md` Level 1 (grade) and Level 2 (shadows, outer rim, color bleed, color key bleed, color keying). Rim/bleed rules from `COMPOSITING-LIGHTING-SPEC.md`: rim takes the environment color, the cape stays black.
+- **3D:** `engine/grade.js` renders the scene to a float buffer, then grades the whole frame (ACES, his mixer, saturation, contrast/brightness, curves). Each light maps to a grade in `world.yaml` -> `grade` (sodium = `bulb-orange`, fixed streetlight = `purple-streetlight`); the grade fades with the light and blends room/lot by where he stands (`grade_door`). A rim in the light's color sits on his edges.
+- **2D:** the same grade over the whole 2D frame, plus a color key on his 2D figure (multiply by the light, so the black cape stays black) and the lot's night density. Strengths: `grade_strength_2d`, `color_key_2d`, `density_2d` (the room stays light so the approved plate reads).
+- **Gate:** `tools/check_grade.mjs` (3D and 2D): under sodium 75%+ of lit pixels warm, after the fix 75%+ cool with a big mean color shift, and his chest flips from warm to cool. Self-tests: grade off and key off must fail.
+- **Proof:** `proof/grade-takeover/` (3D and 2D gag videos, before/after stills).
+
+## The approved floor (Marq's standing rule, Dec 18)
+
+> "make a gate on, when I approve, make a gate that never regresses in the repo of the work, and push it to main, so we do not drop beneath the standard ever."
+
+- `APPROVED-FLOOR.json` locks the exact gate lines (thresholds) of check_3d, check_grade and check_2d, and the list of gates in `.mspawn/still_works.txt`.
+- `tools/check_floor.mjs` fails if any locked line is changed or removed, or a gate is dropped. Self-test: a loosened cloth threshold is caught.
+- To raise the bar: tighten a gate and update `APPROVED-FLOOR.json` in the same commit, with his words as a new level. Never loosen.
+
+Run all gates from the repo root: `bash .mspawn/scripts/still_works.sh`.
+
 ## Re-render the proof
 
 ```bash
 cd mspawn-world/tools && npm install && cd ../..          # gl, pngjs, jpeg-js
 xvfb-run -a node mspawn-world/tools/capture.mjs --take gag  --view 3d
 xvfb-run -a node mspawn-world/tools/capture.mjs --take room --view 3d
-xvfb-run -a node mspawn-world/tools/capture.mjs --take gag  --view 2d
+node mspawn-world/tools/capture2d.mjs --take gag                 # 2D rig view
+xvfb-run -a node mspawn-world/tools/capture_closeup.mjs --out /tmp/closeup   # 3D close-up (rig + cloth)
+# add --grade off to the 3D captures to see the ungraded frame
 ```
 
 ## Honest status (Dec 14, 2026, round 1; Marq rejected the 3D motion and cape and the 2D view the same day)

@@ -35,6 +35,8 @@ import sys
 import numpy as np
 from PIL import Image, ImageDraw, ImageFilter
 
+import color_key as CK      # CJ-PL-05 colour key + lighting pass (owner 2026-12-18)
+
 HERE = os.path.dirname(os.path.abspath(__file__))
 REPO = os.path.abspath(os.path.join(HERE, "..", "..", ".."))
 SL = os.path.join(REPO, "cape-jones-rig", "sliced")
@@ -515,6 +517,7 @@ def rim(fig, color, strength, side=1):
     return Image.fromarray(arr.astype(np.uint8), "RGBA")
 
 
+COLOR_KEY = True    # False = the v3 look (background tint only), kept for comparison
 SODIUM = (255, 170, 90)
 PURPLE = (190, 120, 255)
 
@@ -618,14 +621,17 @@ def comp_shot(f, pose, t, cam, fig_blur=0.0):
     resolution (so close shots keep the rig's full detail)."""
     x0, y0, w, h = cam_rect(cam)
     k = W / w                                   # plate px -> output px
-    out = plate(t).crop((round(x0), round(y0), round(x0 + w), round(y0 + h))).resize((W, H), Image.LANCZOS)
+    full = CK.plate_for(plate(0.0), f) if COLOR_KEY else plate(t)
+    out = full.crop((round(x0), round(y0), round(x0 + w), round(y0 + h))).resize((W, H), Image.LANCZOS)
     if cam[2] >= 4:
         out = out.filter(ImageFilter.GaussianBlur(2.5))   # shallow focus on close shots
     out = out.convert("RGBA")
     info = {}
     fig = figure(pose, info=info)
     light = mix(SODIUM, PURPLE, t)
-    fig = rim(fig, light, 0.85 if t > 0 else 0.55, side=-1)
+    if COLOR_KEY:
+        fig = CK.key_figure(fig, f)
+    fig = rim(fig, light, (1.0 if COLOR_KEY else 0.85) if t > 0 else 0.55, side=-1)
     fx = (FEET[0] - x0) * k
     fy = (FEET[1] - y0) * k
     sh = Image.new("RGBA", (W, H), (0, 0, 0, 0))
@@ -635,7 +641,10 @@ def comp_shot(f, pose, t, cam, fig_blur=0.0):
     place_fig(out, fig, k, x0, y0, blur=fig_blur)
     if pose.get("hide_hand_L") and "hand_L" in info:
         # the hand stays sharp in front of the soft body (focus on the hand)
-        place_fig(out, rim(info["hand_L"], light, 0.55, side=-1), k, x0, y0)
+        hand = CK.key_figure(info["hand_L"], f) if COLOR_KEY else info["hand_L"]
+        place_fig(out, rim(hand, light, 0.55, side=-1), k, x0, y0)
+    if COLOR_KEY:
+        out = CK.finish(out.convert("RGB"), f).convert("RGBA")
     return out
 
 
