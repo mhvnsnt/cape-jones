@@ -36,7 +36,7 @@ const cam = new THREE.PerspectiveCamera(35, W / H, 0.05, 100);
 const px = new Uint8Array(W * H * 4);
 const framesDir = path.join(OUT, 'frames'); fs.rmSync(framesDir, { recursive: true, force: true }); fs.mkdirSync(framesDir, { recursive: true });
 function grab(file) {
-  renderer.render(world.scene, cam);
+  if (arg('grade', 'on') === 'off') renderer.render(world.scene, cam); else game.render(renderer, cam);
   gl.readPixels(0, 0, W, H, gl.RGBA, gl.UNSIGNED_BYTE, px);
   const png = new pngjs.PNG({ width: W, height: H });
   for (let y = 0; y < H; y++) png.data.set(px.subarray((H - 1 - y) * W * 4, (H - y) * W * 4), y * W * 4);

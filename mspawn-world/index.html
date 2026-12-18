@@ -81,7 +81,7 @@ if (view === '2d') {
     game.step(dt);
     cam.update(dt);
     paint(world.state.show.remote.getStyle());
-    renderer.render(world.scene, cam.camera);
+    game.render(renderer, cam.camera);   // scene + the color key grade for the light he's under
   });
 }
 </script>
