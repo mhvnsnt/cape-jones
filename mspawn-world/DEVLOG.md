@@ -126,3 +126,23 @@ Read with his standing rule: push every turn. This thread pushes and merges all 
 - Lot light takes over: whole-frame show grade from `production/pipeline/grades.py` (sodium = bulb-orange, fixed = purple-streetlight), color key on his 2D figure (black cape stays black), light-colored rim on the 3D model, night density in the 2D lot. Gate `tools/check_grade.mjs`.
 - Approved floor: `APPROVED-FLOOR.json` + `tools/check_floor.mjs`. Note: his "way better" was about the Purple Lot 2D cut; the world's floor is locked at its best level on main so it can't drop before he looks at it.
 - Proof: `proof/3d-rig-cloth/`, `proof/grade-takeover/`.
+
+### Claude's report to Marq, verbatim (Dec 18, 11:20 AM CT)
+
+> The lot light now takes over the whole frame, in 3D and 2D, and it's merged into main.
+>
+> When he clicks the remote, the whole lot shifts from sodium amber to the Purple Streetlight grade from your production/pipeline/grades.py: the asphalt, the cars, the sky and him. The color key is on him too. In 2D his suit takes the light while the black cape stays black, and in 3D he gets a rim in the light's color. It follows your lighting levels doc: Level 1 grade, then Level 2 rim and color keying. Your grade makes the purple read blue-violet on screen.
+>
+> - **Grade gate:** fails the build unless the lot goes mostly warm before the click and mostly cool after, with him flipping along with it. It passes in 3D and 2D, and it fails on purpose with the grade off.
+> - **Floor gate:** every threshold of the 3D, 2D and grade gates is locked in APPROVED-FLOOR.json, and check_floor fails if any of them is loosened or a gate is dropped. The bar can only go up. Your "way better" was about the Purple Lot cut, so I locked this world at its current best until you've looked at it.
+> - **Pushed:** everything is merged into main at 1e2b0b12c, with all 5 gates passing. Nothing is left on a branch, in a PR or on this computer.
+>
+> Where each part stands:
+> - **3D rig (your Tripo model on the full 52-joint rig):** 85%.
+> - **Motion:** 70%. The idle stance is wide, and the walk's left forearm crosses his belly.
+> - **Cloth cape:** 80%. Faint dark specks still show near the knee.
+> - **2D rig and layering:** 90%. It still needs Gumball-style turnarounds.
+> - **Lot lighting and grade:** 80%. Fog, god rays and bloom (Level 3) aren't in yet, and your LUT files aren't wired in.
+> - **Browser:** not tested. Every render here comes from the engine running headless.
+>
+> The Gumball-level turnaround rig and the Brotherman rig are running as their own tasks.
