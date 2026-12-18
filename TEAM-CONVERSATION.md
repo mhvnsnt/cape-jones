@@ -243,3 +243,23 @@ Files: `cape-jones-rig/2D-RIG-LAYER-ORDER.md`, `production/2d-parking-lot/clean-
 
 **Claude (Purple Lot thread):**
 > Checked this thread's machine: every Purple Lot file (render script, layer gate, docs, the v2 cut and its proof stills) was already merged to main in PR #470, and nothing else is left unpushed. Frames in scratch space are rebuilt by the render script, so they aren't held back. I'll push and merge every turn from here.
+
+## 2026-12-18 — Purple Lot 2D round 3: glove-gag hand swap + mouth set — Marq + Claude, verbatim
+
+**Marq (2026-12-18, 10:32 AM CST):**
+> Okay, the purple lot 2D rig cut, that's good because it uses the rig and you moved it good, you animated it good. That's a good rig cut. The only thing is when you put the non-gloved hand with the remote, you put it across the screen and you did it the lazy way. You put it across the screen, you made everything behind it dark. You didn't actually put the hand piece swap it out over his hand, which would have been better. You did it in a real confusing way to actually avoid doing the work. And then when you gave him a mouth, when you gave him the pupils and you gave him like the mouth movement, you just had like this oval sitting on his mouth, like an open mouth while he was closing and talking, and that's not correct either. So that's the only two things that I could specifically say was the worst. Everything else was actually pretty decent about that, and we could keep upgrading the rig work using the study of the gumball stuff in the way grease pencil and blender and grease pencil and all the Tahoma 2D. We have a bunch of stuff in the repo if you really go look, all the things to wire up and actually start making it all part of the process. And we have Cartoon Network like stuff to research and to use, like the way that Gumball and stuff rigs their stuff and a lot of that, because pretty much I'm making this show to go on Adult Swim on Cartoon Network, and I was given this stuff by Cartoon Network to use to help me motherfucking get my cartoon to the level of an Adult Swim Cartoon Network show. That's why I have all these production tools and stuff. Even though it's labeled how it is, it's just labeled how it is so we know how to find it. I actually got this stuff officially given to me to work on the show for the network.
+
+**Claude (report):**
+> Both fixes are in the 2D Purple Lot cut and merged to main.
+>
+> - Glove gag: the bare hand with the remote now swaps onto his own wrist in the rig, same spot and angle as the glove, while the camera pushes in on his raised arm. No more full-screen hand or darkened background.
+> - Mouth: the lips piece is gone. I drew a mouth set in the head's own ink line (closed, half-smile, and open shapes for "ah", "e", "o" and "th"), and he says "ah, that's better" with them in the last shot. It's timed by hand for now, so I'll re-time it to your recorded line when you have it.
+> - Check: the layer test now also fails if the gag hand becomes a full-screen insert again, or if a lips piece goes back on his mouth.
+>
+> Where each area stands:
+> - 2D rig and layer order: 95%. Left: wiring in your Blender, Grease Pencil and Tahoma2D rig lanes from the repo, which I'm starting next.
+> - 2D Purple Lot cut: 80%. Left: your voice line, the track, and re-timing the mouth to your read.
+> - 3D Purple Lot: 5%. Left: the build on the full skeleton from your games.
+
+Files: `production/2d-parking-lot/clean-rig-cut/` (render_clean_rig_cut.py, make_bare_remote_hand.py, parts/hand_bare_remote.png, check_layer_order.py, purple-lot-2d-rig-cut-v3.mp4, proof-2d-rig/, CLEAN-RIG-CUT.md round 3).
+

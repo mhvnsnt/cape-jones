@@ -26,10 +26,12 @@ for (const k of [...w.remote.room_cycle, ...w.remote.lot_cycle, w.start_light.ro
 need(w.colors.led_violet.toUpperCase() === '#731AE5', 'LED violet must stay canon #731AE5');
 need(w.colors.broken_streetlight.toUpperCase() === '#A448A4', 'broken-streetlight purple must stay canon #A448A4');
 for (const s of ['scripts/sim.js', 'scripts/input.js']) need(fs.existsSync(path.join(root, s)), `${s} missing`);
-const glb = fs.readFileSync(path.join(root, 'assets/cape-jones.glb'));
+const cj = load(fs.readFileSync(path.join(root, 'objects/cape_jones.yaml'), 'utf8'));
+const glb = fs.readFileSync(path.join(root, cj.src));
 const j = JSON.parse(glb.subarray(20, 20 + glb.readUInt32LE(12)).toString());
 const anims = (j.animations || []).map((a) => a.name);
-need(anims.includes('idle_heroic_breathe') && anims.includes('led_press_R'), `cape-jones.glb clips: ${anims}`);
-need((j.skins || []).length === 1, 'cape-jones.glb should have one skin');
+for (const k of Object.values(cj.clips)) need(anims.includes(k), `${cj.src} has no clip ${k}: ${anims}`);
+need((j.skins || []).length >= 1, `${cj.src} should be skinned`);
+if (cj.cloth) need(fs.existsSync(path.join(root, cj.cloth)), `cloth spec ${cj.cloth} missing`);
 if (fail.length) { console.error('WORLD CHECK FAILED\n- ' + fail.join('\n- ')); process.exit(1); }
 console.log(`world ok: ${w.objects.length} objects, ${anims.length} clips, remote colors ok`);

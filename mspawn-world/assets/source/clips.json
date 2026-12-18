@@ -1,0 +1,45 @@
+{
+ "walk_cmu_02_01": {
+  "action": "walk_cmu_02_01",
+  "source": "02_01.bvh",
+  "src_frames": [
+   106,
+   238
+  ],
+  "frames": 34,
+  "fps": 30,
+  "leg_scale": 0.447610521678923,
+  "speed_rig_units_per_s": 0.5356122255325317
+ },
+ "idle_cmu_140_06": {
+  "action": "idle_cmu_140_06",
+  "source": "140_06.bvh",
+  "src_frames": [
+   61,
+   181
+  ],
+  "frames": 31,
+  "fps": 30,
+  "leg_scale": 0.48720318377141325,
+  "speed_rig_units_per_s": 0.001863108016550541
+ },
+ "press_arm_cmu_13_14": {
+  "action": "press_arm_cmu_13_14",
+  "source": "13_14.bvh",
+  "src_frames": [
+   149,
+   289
+  ],
+  "frames": 36,
+  "fps": 30,
+  "leg_scale": 0.42329864311153026,
+  "speed_rig_units_per_s": 0.12643840909004211,
+  "click_frame": 20,
+  "layer_bones": [
+   "clavicle_R",
+   "upperarm_R",
+   "forearm_R",
+   "hand_R"
+  ]
+ }
+}

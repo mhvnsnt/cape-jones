@@ -104,6 +104,7 @@ export async function createWorld({ base, view = '3d', decodeImage = null }) {
       const gltf = await gltfLoader.parseAsync(await L.bytes(r.src), L.url(r.src).replace(/[^/]*$/, ''));
       node.add(gltf.scene);
       obj.gltf = gltf; obj.clips = {};
+      if (r.cloth) obj.cloth = JSON.parse(await L.text(r.cloth));   // cloth spec (engine/cloth.js)
       for (const a of gltf.animations) obj.clips[a.name] = a;
       gltf.scene.traverse((o) => {
         if (o.name) obj.nodes[o.name] = o;
