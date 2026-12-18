@@ -369,3 +369,31 @@ Files: `production/2d-parking-lot/brotherman-v3/` (make_parts_v3.py, make_swaps_
 > Should I download Tahoma2D and run it here to open the X-sheet? That runs a downloaded program on this cloud machine.
 
 Files: `production/2d-parking-lot/clean-rig-cut/` (color_key.py, check_color_key.py, run_gates.sh, APPROVED-FLOOR.md, make_track.py, make_deliverables.py, purple-lot-2d-rig-cut-v4.mp4, deliverables/, proof-v4/, blender/ with bl_cutout_rig.py, the .blend, pieces/, export_tahoma_xdts.py and tahoma/), CLEAN-RIG-CUT.md "Round 4".
+
+## 2026-12-18 — Purple Lot v4 floor + Marq's voice line (v5) — Marq (relayed), verbatim
+
+**Marq (2026-12-18 17:36 UTC, relayed to the Purple Lot thread):**
+> Bro, that purple lot standalone was some of the best quality shit you've done so far. I'm about to send you the voice line for it so you can do the post-production and the mixing and mastering on the voice lines and the production on the voice lines and the placement of it. I'll probably tell you the time around where it's supposed to say it. You probably already know around the time it's supposed to say it too. But I'll go ahead and record the voice line. And you can keep working on the other stuff. But yeah, that standalone cut. The quality of that, make that the gate, bro. Don't never let us regress or drop beneath that. That was so good. And then label that, get that into main and on the repo. All our progress. That quality, we should never be falling below that quality. We should only be going up from here every time.
+
+**Marq (2026-12-18, relayed):** (sent the file `oh_yeah_thats_better_cape_Jones_parking_lot_cut.wav`, no text)
+
+**Marq (2026-12-18 17:39 UTC, relayed):**
+> Yeah, at about 15.5 seconds or 16 seconds, that's when the line should hit. That's when he starts moving his mouth.
+
+**Marq (2026-12-18 17:39 UTC, relayed):**
+> Yeah, about 15.8. Yeah, that's actually better than what I said.
+
+**Claude (Purple Lot thread, round 5 report, 2026-12-18):**
+> Purple Lot v5 is merged into main: your line "Oh yeah, that's better" now lands at 15.8 seconds, with his mouth retimed to it, in both the standalone cut and the TRIPPEDD version.
+>
+> - Floor: the v4 standalone is labeled "Purple Lot v4 standalone, approved Dec 18" and kept untouched. A gate fails any cut below its picture, grade, suit color, loudness or true peak, and it's registered in the influence standards gate. Both new cuts pass it, and the influence gate passes at delivery stage.
+> - Voice: cleaned up (high-pass, noise reduction, compression, presence lift, de-ess), with the breath and the handling noise trimmed off. It's mixed over your approved v4 bed, which dips 9 dB under the line, then mastered to -14 LUFS and -1.8 dBTP. A quiet beat now sits before the hard out.
+> - Mouth: O, E, A on "oh yeah", then TH, A, E, closed on the b, E, TH, O on "that's better", each shape one frame ahead of its sound. The Blender rig and the Tahoma2D sheet use the same timing.
+>
+> I can't hear audio, so the placement and mouth timing come from the waveform and your file name.
+>
+> Where each area stands: 2D rig 95%; 2D cut 97% (your listen is the gap); color key and lighting 90%; sound 95% (your ear on the mix); Blender lane 85%; Tahoma2D lane 40% (not opened in Tahoma2D yet); TRIPPEDD drop-in 85% (no episode spec in the repo); 3D Purple Lot 5%, starting now.
+>
+> Pushed and merged to main: your WAV, the approved bed, both cuts, the scripts and gates, the Blender file, the Tahoma sheet, the proof and the docs.
+
+Files: `production/2d-parking-lot/clean-rig-cut/` (audio/purple-lot-line-marq-20261218.wav, audio/purple-lot-bed-v4-approved.wav, audio/purple-lot-track-no-voice.wav, make_track.py, render_clean_rig_cut.py, check_v4_floor.py, APPROVED-FLOOR-v4.json, APPROVED-FLOOR.md, run_gates.sh, purple-lot-2d-rig-cut-v5.mp4, deliverables/, proof-v5/, blender/ rebuilt, CLEAN-RIG-CUT.md "Round 5"); `production/standards/` (influence_gate.py bool fix, influence-floor.json v4 floor, manifests/purple-lot-2d-v4.json and -v5.json, reports/).

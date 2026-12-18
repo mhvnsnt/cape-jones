@@ -362,11 +362,15 @@ def draw_mouth(head, name, sc):
     return head
 
 
-# X-sheet for CJ-PL-07's line "ah, that's better" (on twos). The owner's own
-# recorded read replaces this timing when it exists; the shapes stay.
-LINE_SHEET = [(380, "halfsmile"), (384, "A"), (390, "closed"), (394, "TH"),
-              (396, "A"), (400, "E"), (404, "closed"), (406, "E"), (408, "TH"),
-              (410, "O"), (414, "halfsmile")]
+# X-sheet for CJ-PL-07's line, timed to Marq's own recorded read
+# (audio/purple-lot-line-marq-20261218.wav, "oh yeah, that's better"), placed
+# with its first syllable at 15.8 s as he set it (2026-12-18 11:39 CT). Times
+# come from the recording's waveform: "oh" 0.92 s, "yeah" 1.10-1.48 s, pause,
+# "that's" 2.91-3.15 s ("ts" hiss 3.10), "better" 3.20-3.54 s. Each shape
+# leads its sound by one frame, on twos.
+LINE_SHEET = [(379, "O"), (383, "E"), (387, "A"), (393, "halfsmile"),
+              (427, "TH"), (429, "A"), (433, "E"), (435, "closed"), (437, "E"),
+              (439, "TH"), (441, "O"), (447, "halfsmile")]
 
 
 def line_mouth(f):
@@ -571,11 +575,11 @@ def pose_at(f):
              shoulder_lift={"L": liftL}, thigh_L=-1.5 + sway, shin_L=1.5 - sway,
              thigh_R=1.0 + sway, shin_R=-1.0 - sway, cape_sweep=sweep,
              cape_flare=flare, cape_lift=lift, remote=f >= 112, mouth=None, eyes="white")
-    if 313 <= f <= 379:
+    if 313 <= f <= 378:
         p["head_x"] = track([(313, 0), (324, -6), (340, -6), (352, 5), (366, 5), (379, 0)], f)
         p["eyes"] = "smug" if f >= 330 else "white"
         p["mouth"] = "halfsmile" if f >= 352 else None
-    if f >= 380:
+    if f >= 379:
         p["eyes"] = "smug" if f < 418 else "pupil"
         p["mouth"] = line_mouth(f)
         p["nod"] = track([(380, 0), (392, 0), (398, 7), (406, 0)], f)

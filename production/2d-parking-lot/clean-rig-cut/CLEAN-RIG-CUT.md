@@ -185,8 +185,7 @@ its downloaded AppImage waits on Marq's yes.
 
 Room tone, sodium buzz until the click, cape rustle, the remote click, the
 relight zaps and hum that follow the lamp level, cut to silence at f469.
-`--voice his_read.wav --voice-at 380` lays his recording in. Loudness −14.4 LUFS
-integrated, peak −0.8 dBFS.
+`--voice his_read.wav --voice-at-s 15.8` lays his recording in (Round 5 below).
 
 ## Deliverables (`make_deliverables.py`)
 
@@ -195,8 +194,63 @@ integrated, peak −0.8 dBFS.
   the cut, black tail, plus `purple-lot-trippedd.edl` markers. The TRIPPEDD
   episode spec isn't in this repo, so the head/tail and card are a labeled guess.
 
+## Round 5 (Dec 18): v4 is the floor, his line goes in
+
+**The floor.** Marq, 11:36 CT: "that standalone cut. The quality of that, make
+that the gate, bro. Don't never let us regress or drop beneath that." The v4
+standalone is labeled "Purple Lot v4 standalone, approved Dec 18" and kept
+unchanged (`purple-lot-2d-rig-cut-v4.mp4`). `check_v4_floor.py` measures any cut
+against `APPROVED-FLOOR-v4.json`: picture size, 24 fps, length; purple share of
+the frame after the click (≥ 98%) and before it (≤ 10%); the lamp-side suit
+lilac at f401; loudness −15.5 to −13.5 LUFS; true peak ≤ −1 dBTP after the AAC
+encode. `--lead 60` checks the TRIPPEDD version (12 black + 48 card frames
+first). It runs in `run_gates.sh`. The v4 floor is also registered in
+`production/standards/influence-floor.json` (track `purple-lot-2d`).
+
+**His line.** `audio/purple-lot-line-marq-20261218.wav` is his recording, as he
+sent it ("oh yeah that's better", 44.1 kHz stereo, 5.1 s). I can't hear audio,
+so the timing below comes from the waveform and the file name:
+"oh yeah" 0.92–1.48 s, "that's better" 2.91–3.54 s in his file, a breath
+before and handling noise after (both left out).
+
+`make_track.py --voice <wav> --voice-at-s 15.8` (`voice_chain`):
+1. Find the line on the raw read: start = first 10 ms window within 18 dB of
+   the loudest (skips the breath); end = the run that follows the last strong
+   word (within 12 dB), held while the level stays within 30 dB (skips the
+   handling bump).
+2. Clean and color it: 80 Hz high-pass, FFT noise reduction (−28 dB floor),
+   3:1 compression, −1.5 dB at 200 Hz, +2.5 dB at 3.2 kHz, de-ess, peak safety.
+3. Trim with 50 ms pre-roll and 150 ms tail, set the words to about −12 dBFS
+   RMS, fade the tail.
+4. Place it so his first syllable lands at 15.8 s (Marq: "about 15.8 ...
+   that's actually better than what I said"). The close-up cuts in at f380
+   (15.79 s), on the "oh".
+
+**The mix.** The bed is the exact approved v4 bed (`audio/purple-lot-bed-v4-approved.wav`,
+used as is; `--synth-bed` rebuilds it from scratch). Under the line it ducks
+9 dB with a 60 ms attack and a 250 ms release. After the line the bed drops to
+a quiet beat (about −30 dB) for the last 0.6 s before the hard out at f469
+(influence standard IS-05). Master: a 4x-oversampled true-peak limiter with a
+16 kHz roll-off, make-up gain to −14 LUFS, then the script encodes a test AAC
+(256k, as the deliverables use) and lowers the ceiling until that reads
+≤ −1.3 dBTP. v5 reads −14.1 LUFS, −1.8 dBTP.
+
+**The mouth.** `LINE_SHEET` in `render_clean_rig_cut.py` is retimed to his read,
+each shape one frame ahead of its sound (the animator's lead):
+O f379, E f383, A f387, half-smile f393 ("oh yeah"); TH f427, A f429, E f433,
+closed f435 (the b), E f437, TH f439, O f441, half-smile f447 ("that's better").
+`proof-v5/line-waveform-mouth-sheet.png` shows the sheet over the waveform.
+The Blender rig (`bl_cutout_rig.py build`) and the Tahoma2D sheet
+(`export_tahoma_xdts.py`) were rebuilt from the same sheet; the Blender gate
+still passes (IoU 0.9957–0.9983).
+
+**Cuts.** `purple-lot-2d-rig-cut-v5.mp4` (standalone, 1280x720) and
+`deliverables/purple-lot-trippedd.mp4` (1920x1080). Both pass the v4 floor, the
+layer-order and color-key gates, and the influence gate at delivery stage
+(`production/standards/reports/purple-lot-2d-v5.json`, manifest
+`manifests/purple-lot-2d-v5.json`).
+
 ## Gaps left
 
-- His recorded line (the slot is timed at f380; mouth shapes are keyed there).
-- Tahoma2D opening test.
+- Tahoma2D opening test (waits on Marq's yes to run the downloaded app).
 - 3D Purple Lot (full skeleton, real cloth) is next.

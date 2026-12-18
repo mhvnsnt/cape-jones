@@ -1,0 +1,89 @@
+{
+  "cut": "production/2d-parking-lot/clean-rig-cut/purple-lot-2d-rig-cut-v5.mp4",
+  "stage": "delivery",
+  "metrics": {
+    "duration_s": 20.0,
+    "fps": 24.0,
+    "frames": 480,
+    "picture_frames": 468,
+    "max_dead_run_s": 0.042,
+    "moving_pct": 99.1,
+    "black_tail_s": 0.5,
+    "fade_frames": 0,
+    "max_key_shift": 74.37,
+    "shots": 7,
+    "avg_shot_s": 2.79,
+    "longest_shot_s": 8.54,
+    "has_audio": true,
+    "audio_rms": 0.19626,
+    "quiet_beat_before_out": true
+  },
+  "results": [
+    {
+      "standard": "IS-01",
+      "status": "PASS",
+      "detail": "longest dead stretch 0.042s (max 1.5), moving 99.1% (min 70.0)"
+    },
+    {
+      "standard": "IS-02",
+      "status": "PASS",
+      "detail": "black tail 0.5s (min 0.25), fade frames 0 (max 2)"
+    },
+    {
+      "standard": "IS-03",
+      "status": "PASS",
+      "detail": "largest color-key shift 74.37 (min 18.0)"
+    },
+    {
+      "standard": "IS-04",
+      "status": "PASS",
+      "detail": "format test-cut: 20.0s in [8,45]; fps 24.0 (24 required)"
+    },
+    {
+      "standard": "IS-05",
+      "status": "PASS",
+      "detail": "audio True, rms 0.19626, quiet beat before out True"
+    },
+    {
+      "standard": "IS-06",
+      "status": "INFO",
+      "detail": "7 shots, avg 2.79s, longest 8.54s"
+    },
+    {
+      "standard": "IS-07",
+      "status": "PASS",
+      "detail": "declared: \"Oh yeah, that's better.\" Marq's own recorded read (audio/purple-lot-line-marq-20261218.wav), first syllable at 15.8 s (his call, Dec 18), mouth shapes retimed to it; no synthesized voice"
+    },
+    {
+      "standard": "IS-08",
+      "status": "PASS",
+      "detail": "declared: 2D clean-sliced rig (cape-jones-rig/), collar behind torso, layer-order gate check_layer_order.py passes"
+    },
+    {
+      "standard": "IS-09",
+      "status": "PASS",
+      "detail": "1 hero shot(s), cap 1 for test-cut"
+    },
+    {
+      "standard": "IS-10",
+      "status": "PASS",
+      "detail": "declared: sincere: he presses the remote and the dim orange lot turns purple (better, not saved); undercut: glove gag, the bare hand cuts back to gloves with no explanation"
+    },
+    {
+      "standard": "IS-11",
+      "status": "PASS",
+      "detail": "declared: purple light = he made it better: after the remote click the purple streetlight relights and color-grades the whole lot (plate, ground, cars, sky, Cape Jones) through color_key.py, measured from Marq's color-key sheet and the approved luts-30"
+    },
+    {
+      "standard": "IS-12",
+      "status": "PASS",
+      "detail": "declared: 2D parking-lot background with streetlight, cars and ground; character on the lot plane"
+    },
+    {
+      "standard": "FLOOR",
+      "status": "PASS",
+      "detail": "at or above the approved floor for 'purple-lot-2d' (Marq, 2026-12-18 11:36 CT (17:36 UTC), on the Purple Lot v4 standalone: \"Bro, that purple lot standalone was some of the best quality shit you've done so far.\" ... \"that standalone cut. The quality of that, make that the gate, bro. Don't never let us regress or drop beneath that.\" Label: Purple Lot v4 standalone, approved Dec 18.)"
+    }
+  ],
+  "pass": true
+}
