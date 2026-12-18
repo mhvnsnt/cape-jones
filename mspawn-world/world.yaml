@@ -27,6 +27,26 @@ colors:
   magenta: "#FF00FF"
   cyan:    "#00FFFF"
 start_light: {room: led_violet, lot: sodium}
+# Color key per light (cape-jones-rig/COLOR-KEY-VFX-STACK-10.md, LIGHTING-LEVELS-0-5.md): the light the
+# remote sets grades the WHOLE frame with the show's own grade for it (production/pipeline/grades.py,
+# real-lighting grades tint the suit on purpose: "the tint IS the effect"). Level 1 = this grade;
+# Level 2 = the color key on him (rim + light wrap in the light's color), see cape_jones.js and world2d.js.
+grade:
+  sodium:             bulb-orange          # the dim orange world: warm amber wash, blues die
+  broken_streetlight: purple-streetlight   # defective LED streetlight: blue-violet wash, warms crushed
+  led_violet:         bulb-purple
+  red:                bulb-red
+  green:              bulb-green
+  blue:               led-chill-blue
+  yellow:             bulb-yellow
+  magenta:            led-deep-purple
+  cyan:               led-ghost-teal
+grade_strength: {room: 0.75, lot: 1.0}   # the room keeps its approved look a little more; the lot is all streetlight
+grade_door: [2.4, 3.6]                   # z range where the grade crosses from the room's to the lot's
+grade_strength_2d: {room: 0.35, lot: 0.9}   # 2D plates are painted in their light already
+color_key_2d: {room: 0.15, lot: 0.45}     # 2D: how much of the light's color he takes (multiply, black stays black)
+density_2d: {room: 0.0, lot: 0.3}         # 2D: a night lot is darker than his model-sheet paint
+rim: {room: 0.25, lot: 0.5}               # color key on him: outer rim / light wrap strength per zone (edge only)
 objects:              # load order; one file per object in objects/
   - night_sky
   - living_room

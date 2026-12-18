@@ -1,0 +1,102 @@
+{
+ "cape_bones": 88,
+ "clips": {
+  "idle": {
+   "clavicle": 2.5768,
+   "upper_arm": 5.8005,
+   "spine_total": 12.4164,
+   "hips": 2.5536,
+   "jaw": 0.0,
+   "tear_gap_edge_fraction": 0.0055,
+   "tear_worst_open_m": 0.1196,
+   "cape_poke_fraction": 0.0625
+  },
+  "walk": {
+   "clavicle": 15.5417,
+   "upper_arm": 34.7858,
+   "spine_total": 22.2558,
+   "hips": 16.502,
+   "jaw": 0.0,
+   "cape_hem_m": 0.256,
+   "tear_gap_edge_fraction": 0.0058,
+   "tear_worst_open_m": 0.1942,
+   "cape_poke_fraction": 0.0
+  },
+  "run": {
+   "clavicle": 18.9043,
+   "upper_arm": 42.5997,
+   "spine_total": 29.1378,
+   "hips": 14.4184,
+   "jaw": 0.0,
+   "cape_hem_m": 0.3844,
+   "tear_gap_edge_fraction": 0.0065,
+   "tear_worst_open_m": 0.2181,
+   "cape_poke_fraction": 0.0
+  },
+  "wave": {
+   "clavicle": 43.0828,
+   "upper_arm": 98.9741,
+   "spine_total": 26.4849,
+   "hips": 13.6461,
+   "jaw": 0.0,
+   "tear_gap_edge_fraction": 0.0073,
+   "tear_worst_open_m": 0.2436,
+   "cape_poke_fraction": 0.0559
+  },
+  "talk_gesture": {
+   "clavicle": 31.6325,
+   "upper_arm": 72.8566,
+   "spine_total": 11.323,
+   "hips": 4.6097,
+   "jaw": 7.1168,
+   "tear_gap_edge_fraction": 0.0057,
+   "tear_worst_open_m": 0.1455,
+   "cape_poke_fraction": 0.1044
+  },
+  "react_laugh": {
+   "clavicle": 41.6129,
+   "upper_arm": 95.9335,
+   "spine_total": 27.9862,
+   "hips": 38.9552,
+   "jaw": 14.5698,
+   "tear_gap_edge_fraction": 0.0066,
+   "tear_worst_open_m": 0.2016,
+   "cape_poke_fraction": 0.0658
+  }
+ },
+ "blink": {
+  "blink_L": 0.88,
+  "blink_R": 0.88
+ },
+ "textures": {
+  "CJ_Color_body": [
+   2048,
+   2048
+  ],
+  "Color_2cad1649-2fab-4c4f-9666-330ccaa37295": [
+   2048,
+   2048
+  ],
+  "NormalGL_2cad1649-2fab-4c4f-9666-330ccaa37295": [
+   1024,
+   1024
+  ],
+  "ORM_2cad1649-2fab-4c4f-9666-330ccaa37295": [
+   1024,
+   1024
+  ]
+ },
+ "pass": false,
+ "fails": [
+  "idle: 0.552% of body edges tear open (> 2.5x and > 1.2 cm)",
+  "idle: 6.2% of the upper back pokes through the cape",
+  "walk: 0.580% of body edges tear open (> 2.5x and > 1.2 cm)",
+  "run: 0.654% of body edges tear open (> 2.5x and > 1.2 cm)",
+  "wave: 0.726% of body edges tear open (> 2.5x and > 1.2 cm)",
+  "wave: 5.6% of the upper back pokes through the cape",
+  "talk_gesture: 0.568% of body edges tear open (> 2.5x and > 1.2 cm)",
+  "talk_gesture: 10.4% of the upper back pokes through the cape",
+  "react_laugh: 0.661% of body edges tear open (> 2.5x and > 1.2 cm)",
+  "react_laugh: 6.6% of the upper back pokes through the cape"
+ ]
+}
