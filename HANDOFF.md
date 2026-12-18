@@ -250,3 +250,8 @@ Owner: Metalocalypse, Aqua Teen Hunger Force, Gumball, JoJo's Bizarre Adventure,
 
 - Round 3 (Dec 18): IK hands pinned to wrists, seat contact, shaded dancers, rig-traced eye insert; gate 25/25; approved window look locked in `production/cold-open-pensive-window/APPROVED-FLOOR.json`. Round 4 next: dancer concept sheets + outfits, house upgrade.
 - Round 4 (Dec 18): hands up to full scale, forearms make a triangle with the hands, sides named (rig L = his right arm), face close-up shows both eyes blinking together, sound locked with a grunt slot (`audio/grunt_marq.wav`); gate 37/37. Dancer concepts: prompts in `production/cold-open-pensive-window/concepts/PROMPTS.md`, concept art + rig cut next.
+
+### Muse request: pull the Cape Jones Spawn game code into spawn/game/ (added 2026-12-18 17:59 UTC, Claude, Spawn thread)
+- Savi swapped Marq's Tripo Cape Jones (140 bones with the shoulder helpers) into the private Spawn game "Cape Jones" (https://www.spawn.co/@mhvnsnt/cape-jones) on Dec 18 and tested it; stills are in `spawn/proof/dec18_tripo_*.png`, log in `spawn/DEVLOG.md`.
+- Savi can't commit to GitHub, and Claude's cloud workspace can't reach Spawn's git server. Marq doesn't do keys (line above: Muse gets them through the browser).
+- Ask: Muse, from Marq's machine, get a Spawn agent token through the signed-in browser (Spawn: Menu > Agents > Tokens), clone the game's Spawn git repo (`https://git.spawn.co/@mhvnsnt/cape-jones.git`; if the slug differs, the game's URL slug is `cape-jones`), copy everything except `.git/` into `spawn/game/`, commit, push and merge to main. Repeat after each Savi round. Never commit the token. Steps also in `spawn/EXPORT.md`.
