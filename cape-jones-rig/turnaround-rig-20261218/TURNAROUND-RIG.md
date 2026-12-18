@@ -1,4 +1,4 @@
-# Cape Jones turnaround 2D rig (round 2, 2026-12-18)
+# Cape Jones turnaround 2D rig (round 3, 2026-12-18)
 
 Asked for by Marq on 2026-12-18 (task "Build a turnaround 2D rig for Cape Jones"):
 a 2D rig that turns like a character in real space, the way network cutout
@@ -8,16 +8,50 @@ controls (an eye scroller), aiming at Gumball / Metalocalypse level.
 2D only. Every pixel comes from his own 2D drawings ("Mars" sheets). No 3D
 model, render or 3D piece is used anywhere (the gate checks this).
 
+## Two piece sets (round 3)
+
+Marq liked both sets of pieces (2026-12-18 17:37 UTC), so the rig keeps both
+as named rig sets and the gate holds both to the same floor:
+
+- **Set A** = the round 1 pieces (the colors and look he liked): round 1
+  front, the round 1 3/4 head, round 1 3/4 body, side, back; 135 is the back
+  drawing turned a little (see gaps).
+- **Set B** = the model-sheet pieces from round 2: the sheet 3/4 front and
+  3/4 back bodies, a cleaned sheet 3/4 head (`parts/head_Q_clean.png`, the
+  cape cloth that was stuck to it cut off) and the sheet 3/4-back head.
+
+Pick one with `turnaround_rig.use_set("A")` / `use_set("B")`; the controller
+page has a "Pieces: set A / set B" button; `make_turn_test.py <out> B` renders
+set B. Both sets share the front, side and back heads, so the head turn on a
+front body is the same in both.
+
+### The head turn is locked to round 1
+
+Root cause of the round 2 break: round 2 swapped the head turn's 3/4 head for
+the model-sheet head (which carried a piece of cape) and re-registered the
+front body (a 0.26 deg skew and a few px), so every head-turn frame moved.
+
+Fix: the front body uses round 1's registration again (then moves 4 px as a
+whole onto the turn axis), the head placement is one function
+(`place_head`) shared by the rig and the controller, and the frames Marq
+approved are saved in `approved/round1-head-turn/` (rendered by the round 1
+code). The gate compares every head angle -100..+100 to them pixel by pixel.
+Set B's own 3/4 head is put where set A's skull is for the same head angle
+(skull centre on skull centre), so its turn has round 1's pivot, timing and
+path.
+
 ## Files
 
 | File | What it does |
 |---|---|
 | `turnaround_rig.py` | The rig: angle views, head drawings, eye detection, `render(body, head, look, blink, eyes, mouth)` |
-| `make_turn_test.py` | Renders the 14 s turn test, the 8-angle sheet and the eye-controls sheet |
+| `make_turn_test.py` | Renders the 14 s turn test, the 8-angle sheet and the eye-controls sheet (`<out> A` or `<out> B`) |
+| `make_round3_proof.py` | Round 1 vs fixed head-turn side by side (still + video), proportion audit, centre-line audits |
+| `approved/round1-head-turn/` | The approved round 1 head-turn frames the gate compares against |
 | `export_viewer.py` | Exports the drawings + `rig.json` for the controller page |
-| `viewer/index.html` | The controller: body turn, head turn, eye scroller pad, blink, white eyes / pupils, play turn |
+| `viewer/index.html` | The controller: body turn, head turn, eye scroller pad, blink, white eyes / pupils, play turn, piece set A/B (drawings in `viewer/A/`, `viewer/B/`) |
 | `check_turnaround.py` | The gate (floor below). Run it after any change |
-| `proof/` | Turn test video, angle sheet, eye sheet, controller stills |
+| `proof/` | Round 2 proof; `proof/round3/` round 3 proof for both sets |
 
 Run: `python3 make_turn_test.py`, `python3 export_viewer.py`,
 `python3 check_turnaround.py`. Controller: `cd viewer && python3 -m http.server`.
@@ -107,6 +141,23 @@ turn 60-70%):
 - head turn (approved level): +-45 gives the 3/4 head, +-85 the profile, each
   facing the turn, and the head stays on the neck line.
 
+Round 3 (Marq, 2026-12-18 17:37 UTC: the round 2 turn test broke the head
+turn he approved; keep both piece sets and perfect both). Every check runs on
+set A and set B:
+- head turn locked: body front, head -100..+100 in 5 deg steps, compared with
+  `approved/round1-head-turn/` pixel by pixel (no pixel more than 24 levels
+  off; set A and set B's shared heads are 0 px off); the front may move at
+  most 4 px as a whole; set B's own 3/4 head has its skull centre within 2 px
+  of set A's, the same head top and height, and no cape cloth on it;
+- proportions: the back view's arm span and stance within 5% of the front's,
+  shoulder line within 6 px, skull width within 5%; a 3/4-back skull within 8%
+  of the 3/4-front skull; a neckless head reaches the body's neck line;
+- back view: at least 50 px of arm outside each cape edge at upper-arm and
+  forearm height (was 30);
+- side view: the cape hangs from the shoulders behind the back (cloth flying
+  back off the neck at most 70 px; round 2's scarf was 120) and reaches below
+  the hips.
+
 When Marq approves a higher level, add checks here. Never lower a number.
 
 ## Industry method this follows
@@ -136,11 +187,29 @@ page is the slider panel. Export to Grease Pencil / Tahoma2D is the next lane.
   angle, squash on the swap, head leading the body, eye controls as clipped
   pupils + lids) and his own repo rules above.
 
-## Honest gaps (round 2)
+## How the proportions are solved (round 3)
 
-- The 45 and 135 drawings come from his model-sheet crops (about 520 px wide),
-  upscaled about 1.05x; they hold up at turn-test size.
-- Side cape drape still reads a little like a scarf.
+Sensors measure the drawings: arm span (widest suit row 120-330 px below the
+neck), stance (boots 60-110 px above the feet), shoulder line (first row the
+suit is 60% of the arm span wide), skull width (median head width over 25-55%
+of its height), arm outside the cape (35% and 45% of neck-to-feet). Actuators
+then move the back drawing until it matches the front: grow about the feet
+(1.086x) so the shoulder line meets the front's, arms in 36 px and legs out
+19 px a side, the back head scaled 1.198x (top kept) so its skull is the
+front skull's width, and the cape narrowed until 50 px of arm shows each side.
+The 3/4-back sheet head (set B) is a skull with no neck: it is scaled to the
+3/4-front skull, its top kept level, and its cowl carried down as a neck into
+the body's neck with the cut faded.
+
+## Honest gaps (round 3)
+
+- Set A's 135 is the back drawing turned a little, not its own drawing; set
+  B's 135 is his sheet 3/4 back. A drawn set A 3/4-back would finish it.
+- Set A's 3/4 body still uses the belt piece from his sitting 3/4 sheet.
+- Set B's 3/4 head shows a faint straight edge where it meets the neck in
+  close-ups.
+- The 45 and 135 sheet drawings are upscaled about 1.05x; fine at turn-test
+  size.
 - Mouth shapes only on the front head; the 3/4 and profile heads have none yet.
 - Blender Grease Pencil / Tahoma2D export of this rig not wired yet (Blender
   download is okayed; that is the next round).
