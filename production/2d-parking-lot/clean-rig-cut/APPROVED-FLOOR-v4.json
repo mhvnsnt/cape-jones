@@ -1,0 +1,47 @@
+{
+ "label": "Purple Lot v4 standalone, approved Dec 18",
+ "approved": "Marq, 2026-12-18 11:36 CT (17:36 UTC): \"Bro, that purple lot standalone was some of the best quality shit you've done so far.\" ... \"that standalone cut. The quality of that, make that the gate, bro. Don't never let us regress or drop beneath that.\"",
+ "cut": "production/2d-parking-lot/clean-rig-cut/purple-lot-2d-rig-cut-v4.mp4",
+ "rule": "floor only rises",
+ "grade": {
+  "after_frames": [
+   233,
+   300,
+   341,
+   401,
+   455
+  ],
+  "before_frames": [
+   61,
+   145
+  ]
+ },
+ "suit": {
+  "frame": 401,
+  "box": [
+   500,
+   250,
+   800,
+   600
+  ]
+ },
+ "limits": {
+  "min_width": 1280,
+  "min_height": 720,
+  "fps": 24,
+  "min_frames": 480,
+  "purple_share_after_min": 0.98,
+  "purple_share_before_max": 0.1,
+  "suit_b_minus_g_min": 55,
+  "suit_r_minus_g_min": 30,
+  "lufs_min": -15.5,
+  "lufs_max": -13.5,
+  "true_peak_max": -1.0
+ },
+ "measured_v4": "Approved file (purple-lot-2d-rig-cut-v4.mp4, kept exactly as Marq watched it): 1280x720, 24 fps, 480 frames; purple share after the click 98.6% (lowest of f233-455); before 9.1% (highest of f61, f145); suit at f401 b-g 59, r-g 33; -14.5 LUFS, 0.0 dBTP.",
+ "sound_note": "Picture, grade and rig numbers are measured from the approved v4. Sound: its bed is kept as audio/purple-lot-bed-v4-approved.wav and reused unchanged; the loudness band and the -1 dBTP ceiling are the repo's Level 5 delivery spec (LIGHTING-LEVELS-0-5.md), which every new cut must meet. v5 (his voice line) is the first cut to pass all of it: -14.1 LUFS, -1.8 dBTP.",
+ "checked_cuts": {
+  "purple-lot-2d-rig-cut-v5.mp4": "PASS (standalone with Marq's line at 15.8 s)",
+  "deliverables/purple-lot-trippedd.mp4": "PASS with --lead 60"
+ }
+}

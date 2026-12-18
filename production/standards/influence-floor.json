@@ -2,14 +2,14 @@
   "rule": "floor only rises",
   "tracks": {
     "purple-lot-2d": {
-      "approved": "Marq, 2026-12-18 10:52 CT (16:52 UTC), on Purple Lot 2D v3: \"That's way better.\" Same message: the purple light must take over and color-grade the whole lot more, so the key-shift number is a floor, not the target.",
-      "cut": "production/2d-parking-lot/clean-rig-cut/purple-lot-2d-rig-cut-v3.mp4",
+      "approved": "Marq, 2026-12-18 11:36 CT (17:36 UTC), on the Purple Lot v4 standalone: \"Bro, that purple lot standalone was some of the best quality shit you've done so far.\" ... \"that standalone cut. The quality of that, make that the gate, bro. Don't never let us regress or drop beneath that.\" Label: Purple Lot v4 standalone, approved Dec 18.",
+      "cut": "production/2d-parking-lot/clean-rig-cut/purple-lot-2d-rig-cut-v4.mp4",
       "metrics": {
         "moving_pct": 99.8,
         "max_dead_run_s": 0.042,
-        "max_key_shift": 25.72
+        "max_key_shift": 74.37
       },
-      "recorded": "2026-12-18T17:10Z",
+      "recorded": "2026-12-18T17:36Z",
       "history": [
         {
           "note": "Marq, 2026-12-18 10:52 CT (16:52 UTC), on Purple Lot 2D v3: \"That's way better.\" Same message: the purple light must take over and color-grade the whole lot more, so the key-shift number is a floor, not the target.",
@@ -28,6 +28,27 @@
             "avg_shot_s": 4.88,
             "longest_shot_s": 7.25,
             "has_audio": false
+          }
+        },
+        {
+          "note": "Marq, 2026-12-18 11:36 CT (17:36 UTC), on the Purple Lot v4 standalone: \"Bro, that purple lot standalone was some of the best quality shit you've done so far.\" ... \"that standalone cut. The quality of that, make that the gate, bro. Don't never let us regress or drop beneath that.\" Label: Purple Lot v4 standalone, approved Dec 18.",
+          "cut": "production/2d-parking-lot/clean-rig-cut/purple-lot-2d-rig-cut-v4.mp4",
+          "measured": {
+            "duration_s": 20.0,
+            "fps": 24.0,
+            "frames": 480,
+            "picture_frames": 468,
+            "max_dead_run_s": 0.042,
+            "moving_pct": 99.1,
+            "black_tail_s": 0.5,
+            "fade_frames": 0,
+            "max_key_shift": 74.37,
+            "shots": 7,
+            "avg_shot_s": 2.79,
+            "longest_shot_s": 8.54,
+            "has_audio": true,
+            "audio_rms": 0.19219,
+            "quiet_beat_before_out": false
           }
         }
       ]
