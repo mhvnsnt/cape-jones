@@ -1099,8 +1099,11 @@ def place_head(name, ht, hx, htop, look=(0.0, 0.0), blink=0.0, eyes="pupils", mo
     return hd, round(left), round(htop)
 
 
-def render(body=0.0, head=0.0, look=(0.0, 0.0), blink=0.0, eyes="pupils", mouth=None,
+def layers(body=0.0, head=0.0, look=(0.0, 0.0), blink=0.0, eyes="pupils", mouth=None,
            info=None):
+    """The two layers of a frame: the body drawing on the full canvas, and
+    the dressed head drawing with its top-left on the canvas. render() is
+    their composite; the Blender and Tahoma2D lanes use them as levels."""
     head = max(-100.0, min(100.0, head))   # a neck turns about 100 deg each way
     slot, mirror, resid, t = body_slot(body)
     v = view(slot)
@@ -1117,17 +1120,24 @@ def render(body=0.0, head=0.0, look=(0.0, 0.0), blink=0.0, eyes="pupils", mouth=
     if mirror:
         b = b.transpose(Image.FLIP_LEFT_RIGHT)
         hx = CW - hx
-    out = _layer((CW, CH))
-    out.alpha_composite(b)
     # head: its own drawing for (body + head), scaled to this view's head size
     # a back-facing body with a front-facing head is not a turn a neck makes:
     # the head control is clamped to +-100 deg of the body
     name, hflip, ht = head_slot(t + head)
     hd, left, top = place_head(name, ht, hx, htop, look=look, blink=blink, eyes=eyes, mouth=mouth)
-    out.alpha_composite(hd, (left, top))
     if info is not None:
         info.update(slot=slot, mirror=mirror, head=name, head_flip=hflip,
+                    head_img_flip=_head_geom(HEADS, name, ht, hx)[0],
                     head_box=(left, top, hd.width, hd.height))
+    return b, hd, left, top
+
+
+def render(body=0.0, head=0.0, look=(0.0, 0.0), blink=0.0, eyes="pupils", mouth=None,
+           info=None):
+    b, hd, left, top = layers(body, head, look, blink, eyes, mouth, info)
+    out = _layer((CW, CH))
+    out.alpha_composite(b)
+    out.alpha_composite(hd, (left, top))
     return out
 
 
