@@ -6,9 +6,17 @@ src, outblend = sys.argv[-2], sys.argv[-1]
 reset(); arm, mesh = load(src)
 mesh.name='CapeJones_Body'
 bpy.context.view_layer.objects.active=mesh; mesh.select_set(True)
-d=mesh.modifiers.new('dec','DECIMATE'); d.ratio=0.11
+mwi=mesh.matrix_world
+vg=mesh.vertex_groups.new(name='keep_head'); vg.add([v.index for v in mesh.data.vertices if (mwi@v.co).z>1.47],1.0,'REPLACE')
+# pass 1: decimate the body hard, keep the head (face detail for eyes/mouth)
+d=mesh.modifiers.new('dec','DECIMATE'); d.ratio=0.12; d.vertex_group='keep_head'; d.invert_vertex_group=True
 while mesh.modifiers[0].name!='dec': bpy.ops.object.modifier_move_up(modifier='dec')
 bpy.ops.object.modifier_apply(modifier='dec')
+# pass 2: bring the head from ~99k to ~30k faces
+d=mesh.modifiers.new('dec','DECIMATE'); d.ratio=0.70; d.vertex_group='keep_head'
+while mesh.modifiers[0].name!='dec': bpy.ops.object.modifier_move_up(modifier='dec')
+bpy.ops.object.modifier_apply(modifier='dec')
+mesh.vertex_groups.remove(mesh.vertex_groups['keep_head'])
 bpy.ops.object.mode_set(mode="EDIT"); bpy.ops.mesh.select_all(action="SELECT"); bpy.ops.mesh.remove_doubles(threshold=1e-5); bpy.ops.object.mode_set(mode="OBJECT")
 me=mesh.data; mw=mesh.matrix_world
 print('faces',len(me.polygons),'verts',len(me.vertices))

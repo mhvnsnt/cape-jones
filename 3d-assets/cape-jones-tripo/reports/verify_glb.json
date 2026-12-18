@@ -1,0 +1,78 @@
+{
+ "meshes": {
+  "CapeJones_Body": 64443,
+  "CapeJones_Cape": 23559,
+  "CapeJones_Eyes": 684,
+  "CapeJones_MouthCavity": 559,
+  "CapeJones_TeethLower": 559,
+  "CapeJones_TeethUpper": 559,
+  "CapeJones_Tongue": 559,
+  "Icosphere": 42
+ },
+ "bones": 138,
+ "shape_keys": {
+  "CapeJones_Eyes": [
+   "Basis",
+   "blink_L",
+   "blink_R"
+  ]
+ },
+ "actions": [
+  "idle",
+  "react_laugh",
+  "run",
+  "talk_gesture",
+  "walk",
+  "wave"
+ ],
+ "motion_deg": {
+  "idle": {
+   "LeftShoulder": 5.8,
+   "RightArm": 3.3,
+   "Spine1": 3.8,
+   "Hips": 2.4,
+   "LeftUpLeg": 1.4,
+   "Jaw": 32.5
+  },
+  "react_laugh": {
+   "LeftShoulder": 48.4,
+   "RightArm": 118.9,
+   "Spine1": 30.3,
+   "Hips": 10.9,
+   "LeftUpLeg": 34.9,
+   "Jaw": 111.8
+  },
+  "run": {
+   "LeftShoulder": 27.1,
+   "RightArm": 68.1,
+   "Spine1": 10.7,
+   "Hips": 9.0,
+   "LeftUpLeg": 57.2,
+   "Jaw": 6.4
+  },
+  "talk_gesture": {
+   "LeftShoulder": 27.3,
+   "RightArm": 80.1,
+   "Spine1": 8.0,
+   "Hips": 2.8,
+   "LeftUpLeg": 2.2,
+   "Jaw": 30.2
+  },
+  "walk": {
+   "LeftShoulder": 12.7,
+   "RightArm": 37.5,
+   "Spine1": 4.8,
+   "Hips": 6.8,
+   "LeftUpLeg": 49.0,
+   "Jaw": 17.2
+  },
+  "wave": {
+   "LeftShoulder": 47.7,
+   "RightArm": 131.0,
+   "Spine1": 22.2,
+   "Hips": 9.6,
+   "LeftUpLeg": 16.3,
+   "Jaw": 50.3
+  }
+ }
+}
