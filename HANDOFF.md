@@ -233,6 +233,7 @@ Tools/accounts registry: docs/higgsfield-anime-pipeline/TOOLS_AND_ACCOUNTS.md in
 ## Spawn game and the rigged Tripo model (added 2026-12-18)
 - Spawn game: Cape Jones, private, https://www.spawn.co/@mhvnsnt/cape-jones. Its home here: `spawn/` (handoff: `spawn/HANDOFF_2026-12-14.md`, dev log: `spawn/DEVLOG.md`).
 - Marq's Tripo 3D Cape Jones, rigged for real-time (full skeleton, mocap clips, cloth cape, blinks, jaw, mouth cavity): `3d-assets/cape-jones-tripo/cape-jones-tripo-rigged.glb`, process and gate in `3d-assets/cape-jones-tripo/README.md`.
+- The M Spawn world's copy of the same Tripo model (full 52-joint rig, retargeted CMU walk/idle/press, cloth cape data): `mspawn-world/assets/cape-jones-full.glb` + `mspawn-world/assets/cape-jones-cloth.json`. Made by `mspawn-world/tools/export_cape_jones_full.py`; gates in `mspawn-world/README.md`. The world grades the lot with the show's own grades (`production/pipeline/grades.py` -> `mspawn-world/assets/grades.json`).
 
 <!-- INFLUENCE-STANDARDS-2026-12-18 -->
 ## THE FIVE INFLUENCES + INFLUENCE GATE (owner 2026-12-18) — run before any cut is shown as done
