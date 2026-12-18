@@ -21,7 +21,8 @@ Drawing sets used, all from the owner's own sheets already in the repo
   side   (90)   side-pack-new-20261101/ (Mars side sheet), side-rig-fixed
                 layout of record
   back   (180)  back-pack-base-20261101/ (Mars back sheet), batch-b layout
-  3/4 back (135) back drawings squashed (real 3/4-back drawings still owed)
+  3/4 back (135) set A: the back sheet's pieces turned as a rig (round 4);
+                set B: his 3/4-back model sheet
 
 Controls: render(body=deg, head=deg (relative to body), look=(x, y) in -1..1,
 blink=0..1, eyes='white'|'pupils', mouth=None|shape).
@@ -114,7 +115,7 @@ HEADS_A = {
 }
 HEADS_B = {
     "F": (os.path.join(SL, "Head_Front.png"), 0),
-    "Q": (os.path.join(HERE, "parts", "head_Q_clean.png"), +1),  # his 3/4-front sheet, cape cut off
+    "Q": (os.path.join(HERE, "parts", "head_Q_wrap.png"), +1),   # his 3/4-front sheet, cape cut off, far cowl wrapped under the jaw (make_head_q_wrap.py)
     "S": (os.path.join(SIDE, "side_head_profile.png"), +1),
     "BQ": (os.path.join(HERE, "parts", "head_BQ.png"), +1),    # his 3/4-back sheet
     "B": (os.path.join(BACK, "back_cowl_head.png"), 0),
@@ -275,11 +276,23 @@ def _mirrored_leg():
     return (out[:-4], (w - ax, ay), (w - bx, by, br), None)
 
 
+# Round 4: his 3/4-back sheet draws the body turned the other way from the
+# head (looking back over his shoulder: cape swung to one side, near arm on
+# the other). In the turn the head is its own control, so the body must face
+# the turn: past the side view (facing screen right) his back comes round to
+# face screen left, cape over to the left, near arm on the right. The sheet
+# body is used unmirrored for that; the head keeps facing the turn.
+SHEET_BODY_FLIP = {"BQ"}
+
+
 def view_sheet(name):
     """Whole-figure angle drawing from his model sheet (head cut off; the head
     is its own control). axis = midway between the boots."""
     _, bp = sheet_parts(name)
     body = load(bp)
+    flip = name in SHEET_BODY_FLIP
+    if flip:
+        body = body.transpose(Image.FLIP_LEFT_RIGHT)
     # axis = between the boots: light (suit/boot) pixels in the bottom 6%
     arr = np.array(body).astype(int)
     bb = body.getchannel("A").getbbox()
@@ -293,7 +306,11 @@ def view_sheet(name):
     folder, cut = SHEET_CUTS[name]
     full = load(os.path.join(MODEL, folder, "Row1_1.png"), flip=True)
     hbb = Image.fromarray(np.where(np.arange(full.height)[:, None, None] < cut, np.array(full), 0).astype(np.uint8)).getchannel("A").getbbox()
-    return {"body": body, "head": (hbb[0] + hcx, float(cut)), "axis": axis}
+    hx = hbb[0] + hcx
+    if flip:
+        # the neck sits where the unmirrored sheet had it
+        hx = body.width - 1 - hx
+    return {"body": body, "head": (hx, float(cut)), "axis": axis}
 
 
 def _fill_belt_hole(im, scale):
@@ -370,7 +387,10 @@ def view_quarter(cape=None):
 # side cape (round 3): the long cape hangs straight from the shoulder blade to
 # the calf behind the back, the drape bunched over the shoulder and the back
 # of the neck. Round 2 had the drape flying back off the neck like a scarf.
-SIDE_CAPE = (1.3, (430, 365), -1, 0.85, (470, 345), 15)   # long: scale, xy, rot; drape: scale, xy, rot
+# Round 4: the shoulder drape piece is left off; behind the neck it read as
+# cloth bunched at the neck (coordinator's look at round 3). The long cape
+# alone hangs from behind the shoulder blade.
+SIDE_CAPE = (1.3, (430, 365), -1, None, None, 0)   # long: scale, xy, rot; drape: scale, xy, rot (None = off)
 
 
 def view_side(cape=None):
@@ -384,7 +404,8 @@ def view_side(cape=None):
             im = im.rotate(rot, expand=True, resample=Image.BICUBIC)
         c.alpha_composite(im, xy)
     put("side_cape_long.png", ls, lxy, lr)
-    put("side_cape_drape.png", ds, dxy, dr)
+    if ds:
+        put("side_cape_drape.png", ds, dxy, dr)
     put("side_upper_arm_right.png", 1.15, (570, 410))                    # far arm behind body
     sys.path.insert(0, os.path.join(REPO, "side-rig-fixed-20261101", "tools"))
     from fk_pivot_rotate import rotate_about_pivot
@@ -467,6 +488,87 @@ def view_back(arm_in=0.0, leg_out=0.0, cape_w=None):
         c.alpha_composite(im, (round(cx - im.width / 2), round(cy - im.height / 2)))
     hd = load(HEADS["B"][0], 1.2)
     return {"body": c, "head": (700.0, 288 + hd.height / 2.0), "axis": 700.0}
+
+
+# 3/4 back (135) for set A, built from the back sheet's own pieces as a rig
+# turn instead of the round 1-3 squeeze of the whole back view. Turned 45
+# degrees past the side view, his back faces the viewer and screen left, so
+# the side that was nearest in the side view (screen right) is the near side:
+# the back's flat planes (torso, belt, cape, cowl) are foreshortened by a
+# cylinder warp, x' = u * (QB_A + QB_B * u) of the half-width R (near side
+# kept wide, far side squeezed, the spine moves toward screen left), and the
+# limbs ride the warp at their own centres: the far arm tucks behind the
+# torso, the near arm hangs clear at his side with the cape over its inner
+# edge.
+QB_A, QB_B, QB_R = 0.75, 0.20, 217.0
+QB_TUCK = 46.0     # the far arm sits this much further in, behind the torso's far edge
+
+
+def _qb_x(x, cx=700.0):
+    u = (x - cx) / QB_R
+    return cx + QB_R * u * (QB_A + QB_B * u)
+
+
+def _qb_warp(im, ox, cx=700.0):
+    """Horizontally warp a layer placed at x offset ox on the 1400 canvas."""
+    a = np.array(im).astype(np.float32)
+    w = a.shape[1]
+    xs_out = np.arange(1400, dtype=np.float32)
+    # invert x' = cx + R*u*(A + B*u)
+    v = (xs_out - cx) / QB_R
+    disc = np.maximum(QB_A * QB_A + 4 * QB_B * v, 0)
+    u = (-QB_A + np.sqrt(disc)) / (2 * QB_B)
+    src = cx + u * QB_R - ox
+    x0 = np.floor(src).astype(int)
+    f = (src - x0)[None, :, None]
+    ok = (x0 >= 0) & (x0 + 1 < w)
+    x0c = np.clip(x0, 0, w - 2)
+    out = a[:, x0c] * (1 - f) + a[:, x0c + 1] * f
+    out[:, ~ok] = 0
+    # premultiplied-free: alpha already interpolated with colour (pieces have
+    # clean edges, line art is dark on light so no fringing shows)
+    lay = Image.fromarray(np.clip(out, 0, 255).astype(np.uint8))
+    full = _layer((1400, im.height))
+    full.alpha_composite(lay)
+    return full
+
+
+def view_back_quarter(arm_in=0.0, leg_out=0.0, cape_w=None):
+    c = _layer((1400, 1700))
+    order = ["back_upper_arm_left.png", "back_forearm_gauntlet_hand_left.png",
+             "back_thigh_left.png", "back_shin_boot_left.png",
+             "back_thigh_right.png", "back_shin_boot_right.png",
+             "back_belt_pelvis.png", "back_torso.png",
+             "back_upper_arm_right.png", "back_forearm_gauntlet_hand_right.png",
+             "back_cape_full_SECONDARY.png", "back_cape_drape_top.png", "back_cowl_neck.png"]
+    pos = dict(BACK_PLANES)
+    for fn in order:
+        cx, cy = pos[fn]
+        side = -1 if "left" in fn else 1 if "right" in fn else 0
+        limb = side != 0
+        if "arm" in fn or "forearm" in fn:
+            cx = cx - side * arm_in
+        elif "thigh" in fn or "shin" in fn:
+            cx = cx + side * leg_out
+        if "forearm_gauntlet_hand" in fn:
+            im = _back_forearm(fn)
+            im = im.resize((round(im.width * 1.2), round(im.height * 1.2)), Image.LANCZOS)
+            tx = _qb_x(cx) + (QB_TUCK if side < 0 else 0)
+            c.alpha_composite(im, (round(tx - (im.width - 48) / 2 - 24), round(cy - (im.height - 48) / 2)))
+            continue
+        im = load(os.path.join(BACK, fn), 1.2)
+        if fn == "back_cape_full_SECONDARY.png":
+            im = im.resize((round(im.width * (cape_w or BACK_CAPE_W)), im.height), Image.LANCZOS)
+        if limb:
+            tx = _qb_x(cx) + (QB_TUCK if side < 0 and "arm" in fn else 0)
+            c.alpha_composite(im, (round(tx - im.width / 2), round(cy - im.height / 2)))
+        else:
+            ox = round(cx - im.width / 2)
+            lay = _layer((im.width, 1700))
+            lay.alpha_composite(im, (0, round(cy - im.height / 2)))
+            c.alpha_composite(_qb_warp(lay, ox))
+    hd = load(HEADS["B"][0], 1.2)
+    return {"body": c, "head": (_qb_x(700.0), 288 + hd.height / 2.0), "axis": _qb_x(700.0)}
 
 
 def _feet_centre(img, frac=0.12, contact=14):
@@ -760,16 +862,12 @@ def view(slot):
         v["solve"].update(arm_in=arm_in, leg_out=leg_out, grow=r, cape_w=cape_w,
                           arm_outside=arm_outside(v["body"]), proportions=p, front=front)
     elif slot == 135 and RIG_SET == "A":
-        # set A has no 3/4-back drawing: the round 1 way, the back view
-        # narrowed and its head eased toward the turn
-        b = view(180)
-        body = b["body"].resize((round(CW * 0.86), CH), Image.LANCZOS)
-        out = _layer((CW, CH))
-        out.alpha_composite(body, (round(AXIS - AXIS * 0.86), 0))
-        hx, hb = b["head"]
-        hx = AXIS + (hx - AXIS) * 0.86
-        hx -= _neck_x(out, hx, "B") - AXIS         # neck sensor: neck back on the axis
-        v = {"body": out, "head": (hx, hb), "solve": dict(b["solve"], squeezed=0.86)}
+        # set A has no 3/4-back drawing: the back sheet's pieces turned as a
+        # rig (view_back_quarter), with the back view's proportion solve
+        b = view(180)["solve"]
+        v = _normalise(view_back_quarter(b["arm_in"], b["leg_out"], b["cape_w"]), "B")
+        v["body"] = _grow_about_feet(v["body"], b["grow"])
+        v["solve"].update(grow=b["grow"], turned="rig")
     elif slot == 135:
         v = _normalise(view_sheet("BQ"), SLOT_HEAD[135])
     _views[key] = v
