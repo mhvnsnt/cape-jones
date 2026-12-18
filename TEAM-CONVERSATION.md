@@ -264,6 +264,25 @@ Files: `cape-jones-rig/2D-RIG-LAYER-ORDER.md`, `production/2d-parking-lot/clean-
 Files: `production/2d-parking-lot/clean-rig-cut/` (render_clean_rig_cut.py, make_bare_remote_hand.py, parts/hand_bare_remote.png, check_layer_order.py, purple-lot-2d-rig-cut-v3.mp4, proof-2d-rig/, CLEAN-RIG-CUT.md round 3).
 
 
+## 2026-12-18 — Turnaround 2D rig round 1 — Marq + Claude, verbatim
+
+**Marq (2026-12-18, 10:32 AM CST):** logged in full above under "Purple Lot 2D round 3"; the turnaround rig task comes from its part about upgrading the rig work with Grease Pencil, Blender and Tahoma2D and the way Gumball rigs its characters.
+
+**Marq (2026-12-18, 10:52 AM CST), as relayed to this thread (the relay cut it where marked):**
+> That's way better. That's way better. And then you need to get all this stuff to 100% complete. And then this is another thing. I feel like the lighting in the lot, it didn't take over and color grade shift enough like how I planned about it and talked about it. It's supposed to be like a whole color grading layer and all this. There's a whole bunch of things in the repo that takes it way more like when he hits the button and the lights go that purple, like that street light purple, that color code. It's supposed to color code and color hue shift, lighting shift the whole area, not just a slight tint on the background. It's supposed to completely, that light, that purple light, when it's in the street, when that light is hitting, it changes everything, like a, what's it called, color key, or what's it called? It's not chroma key. It's something else in our production stuff and our post-production and all that you got to figure out on that part of the scene. And then it'll be perfect. And it'll be ready to put into the tripped episode and to make its own standalone cut. And [...]
+
+**Claude (turnaround thread, report):**
+> Cape Jones now turns all the way around on his 2D rig, with the head turning on its own and an eye scroller with blinks.
+>
+> - Angles: front, 3/4, side and back from your own sheets, mirrored for the other side (8 angles). Same height in every angle.
+> - Head: picks the front, 3/4, profile or back head drawing for where it points, and can lead the body.
+> - Eyes: found in each head drawing, pupils scroll inside the whites, blink lid in the cowl colour. White eyes stay the default.
+> - Controller page with sliders and an eye pad, and a gate (check_turnaround.py) that fails anything below this floor.
+>
+> Where each area stands: angles 60%, head turn 70%, eye controls 85%, mouth across angles 25%, Blender/Grease Pencil/Tahoma2D wiring 0%.
+
+Files: `cape-jones-rig/turnaround-rig-20261218/` (turnaround_rig.py, make_turn_test.py, export_viewer.py, viewer/, check_turnaround.py, TURNAROUND-RIG.md, proof/); `production/2d-parking-lot/clean-rig-cut/render_clean_rig_cut.py` (optional `skip_head` hook, default unchanged, layer gate still passes).
+
 
 ## 2026-12-18 — BROTHERMAN Rig Jones 3 round 1 — Marq + Claude, verbatim
 

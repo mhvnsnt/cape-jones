@@ -13,6 +13,7 @@
 // The two places are one walk apart: walk off the room's right side and you
 // are in the lot; walk off the lot's left side and you are home.
 import { load as yamlLoad } from '../vendor/js-yaml/js-yaml.mjs';
+import { makeGrader, gradePixels } from './grade.js';
 import { loadRig2D, drawFigure, restPose, walkPose, pressPose, FIG_TOP, FIG_FEET } from './rig2d.js';
 
 export const PLATES = {
@@ -37,6 +38,7 @@ const hexRGB = (h) => [parseInt(h.slice(1, 3), 16), parseInt(h.slice(3, 5), 16),
 export async function createWorld2D({ base = '', loadImage, loadText, makeCanvas }) {
   const cfg = yamlLoad(await loadText(base + 'mspawn-world/world.yaml'));
   const img = await loadRig2D((p) => loadImage(base + p));
+  const grader = makeGrader(JSON.parse(await loadText(base + 'mspawn-world/assets/grades.json')));
   const plates = {};
   for (const [k, p] of Object.entries(PLATES)) plates[k] = await loadImage(base + p);
 
@@ -155,9 +157,24 @@ export async function createWorld2D({ base = '', loadImage, loadText, makeCanvas
     const fig = makeCanvas(1100, 1500), f = fig.getContext('2d');
     const p = pose();
     state.log = drawFigure(f, img, p);
+    // color key on him: he takes the light's color like a lit surface (multiply, so his black cape stays
+    // black, cape-jones-rig/COMPOSITING-LIGHTING-SPEC.md) and the scene's density (a night lot is darker
+    // than his model-sheet paint), so he sits in the same light as the plate before the frame grade below
+    { const ck = cfg.color_key_2d[zone], dn = 1 - cfg.density_2d[zone], lc = hexRGB(cfg.colors[state.light[zone]]);
+      const m = lc.map((v) => dn * (1 - ck + ck * v / 255));
+      const id = f.getImageData(0, 0, fig.width, fig.height), d = id.data;
+      for (let i = 0; i < d.length; i += 4) if (d[i + 3]) { d[i] *= m[0]; d[i + 1] *= m[1]; d[i + 2] *= m[2]; }
+      f.putImageData(id, 0, 0); }
     rim(fig, hexRGB(cfg.colors[state.light[zone]]), zone === 'lot' ? 1 : 0.7, zone === 'lot' ? 1 : -1);
     ctx.drawImage(fig, fx - 550 * s, fy - FIG_FEET * s, 1100 * s, 1500 * s);
     ctx.restore();
+    // whole-frame grade: the light's own grade (world.yaml grade:, production/pipeline/grades.py) over
+    // plate and figure together, faded with the light; the 2D plates are painted in their light already,
+    // so the 2D strength is its own (grade_strength_2d)
+    { const gw = {}, gs = cfg.grade_strength_2d[zone], cg = cfg.grade[state.light[zone]];
+      if (state.fade < 1 && state.prevLight) { const pg = cfg.grade[state.prevLight]; gw[pg] = (gw[pg] || 0) + (1 - state.fade) * gs; gw[cg] = (gw[cg] || 0) + state.fade * gs; }
+      else gw[cg] = gs;
+      const id = ctx.getImageData(0, 0, W, H); gradePixels(id.data, grader.blend(gw)); ctx.putImageData(id, 0, 0); }
     return state.log;
   }
 

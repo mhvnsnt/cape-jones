@@ -1,0 +1,87 @@
+{
+  "cut": "production/2d-parking-lot/clean-rig-cut/purple-lot-2d-rig-cut-v3.mp4",
+  "stage": "picture",
+  "metrics": {
+    "duration_s": 20.0,
+    "fps": 24.0,
+    "frames": 480,
+    "picture_frames": 468,
+    "max_dead_run_s": 0.042,
+    "moving_pct": 99.8,
+    "black_tail_s": 0.5,
+    "fade_frames": 0,
+    "max_key_shift": 25.72,
+    "shots": 4,
+    "avg_shot_s": 4.88,
+    "longest_shot_s": 7.25,
+    "has_audio": false
+  },
+  "results": [
+    {
+      "standard": "IS-01",
+      "status": "PASS",
+      "detail": "longest dead stretch 0.042s (max 1.5), moving 99.8% (min 70.0)"
+    },
+    {
+      "standard": "IS-02",
+      "status": "PASS",
+      "detail": "black tail 0.5s (min 0.25), fade frames 0 (max 2)"
+    },
+    {
+      "standard": "IS-03",
+      "status": "PASS",
+      "detail": "largest color-key shift 25.72 (min 18.0)"
+    },
+    {
+      "standard": "IS-04",
+      "status": "PASS",
+      "detail": "format test-cut: 20.0s in [8,45]; fps 24.0 (24 required)"
+    },
+    {
+      "standard": "IS-05",
+      "status": "WARN",
+      "detail": "picture-stage cut: no sound yet (required at delivery)"
+    },
+    {
+      "standard": "IS-06",
+      "status": "INFO",
+      "detail": "4 shots, avg 4.88s, longest 7.25s"
+    },
+    {
+      "standard": "IS-07",
+      "status": "WARN",
+      "detail": "not declared \u2014 Voice/radio play cut before the animation was posed (ATHF, $UPEREGO)"
+    },
+    {
+      "standard": "IS-08",
+      "status": "PASS",
+      "detail": "declared: 2D clean-sliced rig (cape-jones-rig/), collar behind torso, layer-order gate check_layer_order.py passes"
+    },
+    {
+      "standard": "IS-09",
+      "status": "PASS",
+      "detail": "1 hero shot(s), cap 1 for test-cut"
+    },
+    {
+      "standard": "IS-10",
+      "status": "PASS",
+      "detail": "declared: sincere: he presses the remote and the dim orange lot turns purple (better, not saved); undercut: glove gag, the bare hand cuts back to gloves with no explanation"
+    },
+    {
+      "standard": "IS-11",
+      "status": "PASS",
+      "detail": "declared: purple light = he made it better (lighting as feeling language, canon section 6)"
+    },
+    {
+      "standard": "IS-12",
+      "status": "PASS",
+      "detail": "declared: 2D parking-lot background with streetlight, cars and ground; character on the lot plane"
+    },
+    {
+      "standard": "FLOOR",
+      "status": "PASS",
+      "detail": "at or above the approved floor for 'purple-lot-2d' (Marq, 2026-12-18 10:52 CT (16:52 UTC), on Purple Lot 2D v3: \"That's way better.\" Same message: the purple light must take over and color-grade the whole lot more, so the key-shift number is a floor, not the target.)"
+    }
+  ],
+  "pass": true
+}

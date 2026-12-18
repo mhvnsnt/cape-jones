@@ -1,6 +1,7 @@
 # TV-SHOW METHOD STUDY — Metalocalypse, Aqua Teen Hunger Force, $UPEREGO
 
 **Studied:** 2026-11-22 · **Lane:** TV-show method (study + docs) · **Repo:** mhvnsnt/cape-jones
+**Continued 2026-12-18:** Gumball + JoJo added and all five turned into checkable standards — `docs/influences/INFLUENCES-STUDY.md`, `docs/influences/INFLUENCE-STANDARDS.md`, gate `production/standards/influence_gate.py`.
 **Companions:** `docs/SUPERIOR-TURBINATE-STUDY.md` (Part 1, PR #416), `docs/SUPERIOR-TURBINATE-DEEP-STUDY.md` (Part 2, PR #417), `docs/SUPERIOR-TURBINATE-FEELING-STUDY.md` (Part 3, PR #418)
 **Owner's bar:** at least as good as Metalocalypse + $UPEREGO + Aqua Teen Hunger Force — "real puppets, real rigs on backgrounds and real scenery doing real shit", never a slideshow.
 
