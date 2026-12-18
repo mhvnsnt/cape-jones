@@ -70,3 +70,29 @@ Searched before building (labelled: established fact):
    top of the head piece, plus a vector eye insert.
 6. Sound is synthesized in code (beat, scratch, grunt), no outside audio.
 7. 2D only. No 3D file is loaded anywhere in this folder.
+
+## Build and check
+
+```
+python3 tools/render_cold_open.py             # cut: cold-open-pensive-window.mp4 (1920x1080, 24 fps, 30 s, sound)
+python3 tools/render_cold_open.py --animatic  # animatic/cold-open-animatic.mp4 (960x540, shot labels, same timing)
+python3 tools/check_cold_open.py              # gate: must PASS before any merge
+```
+
+Needs Python 3 with numpy, pillow, opencv-python-headless, pycairo, and ffmpeg.
+The gate (`tools/check_cold_open.py`) fails the build if: a 3D file is opened; the rig stops
+coming from cape-jones-rig/ or gets written to; the layer order breaks (cape first, arm
+lowers after the torso, neck before head); the fingertips stop meeting in the triangle; the
+arms go dead; the window shot stops showing two dancers fully and the third partly; the
+exterior dancers stop being silhouettes; the suits stop covering the torso; or the beat
+timing drifts from this sheet. When Marq approves a level, its checks get added here so the
+work can't drop below it.
+
+## Round log
+
+- Round 1 (2026-12-18): scene, beat sheet, dancer sheet, steeple pose, dancer rigs, sets. Merged.
+- Round 2 (2026-12-18): animatic with shot labels and sound; first full 1080p cut; gate 15/15.
+  Known gaps (labelled honestly): forearms in the steeple still read stiff and the left wrist
+  doesn't join cleanly; rig pieces soften in the tightest push-in (native piece size is small);
+  dancers' flat vector style is plainer than the rig's shaded style; during the freeze the
+  dancers only look over with their eyes, heads don't turn yet.
