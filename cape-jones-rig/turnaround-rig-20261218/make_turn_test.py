@@ -3,9 +3,10 @@
 turns on a still body, a full 360 body turn with the head leading, then a
 settle on the 3/4. 24 fps, drawn on twos. No captions in the picture.
 
-Usage: python3 make_turn_test.py <out_dir>
-Writes <out_dir>/frames/, cape-jones-turn-test.mp4, angles-sheet.png,
-eye-controls-sheet.png.
+Usage: python3 make_turn_test.py <out_dir> [A|B]
+A = set A (round 1 pieces), B = set B (model-sheet pieces). Writes
+<out_dir>/frames-<set>/, cape-jones-turn-test-<set>.mp4, angles-sheet-<set>.png,
+eye-controls-sheet-<set>.png.
 """
 import os
 import subprocess
@@ -64,8 +65,10 @@ def controls(f):
     return body, head, (lx, ly), blink
 
 
-def main(out):
-    fr = os.path.join(out, "frames")
+def main(out, rig_set="A"):
+    T.use_set(rig_set)
+    sfx = "-" + rig_set
+    fr = os.path.join(out, "frames" + sfx)
     os.makedirs(fr, exist_ok=True)
     last = None
     for f in range(NF):
@@ -74,7 +77,7 @@ def main(out):
             fig = T.render(body, head, look=look, blink=blink, eyes="pupils")
             last = T.on_ground(fig).convert("RGB")
         last.save(os.path.join(fr, "f%04d.png" % f))
-    mp4 = os.path.join(out, "cape-jones-turn-test.mp4")
+    mp4 = os.path.join(out, "cape-jones-turn-test%s.mp4" % sfx)
     subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-framerate", str(FPS), "-i",
                     os.path.join(fr, "f%04d.png"), "-c:v", "libx264", "-pix_fmt", "yuv420p",
                     "-crf", "18", mp4], check=True)
@@ -87,7 +90,7 @@ def main(out):
         x, y = (i % 4) * 420, (i // 4) * 680
         sheet.paste(t, (x, y))
         d.text((x + 10, y + 648), "body %+d deg" % a, fill=(230, 230, 230))
-    sheet.save(os.path.join(out, "angles-sheet.png"))
+    sheet.save(os.path.join(out, "angles-sheet%s.png" % sfx))
     heads = [("F", 0), ("Q", 45), ("S", 90), ("Q", -45)]
     looks = [dict(eyes="white"), dict(look=(0, 0)), dict(look=(1, 0)), dict(look=(-1, 0)),
              dict(look=(0, -1)), dict(blink=0.5), dict(blink=1.0)]
@@ -104,9 +107,10 @@ def main(out):
         bg = Image.new("RGBA", c.size, (70, 68, 78, 255))
         bg.alpha_composite(c)
         es.paste(bg.convert("RGB"), ((i % len(looks)) * 180, (i // len(looks)) * 220))
-    es.save(os.path.join(out, "eye-controls-sheet.png"))
+    es.save(os.path.join(out, "eye-controls-sheet%s.png" % sfx))
     print("wrote", mp4)
 
 
 if __name__ == "__main__":
-    main(sys.argv[1] if len(sys.argv) > 1 else "/tmp/turntest")
+    main(sys.argv[1] if len(sys.argv) > 1 else "/tmp/turntest",
+         sys.argv[2] if len(sys.argv) > 2 else "A")

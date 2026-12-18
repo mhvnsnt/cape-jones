@@ -81,7 +81,8 @@ def _mat(pivot_world, rot_deg, pivot_local, scale=(1.0, 1.0), flip_w=None):
 
 
 class SitRig:
-    def __init__(self, hand_file=None, hand_size=None):
+    def __init__(self, hand_file=None, hand_size=None, flip=None):
+        self.flip = set(FLIP if flip is None else flip)
         self.img = {}
         self.defs = {}
         for pid, src, size, pv, z in DEFS:
@@ -103,7 +104,7 @@ class SitRig:
     def _rest_mat(self, pid):
         (w, h), (px, py), _ = self.defs[pid]
         x, y, r = SAVED[pid]
-        return _mat((x + px * w, y + py * h), r, (px * w, py * h), flip_w=w if pid in FLIP else None)
+        return _mat((x + px * w, y + py * h), r, (px * w, py * h), flip_w=w if pid in self.flip else None)
 
     def pose(self, rot=None, shift=None, scale=None):
         """rot: extra degrees per piece (local, accumulates down the chain).
@@ -129,7 +130,7 @@ class SitRig:
             pw = pw + np.array(shift.get(pid, (0, 0)), float)
             acc[pid] = a
             out[pid] = _mat(pw, r + a, (px * w, py * h), scale=scale.get(pid, (1.0, 1.0)),
-                            flip_w=w if pid in FLIP else None)
+                            flip_w=w if pid in self.flip else None)
             return out[pid]
 
         for pid in self.defs:
@@ -193,13 +194,22 @@ def use_clean_forearms(rig, length=180, hand_wrist=(0.45, 0.95)):
         img, elb, wri = _upright_forearm(side, length)
         rig.img[pid] = img
         h, w = img.shape[:2]
+        # put the bone on the forearm's own centre line (alpha centroid of the elbow and cuff rows),
+        # so the drawn forearm sits centred on the joint line instead of hanging off one side
+        al = img[..., 3]
+
+        def _cx(fy, band=0.08):
+            r0, r1 = int(max(0, (fy - band) * h)), int(min(h, (fy + band) * h)) + 1
+            row = al[r0:r1].sum(0)
+            return float((np.arange(w) * row).sum() / max(row.sum(), 1e-6) / w)
+        elb, wri = (_cx(elb[1] + 0.06), elb[1]), (_cx(wri[1] - 0.06), wri[1])
         _, _, z = rig.defs[pid]
         rig.defs[pid] = ((w, h), elb, z)
         rig.fa_pts[side] = (elb, wri)
         hid = f"hand{side}"
         hs, _, hz = rig.defs[hid]
         # pivot is given in the piece's display space, so a mirrored hand mirrors its pivot
-        rig.defs[hid] = (hs, (1 - hand_wrist[0], hand_wrist[1]) if hid in FLIP else hand_wrist, hz)
+        rig.defs[hid] = (hs, (1 - hand_wrist[0], hand_wrist[1]) if hid in rig.flip else hand_wrist, hz)
         rig.hand_wrist = hand_wrist
         rig.attach[hid] = np.array([wri[0] * w, wri[1] * h, 1.0])
     return rig
@@ -238,8 +248,10 @@ def ik_arm(rig, side, wrist_target, tip_target, rot, sc, elbow_out=True, wrist_l
         base = math.atan2(*(W - S)[::-1])
         cands = [base + a, base - a]
         Es = [S + l1 * np.array([math.cos(t), math.sin(t)]) for t in cands]
-        # pole vector: elbows down (below the shoulder-wrist line), the natural seated steeple
-        E = max(Es, key=lambda e: e[1]) if elbow_out else min(Es, key=lambda e: e[1])
+        # pole vector: elbows out to their own side (screen-left arm's elbow to the left, screen-
+        # right arm's to the right), so the forearms angle in toward each other like the hands
+        out = -1 if side == "L" else 1
+        E = max(Es, key=lambda e: out * e[0]) if elbow_out else min(Es, key=lambda e: out * e[0])
         rot[ua] += _ang(E - S) - _ang(E0 - S)
         m = rig.pose(rot=rot, scale=sc)
         E1 = rig.point(m, fa, *rig.fa_pts[side][0])
@@ -347,14 +359,68 @@ def solve_arm(rig, side, wrist_target, finger_target, ua_rot, fa_scale, base_rot
 # Hand piece: flat palm, fingers up, from the owner's hand library (sheet-08 Row5_19), used for
 # both hands (handR mirrored) so the fingertips meet in a peak = the triangle.
 STEEPLE_HAND = f"{RIG}/fight-and-sheets-20261031/hand-library/sheet-08/Row5_19.png"
-STEEPLE_HAND_SIZE = (92, 148)
-STEEPLE = dict(wL=(645, 505), tL=(701, 372), wR=(760, 505), tR=(705, 372), fa_len=180, wrist_limit=40.0,
-               hand_wrist=(0.45, 0.95), hand_tip=(0.4, 0.03))
+STEEPLE_HAND_SIZE = (124, 200)  # Dec 18 r4: Marq said the hands were ~60-75% of the right size
+# "L"/"R" here are the rig's piece names = SCREEN left/right. Screen-left is his RIGHT arm, screen-right is
+# his LEFT arm (Marq: "it's his left arm, but it's my right"). Each forearm feeds the hand on its own side.
+STEEPLE = dict(eL=(455, 650), wL=(580, 555), tL=(701, 405), eR=(938, 655), wR=(826, 555), tR=(705, 405),
+               fa_len=180, wrist_limit=40.0,
+               hand_wrist=(0.45, 0.95), hand_tip=(0.12, 0.15))
 _STEEPLE_CACHE = {}
 
 
+def ik_arm_posed(rig, side, elbow_target, wrist_target, tip_target, rot, sc, wrist_limit=40.0,
+                 hand_tip=(0.4, 0.03), ua_sy=(0.75, 1.05), fa_sy=(0.85, 1.1), iters=14):
+    """Two-bone IK with an animator-placed elbow (the pole as a position) and length-only
+    foreshortening: the upper arm and forearm aim at their targets and scale along their own
+    length axis (within limits) so a bone that points toward the camera reads shorter, the
+    standard 2D cut-out treatment. The hand stays a child joint on the wrist (bend limit)."""
+    rot, sc = dict(rot), dict(sc)
+    ua, fa, hd = f"upperArm{side}", f"forearm{side}", f"hand{side}"
+    rot[ua] = rot[fa] = rot[hd] = 0.0
+    sc[ua] = sc[fa] = (1.0, 1.0)
+    E = np.array(elbow_target, float)
+    W = np.array(wrist_target, float)
+    T = np.array(tip_target, float)
+    m = rig.pose(rot=rot, scale=sc)
+    S = rig.point(m, ua, 0.5, 0.0)
+    E0 = rig.point(m, fa, *rig.fa_pts[side][0])
+    l1 = np.linalg.norm(E0 - S)
+    rot[ua] = _ang(E - S) - _ang(E0 - S)
+    sc[ua] = (1.0, float(np.clip(np.linalg.norm(E - S) / l1, *ua_sy)))
+    for _ in range(iters):
+        m = rig.pose(rot=rot, scale=sc)
+        E1 = rig.point(m, fa, *rig.fa_pts[side][0])
+        W1 = rig.point(m, fa, *rig.fa_pts[side][1])
+        rot[fa] += _ang(W - E1) - _ang(W1 - E1)
+        l2 = np.linalg.norm(W1 - E1) / sc[fa][1]
+        sc[fa] = (1.0, float(np.clip(np.linalg.norm(W - E1) / l2, *fa_sy)))
+        m = rig.pose(rot=rot, scale=sc)
+        E1 = rig.point(m, fa, *rig.fa_pts[side][0])
+        W1 = rig.point(m, fa, *rig.fa_pts[side][1])
+        Wj = rig.point(m, hd, *rig.hand_wrist)
+        Tp = rig.point(m, hd, *hand_tip)
+        fdir = _ang(W1 - E1)
+        want = (_ang(T - Wj) - fdir + 180) % 360 - 180
+        got = (_ang(Tp - Wj) - fdir + 180) % 360 - 180
+        want = float(np.clip(want, -wrist_limit, wrist_limit))
+        rot[hd] += want - got
+        m = rig.pose(rot=rot, scale=sc)
+        Tp = rig.point(m, hd, *hand_tip)
+        W = W + 0.5 * (T - Tp)
+    m = rig.pose(rot=rot, scale=sc)
+    fe, fw = rig.point(m, fa, *rig.fa_pts[side][0]), rig.point(m, fa, *rig.fa_pts[side][1])
+    hw_, ht = rig.point(m, hd, *rig.hand_wrist), rig.point(m, hd, *hand_tip)
+    info = dict(wrist_gap=float(np.linalg.norm(fw - hw_)), tip_gap=float(np.linalg.norm(ht - T)),
+                wrist_bend=float((_ang(ht - hw_) - _ang(fw - fe) + 180) % 360 - 180),
+                ua_sy=sc[ua][1], fa_sy=sc[fa][1])
+    return rot, sc, info
+
+
 def steeple_rig():
-    return use_clean_forearms(SitRig(hand_file=STEEPLE_HAND, hand_size=STEEPLE_HAND_SIZE),
+    # Palms face the camera, so each thumb points OUTWARD (his right hand = screen left has its
+    # thumb on screen left). The library hand has its thumb on the right, so the screen-left hand is
+    # the mirrored one. Only the fingertips touch; the palms stay apart (gate checks the overlap).
+    return use_clean_forearms(SitRig(hand_file=STEEPLE_HAND, hand_size=STEEPLE_HAND_SIZE, flip={"handL"}),
                               STEEPLE["fa_len"], STEEPLE["hand_wrist"])
 
 
@@ -365,7 +431,7 @@ def steeple_solution(rig, key="base", **over_kw):
         return _STEEPLE_CACHE[key]
     a = dict(STEEPLE, **over_kw)
     rot, sc = {}, {}
-    rot, iL = ik_arm(rig, "L", a["wL"], a["tL"], rot, sc, hand_tip=a["hand_tip"], wrist_limit=a["wrist_limit"])
-    rot, iR = ik_arm(rig, "R", a["wR"], a["tR"], rot, sc, hand_tip=a["hand_tip"], wrist_limit=a["wrist_limit"])
+    rot, sc, iL = ik_arm_posed(rig, "L", a["eL"], a["wL"], a["tL"], rot, sc, hand_tip=a["hand_tip"], wrist_limit=a["wrist_limit"])
+    rot, sc, iR = ik_arm_posed(rig, "R", a["eR"], a["wR"], a["tR"], rot, sc, hand_tip=a["hand_tip"], wrist_limit=a["wrist_limit"])
     _STEEPLE_CACHE[key] = (rot, sc, {}, dict(L=iL, R=iR))
     return _STEEPLE_CACHE[key]
