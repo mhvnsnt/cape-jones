@@ -40,3 +40,58 @@ parking lot as one space, the LED remote changing the light as the first mechani
 > - **Check on your machine:** I couldn't open a browser here, so the playable page (WASD, Space, V for 2D) is untested. To run it, start `python3 -m http.server` in the repo and open /mspawn-world/.
 > - **First pass:** his walk and cape billow are code on his rig until he has a walk clip.
 > - **Found in his .blend:** 2,834 fingertip points have no bone weights; I fixed them in the export only.
+
+---
+
+## 2026-12-14 / 15: round 1 rejected, 2D view rebuilt from the 2D rig
+
+**Marq, verbatim (Dec 14, 2:04 PM CT):**
+> The World 3D one is not good because he's only folding at the elbows. He pretty much, imagine if you had your arms in T-pose and was only bending your elbows down but acting like your shoulder to your elbow, your bicep area couldn't bend down. That's what you keep having him do. You don't have him with a full rig or skeleton from Elisa or from Tekken or from any of our games, the top level industry standard things that would get him moving correctly. You still have him moving really bad and really stiff, and I've been trying to correct that for months. That's why I stopped working on the 3D stuff, because you wouldn't fix it, and you kept making me repeat myself a million times just like you're doing now, because you just brought me that broken ass ugly shit like it was something acceptable.
+
+**Marq, verbatim (Dec 14, 2:05 PM CT):**
+> Why are you using the 3D rig to make 2D shots? You should use the 2D rig to make the 2D shots. And then you got the things layered wrong. You have the cape shoulder part, the cape collar. You have it on the layer where it's covering up his torso, when it's supposed to be on the back layer. The cape collar is supposed to be on the back layer above the I shouldn't have to explain this stuff to you because I already told this all to Muse and all my other agents a million times. You should understand the layering of how the 2D rig should go, and bro, you're fucking making me explain stuff I've explained a million times. You're doing everything wrong. I fucking hate this.
+
+**Marq, verbatim (Dec 14, 2:06 PM CT):**
+> In the 3D Cape Jones World 3D gag, the cape is like a bunch of squares and pieces. It looks like a bunch of flat Lego pieces making a cape, not a cloth. Then he's moving like a stiff Roblox character. It's not good or realistic at all. It's so bad. Everything's bad about what you're doing with this 3D stuff, bro.
+
+**Marq, verbatim (Dec 14, 2:07 PM CT):**
+> In the world 2D gag, you did it wrong because you didn't use the 2D. Like, okay, you sent me a still proof from today's build, right, which was an image. That's the correct 2D rig and background and where you're supposed to do the 2D, not taking the 3D stuff and forcing it into a 2D perspective and calling it 2D. That was still 3D, you fucking dumbass. You just made it like a 2D platformer using the 3D pieces instead of using our Cape Jones 2D stuff, which was the animated 2D stuff, not the 3D stuff, you fucking dumb jackass.
+
+**Root cause, one line each (Claude):**
+- 3D: I exported `cape_jones_rigged_w5r_idle_armsdown.blend`, which still has the arm-chain defect written up in
+  `3d-assets/cape-jones-rig/W5R-ARM-JOINTS-DEFECT-READ-FIRST.md` (shoulder joint one joint too far out, so only the
+  elbows bend), and drove it with hand-written walk code instead of real motion. Fix: fixed rig + retargeted mocap + a gate that fails stiff upper arms, clavicles, spine or hips.
+- 2D: I rendered the 3D scene through a side camera and called it 2D. Fix: the 2D view is now its own engine on the
+  2D rig and 2D plates, with a gate that fails any 3D in the 2D path.
+
+**Claude, what was done (2D):**
+- `engine/rig2d.js`: his 2D rig (`cape-jones-rig/sliced/` + `cut-limbs-v7c/`), joint-locked-v6 positions, his layer
+  order (cape back, legs, arm uppers, pelvis, **collar**, torso, belt, arm lowers, chest, upper-arm-only cowl when raised,
+  neck, head), knee-feet FootIn pieces, his corrected coming-forward walk keys, cape as one bending strip pinned at the top.
+- `engine/world2d.js`: the approved 2D living room plate and the Purple Lot sodium/purple plates; walking off the room's
+  right side takes him into the lot; the remote press raises his arm, clicks, and the light changes.
+- `index.html`: the 2D view loads only `engine/world2d.js` on a plain 2D canvas; three.js loads only in 3D.
+- `tools/check_2d.mjs` (in still-works): no 3D files or imports anywhere in the 2D path; collar drawn before the torso
+  on every pose and every captured frame; pixel test that the collar covers 0 torso pixels; self-test that a
+  collar-on-top build gets caught. Result: **2D GATE: PASS** (collar over 0 torso pixels; self-test caught 22,595 px).
+- `docs/2D-RIG-LAYER-ORDER.md`: his layer order written down with where it lives in the repo.
+- Proof: `proof/2d-rig/` (video, six stills, draw log).
+- Found: the Purple Lot clean-rig renderer (`production/2d-parking-lot/clean-rig-cut/render_clean_rig_cut.py`)
+  draws `Cape_Collar` after `Torso_Chest`, the same layer error. Not changed here (another thread's file); flagged in the report.
+
+**Claude's report to Marq (2D), verbatim (Dec 15):**
+> The 2D world is rebuilt from your 2D rig and your 2D backgrounds, with no 3D anywhere in it. It's merged to main.
+>
+> He starts in the approved living room under the violet LEDs and raises the remote, and the room goes red. Then he walks out into the Purple Lot under the sodium light, clicks the remote, and the lot goes broken-streetlight purple. The cape collar sits behind the torso in every frame.
+>
+> - The check: a new gate fails the build if any 3D file or the 3D engine gets into the 2D view, or if the collar draws over the torso. It passes now, with the collar over 0 torso pixels, and it runs on every change.
+> - Layer order: I wrote it into the repo as docs/2D-RIG-LAYER-ORDER.md, from the Oct 31 cape correction and the v6 locked rig, so no agent needs to ask you again.
+> - Found along the way: the Purple Lot clean-rig render script draws the collar after the torso, which is the same mistake. I didn't change that thread's file.
+>
+> Where each part stands:
+> - 2D rig and layering: 85%. He walks off the room's edge straight into the lot with no door moment yet. The room's other LED colors are tints of your approved plate, not painted. I couldn't test the page in a browser here.
+> - 3D rig: 15%. The elbow-only bend came from a known arm-chain defect in the rig file I used, and the repo has a fixed version. I'm moving him onto it now.
+> - 3D motion (retargeting and animation): 5%. Next is real mocap from the repo for idle, walk and the arm raise, retargeted onto that skeleton.
+> - Cloth cape: 0%. A real cloth cape pinned at the collar comes after the skeleton.
+>
+> The 3D won't reach you until its gate shows the shoulders, clavicles, spine and hips actually moving.
