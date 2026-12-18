@@ -44,16 +44,8 @@ import make_turn_test as MT  # noqa: E402
 PX = 100.0
 MOUTHS = ["rest", "closed", "halfsmile", "A", "E", "O", "TH"]
 # mouth run on the 3/4 settle (frames 300-335), his drawn set, on twos
-MOUTH_RUN = [(300, "rest"), (312, "O"), (316, "E"), (320, "A"), (324, "halfsmile"),
-             (328, "closed"), (330, "TH"), (332, "E"), (334, "rest")]
-
-
-def mouth_at(f):
-    cur = "rest"
-    for s, m in MOUTH_RUN:
-        if f >= s:
-            cur = m
-    return cur
+MOUTH_RUN = MT.MOUTH_RUN
+mouth_at = MT.mouth_at
 
 
 def bu(x, y):
