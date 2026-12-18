@@ -263,3 +263,18 @@ Files: `cape-jones-rig/2D-RIG-LAYER-ORDER.md`, `production/2d-parking-lot/clean-
 
 Files: `production/2d-parking-lot/clean-rig-cut/` (render_clean_rig_cut.py, make_bare_remote_hand.py, parts/hand_bare_remote.png, check_layer_order.py, purple-lot-2d-rig-cut-v3.mp4, proof-2d-rig/, CLEAN-RIG-CUT.md round 3).
 
+
+## 2026-12-18 — Cold open "The Pensive Window" — Marq (relayed), verbatim
+
+**Marq (2026-12-18 17:00 UTC, relayed to the cold-open thread):**
+> Also, another thing that really heavily inspires this is three things, or actually four things. Metalocalypse, Aqua Teen Hunger Force, Gumball, JoJo's Bizarre Adventure, and then that other show called Super Ego that's been blown up on YouTube. Those, document that in the repo and in the work, and study and research those and pull in all the industry standard stuff to get us towards their levels or better, and pull it in and wire it up into the repo and make sure we're aiming towards that. Because I got another idea, right? Aqua Teen Hunger Force is on right now, and that show is so great, and like I just didn't live some experiences, right? And like, so it's like we can have Cape Jones. It starts on an episode, right? This is an episode idea or a scene or a cut idea where it's Cape Jones. He's just sitting in his chair. It starts outside his house. It starts zooming in. It goes to his window, zooms into his window. He sits with his back. His chair sits kind of next to the window, so you don't see him, but you see through his window. You see like the silhouettes of some strippers dancing or whatever, like 2 or 3. You see 2 of them through the window, but there's actually 3 of them in there. You partially see the 3rd one, and they're just in his house dancing. It's [...]
+
+**Marq (2026-12-18 17:03 UTC, relayed):**
+> And the strippers, they like need to be like kind of like the like how the Powerpuff Girls mayor assistant is, kind of with the long red hair. One of them need to have long red hair. One of them need to have long black hair, kind of curly like that. Kind of like Powerpuff Girls or Josie and the Pussycats animations or something. Kind of one of them dressed like a cheetah, one of them dressed like a tiger, one of them dressed like a snow leopard. Kind of with print like bikinis or one pieces. Like they all have different various looks, but then, you know, it's three of them. One of them's black with the big curly hair, dark hair, brunette. One of them's white with red lipstick and the red hair and like the hair covering her eyes, how the like mayor chick would be or whatever. And then one of them's like kind of like a tanner and with like brown with like brown hair, maybe straight, maybe curly like the other one. But pretty much they like almost look like the same girl, a little reskinned and different race and different like mo [...]
+
+**Marq (2026-12-18 17:17 UTC, relayed):**
+> Make sure you're getting all this work pushed to the repo every turn and merged into main so you don't hold any work hostage. And same for all the other lanes and conversations. I don't want any work held hostage on your computer from the repos or kept out of main. Everything needs to be cleanly merged in and got into the repos and into main.
+
+(The relay cut the first two messages where `[...]` appears.)
+
+**Claude (cold-open thread, round 1):** Scene written into `production/cold-open-pensive-window/SCENE.md` (his words, beat sheet, where the pose came from), dancer design sheet `DANCERS.md`, steeple pose on the locked sitting rig (`tools/cj_sit_rig.py`), dancer rigs (`tools/dancers.py`), interior and exterior sets (`tools/sets.py`). Pushed and merged to main this turn; animatic and cut next.

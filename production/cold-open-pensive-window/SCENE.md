@@ -1,0 +1,72 @@
+# Cold open: "The Pensive Window" (Cape Jones)
+
+Status: in production. Scene written, sets and rigs drawn; animatic and cut next.
+Owner: Marq. Built by Claude in the cape-jones channel, thread "Make the pensive window cold open".
+
+## Marq's words (verbatim, 2026-12-18, relayed from the channel)
+
+The coordinator relayed these two messages to this thread. The relay cut each one off where
+`[...]` appears; the full text is in the channel timeline.
+
+**Marq, 2026-12-18 17:00 UTC:**
+> Also, another thing that really heavily inspires this is three things, or actually four things. Metalocalypse, Aqua Teen Hunger Force, Gumball, JoJo's Bizarre Adventure, and then that other show called Super Ego that's been blown up on YouTube. Those, document that in the repo and in the work, and study and research those and pull in all the industry standard stuff to get us towards their levels or better, and pull it in and wire it up into the repo and make sure we're aiming towards that. Because I got another idea, right? Aqua Teen Hunger Force is on right now, and that show is so great, and like I just didn't live some experiences, right? And like, so it's like we can have Cape Jones. It starts on an episode, right? This is an episode idea or a scene or a cut idea where it's Cape Jones. He's just sitting in his chair. It starts outside his house. It starts zooming in. It goes to his window, zooms into his window. He sits with his back. His chair sits kind of next to the window, so you don't see him, but you see through his window. You see like the silhouettes of some strippers dancing or whatever, like 2 or 3. You see 2 of them through the window, but there's actually 3 of them in there. You partially see the 3rd one, and they're just in his house dancing. It's [...]
+
+**Marq, 2026-12-18 17:03 UTC:**
+> And the strippers, they like need to be like kind of like the like how the Powerpuff Girls mayor assistant is, kind of with the long red hair. One of them need to have long red hair. One of them need to have long black hair, kind of curly like that. Kind of like Powerpuff Girls or Josie and the Pussycats animations or something. Kind of one of them dressed like a cheetah, one of them dressed like a tiger, one of them dressed like a snow leopard. Kind of with print like bikinis or one pieces. Like they all have different various looks, but then, you know, it's three of them. One of them's black with the big curly hair, dark hair, brunette. One of them's white with red lipstick and the red hair and like the hair covering her eyes, how the like mayor chick would be or whatever. And then one of them's like kind of like a tanner and with like brown with like brown hair, maybe straight, maybe curly like the other one. But pretty much they like almost look like the same girl, a little reskinned and different race and different like mo [...]
+
+The rest of the scene as the coordinator passed it on: the camera pushes in on him in his
+signature pensive pose (steepled "triangle fingers"; "I put it in the repo"); the dancers dance
+around him and toward him and party; he says nothing, his eye twitches, he grunts a little; a
+near record-scratch moment, then nothing happens (anticlimax); the music and dancing start
+again, the camera pulls back out of the window, the dancers go back to silhouettes, scene over.
+
+## Influences (style targets, nods only)
+
+Metalocalypse, Aqua Teen Hunger Force, The Amazing World of Gumball, JoJo's Bizarre Adventure,
+$UPEREGO. The study of these shows and the standards and gates drawn from them live in the
+separate influences-study thread (task "influences study"). This scene takes from them only
+the comedy rhythm: deadpan hold, long silence, the cut that refuses the payoff. No characters,
+art or designs are copied.
+
+## Where the pensive pose comes from
+
+Searched before building (labelled: established fact):
+- Found: `cape-jones-rig/canonical-room-20261101.jpg` + `canonical-room-20261101/CANONICAL-ROOM-20261101.md`.
+  Cape Jones sits in the pink wingback right beside the 4-pane window, hands together in a
+  finger triangle in front of his chin/chest. This is the pose used here.
+- Also looked at: `3d-assets/cape-jones-rig/SITTING-POSE-LIBRARY.md` (3D only, not used for 2D),
+  `docs/environments/HOUSE-DESIGN.md` (ranch house exterior), the hand library under
+  `cape-jones-rig/fight-and-sheets-20261031/hand-library/` (no steepled hand exists, so two flat
+  palms, sheet-08 Row5_19, meet at the fingertips), and a GitHub code search across his repos
+  for "pensive", "steeple" and "triangle fingers" (nothing else).
+
+## Beat sheet (30 s, 24 fps, 720 frames)
+
+| # | Time | Frames | Shot | What happens | Sound |
+|---|------|--------|------|--------------|-------|
+| 1 | 0:00-0:04 | 0-95 | EXT wide, night | His ranch house. Slow push in. Only one window is lit, pink. | Party beat, muffled through the wall |
+| 2 | 0:04-0:08 | 96-191 | EXT window | Push to the lit window. Two dancer silhouettes on the pink shade, a third half cut off at the edge. No sign of him: his chair is against the wall beside the window. | Muffled beat |
+| 3 | 0:08-0:11 | 192-263 | Through the window to INT wide | Dissolve through the glass to the reverse angle inside: the room from the canonical picture, pink wingback beside the window, Cape Jones in it, three dancers in colour. | Beat opens up, full and clear |
+| 4 | 0:11-0:17 | 264-407 | INT push in to medium close-up | Triangle fingers, still as a statue except breathing and one fingertip tap. The dancers circle and dance toward him; one leans in close. He doesn't look. | Beat |
+| 5 | 0:17-0:19 | 408-455 | INSERT eye close-up | One eye twitches twice. Small grunt. | Beat, "hmph" |
+| 6 | 0:19-0:20.5 | 456-491 | INT medium | Record scratch. Music cuts. Dancers freeze mid-move and all look at him. Lights stop moving. | Scratch, then silence |
+| 7 | 0:20.5-0:22 | 492-527 | INT medium, held | Nothing happens. He doesn't move. One blink. | Room tone only |
+| 8 | 0:22-0:24 | 528-575 | INT medium | The music drops back in, the dancers shrug it off and dance again. He never reacts. | Beat |
+| 9 | 0:24-0:30 | 576-719 | Pull back out | Pull back to the wide, back through the window, silhouettes on the shade again, out to the house, fade to black. | Beat goes muffled, fades |
+
+## How it is made (process)
+
+1. Cape Jones: the owner-approved locked 3/4 SITTING 2D rig (`cape-jones-rig/rig-34-locked-default-sitting-20261101`),
+   read-only. `tools/cj_sit_rig.py` reads its pieces and rest numbers and adds joint-parented
+   posing (FK) plus a small 2D IK solve for the arms. The sitting rig files are never edited.
+   Arms are posed through the joint chain (upper arm, forearm, hand), never an H-pose.
+2. Layer order follows `docs/2D-RIG-LAYER-ORDER.md`: cape back first, collar behind the
+   torso, arm lowers after the torso; for the steeple, forearms and hands come in front of the
+   chest (`STEEPLE_ORDER`).
+3. Dancers: original 2D vector rigs (`tools/dancers.py`, design sheet `DANCERS.md`), one base
+   body reskinned three ways, drawn in colour or as silhouettes.
+4. Sets: 2D vector plates (`tools/sets.py`) following the canonical room and HOUSE-DESIGN.md.
+5. Face acting (eye twitch, grunt) is a vector face pass drawn in the head's own ink line on
+   top of the head piece, plus a vector eye insert.
+6. Sound is synthesized in code (beat, scratch, grunt), no outside audio.
+7. 2D only. No 3D file is loaded anywhere in this folder.

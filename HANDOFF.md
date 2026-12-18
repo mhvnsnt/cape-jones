@@ -232,3 +232,6 @@ Tools/accounts registry: docs/higgsfield-anime-pipeline/TOOLS_AND_ACCOUNTS.md in
 ## Spawn game and the rigged Tripo model (added 2026-12-18)
 - Spawn game: Cape Jones, private, https://www.spawn.co/@mhvnsnt/cape-jones. Its home here: `spawn/` (handoff: `spawn/HANDOFF_2026-12-14.md`, dev log: `spawn/DEVLOG.md`).
 - Marq's Tripo 3D Cape Jones, rigged for real-time (full skeleton, mocap clips, cloth cape, blinks, jaw, mouth cavity): `3d-assets/cape-jones-tripo/cape-jones-tripo-rigged.glb`, process and gate in `3d-assets/cape-jones-tripo/README.md`.
+
+## Cold open "The Pensive Window" (added 2026-12-18)
+- Folder: `production/cold-open-pensive-window/` (SCENE.md = his words + beat sheet + process, DANCERS.md = dancer sheet, tools/ = sitting-rig posing, dancer rigs, sets). 2D only, from the locked sitting rig.
