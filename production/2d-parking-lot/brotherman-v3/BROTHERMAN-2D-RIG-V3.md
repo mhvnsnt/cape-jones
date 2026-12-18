@@ -64,6 +64,43 @@ Rebuild: `python3 make_parts_v3.py && python3 make_swaps_v3.py && python3
 render_test_cut_v3.py && python3 check_rig_v3.py` (pillow, numpy, scipy,
 opencv-headless; rembg only if the mattes in `work/` are missing).
 
+## ACCEPTED (owner, 2026-12-18 11:23 CT)
+
+"push that as the next Rig Jones version of him, the accepted one." Rig Jones 3
+is the accepted Rig Jones. Its floor is frozen in `APPROVED-FLOOR.json`; the
+gate fails if anyone lowers it. Rig Jones 1 and 2 stay as they are.
+
+## Round 2 (2026-12-18): mustache as hair, head swaps, higher floor
+
+Owner: "why does his mustache look like it's turning into a literal horseshoe?
+... You gotta make it look like hair, you know, like the top of his mustache."
+
+- **Mustache source fix** (`mustache_v3.py`, run by `make_parts_v3.py` before
+  cutting): the pale horseshoe plate is found by colour and filled with its
+  nail holes; the square heels are cut off and replaced by tapered hair locks;
+  the sides are repainted as blond hair with strands running down them (line
+  integral convolution along the shape, 3x supersampled), darker toward the
+  mouth, warm black outline. The top of the mustache is untouched and the seam
+  feathers into it. Where the heels were, skin and jaw ink are painted back as
+  two separate layers so nothing smears grey.
+- **Face set keeps the new sides**: `face_v3.py` protects the repainted hair
+  mask, so mouth shapes never paint over it.
+- **Head swaps** (`make_head_swaps_v3.py`): `Head_fullhair` from
+  `brotherman-v3-no-bandana-full-hair.webp` (flashback / "this used to be me"),
+  aligned by irises + teeth, same mustache fix; `Head_bandana` from
+  `brotherman-v3-pink-bandana.webp` as an accessory laid over the approved
+  head, so every mouth and blink works with it on.
+- **Talking swap heads**: `rig_v3.draw` takes a swap as `(image, offset)` so a
+  swap head with a mouth drawn on lands exactly where the swap head does.
+- **Gate raised** (`check_rig_v3.py`): mustache close-up floors (plate, nail
+  holes, strand direction, tip taper, grey smear, top unchanged), head swaps
+  cover the rig head and sit on the neck pivot, talking swap heads land on
+  their own offset, and `APPROVED-FLOOR.json` can't be lowered.
+- **Method doc**: `RIG-METHOD-GUMBALL-VS-OURS.md` lists the Gumball way and our
+  improved way side by side.
+- Proof: `proof/rj3-mustache-closeup.jpg` (concept / round 1 / round 2),
+  `proof/rj3-swap-library.jpg` (three heads, talking, point pose + bandana).
+
 ## Gate (never regress)
 
 `check_rig_v3.py`, run in CI by `.github/workflows/brotherman-rig-gate.yml`.
@@ -89,7 +126,7 @@ lower it.
   hanging arm that far looks wrong, so the test cut does not use it.
 - 3/4, side and back views for a Gumball-style turnaround (front only now;
   the v4 art gives a 3/4 head and torso to start from).
-- Bandana and full-hair head swaps (v3-pink-bandana, v3-no-bandana-full-hair).
+- Open and grab hands, and flex arms: no source drawing in his concepts yet.
 - Mouth timing waits for the owner's recorded read.
 - Small seams at the elbow inner side and armpit when an arm swings far.
 - Blender/Grease Pencil export of this rig.

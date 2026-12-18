@@ -283,6 +283,36 @@ Files: `production/2d-parking-lot/clean-rig-cut/` (render_clean_rig_cut.py, make
 
 Files: `cape-jones-rig/turnaround-rig-20261218/` (turnaround_rig.py, make_turn_test.py, export_viewer.py, viewer/, check_turnaround.py, TURNAROUND-RIG.md, proof/); `production/2d-parking-lot/clean-rig-cut/render_clean_rig_cut.py` (optional `skip_head` hook, default unchanged, layer gate still passes).
 
+## 2026-12-18 — Turnaround 2D rig round 2 (Marq's turn-test review)
+
+**Marq, 2026-12-18 11:15 AM CT (verbatim):**
+
+> Okay, the turn test. I can see you have all the pieces and you have a good idea with the rig. Go pull in the top level industry standard stuff to wire up and pull in and use to place all the pieces correctly. Like, okay, from the front, when you turn his head left and right, that was good. And then when he was facing front, but when you started to turn his body, audit those and look at how it's off, how you start to get it off center, how you start to get it not lined up. And then even from the back side, you have his arms like they're bent back and folded behind him over his cape when they're supposed to be out to the side of him. And then his cape would have been the top layer, but his arms, you would have saw his arms just out to his side. You did a lot of things wrong. At the 3/4 angle, you have him like falling over, looking like he's got like some type of dysplasia or like, goddamn, what you call it when those people are like all crippled and stuff like. And I don't want to have to go and hand tool and fix every angle. You got to pull in higher industry standard sensors and actuators and all those other things I mentioned to do better work in general. But the head turn was good. But when you started turning the body and the different angles of the body, you started getting sloppy. You were close though, but I had to give that like a D or a C, like a 60 or 70% to where 100% would be perfect and acceptable.
+
+**Marq, 2026-12-18 11:17 AM CT (verbatim):**
+
+> Make sure you're getting all this work pushed to the repo every turn and merged into main so you don't hold any work hostage. And same for all the other lanes and conversations. I don't want any work held hostage on your computer from the repos or kept out of main. Everything needs to be cleanly merged in and got into the repos and into main.
+
+**Claude (turnaround thread), round 2 report:**
+
+- 3/4 front (45) and 3/4 back (135) are now his own hand-drawn model sheets
+  (`sliced-clean-20261031/B-model/model-sheet-3quarter-*-set2`), cut at the chin
+  into head + body. The round-1 composite that read as falling over is gone.
+- Back view: arms out at his sides at the torso edges, cape layered on top of
+  the back and the inner arm (drawn at 0.82 width so the arms show), relaxed
+  hands show the back of the glove.
+- Auto-registration solve, no hand placement: sensors (neck from the purple
+  cowl at the collar, ground line, stance = midpoint of both boots' ground
+  contacts) drive scale, a balance skew about the ground line, and
+  registration onto one turn axis. Over a full 360 the stance moves 3 px at most.
+- Front view: the right toe was cut off flat by the sliced `Leg_Back.png`
+  canvas; in this rig's front view the right leg is his left leg drawing
+  flipped. Source files untouched; the Purple Lot render still uses the
+  clipped piece.
+- New gates (floor only rises): centre line, 360 drift, balance, back-view
+  arms outside the cape, cape over the arms, whole boots, head turn at +-45 and
+  +-85. `check_turnaround.py` passes; the 2D layer-order gate still passes.
+- Docs: `cape-jones-rig/turnaround-rig-20261218/TURNAROUND-RIG.md`.
 
 ## 2026-12-18 — BROTHERMAN Rig Jones 3 round 1 — Marq + Claude, verbatim
 
@@ -339,3 +369,22 @@ Files: `production/2d-parking-lot/brotherman-v3/` (make_parts_v3.py, make_swaps_
 > Should I download Tahoma2D and run it here to open the X-sheet? That runs a downloaded program on this cloud machine.
 
 Files: `production/2d-parking-lot/clean-rig-cut/` (color_key.py, check_color_key.py, run_gates.sh, APPROVED-FLOOR.md, make_track.py, make_deliverables.py, purple-lot-2d-rig-cut-v4.mp4, deliverables/, proof-v4/, blender/ with bl_cutout_rig.py, the .blend, pieces/, export_tahoma_xdts.py and tahoma/), CLEAN-RIG-CUT.md "Round 4".
+
+## 2026-12-18 — BROTHERMAN Rig Jones 3 accepted, round 2 — Marq (relayed), verbatim
+
+**Marq (2026-12-18 17:17 UTC, relayed to the Brotherman rig thread):**
+> Make sure you're getting all this work pushed to the repo every turn and merged into main so you don't hold any work hostage. And same for all the other lanes and conversations. I don't want any work held hostage on your computer from the repos or kept out of main. Everything needs to be cleanly merged in and got into the repos and into main.
+
+**Marq (2026-12-18 17:23 UTC, relayed to the Brotherman rig thread):**
+> Oh yeah, push that as the next Rick Jones version of him, the accepted one. Also, why does his mustache look like it's turning into a literal horseshoe? When you do the close up on it, instead of it being hair, that might need to be fixed. And also, you can generate, just make sure it's as close as possible to the concept and to his likeness. You can generate new rig pieces, like new clean alpha FLA pieces of hands, arms, pretty much like full rig pieces, how we're making the Rig Jones and the full gumball, different angled rig and different size, doing different things, how the Rig Jones has all the different pieces and FLA pieces to swap out and switch in, and the gumball way of doing it. You gotta document and tell me and list out to me the gumball way, the improved way, that we're making even cleaner rigs and even better industry standard rigs than the ones I have, and keep doing towards that. Pretty much keep raising the ceiling, keep raising the floor, keep raising the standard and the gate to not regress past, and then show me that, because this first one, this is good. That's better than his other rig, because this one is more to his likeness. But you need to fix how his mustache is turning into a little horseshoe. You gotta make it look like hair, you know, like the top of his mustache. I don't know why the sides you turned it to a literal horseshoe. Just because it's the shape of a horseshoe does not mean AI slop it up, bro. But yeah, keep working, show me the work, let's continue. Get the Pantera stuff done, get the cuts made, get everything built, man. [...]
+
+(The relay cut the end of the 17:23 message where `[...]` appears. "Rick Jones" is the voice transcript of "Rig Jones".)
+
+**Claude (Brotherman rig thread, round 2):** Rig Jones 3 is locked as the accepted Rig Jones (`APPROVED-FLOOR.json`; the gate fails if a floor is lowered). The mustache sides are redrawn as blond hair with strands running down them and tapered tips, the top of the mustache untouched (`mustache_v3.py`); close-up checks added to the gate (plate pixels 1,946 → 8, nail holes 10 → 0, strands, tips, no grey smear). New swap pieces from his concepts: full-hair head and pink-bandana head, each working with every mouth and blink. Method doc: `RIG-METHOD-GUMBALL-VS-OURS.md` (the Gumball way next to ours). Flex arms and open/grab hands are not drawn in any of his concepts, so they still need new drawings. Pantera is its own thread.
+
+Files: `production/2d-parking-lot/brotherman-v3/` (mustache_v3.py, make_head_swaps_v3.py, proof_r2_v3.py, check_rig_v3.py, APPROVED-FLOOR.json, RIG-METHOD-GUMBALL-VS-OURS.md, BROTHERMAN-2D-RIG-V3.md, swaps/, proof/rj3-mustache-closeup.jpg, proof/rj3-swap-library.jpg, renders/brotherman-rj3-test-cut.mp4).
+
+**Marq (2026-12-18 17:32 UTC, cape-jones chat, on the cold open round 2 cut, verbatim):**
+Okay, the cold open pensive window video is really good. The rigs and characters need to be upgraded, and then where he's doing the hands, you don't have the hands connected to the wrist and the forearm very well. They're kind of floating a little loosely. You need to use high level industry standard like computer detection, like I don't know how to word it. You would know what I'm saying, like what would perfect that and what would make it better. We also need to add more detail and more concept, more idea to the girls. Like we may need to generate some AI concept art for them, like how they would look, and then get them different cuts of like dresses. Like one of them can have that full one, but one of them have like more like a tube top and bikini thing, like I don't know, a bandeau type of thing, and then one of them have like a 2-piece bikini, and one of them have like a 1-piece bikini type thing, but it'd be like, real strappy, kind of like more villain in the stuff you made, and then have more detail on them in the sense of quality and conceptualization, like line work and art and identity, like how Cape Jones and Brother Man have, and the art style. And then same for the house, the environment, like upgrading it, making all that better. But you can save everything you're making to the repo and all my opinions and guidance on it. But like I said, the floor is going to keep raising, the ceiling is going to keep raising, the gate and standard is going to keep raising. That was really good though. Like especially seeing through the window and the silhouettes and the color of that. Like how the color you had of the silhouettes, the color you had of the window, all that going on. Bruh, that was great. Honestly, that was really good. We just need to upgrade it more. So it's more quality, the rigs are better, and has better targeting and positioning and placement and stuff. We need to make everything about it better. Cape Jones, his rig is already pretty close to top quality. We can probably clean it up and make it better, but you get what I'm saying. And then the way you had him sitting in the chair, you didn't have him sitting perfectly in the chair. He was kind of sitting a little low in the chair. I can't really explain it. But like I said, the targeting and positioning and computer sensing or whatever you call that shit, you'll be able to fix it with all the shit I'm saying if you pull in top level industry standard shit.
+
+**Claude (cold-open thread, round 3):** Hands now sit on his wrists as real joints: clean forearm pieces from the sitting rig, two-bone IK (shoulder, elbow, wrist, elbows down), and each hand pinned to its forearm cuff, so the gap is 0 px on every frame. He sits in the cushion now, 70 px higher. Dancers redrawn with continuous shaded limbs and turn their heads to him on the scratch; the eye insert is traced from his own head piece. The window and silhouette colours you approved are locked as a floor (`APPROVED-FLOOR.json`). Gate 25/25, merged to main. Next: dancer concept sheets and the three outfits, then the house upgrade.

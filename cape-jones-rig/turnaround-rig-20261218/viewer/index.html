@@ -22,7 +22,7 @@
 <body>
 <div id="stage"><canvas id="c" width="1100" height="1500"></canvas></div>
 <div id="ui">
-  <b>Cape Jones turnaround rig</b><br><small>2D rig only: his front, 3/4, side and back drawings. Same controls as turnaround_rig.render().</small>
+  <b>Cape Jones turnaround rig</b><br><small>2D rig only: his front, 3/4-front, side, 3/4-back and back drawings. Same controls as turnaround_rig.render().</small>
   <label>Body turn <span id="bv">0</span>&deg;</label>
   <input id="body" type="range" min="-180" max="180" value="0">
   <label>Head turn <span id="hv">0</span>&deg; <small>(clamped &plusmn;100 to the body)</small></label>
@@ -64,7 +64,7 @@ const wrap = t => ((t + 180) % 360 + 360) % 360 - 180;
 
 function headSlot(total) {
   const t = wrap(total), a = Math.abs(t);
-  const name = a < 22.5 ? "F" : a < 67.5 ? "Q" : a < 112.5 ? "S" : "B";
+  const name = a < 22.5 ? "F" : a < 67.5 ? "Q" : a < 112.5 ? "S" : a < 157.5 ? "BQ" : "B";
   const faces = rig.heads[name].faces;
   return { name, flip: faces !== 0 && ((t < 0) === (faces > 0)), t };
 }

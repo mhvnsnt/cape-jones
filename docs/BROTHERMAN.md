@@ -81,7 +81,7 @@ it is one of the named exceptions. No random scene-to-scene flips.
   26 bones, 44 planes. Movement test 96f/4s + scene test 120f/5s next to
   Cape Jones, both own-eyes PASS, silent. Full report:
   `production/2d-parking-lot/brotheman-v2/BROTHERMAN-RIG-JONES-2-REPORT.md`.
-- **Rig Jones 3 = the rig for 2D cuts from 2026-12-18 on** (owner
+- **Rig Jones 3 = ACCEPTED (owner 2026-12-18 11:23 CT: "push that as the next Rig Jones version of him, the accepted one"); the rig for 2D cuts from 2026-12-18 on. Floor frozen in `production/2d-parking-lot/brotherman-v3/APPROVED-FLOOR.json`. Mustache sides are hair, not a metal horseshoe (round 2); head swaps: full hair, pink bandana.** Built because (owner
   2026-12-18 10:52 CT: Rig Jones 2 "is not to the level of quality industry
   standard or to the likeness of his concept, and he's going to be in one of
   the next cuts"). Cut straight out of the v3 concept, not redrawn: 15 pieces,
