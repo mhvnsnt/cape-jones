@@ -263,3 +263,44 @@ Files: `cape-jones-rig/2D-RIG-LAYER-ORDER.md`, `production/2d-parking-lot/clean-
 
 Files: `production/2d-parking-lot/clean-rig-cut/` (render_clean_rig_cut.py, make_bare_remote_hand.py, parts/hand_bare_remote.png, check_layer_order.py, purple-lot-2d-rig-cut-v3.mp4, proof-2d-rig/, CLEAN-RIG-CUT.md round 3).
 
+
+## 2026-12-18 — Turnaround 2D rig round 1 — Marq + Claude, verbatim
+
+**Marq (2026-12-18, 10:32 AM CST):** logged in full above under "Purple Lot 2D round 3"; the turnaround rig task comes from its part about upgrading the rig work with Grease Pencil, Blender and Tahoma2D and the way Gumball rigs its characters.
+
+**Marq (2026-12-18, 10:52 AM CST), as relayed to this thread (the relay cut it where marked):**
+> That's way better. That's way better. And then you need to get all this stuff to 100% complete. And then this is another thing. I feel like the lighting in the lot, it didn't take over and color grade shift enough like how I planned about it and talked about it. It's supposed to be like a whole color grading layer and all this. There's a whole bunch of things in the repo that takes it way more like when he hits the button and the lights go that purple, like that street light purple, that color code. It's supposed to color code and color hue shift, lighting shift the whole area, not just a slight tint on the background. It's supposed to completely, that light, that purple light, when it's in the street, when that light is hitting, it changes everything, like a, what's it called, color key, or what's it called? It's not chroma key. It's something else in our production stuff and our post-production and all that you got to figure out on that part of the scene. And then it'll be perfect. And it'll be ready to put into the tripped episode and to make its own standalone cut. And [...]
+
+**Claude (turnaround thread, report):**
+> Cape Jones now turns all the way around on his 2D rig, with the head turning on its own and an eye scroller with blinks.
+>
+> - Angles: front, 3/4, side and back from your own sheets, mirrored for the other side (8 angles). Same height in every angle.
+> - Head: picks the front, 3/4, profile or back head drawing for where it points, and can lead the body.
+> - Eyes: found in each head drawing, pupils scroll inside the whites, blink lid in the cowl colour. White eyes stay the default.
+> - Controller page with sliders and an eye pad, and a gate (check_turnaround.py) that fails anything below this floor.
+>
+> Where each area stands: angles 60%, head turn 70%, eye controls 85%, mouth across angles 25%, Blender/Grease Pencil/Tahoma2D wiring 0%.
+
+Files: `cape-jones-rig/turnaround-rig-20261218/` (turnaround_rig.py, make_turn_test.py, export_viewer.py, viewer/, check_turnaround.py, TURNAROUND-RIG.md, proof/); `production/2d-parking-lot/clean-rig-cut/render_clean_rig_cut.py` (optional `skip_head` hook, default unchanged, layer gate still passes).
+
+
+## 2026-12-18 — BROTHERMAN Rig Jones 3 round 1 — Marq + Claude, verbatim
+
+**Marq (2026-12-18, 10:52 AM CST), in full:**
+> That's way better. That's way better. And then you need to get all this stuff to 100% complete. And then this is another thing. I feel like the lighting in the lot, it didn't take over and color grade shift enough like how I planned about it and talked about it. It's supposed to be like a whole color grading layer and all this. There's a whole bunch of things in the repo that takes it way more like when he hits the button and the lights go that purple, like that street light purple, that color code. It's supposed to color code and color hue shift, lighting shift the whole area, not just a slight tint on the background. It's supposed to completely, that light, that purple light, when it's in the street, when that light is hitting, it changes everything, like a, what's it called, color key, or what's it called? It's not chroma key. It's something else in our production stuff and our post-production and all that you got to figure out on that part of the scene. And then it'll be perfect. And it'll be ready to put into the tripped episode and to make its own standalone cut. And then we can use this process, improve the rig, clean up the rig, go even more towards the gumball levels, get different angles of the rig, of all the different parts, so it can turn like it's an actual character in real space. It's like how Gumball and Darwin and all the characters do with their rigs. We literally have their fucking files and stuff given to me by goddamn Cartoon Network in my repos that you can go use in their way they do their rigs and stuff. We have the rigs, we have like the things that they open up their stuff so you can click it and turn it. You see all the rigs, you see the scroller to change the eyes, you can turn the head of the character, all of that stuff. Like it's a 3D character in 3D space, but it's a 2D rig. That's just so good. That's that good. And we need to get our Cape Jones to that level, and also start working on getting the Brotherman rig perfected to like his concept, because the Brotherman rig, the Rick Jones of Brotherman is not to the level of quality industry standard or to the likeness of his concept, and he's going to be in one of the next cuts. And then we need to start getting environment and cuts and rigs and characters and stuff made to industry standard level, to Gumball levels, to Metalocalypse levels, and make a gate on, when I approve, make a gate that never regresses in the repo of the work, and push it to main, so we do not drop beneath the standard ever. The bar only keeps raising, the floor keeps raising, the ceiling keeps raising. We never drop beneath any of them.
+
+**Marq (2026-12-18, 11:17 AM CST):**
+> Make sure you're getting all this work pushed to the repo every turn and merged into main so you don't hold any work hostage. And same for all the other lanes and conversations. I don't want any work held hostage on your computer from the repos or kept out of main. Everything needs to be cleanly merged in and got into the repos and into main.
+
+**Claude (Brotherman rig thread, report):**
+> Brotherman's new rig, Rig Jones 3, is cut straight from his approved concept, so at rest he is the concept, and it's merged into main.
+>
+> - Body: 15 pieces with round shoulder, elbow, hip, knee and ankle joints and no caps. Arms swing down and out without the old shoulder spike.
+> - Face: 7 mouth shapes plus half and closed blinks drawn in his own ink, with the mustache always on top.
+> - Hand: the pointing hand from your v4 art (him pointing at Cape) swaps onto his wrist.
+> - Test cut: 5 seconds where he points at Cape and mouths "keep up with the Joneses" (silent).
+> - Gate: check_rig_v3.py fails anything below today's level and runs in CI. The process is written in BROTHERMAN-2D-RIG-V3.md.
+>
+> Where each area stands: front rig likeness 95%; joints in normal poses 80%; big raises like a double-bicep flex 30% (needs drawn flex-arm pieces); face 75%; hand swaps 40%; turnaround angles (3/4, side, back) 0%; bandana and full-hair heads 0%.
+
+Files: `production/2d-parking-lot/brotherman-v3/` (make_parts_v3.py, make_swaps_v3.py, rig_v3.py, face_v3.py, render_test_cut_v3.py, check_rig_v3.py, rig_v3.json, parts/, swaps/, work/ mattes, renders/brotherman-rj3-test-cut.mp4, proof/, BROTHERMAN-2D-RIG-V3.md); `.github/workflows/brotherman-rig-gate.yml`; docs/BROTHERMAN.md and HANDOFF.md (Rig Jones 3 entries). Rig Jones 1 and 2 untouched.

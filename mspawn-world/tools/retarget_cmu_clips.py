@@ -207,12 +207,13 @@ print('IDLE loop 140_06', ia, ib, 'pose error', round(float(d), 4))
 bake_clip('140_06', src, ia, ib, 'idle_cmu_140_06', inplace=True, loop=True)
 src.hide_viewport = True
 
-# ---------- PRESS: a real right-arm raise (up and forward), searched in every CMU take here.
+# ---------- PRESS: a real right-arm raise to point the remote: hand forward at shoulder height,
+# arm reaching out (not a salute over the head), searched in every CMU take here.
 # Baked whole, then kept as an ARM LAYER (clavicle_R, upperarm_R, forearm_R, hand_R): the game plays it over
 # the idle, the standard partial-body layer, so his body keeps its idle while the arm points the remote.
 ARM_R = ('clavicle_R', 'upperarm_R', 'forearm_R', 'hand_R')
 best = None
-for name in ('18_08', '13_26', '13_09', '18_10', '13_14'):
+for name in ('18_08', '13_26', '13_09', '18_10', '13_14', '13_01', '13_05', '13_29', '15_04', '07_01', '02_03'):
     s = import_bvh(name); face_forward(s, 1)
     n = int(s.animation_data.action.frame_range[1]); rows = []
     for f in range(1, n, 4):
@@ -223,14 +224,15 @@ for name in ('18_08', '13_26', '13_09', '18_10', '13_14'):
     rows = np.array(rows)
     for i in range(len(rows)):
         f, up, fw, hh = rows[i]
-        if up > -0.04 and fw > 0.30:
+        if -0.10 < up < 0.07 and fw > 0.34:
             a = i
             while a > 0 and rows[a, 3] > 0.05: a -= 1
             b = i
             while b < len(rows) - 1 and rows[b, 3] > 0.05: b += 1
             L = (rows[b, 0] - rows[a, 0]) / FPS_IN
-            if 0.9 < L < 3.2 and rows[a, 3] < 0.05 and rows[b, 3] < 0.05:
-                score = fw + 0.5 * min(up, 0.1) - abs(L - 1.8) * 0.15
+            rise, fall = (f - rows[a, 0]) / FPS_IN, (rows[b, 0] - f) / FPS_IN
+            if 0.9 < L < 3.2 and rows[a, 3] < 0.05 and rows[b, 3] < 0.05 and rise > 0.4 and fall > 0.4:
+                score = fw - 0.8 * abs(up + 0.02) - abs(L - 1.8) * 0.15
                 if best is None or score > best[0]: best = (score, name, int(rows[a, 0]), int(rows[b, 0]), int(f))
     s.hide_viewport = True
 print('PRESS pick', best)

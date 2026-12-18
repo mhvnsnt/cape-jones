@@ -27,8 +27,12 @@ export function init(ctx) {
   self.pressA = self.mixer.clipAction(press);
   self.pressA.setLoop(THREE.LoopOnce); self.pressA.clampWhenFinished = true;
   self.pressA.play(); self.pressA.paused = true; self.pressA.setEffectiveWeight(0);
-  self.pressLen = press.duration;
+  // the arm rises along the real reach, holds while the thumb lands, then plays back down. The reach is
+  // blended at 60% over idle so the hand ends out in front at chest height (the full take goes on up
+  // to head height, which read as a salute; check_3d now fails a press whose hand rises above the head)
   self.clickAt = (pm.click_frame - 1) / pm.fps;
+  self.pressHold = 0.35; self.pressPeak = 0.6; // blend share of the mocap reach at its peak: arm out in front at chest height, not over the head
+  self.pressLen = 2 * self.clickAt + self.pressHold;
   self.walkSpeed = meta[row.clips.walk].speed_rig_units_per_s;          // m/s at his native 0.925 m
   self.walkRate = Math.max(0.8, Math.min(1.6, world.cfg.walk.speed / self.walkSpeed));
   self.button = null;
@@ -41,6 +45,24 @@ export function init(ctx) {
   world.scene.add(self.cape.mesh);
   self.cape.reset();
   for (let i = 0; i < 60; i++) self.cape.step(1 / 60);              // let it settle before the first frame
+
+  // Color key on him (Lighting Level 2, cape-jones-rig/COMPOSITING-LIGHTING-SPEC.md): an outer rim and
+  // light wrap in the color of the light he's under, on his silhouette edge only, added on top of his
+  // own lit color (never repaints the base). The whole-frame grade (engine/grade.js) is Level 1.
+  self.rim = { color: { value: new THREE.Color(0, 0, 0) }, power: { value: 4.5 } };
+  const keyed = new Set();
+  const addRim = (m) => {
+    if (!m || keyed.has(m)) return; keyed.add(m);
+    m.onBeforeCompile = (sh) => {
+      sh.uniforms.rimColor = self.rim.color; sh.uniforms.rimPower = self.rim.power;
+      sh.fragmentShader = 'uniform vec3 rimColor; uniform float rimPower;\n' + sh.fragmentShader.replace('#include <opaque_fragment>',
+        'float rimF = pow(1.0 - clamp(abs(dot(normalize(normal), normalize(vViewPosition))), 0.0, 1.0), rimPower);\n' +
+        'outgoingLight += rimColor * rimF;\n#include <opaque_fragment>');
+    };
+    m.needsUpdate = true;
+  };
+  self.gltf.scene.traverse((o) => { if (o.isMesh) addRim(o.material); });
+  addRim(self.cape.mesh.material);
 }
 
 export function update(ctx, dt) {
@@ -53,6 +75,7 @@ export function update(ctx, dt) {
   if (s.press >= 0) {
     s.press += dt;
     pw = Math.min(1, s.press / 0.25) * Math.min(1, Math.max(0, (self.pressLen - s.press) / 0.35));
+    pw *= self.pressPeak;
     if (!s.clicked && s.press >= self.clickAt) { s.clicked = true; world.emit('remote_click', { zone: world.zoneOf(s.pos) }); }
     if (s.press >= self.pressLen) s.press = -1;
   }
@@ -75,11 +98,14 @@ export function update(ctx, dt) {
   self.walkA.timeScale = self.walkRate;
   self.idleA.setEffectiveWeight(1 - s.walk);
   self.walkA.setEffectiveWeight(s.walk);
-  self.pressA.time = Math.max(0, Math.min(self.pressLen - 1e-3, s.press));
+  const tp = self.clickAt, ps = Math.max(0, s.press);
+  self.pressA.time = ps < tp ? ps : ps < tp + self.pressHold ? tp : Math.max(0, 2 * tp + self.pressHold - ps);
   self.pressA.setEffectiveWeight(pw / Math.max(1e-3, 1 - pw));
   self.mixer.update(dt);
   self.node.updateMatrixWorld(true);
   self.cape.step(dt);
+  { const sh = world.state.show, m = world.state.zoneMix ?? (world.zoneOf(s.pos) === 'lot' ? 1 : 0), r = cfg.rim;
+    self.rim.color.value.copy(sh.room).multiplyScalar((1 - m) * r.room).add(sh.lot.clone().multiplyScalar(m * r.lot)); }
 
   if (self.button) self.button.material.emissive.copy(world.state.show.remote);
 }

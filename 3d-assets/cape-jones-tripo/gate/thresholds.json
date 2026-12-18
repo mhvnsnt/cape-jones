@@ -1,0 +1,82 @@
+{
+ "_why": "Marq's standard (Dec 14 and Dec 18): full industry-standard skeleton, natural full-body motion (shoulders, spine, hips, not elbow-only), a real cloth cape pinned at the collar, a mouth cavity with mouth shapes and blinks, his own textures. Raise these numbers when the standard goes up; never lower them.",
+ "required_bones": [
+  "Hips",
+  "Spine",
+  "Spine1",
+  "Spine2",
+  "Neck",
+  "Head",
+  "Jaw",
+  "LeftShoulder",
+  "LeftArm",
+  "LeftForeArm",
+  "LeftHand",
+  "RightShoulder",
+  "RightArm",
+  "RightForeArm",
+  "RightHand",
+  "LeftUpLeg",
+  "LeftLeg",
+  "LeftFoot",
+  "LeftToeBase",
+  "RightUpLeg",
+  "RightLeg",
+  "RightFoot",
+  "RightToeBase",
+  "LeftHandThumb1",
+  "LeftHandIndex1",
+  "LeftHandMiddle1",
+  "RightHandThumb1",
+  "RightHandIndex1",
+  "RightHandMiddle1"
+ ],
+ "min_cape_bones": 40,
+ "required_clips": [
+  "idle",
+  "walk",
+  "run",
+  "wave",
+  "talk_gesture",
+  "react_laugh"
+ ],
+ "moving_clips": [
+  "walk",
+  "run",
+  "wave",
+  "talk_gesture",
+  "react_laugh"
+ ],
+ "min_rotation_deg": {
+  "clavicle": 5.0,
+  "upper_arm": 15.0,
+  "spine_total": 3.0,
+  "hips": 2.5
+ },
+ "cape_clips": {
+  "walk": 0.08,
+  "run": 0.12
+ },
+ "_cape_note": "metres the cape hem moves relative to the upper back over the clip",
+ "min_jaw_deg_talk": 6.0,
+ "min_blink_squash": 0.7,
+ "required_meshes": [
+  "CapeJones_Body",
+  "CapeJones_Cape",
+  "CapeJones_Eyes",
+  "CapeJones_MouthCavity",
+  "CapeJones_TeethUpper",
+  "CapeJones_TeethLower",
+  "CapeJones_Tongue"
+ ],
+ "tear": {
+  "stretch_ratio": 2.5,
+  "min_gap_m": 0.012,
+  "max_gap_edge_fraction": 0.004,
+  "frames_per_clip": 6,
+  "_note": "an edge counts as torn when it stretches over 2.5x AND opens more than 1.2 cm. Floor set Dec 18 from re-skin v2 (worst clip 0.31%); lower it as the shoulders get corrective shapes, never raise it."
+ },
+ "min_base_color_px": 1024,
+ "cape_poke_max_fraction": 0.02,
+ "_cape_poke_note": "share of upper-back body points that end up outside the cape (Dec 18: the back poked through at idle before body collision)"
+}

@@ -41,7 +41,7 @@ const cam = cameraFor(world, W / H, renderer);
 
 const px = new Uint8Array(W * H * 4);
 function grab(file) {
-  renderer.render(world.scene, cam.camera);
+  if (arg('grade', 'on') === 'off') renderer.render(world.scene, cam.camera); else game.render(renderer, cam.camera);
   gl.readPixels(0, 0, W, H, gl.RGBA, gl.UNSIGNED_BYTE, px);
   const png = new pngjs.PNG({ width: W, height: H });
   for (let y = 0; y < H; y++) png.data.set(px.subarray((H - 1 - y) * W * 4, (H - y) * W * 4), y * W * 4);

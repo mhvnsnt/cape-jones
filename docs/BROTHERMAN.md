@@ -81,6 +81,16 @@ it is one of the named exceptions. No random scene-to-scene flips.
   26 bones, 44 planes. Movement test 96f/4s + scene test 120f/5s next to
   Cape Jones, both own-eyes PASS, silent. Full report:
   `production/2d-parking-lot/brotheman-v2/BROTHERMAN-RIG-JONES-2-REPORT.md`.
+- **Rig Jones 3 = the rig for 2D cuts from 2026-12-18 on** (owner
+  2026-12-18 10:52 CT: Rig Jones 2 "is not to the level of quality industry
+  standard or to the likeness of his concept, and he's going to be in one of
+  the next cuts"). Cut straight out of the v3 concept, not redrawn: 15 pieces,
+  socket cuts, measured pivots, named underlap, drawn mouth set + blinks with
+  the mustache on top, v4 pointing-hand swap. Rest pose = the concept (gate
+  measured). Rig Jones 1 and 2 stay as they are. Process + gaps:
+  `production/2d-parking-lot/brotherman-v3/BROTHERMAN-2D-RIG-V3.md`; gate:
+  `production/2d-parking-lot/brotherman-v3/check_rig_v3.py` (CI
+  `brotherman-rig-gate.yml`, floor only rises).
 
 ## Cape Jones likeness rule (owner, 2026-11-23 07:12 EST) — also locked
 
