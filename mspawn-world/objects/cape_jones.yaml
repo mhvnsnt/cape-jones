@@ -9,7 +9,14 @@ id: cape_jones
 kind: model
 src: assets/cape-jones-full.glb
 cloth: assets/cape-jones-cloth.json
+face: assets/cape-jones-face.json
 body: character
 radius: 0.22
 script: scripts/objects/cape_jones.js
-clips: {idle: idle_cmu_140_06, walk: walk_cmu_02_01, press: press_arm_cmu_13_14}
+# idle (Dec 18, Marq: "a clean, realistic, standing there, idle stance, movement, breathing, looking around,
+# blinking"): body = CMU 137_41 "Strong Man Wait" (upright, weight on both feet, arms relaxed) minus neck/head;
+# look = CMU 40_10 "wait for bus" neck/head as an additive layer played now and then (he looks down the street);
+# breathe = keyed additive breathing over every clip; blinks = the lids in face (tools/build_face_lids.mjs).
+# The old 140_06 idle had his hips, chest and head 87 deg off his feet (retarget facing bug, fixed); kept in the GLB.
+clips: {idle: idle_cmu_137_41, look: idle_cmu_40_10, walk: walk_cmu_02_01, press: press_arm_cmu_13_14, breathe: breathe_layer, idle_alt: idle_cmu_40_10, idle_hold: idle_cmu_140_06}
+idle_life: {look_weight: 0.55, look_rate: 0.7, look_wait_s: [3.0, 7.0], blink_wait_s: [2.2, 5.5], blink_s: 0.16, double_blink: 0.2}

@@ -8,6 +8,8 @@ node mspawn-world/tools/check_2d.mjs
 # 2D walk: feet and knees point the way he travels, planted foot locked; feet flush on the floor (Marq, Dec 18)
 node mspawn-world/tools/check_walk2d.mjs
 node mspawn-world/tools/check_3d.mjs
+# house front + room decor: he walks out the front door and back in, porch lights, gag variant, canon colors (Marq, Dec 18)
+node mspawn-world/tools/check_house.mjs
 # lot light takes over the whole frame and him (show grade + color key), 3D and 2D
 node mspawn-world/tools/check_grade.mjs
 # approved floor: no approved gate line may be loosened or removed (Marq, Dec 18)
