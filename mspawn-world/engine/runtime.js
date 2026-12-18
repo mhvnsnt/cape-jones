@@ -5,6 +5,7 @@ import * as THREE from '../vendor/three/three.module.js';
 import { GLTFLoader } from '../vendor/three/addons/GLTFLoader.js';
 import { load as yamlLoad } from '../vendor/js-yaml/js-yaml.mjs';
 import { makeLoader } from './assets.js';
+import { makeGrader, makeGradePass } from './grade.js';
 
 export { THREE };
 
@@ -147,6 +148,7 @@ export async function createWorld({ base, view = '3d', decodeImage = null }) {
     });
   }
 
+  world.grader = makeGrader(JSON.parse(await L.text('assets/grades.json')));
   const sim = await L.module('scripts/sim.js');
   const input = await L.module('scripts/input.js');
   const simCtx = ctxFor(null);
@@ -159,8 +161,14 @@ export async function createWorld({ base, view = '3d', decodeImage = null }) {
   sim.init?.(simCtx);
   for (const o of Object.values(world.objects)) o.script?.init?.(o.ctx);
 
+  let pass = null;
   return {
     world, THREE,
+    // draw one frame: scene -> the color key grade for the light he's under -> screen
+    render(renderer, camera) {
+      pass ||= makeGradePass(THREE, renderer);
+      pass.render(world.scene, camera, world.grader.blend(world.state.grade));
+    },
     input(ev) { input.onInput(simCtx, ev); },
     step(dt) {
       clock += dt;
