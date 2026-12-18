@@ -361,14 +361,20 @@ bpy.context.scene.render.fps = OUT_FPS
 bpy.ops.wm.save_as_mainfile(filepath=OUT_BLEND)
 DECIMATE = float(argv[argv.index("--decimate") + 1]) if "--decimate" in argv else 1.0
 if EXPORT and DECIMATE < 1.0:
-    # very dense Tripo refits are thinned for the show file only (the .blend keeps full detail)
+    # very dense Tripo refits are thinned for the show file only (the .blend keeps full detail).
+    # The decimate is APPLIED before export: left as a live modifier, the exporter re-evaluates it
+    # on every sampled frame of every clip, which took over 30 minutes on Leopard King.
     for o in meshes:
+        bpy.context.view_layer.objects.active = o
         m = o.modifiers.new("show_decimate", "DECIMATE"); m.ratio = DECIMATE
         o.modifiers.move(len(o.modifiers) - 1, 0)
+        with bpy.context.temp_override(object=o, active_object=o):
+            bpy.ops.object.modifier_apply(modifier=m.name)
     report["export_decimate"] = DECIMATE
+    report["export_tris"] = sum(len(o.data.polygons) for o in meshes)
+if REPORT:  # written before export so a slow export never leaves the gate without data
+    json.dump(report, open(REPORT, "w"), indent=1)
 if EXPORT:
     bpy.ops.export_scene.gltf(filepath=EXPORT, export_format="GLB", export_animation_mode="ACTIONS",
                               export_force_sampling=True, export_frame_range=False)
-if REPORT:
-    json.dump(report, open(REPORT, "w"), indent=1)
 print("REPORT" + json.dumps({k: report[k] for k in ("weights_before", "weights_after", "aligned", "facing_flip", "sides_swapped")}), flush=True)
