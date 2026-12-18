@@ -70,6 +70,8 @@ class Rig:
             p = self.spec["pieces"][k]
             im = swaps.get(k, self.img[k])
             ox, oy = p["offset"]
+            if isinstance(im, tuple):          # (image, offset): a drawn variant of a swap piece
+                im, (ox, oy) = im
             if isinstance(im, str):            # named swap drawing (rig_v3.json "swaps")
                 sw = self.spec["swaps"][im]
                 if im not in self._swap_img:

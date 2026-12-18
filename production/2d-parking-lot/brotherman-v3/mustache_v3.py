@@ -114,6 +114,25 @@ def _locks(cut, lx0, lx1, spec, x0, y0, big_w, big_h):
     return m > 0
 
 
+def _paint_back(a, gone):
+    """Paint skin and the jaw's ink back where the old heels were, as two
+    layers so they stay crisp: the ink shapes are carried on as a mask and the
+    skin is filled from skin only (one blended inpaint smears grey)."""
+    lum = a.astype(int).sum(-1) / 3
+    near = ndi.binary_dilation(gone, iterations=10)
+    ink = (lum < 80) & ~gone
+    # skin: fill from non-ink pixels only
+    skin = cv2.inpaint(a, ((gone | (ink & near)) * 255).astype(np.uint8), 6, cv2.INPAINT_TELEA)
+    # ink: carry the dark shapes on as a mask, then a clean anti-aliased edge
+    p = cv2.inpaint((ink * 255).astype(np.uint8), (gone * 255).astype(np.uint8), 6, cv2.INPAINT_TELEA)
+    p = ndi.gaussian_filter(p.astype(float) / 255.0, 0.6)
+    al = np.clip((p - 0.4) / 0.2, 0, 1)[..., None]
+    paint = skin.astype(float) * (1 - al) + np.array(INK, float) * al
+    out = a.copy()
+    out[gone] = np.clip(paint[gone], 0, 255).astype(np.uint8)
+    return out
+
+
 def fix(src, return_hair=False):
     """src: HxWx3 concept (uint8 or float). Returns (fixed uint8, changed mask),
     plus the new hair+outline mask when return_hair is set."""
@@ -158,7 +177,7 @@ def fix(src, return_hair=False):
     gone[y0:y1, x0:x1] = np.array(Image.fromarray(gone_big.astype(np.uint8) * 255)
                                   .resize((x1 - x0, y1 - y0), Image.BILINEAR)) > 40
     gone = ndi.binary_dilation(gone, iterations=3)
-    a = cv2.inpaint(a, gone.astype(np.uint8) * 255, 5, cv2.INPAINT_TELEA)
+    a = _paint_back(a, gone)
 
     # hair inside, art-weight ink outline round it
     ink_w = int(round(2.8 * S))
