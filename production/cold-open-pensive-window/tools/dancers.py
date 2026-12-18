@@ -9,6 +9,7 @@ window shade. Non-explicit by design: full one-piece costumes, party dancing.
 Design sheet: docs/DANCERS.md in this folder.
 """
 import math, random
+import numpy as np
 import cairo
 
 INK = (0.07, 0.05, 0.09)
@@ -163,6 +164,20 @@ class Dancer:
         c.set_line_join(cairo.LINE_JOIN_ROUND)
         c.stroke()
 
+    def _hair_fill(self, c, lw, mode, sil):
+        """Outer outline only (no ink inside a mass of curls), then a soft shine."""
+        if mode == 'silhouette':
+            c.set_source_rgba(*sil); c.fill(); return
+        path = c.copy_path()
+        c.set_source_rgb(*INK); c.set_line_width(lw * 2); c.set_line_join(cairo.LINE_JOIN_ROUND); c.stroke()
+        c.append_path(path); c.set_source_rgb(*self.hair); c.fill_preserve()
+        c.save(); c.clip()
+        x0, y0, x1, y1 = c.clip_extents()
+        g = cairo.LinearGradient(x0, y0, x1, y1)
+        g.add_color_stop_rgba(0, *self.hair_hi, 0.9); g.add_color_stop_rgba(0.4, *self.hair_hi, 0.0)
+        g.add_color_stop_rgba(0.75, 0, 0, 0, 0.0); g.add_color_stop_rgba(1, 0, 0, 0, 0.3)
+        c.set_source(g); c.paint(); c.restore(); c.new_path()
+
     def _hair_path(self, c, J, H, front, swing):
         hx, hy = J['head']
         r = 0.065 * H
@@ -221,10 +236,13 @@ class Dancer:
         c.save(); c.translate(hx, hy); c.rotate(J['head_ang'])
         look = p.get('look', 0.0) * r * 0.12
         blink = p.get('blink', 0.0)
+        tn = p.get('turn', 0.0)
+        c.translate(tn * r * 0.32, 0)
         if not self.d['eyes_hidden']:
             for s in (-1, 1):
-                ex, ey = s * r * 0.38, -r * 0.05
-                c.save(); c.translate(ex, ey); c.scale(1, max(0.08, 1 - blink))
+                ex, ey = s * r * 0.38 * (1 - 0.25 * abs(tn)), -r * 0.05
+                far = 1 - 0.45 * max(0, -s * tn)
+                c.save(); c.translate(ex, ey); c.scale(far, max(0.08, 1 - blink))
                 c.arc(0, 0, r * 0.2, 0, 2 * math.pi); c.restore()
                 c.set_source_rgb(1, 1, 1); c.fill_preserve(); c.set_source_rgb(*INK); c.set_line_width(lw * 0.7); c.stroke()
                 if blink < 0.6:
@@ -252,47 +270,147 @@ class Dancer:
         # back arm, back leg (L is the far side)
         swing = p.get('hair_swing', 0.0)
         self._hair_path(c, J, H, False, swing)
-        self._fill_ink(c, self.hair, lw, mode, sil)
+        self._hair_fill(c, lw, mode, sil)
         self._arm(c, J, H, 'L', lw, mode, sil)
         self._leg(c, J, H, 'L', lw, mode, sil)
         self._leg(c, J, H, 'R', lw, mode, sil)
         self._torso(c, J, H, lw, mode, sil)
         # neck + head
-        self._seg(c, J['chest'], J['neck'], 0.024 * H, 0.024 * H, skin, lw, mode, sil)
+        self._limb(c, [J['chest'], J['neck'], J['head']], [(0, 0.026), (1.0, 0.023), (2.0, 0.02)], H, lw, mode, sil)
         hx, hy = J['head']
-        c.save(); c.translate(hx, hy); c.rotate(J['head_ang']); c.scale(0.9, 1.08)
-        c.arc(0, 0, 0.065 * H, 0, 2 * math.pi); c.restore()
+        r = 0.065 * H
+        tn = p.get('turn', 0.0)
+        c.save(); c.translate(hx, hy); c.rotate(J['head_ang'])
+        c.move_to(-r * 0.92, -r * 0.1)
+        c.curve_to(-r * 0.95, -r * 1.25, r * 0.95, -r * 1.25, r * 0.92, -r * 0.1)
+        c.curve_to(r * 0.9, r * 0.45, r * (0.45 + 0.15 * tn), r * 0.95, r * 0.12 * tn, r * 1.02)
+        c.curve_to(-r * (0.45 - 0.15 * tn), r * 0.95, -r * 0.9, r * 0.45, -r * 0.92, -r * 0.1)
+        c.close_path(); c.restore()
         self._fill_ink(c, skin, lw, mode, sil)
+        if mode == 'color':  # cheek/jaw shade on the far side
+            c.save(); c.translate(hx, hy); c.rotate(J['head_ang'])
+            sd = -1 if tn > 0.1 else 1
+            c.move_to(sd * r * 0.92, -r * 0.1); c.curve_to(sd * r * 0.9, r * 0.45, sd * r * 0.45, r * 0.95, r * 0.12 * tn, r * 1.02)
+            c.curve_to(sd * r * 0.5, r * 0.6, sd * r * 0.7, r * 0.2, sd * r * 0.72, -r * 0.3); c.close_path()
+            c.set_source_rgba(*self.shade, 0.55); c.fill(); c.restore()
         if mode == 'color':
             self._face(c, J, H, p, lw)
         self._hair_path(c, J, H, True, swing)
-        self._fill_ink(c, self.hair, lw, mode, sil)
+        self._hair_fill(c, lw, mode, sil)
         self._arm(c, J, H, 'R', lw, mode, sil)
         c.restore()
         return J
 
+    # ---------- anatomy limbs (one continuous outline per limb, cel shade, single ink pass) ----------
+    @staticmethod
+    def _centerline(pts, n=28):
+        """Catmull-Rom through the joints -> dense centre line (list of (x, y, u)), u = joint index."""
+        P = [pts[0]] + list(pts) + [pts[-1]]
+        out = []
+        for i in range(1, len(P) - 2):
+            p0, p1, p2, p3 = P[i - 1], P[i], P[i + 1], P[i + 2]
+            for k in range(n):
+                t = k / n
+                t2, t3 = t * t, t * t * t
+                x = 0.5 * (2 * p1[0] + (-p0[0] + p2[0]) * t + (2 * p0[0] - 5 * p1[0] + 4 * p2[0] - p3[0]) * t2 + (-p0[0] + 3 * p1[0] - 3 * p2[0] + p3[0]) * t3)
+                y = 0.5 * (2 * p1[1] + (-p0[1] + p2[1]) * t + (2 * p0[1] - 5 * p1[1] + 4 * p2[1] - p3[1]) * t2 + (-p0[1] + 3 * p1[1] - 3 * p2[1] + p3[1]) * t3)
+                out.append((x, y, i - 1 + t))
+        out.append((pts[-1][0], pts[-1][1], len(pts) - 1.0))
+        return out
+
+    def _limb(self, c, pts, profile, H, lw, mode, sil, fill=None, shade=None):
+        """profile: list of (u, radius_fraction_of_H); u runs over joint indices."""
+        fill = fill or self.skin
+        shade = shade or self.shade
+        cl = self._centerline(pts)
+        us = [q[0] for q in profile]
+        rs = [q[1] * H for q in profile]
+        L, R, N = [], [], []
+        for i, (x, y, u) in enumerate(cl):
+            j0, j1 = max(0, i - 1), min(len(cl) - 1, i + 1)
+            dx, dy = cl[j1][0] - cl[j0][0], cl[j1][1] - cl[j0][1]
+            d = math.hypot(dx, dy) or 1.0
+            nx, ny = -dy / d, dx / d
+            r = float(np.interp(u, us, rs))
+            L.append((x + nx * r, y + ny * r)); R.append((x - nx * r, y - ny * r)); N.append((nx, ny, r))
+        def outline():
+            c.move_to(*L[0])
+            for q in L[1:]:
+                c.line_to(*q)
+            # round end cap
+            x, y, _ = cl[-1]; nx, ny, r = N[-1]
+            a0 = math.atan2(ny, nx)
+            c.arc_negative(x, y, r, a0, a0 - math.pi)
+            for q in reversed(R[:-1]):
+                c.line_to(*q)
+            x, y, _ = cl[0]; nx, ny, r = N[0]
+            a0 = math.atan2(-ny, -nx)
+            c.arc_negative(x, y, r, a0, a0 - math.pi)
+            c.close_path()
+        outline()
+        if mode == 'silhouette':
+            c.set_source_rgba(*sil); c.fill(); return
+        c.set_source_rgb(*fill); c.fill()
+        # cel shade on the side away from the light (light from upper left of screen)
+        side = 1 if sum(n[0] for n in N) > 0 else -1
+        c.save(); outline(); c.clip()
+        c.move_to(*(L[0] if side > 0 else R[0]))
+        E = L if side > 0 else R
+        for (x, y, _), (nx, ny, r) in zip(cl, N):
+            pass
+        for q in E[1:]:
+            c.line_to(*q)
+        for (x, y, _), (nx, ny, r) in reversed(list(zip(cl, N))):
+            c.line_to(x + side * nx * r * 0.35, y + side * ny * r * 0.35)
+        c.close_path(); c.set_source_rgba(*shade, 0.85); c.fill()
+        c.restore()
+        outline(); c.set_source_rgb(*INK); c.set_line_width(lw); c.set_line_join(cairo.LINE_JOIN_ROUND); c.stroke()
+        return cl
+
     def _arm(self, c, J, H, side, lw, mode, sil):
         sh, el, wr = J['sh' + side], J['el' + side], J['wr' + side]
-        self._seg(c, sh, el, 0.028 * H, 0.021 * H, self.skin, lw, mode, sil)
+        prof = [(0, 0.024), (0.18, 0.031), (0.6, 0.024), (0.95, 0.017), (1.05, 0.017), (1.35, 0.019), (2.0, 0.0115)]
+        self._limb(c, [sh, el, wr], prof, H, lw, mode, sil)
         a = J['fa_ang' + side]
-        hx, hy = wr[0] + math.sin(a) * 0.028 * H, wr[1] + math.cos(a) * 0.028 * H
-        self._seg(c, el, (hx, hy), 0.02 * H, 0.016 * H, self.skin, lw, mode, sil)
-        c.save(); c.translate(hx, hy); c.rotate(-a); c.scale(0.7, 1.1)
-        c.arc(0, 0, 0.026 * H, 0, 2 * math.pi); c.restore()
-        self._fill_ink(c, self.skin, lw * 0.8, mode, sil)
+        # hand: palm + fingers as one mitten, thumb on the inside
+        c.save(); c.translate(wr[0], wr[1]); c.rotate(-a)
+        hl, hw = 0.062 * H, 0.022 * H
+        c.move_to(-hw * 0.8, 0)
+        c.curve_to(-hw * 1.2, hl * 0.35, -hw * 1.0, hl * 0.85, -hw * 0.2, hl)
+        c.curve_to(hw * 0.6, hl * 1.05, hw * 1.1, hl * 0.8, hw * 0.95, hl * 0.45)
+        c.curve_to(hw * 1.7, hl * 0.35, hw * 1.7, hl * 0.12, hw * 0.9, hl * 0.12)
+        c.curve_to(hw * 0.9, 0.0, hw * 0.4, -hl * 0.05, -hw * 0.8, 0)
+        c.close_path()
+        if mode == 'silhouette':
+            c.set_source_rgba(*sil); c.fill()
+        else:
+            c.set_source_rgb(*self.skin); c.fill_preserve(); c.set_source_rgb(*INK); c.set_line_width(lw * 0.8); c.stroke()
+            c.move_to(-hw * 0.3, hl * 0.62); c.line_to(hw * 0.35, hl * 0.66); c.set_line_width(lw * 0.45); c.stroke()
+        c.restore()
 
     def _leg(self, c, J, H, side, lw, mode, sil):
         hp, kn, an = J['hp' + side], J['kn' + side], J['an' + side]
-        self._seg(c, hp, kn, 0.05 * H, 0.03 * H, self.skin, lw, mode, sil)
-        self._seg(c, kn, an, 0.03 * H, 0.017 * H, self.skin, lw, mode, sil)
+        prof = [(0, 0.03), (0.12, 0.05), (0.3, 0.054), (0.85, 0.033), (1.0, 0.029), (1.25, 0.034), (1.55, 0.027), (2.0, 0.0145)]
+        self._limb(c, [hp, kn, an], prof, H, lw, mode, sil)
+        if mode == 'color':
+            # knee mark
+            c.save(); c.translate(*kn); c.rotate(-J['shin_ang' + side])
+            c.move_to(-0.012 * H, -0.004 * H); c.curve_to(-0.004 * H, 0.006 * H, 0.006 * H, 0.006 * H, 0.012 * H, -0.004 * H)
+            c.set_source_rgb(*self.shade); c.set_line_width(lw * 0.5); c.stroke(); c.restore()
         s = 1 if side == 'R' else -1
-        c.move_to(an[0] - s * 0.018 * H, an[1] - 0.02 * H)
-        c.curve_to(an[0] + s * 0.03 * H, an[1] - 0.01 * H, an[0] + s * 0.07 * H, an[1] + 0.02 * H, an[0] + s * 0.075 * H, an[1] + 0.04 * H)
-        c.line_to(an[0] + s * 0.01 * H, an[1] + 0.035 * H)
-        c.line_to(an[0] - s * 0.02 * H, an[1] + 0.04 * H)
-        c.line_to(an[0] - s * 0.025 * H, an[1] + 0.0 * H)
+        # heeled pump
+        c.move_to(an[0] - s * 0.02 * H, an[1] - 0.025 * H)
+        c.curve_to(an[0] + s * 0.03 * H, an[1] - 0.012 * H, an[0] + s * 0.07 * H, an[1] + 0.02 * H, an[0] + s * 0.078 * H, an[1] + 0.04 * H)
+        c.line_to(an[0] + s * 0.01 * H, an[1] + 0.036 * H)
+        c.line_to(an[0] - s * 0.012 * H, an[1] + 0.012 * H)
+        c.line_to(an[0] - s * 0.016 * H, an[1] + 0.045 * H)
+        c.line_to(an[0] - s * 0.026 * H, an[1] + 0.045 * H)
+        c.line_to(an[0] - s * 0.026 * H, an[1] - 0.005 * H)
         c.close_path()
         self._fill_ink(c, (0.86, 0.12, 0.38), lw * 0.8, mode, sil)
+        if mode == 'color':
+            c.move_to(an[0] - s * 0.005 * H, an[1] - 0.012 * H); c.line_to(an[0] + s * 0.04 * H, an[1] + 0.012 * H)
+            c.set_source_rgba(1, 1, 1, 0.5); c.set_line_width(lw * 0.5); c.stroke()
 
     def _torso(self, c, J, H, lw, mode, sil):
         ch, hp = J['chest'], J['hip']
@@ -313,16 +431,32 @@ class Dancer:
         c.close_path()
         self._fill_ink(c, self.skin, lw, mode, sil)
         # one-piece: straps, scoop neckline, hourglass, modest leg line
-        c.move_to(sl[0] + 0.035 * H * cs, sl[1] + 0.0 * H)
-        c.curve_to(bx - bw * cs, by - bw * sn - 0.02 * H, bx - bw * 1.05 * cs, by + 0.03 * H, mx - ww * cs, my - ww * sn)
-        c.curve_to(mx - ww * 1.1 * cs, my + 0.06 * H, hp[0] - hw * cs, hp[1] - hw * sn - 0.03 * H, hp[0] - hw * 0.95 * cs, hp[1] - hw * sn + 0.035 * H)
-        c.curve_to(hp[0] - hw * 0.5 * cs, hp[1] + 0.03 * H, hp[0] - 0.03 * H, hp[1] + 0.085 * H, hp[0], hp[1] + 0.09 * H)
-        c.curve_to(hp[0] + 0.03 * H, hp[1] + 0.085 * H, hp[0] + hw * 0.5 * cs, hp[1] + 0.03 * H, hp[0] + hw * 0.95 * cs, hp[1] + hw * sn + 0.035 * H)
-        c.curve_to(hp[0] + hw * cs, hp[1] + hw * sn - 0.03 * H, mx + ww * 1.1 * cs, my + 0.06 * H, mx + ww * cs, my + ww * sn)
-        c.curve_to(bx + bw * 1.05 * cs, by + 0.03 * H, bx + bw * cs, by + bw * sn - 0.02 * H, sr[0] - 0.035 * H * cs, sr[1])
-        c.curve_to(sr[0] - 0.05 * H, sr[1] + 0.05 * H, sl[0] + 0.05 * H, sl[1] + 0.05 * H, sl[0] + 0.035 * H * cs, sl[1])
-        c.close_path()
+        def suit_path():
+            c.move_to(sl[0] + 0.035 * H * cs, sl[1] + 0.0 * H)
+            c.curve_to(bx - bw * cs, by - bw * sn - 0.02 * H, bx - bw * 1.05 * cs, by + 0.03 * H, mx - ww * cs, my - ww * sn)
+            c.curve_to(mx - ww * 1.1 * cs, my + 0.06 * H, hp[0] - hw * cs, hp[1] - hw * sn - 0.03 * H, hp[0] - hw * 0.95 * cs, hp[1] - hw * sn + 0.035 * H)
+            c.curve_to(hp[0] - hw * 0.5 * cs, hp[1] + 0.03 * H, hp[0] - 0.03 * H, hp[1] + 0.085 * H, hp[0], hp[1] + 0.09 * H)
+            c.curve_to(hp[0] + 0.03 * H, hp[1] + 0.085 * H, hp[0] + hw * 0.5 * cs, hp[1] + 0.03 * H, hp[0] + hw * 0.95 * cs, hp[1] + hw * sn + 0.035 * H)
+            c.curve_to(hp[0] + hw * cs, hp[1] + hw * sn - 0.03 * H, mx + ww * 1.1 * cs, my + 0.06 * H, mx + ww * cs, my + ww * sn)
+            c.curve_to(bx + bw * 1.05 * cs, by + 0.03 * H, bx + bw * cs, by + bw * sn - 0.02 * H, sr[0] - 0.035 * H * cs, sr[1])
+            c.curve_to(sr[0] - 0.05 * H, sr[1] + 0.05 * H, sl[0] + 0.05 * H, sl[1] + 0.05 * H, sl[0] + 0.035 * H * cs, sl[1])
+            c.close_path()
+
+        suit_path()
         self._fill_ink(c, self.pat if mode == 'color' else None, lw, mode, sil)
+        if mode == 'color':
+            # cel shade + sheen so the suit reads as shaped, like the rig's shading
+            c.save(); suit_path(); c.clip()
+            g = cairo.LinearGradient(hp[0] - hw, 0, hp[0] + hw, 0)
+            g.add_color_stop_rgba(0, 1, 1, 1, 0.16); g.add_color_stop_rgba(0.45, 0, 0, 0, 0)
+            g.add_color_stop_rgba(0.62, 0, 0, 0, 0.0); g.add_color_stop_rgba(1, 0.05, 0.0, 0.1, 0.38)
+            c.set_source(g); c.paint()
+            # under-bust shadow and waist curve
+            c.move_to(bx - bw * 0.85 * cs, by + 0.045 * H); c.curve_to(bx - bw * 0.3, by + 0.07 * H, bx + bw * 0.3, by + 0.07 * H, bx + bw * 0.85 * cs, by + 0.045 * H)
+            c.set_source_rgba(0.05, 0, 0.1, 0.35); c.set_line_width(lw * 1.4); c.stroke()
+            c.restore()
+            suit_path(); c.set_source_rgb(*INK); c.set_line_width(lw); c.set_line_join(cairo.LINE_JOIN_ROUND); c.stroke()
+
 
 
 def dance_pose(t, phase=0.0, style=0, energy=1.0, freeze=None):
