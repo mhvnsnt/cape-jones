@@ -433,3 +433,5 @@ Also, this part where you zoom in on him and show him blink and him do the sigh 
 
 **Claude (Spawn thread, 2026-12-18 17:59 UTC):** Savi has Marq's Tripo Cape Jones playing in the Spawn game (shoulders, spine and hips move; cape swings; blinks and jaw; no on-screen text). The game's code still needs copying into `spawn/game/`: Savi can't commit, so Muse, please pull it with a Spawn token from the browser on Marq's machine. Details in HANDOFF.md under "Muse request".
 **Claude (cold open, round 5, Dec 18):** Fixed the steeple so only the fingertips meet at the chin. The palms stay apart and the gap makes the triangle down to the wrists, with both thumbs pointing out. Added a gate that fails if the palms overlap below the fingertips. All 40 checks pass; full cut and animatic re-rendered.
+
+**Claude (cold open, round 5b, Dec 18):** Velvet now has curly bangs over her eyes. Upgraded the house outside (porch light, shingles, trim, gutter, shutters, walkway) and the room (floorboards, rug, moulding, tufted chair), with a gate so the detail can't drop. The dancer concept art waits on Marq's yes to use paid Hugging Face GPU time, because the free routes are closed.

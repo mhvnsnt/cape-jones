@@ -10,6 +10,7 @@ Checks:
     above the wrists, below the chin line (between head centre and pelvis).
  5. Arms alive: across the push-in the hand positions move (breathing/taps), not frozen.
  6. Window shot: two dancers fully inside the window, the third only partly.
+ 21. Velvet's curly bangs cover her eyes.
  7. Covered: every dancer's outfit covers chest and hips (one-piece / bandeau+bikini / strappy),
     and exterior dancers are silhouettes.
  8. Beat sheet timing: scratch, silence and music-back frames match SCENE.md.
@@ -125,6 +126,11 @@ check("mode='silhouette'" in src.split('def render_ext')[1].split('def render_in
 # 7
 dsrc = open(f"{HERE}/dancers.py").read()
 check('def _torso' in dsrc and 'one-piece' in dsrc.lower(), "dancers wear one-piece suits over the torso")
+# 21. Marq Dec 18: Velvet (black, big dark curls) has curly bangs over her eyes, like Roxie's red bangs.
+import dancers as _DN
+check(_DN.DESIGNS['velvet']['hair_style'] == 'curls' and _DN.DESIGNS['velvet']['eyes_hidden']
+      and _DN.DESIGNS['roxie']['eyes_hidden'] and 'curly bangs' in dsrc and 'def _curl_marks' in dsrc,
+      "Velvet: curly bangs cover her eyes (Roxie's red bangs too)")
 
 # 8
 scene = open(f"{ROOT}/SCENE.md").read()
@@ -283,6 +289,14 @@ x0f, y0f, x1f, y1f = floor['window_box_480']
 mean = fr[y0f:y1f, x0f:x1f].reshape(-1, 3).mean(0)
 dev = float(np.abs(mean - np.array(floor['window_mean_rgb'])).max())
 check(dev <= floor['tolerance'], f"approved window look held (colour drift {dev:.1f} <= {floor['tolerance']})")
+
+# 22. House upgrade (round 5): the exterior keeps its detail (siding, shingles, trim, porch light,
+# shutters, gutter, meter, AC, walkway). Edge density of the house on frame 12 may only rise.
+_hsrc = open(f"{HERE}/sets.py").read()
+_ext = cv2.cvtColor(RC.render_frame(12, 1920, 1080).astype(np.uint8), cv2.COLOR_RGB2GRAY)
+_dens = float(cv2.Canny(_ext[260:830, 320:1660], 40, 120).mean() / 255 * 100)
+check(all(k in _hsrc for k in ('porch light', 'shutters', 'gutter', 'shingle', 'walkway', 'AC unit'))
+      and _dens >= 8.5, f"house exterior detail held (edge density {_dens:.2f}% >= 8.5%; round 4 was 6.9%)")
 
 print("\nRESULT:", "FAIL" if fails else "PASS")
 sys.exit(1 if fails else 0)

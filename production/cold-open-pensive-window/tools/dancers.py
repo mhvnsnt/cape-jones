@@ -75,7 +75,7 @@ DESIGNS = {
     # Dancer names are working labels for the cast sheet, not final names.
     'velvet': dict(label='Velvet', skin='#6b3f2a', skin_shade='#4f2c1d', hair='#2a1a14', hair_hi='#4a3226',
                    hair_style='curls', lips='#8e2f3a', height=1.00, hip_w=1.0, bust_w=1.0, print='cheetah',
-                   suit='#e3ae3a', suit_dark='#3a2410', eyes_hidden=False, seed=3,
+                   suit='#e3ae3a', suit_dark='#3a2410', eyes_hidden=True, seed=3,
                    outfit='onepiece', trim='#2a1408', hardware='#d8b25a'),
     'roxie': dict(label='Roxie', skin='#f3d3c0', skin_shade='#d9ad97', hair='#c4321f', hair_hi='#e8583a',
                   hair_style='long_bangs', lips='#d0142a', height=1.07, hip_w=0.94, bust_w=0.95, print='tiger',
@@ -195,9 +195,15 @@ class Dancer:
                     x, y = math.cos(a) * rr * 1.05 + swing * 0.3, math.sin(a) * rr * 0.95 - r * 0.25
                     c.new_sub_path(); c.arc(x, y, r * (0.55 + 0.1 * rnd.random()), 0, 2 * math.pi)
                 c.new_sub_path(); c.arc(swing * 0.2, -r * 0.25, r * 1.5, 0, 2 * math.pi)
-            else:
+            else:  # curly bangs (Marq, Dec 18): a fringe of curls that falls over both eyes
                 for k, x in enumerate((-0.75, -0.35, 0.05, 0.45, 0.8)):
                     c.new_sub_path(); c.arc(x * r, -r * 0.82 - 0.08 * r * (k % 2), r * 0.33, 0, 2 * math.pi)
+                c.new_sub_path(); c.arc(0, -r * 0.45, r * 0.95, 0, 2 * math.pi)
+                for k, x in enumerate((-0.82, -0.48, -0.15, 0.17, 0.5, 0.84)):
+                    y = r * (0.02 + 0.07 * (k % 2)) + swing * 0.0
+                    c.new_sub_path(); c.arc(x * r, y, r * (0.27 if 0 < k < 5 else 0.24), 0, 2 * math.pi)
+                for k, x in enumerate((-0.6, -0.28, 0.02, 0.32, 0.64)):
+                    c.new_sub_path(); c.arc(x * r, -r * 0.2, r * 0.3, 0, 2 * math.pi)
         elif st == 'long_bangs':
             if not front:
                 c.move_to(-r * 1.15, -r * 0.4)
@@ -301,8 +307,27 @@ class Dancer:
             self._face(c, J, H, p, lw)
         self._hair_path(c, J, H, True, swing)
         self._hair_fill(c, lw, mode, sil)
+        if mode == 'color' and self.d['hair_style'] == 'curls':
+            self._curl_marks(c, J, H, lw)
         c.restore()
         return J
+
+    def _curl_marks(self, c, J, H, lw):
+        """Curl swirls inside the bangs so they read as curls, not a solid cap."""
+        hx, hy = J['head']; r = 0.065 * H
+        c.save(); c.translate(hx, hy); c.rotate(J['head_ang'])
+        c.set_line_cap(cairo.LINE_CAP_ROUND)
+        spots = [(-0.82, 0.02), (-0.48, 0.09), (-0.15, 0.02), (0.17, 0.09), (0.5, 0.02), (0.84, 0.09),
+                 (-0.6, -0.2), (-0.28, -0.2), (0.02, -0.2), (0.32, -0.2), (0.64, -0.2),
+                 (-0.75, -0.82), (-0.35, -0.9), (0.05, -0.82), (0.45, -0.9), (0.8, -0.82)]
+        for i, (x, y) in enumerate(spots):
+            cr = r * 0.13
+            a0 = 0.6 + i * 0.9
+            c.new_path(); c.arc(x * r, y * r + r * 0.03, cr, a0, a0 + 4.2)
+            c.set_source_rgba(*self.hair_hi, 0.95); c.set_line_width(lw * 0.55); c.stroke()
+            c.new_path(); c.arc(x * r, y * r + r * 0.1, cr * 1.6, 0.35 * math.pi, 0.75 * math.pi)
+            c.set_source_rgba(*INK, 0.85); c.set_line_width(lw * 0.5); c.stroke()
+        c.restore()
 
     # ---------- anatomy limbs (one continuous outline per limb, cel shade, single ink pass) ----------
     @staticmethod
