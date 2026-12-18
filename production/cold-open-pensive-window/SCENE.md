@@ -96,3 +96,25 @@ work can't drop below it.
   doesn't join cleanly; rig pieces soften in the tightest push-in (native piece size is small);
   dancers' flat vector style is plainer than the rig's shaded style; during the freeze the
   dancers only look over with their eyes, heads don't turn yet.
+- Round 3 (2026-12-18): Marq's note on the round 2 cut (17:32 UTC, verbatim in TEAM-CONVERSATION.md):
+  hands "floating a little loosely", "sitting a little low in the chair", dancers and house need
+  more concept and detail, the window/silhouette colours approved ("Bruh, that was great").
+  Done this round:
+  - Hands: the steeple now uses the sitting rig's clean forearm pieces (`forearm_hand_L/R`, cut
+    at the cuff in memory, stood upright) instead of `forearm_no_fist`, which carried a loose
+    elbow ball and a rough matte edge. Arms are solved with analytic two-bone IK
+    (shoulder-elbow-wrist, pole vector elbows-down, bone lengths measured from the pieces) and
+    the hand is a real child joint: its pivot is its own wrist and it is attached to the forearm
+    cuff, so it can only rotate about the wrist (joint limit +-40 deg). Wrist gap: 0.00 px on
+    every frame; fingertip taps rotate about the wrist.
+  - Seat: pelvis bottom now rests in the cushion (seat top 1400 + 50 px sink), 70 px higher.
+  - Dancers: continuous shaded limbs (Catmull-Rom centreline, anatomical radius profile, one
+    outline, cel shade side), shaded suits, hair shine, jaw-shaped heads; heads turn to him on
+    the scratch.
+  - Eye insert: traced from his own head piece (`head_cowl.png` contours), cowl shading, lid
+    clipped to his eye shape, twitch accent lines.
+  - Gate 25/25, new: wrist joints, wrist limit, clean forearms, IK elbows, seat contact, dancer
+    limbs, head turn, insert from the rig, and the approved window look (`APPROVED-FLOOR.json`).
+  Next (round 4): dancer concept sheets and three outfits (Velvet one-piece, Roxie bandeau top
+  with bikini bottoms, Sable strappy villain two-piece), dancer line/identity work up to the
+  Cape Jones / Brotherman level, house exterior and interior art upgrade.
