@@ -329,6 +329,33 @@ def _fill_belt_hole(im, scale):
     return Image.fromarray(a.astype(np.uint8))
 
 
+def _belt_34(width):
+    """Round 4: set A's 3/4 belt is the approved front rig's own standing belt
+    (sliced/Belt_Overlay), turned 45 degrees by a cylinder warp: the buckle
+    moves toward the side he faces and that side is foreshortened, the far
+    side keeps its width. Replaces piece-12, the belt + briefs drawn for a
+    SITTING pose (its waistband dipped like a diaper on a standing figure).
+    The sheet faces screen LEFT here, so the near/facing side is the left."""
+    b = load(os.path.join(SL, "Belt_Overlay.png"))
+    a = np.array(b).astype(np.float32)
+    h, w = a.shape[:2]
+    A_, B_ = 0.80, 0.20                     # x' = u * (A_ + B_ * u), u in -1..1
+    span = A_ + B_ + (A_ - B_)              # out width in half-widths (1.6)
+    hw = width / span
+    out_w = int(round(width)) + 2
+    xo = np.arange(out_w, dtype=np.float32) - (A_ - B_) * hw   # x' relative to the buckle
+    v = xo / hw
+    u = (-A_ + np.sqrt(np.maximum(A_ * A_ + 4 * B_ * v, 0))) / (2 * B_)
+    src = (u + 1) / 2 * (w - 1)
+    x0 = np.clip(np.floor(src).astype(int), 0, w - 2)
+    f = (src - x0)[None, :, None]
+    o = a[:, x0] * (1 - f) + a[:, x0 + 1] * f
+    o[:, (u < -1) | (u > 1)] = 0
+    im = Image.fromarray(np.clip(o, 0, 255).astype(np.uint8))
+    k = width / float(w)                    # keep the band's height in scale
+    return im.resize((out_w, max(1, round(h * k * 1.05))), Image.LANCZOS)
+
+
 Q_CAPE = (400, 330, 1.15)    # set A 3/4 cape: hangs behind the shoulders (round 1: 470, 305, 1.25 stuck out like a panel)
 
 
@@ -350,13 +377,13 @@ def view_quarter(cape=None):
     cx_, cy_, cs_ = cape or Q_CAPE
     cape = piece("piece-13-743x723.png", cs_)
     torso = piece("piece-03-500x406.png", 1.65)
-    belt = _fill_belt_hole(piece("piece-12-498x677.png", 1.55), 1.55 * r)
+    belt12 = piece("piece-12-498x677.png", 1.55)   # layout only (hips), not drawn
     tx, ty = at(360, 290)
     bx_, by_ = at(360, 640)
     # cape behind everything
     c.alpha_composite(cape, at(cx_, cy_))
     # legs: far (screen-left) then near (screen-right), hips under the belt
-    hip_y = by_ + belt.height * 0.72
+    hip_y = by_ + belt12.height * 0.72
     hips = {"L": (tx + torso.width * 0.36, hip_y), "R": (tx + torso.width * 0.70, hip_y)}
     legs = {s: pl.chain("leg_" + s, hips[s], 0, 0) for s in ("L", "R")}
     for s in ("L", "R"):
@@ -374,14 +401,25 @@ def view_quarter(cape=None):
     for k in ("upper", "lower", "hand"):
         c.alpha_composite(arms["L"][k])
     c.alpha_composite(arms["R"]["upper"])
-    c.alpha_composite(belt, (bx_, by_))
     c.alpha_composite(torso, (tx, ty))
+    # standing belt over the waist, sat on the briefs as on the front rig
+    # (its bottom edge overlaps the pelvis top), as wide as the torso at
+    # the waist plus the band's own thickness
+    ta = np.array(torso)[..., 3] > 40
+    pel_top = round(hip_y - 62)
+    rows = [y for y in range(torso.height) if ta[y].any()]
+    wy = min(max(rows), max(0, pel_top - 40 - ty))
+    wxs = np.nonzero(ta[wy])[0]
+    ww = wxs.max() - wxs.min()
+    belt = _belt_34(ww * 1.08)
+    c.alpha_composite(belt, (round(tx + wxs.min() - ww * 0.04), pel_top + 26 - belt.height))
     c.alpha_composite(arms["R"]["lower"])
     c.alpha_composite(arms["R"]["hand"])
     hd = piece("piece-01-559x241.png", 1.65)
     hx, hy = at(445, 95)
     c = c.transpose(Image.FLIP_LEFT_RIGHT)
-    return {"body": c, "head": (CW - (hx + hd.width / 2.0), hy + hd.height), "axis": CW - (tx + torso.width * 0.53)}
+    return {"body": c, "head": (CW - (hx + hd.width / 2.0), hy + hd.height), "axis": CW - (tx + torso.width * 0.53),
+            "belt": "Belt_Overlay"}
 
 
 # side cape (round 3): the long cape hangs straight from the shoulder blade to
@@ -831,7 +869,9 @@ def view(slot):
         v["head"] = (v["head"][0] + dx, v["head"][1])
         v["solve"]["shift_px"] = dx
     elif slot == 45:
-        v = _normalise(view_quarter() if RIG_SET == "A" else view_sheet("Q"), SLOT_HEAD[45])
+        src = view_quarter() if RIG_SET == "A" else view_sheet("Q")
+        v = _normalise(src, SLOT_HEAD[45])
+        v["solve"]["belt"] = src.get("belt", "sheet")
     elif slot == 90:
         v = _normalise(view_side(), SLOT_HEAD[90])
     elif slot == 180:

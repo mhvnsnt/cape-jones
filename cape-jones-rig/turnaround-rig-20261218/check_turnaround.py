@@ -65,6 +65,8 @@ and perfect both piece sets):
     flying back off the neck like a scarf) and reaches below the hips;
     round 4: set B's 3/4 hood closes under the jaw like round 1's (head
     width at 90% height at most 0.70 of the width at 50%; round 3 was 0.96);
+    set A's 3/4 belt is the front rig's standing belt, not the sitting-pose
+    piece; the 3/4 back faces the turn (cape on the side the back faces);
     no cloth bunched behind the neck (at most 20 px past the back
     at neck height; round 3 was 61)
 
@@ -178,6 +180,8 @@ def run_set(setname):
         cxm = np.nonzero(dark[band])[1].mean() - np.nonzero(fig)[1].mean()
         check(cxm * sgn > 8, "set %s body %+d: cape on the side the back faces (%+.0f px from the figure's middle)" % (setname, ang, cxm))
     if setname == "A":
+        check(T.view(45)["solve"].get("belt") == "Belt_Overlay",
+              "set A 3/4 belt is the front rig's standing belt (not the sitting-pose belt piece)")
         check(T.view(135)["solve"].get("turned") == "rig", "set A 3/4 back is the back pieces turned as a rig (not a squeeze)")
     # 1. 8 angles, same size, right head
     front_top = None
