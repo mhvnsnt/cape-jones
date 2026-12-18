@@ -180,6 +180,7 @@ The owner is tired of this pattern: a good process, then a remake that breaks it
 | Boards / poses / video / V2 work | `production/2d-parking-lot/boards/`, `poses/`, `video/purple-lot-v1.mp4` (SUPERSEDED), `v2/` |
 | Pipeline scripts (LED controller, grades, finish, glow, pupil gag) | `production/pipeline/` |
 | 2D rig docs + dance proofs | `cape-jones-rig/` |
+| Turnaround 2D rig (8 angles, head turn, eye scroller, blink, controller page, gate) | `cape-jones-rig/turnaround-rig-20261218/` (TURNAROUND-RIG.md, check_turnaround.py) |
 | 3D rig (DO NOT TOUCH while renders are in flight) | `3d-assets/cape-jones-rig/` |
 | Releases | `cj-parking-lot-proof-20261122` (scene + CPU proofs + Colab cell/driver), `janction-preview-20261122` (4 JANCTION frames) |
 | Workdirs (durable, not in repo) | `~/workspace/_cape-jones-parking-lot-2d/` (CHECKPOINT.md = 2D record), `~/workspace/_cape-jones-parking-lot-test/` (CHECKPOINT.md = 3D record), `~/workspace/_animlab-wireup-20261120/`, `~/workspace/_superego-study/` |
