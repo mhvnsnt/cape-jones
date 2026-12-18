@@ -8,13 +8,31 @@ Motion is read from the rig itself, not from the picture:
     forearm's turn is not more than N times the upper arm's
   - the cape hem swings through at least the floor's range
   - the jaw opens only inside his line, and on enough frames
-Picture and sound use the same measures as the 2D v4 floor gate
-(check_v4_floor.py): purple share after/before the click, loudness, true peak.
+Picture: share of the lit picture in the purple hue band after and before the
+click (black left out, see purple_lit_share). Sound: the same loudness and
+true-peak measures as the 2D v4 floor gate (check_v4_floor.py).
 """
 import os, sys, json, math
 HERE = os.path.dirname(os.path.abspath(__file__))
 sys.path.insert(0, os.path.join(HERE, "..", "2d-parking-lot", "clean-rig-cut"))
 FL = json.load(open(os.path.join(HERE, "APPROVED-FLOOR-3D-r1.json")))
+
+
+def purple_lit_share(img):
+    """Share of the LIT pixels (value >= 0.08) that sit in the purple hue band.
+    The 2D check counts near-black as passing, which is right for the lit 2D
+    plate but would let a dark 3D night pass before the click, so the 3D floor
+    leaves black out and asks the lit picture itself to turn purple."""
+    import numpy as np
+    a = np.asarray(img.convert("RGB"), np.float32)[::4, ::4].reshape(-1, 3) / 255.0
+    mx, mn = a.max(1), a.min(1)
+    lit = mx >= 0.08
+    s = (mx - mn) / (mx + 1e-9)
+    r, g, b = a[:, 0], a[:, 1], a[:, 2]
+    d = mx - mn + 1e-9
+    h = np.where(mx == r, ((g - b) / d) % 6, np.where(mx == g, (b - r) / d + 2, (r - g) / d + 4)) / 6.0
+    ok = lit & (h >= 0.70) & (h <= 0.84) & (s > 0.15)
+    return float(ok.sum()) / max(1, int(lit.sum()))
 
 
 def motion(blend):
@@ -72,11 +90,10 @@ def main():
     if not ok:
         fails.append("jaw")
     from check_v4_floor import probe, frame, loudness
-    from check_color_key import purple_share
     p = probe(cut)
     g = FL["grade"]
-    after = min(purple_share(frame(cut, f, p["fps"])) for f in g["after_frames"])
-    before = max(purple_share(frame(cut, f, p["fps"])) for f in g["before_frames"])
+    after = min(purple_lit_share(frame(cut, f, p["fps"])) for f in g["after_frames"])
+    before = max(purple_lit_share(frame(cut, f, p["fps"])) for f in g["before_frames"])
     pic = FL["picture"]
     checks = [
         (p["w"] >= pic["min_w"] and p["h"] >= pic["min_h"], f"size {p['w']}x{p['h']}"),
