@@ -374,6 +374,66 @@
    "source_sha256": "1d181cfb2b033b3ce66a140be361592a7f890ea487905327402bbce2bd2210b3",
    "turn_deg": 142.2,
    "scale": 1.42
+  },
+  "Head_fullhair": {
+   "piece": "Head",
+   "file": "swaps/Head_fullhair.png",
+   "offset": [
+    358,
+    163
+   ],
+   "source": "../brotherman/brotherman-v3-no-bandana-full-hair.webp",
+   "source_sha256": "7f33c58726ead15a8cbcad7566b323c51b555c9d99bf44db46bec6c5837f8540",
+   "scale": 1.0065,
+   "turn_deg": 0.9,
+   "landmarks": {
+    "irises+teeth src": [
+     [
+      493.3999938964844,
+      350.29998779296875
+     ],
+     [
+      580.0,
+      339.79998779296875
+     ],
+     [
+      546.0,
+      431.0
+     ]
+    ],
+    "rig": [
+     [
+      492.70001220703125,
+      347.20001220703125
+     ],
+     [
+      580.0,
+      338.0
+     ],
+     [
+      543.0,
+      431.0
+     ]
+    ]
+   }
+  },
+  "Head_bandana": {
+   "piece": "Head",
+   "file": "swaps/Head_bandana.png",
+   "offset": [
+    324,
+    172
+   ],
+   "kind": "accessory over the rig head",
+   "source": "../brotherman/brotherman-v3-pink-bandana.webp",
+   "source_sha256": "c79d50e5e1e9655ff479472d772ef6f789fde8b4fc0d0f0b40fdae3bbff52822",
+   "fit": {
+    "scale": 1.12,
+    "dx": 42,
+    "dy": -18,
+    "turn": -8.0
+   },
+   "cloth_px": 26064
   }
  }
 }
