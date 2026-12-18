@@ -1,0 +1,116 @@
+{
+ "idle": {
+  "source": "CMU 18_08 frames 464-944 @120fps",
+  "frames": 120,
+  "fps": 30,
+  "root_speed_mps": 0.0,
+  "rotation_range_deg": {
+   "Hips": 2.0,
+   "Spine": 4.1,
+   "Spine1": 3.3,
+   "Spine2": 4.4,
+   "Neck": 9.3,
+   "LeftShoulder": 1.7,
+   "RightShoulder": 2.9,
+   "LeftArm": 3.8,
+   "RightArm": 6.5,
+   "LeftUpLeg": 2.8,
+   "RightUpLeg": 2.2
+  }
+ },
+ "walk": {
+  "source": "CMU 02_01 frames 104-236 @120fps",
+  "frames": 33,
+  "fps": 30,
+  "root_speed_mps": 1.216,
+  "rotation_range_deg": {
+   "Hips": 8.9,
+   "Spine": 5.4,
+   "Spine1": 3.4,
+   "Spine2": 3.4,
+   "Neck": 5.7,
+   "LeftShoulder": 8.3,
+   "RightShoulder": 12.1,
+   "LeftArm": 18.7,
+   "RightArm": 27.4,
+   "LeftUpLeg": 30.7,
+   "RightUpLeg": 31.1
+  }
+ },
+ "run": {
+  "source": "CMU 02_03 frames 44-136 @120fps",
+  "frames": 23,
+  "fps": 30,
+  "root_speed_mps": 2.66,
+  "rotation_range_deg": {
+   "Hips": 7.8,
+   "Spine": 6.9,
+   "Spine1": 5.4,
+   "Spine2": 4.2,
+   "Neck": 3.4,
+   "LeftShoulder": 9.9,
+   "RightShoulder": 10.9,
+   "LeftArm": 22.5,
+   "RightArm": 24.4,
+   "LeftUpLeg": 30.3,
+   "RightUpLeg": 31.4
+  }
+ },
+ "wave": {
+  "source": "CMU 13_26 frames 1032-1512 @120fps",
+  "frames": 120,
+  "fps": 30,
+  "root_speed_mps": 0.0,
+  "rotation_range_deg": {
+   "Hips": 8.9,
+   "Spine": 6.7,
+   "Spine1": 5.5,
+   "Spine2": 5.2,
+   "Neck": 17.0,
+   "LeftShoulder": 31.1,
+   "RightShoulder": 28.6,
+   "LeftArm": 71.9,
+   "RightArm": 66.5,
+   "LeftUpLeg": 16.7,
+   "RightUpLeg": 13.6
+  }
+ },
+ "talk_gesture": {
+  "source": "CMU 18_08 frames 1192-1672 @120fps",
+  "frames": 120,
+  "fps": 30,
+  "root_speed_mps": 0.0,
+  "rotation_range_deg": {
+   "Hips": 2.8,
+   "Spine": 3.0,
+   "Spine1": 2.3,
+   "Spine2": 2.6,
+   "Neck": 5.4,
+   "LeftShoulder": 20.1,
+   "RightShoulder": 20.0,
+   "LeftArm": 45.9,
+   "RightArm": 46.0,
+   "LeftUpLeg": 3.6,
+   "RightUpLeg": 4.2
+  }
+ },
+ "react_laugh": {
+  "source": "CMU 13_14 frames 1104-1584 @120fps",
+  "frames": 120,
+  "fps": 30,
+  "root_speed_mps": 0.0,
+  "rotation_range_deg": {
+   "Hips": 29.3,
+   "Spine": 8.2,
+   "Spine1": 4.5,
+   "Spine2": 3.4,
+   "Neck": 11.5,
+   "LeftShoulder": 24.1,
+   "RightShoulder": 27.4,
+   "LeftArm": 55.7,
+   "RightArm": 62.7,
+   "LeftUpLeg": 30.3,
+   "RightUpLeg": 24.4
+  }
+ }
+}

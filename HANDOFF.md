@@ -228,3 +228,8 @@ The owner is an artist and creative, not a developer. Talk to him the way the wo
 
 Tools/accounts registry: docs/higgsfield-anime-pipeline/TOOLS_AND_ACCOUNTS.md in show repos (Flow Pro primary incl. Marquise Whitaker Gmail Pro pool, Higgsfield free 10cr held). Anti-slop: locked model sheets, storyboard start/end frames, Frames-to-Video + Ingredients, one action per short shot, draft-select-retake, Grease Pencil cleanup, edit/sound/captions; never one-prompt text-to-video as finished shot.
 <!-- /STANDING-RULES-2026-12-16 -->
+
+
+## Spawn game and the rigged Tripo model (added 2026-12-18)
+- Spawn game: Cape Jones, private, https://www.spawn.co/@mhvnsnt/cape-jones. Its home here: `spawn/` (handoff: `spawn/HANDOFF_2026-12-14.md`, dev log: `spawn/DEVLOG.md`).
+- Marq's Tripo 3D Cape Jones, rigged for real-time (full skeleton, mocap clips, cloth cape, blinks, jaw, mouth cavity): `3d-assets/cape-jones-tripo/cape-jones-tripo-rigged.glb`, process and gate in `3d-assets/cape-jones-tripo/README.md`.

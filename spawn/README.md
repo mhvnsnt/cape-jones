@@ -23,3 +23,8 @@ Owner direction (Marq, Dec 14, 2026, verbatim in `DEVLOG.md`): start a Cape Jone
 - Code copy in `game/`: **not yet**. Route: Savi commits the game's files to a GitHub repo it can reach, then they are copied here (see `EXPORT.md`).
 
 Nothing here replaces or moves any other part of the repo.
+
+## Status (Dec 18, 2026)
+
+- Model for Savi: Marq's own Tripo 3D Cape Jones, rigged (`3d-assets/cape-jones-tripo/cape-jones-tripo-rigged.glb`): full skeleton, six mocap clips, cloth cape, blinks, jaw and mouth cavity. Gate: `3d-assets/cape-jones-tripo/gate/`. Round sent to Savi: `SAVI-ROUND-TRIPO-MODEL.md`.
+- Code copy in `game/`: still waits on Savi committing the game's files to GitHub.
