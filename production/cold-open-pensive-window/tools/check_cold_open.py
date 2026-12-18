@@ -13,6 +13,19 @@ Checks:
  7. Non-explicit: every dancer's suit covers the torso (one-piece drawn over chest to hips),
     and exterior dancers are silhouettes.
  8. Beat sheet timing: scratch, silence and music-back frames match SCENE.md.
+Round 3 (raised Dec 18, 2026, after Marq: hands "kind of floating a little loosely", "sitting a
+little low in the chair", dancers read as flat mannequins, eye insert a plain shape):
+ 9. Wrist joints: the hands hang off the forearm cuff as a real joint. On every frame of the
+    party and the freeze the forearm's wrist point and the hand's wrist point coincide (< 1.5 px),
+    the wrist bend stays inside +-45 deg, and the steeple forearms are the clean rig pieces.
+10. Two-bone IK: elbows sit below the wrists (pole down), fingertips meet on every frame (< 40 px).
+11. Seat contact: the bottom of his pelvis sits in the seat cushion (seat top + 20 .. seat top +
+    sink + 10 world px), not below it.
+12. Dancers: limbs are continuous shaded limbs (_limb), not capsule pegs; their heads turn toward
+    him on the record scratch.
+13. Eye insert is built from his own rig head piece (head_cowl.png traced), not a stock shape.
+14. Approved floor: Marq approved the window shot's look (window glow + silhouette colours).
+    The window region of frame 130 must stay within tolerance of APPROVED-FLOOR.json.
 """
 import os, re, sys, glob
 import numpy as np
@@ -44,6 +57,7 @@ import cj_sit_rig as R
 check(all(os.path.abspath(d[1]).startswith(R.RIG) for d in R.DEFS) and R.STEEPLE_HAND.startswith(R.RIG),
       "rig pieces come from cape-jones-rig/")
 src = open(f"{HERE}/cj_sit_rig.py").read()
+src_rig = src
 check(not re.search(r"\.save\(|open\([^)]*['\"]w", src), "sitting rig is read-only (no writes in cj_sit_rig.py)")
 
 # 3
@@ -95,6 +109,56 @@ check('def _torso' in dsrc and 'one-piece' in dsrc.lower(), "dancers wear one-pi
 scene = open(f"{ROOT}/SCENE.md").read()
 check(RC.SCRATCH_F == 462 and RC.MUSIC_BACK_F == 528 and RC.NF == 720 and RC.FPS == 24, "beat sheet timing locked")
 check('0:19-0:20.5' in scene and '0:20.5-0:22' in scene, "SCENE.md beat sheet present")
+
+# 9-10
+order_ok = True
+gaps, bends, tipg, elb = [], [], [], []
+for f in list(range(216, 408, 4)) + list(range(456, 624, 4)):
+    mm = RC.cj_pose(f)
+    for side in 'LR':
+        fw = rig.point(mm, f'forearm{side}', *rig.fa_pts[side][1])
+        fe = rig.point(mm, f'forearm{side}', *rig.fa_pts[side][0])
+        hw = rig.point(mm, f'hand{side}', *rig.hand_wrist)
+        ht = rig.point(mm, f'hand{side}', *R.STEEPLE['hand_tip'])
+        gaps.append(np.hypot(*(fw - hw)))
+        b = (R._ang(ht - hw) - R._ang(fw - fe) + 180) % 360 - 180
+        bends.append(abs(b))
+        elb.append(fe[1] > fw[1])
+    tipg.append(np.hypot(*(rig.point(mm, 'handL', *R.STEEPLE['hand_tip']) - rig.point(mm, 'handR', *R.STEEPLE['hand_tip']))))
+check(max(gaps) < 1.5, f"wrists are joints: hand wrist on forearm cuff every frame (max gap {max(gaps):.2f}px)")
+check(max(bends) <= 45.0, f"wrist bend inside the joint limit (max {max(bends):.1f} deg)")
+check('forearm_hand_' in src_rig and 'use_clean_forearms(SitRig' in src_rig, "steeple uses the clean forearm pieces")
+check(all(elb), "two-bone IK: elbows below the wrists on every frame")
+check(max(tipg) < 40, f"fingertips meet on every frame (max gap {max(tipg):.1f}px)")
+
+# 11
+pel = rig.img['pelvis'][..., 3]
+ys, xs = np.where(pel > 0.5)
+m0 = RC.cj_pose(300)
+P = (RC.rig_to_world() @ m0['pelvis'] @ np.stack([xs, ys, np.ones_like(xs)], 0).astype(float))[:2]
+from sets import INT
+bot = P[1].max()
+check(INT['seat_top'] + 20 <= bot <= INT['seat_top'] + INT['seat_sink'] + 10,
+      f"seat contact: pelvis bottom {bot:.0f} sits in the cushion (seat top {INT['seat_top']})")
+
+# 12
+limbs = dsrc.split('def _arm')[1]
+check('self._limb(' in limbs and 'self._seg(' not in limbs, "dancer limbs are continuous shaded limbs, not pegs")
+pz = RC.dancer_pose('roxie', RC.SCRATCH_F + 20, 0.0, 0, toward=1.0)
+check(abs(pz.get('turn', 0)) > 0.3, "dancers' heads turn toward him on the scratch")
+
+# 13
+isrc = src.split('def render_insert')[1].split('def shot_name')[0]
+check('eye_contours()' in isrc and 'head_cowl.png' in src, "eye insert traced from his own head piece")
+
+# 14
+import json
+floor = json.load(open(f"{ROOT}/APPROVED-FLOOR.json"))
+fr = RC.render_frame(130, 480, 270).astype(float)
+x0f, y0f, x1f, y1f = floor['window_box_480']
+mean = fr[y0f:y1f, x0f:x1f].reshape(-1, 3).mean(0)
+dev = float(np.abs(mean - np.array(floor['window_mean_rgb'])).max())
+check(dev <= floor['tolerance'], f"approved window look held (colour drift {dev:.1f} <= {floor['tolerance']})")
 
 print("\nRESULT:", "FAIL" if fails else "PASS")
 sys.exit(1 if fails else 0)

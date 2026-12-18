@@ -12,6 +12,14 @@
    "date": "2026-12-18",
    "round": 2,
    "note": "mustache close-up floors added (horseshoe plate -> hair); head swaps fullhair + bandana"
+  },
+  {
+   "round": "2b",
+   "when": "2026-12-18",
+   "added": [
+    "mustache_tip_smudge_px_max 140 (two-layer paint-back: 111; old blended inpaint: 206)",
+    "swap_talk_offset_px_max 0 (talking swap heads land on their own offset)"
+   ]
   }
  ],
  "floor": {
@@ -42,6 +50,8 @@
   "mustache_plate_px_max": 30,
   "mustache_nail_holes_max": 0,
   "mustache_strand_aniso_min": 3.5,
-  "mustache_tip_taper_max": 0.35
+  "mustache_tip_taper_max": 0.35,
+  "mustache_tip_smudge_px_max": 140,
+  "swap_talk_offset_px_max": 0
  }
 }
