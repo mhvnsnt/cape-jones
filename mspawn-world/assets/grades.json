@@ -1,0 +1,1238 @@
+{
+ "source": "production/pipeline/grades.py",
+ "grades": {
+  "cj-day": {
+   "mix": [
+    1.05,
+    0.0,
+    0.05,
+    0.0,
+    1.0,
+    0.05,
+    0.08,
+    0.0,
+    1.1
+   ],
+   "saturation": 1.35,
+   "contrast": 1.08,
+   "brightness": 0.005,
+   "curves": {
+    "all": [
+     [
+      0.0,
+      0.015
+     ],
+     [
+      0.25,
+      0.23
+     ],
+     [
+      0.5,
+      0.52
+     ],
+     [
+      0.75,
+      0.78
+     ],
+     [
+      0.98,
+      0.99
+     ],
+     [
+      1.0,
+      1.0
+     ]
+    ]
+   },
+   "label": "Signature Day",
+   "note": "Default grade. Punchy cartoon, violet cowl pop, whites protected.",
+   "use": "indoor/outdoor neutral"
+  },
+  "cj-night": {
+   "mix": [
+    1.0,
+    0.0,
+    0.08,
+    0.0,
+    0.95,
+    0.08,
+    0.1,
+    0.0,
+    1.15
+   ],
+   "saturation": 1.25,
+   "contrast": 1.15,
+   "brightness": -0.02,
+   "curves": {
+    "all": [
+     [
+      0.0,
+      0.0
+     ],
+     [
+      0.25,
+      0.2
+     ],
+     [
+      0.5,
+      0.48
+     ],
+     [
+      0.75,
+      0.75
+     ],
+     [
+      1.0,
+      0.98
+     ]
+    ]
+   },
+   "label": "Signature Night",
+   "note": "Dark variant for night scenes and ghost cave.",
+   "use": "night / ghost cave"
+  },
+  "cj-trippy": {
+   "mix": [
+    1.1,
+    0.05,
+    0.1,
+    0.05,
+    1.05,
+    0.1,
+    0.1,
+    0.05,
+    1.15
+   ],
+   "saturation": 1.6,
+   "contrast": 1.1,
+   "brightness": 0.01,
+   "curves": {
+    "all": [
+     [
+      0.0,
+      0.02
+     ],
+     [
+      0.5,
+      0.55
+     ],
+     [
+      1.0,
+      1.0
+     ]
+    ]
+   },
+   "label": "Signature Trippy",
+   "note": "Saturated for Wizard Gang-style trippy backgrounds.",
+   "use": "trippy scenes"
+  },
+  "cape-jones": {
+   "mix": [
+    1.05,
+    0.0,
+    0.05,
+    0.0,
+    1.0,
+    0.05,
+    0.08,
+    0.0,
+    1.1
+   ],
+   "saturation": 1.35,
+   "contrast": 1.08,
+   "brightness": 0.005,
+   "curves": {
+    "all": [
+     [
+      0.0,
+      0.015
+     ],
+     [
+      0.25,
+      0.23
+     ],
+     [
+      0.5,
+      0.52
+     ],
+     [
+      0.75,
+      0.78
+     ],
+     [
+      0.98,
+      0.99
+     ],
+     [
+      1.0,
+      1.0
+     ]
+    ]
+   }
+  },
+  "cape-jones-night": {
+   "mix": [
+    1.0,
+    0.0,
+    0.08,
+    0.0,
+    0.95,
+    0.08,
+    0.1,
+    0.0,
+    1.15
+   ],
+   "saturation": 1.25,
+   "contrast": 1.15,
+   "brightness": -0.02,
+   "curves": {
+    "all": [
+     [
+      0.0,
+      0.0
+     ],
+     [
+      0.25,
+      0.2
+     ],
+     [
+      0.5,
+      0.48
+     ],
+     [
+      0.75,
+      0.75
+     ],
+     [
+      1.0,
+      0.98
+     ]
+    ]
+   }
+  },
+  "cape-jones-trippy": {
+   "mix": [
+    1.1,
+    0.05,
+    0.1,
+    0.05,
+    1.05,
+    0.1,
+    0.1,
+    0.05,
+    1.15
+   ],
+   "saturation": 1.6,
+   "contrast": 1.1,
+   "brightness": 0.01,
+   "curves": {
+    "all": [
+     [
+      0.0,
+      0.02
+     ],
+     [
+      0.5,
+      0.55
+     ],
+     [
+      1.0,
+      1.0
+     ]
+    ]
+   }
+  },
+  "cj-royal": {
+   "mix": [
+    1.08,
+    0.02,
+    0.12,
+    0.0,
+    0.95,
+    0.08,
+    0.15,
+    0.02,
+    1.2
+   ],
+   "saturation": 1.45,
+   "contrast": 1.1,
+   "brightness": 0.0,
+   "curves": {
+    "all": [
+     [
+      0.0,
+      0.01
+     ],
+     [
+      0.3,
+      0.28
+     ],
+     [
+      0.6,
+      0.6
+     ],
+     [
+      0.9,
+      0.92
+     ],
+     [
+      1.0,
+      1.0
+     ]
+    ]
+   },
+   "label": "Royal Violet",
+   "note": "Deep violet wash from the cowl color. Cape Jones in his element.",
+   "use": "hero moments"
+  },
+  "cj-ocean": {
+   "mix": [
+    0.95,
+    0.0,
+    0.05,
+    0.0,
+    1.05,
+    0.1,
+    0.05,
+    0.1,
+    1.15
+   ],
+   "saturation": 1.4,
+   "contrast": 1.08,
+   "brightness": 0.01,
+   "curves": {
+    "all": [
+     [
+      0.0,
+      0.015
+     ],
+     [
+      0.5,
+      0.52
+     ],
+     [
+      1.0,
+      1.0
+     ]
+    ]
+   },
+   "label": "Ocean Blue",
+   "note": "Cyan/blue beach vibe. Rim-light cyan pushed.",
+   "use": "beach / water"
+  },
+  "cj-ember": {
+   "mix": [
+    1.15,
+    0.05,
+    0.0,
+    0.05,
+    0.95,
+    0.0,
+    0.0,
+    0.0,
+    1.0
+   ],
+   "saturation": 1.4,
+   "contrast": 1.12,
+   "brightness": 0.0,
+   "curves": {
+    "all": [
+     [
+      0.0,
+      0.01
+     ],
+     [
+      0.3,
+      0.27
+     ],
+     [
+      0.7,
+      0.7
+     ],
+     [
+      1.0,
+      0.99
+     ]
+    ]
+   },
+   "label": "Ember Red",
+   "note": "Red/orange like the model sheet nebula panel. Intensity.",
+   "use": "action / fight"
+  },
+  "cj-gold": {
+   "mix": [
+    1.1,
+    0.08,
+    0.0,
+    0.05,
+    1.05,
+    0.0,
+    0.0,
+    0.05,
+    0.95
+   ],
+   "saturation": 1.35,
+   "contrast": 1.08,
+   "brightness": 0.015,
+   "curves": {
+    "all": [
+     [
+      0.0,
+      0.02
+     ],
+     [
+      0.5,
+      0.53
+     ],
+     [
+      1.0,
+      1.0
+     ]
+    ]
+   },
+   "label": "Gold Hour",
+   "note": "Warm #FFB300 energy-glow feel. Victory, power-up.",
+   "use": "power moments"
+  },
+  "cj-ghost": {
+   "mix": [
+    0.9,
+    0.05,
+    0.0,
+    0.05,
+    1.1,
+    0.1,
+    0.0,
+    0.12,
+    1.05
+   ],
+   "saturation": 1.35,
+   "contrast": 1.12,
+   "brightness": -0.01,
+   "curves": {
+    "all": [
+     [
+      0.0,
+      0.0
+     ],
+     [
+      0.3,
+      0.26
+     ],
+     [
+      0.7,
+      0.68
+     ],
+     [
+      1.0,
+      0.98
+     ]
+    ]
+   },
+   "label": "Ghost Teal",
+   "note": "Spooky green-teal. Supernatural scenes.",
+   "use": "ghost cave / spooky"
+  },
+  "cj-beach-day": {
+   "mix": [
+    1.08,
+    0.03,
+    0.02,
+    0.02,
+    1.05,
+    0.05,
+    0.02,
+    0.05,
+    1.08
+   ],
+   "saturation": 1.5,
+   "contrast": 1.05,
+   "brightness": 0.02,
+   "curves": {
+    "all": [
+     [
+      0.0,
+      0.03
+     ],
+     [
+      0.5,
+      0.54
+     ],
+     [
+      1.0,
+      1.0
+     ]
+    ]
+   },
+   "label": "Beach Day",
+   "note": "Bright saturated Halloween-on-the-beach daytime.",
+   "use": "beach day exterior"
+  },
+  "cj-beach-sunset": {
+   "mix": [
+    1.18,
+    0.06,
+    0.02,
+    0.04,
+    1.0,
+    0.04,
+    0.02,
+    0.02,
+    1.05
+   ],
+   "saturation": 1.45,
+   "contrast": 1.1,
+   "brightness": 0.01,
+   "curves": {
+    "all": [
+     [
+      0.0,
+      0.015
+     ],
+     [
+      0.4,
+      0.4
+     ],
+     [
+      0.8,
+      0.82
+     ],
+     [
+      1.0,
+      1.0
+     ]
+    ]
+   },
+   "label": "Beach Sunset",
+   "note": "Orange/pink golden hour.",
+   "use": "sunset exterior"
+  },
+  "outside-noir": {
+   "mix": [
+    0.9,
+    0.1,
+    0.3,
+    0.1,
+    0.8,
+    0.3,
+    0.2,
+    0.2,
+    1.0
+   ],
+   "saturation": 0.35,
+   "contrast": 1.3,
+   "brightness": -0.03,
+   "curves": {
+    "all": [
+     [
+      0.0,
+      0.0
+     ],
+     [
+      0.25,
+      0.18
+     ],
+     [
+      0.75,
+      0.78
+     ],
+     [
+      1.0,
+      0.97
+     ]
+    ]
+   },
+   "label": "Noir",
+   "note": "Near-B&W with violet retention. Ghost in a noir film.",
+   "use": "creative exterior"
+  },
+  "outside-acid": {
+   "mix": [
+    1.12,
+    0.0,
+    0.08,
+    0.0,
+    1.08,
+    0.08,
+    0.08,
+    0.0,
+    1.12
+   ],
+   "saturation": 2.0,
+   "contrast": 1.15,
+   "brightness": 0.01,
+   "curves": {
+    "all": [
+     [
+      0.0,
+      0.02
+     ],
+     [
+      0.5,
+      0.53
+     ],
+     [
+      1.0,
+      1.0
+     ]
+    ]
+   },
+   "label": "Acid Candy",
+   "note": "Hyper-saturated, Ed Edd n Eddy energy. Non-realistic.",
+   "use": "creative exterior"
+  },
+  "outside-dusk": {
+   "mix": [
+    1.0,
+    0.0,
+    0.1,
+    0.0,
+    0.95,
+    0.12,
+    0.08,
+    0.05,
+    1.18
+   ],
+   "saturation": 1.3,
+   "contrast": 1.15,
+   "brightness": -0.015,
+   "curves": {
+    "all": [
+     [
+      0.0,
+      0.0
+     ],
+     [
+      0.35,
+      0.3
+     ],
+     [
+      0.7,
+      0.7
+     ],
+     [
+      1.0,
+      0.99
+     ]
+    ]
+   },
+   "label": "Dusk",
+   "note": "Blue-hour exterior, warm highlights. Flying at sunset.",
+   "use": "creative exterior"
+  },
+  "outside-storm": {
+   "mix": [
+    0.92,
+    0.03,
+    0.03,
+    0.03,
+    1.02,
+    0.08,
+    0.03,
+    0.08,
+    1.08
+   ],
+   "saturation": 0.85,
+   "contrast": 1.2,
+   "brightness": -0.02,
+   "curves": {
+    "all": [
+     [
+      0.0,
+      0.0
+     ],
+     [
+      0.4,
+      0.35
+     ],
+     [
+      0.8,
+      0.78
+     ],
+     [
+      1.0,
+      0.97
+     ]
+    ]
+   },
+   "label": "Storm",
+   "note": "Desaturated teal-grey. Pre-fight tension.",
+   "use": "creative exterior"
+  },
+  "led-chill-blue": {
+   "mix": [
+    0.85,
+    0.0,
+    0.15,
+    0.0,
+    0.95,
+    0.2,
+    0.1,
+    0.15,
+    1.25
+   ],
+   "saturation": 1.3,
+   "contrast": 1.05,
+   "brightness": 0.0,
+   "curves": {
+    "all": [
+     [
+      0.0,
+      0.02
+     ],
+     [
+      0.5,
+      0.5
+     ],
+     [
+      1.0,
+      0.98
+     ]
+    ]
+   },
+   "label": "LED: Chill Blue",
+   "note": "Static reference for the chill-blue LED preset.",
+   "use": "LED reference"
+  },
+  "led-deep-purple": {
+   "mix": [
+    1.0,
+    0.0,
+    0.25,
+    0.0,
+    0.8,
+    0.15,
+    0.2,
+    0.05,
+    1.3
+   ],
+   "saturation": 1.4,
+   "contrast": 1.1,
+   "brightness": -0.01,
+   "curves": {
+    "all": [
+     [
+      0.0,
+      0.01
+     ],
+     [
+      0.5,
+      0.48
+     ],
+     [
+      1.0,
+      0.97
+     ]
+    ]
+   },
+   "label": "LED: Deep Purple",
+   "note": "Static reference for the purple-pulse LED preset.",
+   "use": "LED reference"
+  },
+  "led-sunset": {
+   "mix": [
+    1.25,
+    0.1,
+    0.0,
+    0.08,
+    0.95,
+    0.05,
+    0.05,
+    0.05,
+    1.1
+   ],
+   "saturation": 1.45,
+   "contrast": 1.08,
+   "brightness": 0.01,
+   "curves": {
+    "all": [
+     [
+      0.0,
+      0.02
+     ],
+     [
+      0.5,
+      0.52
+     ],
+     [
+      1.0,
+      0.99
+     ]
+    ]
+   },
+   "label": "LED: Sunset",
+   "note": "Static reference for the sunset-cycle LED preset.",
+   "use": "LED reference"
+  },
+  "led-party": {
+   "mix": [
+    1.15,
+    0.05,
+    0.1,
+    0.05,
+    1.05,
+    0.1,
+    0.1,
+    0.05,
+    1.15
+   ],
+   "saturation": 1.8,
+   "contrast": 1.12,
+   "brightness": 0.02,
+   "curves": {
+    "all": [
+     [
+      0.0,
+      0.02
+     ],
+     [
+      0.5,
+      0.53
+     ],
+     [
+      1.0,
+      1.0
+     ]
+    ]
+   },
+   "label": "LED: Party",
+   "note": "Static reference for the party-strobe LED preset.",
+   "use": "LED reference"
+  },
+  "led-ghost-teal": {
+   "mix": [
+    0.8,
+    0.08,
+    0.05,
+    0.08,
+    1.15,
+    0.15,
+    0.05,
+    0.18,
+    1.1
+   ],
+   "saturation": 1.35,
+   "contrast": 1.1,
+   "brightness": -0.01,
+   "curves": {
+    "all": [
+     [
+      0.0,
+      0.01
+     ],
+     [
+      0.5,
+      0.48
+     ],
+     [
+      1.0,
+      0.97
+     ]
+    ]
+   },
+   "label": "LED: Ghost Teal",
+   "note": "Static reference for the ghost-mode LED preset.",
+   "use": "LED reference"
+  },
+  "led-ember": {
+   "mix": [
+    1.3,
+    0.12,
+    0.0,
+    0.1,
+    0.9,
+    0.0,
+    0.0,
+    0.02,
+    0.95
+   ],
+   "saturation": 1.4,
+   "contrast": 1.1,
+   "brightness": 0.0,
+   "curves": {
+    "all": [
+     [
+      0.0,
+      0.015
+     ],
+     [
+      0.5,
+      0.5
+     ],
+     [
+      1.0,
+      0.98
+     ]
+    ]
+   },
+   "label": "LED: Ember",
+   "note": "Static reference for the ember-glow LED preset.",
+   "use": "LED reference"
+  },
+  "purple-streetlight": {
+   "mix": [
+    0.7,
+    0.0,
+    0.3,
+    0.0,
+    0.75,
+    0.25,
+    0.25,
+    0.05,
+    1.35
+   ],
+   "saturation": 1.3,
+   "contrast": 1.18,
+   "brightness": 0.0,
+   "curves": {
+    "r": [
+     [
+      0.0,
+      0.0
+     ],
+     [
+      0.5,
+      0.35
+     ],
+     [
+      1.0,
+      0.85
+     ]
+    ],
+    "g": [
+     [
+      0.0,
+      0.0
+     ],
+     [
+      0.5,
+      0.42
+     ],
+     [
+      1.0,
+      0.9
+     ]
+    ],
+    "b": [
+     [
+      0.0,
+      0.02
+     ],
+     [
+      0.5,
+      0.58
+     ],
+     [
+      1.0,
+      1.0
+     ]
+    ]
+   },
+   "label": "Purple Streetlight",
+   "note": "Defective LED streetlight \u2014 phosphor delamination. Blue-violet wash, warms crushed. Tints suit (intentional).",
+   "use": "exterior night"
+  },
+  "blacklight-purple": {
+   "mix": [
+    0.55,
+    0.0,
+    0.35,
+    0.0,
+    0.6,
+    0.3,
+    0.3,
+    0.1,
+    1.4
+   ],
+   "saturation": 1.7,
+   "contrast": 1.35,
+   "brightness": -0.12,
+   "curves": {
+    "all": [
+     [
+      0.0,
+      0.0
+     ],
+     [
+      0.2,
+      0.08
+     ],
+     [
+      0.5,
+      0.35
+     ],
+     [
+      0.8,
+      0.7
+     ],
+     [
+      1.0,
+      0.95
+     ]
+    ]
+   },
+   "label": "Blacklight",
+   "note": "UV blacklight room. Near-dark, violet haze, whites bloom blue. Suit GLOWS.",
+   "use": "blacklight party"
+  },
+  "bulb-orange": {
+   "mix": [
+    1.35,
+    0.15,
+    0.0,
+    0.1,
+    0.9,
+    0.0,
+    0.0,
+    0.0,
+    0.7
+   ],
+   "saturation": 1.3,
+   "contrast": 1.1,
+   "brightness": 0.0,
+   "curves": {
+    "b": [
+     [
+      0.0,
+      0.0
+     ],
+     [
+      0.5,
+      0.3
+     ],
+     [
+      1.0,
+      0.65
+     ]
+    ]
+   },
+   "label": "Bulb: Orange",
+   "note": "Orange LED party bulb. Warm amber wash, blues die.",
+   "use": "interior"
+  },
+  "bulb-yellow": {
+   "mix": [
+    1.2,
+    0.15,
+    0.0,
+    0.08,
+    1.05,
+    0.0,
+    0.0,
+    0.05,
+    0.75
+   ],
+   "saturation": 1.25,
+   "contrast": 1.08,
+   "brightness": 0.01,
+   "curves": {
+    "b": [
+     [
+      0.0,
+      0.0
+     ],
+     [
+      0.5,
+      0.35
+     ],
+     [
+      1.0,
+      0.7
+     ]
+    ]
+   },
+   "label": "Bulb: Yellow",
+   "note": "Yellow bug/vintage bulb. Warm golden.",
+   "use": "interior"
+  },
+  "bulb-red": {
+   "mix": [
+    1.4,
+    0.1,
+    0.05,
+    0.05,
+    0.55,
+    0.0,
+    0.05,
+    0.0,
+    0.55
+   ],
+   "saturation": 1.2,
+   "contrast": 1.15,
+   "brightness": -0.02,
+   "curves": {
+    "g": [
+     [
+      0.0,
+      0.0
+     ],
+     [
+      0.5,
+      0.3
+     ],
+     [
+      1.0,
+      0.55
+     ]
+    ],
+    "b": [
+     [
+      0.0,
+      0.0
+     ],
+     [
+      0.5,
+      0.28
+     ],
+     [
+      1.0,
+      0.5
+     ]
+    ]
+   },
+   "label": "Bulb: Red",
+   "note": "Red sleep/darkroom bulb. Everything red or black.",
+   "use": "interior"
+  },
+  "bulb-purple": {
+   "mix": [
+    1.1,
+    0.0,
+    0.25,
+    0.0,
+    0.7,
+    0.15,
+    0.2,
+    0.05,
+    1.3
+   ],
+   "saturation": 1.4,
+   "contrast": 1.12,
+   "brightness": -0.01,
+   "curves": {
+    "all": [
+     [
+      0.0,
+      0.01
+     ],
+     [
+      0.5,
+      0.45
+     ],
+     [
+      1.0,
+      0.96
+     ]
+    ]
+   },
+   "label": "Bulb: Purple",
+   "note": "Purple LED bulb. Violet wash, warms go muddy.",
+   "use": "interior"
+  },
+  "bulb-green": {
+   "mix": [
+    0.65,
+    0.1,
+    0.0,
+    0.1,
+    1.25,
+    0.1,
+    0.0,
+    0.1,
+    0.75
+   ],
+   "saturation": 1.3,
+   "contrast": 1.12,
+   "brightness": 0.0,
+   "curves": {
+    "r": [
+     [
+      0.0,
+      0.0
+     ],
+     [
+      0.5,
+      0.32
+     ],
+     [
+      1.0,
+      0.6
+     ]
+    ],
+    "b": [
+     [
+      0.0,
+      0.0
+     ],
+     [
+      0.5,
+      0.35
+     ],
+     [
+      1.0,
+      0.65
+     ]
+    ]
+   },
+   "label": "Bulb: Green",
+   "note": "Green LED bulb. Sickly/toxic, skin goes olive.",
+   "use": "interior"
+  },
+  "disco-party": {
+   "mix": [
+    0.85,
+    0.05,
+    0.1,
+    0.05,
+    0.85,
+    0.1,
+    0.1,
+    0.05,
+    0.95
+   ],
+   "saturation": 0.9,
+   "contrast": 1.2,
+   "brightness": -0.08,
+   "curves": {
+    "all": [
+     [
+      0.0,
+      0.0
+     ],
+     [
+      0.3,
+      0.18
+     ],
+     [
+      0.7,
+      0.6
+     ],
+     [
+      1.0,
+      0.9
+     ]
+    ]
+   },
+   "label": "Disco Base",
+   "note": "Dark room base for disco overlay. Dots applied separately.",
+   "use": "party"
+  },
+  "none": {
+   "mix": [
+    1,
+    0,
+    0,
+    0,
+    1,
+    0,
+    0,
+    0,
+    1
+   ],
+   "saturation": 1.0,
+   "contrast": 1.0,
+   "brightness": 0.0,
+   "curves": {}
+  }
+ }
+}

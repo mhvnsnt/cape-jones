@@ -76,6 +76,10 @@ grades (LED sequences, canon palette) → bloom → **watermark removal**
 the Kiko-video method; black-box/blur cover-ups are banned) → audio master
 (loudnorm + compressor + limiter) → bump cards → final MP4.
 
+## Gate before delivery — influence standards (2026-12-18)
+
+Every cut out of Stage 5/6 runs `production/standards/influence_gate.py` (standards IS-01..IS-12 from Metalocalypse, Aqua Teen, Gumball, JoJo, $UPEREGO: `docs/influences/INFLUENCE-STANDARDS.md`) at `--stage picture` before sound and `--stage delivery` before Marq sees it as done. Approved cuts raise the floor in `production/standards/influence-floor.json`.
+
 ## Stage 6 — Final assembly: Blender VSE / ffmpeg
 
 Blender (4.0.2 now, 5.x upgrade path in `production/tools/BLENDER-5X-UPGRADE.md`)

@@ -1,0 +1,67 @@
+{
+ "about": "Approved-quality floor for the M Spawn world. tools/check_floor.mjs fails if any line here is missing or changed in its gate, or a gate is dropped from .mspawn/still_works.txt. The bar only rises: to raise it, change a gate AND this file in the same commit; never loosen a value. Marq, Dec 18 2026: \"make a gate on, when I approve, make a gate that never regresses in the repo of the work, and push it to main, so we do not drop beneath the standard ever. The bar only keeps raising, the floor keeps raising, the ceiling keeps raising. We never drop beneath any of them.\"",
+ "levels": [
+  {
+   "approved": "2026-12-18",
+   "by": "Marq (standing rule) + current best on main",
+   "words": "That's way better. That's way better.",
+   "what": "His 'way better' (Dec 18, 10:52 CT) was about the Purple Lot 2D cut v3, not this world, and came with the standing rule to lock approved work. This world's floor is locked at its best level on main that day so it can't drop while he hasn't looked yet: his Tripo model on the full 52-joint rig, retargeted mocap walk/idle/press with shoulders, spine and hips moving, no H arms, cloth cape pinned at the collar; 2D from his 2D rig and plates, collar behind the torso. When he approves the world itself, add his words as a new level and raise the bar."
+  },
+  {
+   "approved": "2026-12-18",
+   "by": "Marq's ask, same message (about the lot light)",
+   "words": "It's supposed to color code and color hue shift, lighting shift the whole area, not just a slight tint on the background.",
+   "what": "The lot light takes over the whole frame and him: the show's grade (production/pipeline/grades.py) + color key, 3D and 2D. Locked as a floor the turn it was built; his look at it is still to come."
+  },
+  {
+   "approved": "2026-12-18 11:28 CT",
+   "by": "Marq",
+   "words": "Okay, the 3D one is actually really good.",
+   "what": "The 3D world as on main at 248f655f3: his Tripo model on the full 52-joint rig, retargeted mocap walk and press, cloth cape, show grade take-over. Every check_3d and check_grade line in 'lines' is now his approved floor, not just current best. His same message asks for the house front, interior decor and a clean idle: those raise the bar, they never lower these lines."
+  }
+ ],
+ "still_works": [
+  "node mspawn-world/tools/check_world.mjs",
+  "node mspawn-world/tools/check_2d.mjs",
+  "node mspawn-world/tools/check_3d.mjs",
+  "node mspawn-world/tools/check_grade.mjs",
+  "node mspawn-world/tools/check_floor.mjs"
+ ],
+ "lines": {
+  "mspawn-world/tools/check_3d.mjs": [
+   "need(FULL.every((b) => bones.includes(b)) && bones.length >= 45, `A full deform skeleton: ${bones.length} joints, missing [${FULL.filter((b) => !bones.includes(b))}]`);",
+   "need(up.y / len < -0.6, `C ${s} upper arm hangs down standing (down-component ${(-up.y / len).toFixed(2)} >= 0.60)`);",
+   "need(el.y < sh.y - 0.5 * len && wr.y < sh.y, `C ${s} elbow and wrist below the shoulder`);",
+   "need(n > 50 && mean < 0.06, `C ${name} skinned mesh on its bone (mean ${(mean * 100).toFixed(1)} cm over ${n} verts)`);",
+   "const WALK = { clavicle_L: 2, clavicle_R: 2, upperarm_L: 10, upperarm_R: 10, spine_1: 1.5, chest: 1.5, pelvis: 3, thigh_L: 20, thigh_R: 20, shin_L: 20, forearm_L: 3 };",
+   "const PRESS = { clavicle_R: 5, upperarm_R: 35, forearm_R: 10 };",
+   "need(h.y < hd.y - 0.02, `B press hand stays below the head at its highest (hand ${(h.y - hd.y).toFixed(3)} m vs head)`);",
+   "need(h.z - sh.z > 0.12, `B press hand reaches forward of the shoulder (${(h.z - sh.z).toFixed(3)} m >= 0.12)`); }",
+   "need(ua >= fa / 3, `B walk not elbow-only: upper arm ${ua.toFixed(1)} vs forearm ${fa.toFixed(1)} deg`); }",
+   "need(cape.mesh.geometry.attributes.position.count >= 5000, `E cape is a cloth mesh (${cape.mesh.geometry.attributes.position.count} verts)`);",
+   "need(worst('pin') < 0.01, `E collar rows stay on the collar (max ${(worst('pin') * 100).toFixed(2)} cm)`);",
+   "need(worst('pen') < 0.012, `E no body penetration (max ${(worst('pen') * 100).toFixed(2)} cm)`);",
+   "need(worst('stretch') < 1.25, `E no over-stretch (max ${worst('stretch').toFixed(2)}x)`);",
+   "need(worst('hemY') < pelvisY * 0.6, `E hem stays down, no ride-up (hem ${worst('hemY').toFixed(3)} m vs hips ${pelvisY.toFixed(3)} m)`);",
+   "need(spread('walk') + spread('turn') > 0.03, `E cape moves with the walk and turn (hem swing ${((spread('walk') + spread('turn')) * 100).toFixed(1)} cm)`);",
+   "for (const b of ['elbow', 'harms', 'cape']) {",
+   "if (r.status === 0) { console.error(`FAIL self-test: gate did not catch --break ${b}`); console.error('3D GATE: FAIL'); process.exit(1); }"
+  ],
+  "mspawn-world/tools/check_grade.mjs": [
+   "q(s0.warm >= 0.75, `A ${tag} sodium: lit frame reads warm (${(s0.warm * 100).toFixed(0)}% >= 75%)`),",
+   "q(s1.cool >= 0.75, `B ${tag} fixed light: lit frame reads violet-blue (${(s1.cool * 100).toFixed(0)}% >= 75%)`),",
+   "q(shift(s0.mean, s1.mean) >= 60, `B ${tag} the whole frame moves, not a tint (mean color shift ${shift(s0.mean, s1.mean).toFixed(0)} >= 60)`),",
+   "q(h0.mean[0] > h0.mean[2] * 1.2 && h1.mean[2] > h1.mean[0] * 1.2, `C ${tag} he takes the light too (him: sodium R/B ${(h0.mean[0] / h0.mean[2]).toFixed(2)}, fixed B/R ${(h1.mean[2] / h1.mean[0]).toFixed(2)})`),",
+   "need(!judge('3D', n0.all, n1.all, n0.him, n1.him, true), 'self-test: 3D gate fails the old look (grade off, light only)');",
+   "need(!judge('2D', u0.all, u1.all, u0.him, u1.him, true), 'self-test: 2D gate fails the old look (plates only, no grade or key)');",
+   "need(JSON.stringify(a) === JSON.stringify(b), 'D assets/grades.json is the show grade library (production/pipeline/grades.py), unchanged');"
+  ],
+  "mspawn-world/tools/check_2d.mjs": [
+   "const banned = [/from\\s+['\"][^'\"]*three[^'\"]*['\"]/i, /from\\s+['\"]gl['\"]/, /\\bTHREE\\b/, /WebGL/, /\\.glb\\b/i, /\\.gltf\\b/i, /runtime\\.js/, /cameras\\.js/];",
+   "const bad3d = /(^|\\/)(3d-assets|stages)\\/|^mspawn-world\\/assets\\/|\\.(glb|gltf|blend|fbx)$/i;",
+   "const ok2d = /^(cape-jones-rig\\/|production\\/2d-parking-lot\\/).+\\.png$/;",
+   "if (n > inside * 0.001) { pixBad++; fail(`D ${name}: collar visible over ${n} torso pixels`); }",
+   "n > 500 ? pass(`D self-test: a collar-over-torso build is caught (${n} px)`) : fail('D self-test: the pixel gate did not catch a collar-over-torso build');"
+  ]
+ }
+}

@@ -313,3 +313,59 @@ Files: `cape-jones-rig/turnaround-rig-20261218/` (turnaround_rig.py, make_turn_t
   arms outside the cape, cape over the arms, whole boots, head turn at +-45 and
   +-85. `check_turnaround.py` passes; the 2D layer-order gate still passes.
 - Docs: `cape-jones-rig/turnaround-rig-20261218/TURNAROUND-RIG.md`.
+
+## 2026-12-18 — BROTHERMAN Rig Jones 3 round 1 — Marq + Claude, verbatim
+
+**Marq (2026-12-18, 10:52 AM CST), in full:**
+> That's way better. That's way better. And then you need to get all this stuff to 100% complete. And then this is another thing. I feel like the lighting in the lot, it didn't take over and color grade shift enough like how I planned about it and talked about it. It's supposed to be like a whole color grading layer and all this. There's a whole bunch of things in the repo that takes it way more like when he hits the button and the lights go that purple, like that street light purple, that color code. It's supposed to color code and color hue shift, lighting shift the whole area, not just a slight tint on the background. It's supposed to completely, that light, that purple light, when it's in the street, when that light is hitting, it changes everything, like a, what's it called, color key, or what's it called? It's not chroma key. It's something else in our production stuff and our post-production and all that you got to figure out on that part of the scene. And then it'll be perfect. And it'll be ready to put into the tripped episode and to make its own standalone cut. And then we can use this process, improve the rig, clean up the rig, go even more towards the gumball levels, get different angles of the rig, of all the different parts, so it can turn like it's an actual character in real space. It's like how Gumball and Darwin and all the characters do with their rigs. We literally have their fucking files and stuff given to me by goddamn Cartoon Network in my repos that you can go use in their way they do their rigs and stuff. We have the rigs, we have like the things that they open up their stuff so you can click it and turn it. You see all the rigs, you see the scroller to change the eyes, you can turn the head of the character, all of that stuff. Like it's a 3D character in 3D space, but it's a 2D rig. That's just so good. That's that good. And we need to get our Cape Jones to that level, and also start working on getting the Brotherman rig perfected to like his concept, because the Brotherman rig, the Rick Jones of Brotherman is not to the level of quality industry standard or to the likeness of his concept, and he's going to be in one of the next cuts. And then we need to start getting environment and cuts and rigs and characters and stuff made to industry standard level, to Gumball levels, to Metalocalypse levels, and make a gate on, when I approve, make a gate that never regresses in the repo of the work, and push it to main, so we do not drop beneath the standard ever. The bar only keeps raising, the floor keeps raising, the ceiling keeps raising. We never drop beneath any of them.
+
+**Marq (2026-12-18, 11:17 AM CST):**
+> Make sure you're getting all this work pushed to the repo every turn and merged into main so you don't hold any work hostage. And same for all the other lanes and conversations. I don't want any work held hostage on your computer from the repos or kept out of main. Everything needs to be cleanly merged in and got into the repos and into main.
+
+**Claude (Brotherman rig thread, report):**
+> Brotherman's new rig, Rig Jones 3, is cut straight from his approved concept, so at rest he is the concept, and it's merged into main.
+>
+> - Body: 15 pieces with round shoulder, elbow, hip, knee and ankle joints and no caps. Arms swing down and out without the old shoulder spike.
+> - Face: 7 mouth shapes plus half and closed blinks drawn in his own ink, with the mustache always on top.
+> - Hand: the pointing hand from your v4 art (him pointing at Cape) swaps onto his wrist.
+> - Test cut: 5 seconds where he points at Cape and mouths "keep up with the Joneses" (silent).
+> - Gate: check_rig_v3.py fails anything below today's level and runs in CI. The process is written in BROTHERMAN-2D-RIG-V3.md.
+>
+> Where each area stands: front rig likeness 95%; joints in normal poses 80%; big raises like a double-bicep flex 30% (needs drawn flex-arm pieces); face 75%; hand swaps 40%; turnaround angles (3/4, side, back) 0%; bandana and full-hair heads 0%.
+
+Files: `production/2d-parking-lot/brotherman-v3/` (make_parts_v3.py, make_swaps_v3.py, rig_v3.py, face_v3.py, render_test_cut_v3.py, check_rig_v3.py, rig_v3.json, parts/, swaps/, work/ mattes, renders/brotherman-rj3-test-cut.mp4, proof/, BROTHERMAN-2D-RIG-V3.md); `.github/workflows/brotherman-rig-gate.yml`; docs/BROTHERMAN.md and HANDOFF.md (Rig Jones 3 entries). Rig Jones 1 and 2 untouched.
+## 2026-12-18 — Cold open "The Pensive Window" — Marq (relayed), verbatim
+
+**Marq (2026-12-18 17:00 UTC, relayed to the cold-open thread):**
+> Also, another thing that really heavily inspires this is three things, or actually four things. Metalocalypse, Aqua Teen Hunger Force, Gumball, JoJo's Bizarre Adventure, and then that other show called Super Ego that's been blown up on YouTube. Those, document that in the repo and in the work, and study and research those and pull in all the industry standard stuff to get us towards their levels or better, and pull it in and wire it up into the repo and make sure we're aiming towards that. Because I got another idea, right? Aqua Teen Hunger Force is on right now, and that show is so great, and like I just didn't live some experiences, right? And like, so it's like we can have Cape Jones. It starts on an episode, right? This is an episode idea or a scene or a cut idea where it's Cape Jones. He's just sitting in his chair. It starts outside his house. It starts zooming in. It goes to his window, zooms into his window. He sits with his back. His chair sits kind of next to the window, so you don't see him, but you see through his window. You see like the silhouettes of some strippers dancing or whatever, like 2 or 3. You see 2 of them through the window, but there's actually 3 of them in there. You partially see the 3rd one, and they're just in his house dancing. It's [...]
+
+**Marq (2026-12-18 17:03 UTC, relayed):**
+> And the strippers, they like need to be like kind of like the like how the Powerpuff Girls mayor assistant is, kind of with the long red hair. One of them need to have long red hair. One of them need to have long black hair, kind of curly like that. Kind of like Powerpuff Girls or Josie and the Pussycats animations or something. Kind of one of them dressed like a cheetah, one of them dressed like a tiger, one of them dressed like a snow leopard. Kind of with print like bikinis or one pieces. Like they all have different various looks, but then, you know, it's three of them. One of them's black with the big curly hair, dark hair, brunette. One of them's white with red lipstick and the red hair and like the hair covering her eyes, how the like mayor chick would be or whatever. And then one of them's like kind of like a tanner and with like brown with like brown hair, maybe straight, maybe curly like the other one. But pretty much they like almost look like the same girl, a little reskinned and different race and different like mo [...]
+
+**Marq (2026-12-18 17:17 UTC, relayed):**
+> Make sure you're getting all this work pushed to the repo every turn and merged into main so you don't hold any work hostage. And same for all the other lanes and conversations. I don't want any work held hostage on your computer from the repos or kept out of main. Everything needs to be cleanly merged in and got into the repos and into main.
+
+(The relay cut the first two messages where `[...]` appears.)
+
+**Claude (cold-open thread, round 1):** Scene written into `production/cold-open-pensive-window/SCENE.md` (his words, beat sheet, where the pose came from), dancer design sheet `DANCERS.md`, steeple pose on the locked sitting rig (`tools/cj_sit_rig.py`), dancer rigs (`tools/dancers.py`), interior and exterior sets (`tools/sets.py`). Pushed and merged to main this turn; animatic and cut next.
+
+**Claude (cold-open thread, round 2):** First animatic (`animatic/cold-open-animatic.mp4`, shot labels, sound) and first full 1080p cut (`cold-open-pensive-window.mp4`, 30 s) of "The Pensive Window", on the locked sitting 2D rig with the triangle fingers, three dancers, house and room sets, eye-twitch insert, grunt, record scratch, silence, music back, pull-out. Gate `tools/check_cold_open.py` passes 15/15. Merged to main.
+
+**Claude (Purple Lot thread, round 4 report, 2026-12-18):**
+> The Purple Lot 2D cut is now v4: when Cape Jones presses the remote, the purple streetlight relights and color-grades the whole lot, him included. It's merged into main with a standalone cut and a TRIPPEDD version.
+>
+> - Color key: the lot, cars, sky and his suit all go purple, measured from your color-key sheet and the approved LUTs. A gate fails any cut where the light doesn't take over the frame.
+> - Floor: v3's rig, hand swap and mouth are locked by run_gates.sh, so later cuts can't drop below them.
+> - Blender + Grease Pencil: the same 2D rig runs in Blender and matches the Python rig at 99.6% or better.
+> - Tahoma2D: the mouth, hand and eye swaps export as an X-sheet with their drawings.
+> - TRIPPEDD version: 1080p with a Cape Jones / Purple Lot card, black head and tail, and edit markers.
+>
+> Where each area stands: 2D rig 95%; 2D cut 90% (your recorded line is the gap); color key and lighting 90% (needs your look); sound 75% (track done at -14.5 LUFS, your line's slot is at 15.8 seconds); Blender lane 80%; Tahoma2D lane 40% (not opened in Tahoma2D yet); TRIPPEDD drop-in 85% (no episode spec in the repo, so the card and timing are my call); 3D Purple Lot 5%, starting next.
+>
+> Where I looked for the color tools: COLOR-KEY-VFX-STACK-10.md, LIGHTING-LEVELS-0-5.md and your own words file, your color-key lighting sheet, luts-30, the plate's light layers and the board list. No recording of your line is in the repo's audio.
+>
+> Pushed and merged to main: every script, the Blender file and pieces, the Tahoma export, the v4 cut, both deliverables, the track and the proof.
+>
+> Should I download Tahoma2D and run it here to open the X-sheet? That runs a downloaded program on this cloud machine.
+
+Files: `production/2d-parking-lot/clean-rig-cut/` (color_key.py, check_color_key.py, run_gates.sh, APPROVED-FLOOR.md, make_track.py, make_deliverables.py, purple-lot-2d-rig-cut-v4.mp4, deliverables/, proof-v4/, blender/ with bl_cutout_rig.py, the .blend, pieces/, export_tahoma_xdts.py and tahoma/), CLEAN-RIG-CUT.md "Round 4".

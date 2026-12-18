@@ -1,0 +1,96 @@
+{
+ "cape_bones": 88,
+ "clips": {
+  "idle": {
+   "clavicle": 2.5768,
+   "upper_arm": 5.8005,
+   "spine_total": 12.4164,
+   "hips": 2.5536,
+   "jaw": 0.0,
+   "tear_gap_edge_fraction": 0.0018,
+   "tear_worst_open_m": 0.0838,
+   "cape_poke_fraction": 0.0622
+  },
+  "walk": {
+   "clavicle": 15.5417,
+   "upper_arm": 34.7858,
+   "spine_total": 22.2558,
+   "hips": 16.502,
+   "jaw": 0.0,
+   "cape_hem_m": 0.256,
+   "tear_gap_edge_fraction": 0.0019,
+   "tear_worst_open_m": 0.1096,
+   "cape_poke_fraction": 0.0
+  },
+  "run": {
+   "clavicle": 18.9043,
+   "upper_arm": 42.5997,
+   "spine_total": 29.1378,
+   "hips": 14.4184,
+   "jaw": 0.0,
+   "cape_hem_m": 0.3844,
+   "tear_gap_edge_fraction": 0.0022,
+   "tear_worst_open_m": 0.1431,
+   "cape_poke_fraction": 0.0
+  },
+  "wave": {
+   "clavicle": 43.0828,
+   "upper_arm": 98.9741,
+   "spine_total": 26.4849,
+   "hips": 13.6461,
+   "jaw": 0.0,
+   "tear_gap_edge_fraction": 0.0025,
+   "tear_worst_open_m": 0.203,
+   "cape_poke_fraction": 0.0494
+  },
+  "talk_gesture": {
+   "clavicle": 31.6325,
+   "upper_arm": 72.8566,
+   "spine_total": 11.323,
+   "hips": 4.6097,
+   "jaw": 7.1168,
+   "tear_gap_edge_fraction": 0.0015,
+   "tear_worst_open_m": 0.1129,
+   "cape_poke_fraction": 0.0846
+  },
+  "react_laugh": {
+   "clavicle": 41.6129,
+   "upper_arm": 95.9335,
+   "spine_total": 27.9862,
+   "hips": 38.9552,
+   "jaw": 14.5698,
+   "tear_gap_edge_fraction": 0.0023,
+   "tear_worst_open_m": 0.158,
+   "cape_poke_fraction": 0.0428
+  }
+ },
+ "blink": {
+  "blink_L": 0.88,
+  "blink_R": 0.88
+ },
+ "textures": {
+  "CJ_Color_body": [
+   2048,
+   2048
+  ],
+  "Color_2cad1649-2fab-4c4f-9666-330ccaa37295": [
+   2048,
+   2048
+  ],
+  "NormalGL_2cad1649-2fab-4c4f-9666-330ccaa37295": [
+   1024,
+   1024
+  ],
+  "ORM_2cad1649-2fab-4c4f-9666-330ccaa37295": [
+   1024,
+   1024
+  ]
+ },
+ "pass": false,
+ "fails": [
+  "idle: 6.2% of the upper back pokes through the cape",
+  "wave: 4.9% of the upper back pokes through the cape",
+  "talk_gesture: 8.5% of the upper back pokes through the cape",
+  "react_laugh: 4.3% of the upper back pokes through the cape"
+ ]
+}
