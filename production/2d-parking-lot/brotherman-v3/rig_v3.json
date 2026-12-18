@@ -1,6 +1,15 @@
 {
  "source": "../brotherman/brotherman-v3-exact-bald-top.webp",
  "source_sha256": "8879ad707b12abbe50135083e3892388878bc4835a5686d2d4885139c12c4c04",
+ "source_fixes": [
+  {
+   "name": "horseshoe mustache plate repainted as hair",
+   "module": "mustache_v3.py",
+   "pixels": 6191,
+   "mask": "work/mustache_region.png",
+   "owner": "2026-12-18 11:23 CT"
+  }
+ ],
  "canvas": [
   1120,
   2240
@@ -160,7 +169,7 @@
    "file": "parts/Torso.png",
    "offset": [
     286,
-    439
+    455
    ],
    "pivot": [
     545,
@@ -168,7 +177,7 @@
    ],
    "parent": "Pelvis",
    "z": 6,
-   "own_pixels": 222224
+   "own_pixels": 186497
   },
   "Pelvis": {
    "file": "parts/Pelvis.png",
@@ -280,7 +289,7 @@
    ],
    "parent": "Torso",
    "z": 14,
-   "own_pixels": 79436
+   "own_pixels": 115163
   }
  },
  "underlap": {
@@ -307,7 +316,7 @@
    },
    {
     "name": "neck behind jaw",
-    "pixels": 9130
+    "pixels": 15732
    }
   ],
   "Pelvis": [

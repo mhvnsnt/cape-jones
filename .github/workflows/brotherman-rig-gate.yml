@@ -23,5 +23,5 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: '3.11'
-      - run: pip install pillow numpy scipy
+      - run: pip install pillow numpy scipy opencv-python-headless
       - run: python3 production/2d-parking-lot/brotherman-v3/check_rig_v3.py
