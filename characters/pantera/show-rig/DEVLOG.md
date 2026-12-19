@@ -50,3 +50,10 @@ See ROUND4-2026-12-18.md. Composite 80->90, swaps 90->94; Cape Tripo motion 91->
 ## Round 5 — Dec 18, 2026 (Marq: keep working to 100)
 
 See ROUND5-2026-12-18.md. Pantera rig 94->96 motion 92->93 composite 90->93; Cape motion 94->95 cloth 89->91 mouth 92->96. Lip/cheek morph visemes, Jones body/cape reaction + existing SFX, finger V3 dead joints 12->0. Leopard single-file not run (execution-risk flag, needs Marq plain yes; chunks de1da6e2 stand). Proof videos in production/pantera-show/test-shot-04-swap-round5/, 3d-assets/cape-jones-tripo/proof/, characters/pantera/show-rig/proof-round5/.
+
+
+## Round 6 wave 1 — Dec 18, 2026 (rapid wave, Marq 21:19 pace verdict: Duet rapid-fire, ship small finished proof, never hold for giant round)
+
+Marq Dec 18 20:39 CST: talking really good; save current walk as campy walk, arms bent up/backwards folded, wrists unnatural backward bend instead of down to sides/front, torso crumpled, industry-standard audit+fix, new default walk. DONE: campy walk saved exact (max joint diff 0.0m, bended up comedic arms and walk kept), audit found wrist bent exactly 90deg sideways every frame + palm-down pronation + elbows over-folded + swing biased back + shoulder girdle crumple, root cause hand-bone-axis retarget offset. New walk_default_r6 + idle_default_r6: wrist 90->2.3deg, palm to thigh, reciprocal swing, arms at sides, legs/root identical, talk/viseme/blink byte-identical. Video 3d-assets/cape-jones-tripo/proof/cape-jones-walk-fix-round6-proof.mp4. Cape rig 92->93 motion 95->96 mouth 96 unchanged.
+
+Marq Dec 18 20:52 CST: "That's good but he has to be able to curl all his fingers at all the joints." DONE: 30/30 finger joints both hands classic + Leo (Leo fingered claw given 30 joints), thumb/wrist pivots into mesh, tuned fist clips all attires incl Leo, per-joint table, video proof-round6/pantera_hand_round6_proof.mp4. Pantera rig 96->97 motion 93->94. Leopard untouched. Remaining waves: brow/lip-sync/cape collision, composite Jones arms/legs+clean plate, dancers Velvet/Roxie/Sable + Brotherman, talk/run wrist follow-up.
