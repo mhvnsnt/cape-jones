@@ -1,0 +1,176 @@
+{
+ "terrain": "h(x,z)=0.055*sin(2.3z+0.6)+0.035x (slope+wave, clip never baked for it)",
+ "target_toe_above_ground_m": 0.016,
+ "clips": {
+  "idle_r4": {
+   "clip": "idle_r4",
+   "frames": 120,
+   "before_runtime_ik": {
+    "stance_abs_err_cm_mean": {
+     "Left": 1.46,
+     "Right": 2.28
+    },
+    "stance_frames": {
+     "Left": 120,
+     "Right": 120
+    },
+    "penetration_stance_frames_err_lt_-8mm": 240,
+    "max_toe_clearance_m": {
+     "Left": 0.003,
+     "Right": 0.0
+    }
+   },
+   "after_runtime_ik": {
+    "stance_abs_err_cm_mean": {
+     "Left": 0.19,
+     "Right": 0.4
+    },
+    "stance_frames": {
+     "Left": 120,
+     "Right": 120
+    },
+    "penetration_stance_frames_err_lt_-8mm": 0,
+    "max_toe_clearance_m": {
+     "Left": 0.014,
+     "Right": 0.013
+    }
+   }
+  },
+  "walk_clean_r4": {
+   "clip": "walk_clean_r4",
+   "frames": 33,
+   "before_runtime_ik": {
+    "stance_abs_err_cm_mean": {
+     "Left": 2.53,
+     "Right": 3.0
+    },
+    "stance_frames": {
+     "Left": 19,
+     "Right": 18
+    },
+    "penetration_stance_frames_err_lt_-8mm": 23,
+    "max_toe_clearance_m": {
+     "Left": 0.169,
+     "Right": 0.163
+    }
+   },
+   "after_runtime_ik": {
+    "stance_abs_err_cm_mean": {
+     "Left": 0.87,
+     "Right": 0.77
+    },
+    "stance_frames": {
+     "Left": 19,
+     "Right": 18
+    },
+    "penetration_stance_frames_err_lt_-8mm": 2,
+    "max_toe_clearance_m": {
+     "Left": 0.179,
+     "Right": 0.171
+    }
+   }
+  },
+  "run_r4": {
+   "clip": "run_r4",
+   "frames": 23,
+   "before_runtime_ik": {
+    "stance_abs_err_cm_mean": {
+     "Left": 3.87,
+     "Right": 3.45
+    },
+    "stance_frames": {
+     "Left": 4,
+     "Right": 6
+    },
+    "penetration_stance_frames_err_lt_-8mm": 9,
+    "max_toe_clearance_m": {
+     "Left": 0.25,
+     "Right": 0.207
+    }
+   },
+   "after_runtime_ik": {
+    "stance_abs_err_cm_mean": {
+     "Left": 0.69,
+     "Right": 0.78
+    },
+    "stance_frames": {
+     "Left": 4,
+     "Right": 6
+    },
+    "penetration_stance_frames_err_lt_-8mm": 4,
+    "max_toe_clearance_m": {
+     "Left": 0.246,
+     "Right": 0.205
+    }
+   }
+  },
+  "bended up comedic arms and walk_r4": {
+   "clip": "bended up comedic arms and walk_r4",
+   "frames": 33,
+   "before_runtime_ik": {
+    "stance_abs_err_cm_mean": {
+     "Left": 1.44,
+     "Right": 2.24
+    },
+    "stance_frames": {
+     "Left": 17,
+     "Right": 20
+    },
+    "penetration_stance_frames_err_lt_-8mm": 22,
+    "max_toe_clearance_m": {
+     "Left": 0.124,
+     "Right": 0.095
+    }
+   },
+   "after_runtime_ik": {
+    "stance_abs_err_cm_mean": {
+     "Left": 0.47,
+     "Right": 0.58
+    },
+    "stance_frames": {
+     "Left": 17,
+     "Right": 20
+    },
+    "penetration_stance_frames_err_lt_-8mm": 7,
+    "max_toe_clearance_m": {
+     "Left": 0.124,
+     "Right": 0.099
+    }
+   }
+  }
+ },
+ "flat_ground_walk_clean_r4": {
+  "clip": "walk_clean_r4",
+  "frames": 33,
+  "before_runtime_ik": {
+   "stance_abs_err_cm_mean": {
+    "Left": 0.94,
+    "Right": 0.94
+   },
+   "stance_frames": {
+    "Left": 19,
+    "Right": 18
+   },
+   "penetration_stance_frames_err_lt_-8mm": 0,
+   "max_toe_clearance_m": {
+    "Left": 0.135,
+    "Right": 0.131
+   }
+  },
+  "after_runtime_ik": {
+   "stance_abs_err_cm_mean": {
+    "Left": 0.35,
+    "Right": 0.36
+   },
+   "stance_frames": {
+    "Left": 19,
+    "Right": 18
+   },
+   "penetration_stance_frames_err_lt_-8mm": 0,
+   "max_toe_clearance_m": {
+    "Left": 0.132,
+    "Right": 0.126
+   }
+  }
+ }
+}

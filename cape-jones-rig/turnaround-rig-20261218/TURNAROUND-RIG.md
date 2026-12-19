@@ -1,4 +1,4 @@
-# Cape Jones turnaround 2D rig (round 3, 2026-12-18)
+# Cape Jones turnaround 2D rig (round 4, 2026-12-18)
 
 Asked for by Marq on 2026-12-18 (task "Build a turnaround 2D rig for Cape Jones"):
 a 2D rig that turns like a character in real space, the way network cutout
@@ -7,6 +7,95 @@ controls (an eye scroller), aiming at Gumball / Metalocalypse level.
 
 2D only. Every pixel comes from his own 2D drawings ("Mars" sheets). No 3D
 model, render or 3D piece is used anywhere (the gate checks this).
+
+## Round 4 (2026-12-18)
+
+Asked for in the round 3 review: set B's head at +-45 had the hood lopsided
+(one side dropped lower) and the side views (+-90) bunched cape at the neck;
+fold those in with set A's 3/4 back and belt, keep the head-turn lock
+untouched, then mouths on turned heads and the export.
+
+- **Even hood (set B +-45).** Set B's 3/4 head is now `parts/head_Q_wrap.png`,
+  made by `make_head_q_wrap.py` from his clean 3/4 head: the hood's lower wrap
+  is redrawn as one even curve (smoothstep edge, 2 px ink). Hood width at 90%
+  of the head height over width at 50%: round 3 0.96, now 0.55 (round 1 is
+  0.61). Gate: at most 0.70 on the F, Q and S heads.
+- **Side cape (+-90).** The side view uses the long side cape alone, pinned at
+  the shoulder (`SIDE_CAPE`), and the scarf-like drape piece is off. Cloth off
+  the neck: 3 px (round 3 allowed 70). Gate: at most 20.
+- **Set A 3/4 back (+-135) turned as a rig.** Instead of the back drawing
+  squeezed, the back sheet's pieces are laid out again and turned with a
+  cylinder warp, x' = u(A + Bu) about the body's centre (A 0.75, B 0.20,
+  radius 217): flat planes (torso, cape, cowl) bend round the body, limbs ride
+  the warp at their centres, the far arm tucks 46 px behind the torso, and the
+  near arm hangs out to his side. Draw order back to front: far arm, far leg,
+  near leg, belt, torso, near arm, cape, drape, cowl.
+- **Set B 3/4 back faces the turn.** His 3/4-back sheet body faced the other
+  way from the head (a look over the shoulder), so at +135 the cape jumped
+  sides between 90 and 180. The body drawing is mirrored (`SHEET_BODY_FLIP`)
+  so the cape sits screen-left at +135, continuous with 90 and 180. Gate: the
+  cape's upper half sits at least 8 px to the turn side of the figure.
+- **Standing 3/4 belt (set A +-45).** The belt from his sitting 3/4 sheet hung
+  low like a diaper. The 3/4 view now takes the front rig's own
+  `sliced/Belt_Overlay.png`, turned with the same cylinder warp (A 0.80,
+  B 0.20), as wide as the torso's waist x 1.08, drawn after the torso with its
+  bottom at the pelvis top + 26. Gate: set A's 3/4 belt is `Belt_Overlay`.
+- **Mouths on turned heads.** `mouth_spot()` finds the painted mouth on each
+  head (widest dark mark inside the skin, 35-85% down the face).
+  `draw_mouth_turned()` paints the old mouth out with the face's own skin
+  (column blend, softened), then draws the Purple Lot rig's mouth shapes
+  (`render_clean_rig_cut.mouth_shape`: gum, teeth, tongue, ink) turned with
+  the cylinder warp (3/4: A 0.75, B 0.25; profile: A 0.5, B 0.5) and clipped
+  to the face. Shapes: closed, halfsmile, A, E, O, TH, plus rest (the painted
+  mouth). Gate: each shape changes the face by more than 20 px and nothing
+  outside it; the controller carries all 6 per head.
+- **Head-turn lock untouched.** The round 1 pixel lock passes unchanged on
+  both sets; the turn test's frames 96-172 are the round 1 head turn.
+- **`layers()`.** The rig now returns a frame as two layers (body on the
+  canvas, dressed head with its top-left); `render()` stacks them. The
+  Blender and Tahoma2D lanes use the layers as their drawings.
+
+### Blender lane (round 4)
+
+`bl_turnaround_rig.py` builds `blender/cape_jones_turnaround_<set>.blend`
+from the controller's exported drawings: armature `TurnRig` (root, body,
+head) with custom properties `body_turn`, `head_turn`, `mouth` (index into
+closed, halfsmile, A, E, O, TH; rest is the painted mouth) and `eyes`; every
+drawing is an image plane, swapped by visibility keys on twos (constant
+interpolation); the swap squash is the body bone's x scale; the head is
+placed per frame. It plays the turn test's own controls (`make_turn_test.py`,
+including its mouth line on the 3/4 settle) and writes the timing as
+`-xsheet.json`. Ortho camera, Cycles.
+
+Needs Blender's Python module: `python3.11 -m pip install --user bpy numpy
+pillow scipy` (bpy 5.0.1 runs on Python 3.11 here).
+
+    python3.11 bl_turnaround_rig.py build A blender/cape_jones_turnaround_A.blend
+    python3.11 bl_turnaround_rig.py gate A blender/cape_jones_turnaround_A.blend 0 116 200 230 262 320
+
+Blender gate: every checked frame matches the 2D rig's own render (outline
+overlap IoU at least 0.985, mean colour difference at most 12). Round 4:
+IoU 0.9953-0.9996, colour 3.0-4.0, both sets.
+
+### Tahoma2D lane (round 4)
+
+`export_tahoma_turnaround.py` writes, per set, an X-sheet Tahoma2D /
+OpenToonz import (File > Import > XDTS):
+`tahoma/<set>/cape_jones_turnaround_<set>.xdts` (+ `-xsheet.csv`) with two
+levels, BODY (the 8 angle drawings) and HEAD (each head drawing where the rig
+puts it), every drawing registered on the 1100x1500 rig canvas (turn axis
+x 550, ground y 1338) so cells swap with no hand placement. Sheet, on 6s:
+the 8 angles, the head turn on the front body (-85..+85 by 10), and the 7
+mouths on the front, 3/4 and profile heads (282 frames, 47 cells). The swap
+squash is a pegbar move in a scene, not a cell, so it is not in the sheet.
+Same XDTS layout as the Purple Lot lane's `export_tahoma_xdts.py`.
+
+    python3 export_tahoma_turnaround.py          # export + gate
+    python3 export_tahoma_turnaround.py --check  # gate only
+
+Tahoma gate: BODY + HEAD stacked in cell order equal the rig's render of that
+frame (stacking soft head edges twice may round at most 12 levels on at most
+200 px; front and head-turn cells match exactly).
 
 ## Two piece sets (round 3)
 
@@ -51,10 +140,15 @@ path.
 | `export_viewer.py` | Exports the drawings + `rig.json` for the controller page |
 | `viewer/index.html` | The controller: body turn, head turn, eye scroller pad, blink, white eyes / pupils, play turn, piece set A/B (drawings in `viewer/A/`, `viewer/B/`) |
 | `check_turnaround.py` | The gate (floor below). Run it after any change |
-| `proof/` | Round 2 proof; `proof/round3/` round 3 proof for both sets |
+| `make_head_q_wrap.py` | Set B's even-hood 3/4 head (`parts/head_Q_wrap.png`) |
+| `bl_turnaround_rig.py` | Blender lane: builds and gates `blender/cape_jones_turnaround_<set>.blend` (python3.11 + bpy) |
+| `export_tahoma_turnaround.py` | Tahoma2D lane: XDTS turnaround sheet + registered levels in `tahoma/<set>/`, with its gate |
+| `proof/` | Round 2 proof; `proof/round3/`, `proof/round4/` later rounds for both sets |
 
 Run: `python3 make_turn_test.py`, `python3 export_viewer.py`,
-`python3 check_turnaround.py`. Controller: `cd viewer && python3 -m http.server`.
+`python3 check_turnaround.py`, `python3 export_tahoma_turnaround.py`,
+`python3.11 bl_turnaround_rig.py gate A blender/cape_jones_turnaround_A.blend 0 116 200 230 262 320`
+(and B). Controller: `cd viewer && python3 -m http.server`.
 
 ## How it is made (the process)
 
@@ -158,6 +252,19 @@ set A and set B:
   back off the neck at most 70 px; round 2's scarf was 120) and reaches below
   the hips.
 
+Round 4 (round 3 review, 2026-12-18 18:04 UTC), both sets:
+- even hood: hood width at 90% of the head height over width at 50% at most
+  0.70 on the front, 3/4 and profile heads (set B was 0.96, now 0.55);
+- side cape: cloth off the neck at most 20 px (was 70; now 3);
+- 3/4 back faces the turn: the cape's upper half at least 8 px to the turn
+  side of the figure at +-135;
+- set A: the 3/4 belt is the front rig's `Belt_Overlay`, and the 3/4 back is
+  turned as a rig, not a squeezed back drawing;
+- mouths on turned heads: all 6 shapes found and drawn inside the face on the
+  3/4 and profile heads, and in the controller;
+- separate gates: Blender lane (IoU at least 0.985, colour at most 12 against
+  the rig) and Tahoma2D lane (cells equal the rig's frames).
+
 When Marq approves a higher level, add checks here. Never lower a number.
 
 ## Industry method this follows
@@ -201,7 +308,23 @@ The 3/4-back sheet head (set B) is a skull with no neck: it is scaled to the
 3/4-front skull, its top kept level, and its cowl carried down as a neck into
 the body's neck with the cut faded.
 
-## Honest gaps (round 3)
+## Honest gaps (round 4)
+
+- Set A's 3/4 front body still shows a grey shoulder disc on the far side
+  (from the 3/4 sheet piece), and the pelvis piece under the new belt keeps a
+  U-shaped line from that sheet.
+- Set A's 3/4 back is turned from the back pieces, not a drawn 3/4 back; it
+  reads as a slight turn. A drawn set A 3/4-back would finish it.
+- Blender lane: pupils and blink are not in the Blender file yet (it uses the
+  white-eye heads); the 2D rig and controller have them.
+- Tahoma2D is not installed here, so the XDTS has not been opened in it; its
+  layout matches the Purple Lot lane's exporter and the published spec.
+- The 45 and 135 sheet drawings are upscaled about 1.05x; fine at turn-test
+  size.
+- The Purple Lot rig's own `Leg_Back.png` toe clip is fixed only in this rig's
+  front view.
+
+## Honest gaps (round 3, kept for the record)
 
 - Set A's 135 is the back drawing turned a little, not its own drawing; set
   B's 135 is his sheet 3/4 back. A drawn set A 3/4-back would finish it.

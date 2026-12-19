@@ -44,10 +44,10 @@
   },
   "135": {
    "file": "body_135.png",
-   "x": 359,
+   "x": 432,
    "y": 280,
    "head": [
-    549.63,
+    549.95,
     413.4
    ]
   },
@@ -100,7 +100,15 @@
     }
    ],
    "scale": 1.0,
-   "cran": 58.44
+   "cran": 58.44,
+   "mouths": {
+    "closed": "mouth_F_closed.png",
+    "halfsmile": "mouth_F_halfsmile.png",
+    "A": "mouth_F_A.png",
+    "E": "mouth_F_E.png",
+    "O": "mouth_F_O.png",
+    "TH": "mouth_F_TH.png"
+   }
   },
   "Q": {
    "file": "head_Q.png",
@@ -140,7 +148,15 @@
     }
    ],
    "scale": 1.0,
-   "cran": 49.46
+   "cran": 49.46,
+   "mouths": {
+    "closed": "mouth_Q_closed.png",
+    "halfsmile": "mouth_Q_halfsmile.png",
+    "A": "mouth_Q_A.png",
+    "E": "mouth_Q_E.png",
+    "O": "mouth_Q_O.png",
+    "TH": "mouth_Q_TH.png"
+   }
   },
   "S": {
    "file": "head_S.png",
@@ -165,7 +181,15 @@
     }
    ],
    "scale": 1.0,
-   "cran": 82.47
+   "cran": 82.47,
+   "mouths": {
+    "closed": "mouth_S_closed.png",
+    "halfsmile": "mouth_S_halfsmile.png",
+    "A": "mouth_S_A.png",
+    "E": "mouth_S_E.png",
+    "O": "mouth_S_O.png",
+    "TH": "mouth_S_TH.png"
+   }
   },
   "B": {
    "file": "head_B.png",

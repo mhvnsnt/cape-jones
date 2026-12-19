@@ -1,0 +1,11 @@
+# Lived-in decor for the canon living room (Marq, Dec 18: "And actual inner decor to his house as well").
+# Built by tools/build_house_front.py from the room's canon colors only (SCENE-CANON.md), placed around the
+# canon furniture without moving it: framed prints and a clock on the left wall, pillows and a blanket on the
+# sofa, pizza box, comics and a soda on the coffee table, game console and a floor cushion by the TV, a coat
+# rack with a hoodie and cap, shoes and an entry rug by the front door, a ceiling light over the room light.
+id: room_decor
+kind: model
+src: assets/room-decor.glb
+body: static
+views: [3d]
+no_collide: [decor_ceiling_light, decor_entry_rug, decor_shoes, decor_games]

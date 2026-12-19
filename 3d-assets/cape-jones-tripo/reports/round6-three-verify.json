@@ -1,0 +1,535 @@
+{
+ "file": "cape-jones-tripo-rigged-round6.glb",
+ "three_version": "180",
+ "animations": 58,
+ "clip_names": [
+  "idle",
+  "react_laugh",
+  "run",
+  "talk_gesture",
+  "walk",
+  "wave",
+  "bended up comedic arms and walk",
+  "bended up comedic arms and walk - fixed campy",
+  "walk_clean",
+  "blink",
+  "idle_r4",
+  "talk_gesture_r4",
+  "wave_r4",
+  "react_laugh_r4",
+  "run_r4",
+  "walk_clean_r4",
+  "bended up comedic arms and walk - fixed campy_r4",
+  "bended up comedic arms and walk_r4",
+  "viseme_A_procedural_jawonly",
+  "viseme_E_procedural_jawonly",
+  "viseme_I_procedural_jawonly",
+  "viseme_O_procedural_jawonly",
+  "viseme_U_procedural_jawonly",
+  "viseme_MBP_procedural_jawonly",
+  "viseme_FV_procedural_jawonly",
+  "viseme_S_procedural_jawonly",
+  "viseme_sequence_procedural",
+  "viseme_A_r5",
+  "viseme_E_r5",
+  "viseme_I_r5",
+  "viseme_O_r5",
+  "viseme_U_r5",
+  "viseme_MBP_r5",
+  "viseme_FV_r5",
+  "viseme_S_r5",
+  "smile_cheek_r5",
+  "viseme_sequence_r5",
+  "talk_morphs_r5",
+  "idle_r5_capepush",
+  "talk_gesture_r5_capepush",
+  "wave_r5_capepush",
+  "react_laugh_r5_capepush",
+  "run_r5_capepush",
+  "walk_clean_r5_capepush",
+  "bended up comedic arms and walk - fixed campy_r5_capepush",
+  "bended up comedic arms and walk_r5_capepush",
+  "brow_raise_r6",
+  "brow_frown_r6",
+  "brow_sad_r6",
+  "expr_surprised_r6",
+  "expr_angry_r6",
+  "expr_sad_r6",
+  "lipsync_placeholder_r6",
+  "brow_viseme_talk_r6",
+  "idle_r6_clothsim",
+  "walk_clean_r6_clothsim",
+  "run_r6_clothsim",
+  "talk_gesture_r6_clothsim"
+ ],
+ "meshes": [
+  {
+   "name": "CapeJones_Body",
+   "morph_targets": [
+    "viseme_A",
+    "viseme_E",
+    "viseme_I",
+    "viseme_O",
+    "viseme_U",
+    "viseme_MBP",
+    "viseme_FV",
+    "viseme_S",
+    "smile",
+    "cheek_raise",
+    "brow_raise",
+    "brow_frown",
+    "brow_sad"
+   ],
+   "morph_influences_len": 13,
+   "position_count": 64584,
+   "morph_position_counts": [
+    64584,
+    64584,
+    64584,
+    64584,
+    64584,
+    64584,
+    64584,
+    64584,
+    64584,
+    64584,
+    64584,
+    64584,
+    64584
+   ]
+  },
+  {
+   "name": "CapeJones_Cape",
+   "morph_targets": [
+    "cape_drape_collision"
+   ],
+   "morph_influences_len": 1,
+   "position_count": 23559,
+   "morph_position_counts": [
+    23559
+   ]
+  },
+  {
+   "name": "CapeJones_Eyes",
+   "morph_targets": [
+    "blink_L",
+    "blink_R"
+   ],
+   "morph_influences_len": 2,
+   "position_count": 684,
+   "morph_position_counts": [
+    684,
+    684
+   ]
+  },
+  {
+   "name": "CapeJones_MouthCavity",
+   "morph_targets": [],
+   "morph_influences_len": 0,
+   "position_count": 559,
+   "morph_position_counts": []
+  },
+  {
+   "name": "CapeJones_TeethLower",
+   "morph_targets": [],
+   "morph_influences_len": 0,
+   "position_count": 559,
+   "morph_position_counts": []
+  },
+  {
+   "name": "CapeJones_TeethUpper",
+   "morph_targets": [],
+   "morph_influences_len": 0,
+   "position_count": 559,
+   "morph_position_counts": []
+  },
+  {
+   "name": "CapeJones_Tongue",
+   "morph_targets": [],
+   "morph_influences_len": 0,
+   "position_count": 559,
+   "morph_position_counts": []
+  }
+ ],
+ "sampled": [
+  {
+   "name": "brow_frown_r6",
+   "duration": 1.167,
+   "tracks": 422,
+   "rows": [
+    {
+     "t": 0,
+     "body_influences": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+     ],
+     "eyes_influences": [
+      0,
+      0
+     ],
+     "cape_influences": [
+      0
+     ],
+     "cape_05_0_world": [
+      -0.0188,
+      1.4738,
+      0.0723
+     ]
+    },
+    {
+     "t": 0.6,
+     "body_influences": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      1,
+      0
+     ],
+     "eyes_influences": [
+      0.194,
+      0.194
+     ],
+     "cape_influences": [
+      0
+     ],
+     "cape_05_0_world": [
+      -0.0218,
+      1.4722,
+      0.0733
+     ]
+    }
+   ]
+  },
+  {
+   "name": "expr_angry_r6",
+   "duration": 1.167,
+   "tracks": 422,
+   "rows": [
+    {
+     "t": 0.6,
+     "body_influences": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0.45,
+      0.55,
+      0,
+      0,
+      0,
+      1,
+      0
+     ],
+     "eyes_influences": [
+      0.4,
+      0.4
+     ],
+     "cape_influences": [
+      0
+     ],
+     "cape_05_0_world": [
+      -0.0218,
+      1.4722,
+      0.0733
+     ]
+    }
+   ]
+  },
+  {
+   "name": "lipsync_placeholder_r6",
+   "duration": 3.967,
+   "tracks": 422,
+   "rows": [
+    {
+     "t": 0.9,
+     "body_influences": [
+      0,
+      0,
+      0,
+      1,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+     ],
+     "eyes_influences": [
+      0,
+      0
+     ],
+     "cape_influences": [
+      0
+     ],
+     "cape_05_0_world": [
+      -0.0319,
+      1.4594,
+      0.0888
+     ]
+    },
+    {
+     "t": 1.65,
+     "body_influences": [
+      0,
+      0,
+      0,
+      0.992,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+     ],
+     "eyes_influences": [
+      0,
+      0
+     ],
+     "cape_influences": [
+      0
+     ],
+     "cape_05_0_world": [
+      -0.0371,
+      1.4681,
+      0.0618
+     ]
+    }
+   ]
+  },
+  {
+   "name": "viseme_sequence_r5",
+   "duration": 4,
+   "tracks": 422,
+   "rows": [
+    {
+     "t": 0.675,
+     "body_influences": [
+      0,
+      1,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+     ],
+     "eyes_influences": [
+      0,
+      0
+     ],
+     "cape_influences": [
+      0
+     ],
+     "cape_05_0_world": [
+      -0.0186,
+      1.4701,
+      0.0792
+     ]
+    },
+    {
+     "t": 3.8,
+     "body_influences": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      1,
+      0.7,
+      0,
+      0,
+      0
+     ],
+     "eyes_influences": [
+      0.556,
+      0.556
+     ],
+     "cape_influences": [
+      0
+     ],
+     "cape_05_0_world": [
+      -0.0139,
+      1.4692,
+      0.0854
+     ]
+    }
+   ]
+  },
+  {
+   "name": "talk_morphs_r5",
+   "duration": 4,
+   "tracks": 422,
+   "rows": [
+    {
+     "t": 1,
+     "body_influences": [
+      0,
+      0,
+      0,
+      0,
+      0.004,
+      0,
+      0.381,
+      0,
+      0.18,
+      0.12,
+      0,
+      0,
+      0
+     ],
+     "eyes_influences": [
+      0,
+      0
+     ],
+     "cape_influences": [
+      0
+     ],
+     "cape_05_0_world": [
+      -0.0359,
+      1.4646,
+      0.0829
+     ]
+    }
+   ]
+  },
+  {
+   "name": "walk_clean_r6_clothsim",
+   "duration": 1.1,
+   "tracks": 421,
+   "rows": [
+    {
+     "t": 0,
+     "body_influences": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+     ],
+     "eyes_influences": [
+      0,
+      0
+     ],
+     "cape_influences": [
+      1
+     ],
+     "cape_05_0_world": [
+      -0.0008,
+      1.4439,
+      0.1322
+     ]
+    },
+    {
+     "t": 0.5,
+     "body_influences": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+     ],
+     "eyes_influences": [
+      0,
+      0
+     ],
+     "cape_influences": [
+      1
+     ],
+     "cape_05_0_world": [
+      -0.0238,
+      1.4462,
+      0.1328
+     ]
+    }
+   ]
+  },
+  {
+   "name": "idle_r6_clothsim",
+   "duration": 4,
+   "tracks": 421,
+   "rows": [
+    {
+     "t": 1,
+     "body_influences": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+     ],
+     "eyes_influences": [
+      0,
+      0
+     ],
+     "cape_influences": [
+      1
+     ],
+     "cape_05_0_world": [
+      -0.0213,
+      1.4772,
+      0.0995
+     ]
+    }
+   ]
+  }
+ ]
+}

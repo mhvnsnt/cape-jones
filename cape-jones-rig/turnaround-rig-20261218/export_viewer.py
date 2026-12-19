@@ -29,6 +29,9 @@ def main():
     T.use_set("A")
 
 
+MOUTHS = ["closed", "halfsmile", "A", "E", "O", "TH"]
+
+
 def _cran(im):
     return round(T._cranium_x(im), 2)
 
@@ -69,6 +72,14 @@ def export_set(OUT):
                               "scale": round(T.head_scale(name), 4), "cran": _cran(im)}
         if fit:
             rig["heads"][name]["fit"] = fit
+        # round 4: the drawn mouth set on every head that shows a mouth
+        # (front, 3/4, profile): one drawing per shape, eyes left to the viewer
+        if name in ("F", "Q", "S") and (name == "F" or T.mouth_spot(name)):
+            rig["heads"][name]["mouths"] = {}
+            for m in MOUTHS:
+                mf = "mouth_%s_%s.png" % (name, m)
+                T.dress_head(name, eyes="white", mouth=m).save(os.path.join(OUT, mf), optimize=True)
+                rig["heads"][name]["mouths"][m] = mf
         if name in T.HEADS_A and T.HEADS_A[name][0] != path:
             # set B's own drawing keeps round 1's head turn: skull on set A's skull
             ia = T.load(T.HEADS_A[name][0])

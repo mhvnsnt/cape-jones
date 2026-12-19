@@ -198,12 +198,12 @@ class Dancer:
             else:  # curly bangs (Marq, Dec 18): a fringe of curls that falls over both eyes
                 for k, x in enumerate((-0.75, -0.35, 0.05, 0.45, 0.8)):
                     c.new_sub_path(); c.arc(x * r, -r * 0.82 - 0.08 * r * (k % 2), r * 0.33, 0, 2 * math.pi)
-                c.new_sub_path(); c.arc(0, -r * 0.45, r * 0.95, 0, 2 * math.pi)
+                c.new_sub_path(); c.arc(0, -r * 0.62, r * 0.92, 0, 2 * math.pi)  # raised bang (Marq 21:26)
                 for k, x in enumerate((-0.82, -0.48, -0.15, 0.17, 0.5, 0.84)):
-                    y = r * (0.02 + 0.07 * (k % 2)) + swing * 0.0
+                    y = r * (-0.20 + 0.06 * (k % 2)) + swing * 0.0  # lowest curl row above nose
                     c.new_sub_path(); c.arc(x * r, y, r * (0.27 if 0 < k < 5 else 0.24), 0, 2 * math.pi)
                 for k, x in enumerate((-0.6, -0.28, 0.02, 0.32, 0.64)):
-                    c.new_sub_path(); c.arc(x * r, -r * 0.2, r * 0.3, 0, 2 * math.pi)
+                    c.new_sub_path(); c.arc(x * r, -r * 0.42, r * 0.3, 0, 2 * math.pi)
         elif st == 'long_bangs':
             if not front:
                 c.move_to(-r * 1.15, -r * 0.4)
@@ -317,8 +317,8 @@ class Dancer:
         hx, hy = J['head']; r = 0.065 * H
         c.save(); c.translate(hx, hy); c.rotate(J['head_ang'])
         c.set_line_cap(cairo.LINE_CAP_ROUND)
-        spots = [(-0.82, 0.02), (-0.48, 0.09), (-0.15, 0.02), (0.17, 0.09), (0.5, 0.02), (0.84, 0.09),
-                 (-0.6, -0.2), (-0.28, -0.2), (0.02, -0.2), (0.32, -0.2), (0.64, -0.2),
+        spots = [(-0.82, -0.20), (-0.48, -0.14), (-0.15, -0.20), (0.17, -0.14), (0.5, -0.20), (0.84, -0.14),
+                 (-0.6, -0.42), (-0.28, -0.42), (0.02, -0.42), (0.32, -0.42), (0.64, -0.42),
                  (-0.75, -0.82), (-0.35, -0.9), (0.05, -0.82), (0.45, -0.9), (0.8, -0.82)]
         for i, (x, y) in enumerate(spots):
             cr = r * 0.13

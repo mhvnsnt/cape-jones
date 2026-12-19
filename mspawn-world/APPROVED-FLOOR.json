@@ -24,6 +24,18 @@
    "by": "Marq's ask (the 2D walk and his feet)",
    "words": "His feet should point the way he's walking ... both his feet need to point in that direction and both his knees need to point in that direction.",
    "what": "The 2D default walk (engine/rig2d_side.js, his own side sheet): both feet and both knees point the travel way, the planted foot is locked on the floor, one foot always down, one facing for head/chest/feet; the front-rig walk kept only as 'weird dance shuffle walk'; his soles sit flush on his feet point with the shadow under him and never up on the room's wall. Locked the turn it was built; his look at it is still to come."
+  },
+  {
+   "approved": "2026-12-18 11:28 CT",
+   "by": "Marq's ask (the 3D idle), built Dec 18",
+   "words": "when you have him standing idle, you have both his feet facing to the right and both his arms facing to the right and his head facing to the left. It's like he's squashed, like a hieroglyphic squashed ... He needs a clean, realistic, standing there, idle stance, movement, breathing, looking around, blinking",
+   "what": "check_3d section F: standing, feet, hips, chest and head face the way he faces (from each bone's bind pose); chest stacks on hips; head lines up with the chest between looks and never turns past 70 deg; the breathing layer runs; he looks around and blinks with lids built for this exact GLB. Self-test --break twist (his upper body turned 87 deg off his feet, the old bug) must fail. Locked the turn it was built; his look at it is still to come."
+  },
+  {
+   "approved": "2026-12-18 11:28 CT",
+   "by": "Marq's ask (house front + decor), built Dec 18",
+   "words": "We need to build an actual front to his house, a front door, windows, like porch lights, stuff around his house, some bushes, stuff like that. And actual inner decor to his house as well.",
+   "what": "check_house: the front wall, coral front door, two windows, two lit porch lanterns (real point lights), roof and gable, mailbox, planters and at least 4 bushes; prints, clock, sofa pillows and blanket, coffee-table props, coat rack, shoes, entry rug, ceiling light and game console inside; he walks out the front door to the lot and back in, the door opens before he reaches it and closes behind him; ?variant=open_front keeps the open-front gag; the 2D world loads none of it; decor sits on its furniture inside the room; every color is canon. Self-test --break (a door that never opens) must fail. Locked the turn it was built; his look at it is still to come."
   }
  ],
  "still_works": [
@@ -31,6 +43,7 @@
   "node mspawn-world/tools/check_2d.mjs",
   "node mspawn-world/tools/check_walk2d.mjs",
   "node mspawn-world/tools/check_3d.mjs",
+  "node mspawn-world/tools/check_house.mjs",
   "node mspawn-world/tools/check_grade.mjs",
   "node mspawn-world/tools/check_floor.mjs"
  ],
@@ -51,8 +64,18 @@
    "need(worst('stretch') < 1.25, `E no over-stretch (max ${worst('stretch').toFixed(2)}x)`);",
    "need(worst('hemY') < pelvisY * 0.6, `E hem stays down, no ride-up (hem ${worst('hemY').toFixed(3)} m vs hips ${pelvisY.toFixed(3)} m)`);",
    "need(spread('walk') + spread('turn') > 0.03, `E cape moves with the walk and turn (hem swing ${((spread('walk') + spread('turn')) * 100).toFixed(1)} cm)`);",
-   "for (const b of ['elbow', 'harms', 'cape']) {",
-   "if (r.status === 0) { console.error(`FAIL self-test: gate did not catch --break ${b}`); console.error('3D GATE: FAIL'); process.exit(1); }"
+   "for (const b of ['elbow', 'harms', 'cape', 'twist']) {",
+   "if (r.status === 0) { console.error(`FAIL self-test: gate did not catch --break ${b}`); console.error('3D GATE: FAIL'); process.exit(1); }",
+   "need(worst.feet <= 30, `F idle feet point the way he faces (worst ${worst.feet.toFixed(1)} deg <= 30)`);",
+   "need(worst.pelvis <= 20 && worst.chest <= 20, `F idle hips and chest face the way he faces (hips ${worst.pelvis.toFixed(1)}, chest ${worst.chest.toFixed(1)} deg <= 20)`);",
+   "need(worst.chestPelvis <= 20, `F idle chest stacks on the hips (twist ${worst.chestPelvis.toFixed(1)} deg <= 20)`);",
+   "need(worst.headRest <= 15, `F idle head faces with the chest between looks (${worst.headRest.toFixed(1)} deg <= 15)`);",
+   "need(worst.headLook <= 70, `F idle look stays in a neck's range (${worst.headLook.toFixed(1)} deg <= 70)`);",
+   "need(looks >= 1, `F idle looks around (${looks} look(s) in 10.5 s)`);",
+   "need(!!cj.breatheA && cj.breatheA.isRunning() && cj.breatheA.getEffectiveWeight() > 0.5 && cj.breatheA.getClip().tracks.length >= 3, 'F idle breathing layer runs');",
+   "need(!!face && face.glb_sha1 === sha, `F blink lids were built for this GLB (face json ${face?.glb_sha1?.slice(0, 8)} vs glb ${sha.slice(0, 8)})`);",
+   "need(!!cj.lids && lidMax > 0.95 && blinks >= 2, `F idle blinks, lids close fully (${blinks} blinks, lid max ${lidMax.toFixed(2)})`);",
+   "if (BREAK === 'twist') {   // the Dec 18 hieroglyph: everything above the hips turned 87 deg off the feet (world up)"
   ],
   "mspawn-world/tools/check_grade.mjs": [
    "q(s0.warm >= 0.75, `A ${tag} sodium: lit frame reads warm (${(s0.warm * 100).toFixed(0)}% >= 75%)`),",
@@ -77,6 +100,28 @@
    "self.length > 50 ? pass(`A self-test: the old front-rig walk used as the default walk is caught (${self.length} problems)`)",
    "probs.some((m) => /float/.test(m)) ? pass(`C self-test: the old feet placement is caught floating (${probs.length} frames)`) : fail('C self-test: the ground gate did not catch the old floating feet');",
    "nPl > 20 && worst <= 1.5 ? pass(`C planted foot holds its place in the world (worst drift ${worst.toFixed(2)} plate px over ${nPl} samples, right and left)`)"
+  ],
+  "mspawn-world/tools/check_house.mjs": [
+   "need(!!H && !!D, 'A house_front and room_decor load in the 3D world');",
+   "for (const n of ['front_wall_L', 'front_wall_R', 'front_wall_header', 'front_door', 'door_frame', 'window_L', 'window_R',",
+   "'porch_light_L', 'porch_light_R', 'roof', 'gable', 'mailbox', 'planter_L', 'planter_R', 'yard'])",
+   "need(hn.has(n), `A house front has ${n}`);",
+   "need([...hn].filter((n) => /^bush_/.test(n)).length >= 4, `A at least 4 bushes (${[...hn].filter((n) => /^bush_/.test(n)).length})`);",
+   "for (const n of ['decor_prints', 'decor_clock', 'decor_sofa_soft', 'decor_coffee_table', 'decor_coat_rack', 'decor_shoes',",
+   "'decor_entry_rug', 'decor_ceiling_light', 'decor_games']) need(dn.has(n), `A room decor has ${n}`);",
+   "need(pl.length >= 2 && pl.every((l) => l.color.getHexString().toUpperCase() === 'FFE996' && l.intensity > 0),",
+   "need(!outside.length, `E all decor inside the room shell (outside: ${outside.join(',') || 'none'})`);",
+   "need(Math.abs(props.min.y - 0.23) < 0.02 && props.min.x > -0.7 && props.max.x < 0.02 && props.min.z > -0.72 && props.max.z < -0.28,",
+   "need(canon.size >= 10, `F canon palette table found in build_house_front.py (${canon.size} colors)`);",
+   "need(!off.size, `F every house/decor color is a canon color (off: ${[...off].join(' ') || 'none'})`);",
+   "if (Math.abs((v >> 16) - (w >> 16)) <= 2 && Math.abs(((v >> 8) & 255) - ((w >> 8) & 255)) <= 2 && Math.abs((v & 255) - (w & 255)) <= 2) return true; }",
+   "if (BREAK) H.row.door.open_within_m = -1;           // self-test: the door never opens",
+   "need(out.at[1] > 5.7, `B he walks out the front door to the lot (reached z ${out.at[1].toFixed(2)} in ${out.t.toFixed(1)} s)`);",
+   "need(out.openAtWall != null && out.openAtWall > 0.8, `B the door is open as he crosses the doorway (${out.openAtWall?.toFixed(2)})`);",
+   "need(door.open < 0.1, `B the door closes behind him (${door.open.toFixed(2)})`);",
+   "need(back.at[1] < 0.7, `B he walks back in (reached z ${back.at[1].toFixed(2)})`);",
+   "need(!gag.world.objects.house_front && !!gag.world.objects.room_decor, 'D ?variant=open_front hides the house front (decor stays)');",
+   "need(!flat.world.objects.house_front && !flat.world.objects.room_decor, 'D the 2D world loads no 3D house pieces');"
   ]
  }
 }

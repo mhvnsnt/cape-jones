@@ -1,0 +1,2042 @@
+[
+ {
+  "attire": "classic",
+  "variant": "V1_naive",
+  "candidate_verts": 1643,
+  "relocated": {},
+  "out": "/home/hatch/workspace/cape-pantera-round5/pantera/out/classic_V1_naive.glb",
+  "bytes": 10045436,
+  "finger_weights": {
+   "LeftHandIndex1": {
+    "wsum": 52.2,
+    "dom": 41
+   },
+   "LeftHandIndex2": {
+    "wsum": 82.9,
+    "dom": 100
+   },
+   "LeftHandIndex3": {
+    "wsum": 80.4,
+    "dom": 75
+   },
+   "LeftHandMiddle1": {
+    "wsum": 25.3,
+    "dom": 23
+   },
+   "LeftHandMiddle2": {
+    "wsum": 70.1,
+    "dom": 72
+   },
+   "LeftHandMiddle3": {
+    "wsum": 74.5,
+    "dom": 66
+   },
+   "LeftHandRing1": {
+    "wsum": 17.5,
+    "dom": 11
+   },
+   "LeftHandRing2": {
+    "wsum": 78.5,
+    "dom": 41
+   },
+   "LeftHandRing3": {
+    "wsum": 102.5,
+    "dom": 121
+   },
+   "LeftHandPinky1": {
+    "wsum": 44.1,
+    "dom": 35
+   },
+   "LeftHandPinky2": {
+    "wsum": 116.7,
+    "dom": 144
+   },
+   "RightHandIndex1": {
+    "wsum": 44.9,
+    "dom": 42
+   },
+   "RightHandIndex2": {
+    "wsum": 78.6,
+    "dom": 97
+   },
+   "RightHandIndex3": {
+    "wsum": 79.8,
+    "dom": 75
+   },
+   "RightHandMiddle1": {
+    "wsum": 25.3,
+    "dom": 22
+   },
+   "RightHandMiddle2": {
+    "wsum": 70.4,
+    "dom": 75
+   },
+   "RightHandMiddle3": {
+    "wsum": 74.1,
+    "dom": 66
+   },
+   "RightHandRing1": {
+    "wsum": 17.5,
+    "dom": 11
+   },
+   "RightHandRing2": {
+    "wsum": 78.5,
+    "dom": 38
+   },
+   "RightHandRing3": {
+    "wsum": 103.1,
+    "dom": 121
+   },
+   "RightHandPinky1": {
+    "wsum": 44.5,
+    "dom": 35
+   },
+   "RightHandPinky2": {
+    "wsum": 117.5,
+    "dom": 147
+   }
+  },
+  "dead_joints": [],
+  "rest_max_diff_m": 0.0
+ },
+ {
+  "attire": "classic",
+  "variant": "V2_relocated",
+  "candidate_verts": 1643,
+  "relocated": {
+   "LeftHandIndex1": {
+    "old_world": [
+     -0.828,
+     1.475,
+     0.029
+    ],
+    "new_world": [
+     -0.805,
+     1.432,
+     -0.018
+    ],
+    "offset_m": 0.068
+   },
+   "LeftHandIndex2": {
+    "old_world": [
+     -0.86,
+     1.475,
+     0.029
+    ],
+    "new_world": [
+     -0.87,
+     1.432,
+     -0.018
+    ],
+    "offset_m": 0.064
+   },
+   "LeftHandIndex3": {
+    "old_world": [
+     -0.887,
+     1.475,
+     0.029
+    ],
+    "new_world": [
+     -0.92,
+     1.432,
+     -0.018
+    ],
+    "offset_m": 0.072
+   },
+   "LeftHandMiddle1": {
+    "old_world": [
+     -0.825,
+     1.479,
+     0.057
+    ],
+    "new_world": [
+     -0.805,
+     1.432,
+     -0.046
+    ],
+    "offset_m": 0.115
+   },
+   "LeftHandMiddle2": {
+    "old_world": [
+     -0.858,
+     1.479,
+     0.057
+    ],
+    "new_world": [
+     -0.875,
+     1.432,
+     -0.046
+    ],
+    "offset_m": 0.115
+   },
+   "LeftHandMiddle3": {
+    "old_world": [
+     -0.884,
+     1.479,
+     0.057
+    ],
+    "new_world": [
+     -0.928,
+     1.432,
+     -0.046
+    ],
+    "offset_m": 0.122
+   },
+   "LeftHandRing1": {
+    "old_world": [
+     -0.813,
+     1.482,
+     0.09
+    ],
+    "new_world": [
+     -0.8,
+     1.432,
+     -0.073
+    ],
+    "offset_m": 0.171
+   },
+   "LeftHandRing2": {
+    "old_world": [
+     -0.84,
+     1.482,
+     0.09
+    ],
+    "new_world": [
+     -0.865,
+     1.432,
+     -0.073
+    ],
+    "offset_m": 0.173
+   },
+   "LeftHandRing3": {
+    "old_world": [
+     -0.861,
+     1.482,
+     0.09
+    ],
+    "new_world": [
+     -0.912,
+     1.432,
+     -0.073
+    ],
+    "offset_m": 0.178
+   },
+   "LeftHandPinky1": {
+    "old_world": [
+     -0.797,
+     1.474,
+     0.113
+    ],
+    "new_world": [
+     -0.795,
+     1.432,
+     -0.097
+    ],
+    "offset_m": 0.215
+   },
+   "LeftHandPinky2": {
+    "old_world": [
+     -0.813,
+     1.474,
+     0.113
+    ],
+    "new_world": [
+     -0.858,
+     1.432,
+     -0.097
+    ],
+    "offset_m": 0.219
+   },
+   "RightHandIndex1": {
+    "old_world": [
+     0.828,
+     1.475,
+     0.028
+    ],
+    "new_world": [
+     0.805,
+     1.432,
+     -0.018
+    ],
+    "offset_m": 0.067
+   },
+   "RightHandIndex2": {
+    "old_world": [
+     0.86,
+     1.475,
+     0.028
+    ],
+    "new_world": [
+     0.87,
+     1.432,
+     -0.018
+    ],
+    "offset_m": 0.064
+   },
+   "RightHandIndex3": {
+    "old_world": [
+     0.886,
+     1.475,
+     0.028
+    ],
+    "new_world": [
+     0.92,
+     1.432,
+     -0.018
+    ],
+    "offset_m": 0.072
+   },
+   "RightHandMiddle1": {
+    "old_world": [
+     0.827,
+     1.479,
+     0.059
+    ],
+    "new_world": [
+     0.805,
+     1.432,
+     -0.046
+    ],
+    "offset_m": 0.117
+   },
+   "RightHandMiddle2": {
+    "old_world": [
+     0.858,
+     1.479,
+     0.059
+    ],
+    "new_world": [
+     0.875,
+     1.432,
+     -0.046
+    ],
+    "offset_m": 0.116
+   },
+   "RightHandMiddle3": {
+    "old_world": [
+     0.885,
+     1.479,
+     0.059
+    ],
+    "new_world": [
+     0.928,
+     1.432,
+     -0.046
+    ],
+    "offset_m": 0.123
+   },
+   "RightHandRing1": {
+    "old_world": [
+     0.809,
+     1.481,
+     0.089
+    ],
+    "new_world": [
+     0.8,
+     1.432,
+     -0.073
+    ],
+    "offset_m": 0.169
+   },
+   "RightHandRing2": {
+    "old_world": [
+     0.834,
+     1.481,
+     0.089
+    ],
+    "new_world": [
+     0.865,
+     1.432,
+     -0.073
+    ],
+    "offset_m": 0.172
+   },
+   "RightHandRing3": {
+    "old_world": [
+     0.856,
+     1.481,
+     0.089
+    ],
+    "new_world": [
+     0.912,
+     1.432,
+     -0.073
+    ],
+    "offset_m": 0.178
+   },
+   "RightHandPinky1": {
+    "old_world": [
+     0.799,
+     1.475,
+     0.116
+    ],
+    "new_world": [
+     0.795,
+     1.432,
+     -0.097
+    ],
+    "offset_m": 0.217
+   },
+   "RightHandPinky2": {
+    "old_world": [
+     0.816,
+     1.475,
+     0.116
+    ],
+    "new_world": [
+     0.858,
+     1.432,
+     -0.097
+    ],
+    "offset_m": 0.221
+   }
+  },
+  "anim_translation_accessors_patched": 726,
+  "out": "/home/hatch/workspace/cape-pantera-round5/pantera/out/classic_V2_relocated.glb",
+  "bytes": 10045116,
+  "finger_weights": {
+   "LeftHandIndex1": {
+    "wsum": 52.2,
+    "dom": 41
+   },
+   "LeftHandIndex2": {
+    "wsum": 82.9,
+    "dom": 100
+   },
+   "LeftHandIndex3": {
+    "wsum": 80.4,
+    "dom": 75
+   },
+   "LeftHandMiddle1": {
+    "wsum": 25.3,
+    "dom": 23
+   },
+   "LeftHandMiddle2": {
+    "wsum": 70.1,
+    "dom": 72
+   },
+   "LeftHandMiddle3": {
+    "wsum": 74.5,
+    "dom": 66
+   },
+   "LeftHandRing1": {
+    "wsum": 17.5,
+    "dom": 11
+   },
+   "LeftHandRing2": {
+    "wsum": 78.5,
+    "dom": 41
+   },
+   "LeftHandRing3": {
+    "wsum": 102.5,
+    "dom": 121
+   },
+   "LeftHandPinky1": {
+    "wsum": 44.1,
+    "dom": 35
+   },
+   "LeftHandPinky2": {
+    "wsum": 116.7,
+    "dom": 144
+   },
+   "RightHandIndex1": {
+    "wsum": 44.9,
+    "dom": 42
+   },
+   "RightHandIndex2": {
+    "wsum": 78.6,
+    "dom": 97
+   },
+   "RightHandIndex3": {
+    "wsum": 79.8,
+    "dom": 75
+   },
+   "RightHandMiddle1": {
+    "wsum": 25.3,
+    "dom": 22
+   },
+   "RightHandMiddle2": {
+    "wsum": 70.4,
+    "dom": 75
+   },
+   "RightHandMiddle3": {
+    "wsum": 74.1,
+    "dom": 66
+   },
+   "RightHandRing1": {
+    "wsum": 17.5,
+    "dom": 11
+   },
+   "RightHandRing2": {
+    "wsum": 78.5,
+    "dom": 38
+   },
+   "RightHandRing3": {
+    "wsum": 103.1,
+    "dom": 121
+   },
+   "RightHandPinky1": {
+    "wsum": 44.5,
+    "dom": 35
+   },
+   "RightHandPinky2": {
+    "wsum": 117.5,
+    "dom": 147
+   }
+  },
+  "dead_joints": [],
+  "rest_max_diff_m": 1e-06
+ },
+ {
+  "attire": "classic",
+  "variant": "V3_relocated_smooth",
+  "candidate_verts": 1943,
+  "relocated": {
+   "LeftHandIndex1": {
+    "old_world": [
+     -0.828,
+     1.475,
+     0.029
+    ],
+    "new_world": [
+     -0.805,
+     1.432,
+     -0.018
+    ],
+    "offset_m": 0.068
+   },
+   "LeftHandIndex2": {
+    "old_world": [
+     -0.86,
+     1.475,
+     0.029
+    ],
+    "new_world": [
+     -0.87,
+     1.432,
+     -0.018
+    ],
+    "offset_m": 0.064
+   },
+   "LeftHandIndex3": {
+    "old_world": [
+     -0.887,
+     1.475,
+     0.029
+    ],
+    "new_world": [
+     -0.92,
+     1.432,
+     -0.018
+    ],
+    "offset_m": 0.072
+   },
+   "LeftHandMiddle1": {
+    "old_world": [
+     -0.825,
+     1.479,
+     0.057
+    ],
+    "new_world": [
+     -0.805,
+     1.432,
+     -0.046
+    ],
+    "offset_m": 0.115
+   },
+   "LeftHandMiddle2": {
+    "old_world": [
+     -0.858,
+     1.479,
+     0.057
+    ],
+    "new_world": [
+     -0.875,
+     1.432,
+     -0.046
+    ],
+    "offset_m": 0.115
+   },
+   "LeftHandMiddle3": {
+    "old_world": [
+     -0.884,
+     1.479,
+     0.057
+    ],
+    "new_world": [
+     -0.928,
+     1.432,
+     -0.046
+    ],
+    "offset_m": 0.122
+   },
+   "LeftHandRing1": {
+    "old_world": [
+     -0.813,
+     1.482,
+     0.09
+    ],
+    "new_world": [
+     -0.8,
+     1.432,
+     -0.073
+    ],
+    "offset_m": 0.171
+   },
+   "LeftHandRing2": {
+    "old_world": [
+     -0.84,
+     1.482,
+     0.09
+    ],
+    "new_world": [
+     -0.865,
+     1.432,
+     -0.073
+    ],
+    "offset_m": 0.173
+   },
+   "LeftHandRing3": {
+    "old_world": [
+     -0.861,
+     1.482,
+     0.09
+    ],
+    "new_world": [
+     -0.912,
+     1.432,
+     -0.073
+    ],
+    "offset_m": 0.178
+   },
+   "LeftHandPinky1": {
+    "old_world": [
+     -0.797,
+     1.474,
+     0.113
+    ],
+    "new_world": [
+     -0.795,
+     1.432,
+     -0.097
+    ],
+    "offset_m": 0.215
+   },
+   "LeftHandPinky2": {
+    "old_world": [
+     -0.813,
+     1.474,
+     0.113
+    ],
+    "new_world": [
+     -0.858,
+     1.432,
+     -0.097
+    ],
+    "offset_m": 0.219
+   },
+   "RightHandIndex1": {
+    "old_world": [
+     0.828,
+     1.475,
+     0.028
+    ],
+    "new_world": [
+     0.805,
+     1.432,
+     -0.018
+    ],
+    "offset_m": 0.067
+   },
+   "RightHandIndex2": {
+    "old_world": [
+     0.86,
+     1.475,
+     0.028
+    ],
+    "new_world": [
+     0.87,
+     1.432,
+     -0.018
+    ],
+    "offset_m": 0.064
+   },
+   "RightHandIndex3": {
+    "old_world": [
+     0.886,
+     1.475,
+     0.028
+    ],
+    "new_world": [
+     0.92,
+     1.432,
+     -0.018
+    ],
+    "offset_m": 0.072
+   },
+   "RightHandMiddle1": {
+    "old_world": [
+     0.827,
+     1.479,
+     0.059
+    ],
+    "new_world": [
+     0.805,
+     1.432,
+     -0.046
+    ],
+    "offset_m": 0.117
+   },
+   "RightHandMiddle2": {
+    "old_world": [
+     0.858,
+     1.479,
+     0.059
+    ],
+    "new_world": [
+     0.875,
+     1.432,
+     -0.046
+    ],
+    "offset_m": 0.116
+   },
+   "RightHandMiddle3": {
+    "old_world": [
+     0.885,
+     1.479,
+     0.059
+    ],
+    "new_world": [
+     0.928,
+     1.432,
+     -0.046
+    ],
+    "offset_m": 0.123
+   },
+   "RightHandRing1": {
+    "old_world": [
+     0.809,
+     1.481,
+     0.089
+    ],
+    "new_world": [
+     0.8,
+     1.432,
+     -0.073
+    ],
+    "offset_m": 0.169
+   },
+   "RightHandRing2": {
+    "old_world": [
+     0.834,
+     1.481,
+     0.089
+    ],
+    "new_world": [
+     0.865,
+     1.432,
+     -0.073
+    ],
+    "offset_m": 0.172
+   },
+   "RightHandRing3": {
+    "old_world": [
+     0.856,
+     1.481,
+     0.089
+    ],
+    "new_world": [
+     0.912,
+     1.432,
+     -0.073
+    ],
+    "offset_m": 0.178
+   },
+   "RightHandPinky1": {
+    "old_world": [
+     0.799,
+     1.475,
+     0.116
+    ],
+    "new_world": [
+     0.795,
+     1.432,
+     -0.097
+    ],
+    "offset_m": 0.217
+   },
+   "RightHandPinky2": {
+    "old_world": [
+     0.816,
+     1.475,
+     0.116
+    ],
+    "new_world": [
+     0.858,
+     1.432,
+     -0.097
+    ],
+    "offset_m": 0.221
+   }
+  },
+  "anim_translation_accessors_patched": 726,
+  "out": "/home/hatch/workspace/cape-pantera-round5/pantera/out/classic_V3_relocated_smooth.glb",
+  "bytes": 10045116,
+  "finger_weights": {
+   "LeftHandIndex1": {
+    "wsum": 27.4,
+    "dom": 0
+   },
+   "LeftHandIndex2": {
+    "wsum": 56.0,
+    "dom": 29
+   },
+   "LeftHandIndex3": {
+    "wsum": 61.1,
+    "dom": 72
+   },
+   "LeftHandMiddle1": {
+    "wsum": 6.9,
+    "dom": 0
+   },
+   "LeftHandMiddle2": {
+    "wsum": 64.4,
+    "dom": 50
+   },
+   "LeftHandMiddle3": {
+    "wsum": 73.0,
+    "dom": 77
+   },
+   "LeftHandRing1": {
+    "wsum": 3.8,
+    "dom": 0
+   },
+   "LeftHandRing2": {
+    "wsum": 83.1,
+    "dom": 43
+   },
+   "LeftHandRing3": {
+    "wsum": 97.2,
+    "dom": 99
+   },
+   "LeftHandPinky1": {
+    "wsum": 40.8,
+    "dom": 6
+   },
+   "LeftHandPinky2": {
+    "wsum": 101.0,
+    "dom": 161
+   },
+   "RightHandIndex1": {
+    "wsum": 16.7,
+    "dom": 0
+   },
+   "RightHandIndex2": {
+    "wsum": 49.7,
+    "dom": 28
+   },
+   "RightHandIndex3": {
+    "wsum": 60.6,
+    "dom": 74
+   },
+   "RightHandMiddle1": {
+    "wsum": 5.9,
+    "dom": 0
+   },
+   "RightHandMiddle2": {
+    "wsum": 64.9,
+    "dom": 53
+   },
+   "RightHandMiddle3": {
+    "wsum": 73.1,
+    "dom": 77
+   },
+   "RightHandRing1": {
+    "wsum": 4.1,
+    "dom": 0
+   },
+   "RightHandRing2": {
+    "wsum": 83.4,
+    "dom": 43
+   },
+   "RightHandRing3": {
+    "wsum": 97.6,
+    "dom": 98
+   },
+   "RightHandPinky1": {
+    "wsum": 40.9,
+    "dom": 7
+   },
+   "RightHandPinky2": {
+    "wsum": 101.9,
+    "dom": 162
+   }
+  },
+  "dead_joints": [],
+  "rest_max_diff_m": 1e-06
+ },
+ {
+  "attire": "snow_leopard",
+  "variant": "V3_relocated_smooth",
+  "candidate_verts": 1943,
+  "relocated": {
+   "LeftHandIndex1": {
+    "old_world": [
+     -0.828,
+     1.475,
+     0.029
+    ],
+    "new_world": [
+     -0.805,
+     1.432,
+     -0.018
+    ],
+    "offset_m": 0.068
+   },
+   "LeftHandIndex2": {
+    "old_world": [
+     -0.86,
+     1.475,
+     0.029
+    ],
+    "new_world": [
+     -0.87,
+     1.432,
+     -0.018
+    ],
+    "offset_m": 0.064
+   },
+   "LeftHandIndex3": {
+    "old_world": [
+     -0.887,
+     1.475,
+     0.029
+    ],
+    "new_world": [
+     -0.92,
+     1.432,
+     -0.018
+    ],
+    "offset_m": 0.072
+   },
+   "LeftHandMiddle1": {
+    "old_world": [
+     -0.825,
+     1.479,
+     0.057
+    ],
+    "new_world": [
+     -0.805,
+     1.432,
+     -0.046
+    ],
+    "offset_m": 0.115
+   },
+   "LeftHandMiddle2": {
+    "old_world": [
+     -0.858,
+     1.479,
+     0.057
+    ],
+    "new_world": [
+     -0.875,
+     1.432,
+     -0.046
+    ],
+    "offset_m": 0.115
+   },
+   "LeftHandMiddle3": {
+    "old_world": [
+     -0.884,
+     1.479,
+     0.057
+    ],
+    "new_world": [
+     -0.928,
+     1.432,
+     -0.046
+    ],
+    "offset_m": 0.122
+   },
+   "LeftHandRing1": {
+    "old_world": [
+     -0.813,
+     1.482,
+     0.09
+    ],
+    "new_world": [
+     -0.8,
+     1.432,
+     -0.073
+    ],
+    "offset_m": 0.171
+   },
+   "LeftHandRing2": {
+    "old_world": [
+     -0.84,
+     1.482,
+     0.09
+    ],
+    "new_world": [
+     -0.865,
+     1.432,
+     -0.073
+    ],
+    "offset_m": 0.173
+   },
+   "LeftHandRing3": {
+    "old_world": [
+     -0.861,
+     1.482,
+     0.09
+    ],
+    "new_world": [
+     -0.912,
+     1.432,
+     -0.073
+    ],
+    "offset_m": 0.178
+   },
+   "LeftHandPinky1": {
+    "old_world": [
+     -0.797,
+     1.474,
+     0.113
+    ],
+    "new_world": [
+     -0.795,
+     1.432,
+     -0.097
+    ],
+    "offset_m": 0.215
+   },
+   "LeftHandPinky2": {
+    "old_world": [
+     -0.813,
+     1.474,
+     0.113
+    ],
+    "new_world": [
+     -0.858,
+     1.432,
+     -0.097
+    ],
+    "offset_m": 0.219
+   },
+   "RightHandIndex1": {
+    "old_world": [
+     0.828,
+     1.475,
+     0.028
+    ],
+    "new_world": [
+     0.805,
+     1.432,
+     -0.018
+    ],
+    "offset_m": 0.067
+   },
+   "RightHandIndex2": {
+    "old_world": [
+     0.86,
+     1.475,
+     0.028
+    ],
+    "new_world": [
+     0.87,
+     1.432,
+     -0.018
+    ],
+    "offset_m": 0.064
+   },
+   "RightHandIndex3": {
+    "old_world": [
+     0.886,
+     1.475,
+     0.028
+    ],
+    "new_world": [
+     0.92,
+     1.432,
+     -0.018
+    ],
+    "offset_m": 0.072
+   },
+   "RightHandMiddle1": {
+    "old_world": [
+     0.827,
+     1.479,
+     0.059
+    ],
+    "new_world": [
+     0.805,
+     1.432,
+     -0.046
+    ],
+    "offset_m": 0.117
+   },
+   "RightHandMiddle2": {
+    "old_world": [
+     0.858,
+     1.479,
+     0.059
+    ],
+    "new_world": [
+     0.875,
+     1.432,
+     -0.046
+    ],
+    "offset_m": 0.116
+   },
+   "RightHandMiddle3": {
+    "old_world": [
+     0.885,
+     1.479,
+     0.059
+    ],
+    "new_world": [
+     0.928,
+     1.432,
+     -0.046
+    ],
+    "offset_m": 0.123
+   },
+   "RightHandRing1": {
+    "old_world": [
+     0.809,
+     1.481,
+     0.089
+    ],
+    "new_world": [
+     0.8,
+     1.432,
+     -0.073
+    ],
+    "offset_m": 0.169
+   },
+   "RightHandRing2": {
+    "old_world": [
+     0.834,
+     1.481,
+     0.089
+    ],
+    "new_world": [
+     0.865,
+     1.432,
+     -0.073
+    ],
+    "offset_m": 0.172
+   },
+   "RightHandRing3": {
+    "old_world": [
+     0.856,
+     1.481,
+     0.089
+    ],
+    "new_world": [
+     0.912,
+     1.432,
+     -0.073
+    ],
+    "offset_m": 0.178
+   },
+   "RightHandPinky1": {
+    "old_world": [
+     0.799,
+     1.475,
+     0.116
+    ],
+    "new_world": [
+     0.795,
+     1.432,
+     -0.097
+    ],
+    "offset_m": 0.217
+   },
+   "RightHandPinky2": {
+    "old_world": [
+     0.816,
+     1.475,
+     0.116
+    ],
+    "new_world": [
+     0.858,
+     1.432,
+     -0.097
+    ],
+    "offset_m": 0.221
+   }
+  },
+  "anim_translation_accessors_patched": 726,
+  "out": "/home/hatch/workspace/cape-pantera-round5/pantera/out/snow_leopard_V3_relocated_smooth.glb",
+  "bytes": 9464408,
+  "finger_weights": {
+   "LeftHandIndex1": {
+    "wsum": 27.4,
+    "dom": 0
+   },
+   "LeftHandIndex2": {
+    "wsum": 56.0,
+    "dom": 29
+   },
+   "LeftHandIndex3": {
+    "wsum": 61.1,
+    "dom": 72
+   },
+   "LeftHandMiddle1": {
+    "wsum": 6.9,
+    "dom": 0
+   },
+   "LeftHandMiddle2": {
+    "wsum": 64.4,
+    "dom": 50
+   },
+   "LeftHandMiddle3": {
+    "wsum": 73.0,
+    "dom": 77
+   },
+   "LeftHandRing1": {
+    "wsum": 3.8,
+    "dom": 0
+   },
+   "LeftHandRing2": {
+    "wsum": 83.1,
+    "dom": 43
+   },
+   "LeftHandRing3": {
+    "wsum": 97.2,
+    "dom": 99
+   },
+   "LeftHandPinky1": {
+    "wsum": 40.8,
+    "dom": 6
+   },
+   "LeftHandPinky2": {
+    "wsum": 101.0,
+    "dom": 161
+   },
+   "RightHandIndex1": {
+    "wsum": 16.7,
+    "dom": 0
+   },
+   "RightHandIndex2": {
+    "wsum": 49.7,
+    "dom": 28
+   },
+   "RightHandIndex3": {
+    "wsum": 60.6,
+    "dom": 74
+   },
+   "RightHandMiddle1": {
+    "wsum": 5.9,
+    "dom": 0
+   },
+   "RightHandMiddle2": {
+    "wsum": 64.9,
+    "dom": 53
+   },
+   "RightHandMiddle3": {
+    "wsum": 73.1,
+    "dom": 77
+   },
+   "RightHandRing1": {
+    "wsum": 4.1,
+    "dom": 0
+   },
+   "RightHandRing2": {
+    "wsum": 83.4,
+    "dom": 43
+   },
+   "RightHandRing3": {
+    "wsum": 97.6,
+    "dom": 98
+   },
+   "RightHandPinky1": {
+    "wsum": 40.9,
+    "dom": 7
+   },
+   "RightHandPinky2": {
+    "wsum": 101.9,
+    "dom": 162
+   }
+  },
+  "dead_joints": [],
+  "rest_max_diff_m": 1e-06
+ },
+ {
+  "attire": "crimson_rage",
+  "variant": "V3_relocated_smooth",
+  "candidate_verts": 1943,
+  "relocated": {
+   "LeftHandIndex1": {
+    "old_world": [
+     -0.828,
+     1.475,
+     0.029
+    ],
+    "new_world": [
+     -0.805,
+     1.432,
+     -0.018
+    ],
+    "offset_m": 0.068
+   },
+   "LeftHandIndex2": {
+    "old_world": [
+     -0.86,
+     1.475,
+     0.029
+    ],
+    "new_world": [
+     -0.87,
+     1.432,
+     -0.018
+    ],
+    "offset_m": 0.064
+   },
+   "LeftHandIndex3": {
+    "old_world": [
+     -0.887,
+     1.475,
+     0.029
+    ],
+    "new_world": [
+     -0.92,
+     1.432,
+     -0.018
+    ],
+    "offset_m": 0.072
+   },
+   "LeftHandMiddle1": {
+    "old_world": [
+     -0.825,
+     1.479,
+     0.057
+    ],
+    "new_world": [
+     -0.805,
+     1.432,
+     -0.046
+    ],
+    "offset_m": 0.115
+   },
+   "LeftHandMiddle2": {
+    "old_world": [
+     -0.858,
+     1.479,
+     0.057
+    ],
+    "new_world": [
+     -0.875,
+     1.432,
+     -0.046
+    ],
+    "offset_m": 0.115
+   },
+   "LeftHandMiddle3": {
+    "old_world": [
+     -0.884,
+     1.479,
+     0.057
+    ],
+    "new_world": [
+     -0.928,
+     1.432,
+     -0.046
+    ],
+    "offset_m": 0.122
+   },
+   "LeftHandRing1": {
+    "old_world": [
+     -0.813,
+     1.482,
+     0.09
+    ],
+    "new_world": [
+     -0.8,
+     1.432,
+     -0.073
+    ],
+    "offset_m": 0.171
+   },
+   "LeftHandRing2": {
+    "old_world": [
+     -0.84,
+     1.482,
+     0.09
+    ],
+    "new_world": [
+     -0.865,
+     1.432,
+     -0.073
+    ],
+    "offset_m": 0.173
+   },
+   "LeftHandRing3": {
+    "old_world": [
+     -0.861,
+     1.482,
+     0.09
+    ],
+    "new_world": [
+     -0.912,
+     1.432,
+     -0.073
+    ],
+    "offset_m": 0.178
+   },
+   "LeftHandPinky1": {
+    "old_world": [
+     -0.797,
+     1.474,
+     0.113
+    ],
+    "new_world": [
+     -0.795,
+     1.432,
+     -0.097
+    ],
+    "offset_m": 0.215
+   },
+   "LeftHandPinky2": {
+    "old_world": [
+     -0.813,
+     1.474,
+     0.113
+    ],
+    "new_world": [
+     -0.858,
+     1.432,
+     -0.097
+    ],
+    "offset_m": 0.219
+   },
+   "RightHandIndex1": {
+    "old_world": [
+     0.828,
+     1.475,
+     0.028
+    ],
+    "new_world": [
+     0.805,
+     1.432,
+     -0.018
+    ],
+    "offset_m": 0.067
+   },
+   "RightHandIndex2": {
+    "old_world": [
+     0.86,
+     1.475,
+     0.028
+    ],
+    "new_world": [
+     0.87,
+     1.432,
+     -0.018
+    ],
+    "offset_m": 0.064
+   },
+   "RightHandIndex3": {
+    "old_world": [
+     0.886,
+     1.475,
+     0.028
+    ],
+    "new_world": [
+     0.92,
+     1.432,
+     -0.018
+    ],
+    "offset_m": 0.072
+   },
+   "RightHandMiddle1": {
+    "old_world": [
+     0.827,
+     1.479,
+     0.059
+    ],
+    "new_world": [
+     0.805,
+     1.432,
+     -0.046
+    ],
+    "offset_m": 0.117
+   },
+   "RightHandMiddle2": {
+    "old_world": [
+     0.858,
+     1.479,
+     0.059
+    ],
+    "new_world": [
+     0.875,
+     1.432,
+     -0.046
+    ],
+    "offset_m": 0.116
+   },
+   "RightHandMiddle3": {
+    "old_world": [
+     0.885,
+     1.479,
+     0.059
+    ],
+    "new_world": [
+     0.928,
+     1.432,
+     -0.046
+    ],
+    "offset_m": 0.123
+   },
+   "RightHandRing1": {
+    "old_world": [
+     0.809,
+     1.481,
+     0.089
+    ],
+    "new_world": [
+     0.8,
+     1.432,
+     -0.073
+    ],
+    "offset_m": 0.169
+   },
+   "RightHandRing2": {
+    "old_world": [
+     0.834,
+     1.481,
+     0.089
+    ],
+    "new_world": [
+     0.865,
+     1.432,
+     -0.073
+    ],
+    "offset_m": 0.172
+   },
+   "RightHandRing3": {
+    "old_world": [
+     0.856,
+     1.481,
+     0.089
+    ],
+    "new_world": [
+     0.912,
+     1.432,
+     -0.073
+    ],
+    "offset_m": 0.178
+   },
+   "RightHandPinky1": {
+    "old_world": [
+     0.799,
+     1.475,
+     0.116
+    ],
+    "new_world": [
+     0.795,
+     1.432,
+     -0.097
+    ],
+    "offset_m": 0.217
+   },
+   "RightHandPinky2": {
+    "old_world": [
+     0.816,
+     1.475,
+     0.116
+    ],
+    "new_world": [
+     0.858,
+     1.432,
+     -0.097
+    ],
+    "offset_m": 0.221
+   }
+  },
+  "anim_translation_accessors_patched": 726,
+  "out": "/home/hatch/workspace/cape-pantera-round5/pantera/out/crimson_rage_V3_relocated_smooth.glb",
+  "bytes": 17625524,
+  "finger_weights": {
+   "LeftHandIndex1": {
+    "wsum": 27.4,
+    "dom": 0
+   },
+   "LeftHandIndex2": {
+    "wsum": 56.0,
+    "dom": 29
+   },
+   "LeftHandIndex3": {
+    "wsum": 61.1,
+    "dom": 72
+   },
+   "LeftHandMiddle1": {
+    "wsum": 6.9,
+    "dom": 0
+   },
+   "LeftHandMiddle2": {
+    "wsum": 64.4,
+    "dom": 50
+   },
+   "LeftHandMiddle3": {
+    "wsum": 73.0,
+    "dom": 77
+   },
+   "LeftHandRing1": {
+    "wsum": 3.8,
+    "dom": 0
+   },
+   "LeftHandRing2": {
+    "wsum": 83.1,
+    "dom": 43
+   },
+   "LeftHandRing3": {
+    "wsum": 97.2,
+    "dom": 99
+   },
+   "LeftHandPinky1": {
+    "wsum": 40.8,
+    "dom": 6
+   },
+   "LeftHandPinky2": {
+    "wsum": 101.0,
+    "dom": 161
+   },
+   "RightHandIndex1": {
+    "wsum": 16.7,
+    "dom": 0
+   },
+   "RightHandIndex2": {
+    "wsum": 49.7,
+    "dom": 28
+   },
+   "RightHandIndex3": {
+    "wsum": 60.6,
+    "dom": 74
+   },
+   "RightHandMiddle1": {
+    "wsum": 5.9,
+    "dom": 0
+   },
+   "RightHandMiddle2": {
+    "wsum": 64.9,
+    "dom": 53
+   },
+   "RightHandMiddle3": {
+    "wsum": 73.1,
+    "dom": 77
+   },
+   "RightHandRing1": {
+    "wsum": 4.1,
+    "dom": 0
+   },
+   "RightHandRing2": {
+    "wsum": 83.4,
+    "dom": 43
+   },
+   "RightHandRing3": {
+    "wsum": 97.6,
+    "dom": 98
+   },
+   "RightHandPinky1": {
+    "wsum": 40.9,
+    "dom": 7
+   },
+   "RightHandPinky2": {
+    "wsum": 101.9,
+    "dom": 162
+   }
+  },
+  "dead_joints": [],
+  "rest_max_diff_m": 1e-06
+ },
+ {
+  "attire": "bronze",
+  "variant": "V3_relocated_smooth",
+  "candidate_verts": 1943,
+  "relocated": {
+   "LeftHandIndex1": {
+    "old_world": [
+     -0.828,
+     1.475,
+     0.029
+    ],
+    "new_world": [
+     -0.805,
+     1.432,
+     -0.018
+    ],
+    "offset_m": 0.068
+   },
+   "LeftHandIndex2": {
+    "old_world": [
+     -0.86,
+     1.475,
+     0.029
+    ],
+    "new_world": [
+     -0.87,
+     1.432,
+     -0.018
+    ],
+    "offset_m": 0.064
+   },
+   "LeftHandIndex3": {
+    "old_world": [
+     -0.887,
+     1.475,
+     0.029
+    ],
+    "new_world": [
+     -0.92,
+     1.432,
+     -0.018
+    ],
+    "offset_m": 0.072
+   },
+   "LeftHandMiddle1": {
+    "old_world": [
+     -0.825,
+     1.479,
+     0.057
+    ],
+    "new_world": [
+     -0.805,
+     1.432,
+     -0.046
+    ],
+    "offset_m": 0.115
+   },
+   "LeftHandMiddle2": {
+    "old_world": [
+     -0.858,
+     1.479,
+     0.057
+    ],
+    "new_world": [
+     -0.875,
+     1.432,
+     -0.046
+    ],
+    "offset_m": 0.115
+   },
+   "LeftHandMiddle3": {
+    "old_world": [
+     -0.884,
+     1.479,
+     0.057
+    ],
+    "new_world": [
+     -0.928,
+     1.432,
+     -0.046
+    ],
+    "offset_m": 0.122
+   },
+   "LeftHandRing1": {
+    "old_world": [
+     -0.813,
+     1.482,
+     0.09
+    ],
+    "new_world": [
+     -0.8,
+     1.432,
+     -0.073
+    ],
+    "offset_m": 0.171
+   },
+   "LeftHandRing2": {
+    "old_world": [
+     -0.84,
+     1.482,
+     0.09
+    ],
+    "new_world": [
+     -0.865,
+     1.432,
+     -0.073
+    ],
+    "offset_m": 0.173
+   },
+   "LeftHandRing3": {
+    "old_world": [
+     -0.861,
+     1.482,
+     0.09
+    ],
+    "new_world": [
+     -0.912,
+     1.432,
+     -0.073
+    ],
+    "offset_m": 0.178
+   },
+   "LeftHandPinky1": {
+    "old_world": [
+     -0.797,
+     1.474,
+     0.113
+    ],
+    "new_world": [
+     -0.795,
+     1.432,
+     -0.097
+    ],
+    "offset_m": 0.215
+   },
+   "LeftHandPinky2": {
+    "old_world": [
+     -0.813,
+     1.474,
+     0.113
+    ],
+    "new_world": [
+     -0.858,
+     1.432,
+     -0.097
+    ],
+    "offset_m": 0.219
+   },
+   "RightHandIndex1": {
+    "old_world": [
+     0.828,
+     1.475,
+     0.028
+    ],
+    "new_world": [
+     0.805,
+     1.432,
+     -0.018
+    ],
+    "offset_m": 0.067
+   },
+   "RightHandIndex2": {
+    "old_world": [
+     0.86,
+     1.475,
+     0.028
+    ],
+    "new_world": [
+     0.87,
+     1.432,
+     -0.018
+    ],
+    "offset_m": 0.064
+   },
+   "RightHandIndex3": {
+    "old_world": [
+     0.886,
+     1.475,
+     0.028
+    ],
+    "new_world": [
+     0.92,
+     1.432,
+     -0.018
+    ],
+    "offset_m": 0.072
+   },
+   "RightHandMiddle1": {
+    "old_world": [
+     0.827,
+     1.479,
+     0.059
+    ],
+    "new_world": [
+     0.805,
+     1.432,
+     -0.046
+    ],
+    "offset_m": 0.117
+   },
+   "RightHandMiddle2": {
+    "old_world": [
+     0.858,
+     1.479,
+     0.059
+    ],
+    "new_world": [
+     0.875,
+     1.432,
+     -0.046
+    ],
+    "offset_m": 0.116
+   },
+   "RightHandMiddle3": {
+    "old_world": [
+     0.885,
+     1.479,
+     0.059
+    ],
+    "new_world": [
+     0.928,
+     1.432,
+     -0.046
+    ],
+    "offset_m": 0.123
+   },
+   "RightHandRing1": {
+    "old_world": [
+     0.809,
+     1.481,
+     0.089
+    ],
+    "new_world": [
+     0.8,
+     1.432,
+     -0.073
+    ],
+    "offset_m": 0.169
+   },
+   "RightHandRing2": {
+    "old_world": [
+     0.834,
+     1.481,
+     0.089
+    ],
+    "new_world": [
+     0.865,
+     1.432,
+     -0.073
+    ],
+    "offset_m": 0.172
+   },
+   "RightHandRing3": {
+    "old_world": [
+     0.856,
+     1.481,
+     0.089
+    ],
+    "new_world": [
+     0.912,
+     1.432,
+     -0.073
+    ],
+    "offset_m": 0.178
+   },
+   "RightHandPinky1": {
+    "old_world": [
+     0.799,
+     1.475,
+     0.116
+    ],
+    "new_world": [
+     0.795,
+     1.432,
+     -0.097
+    ],
+    "offset_m": 0.217
+   },
+   "RightHandPinky2": {
+    "old_world": [
+     0.816,
+     1.475,
+     0.116
+    ],
+    "new_world": [
+     0.858,
+     1.432,
+     -0.097
+    ],
+    "offset_m": 0.221
+   }
+  },
+  "anim_translation_accessors_patched": 726,
+  "out": "/home/hatch/workspace/cape-pantera-round5/pantera/out/bronze_V3_relocated_smooth.glb",
+  "bytes": 17498008,
+  "finger_weights": {
+   "LeftHandIndex1": {
+    "wsum": 27.4,
+    "dom": 0
+   },
+   "LeftHandIndex2": {
+    "wsum": 56.0,
+    "dom": 29
+   },
+   "LeftHandIndex3": {
+    "wsum": 61.1,
+    "dom": 72
+   },
+   "LeftHandMiddle1": {
+    "wsum": 6.9,
+    "dom": 0
+   },
+   "LeftHandMiddle2": {
+    "wsum": 64.4,
+    "dom": 50
+   },
+   "LeftHandMiddle3": {
+    "wsum": 73.0,
+    "dom": 77
+   },
+   "LeftHandRing1": {
+    "wsum": 3.8,
+    "dom": 0
+   },
+   "LeftHandRing2": {
+    "wsum": 83.1,
+    "dom": 43
+   },
+   "LeftHandRing3": {
+    "wsum": 97.2,
+    "dom": 99
+   },
+   "LeftHandPinky1": {
+    "wsum": 40.8,
+    "dom": 6
+   },
+   "LeftHandPinky2": {
+    "wsum": 101.0,
+    "dom": 161
+   },
+   "RightHandIndex1": {
+    "wsum": 16.7,
+    "dom": 0
+   },
+   "RightHandIndex2": {
+    "wsum": 49.7,
+    "dom": 28
+   },
+   "RightHandIndex3": {
+    "wsum": 60.6,
+    "dom": 74
+   },
+   "RightHandMiddle1": {
+    "wsum": 5.9,
+    "dom": 0
+   },
+   "RightHandMiddle2": {
+    "wsum": 64.9,
+    "dom": 53
+   },
+   "RightHandMiddle3": {
+    "wsum": 73.1,
+    "dom": 77
+   },
+   "RightHandRing1": {
+    "wsum": 4.1,
+    "dom": 0
+   },
+   "RightHandRing2": {
+    "wsum": 83.4,
+    "dom": 43
+   },
+   "RightHandRing3": {
+    "wsum": 97.6,
+    "dom": 98
+   },
+   "RightHandPinky1": {
+    "wsum": 40.9,
+    "dom": 7
+   },
+   "RightHandPinky2": {
+    "wsum": 101.9,
+    "dom": 162
+   }
+  },
+  "dead_joints": [],
+  "rest_max_diff_m": 1e-06
+ }
+]

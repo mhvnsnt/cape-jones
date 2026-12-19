@@ -69,15 +69,19 @@ def face_forward(src, frame, travel=None):
 
 KEYJ = ['Hips', 'LeftUpLeg', 'LeftLeg', 'LeftFoot', 'RightUpLeg', 'RightLeg', 'RightFoot', 'LeftArm', 'LeftForeArm',
         'LeftHand', 'RightArm', 'RightForeArm', 'RightHand', 'Head']
-def pose_feats(src, frames):
+def pose_feats(src, frames, head=False):
     out = []
     for f in frames:
         j = joints(src, f, KEYJ); h = j['Hips']
-        out.append(np.concatenate([j[n] - h for n in KEYJ[1:]]))
+        v = [j[n] - h for n in KEYJ[1:]]
+        if head:   # where he's looking counts too (an idle that looks around must loop to the same gaze)
+            m = src.matrix_world.to_3x3() @ src.pose.bones['Head'].matrix.to_3x3()
+            v.append(np.array(m.col[2]) * 0.4)
+        out.append(np.concatenate(v))
     return np.array(out)
 
-def best_loop(src, a0, a1, lmin, lmax):
-    fr = list(range(a0, a1, 2)); F = pose_feats(src, fr); best = (1e9, None)
+def best_loop(src, a0, a1, lmin, lmax, head=False):
+    fr = list(range(a0, a1, 2)); F = pose_feats(src, fr, head); best = (1e9, None)
     for i, fa in enumerate(fr):
         for k in range(i + 1, len(fr)):
             L = fr[k] - fa
@@ -103,6 +107,18 @@ def bake(tgt, src, src_frames, dst_frames, ref_frames=None):
         spb = src.pose.bones[s_]; c = src.pose.bones[R.CH[s_]]
         d = ((sw @ c.head) - (sw @ spb.head)).normalized()
         return (sw.to_3x3() @ src.pose.bones['Spine2'].matrix.to_3x3()).inverted() @ d
+    # FACING FIX (Dec 18, Marq: "both his feet facing to the right ... and his head facing to the left ... like a
+    # hieroglyphic"). Torso, head and hands copy the source's rotation FROM ITS REST POSE; limbs copy bone directions.
+    # CMU subjects often stand turned away from the way their own T-pose faced (140_06 stands ~87 deg off it), so the
+    # rest-relative bones carried that turn while the direction-copied legs did not: hips, chest and head ended up
+    # 90 deg off his feet. Fix: put the difference between the source's rest facing and his rest facing into the
+    # rest-relative mapping, so every bone agrees on which way he faces. check_3d (F) fails any twist that comes back.
+    def rest_yaw(o, l, r):
+        w = o.matrix_world; d = (w @ o.data.bones[l].head_local) - (w @ o.data.bones[r].head_local)
+        f = d.cross(Vector((0, 0, 1))); return math.atan2(f.x, -f.y)
+    dyaw = rest_yaw(src, 'LeftUpLeg', 'RightUpLeg') - rest_yaw(tgt, 'thigh_L', 'thigh_R')
+    RZ = Matrix.Rotation(dyaw, 3, 'Z')
+    print('REST FACING OFFSET', src.name, round(math.degrees(dyaw), 1))
     ref = {}
     for s_ in DELTA_DIR:
         acc = Vector((0, 0, 0))
@@ -123,7 +139,7 @@ def bake(tgt, src, src_frames, dst_frames, ref_frames=None):
                     sd = rc @ (q @ (rc_rest.inverted() @ trest))
                 Rm = trest.rotation_difference(sd).to_matrix() @ rest_w.to_3x3()
             else:
-                sr = (sw @ spb.bone.matrix_local).to_3x3(); sp = (sw @ spb.matrix).to_3x3(); Rm = (sp @ sr.inverted()) @ rest_w.to_3x3()
+                sr = (sw @ spb.bone.matrix_local).to_3x3(); sp = (sw @ spb.matrix).to_3x3(); Rm = (sp @ sr.inverted()) @ RZ @ rest_w.to_3x3()
             pos = tw @ tpb.head
             if t == "pelvis": pos = tgt_h0 + ((sw @ spb.head) - src_h0) * ratio
             tpb.matrix = tw.inverted() @ (Matrix.Translation(pos) @ Rm.to_4x4()); bpy.context.view_layer.update()
@@ -141,7 +157,7 @@ def fcurves(act):
         for st in l.strips:
             for cb in st.channelbags: out += list(cb.fcurves)
     return out
-def bake_clip(name, src, f0, f1, act_name, inplace=False, loop=False, face=True, ref_frames=None):
+def bake_clip(name, src, f0, f1, act_name, inplace=False, loop=False, face=True, ref_frames=None, seam=8):
     if face:   # face the rig's forward at the clip's own first frame (people turn during long takes)
         src.rotation_euler.z = 0.0; bpy.context.view_layer.update(); face_forward(src, f0)
     tgt.animation_data_create(); act = bpy.data.actions.new(act_name); act.use_fake_user = True
@@ -179,7 +195,7 @@ def bake_clip(name, src, f0, f1, act_name, inplace=False, loop=False, face=True,
             ks = fc.keyframe_points; n = len(ks)
             if n < 6: continue
             first = ks[0].co[1]; last = ks[n - 1].co[1]; d = first - last
-            blend = min(8, n // 3)
+            blend = min(seam, n // 3)
             for i in range(blend):
                 w = (i + 1) / blend; k = ks[n - blend + i]
                 k.co[1] += d * w; k.handle_left[1] = k.handle_right[1] = k.co[1]
@@ -199,13 +215,85 @@ print('WALK loop', wa, wb, 'pose error', round(float(d), 4))
 bake_clip('02_01', src, wa, wb, 'walk_cmu_02_01', inplace=True, loop=True, face=False)
 src.hide_viewport = True
 
-# ---------- IDLE: 140_06, the upright opening (f1-197). The subject crouches from ~f200 on and never stands
-# back up (anims/show/cape-jones/SOURCES.md, docs/research/CAPE-IDLE-RECUT-2026-10-24.md), so only this span is an idle.
+# ---------- LOOK source: 40_10 "wait for bus" (Dec 18, Marq: "a clean, realistic, standing there, idle stance, movement,
+# breathing, looking around, blinking"). A man standing and waiting, hands down, feet planted, who looks one way down
+# the street and then the other (the head turns ~50 deg each way off his chest) while his weight settles.
+# The standing span is f4660-f5228 (hands down, neither foot moves more than 6 cm). The loop is the seam-cleanest
+# 3.5-4.7 s cut, judged on pose AND gaze, closed with a 1 s turn back so the look doesn't snap.
+# In the game only its neck/head motion is used (the look layer): its body slouches with the head hung and the
+# elbows back, which pushed the cape's collar edge 5 cm off its pins (check_3d over-stretch 2.0x). His body idle
+# is 137_41 below (upright, arms relaxed, cape 1.07x).
+src = import_bvh('40_10')
+d, (ia, ib) = best_loop(src, 4660, 5228, 420, 566, head=True)
+print('IDLE loop 40_10', ia, ib, 'pose+gaze error', round(float(d), 4))
+bake_clip('40_10', src, ia, ib, 'idle_cmu_40_10', inplace=True, loop=True, seam=30)
+src.hide_viewport = True
+# The game splits this take in two layers (the standard idle + "look" layering): his BODY idles on every track
+# except neck and head, and the neck/head tracks play as an additive LOOK layer now and then, so he isn't
+# whipping his head every 4 s. The additive reference is the frame where his gaze lines up with his chest.
+def gaze_offsets(act_name):
+    tgt.animation_data.action = bpy.data.actions[act_name]; tw = tgt.matrix_world; out = []
+    for f in range(1, clips[act_name]['frames'] + 1):
+        sc.frame_set(f); bpy.context.view_layer.update()
+        h = (tw @ tgt.pose.bones['head'].matrix).to_3x3() @ Vector((0, 0, 1))
+        c = (tw @ tgt.pose.bones['chest'].matrix).to_3x3() @ Vector((0, 0, 1))
+        d = math.degrees(math.atan2(h.x, -h.y) - math.atan2(c.x, -c.y)); out.append((d + 180) % 360 - 180)
+    return out
+g = gaze_offsets('idle_cmu_40_10')
+clips['idle_cmu_40_10']['look_ref_frame'] = int(np.argmin(np.abs(g)))          # 0-based clip frame
+clips['idle_cmu_40_10']['look_layer_bones'] = ['neck_1', 'neck_2', 'head']
+clips['idle_cmu_40_10']['gaze_deg'] = [round(x, 1) for x in g]
+print('LOOK ref frame', clips['idle_cmu_40_10']['look_ref_frame'], 'gaze range', round(min(g)), round(max(g)))
+
+# ---------- IDLE (the world's body idle): 137_41 "Strong Man Wait", an upright hero stance, weight on both feet,
+# arms relaxed at his sides. The calm span f2320-f2880 (feet planted, hands down). The game strips its neck/head
+# tracks and plays 40_10's look layer over it.
+src = import_bvh('137_41')
+d, (ia, ib) = best_loop(src, 2320, 2900, 400, 580, head=True)
+print('IDLE loop 137_41', ia, ib, 'pose+gaze error', round(float(d), 4))
+bake_clip('137_41', src, ia, ib, 'idle_cmu_137_41', inplace=True, loop=True, seam=30)
+src.hide_viewport = True
+
+# ---------- IDLE (old): 140_06, the upright opening (f1-197). The subject crouches from ~f200 on and never stands
+# back up (anims/show/cape-jones/SOURCES.md, docs/research/CAPE-IDLE-RECUT-2026-10-24.md). Kept (facing fixed) as
+# a still "hold" idle.
 src = import_bvh('140_06')
 d, (ia, ib) = best_loop(src, 1, 197, 120, 196)
 print('IDLE loop 140_06', ia, ib, 'pose error', round(float(d), 4))
 bake_clip('140_06', src, ia, ib, 'idle_cmu_140_06', inplace=True, loop=True)
 src.hide_viewport = True
+
+# ---------- BREATHE: an additive layer the game plays over every clip (THREE.AnimationUtils.makeClipAdditive).
+# Mocap markers don't catch breathing, so it's keyed here like an animator keys it: one breath every 4.4 s
+# (about 14 a minute, a calm man standing), chest and upper spine rise back a degree on the inhale, the
+# collarbones lift, the neck gives the chest's rise back so the head stays level. Frame 1 is the rest pose,
+# so the layer adds nothing at the bottom of the exhale.
+def breathe_layer():
+    tgt.animation_data_create(); act = bpy.data.actions.new('breathe_layer'); act.use_fake_user = True
+    tgt.animation_data.action = act
+    for pb in tgt.pose.bones: pb.matrix_basis.identity()
+    tw = tgt.matrix_world
+    def local_axis(bn, axis_w):
+        return ((tw @ tgt.data.bones[bn].matrix_local).to_3x3().inverted() @ axis_w).normalized()
+    def tilt(bn, toward, deg):   # axis that swings the bone's tail toward a world direction
+        b = tgt.data.bones[bn]; d = (tw.to_3x3() @ (b.tail_local - b.head_local)).normalized()
+        return local_axis(bn, d.cross(toward).normalized()), math.radians(deg)
+    back, up = Vector((0, 1, 0)), Vector((0, 0, 1))      # his forward is -Y
+    parts = [tilt('spine_2', back, 0.6), tilt('chest', back, 1.1), tilt('neck_1', -back, 1.2),
+             tilt('clavicle_L', up, 1.8), tilt('clavicle_R', up, 1.8)]
+    names = ['spine_2', 'chest', 'neck_1', 'clavicle_L', 'clavicle_R']
+    N = 132
+    for f in range(0, N + 1, 3):
+        b = 0.5 - 0.5 * math.cos(2 * math.pi * f / N)
+        b = b ** 0.8 if f < N * 0.45 else b              # inhale a touch quicker than the exhale
+        for nm, (ax, ang) in zip(names, parts):
+            pb = tgt.pose.bones[nm]; pb.rotation_quaternion = Quaternion(ax, ang * b)
+            pb.keyframe_insert('rotation_quaternion', frame=f + 1)
+    for pb in tgt.pose.bones: pb.matrix_basis.identity()
+    clips['breathe_layer'] = {'action': 'breathe_layer', 'source': 'keyed (retarget_cmu_clips.py breathe_layer)',
+                              'frames': N + 1, 'fps': 30, 'additive': True, 'period_s': N / 30,
+                              'layer_bones': names}
+breathe_layer()
 
 # ---------- PRESS: a real right-arm raise to point the remote: hand forward at shoulder height,
 # arm reaching out (not a salute over the head), searched in every CMU take here.
@@ -254,7 +342,7 @@ for o in list(bpy.data.objects):
     if o.type == 'ARMATURE' and o is not tgt: bpy.data.objects.remove(o, do_unlink=True)
 for o in bpy.data.objects:
     if o.type == 'MESH': o.hide_viewport = False
-tgt.animation_data.action = [a for a in bpy.data.actions if a.name.startswith('idle_cmu')][0]
+tgt.animation_data.action = bpy.data.actions['idle_cmu_40_10']   # which action is active in the .blend only (the game picks clips by name)
 bpy.ops.wm.save_as_mainfile(filepath=OUT_BLEND, compress=False)
 json.dump(clips, open(OUT_JSON, 'w'), indent=1)
 print('CLIPS', json.dumps(clips))

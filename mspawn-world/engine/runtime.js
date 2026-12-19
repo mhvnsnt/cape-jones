@@ -51,7 +51,7 @@ function nodeTexturePlugin(decode) {
   });
 }
 
-export async function createWorld({ base, view = '3d', decodeImage = null }) {
+export async function createWorld({ base, view = '3d', decodeImage = null, variant = null }) {
   const L = makeLoader(base);
   const cfg = yamlLoad(await L.text('world.yaml'));
   const scene = new THREE.Scene();
@@ -97,6 +97,12 @@ export async function createWorld({ base, view = '3d', decodeImage = null }) {
       const l = r.light, s = new THREE.SpotLight(col(l.color), l.intensity, l.distance, l.angle_deg * Math.PI / 360, l.penumbra, 2);
       s.position.set(...l.at); s.target.position.set(...l.target); node.add(s, s.target); obj.light = s;
     }
+    // point lights (porch lanterns etc.): lights: [{type: point, at, color, intensity, distance}]
+    for (const l of r.lights || []) {
+      if (l.type !== 'point') continue;
+      const p = new THREE.PointLight(col(l.color), l.intensity, l.distance ?? 0, 2); p.position.set(...l.at); node.add(p);
+      (obj.lights ||= []).push(p);
+    }
     if (r.kind === 'sky') {
       scene.background = col(r.color);
       obj.light = new THREE.HemisphereLight(col(r.ambient.color), col('#0B0A10'), r.ambient.intensity); node.add(obj.light);
@@ -106,6 +112,7 @@ export async function createWorld({ base, view = '3d', decodeImage = null }) {
       node.add(gltf.scene);
       obj.gltf = gltf; obj.clips = {};
       if (r.cloth) obj.cloth = JSON.parse(await L.text(r.cloth));   // cloth spec (engine/cloth.js)
+      if (r.face) obj.face = JSON.parse(await L.text(r.face));      // blink lids (tools/build_face_lids.mjs)
       for (const a of gltf.animations) obj.clips[a.name] = a;
       gltf.scene.traverse((o) => {
         if (o.name) obj.nodes[o.name] = o;
@@ -117,16 +124,23 @@ export async function createWorld({ base, view = '3d', decodeImage = null }) {
     }
     if (r.body === 'static') {
       node.updateMatrixWorld(true);
+      const skip = new Set(r.no_collide || []);          // pieces he passes through or that span an opening (door frame, siding)
       node.traverse((o) => {
         if (!o.isMesh || !o.visible) return;
+        for (let p = o; p && p !== node; p = p.parent) if (skip.has(p.name)) return;
         const b = new THREE.Box3().setFromObject(o);
         if (b.max.y > 0.2 && b.min.y < 0.9) world.colliders.push(b);
       });
     }
   }
 
+  // variants (world.yaml variants:): e.g. open_front = the sitcom-set gag, the house with no front wall
+  const hidden = new Set((variant && cfg.variants?.[variant]?.hide) || []);
+  world.variant = variant;
   for (const id of cfg.objects) {
+    if (hidden.has(id)) continue;
     const row = yamlLoad(await L.text(`objects/${id}.yaml`));
+    if (row.views && !row.views.includes(view)) continue;
     const obj = { id, row, node: new THREE.Group(), state: {}, parts: {}, nodes: {}, script: null };
     obj.node.name = id;
     await build(obj);
@@ -167,6 +181,7 @@ export async function createWorld({ base, view = '3d', decodeImage = null }) {
     // draw one frame: scene -> the color key grade for the light he's under -> screen
     render(renderer, camera) {
       pass ||= makeGradePass(THREE, renderer);
+      for (const o of Object.values(world.objects)) o.script?.beforeRender?.(o.ctx, camera);   // e.g. the front wall fades when it's between the camera and him
       pass.render(world.scene, camera, world.grader.blend(world.state.grade));
     },
     input(ev) { input.onInput(simCtx, ev); },
