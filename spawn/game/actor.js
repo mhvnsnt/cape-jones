@@ -2,16 +2,21 @@ import {stored,morph} from 'lib/motion/stored'
 import {play,pose,stop} from 'lib/motion'
 import {model} from './jones'
 const rig=stored(model,{holds:[]})
-const tracks=['idle','walk','run','wave','talk_gesture','react_laugh'].map(name=>rig.motion(name))
+// Default locomotion is the UNHUNCHED r7 pose/rig (owner Dec 19 2026):
+// idle_default_r7 / walk_default_r7 upright, arms down. The hunched
+// bent-arm campy walk is a selectable OPTION only (campy_hunched_walk,
+// exact saved clip), never the default. Model: spawn/quality/walkfix GLB.
+const tracks=['idle_default_ik','walk_default_ik','run_r7','wave_r7','talk_gesture_r7','react_laugh_r7','campy_hunched_walk','campy_hunched_idle'].map(name=>rig.motion(name))
 // animation.extras.cj_speed_mps & final key times in Marq's file
 export const speeds=[0,1.216,2.66]
 let current=-1,remote=null,blinkAt=0,person=null
-export function perform(p,act,amount,dt,stuck){
+export function perform(p,act,amount,dt,stuck,campy){
+ if(campy&&act===1)act=6;else if(campy&&act===0)act=7
  const j=p.jones,now=time.now
  if(person!==p){person=p;current=-1;blinkAt=now+2+3*Math.random()}
  if(act!==current||act===1||act===2){
   if(current>=0&&current!==act)stop(p,tracks[current],.25)
-  play(p,tracks[act],{fade:current<0?0:.25,rate:act===1?amount*30/32:act===2?amount*30/22:30/119})
+  play(p,tracks[act],{fade:current<0?0:.25,rate:act===1||act===6?amount*30/32:act===2?amount*30/22:30/119})
   current=act;j.act=act
  }
  if(!rig.bones)return
