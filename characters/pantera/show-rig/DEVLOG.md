@@ -67,3 +67,12 @@ Marq 20:52: dancers Velvet/Roxie/Sable concept art + rigs, more Brotherman rigs,
 ## Round 6 wave 3 — composite Jones arms/legs + clean plate (Dec 18, 2026)
 
 Jones 2D arms/legs reaction from segmented existing plate art (rig-pose material searched, none matched plate scale/grade, transplant would regress): recoil fling, point+brace+jab, both-arms-up punchline, shoulder to 132deg, brace step 42px. Clean lot plate streak residual 6.06->-0.07. Composite 93->95 proof-backed. Video production/pantera-show/test-shot-05-swap-round6/pantera-swap-scene-round6.mp4, existing SFX, owner voice placeholder.
+
+
+## Round 6 wave 4 — brow/lip-sync/cape cloth + final GLB (Dec 18, 2026)
+
+Brow morphs raise/frown/sad + expression combos, lip-sync placeholder timing on existing Ep1 SFX (no generated voice, owner voice placeholder), cape vertex collision drape + bone-grid PBD clothsim: attachment penetration idle 46.9->15.2% walk 47.5->13.3% run 39.2->15.3% talk 50->19%, free cape ~0%. Sparse morphs verified three.js GLTFLoader (58 clips, Body 13 morphs). Walk fix applied onto final GLB: campy walk exact + walk_default_r6 + idle_default_r6, 61 clips total. Cape cloth 91->94 mouth 96->97 rig 93 motion 96. Video proof/cape-jones-round6-proof.mp4.
+
+## Round 6 totals (waves 1-4 landed rapid, Marq 21:19 pace law)
+
+Pantera attires 100 rig 97 motion 94 swaps 94 composite 95. Cape rig 93 motion 96 cloth/cape 94 mouth/blinks 97. Dancers 70 Brotherman 75. Remaining: talk/run wrist follow-up, fist tearing absolute, Leo thumb, dancers generated-concept quality (free unlimited route per Marq 21:42, never paid-gated), Leopard single-file + Spawn code copy await Marq plain yes.

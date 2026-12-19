@@ -1,0 +1,282 @@
+{
+ "source": "/home/hatch/workspace/cape-pantera-round5/cape-tripo/cape-jones-tripo-rigged-round5.glb",
+ "output": "/home/hatch/workspace/cape-pantera-round6/cape-tripo/cape-jones-tripo-rigged-round6.glb",
+ "size_bytes": 23516536,
+ "sha256": "deaea9f4889e5e895492262b9fb1bb4025fa5ad97120b97656a102e5e4ca6e1b",
+ "animations_total": 58,
+ "animations_added": [
+  "brow_raise_r6",
+  "brow_frown_r6",
+  "brow_sad_r6",
+  "expr_surprised_r6",
+  "expr_angry_r6",
+  "expr_sad_r6",
+  "lipsync_placeholder_r6",
+  "brow_viseme_talk_r6",
+  "idle_r6_clothsim",
+  "walk_clean_r6_clothsim",
+  "run_r6_clothsim",
+  "talk_gesture_r6_clothsim"
+ ],
+ "round5_clips_preserved": "all 46 channels identical except body weights channels padded 10->13 values/frame (zero brow weights) in: viseme_A_r5, viseme_E_r5, viseme_I_r5, viseme_O_r5, viseme_U_r5, viseme_MBP_r5, viseme_FV_r5, viseme_S_r5, smile_cheek_r5, viseme_sequence_r5, talk_morphs_r5",
+ "original_binary_prefix_preserved": true,
+ "morph_names_body": [
+  "viseme_A",
+  "viseme_E",
+  "viseme_I",
+  "viseme_O",
+  "viseme_U",
+  "viseme_MBP",
+  "viseme_FV",
+  "viseme_S",
+  "smile",
+  "cheek_raise",
+  "brow_raise",
+  "brow_frown",
+  "brow_sad"
+ ],
+ "brow_morphs": {
+  "brow_raise": {
+   "verts_moved_gt_0.02mm": 3214,
+   "max_delta_mm": 12.98,
+   "mean_delta_moved_mm": 2.55,
+   "landmark_delta_mm": {
+    "brow_inner_L": [
+     0.0,
+     8.27,
+     -1.29
+    ],
+    "brow_inner_R": [
+     0.0,
+     8.47,
+     -1.32
+    ],
+    "brow_mid_L": [
+     0.0,
+     12.28,
+     -1.93
+    ],
+    "brow_mid_R": [
+     0.0,
+     12.63,
+     -1.98
+    ],
+    "brow_outer_L": [
+     0.0,
+     7.61,
+     -1.17
+    ],
+    "brow_outer_R": [
+     0.0,
+     7.53,
+     -1.15
+    ],
+    "glabella": [
+     0.0,
+     2.81,
+     -0.43
+    ],
+    "eye_L": [
+     0.0,
+     1.25,
+     -0.12
+    ]
+   },
+   "brow_mid_height_above_eye_mm": [
+    26.9,
+    39.2
+   ],
+   "inner_brow_separation_mm": [
+    41.4,
+    41.4
+   ]
+  },
+  "brow_frown": {
+   "verts_moved_gt_0.02mm": 2220,
+   "max_delta_mm": 12.55,
+   "mean_delta_moved_mm": 1.41,
+   "landmark_delta_mm": {
+    "brow_inner_L": [
+     -5.94,
+     -10.83,
+     -0.4
+    ],
+    "brow_inner_R": [
+     5.97,
+     -10.9,
+     -0.5
+    ],
+    "brow_mid_L": [
+     -2.02,
+     -3.66,
+     -0.33
+    ],
+    "brow_mid_R": [
+     1.96,
+     -3.39,
+     -0.32
+    ],
+    "brow_outer_L": [
+     -0.02,
+     1.92,
+     -0.0
+    ],
+    "brow_outer_R": [
+     0.02,
+     1.94,
+     -0.0
+    ],
+    "glabella": [
+     2.32,
+     -5.56,
+     2.53
+    ],
+    "eye_L": [
+     -0.14,
+     -0.78,
+     -0.02
+    ]
+   },
+   "brow_mid_height_above_eye_mm": [
+    26.9,
+    23.2
+   ],
+   "inner_brow_separation_mm": [
+    41.4,
+    29.4
+   ]
+  },
+  "brow_sad": {
+   "verts_moved_gt_0.02mm": 2235,
+   "max_delta_mm": 10.47,
+   "mean_delta_moved_mm": 1.26,
+   "landmark_delta_mm": {
+    "brow_inner_L": [
+     -3.47,
+     9.83,
+     -0.99
+    ],
+    "brow_inner_R": [
+     3.48,
+     9.82,
+     -1.0
+    ],
+    "brow_mid_L": [
+     -1.18,
+     2.74,
+     -0.34
+    ],
+    "brow_mid_R": [
+     1.14,
+     2.66,
+     -0.33
+    ],
+    "brow_outer_L": [
+     -0.01,
+     -4.95,
+     -0.0
+    ],
+    "brow_outer_R": [
+     0.01,
+     -4.96,
+     -0.0
+    ],
+    "glabella": [
+     1.35,
+     3.83,
+     -0.39
+    ],
+    "eye_L": [
+     -0.08,
+     -0.11,
+     -0.02
+    ]
+   },
+   "brow_mid_height_above_eye_mm": [
+    26.9,
+    29.6
+   ],
+   "inner_brow_separation_mm": [
+    41.4,
+    34.4
+   ]
+  }
+ },
+ "cape_drape_morph": {
+  "verts_moved_gt_0.02mm": 6454,
+  "max_delta_mm": 100.0,
+  "mean_delta_moved_mm": 41.8,
+  "attachment_verts_moved": 5008,
+  "free_cape_verts_moved": 1446,
+  "method": "per-vertex push-out to body surface+4mm, worst case over sampled idle/walk/talk/run capepush poses, mapped to bind space via inverse skin rotation, 3 passes, Laplacian smoothed, collar pinned within 35-80mm of neck axis, free cape bind y<1.12 untouched"
+ },
+ "pbd": [
+  {
+   "collision_pushes": 6086,
+   "max_push_mm": 4.0,
+   "clip": "idle_r6_clothsim",
+   "source": "idle_r5_capepush",
+   "frames": 120,
+   "particle_deviation_from_authored_mm": {
+    "mean": 2.7,
+    "p95": 10.4,
+    "max": 55.0
+   }
+  },
+  {
+   "collision_pushes": 1514,
+   "max_push_mm": 4.0,
+   "clip": "walk_clean_r6_clothsim",
+   "source": "walk_clean_r5_capepush",
+   "frames": 33,
+   "particle_deviation_from_authored_mm": {
+    "mean": 1.7,
+    "p95": 5.2,
+    "max": 10.7
+   }
+  },
+  {
+   "collision_pushes": 682,
+   "max_push_mm": 4.0,
+   "clip": "run_r6_clothsim",
+   "source": "run_r5_capepush",
+   "frames": 23,
+   "particle_deviation_from_authored_mm": {
+    "mean": 2.8,
+    "p95": 6.5,
+    "max": 27.6
+   }
+  },
+  {
+   "collision_pushes": 6278,
+   "max_push_mm": 4.0,
+   "clip": "talk_gesture_r6_clothsim",
+   "source": "talk_gesture_r5_capepush",
+   "frames": 120,
+   "particle_deviation_from_authored_mm": {
+    "mean": 2.6,
+    "p95": 8.9,
+    "max": 55.0
+   }
+  }
+ ],
+ "lipsync": {
+  "clip": "lipsync_placeholder_r6",
+  "placeholder_line": "Cape Jones stands for the city!",
+  "audio_source": "/home/hatch/workspace/cape-jones-ep01-roughcut/CJEP01_PURPLE_LOT_cut_v2_tight_sfx.mp4",
+  "audio_segment_s": [
+   0,
+   4
+  ],
+  "onsets_s": [
+   0.22,
+   0.85,
+   1.2,
+   1.58,
+   2.07,
+   2.5,
+   3.25
+  ],
+  "generated_voice": false
+ }
+}
