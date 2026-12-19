@@ -29,7 +29,7 @@
    "approved": "2026-12-18 11:28 CT",
    "by": "Marq's ask (the 3D idle), built Dec 18",
    "words": "when you have him standing idle, you have both his feet facing to the right and both his arms facing to the right and his head facing to the left. It's like he's squashed, like a hieroglyphic squashed ... He needs a clean, realistic, standing there, idle stance, movement, breathing, looking around, blinking",
-   "what": "check_3d section F: standing, feet, hips, chest and head face the way he faces (from each bone's bind pose); chest stacks on hips; head lines up with the chest between looks and never turns past 70 deg; the breathing layer runs; he looks around and blinks with lids built for this exact GLB. Self-test --break twist (his upper body turned 87 deg off his feet, the old bug) must fail. Locked the turn it was built; his look at it is still to come."
+   "what": "check_3d section F: standing, feet, hips, chest and head face the way he faces (from each bone's bind pose); chest stacks on hips; head lines up with the chest between looks and never turns past 70 deg; the breathing layer runs; he looks around and blinks with lids built for this exact GLB. Self-test --break twist (his upper body turned 87 deg off his feet, the old bug) must fail. Locked the turn it was built; his look at it is still to come. Raised Dec 18 evening: the chest stands over the hips (forward lean <= 10 deg; the first 137_41 cut bent 20 deg forward for 2 s of each loop), self-test --break hunch."
   },
   {
    "approved": "2026-12-18 11:28 CT",
@@ -64,7 +64,7 @@
    "need(worst('stretch') < 1.25, `E no over-stretch (max ${worst('stretch').toFixed(2)}x)`);",
    "need(worst('hemY') < pelvisY * 0.6, `E hem stays down, no ride-up (hem ${worst('hemY').toFixed(3)} m vs hips ${pelvisY.toFixed(3)} m)`);",
    "need(spread('walk') + spread('turn') > 0.03, `E cape moves with the walk and turn (hem swing ${((spread('walk') + spread('turn')) * 100).toFixed(1)} cm)`);",
-   "for (const b of ['elbow', 'harms', 'cape', 'twist']) {",
+   "for (const b of ['elbow', 'harms', 'cape', 'twist', 'hunch']) {",
    "if (r.status === 0) { console.error(`FAIL self-test: gate did not catch --break ${b}`); console.error('3D GATE: FAIL'); process.exit(1); }",
    "need(worst.feet <= 30, `F idle feet point the way he faces (worst ${worst.feet.toFixed(1)} deg <= 30)`);",
    "need(worst.pelvis <= 20 && worst.chest <= 20, `F idle hips and chest face the way he faces (hips ${worst.pelvis.toFixed(1)}, chest ${worst.chest.toFixed(1)} deg <= 20)`);",
@@ -75,7 +75,9 @@
    "need(!!cj.breatheA && cj.breatheA.isRunning() && cj.breatheA.getEffectiveWeight() > 0.5 && cj.breatheA.getClip().tracks.length >= 3, 'F idle breathing layer runs');",
    "need(!!face && face.glb_sha1 === sha, `F blink lids were built for this GLB (face json ${face?.glb_sha1?.slice(0, 8)} vs glb ${sha.slice(0, 8)})`);",
    "need(!!cj.lids && lidMax > 0.95 && blinks >= 2, `F idle blinks, lids close fully (${blinks} blinks, lid max ${lidMax.toFixed(2)})`);",
-   "if (BREAK === 'twist') {   // the Dec 18 hieroglyph: everything above the hips turned 87 deg off the feet (world up)"
+   "if (BREAK === 'twist') {   // the Dec 18 hieroglyph: everything above the hips turned 87 deg off the feet (world up)",
+   "if (BREAK === 'hunch') {   // the first 137_41 cut: chest bent 20 deg forward over the hips for 2 s of every loop",
+   "need(worst.lean <= 10, `F idle stands up straight: chest over the hips, no hunch (lean ${worst.lean.toFixed(1)} deg <= 10)`);"
   ],
   "mspawn-world/tools/check_grade.mjs": [
    "q(s0.warm >= 0.75, `A ${tag} sodium: lit frame reads warm (${(s0.warm * 100).toFixed(0)}% >= 75%)`),",

@@ -65,6 +65,10 @@ const breakPose = () => {
   if (BREAK === 'twist') {   // the Dec 18 hieroglyph: everything above the hips turned 87 deg off the feet (world up)
     const pw = N.spine_1.parent.getWorldQuaternion(new THREE.Quaternion()), r = new THREE.Quaternion().setFromAxisAngle(new THREE.Vector3(0, 1, 0), 1.52);
     N.spine_1.quaternion.premultiply(pw.clone().invert().multiply(r).multiply(pw)); }
+  if (BREAK === 'hunch') {   // the first 137_41 cut: chest bent 20 deg forward over the hips for 2 s of every loop
+    const nx = new THREE.Vector3(1, 0, 0).applyQuaternion(cj.node.getWorldQuaternion(new THREE.Quaternion()));
+    const pw = N.spine_1.parent.getWorldQuaternion(new THREE.Quaternion()), r = new THREE.Quaternion().setFromAxisAngle(nx, 0.35);
+    N.spine_1.quaternion.premultiply(pw.clone().invert().multiply(r).multiply(pw)); }
   if (BREAK) cj.node.updateMatrixWorld(true);
 };
 let reach = null;
@@ -157,7 +161,7 @@ need(spread('walk') + spread('turn') > 0.03, `E cape moves with the walk and tur
     const v = localFwd[b].clone().applyQuaternion(wq).applyQuaternion(nq.invert()); return Math.atan2(v.x, v.z) * 180 / Math.PI; };
   const wrap = (a) => ((a + 540) % 360) - 180;
   game.input({ move: { x: 0, z: 0 } });
-  const st = cj.state; let worst = { feet: 0, pelvis: 0, chest: 0, chestPelvis: 0, headRest: 0, headLook: 0 }, looks = 0, wasLook = false, blinks = 0, wasShut = false, lidMax = 0;
+  const st = cj.state; let worst = { feet: 0, pelvis: 0, chest: 0, chestPelvis: 0, headRest: 0, headLook: 0, lean: 0 }, looks = 0, wasLook = false, blinks = 0, wasShut = false, lidMax = 0;
   for (let i = 0; i < 360; i++) {
     game.step(1 / 30); breakPose();
     if (i < 45) continue;                                     // settle out of the press
@@ -165,6 +169,8 @@ need(spread('walk') + spread('turn') > 0.03, `E cape moves with the walk and tur
     worst.feet = Math.max(worst.feet, Math.abs(fl), Math.abs(fr));
     worst.pelvis = Math.max(worst.pelvis, Math.abs(p)); worst.chest = Math.max(worst.chest, Math.abs(c));
     worst.chestPelvis = Math.max(worst.chestPelvis, Math.abs(wrap(c - p)));
+    { cj.node.getWorldQuaternion(nq); const d = N.chest.getWorldPosition(new THREE.Vector3()).sub(N.pelvis.getWorldPosition(new THREE.Vector3())).applyQuaternion(nq.invert());
+      worst.lean = Math.max(worst.lean, Math.abs(Math.atan2(d.z, d.y) * 180 / Math.PI)); }   // chest over the hips, side view
     if (st.lookT < 0) worst.headRest = Math.max(worst.headRest, Math.abs(h)); else worst.headLook = Math.max(worst.headLook, Math.abs(h));
     const lk = st.lookT >= 0; if (lk && !wasLook) looks++; wasLook = lk;
     const lid = cj.lids ? cj.lids.morphTargetInfluences[0] : 0; lidMax = Math.max(lidMax, lid);
@@ -174,6 +180,7 @@ need(spread('walk') + spread('turn') > 0.03, `E cape moves with the walk and tur
   need(worst.feet <= 30, `F idle feet point the way he faces (worst ${worst.feet.toFixed(1)} deg <= 30)`);
   need(worst.pelvis <= 20 && worst.chest <= 20, `F idle hips and chest face the way he faces (hips ${worst.pelvis.toFixed(1)}, chest ${worst.chest.toFixed(1)} deg <= 20)`);
   need(worst.chestPelvis <= 20, `F idle chest stacks on the hips (twist ${worst.chestPelvis.toFixed(1)} deg <= 20)`);
+  need(worst.lean <= 10, `F idle stands up straight: chest over the hips, no hunch (lean ${worst.lean.toFixed(1)} deg <= 10)`);
   need(worst.headRest <= 15, `F idle head faces with the chest between looks (${worst.headRest.toFixed(1)} deg <= 15)`);
   need(worst.headLook <= 70, `F idle look stays in a neck's range (${worst.headLook.toFixed(1)} deg <= 70)`);
   need(looks >= 1, `F idle looks around (${looks} look(s) in 10.5 s)`);
@@ -190,7 +197,7 @@ if (fail.length) { for (const m of fail) console.error('FAIL ' + m); console.err
 // self-test: the gate has to catch each of round 1's faults
 if (!BREAK) {
   const { spawnSync } = await import('node:child_process');
-  for (const b of ['elbow', 'harms', 'cape', 'twist']) {
+  for (const b of ['elbow', 'harms', 'cape', 'twist', 'hunch']) {
     const r = spawnSync(process.execPath, [fileURLToPath(import.meta.url), '--break', b], { encoding: 'utf8' });
     if (r.status === 0) { console.error(`FAIL self-test: gate did not catch --break ${b}`); console.error('3D GATE: FAIL'); process.exit(1); }
     console.log(`ok   self-test: gate catches ${b} (${(r.stderr.match(/^FAIL .*/gm) || []).length} checks fail)`);

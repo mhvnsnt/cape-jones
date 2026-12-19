@@ -56,9 +56,15 @@ def joints(src, f, names):
     sw = src.matrix_world
     return {n: np.array(sw @ src.pose.bones[n].head) for n in names}
 
-def face_forward(src, frame, travel=None):
-    """Rotate the source about Z so it faces the rig's forward (-Y). travel: use the walking direction."""
-    if travel is None:
+def face_forward(src, frame, travel=None, span=None):
+    """Rotate the source about Z so it faces the rig's forward (-Y). travel: use the walking direction.
+    span (f0, f1): use the hips' mean facing over the span, so an idle that sways its hips faces straight on average."""
+    if travel is None and span is not None:
+        fwd = np.zeros(3)
+        for f in range(span[0], span[1] + 1, 10):
+            j = joints(src, f, ['LeftUpLeg', 'RightUpLeg']); v = np.cross(j['LeftUpLeg'] - j['RightUpLeg'], [0, 0, 1.0])
+            fwd += v / np.linalg.norm(v)
+    elif travel is None:
         j = joints(src, frame, ['LeftUpLeg', 'RightUpLeg'])
         left = j['LeftUpLeg'] - j['RightUpLeg']; fwd = np.cross(left, [0, 0, 1.0])
     else:
@@ -158,8 +164,9 @@ def fcurves(act):
             for cb in st.channelbags: out += list(cb.fcurves)
     return out
 def bake_clip(name, src, f0, f1, act_name, inplace=False, loop=False, face=True, ref_frames=None, seam=8):
-    if face:   # face the rig's forward at the clip's own first frame (people turn during long takes)
-        src.rotation_euler.z = 0.0; bpy.context.view_layer.update(); face_forward(src, f0)
+    if face:   # face the rig's forward at the clip's own first frame (people turn during long takes);
+        # face='mean': the hips' average facing over the clip (idles that sway their hips)
+        src.rotation_euler.z = 0.0; bpy.context.view_layer.update(); face_forward(src, f0, span=(f0, f1) if face == 'mean' else None)
     tgt.animation_data_create(); act = bpy.data.actions.new(act_name); act.use_fake_user = True
     tgt.animation_data.action = act
     sf = list(range(f0, f1 + 1, STEP)); df = list(range(1, len(sf) + 1))
@@ -246,12 +253,19 @@ clips['idle_cmu_40_10']['gaze_deg'] = [round(x, 1) for x in g]
 print('LOOK ref frame', clips['idle_cmu_40_10']['look_ref_frame'], 'gaze range', round(min(g)), round(max(g)))
 
 # ---------- IDLE (the world's body idle): 137_41 "Strong Man Wait", an upright hero stance, weight on both feet,
-# arms relaxed at his sides. The calm span f2320-f2880 (feet planted, hands down). The game strips its neck/head
-# tracks and plays 40_10's look layer over it.
+# arms relaxed at his sides. The span f2745-f2895: hands down, feet planted in the same stance as the first cut,
+# hips steady (within 3 deg), chest over the hips (lean 0-4 deg). A short body loop; the breathing and look layers
+# and the blinks ride on top of it, so it doesn't read as a loop. Spans tried and why they lost:
+#   f2320-f2900 (first cut): a 2 s forward bend at f2470-f2740 (chest 20 deg, head 24 deg) read as a hunch;
+#   f2740-f3135: the hips swing 30 deg through a weight shift (chest 21.7 deg off his facing);
+#   f840-f1150: right foot set back, the cape hem wraps around that shin (cloth stretch 2.06x);
+#   f200-f840: the whole body turns 56 deg in place; f1150-f1800: the left hand comes up; f4150+: hands on hips
+#   (bad with the remote in his hand). check_3d F gates the facing and, now, the chest lean.
+# Faced by the hips' mean over the span. The game strips its neck/head tracks and plays 40_10's look layer over it.
 src = import_bvh('137_41')
-d, (ia, ib) = best_loop(src, 2320, 2900, 400, 580, head=True)
+d, (ia, ib) = best_loop(src, 2745, 2895, 110, 150, head=True)
 print('IDLE loop 137_41', ia, ib, 'pose+gaze error', round(float(d), 4))
-bake_clip('137_41', src, ia, ib, 'idle_cmu_137_41', inplace=True, loop=True, seam=30)
+bake_clip('137_41', src, ia, ib, 'idle_cmu_137_41', inplace=True, loop=True, seam=30, face='mean')
 src.hide_viewport = True
 
 # ---------- IDLE (old): 140_06, the upright opening (f1-197). The subject crouches from ~f200 on and never stands
