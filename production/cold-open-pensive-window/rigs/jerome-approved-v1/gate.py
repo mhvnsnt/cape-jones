@@ -168,6 +168,52 @@ check('HAND/WRIST every frame gap/overlap/pivot (permanent floor)',
       f'{len(wrist_rows)} hand-frames, max pivot err {max(r[2] for r in wrist_rows)}, '
       f'max gap {max(r[3] for r in wrist_rows)}px, min overlap {min(r[4] for r in wrist_rows)}px, bad={wrist_bad[:6]}')
 
+# WRIST SILHOUETTE GATE (boss 2026-12-19 13:25 reject: fat detached
+# wrist / meat-watch band passed gap gate). Raised floor: combined
+# forearm+hand silhouette sampled across wrist every frame - width at
+# wrist must not bulge past forearm width above it, centreline must not
+# jump across the joint, no wrist disc underlap may exist.
+check('no wrist disc underlap', not any(k.startswith('wrist') for k in spec['underlaps']),
+      f"underlaps={sorted(spec['underlaps'])}")
+def _profile_check(i):
+    pose = proof.pose_at(i / 12.0)
+    W, ang = rig.transforms(pose)
+    out = []
+    for side in ('L', 'R'):
+        fo = rig.SPEC['pieces'][f'forearm_{side}']; S = rig.SPEC['scale']
+        wrist = rig.apply(W[f'forearm_{side}'], fo['joints']['wrist']) * S
+        elbow = rig.apply(W[f'forearm_{side}'], fo['pivot']) * S
+        axis = wrist - elbow; axis = axis / np.linalg.norm(axis)
+        perp = np.array([-axis[1], axis[0]])
+        canvas = tuple(rig.SPEC['canvas'])
+        def mask(name, M):
+            lay = rig.warp_layer(rig.load(name), M, canvas)
+            m = np.zeros((canvas[1], canvas[0]), bool)
+            if lay is not None:
+                l, (x0, y0, x1, y1) = lay; m[y0:y1, x0:x1] = l[..., 3] > 128
+            return m
+        mm = mask(f'forearm_{side}', W[f'forearm_{side}']) | mask(f"hand_{getattr(pose, f'hand_{side}')}", W[f'hand_{side}'])
+        ys, xs = np.where(mm); pts = np.stack([xs, ys], 1).astype(float)
+        rel = pts - wrist; along = rel @ axis; across = rel @ perp
+        prof = {}
+        for t in (-20, -12, -6, 0, 6):
+            m = np.abs(along - t) < 2.5
+            lo, hi = np.percentile(across[m], [1, 99])
+            prof[t] = (float(hi - lo), float((hi + lo) / 2))
+        bulge = max(prof[t][0] for t in (-6, 0)) - prof[-20][0]
+        jump = abs(prof[0][1] - prof[-12][1])
+        out.append((i, side, round(bulge, 1), round(jump, 1), round(prof[0][0], 1)))
+    return out
+with _mp.Pool(4) as _pool:
+    prof_rows = [r for rows in _pool.map(_profile_check, range(72)) for r in rows]
+prof_bad = [r for r in prof_rows if r[2] > 3 or r[3] > 3 or not (26 <= r[4] <= 40)]
+check('WRIST SILHOUETTE bulge/centreline/width every frame (raised floor)',
+      not prof_bad,
+      f'{len(prof_rows)} hand-frames, max bulge {max(r[2] for r in prof_rows)}px, '
+      f'max centre jump {max(r[3] for r in prof_rows)}px, wrist width '
+      f'{min(r[4] for r in prof_rows)}-{max(r[4] for r in prof_rows)}px, bad={prof_bad[:6]}')
+
+
 def _proof_check(i):
     c = rig.render_character(proof.pose_at(i / 12.0)); al = c[..., 3] > 128
     lab, n = ndimage.label(al)
