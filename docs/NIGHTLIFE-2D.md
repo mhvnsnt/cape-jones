@@ -40,3 +40,27 @@ layout data + owner save knowledge, redraw as ORIGINAL 2D.
    redrawn original 2D, patterns screen-fixed.
 5. Vibes: crowd silhouettes, light beams, haze, bass-pulse scale beats.
 Every piece: existing Cape Jones material first, proof video/picture, land main.
+
+## No blockers (owner law, Dec 18 21:39 CST)
+Any stopper/blockage: research the top-level industry-standard way to surpass it,
+execute the workaround same session, never just note blocked/wasn't done. In
+AGENTS.md, handoff docs, all repos, rules/laws.
+
+## GTA VI engine/missions material — lawful routes researched Dec 18
+Community RAGE 9 tooling exists and expects YOUR OWN copy (no keys/files shipped):
+- Two-Play/openRAGE (Rust, Linux/Win/Mac, pushed Dec 19 2026): browse/extract
+  RPF9 archives, map in 3D, models+textures+animations, metadata/text as XML,
+  cutscenes/scripts; keys read at runtime from own executable.
+- Ahmet-Dedeler/awesome-gta6-reverse-engineering: index of RPF9 explorers
+  (PercyStar/Percy6Stars Linux, SixNG CLI glTF export, OpenRPF9), TTPF texture
+  and ADAT/AWC audio decoders, format docs. Clean-room, own-copy only.
+- GTA V route for practice/parallel material: CodeWalker + Sollumz (Blender),
+  OpenIV/RPFView, keys from own GTA5.exe.
+Exact next steps: (1) owner Xbox copy stays on console — extraction needs the
+game files on a computer: PC release when it lands, or his own console files via
+lawful backup route; agents prep tooling now (clone/build openRAGE + SixNG on
+this VM, test on GTA V files if held). (2) Missions/scripts/cutscene data come
+out as XML/text via openRAGE once files are present; translate structure, pacing,
+lighting (timecycle) and layouts into original 2D. (3) Until files land, held
+save/catalogue/layout data + save knowledge drive the 2D renditions — work never
+waits on the extraction step. No pirated downloads, no leaked builds, no keys.
