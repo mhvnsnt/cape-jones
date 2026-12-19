@@ -12,3 +12,8 @@ layer in `characters/shared-rigs/finger-rig/`.
 Remaining Wave 2: other 56 character banks (total 57 + common, 358 MB),
 landed per character as cast needs them, not bulk. Known defect: 0x64
 clips can pose crumpled; no guessed rotation ships.
+
+Wave 2b landed 2026-12-19: next cast bank `dncrotsm.arc` (5,446,560 B,
+dance/idol movement for the dancers) + `../move-data/dncmot.bin`, `dnc.mvl`,
+decoded move table 2,183/2,183 resolved. Detail, counts and Pantera-baked
+proof video: `DNC-BANK-2026-12-19.md`, `dnc-bank-manifest.json`, `proof-dnc/`.

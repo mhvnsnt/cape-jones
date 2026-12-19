@@ -1,0 +1,973 @@
+{
+ "schema": "cape-jones-dnc-movelist-mvl/1",
+ "count": 138,
+ "note": "Display name+command as in dnc.mvl; no motbin move_id field, not joined by guess.",
+ "entries": [
+  {
+   "mvl_index": 0,
+   "display_name_en": "Rage Art",
+   "command_en": "During Rage ",
+   "display_name_jp": "レイジアーツ",
+   "command_jp": "レイジ中に "
+  },
+  {
+   "mvl_index": 1,
+   "display_name_en": "Rage Drive 1",
+   "command_en": "During Rage  during hit ",
+   "display_name_jp": "レイジドライブ(１)",
+   "command_jp": "レイジ中に  ヒット時 "
+  },
+  {
+   "mvl_index": 2,
+   "display_name_en": "Rage Drive 2",
+   "command_en": "During Rage While crouching  during hit ",
+   "display_name_jp": "レイジドライブ(２)",
+   "command_jp": "レイジ中に しゃがんだ状態で  ヒット時 "
+  },
+  {
+   "mvl_index": 3,
+   "display_name_en": "Left Point to C Uprock Hit",
+   "command_en": "",
+   "display_name_jp": "ポイントL～C・アップロックヒット",
+   "command_jp": ""
+  },
+  {
+   "mvl_index": 4,
+   "display_name_en": "Left Point to C Uprock Clap",
+   "command_en": "",
+   "display_name_jp": "ポイントL～C・アップロッククラップ",
+   "command_jp": ""
+  },
+  {
+   "mvl_index": 5,
+   "display_name_en": "Left Point to C Uprock Swing",
+   "command_en": "",
+   "display_name_jp": "ポイントL～C・アップロックスイング",
+   "command_jp": ""
+  },
+  {
+   "mvl_index": 6,
+   "display_name_en": "Right Point to High Five",
+   "command_en": "",
+   "display_name_jp": "ポイントR～ハイタッチ",
+   "command_jp": ""
+  },
+  {
+   "mvl_index": 7,
+   "display_name_en": "Right Point to Left Twist",
+   "command_en": "",
+   "display_name_jp": "ポイントR～ツイストL",
+   "command_jp": ""
+  },
+  {
+   "mvl_index": 8,
+   "display_name_en": "Right Middle Shift",
+   "command_en": "",
+   "display_name_jp": "ミドルシフトR",
+   "command_jp": ""
+  },
+  {
+   "mvl_index": 9,
+   "display_name_en": "Double Swing",
+   "command_en": "",
+   "display_name_jp": "ダブルスイング",
+   "command_jp": ""
+  },
+  {
+   "mvl_index": 10,
+   "display_name_en": "C Uprock Hit",
+   "command_en": "",
+   "display_name_jp": "C・アップロックヒット",
+   "command_jp": ""
+  },
+  {
+   "mvl_index": 11,
+   "display_name_en": "C Uprock Clap",
+   "command_en": "",
+   "display_name_jp": "C・アップロッククラップ",
+   "command_jp": ""
+  },
+  {
+   "mvl_index": 12,
+   "display_name_en": "C Uprock Swing",
+   "command_en": "",
+   "display_name_jp": "C・アップロックスイング",
+   "command_jp": ""
+  },
+  {
+   "mvl_index": 13,
+   "display_name_en": "Hopping",
+   "command_en": "",
+   "display_name_jp": "ホッピング",
+   "command_jp": ""
+  },
+  {
+   "mvl_index": 14,
+   "display_name_en": "Axe Aerial",
+   "command_en": "",
+   "display_name_jp": "アックスエアリアル",
+   "command_jp": ""
+  },
+  {
+   "mvl_index": 15,
+   "display_name_en": "Double Axe Aerial",
+   "command_en": "",
+   "display_name_jp": "アックスエアリアル・ダブル",
+   "command_jp": ""
+  },
+  {
+   "mvl_index": 16,
+   "display_name_en": "Elbow Beat",
+   "command_en": "",
+   "display_name_jp": "ビートエルボー",
+   "command_jp": ""
+  },
+  {
+   "mvl_index": 17,
+   "display_name_en": "Touchdown Raiz",
+   "command_en": "",
+   "display_name_jp": "タッチダウンライズ",
+   "command_jp": ""
+  },
+  {
+   "mvl_index": 18,
+   "display_name_en": "Touchdown Raiz to Buffalo",
+   "command_en": "",
+   "display_name_jp": "タッチダウンライズ～バッファロー",
+   "command_jp": ""
+  },
+  {
+   "mvl_index": 19,
+   "display_name_en": "Twist and Shout",
+   "command_en": "",
+   "display_name_jp": "ツイストコンボ",
+   "command_jp": ""
+  },
+  {
+   "mvl_index": 20,
+   "display_name_en": "C Krump",
+   "command_en": " (or while rising )",
+   "display_name_jp": "C・クランプ",
+   "command_jp": " (or 立ち途中に )"
+  },
+  {
+   "mvl_index": 21,
+   "display_name_en": "C Krump Special",
+   "command_en": " (or while rising ) during hit  during hit  during hit ",
+   "display_name_jp": "C・クランプ・スペシャル",
+   "command_jp": " (or 立ち途中に ) ヒット時  ヒット時  ヒット時 "
+  },
+  {
+   "mvl_index": 22,
+   "display_name_en": "Punking Twirl",
+   "command_en": "",
+   "display_name_jp": "パンキング・トゥエル",
+   "command_jp": ""
+  },
+  {
+   "mvl_index": 23,
+   "display_name_en": "Punking Marionette",
+   "command_en": "",
+   "display_name_jp": "パンキング・マリオネット",
+   "command_jp": ""
+  },
+  {
+   "mvl_index": 24,
+   "display_name_en": "Down Step",
+   "command_en": "",
+   "display_name_jp": "ダウンステップ",
+   "command_jp": ""
+  },
+  {
+   "mvl_index": 25,
+   "display_name_en": "Waacking",
+   "command_en": "",
+   "display_name_jp": "ワッキング",
+   "command_jp": ""
+  },
+  {
+   "mvl_index": 26,
+   "display_name_en": "C Windmill",
+   "command_en": "",
+   "display_name_jp": "C・ウィンドミル",
+   "command_jp": ""
+  },
+  {
+   "mvl_index": 27,
+   "display_name_en": "Double C Windmill",
+   "command_en": "",
+   "display_name_jp": "C・ウィンドミル・ダブル",
+   "command_jp": ""
+  },
+  {
+   "mvl_index": 28,
+   "display_name_en": "C Windmill to Air Tracks",
+   "command_en": " in time with the rhythm ",
+   "display_name_jp": "C・ウィンドミル～エアートラックス",
+   "command_jp": " リズム良く "
+  },
+  {
+   "mvl_index": 29,
+   "display_name_en": "C Windmill to Air Tracks to Chair",
+   "command_en": " in time with the rhythm ",
+   "display_name_jp": "C・ウィンドミル～エアートラックス～チェアー",
+   "command_jp": " リズム良く "
+  },
+  {
+   "mvl_index": 30,
+   "display_name_en": "C Uprock Touch",
+   "command_en": "",
+   "display_name_jp": "C・アップロックタッチ",
+   "command_jp": ""
+  },
+  {
+   "mvl_index": 31,
+   "display_name_en": "Left Twist",
+   "command_en": "",
+   "display_name_jp": "ツイストL",
+   "command_jp": ""
+  },
+  {
+   "mvl_index": 32,
+   "display_name_en": "Double Twist",
+   "command_en": "",
+   "display_name_jp": "ダブルツイスト",
+   "command_jp": ""
+  },
+  {
+   "mvl_index": 33,
+   "display_name_en": "Left Point to C Uprock Hit",
+   "command_en": "During Left Twist ",
+   "display_name_jp": "ポイントL～C・アップロックヒット",
+   "command_jp": "ツイストL中に "
+  },
+  {
+   "mvl_index": 34,
+   "display_name_en": "Left Point to C Uprock Clap",
+   "command_en": "During Left Twist ",
+   "display_name_jp": "ポイントL～C・アップロッククラップ",
+   "command_jp": "ツイストL中に "
+  },
+  {
+   "mvl_index": 35,
+   "display_name_en": "Left Point to C Uprock Swing",
+   "command_en": "During Left Twist ",
+   "display_name_jp": "ポイントL～C・アップロックスイング",
+   "command_jp": "ツイストL中に "
+  },
+  {
+   "mvl_index": 36,
+   "display_name_en": "Back Elbow",
+   "command_en": "During Left Twist ",
+   "display_name_jp": "ビハインドエルボー",
+   "command_jp": "ツイストL中に "
+  },
+  {
+   "mvl_index": 37,
+   "display_name_en": "Left Twist to Axe Heel",
+   "command_en": "During Left Twist ",
+   "display_name_jp": "ツイストL～アックスヒール",
+   "command_jp": "ツイストL中に "
+  },
+  {
+   "mvl_index": 38,
+   "display_name_en": "Left Twist to Scoot",
+   "command_en": "During Left Twist ",
+   "display_name_jp": "ツイストL～スクート",
+   "command_jp": "ツイストL中に "
+  },
+  {
+   "mvl_index": 39,
+   "display_name_en": "C Uprock Hit",
+   "command_en": "During Left Twist ",
+   "display_name_jp": "C・アップロックヒット",
+   "command_jp": "ツイストL中に "
+  },
+  {
+   "mvl_index": 40,
+   "display_name_en": "C Uprock Clap",
+   "command_en": "During Left Twist ",
+   "display_name_jp": "C・アップロッククラップ",
+   "command_jp": "ツイストL中に "
+  },
+  {
+   "mvl_index": 41,
+   "display_name_en": "C Uprock Swing",
+   "command_en": "During Left Twist ",
+   "display_name_jp": "C・アップロックスイング",
+   "command_jp": "ツイストL中に "
+  },
+  {
+   "mvl_index": 42,
+   "display_name_en": "Coffee Grinder to Scoot",
+   "command_en": "During Left Twist ",
+   "display_name_jp": "C・グラインダー～スクート",
+   "command_jp": "ツイストL中に "
+  },
+  {
+   "mvl_index": 43,
+   "display_name_en": "Left Twist to Right Twist",
+   "command_en": "During Left Twist in time with the rhythm ",
+   "display_name_jp": "ツイストL～ツイストR",
+   "command_jp": "ツイストL中に リズム良く "
+  },
+  {
+   "mvl_index": 44,
+   "display_name_en": "Left Twist to Double Twist",
+   "command_en": "During Left Twist in time with the rhythm ",
+   "display_name_jp": "ツイストL～ダブルツイスト",
+   "command_jp": "ツイストL中に リズム良く "
+  },
+  {
+   "mvl_index": 45,
+   "display_name_en": "Step Up",
+   "command_en": "During Right Twist ",
+   "display_name_jp": "アップステップ",
+   "command_jp": "ツイストR中に "
+  },
+  {
+   "mvl_index": 46,
+   "display_name_en": "Right Twist to Left Twist",
+   "command_en": "During Right Twist in time with the rhythm ",
+   "display_name_jp": "ツイストR～ツイストL",
+   "command_jp": "ツイストR中に リズム良く "
+  },
+  {
+   "mvl_index": 47,
+   "display_name_en": "Coffee Grinder to Scoot",
+   "command_en": "",
+   "display_name_jp": "C・グラインダー～スクート",
+   "command_jp": ""
+  },
+  {
+   "mvl_index": 48,
+   "display_name_en": "Aerial Arc",
+   "command_en": "",
+   "display_name_jp": "エアアーク",
+   "command_jp": ""
+  },
+  {
+   "mvl_index": 49,
+   "display_name_en": "Hands Up",
+   "command_en": "",
+   "display_name_jp": "パームアップ",
+   "command_jp": ""
+  },
+  {
+   "mvl_index": 50,
+   "display_name_en": "Circle Clap",
+   "command_en": "",
+   "display_name_jp": "サークルクラップ",
+   "command_jp": ""
+  },
+  {
+   "mvl_index": 51,
+   "display_name_en": "Graceful Turn",
+   "command_en": "",
+   "display_name_jp": "グレイスターン",
+   "command_jp": ""
+  },
+  {
+   "mvl_index": 52,
+   "display_name_en": "Walking Knee",
+   "command_en": "",
+   "display_name_jp": "ウォーキングニー",
+   "command_jp": ""
+  },
+  {
+   "mvl_index": 53,
+   "display_name_en": "Happy Swing",
+   "command_en": "",
+   "display_name_jp": "ハッピースイング",
+   "command_jp": ""
+  },
+  {
+   "mvl_index": 54,
+   "display_name_en": "Lucky Turn",
+   "command_en": "",
+   "display_name_jp": "ラッキーターン",
+   "command_jp": ""
+  },
+  {
+   "mvl_index": 55,
+   "display_name_en": "Back Elbow",
+   "command_en": "Back towards enemy ",
+   "display_name_jp": "ビハインドエルボー",
+   "command_jp": "相手に背を向けて "
+  },
+  {
+   "mvl_index": 56,
+   "display_name_en": "Donkey Kick",
+   "command_en": "Back towards enemy ",
+   "display_name_jp": "ドンキー",
+   "command_jp": "相手に背を向けて "
+  },
+  {
+   "mvl_index": 57,
+   "display_name_en": "C Backflip",
+   "command_en": "Back towards enemy ",
+   "display_name_jp": "C・バックフリップ",
+   "command_jp": "相手に背を向けて "
+  },
+  {
+   "mvl_index": 58,
+   "display_name_en": "Turning Uprock Swing",
+   "command_en": "Back towards enemy ",
+   "display_name_jp": "ターン・C・アップロックスイング",
+   "command_jp": "相手に背を向けて "
+  },
+  {
+   "mvl_index": 59,
+   "display_name_en": "Turning Coffee Grinder to Scoot",
+   "command_en": "Back towards enemy ",
+   "display_name_jp": "ターン・C・グラインダー～スクート",
+   "command_jp": "相手に背を向けて "
+  },
+  {
+   "mvl_index": 60,
+   "display_name_en": "Cat Slide",
+   "command_en": "Back towards enemy ",
+   "display_name_jp": "キャットドロップ",
+   "command_jp": "相手に背を向けて "
+  },
+  {
+   "mvl_index": 61,
+   "display_name_en": "C Backflip Combo",
+   "command_en": "Back towards enemy ",
+   "display_name_jp": "C・バックフリップコンビネーション",
+   "command_jp": "相手に背を向けて "
+  },
+  {
+   "mvl_index": 62,
+   "display_name_en": "Rollback",
+   "command_en": "Back towards enemy ",
+   "display_name_jp": "ロールバック",
+   "command_jp": "相手に背を向けて "
+  },
+  {
+   "mvl_index": 63,
+   "display_name_en": "C Freeze to Chair",
+   "command_en": "Back towards enemy ",
+   "display_name_jp": "C・フリーズ～チェアー",
+   "command_jp": "相手に背を向けて "
+  },
+  {
+   "mvl_index": 64,
+   "display_name_en": "Kick Up",
+   "command_en": "Back towards enemy ",
+   "display_name_jp": "キックアップ",
+   "command_jp": "相手に背を向けて "
+  },
+  {
+   "mvl_index": 65,
+   "display_name_en": "Lucky Corkscrew",
+   "command_en": "",
+   "display_name_jp": "ラッキーコークスクリュー",
+   "command_jp": ""
+  },
+  {
+   "mvl_index": 66,
+   "display_name_en": "Spining Beat",
+   "command_en": "",
+   "display_name_jp": "スピニングビート",
+   "command_jp": ""
+  },
+  {
+   "mvl_index": 67,
+   "display_name_en": "Surprise Hop",
+   "command_en": "",
+   "display_name_jp": "サプライズホップ",
+   "command_jp": ""
+  },
+  {
+   "mvl_index": 68,
+   "display_name_en": "Double Leg to Left Twist",
+   "command_en": "",
+   "display_name_jp": "ダブルレッグ～ツイストL",
+   "command_jp": ""
+  },
+  {
+   "mvl_index": 69,
+   "display_name_en": "Double Leg to C Backflip Combo",
+   "command_en": "",
+   "display_name_jp": "ダブルレッグ～C・バックフリップコンビネーション",
+   "command_jp": ""
+  },
+  {
+   "mvl_index": 70,
+   "display_name_en": "Cat Stamp",
+   "command_en": "",
+   "display_name_jp": "キャットスタンプ",
+   "command_jp": ""
+  },
+  {
+   "mvl_index": 71,
+   "display_name_en": "Scoot",
+   "command_en": "",
+   "display_name_jp": "スクート",
+   "command_jp": ""
+  },
+  {
+   "mvl_index": 72,
+   "display_name_en": "Double Corkscrew",
+   "command_en": "During Scoot ",
+   "display_name_jp": "コークスクリュー・ダブル",
+   "command_jp": "スクート中に "
+  },
+  {
+   "mvl_index": 73,
+   "display_name_en": "C Backflip Combo",
+   "command_en": "During Scoot ",
+   "display_name_jp": "C・バックフリップコンビネーション",
+   "command_jp": "スクート中に "
+  },
+  {
+   "mvl_index": 74,
+   "display_name_en": "Coffee Grinder to Scoot",
+   "command_en": "During Scoot ",
+   "display_name_jp": "C・グラインダー～スクート",
+   "command_jp": "スクート中に "
+  },
+  {
+   "mvl_index": 75,
+   "display_name_en": "Air Drop Heel",
+   "command_en": "",
+   "display_name_jp": "エアドロップヒール",
+   "command_jp": ""
+  },
+  {
+   "mvl_index": 76,
+   "display_name_en": "Double Cat Spin",
+   "command_en": "",
+   "display_name_jp": "キャットターン・ダブル",
+   "command_jp": ""
+  },
+  {
+   "mvl_index": 77,
+   "display_name_en": "Right Cross Shift",
+   "command_en": "While rising ",
+   "display_name_jp": "クロスシフトR",
+   "command_jp": "立ち途中に "
+  },
+  {
+   "mvl_index": 78,
+   "display_name_en": "Left Cross Shift",
+   "command_en": "While rising ",
+   "display_name_jp": "C・シフトL",
+   "command_jp": "立ち途中に "
+  },
+  {
+   "mvl_index": 79,
+   "display_name_en": "Hand Snap",
+   "command_en": "While crouching ",
+   "display_name_jp": "スナップハンド",
+   "command_jp": "しゃがんだ状態で "
+  },
+  {
+   "mvl_index": 80,
+   "display_name_en": "Spin and Roll",
+   "command_en": "While crouching ",
+   "display_name_jp": "スピンロール",
+   "command_jp": "しゃがんだ状態で "
+  },
+  {
+   "mvl_index": 81,
+   "display_name_en": "Step Up",
+   "command_en": "While crouching ",
+   "display_name_jp": "アップステップ",
+   "command_jp": "しゃがんだ状態で "
+  },
+  {
+   "mvl_index": 82,
+   "display_name_en": "Cat Tail",
+   "command_en": "During sidestep ",
+   "display_name_jp": "キャットテイル",
+   "command_jp": "横移動中に "
+  },
+  {
+   "mvl_index": 83,
+   "display_name_en": "Taunt 1",
+   "command_en": "",
+   "display_name_jp": "挑発(１)",
+   "command_jp": ""
+  },
+  {
+   "mvl_index": 84,
+   "display_name_en": "Taunt 2",
+   "command_en": "",
+   "display_name_jp": "挑発(２)",
+   "command_jp": ""
+  },
+  {
+   "mvl_index": 85,
+   "display_name_en": "10 Hit Combo",
+   "command_en": " during hit  during hit  during hit ",
+   "display_name_jp": "１０連コンボ",
+   "command_jp": " ヒット時  ヒット時  ヒット時 "
+  },
+  {
+   "mvl_index": 86,
+   "display_name_en": "C Drill",
+   "command_en": "Approach enemy ",
+   "display_name_jp": "C・ドリル",
+   "command_jp": "相手に接近して "
+  },
+  {
+   "mvl_index": 87,
+   "display_name_en": "C Drill",
+   "command_en": "Approach enemy ",
+   "display_name_jp": "C・ドリル",
+   "command_jp": "相手に接近して "
+  },
+  {
+   "mvl_index": 88,
+   "display_name_en": "Donkey Flip",
+   "command_en": "Approach enemy ",
+   "display_name_jp": "ドンキーポップ",
+   "command_jp": "相手に接近して "
+  },
+  {
+   "mvl_index": 89,
+   "display_name_en": "Donkey Flip",
+   "command_en": "Approach enemy ",
+   "display_name_jp": "ドンキーポップ",
+   "command_jp": "相手に接近して "
+  },
+  {
+   "mvl_index": 90,
+   "display_name_en": "Rolling Beat",
+   "command_en": "Approach from left side  (or )",
+   "display_name_jp": "ローリングスワンプ",
+   "command_jp": "相手の左横から接近して  (or )"
+  },
+  {
+   "mvl_index": 91,
+   "display_name_en": "Rolling Toss",
+   "command_en": "Approach from right side  (or )",
+   "display_name_jp": "ローリングトス",
+   "command_jp": "相手の右横から接近して  (or )"
+  },
+  {
+   "mvl_index": 92,
+   "display_name_en": "Aerial Acrobat",
+   "command_en": "Approach from behind  (or )",
+   "display_name_jp": "エアアクロバット",
+   "command_jp": "相手の背後から接近して  (or )"
+  },
+  {
+   "mvl_index": 93,
+   "display_name_en": "Lollipop",
+   "command_en": "Approach enemy ",
+   "display_name_jp": "ロリポップ・スルー",
+   "command_jp": "相手に接近して "
+  },
+  {
+   "mvl_index": 94,
+   "display_name_en": "",
+   "command_en": " (combo on hit)",
+   "display_name_jp": "",
+   "command_jp": " ヒット時のコンボ"
+  },
+  {
+   "mvl_index": 95,
+   "display_name_en": "Sample Combo 1",
+   "command_en": "    ",
+   "display_name_jp": "サンプルコンボ (１)",
+   "command_jp": "    "
+  },
+  {
+   "mvl_index": 96,
+   "display_name_en": "Sample Combo 2",
+   "command_en": "    Back towards enemy   ",
+   "display_name_jp": "サンプルコンボ (２)",
+   "command_jp": "    相手に背を向けて   "
+  },
+  {
+   "mvl_index": 97,
+   "display_name_en": "Sample Combo 3",
+   "command_en": "  Back towards enemy     ",
+   "display_name_jp": "サンプルコンボ (３)",
+   "command_jp": "  相手に背を向けて     "
+  },
+  {
+   "mvl_index": 98,
+   "display_name_en": "",
+   "command_en": " (combo on hit)",
+   "display_name_jp": "",
+   "command_jp": " ヒット時のコンボ"
+  },
+  {
+   "mvl_index": 99,
+   "display_name_en": "Sample Combo 4",
+   "command_en": "    ",
+   "display_name_jp": "サンプルコンボ (４)",
+   "command_jp": "    "
+  },
+  {
+   "mvl_index": 100,
+   "display_name_en": "Sample Combo 5",
+   "command_en": "      ",
+   "display_name_jp": "サンプルコンボ (５)",
+   "command_jp": "      "
+  },
+  {
+   "mvl_index": 101,
+   "display_name_en": "Sample Combo 6",
+   "command_en": " during hit  during hit  during hit   ",
+   "display_name_jp": "サンプルコンボ (６)",
+   "command_jp": " ヒット時  ヒット時  ヒット時   "
+  },
+  {
+   "mvl_index": 102,
+   "display_name_en": "",
+   "command_en": " (combo on hit)",
+   "display_name_jp": "",
+   "command_jp": " ヒット時のコンボ"
+  },
+  {
+   "mvl_index": 103,
+   "display_name_en": "Sample Combo 7",
+   "command_en": "    ",
+   "display_name_jp": "サンプルコンボ (７)",
+   "command_jp": "    "
+  },
+  {
+   "mvl_index": 104,
+   "display_name_en": "Sample Combo 8",
+   "command_en": "      ",
+   "display_name_jp": "サンプルコンボ (８)",
+   "command_jp": "      "
+  },
+  {
+   "mvl_index": 105,
+   "display_name_en": "Sample Combo 9",
+   "command_en": "        ",
+   "display_name_jp": "サンプルコンボ (９)",
+   "command_jp": "        "
+  },
+  {
+   "mvl_index": 106,
+   "display_name_en": "",
+   "command_en": "While rising  (combo on hit)",
+   "display_name_jp": "",
+   "command_jp": "立ち途中に  ヒット時のコンボ"
+  },
+  {
+   "mvl_index": 107,
+   "display_name_en": "Sample Combo 10",
+   "command_en": "While rising     ",
+   "display_name_jp": "サンプルコンボ (１０)",
+   "command_jp": "立ち途中に     "
+  },
+  {
+   "mvl_index": 108,
+   "display_name_en": "Sample Combo 11",
+   "command_en": "While rising         ",
+   "display_name_jp": "サンプルコンボ (１１)",
+   "command_jp": "立ち途中に         "
+  },
+  {
+   "mvl_index": 109,
+   "display_name_en": "Sample Combo 12",
+   "command_en": "While rising         ",
+   "display_name_jp": "サンプルコンボ (１２)",
+   "command_jp": "立ち途中に         "
+  },
+  {
+   "mvl_index": 110,
+   "display_name_en": "",
+   "command_en": "Back towards enemy  (combo on hit)",
+   "display_name_jp": "",
+   "command_jp": "相手に背を向けて  ヒット時のコンボ"
+  },
+  {
+   "mvl_index": 111,
+   "display_name_en": "Sample Combo 13",
+   "command_en": "  Back towards enemy     ",
+   "display_name_jp": "サンプルコンボ (１３)",
+   "command_jp": "  相手に背を向けて     "
+  },
+  {
+   "mvl_index": 112,
+   "display_name_en": "Sample Combo 14",
+   "command_en": "  Back towards enemy         ",
+   "display_name_jp": "サンプルコンボ (１４)",
+   "command_jp": "  相手に背を向けて         "
+  },
+  {
+   "mvl_index": 113,
+   "display_name_en": "Sample Combo 15",
+   "command_en": "  Back towards enemy    during hit  during hit  during hit   ",
+   "display_name_jp": "サンプルコンボ (１５)",
+   "command_jp": "  相手に背を向けて    ヒット時  ヒット時  ヒット時   "
+  },
+  {
+   "mvl_index": 114,
+   "display_name_en": "C Krump",
+   "command_en": "",
+   "display_name_jp": "C・クランプ",
+   "command_jp": ""
+  },
+  {
+   "mvl_index": 115,
+   "display_name_en": "Down Step",
+   "command_en": "",
+   "display_name_jp": "ダウンステップ",
+   "command_jp": ""
+  },
+  {
+   "mvl_index": 116,
+   "display_name_en": "C Windmill",
+   "command_en": "",
+   "display_name_jp": "C・ウィンドミル",
+   "command_jp": ""
+  },
+  {
+   "mvl_index": 117,
+   "display_name_en": "C Uprock Touch",
+   "command_en": "",
+   "display_name_jp": "C・アップロックタッチ",
+   "command_jp": ""
+  },
+  {
+   "mvl_index": 118,
+   "display_name_en": "Coffee Grinder",
+   "command_en": "",
+   "display_name_jp": "C・グラインダー",
+   "command_jp": ""
+  },
+  {
+   "mvl_index": 119,
+   "display_name_en": "Cat Slide",
+   "command_en": "Back towards enemy ",
+   "display_name_jp": "キャットドロップ",
+   "command_jp": "相手に背を向けて "
+  },
+  {
+   "mvl_index": 120,
+   "display_name_en": "Surprise Hop",
+   "command_en": "",
+   "display_name_jp": "サプライズホップ",
+   "command_jp": ""
+  },
+  {
+   "mvl_index": 121,
+   "display_name_en": "Double Cat Spin",
+   "command_en": "",
+   "display_name_jp": "キャットターン・ダブル",
+   "command_jp": ""
+  },
+  {
+   "mvl_index": 122,
+   "display_name_en": "Right Cross Shift",
+   "command_en": "While rising ",
+   "display_name_jp": "クロスシフトR",
+   "command_jp": "立ち途中に "
+  },
+  {
+   "mvl_index": 123,
+   "display_name_en": "Hand Snap",
+   "command_en": "While crouching ",
+   "display_name_jp": "スナップハンド",
+   "command_jp": "しゃがんだ状態で "
+  },
+  {
+   "mvl_index": 124,
+   "display_name_en": "Step Up",
+   "command_en": "While crouching ",
+   "display_name_jp": "アップステップ",
+   "command_jp": "しゃがんだ状態で "
+  },
+  {
+   "mvl_index": 125,
+   "display_name_en": "",
+   "command_en": "",
+   "display_name_jp": "",
+   "command_jp": ""
+  },
+  {
+   "mvl_index": 126,
+   "display_name_en": "",
+   "command_en": "",
+   "display_name_jp": "",
+   "command_jp": ""
+  },
+  {
+   "mvl_index": 127,
+   "display_name_en": "",
+   "command_en": "",
+   "display_name_jp": "",
+   "command_jp": ""
+  },
+  {
+   "mvl_index": 128,
+   "display_name_en": "",
+   "command_en": "",
+   "display_name_jp": "",
+   "command_jp": ""
+  },
+  {
+   "mvl_index": 129,
+   "display_name_en": "",
+   "command_en": "",
+   "display_name_jp": "",
+   "command_jp": ""
+  },
+  {
+   "mvl_index": 130,
+   "display_name_en": "",
+   "command_en": "While rising ",
+   "display_name_jp": "",
+   "command_jp": "立ち途中に "
+  },
+  {
+   "mvl_index": 131,
+   "display_name_en": "",
+   "command_en": "While rising ",
+   "display_name_jp": "",
+   "command_jp": "立ち途中に "
+  },
+  {
+   "mvl_index": 132,
+   "display_name_en": "",
+   "command_en": "While rising  during hit  during hit  during hit ",
+   "display_name_jp": "",
+   "command_jp": "立ち途中に  ヒット時  ヒット時  ヒット時 "
+  },
+  {
+   "mvl_index": 133,
+   "display_name_en": "",
+   "command_en": "",
+   "display_name_jp": "",
+   "command_jp": ""
+  },
+  {
+   "mvl_index": 134,
+   "display_name_en": "",
+   "command_en": "",
+   "display_name_jp": "",
+   "command_jp": ""
+  },
+  {
+   "mvl_index": 135,
+   "display_name_en": "",
+   "command_en": "",
+   "display_name_jp": "",
+   "command_jp": ""
+  },
+  {
+   "mvl_index": 136,
+   "display_name_en": "",
+   "command_en": "",
+   "display_name_jp": "",
+   "command_jp": ""
+  },
+  {
+   "mvl_index": 137,
+   "display_name_en": "",
+   "command_en": "",
+   "display_name_jp": "",
+   "command_jp": ""
+  }
+ ]
+}
