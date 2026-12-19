@@ -1,0 +1,401 @@
+{
+ "source": "/home/hatch/workspace/cape-pantera-round4/cape-tripo/cape-jones-tripo-rigged-round4.glb",
+ "output": "/home/hatch/workspace/cape-pantera-round5/cape-tripo/cape-jones-tripo-rigged-round5.glb",
+ "size_bytes": 20208756,
+ "sha256": "50eb63f87fa7d2fdf6e0b4e15347de04230388f15338cf8d46db5324be449778",
+ "animations_total": 46,
+ "animations_added": [
+  "viseme_A_r5",
+  "viseme_E_r5",
+  "viseme_I_r5",
+  "viseme_O_r5",
+  "viseme_U_r5",
+  "viseme_MBP_r5",
+  "viseme_FV_r5",
+  "viseme_S_r5",
+  "smile_cheek_r5",
+  "viseme_sequence_r5",
+  "talk_morphs_r5",
+  "idle_r5_capepush",
+  "talk_gesture_r5_capepush",
+  "wave_r5_capepush",
+  "react_laugh_r5_capepush",
+  "run_r5_capepush",
+  "walk_clean_r5_capepush",
+  "bended up comedic arms and walk - fixed campy_r5_capepush",
+  "bended up comedic arms and walk_r5_capepush"
+ ],
+ "round4_clips_preserved_identical": true,
+ "original_binary_prefix_preserved": true,
+ "morphs": {
+  "viseme_A": {
+   "verts_moved_gt_0.02mm": 11057,
+   "max_delta_mm": 7.93,
+   "mean_delta_moved_mm": 1.24,
+   "landmark_delta_mm": {
+    "corner_L": [
+     2.79,
+     -3.42,
+     0.82
+    ],
+    "corner_R": [
+     -2.81,
+     -3.52,
+     0.81
+    ],
+    "upper_lip": [
+     -0.16,
+     1.36,
+     0.85
+    ],
+    "lower_lip": [
+     -0.17,
+     -7.7,
+     0.86
+    ],
+    "cheek_L": [
+     -0.26,
+     -0.98,
+     0.65
+    ]
+   }
+  },
+  "viseme_E": {
+   "verts_moved_gt_0.02mm": 10143,
+   "max_delta_mm": 7.89,
+   "mean_delta_moved_mm": 1.15,
+   "landmark_delta_mm": {
+    "corner_L": [
+     7.16,
+     2.71,
+     -0.43
+    ],
+    "corner_R": [
+     -7.21,
+     2.68,
+     -0.44
+    ],
+    "upper_lip": [
+     -0.44,
+     1.86,
+     -0.05
+    ],
+    "lower_lip": [
+     -0.44,
+     -2.04,
+     -0.03
+    ],
+    "cheek_L": [
+     1.22,
+     2.03,
+     -1.21
+    ]
+   }
+  },
+  "viseme_I": {
+   "verts_moved_gt_0.02mm": 10814,
+   "max_delta_mm": 10.91,
+   "mean_delta_moved_mm": 1.77,
+   "landmark_delta_mm": {
+    "corner_L": [
+     9.42,
+     4.58,
+     -0.34
+    ],
+    "corner_R": [
+     -9.48,
+     4.66,
+     -0.36
+    ],
+    "upper_lip": [
+     -0.59,
+     -1.25,
+     0.63
+    ],
+    "lower_lip": [
+     -0.57,
+     1.8,
+     0.69
+    ],
+    "cheek_L": [
+     2.16,
+     3.7,
+     -2.39
+    ]
+   }
+  },
+  "viseme_O": {
+   "verts_moved_gt_0.02mm": 8007,
+   "max_delta_mm": 13.41,
+   "mean_delta_moved_mm": 2.21,
+   "landmark_delta_mm": {
+    "corner_L": [
+     -11.76,
+     -1.23,
+     -6.02
+    ],
+    "corner_R": [
+     11.83,
+     -1.32,
+     -5.94
+    ],
+    "upper_lip": [
+     0.7,
+     2.68,
+     -8.25
+    ],
+    "lower_lip": [
+     0.71,
+     -5.51,
+     -8.45
+    ],
+    "cheek_L": [
+     -0.64,
+     0.04,
+     -0.41
+    ]
+   }
+  },
+  "viseme_U": {
+   "verts_moved_gt_0.02mm": 6773,
+   "max_delta_mm": 16.72,
+   "mean_delta_moved_mm": 2.81,
+   "landmark_delta_mm": {
+    "corner_L": [
+     -14.7,
+     -0.11,
+     -7.82
+    ],
+    "corner_R": [
+     14.79,
+     -0.15,
+     -7.73
+    ],
+    "upper_lip": [
+     0.88,
+     1.17,
+     -10.73
+    ],
+    "lower_lip": [
+     0.89,
+     -2.28,
+     -10.98
+    ],
+    "cheek_L": [
+     -0.81,
+     0.04,
+     -0.53
+    ]
+   }
+  },
+  "viseme_MBP": {
+   "verts_moved_gt_0.02mm": 7870,
+   "max_delta_mm": 8.94,
+   "mean_delta_moved_mm": 1.34,
+   "landmark_delta_mm": {
+    "corner_L": [
+     -1.96,
+     -1.27,
+     0.3
+    ],
+    "corner_R": [
+     1.97,
+     -1.11,
+     0.3
+    ],
+    "upper_lip": [
+     0.12,
+     -7.04,
+     0.41
+    ],
+    "lower_lip": [
+     0.12,
+     7.03,
+     0.42
+    ],
+    "cheek_L": [
+     -0.11,
+     -0.72,
+     0.02
+    ]
+   }
+  },
+  "viseme_FV": {
+   "verts_moved_gt_0.02mm": 4629,
+   "max_delta_mm": 8.63,
+   "mean_delta_moved_mm": 1.09,
+   "landmark_delta_mm": {
+    "corner_L": [
+     1.96,
+     1.54,
+     1.44
+    ],
+    "corner_R": [
+     -1.97,
+     1.58,
+     1.46
+    ],
+    "upper_lip": [
+     -0.12,
+     -0.08,
+     0.68
+    ],
+    "lower_lip": [
+     -0.12,
+     6.85,
+     5.25
+    ],
+    "cheek_L": [
+     0.11,
+     -0.02,
+     0.0
+    ]
+   }
+  },
+  "viseme_S": {
+   "verts_moved_gt_0.02mm": 9854,
+   "max_delta_mm": 5.54,
+   "mean_delta_moved_mm": 0.96,
+   "landmark_delta_mm": {
+    "corner_L": [
+     5.13,
+     1.19,
+     0.35
+    ],
+    "corner_R": [
+     -5.16,
+     1.26,
+     0.34
+    ],
+    "upper_lip": [
+     -0.32,
+     -2.36,
+     0.89
+    ],
+    "lower_lip": [
+     -0.31,
+     2.44,
+     0.93
+    ],
+    "cheek_L": [
+     0.9,
+     1.16,
+     -0.86
+    ]
+   }
+  },
+  "smile": {
+   "verts_moved_gt_0.02mm": 10950,
+   "max_delta_mm": 12.26,
+   "mean_delta_moved_mm": 2.04,
+   "landmark_delta_mm": {
+    "corner_L": [
+     8.59,
+     7.93,
+     -1.09
+    ],
+    "corner_R": [
+     -8.65,
+     7.98,
+     -1.1
+    ],
+    "upper_lip": [
+     -0.55,
+     1.53,
+     -0.11
+    ],
+    "lower_lip": [
+     -0.52,
+     0.61,
+     -0.07
+    ],
+    "cheek_L": [
+     2.53,
+     5.02,
+     -3.03
+    ]
+   }
+  },
+  "cheek_raise": {
+   "verts_moved_gt_0.02mm": 10978,
+   "max_delta_mm": 9.18,
+   "mean_delta_moved_mm": 2.02,
+   "landmark_delta_mm": {
+    "corner_L": [
+     3.01,
+     5.28,
+     -1.52
+    ],
+    "corner_R": [
+     -3.04,
+     5.33,
+     -1.54
+    ],
+    "upper_lip": [
+     -0.23,
+     0.42,
+     -0.16
+    ],
+    "lower_lip": [
+     -0.18,
+     0.32,
+     -0.09
+    ],
+    "cheek_L": [
+     3.05,
+     6.69,
+     -4.25
+    ]
+   }
+  }
+ },
+ "morph_names": [
+  "viseme_A",
+  "viseme_E",
+  "viseme_I",
+  "viseme_O",
+  "viseme_U",
+  "viseme_MBP",
+  "viseme_FV",
+  "viseme_S",
+  "smile",
+  "cheek_raise"
+ ],
+ "tangents": {
+  "cape_verts": 23559,
+  "degenerate_uv_verts_fallback": 9,
+  "handedness_plus_frac": 0.044,
+  "max_abs_dot_tangent_normal": 1e-06,
+  "material": "CJ_Cape (clone of CJ_Tripo) doubleSided=true; Eyes keep CJ_Tripo single-sided"
+ },
+ "cape_push_m_by_down_row": [
+  0.03,
+  0.024,
+  0.016,
+  0.008,
+  0.003,
+  0.0,
+  0.0,
+  0.0
+ ],
+ "cape_push_clips": [
+  "idle_r5_capepush",
+  "talk_gesture_r5_capepush",
+  "wave_r5_capepush",
+  "react_laugh_r5_capepush",
+  "run_r5_capepush",
+  "walk_clean_r5_capepush",
+  "bended up comedic arms and walk - fixed campy_r5_capepush",
+  "bended up comedic arms and walk_r5_capepush"
+ ],
+ "viseme_jaw_deg": {
+  "A": 13.0,
+  "E": 6.0,
+  "I": 4.0,
+  "O": 9.0,
+  "U": 5.5,
+  "MBP": 0.0,
+  "FV": 2.5,
+  "S": 3.0
+ }
+}

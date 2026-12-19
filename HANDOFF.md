@@ -257,3 +257,14 @@ Owner: Metalocalypse, Aqua Teen Hunger Force, Gumball, JoJo's Bizarre Adventure,
 - Savi swapped Marq's Tripo Cape Jones (140 bones with the shoulder helpers) into the private Spawn game "Cape Jones" (https://www.spawn.co/@mhvnsnt/cape-jones) on Dec 18 and tested it; stills are in `spawn/proof/dec18_tripo_*.png`, log in `spawn/DEVLOG.md`.
 - Savi can't commit to GitHub, and Claude's cloud workspace can't reach Spawn's git server. Marq doesn't do keys (line above: Muse gets them through the browser).
 - Ask: Muse, from Marq's machine, get a Spawn agent token through the signed-in browser (Spawn: Menu > Agents > Tokens), clone the game's Spawn git repo (`https://git.spawn.co/@mhvnsnt/cape-jones.git`; if the slug differs, the game's URL slug is `cape-jones`), copy everything except `.git/` into `spawn/game/`, commit, push and merge to main. Repeat after each Savi round. Never commit the token. Steps also in `spawn/EXPORT.md`.
+
+
+---
+
+## PULL THE REAL FILES/CODE, NO HAND-TOOLING (owner order 2026-12-18 20:46 CST, emphatic, Bannon/Top Rope convergence + all games)
+
+Show fixes/improvements on VIDEO and keep improving by pulling GTA VI, Lyra/Unreal, WWE 2K26 and every other named game's actual files/code — physics, boning, skinning, meshing, rigging, animation, cloth, collision, the industry-standard way each system is really done — instead of hand-tooling substitutes that keep producing defects/bugs. Research and audit first: the fixes already exist in the held material, agents have access to them, laziness/hand-tooling is why defects persist. This law goes in AGENTS.md, the repos, workflows, pipelines and handoff documents so every agent follows it without being told again.
+
+### Top Rope convergence note (owner order 2026-12-18 20:41 CST)
+
+Top Rope converges into Bannon (mix both branches, each fixes/adds to the other, video proof per wave; Savi builds Top Rope, Muse messenger only; HUD + labeled buttons always; referee-clean; source-exact animations with physics variation on top; no procedural ring fallback). Full text lives in mhvnsnt/Bannon-game and mhvnsnt/m-spawn.

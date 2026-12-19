@@ -198,12 +198,12 @@ class Dancer:
             else:  # curly bangs (Marq, Dec 18): a fringe of curls that falls over both eyes
                 for k, x in enumerate((-0.75, -0.35, 0.05, 0.45, 0.8)):
                     c.new_sub_path(); c.arc(x * r, -r * 0.82 - 0.08 * r * (k % 2), r * 0.33, 0, 2 * math.pi)
-                c.new_sub_path(); c.arc(0, -r * 0.45, r * 0.95, 0, 2 * math.pi)
+                c.new_sub_path(); c.arc(0, -r * 0.62, r * 0.92, 0, 2 * math.pi)  # raised bang (Marq 21:26)
                 for k, x in enumerate((-0.82, -0.48, -0.15, 0.17, 0.5, 0.84)):
-                    y = r * (0.02 + 0.07 * (k % 2)) + swing * 0.0
+                    y = r * (-0.20 + 0.06 * (k % 2)) + swing * 0.0  # lowest curl row above nose
                     c.new_sub_path(); c.arc(x * r, y, r * (0.27 if 0 < k < 5 else 0.24), 0, 2 * math.pi)
                 for k, x in enumerate((-0.6, -0.28, 0.02, 0.32, 0.64)):
-                    c.new_sub_path(); c.arc(x * r, -r * 0.2, r * 0.3, 0, 2 * math.pi)
+                    c.new_sub_path(); c.arc(x * r, -r * 0.42, r * 0.3, 0, 2 * math.pi)
         elif st == 'long_bangs':
             if not front:
                 c.move_to(-r * 1.15, -r * 0.4)
@@ -286,7 +286,7 @@ class Dancer:
         self._leg(c, J, H, 'R', lw, mode, sil)
         self._torso(c, J, H, lw, mode, sil)
         # neck + head
-        self._limb(c, [J['chest'], J['neck'], J['head']], [(0, 0.026), (1.0, 0.023), (2.0, 0.02)], H, lw, mode, sil)
+        self._limb(c, [J['chest'], J['neck'], J['head']], [(0, 0.031), (0.55, 0.022), (1.0, 0.021), (2.0, 0.02)], H, lw, mode, sil)
         hx, hy = J['head']
         r = 0.065 * H
         tn = p.get('turn', 0.0)
@@ -317,8 +317,8 @@ class Dancer:
         hx, hy = J['head']; r = 0.065 * H
         c.save(); c.translate(hx, hy); c.rotate(J['head_ang'])
         c.set_line_cap(cairo.LINE_CAP_ROUND)
-        spots = [(-0.82, 0.02), (-0.48, 0.09), (-0.15, 0.02), (0.17, 0.09), (0.5, 0.02), (0.84, 0.09),
-                 (-0.6, -0.2), (-0.28, -0.2), (0.02, -0.2), (0.32, -0.2), (0.64, -0.2),
+        spots = [(-0.82, -0.20), (-0.48, -0.14), (-0.15, -0.20), (0.17, -0.14), (0.5, -0.20), (0.84, -0.14),
+                 (-0.6, -0.42), (-0.28, -0.42), (0.02, -0.42), (0.32, -0.42), (0.64, -0.42),
                  (-0.75, -0.82), (-0.35, -0.9), (0.05, -0.82), (0.45, -0.9), (0.8, -0.82)]
         for i, (x, y) in enumerate(spots):
             cr = r * 0.13
@@ -397,7 +397,7 @@ class Dancer:
 
     def _arm(self, c, J, H, side, lw, mode, sil):
         sh, el, wr = J['sh' + side], J['el' + side], J['wr' + side]
-        prof = [(0, 0.024), (0.18, 0.031), (0.6, 0.024), (0.95, 0.017), (1.05, 0.017), (1.35, 0.019), (2.0, 0.0115)]
+        prof = [(0, 0.023), (0.2, 0.027), (0.55, 0.022), (0.92, 0.0165), (1.05, 0.0165), (1.3, 0.0185), (1.85, 0.012), (2.0, 0.0115)]
         self._limb(c, [sh, el, wr], prof, H, lw, mode, sil)
         a = J['fa_ang' + side]
         # hand: palm, fingers held together with two finger lines, thumb lobe on the inside, nails
@@ -471,15 +471,18 @@ class Dancer:
         hw = 0.105 * H * self.d['hip_w']
         # shoulder girdle: rounded deltoids over the arm roots (the arm joints are hidden, like the
         # rig's own shoulder caps), joined by the upper chest; one outer ink line
-        dr = 0.027 * H
+        dr = 0.025 * H
         def girdle():
+            # round deltoid caps + an upper chest that tapers into the armpits with curves (no boxy
+            # corners under the arms); the top edge dips a little toward the neck like a trapezius
             c.new_sub_path(); c.arc(sl[0], sl[1], dr, 0, 2 * math.pi)
             c.new_sub_path(); c.arc(sr[0], sr[1], dr, 0, 2 * math.pi)
             c.new_sub_path()
-            c.move_to(sl[0], sl[1] - dr * 0.98)
-            c.curve_to(sl[0] + 0.05 * H, sl[1] - dr * 1.15, sr[0] - 0.05 * H, sr[1] - dr * 1.15, sr[0], sr[1] - dr * 0.98)
-            c.line_to(sr[0] - 0.01 * H * cs, sr[1] + 0.07 * H)
-            c.line_to(sl[0] + 0.01 * H * cs, sl[1] + 0.07 * H)
+            c.move_to(sl[0], sl[1] - dr * 0.95)
+            c.curve_to(sl[0] + 0.05 * H, sl[1] - dr * 0.75, sr[0] - 0.05 * H, sr[1] - dr * 0.75, sr[0], sr[1] - dr * 0.95)
+            c.curve_to(sr[0] + dr * 0.6 * cs, sr[1] + dr * 0.3, sr[0] + dr * 0.1 * cs, sr[1] + 0.045 * H, sr[0] - 0.03 * H * cs, sr[1] + 0.075 * H)
+            c.line_to(sl[0] + 0.03 * H * cs, sl[1] + 0.075 * H)
+            c.curve_to(sl[0] - dr * 0.1 * cs, sl[1] + 0.045 * H, sl[0] - dr * 0.6 * cs, sl[1] + dr * 0.3, sl[0], sl[1] - dr * 0.95)
             c.close_path()
         if mode == 'color':
             girdle(); c.set_source_rgb(*INK); c.set_line_width(lw * 2); c.set_line_join(cairo.LINE_JOIN_ROUND); c.stroke()

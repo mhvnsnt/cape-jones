@@ -1,0 +1,98 @@
+{
+ "walk": {
+  "frames_in_file": 33,
+  "duration_s": 1.0666667222976685,
+  "loop_gap_deg_max": 9.781,
+  "loop_gap_deg_mean": 2.434,
+  "distortion": {
+   "CapeJones_Body": {
+    "tear_frac_max": 0.00189,
+    "stretch_gt1.5_frac_max": 0.04039,
+    "stretch_gt2_frac_max": 0.01487,
+    "max_stretch": 18.21892,
+    "mean_abs_log_stretch_max": 0.08126,
+    "p99_stretch_max": 2.24001
+   },
+   "CapeJones_Cape": {
+    "tear_frac_max": 0.00059,
+    "stretch_gt1.5_frac_max": 0.00268,
+    "stretch_gt2_frac_max": 0.00098,
+    "max_stretch": 8.56038,
+    "mean_abs_log_stretch_max": 0.01944,
+    "p99_stretch_max": 1.17488
+   }
+  }
+ },
+ "walk_clean": {
+  "frames_in_file": 34,
+  "duration_s": 1.100000023841858,
+  "loop_gap_deg_max": 0.0,
+  "loop_gap_deg_mean": 0.0,
+  "distortion": {
+   "CapeJones_Body": {
+    "tear_frac_max": 0.00189,
+    "stretch_gt1.5_frac_max": 0.04045,
+    "stretch_gt2_frac_max": 0.01484,
+    "max_stretch": 18.21892,
+    "mean_abs_log_stretch_max": 0.08125,
+    "p99_stretch_max": 2.23862
+   },
+   "CapeJones_Cape": {
+    "tear_frac_max": 0.00059,
+    "stretch_gt1.5_frac_max": 0.00268,
+    "stretch_gt2_frac_max": 0.00098,
+    "max_stretch": 8.56038,
+    "mean_abs_log_stretch_max": 0.01944,
+    "p99_stretch_max": 1.17488
+   }
+  }
+ },
+ "bended up comedic arms and walk - fixed campy": {
+  "frames_in_file": 34,
+  "duration_s": 1.100000023841858,
+  "loop_gap_deg_max": 0.0,
+  "loop_gap_deg_mean": 0.0,
+  "distortion": {
+   "CapeJones_Body": {
+    "tear_frac_max": 0.00228,
+    "stretch_gt1.5_frac_max": 0.04394,
+    "stretch_gt2_frac_max": 0.01842,
+    "max_stretch": 18.80704,
+    "mean_abs_log_stretch_max": 0.0862,
+    "p99_stretch_max": 2.43926
+   },
+   "CapeJones_Cape": {
+    "tear_frac_max": 0.00059,
+    "stretch_gt1.5_frac_max": 0.00268,
+    "stretch_gt2_frac_max": 0.00098,
+    "max_stretch": 8.56038,
+    "mean_abs_log_stretch_max": 0.01944,
+    "p99_stretch_max": 1.17487
+   }
+  }
+ },
+ "bended up comedic arms and walk": {
+  "frames_in_file": 34,
+  "duration_s": 1.100000023841858,
+  "loop_gap_deg_max": 0.0,
+  "loop_gap_deg_mean": 0.0,
+  "distortion": {
+   "CapeJones_Body": {
+    "tear_frac_max": 0.00294,
+    "stretch_gt1.5_frac_max": 0.05087,
+    "stretch_gt2_frac_max": 0.02236,
+    "max_stretch": 23.56806,
+    "mean_abs_log_stretch_max": 0.09922,
+    "p99_stretch_max": 2.64229
+   },
+   "CapeJones_Cape": {
+    "tear_frac_max": 0.00059,
+    "stretch_gt1.5_frac_max": 0.00268,
+    "stretch_gt2_frac_max": 0.00098,
+    "max_stretch": 8.56038,
+    "mean_abs_log_stretch_max": 0.01944,
+    "p99_stretch_max": 1.17486
+   }
+  }
+ }
+}

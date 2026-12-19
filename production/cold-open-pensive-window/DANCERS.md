@@ -15,3 +15,7 @@ Rig (`tools/dancers.py`): joint skeleton (hip, chest, neck, head, shoulders, elb
 hips, knees, ankles), limbs drawn ink line first then colour, tileable print patterns,
 `dance_pose()` driven by the beat with a freeze switch for the record-scratch beat.
 Working names are labels for the files; Marq can rename them.
+
+## Concept sheets (Dec 19, vector, from the rig)
+- `tools/concept_sheet.py` writes concepts/sheets/: one sheet per dancer (hero pose, three dance beats, palette, outfit notes) plus a group concept, in the show's comic style (bold ink, flat colour, halftone starburst).
+- These are vector concepts drawn from the dancer rig, labelled "not AI art" on the sheet. The AI concepts in concepts/PROMPTS.md still wait on a GPU route (free Hugging Face spaces are off and the model host is blocked from this computer).

@@ -1,0 +1,76 @@
+{
+  "schemaVersion": 1,
+  "basedOnSpecVersion": 20,
+  "updatedAt": "2026-12-18T18:04:40.818Z",
+  "summary": "Cape Jones is a lighting hunt through a lounge and outdoor lot in one continuous space. `follow.js` coordinates movement, lighting, sound, camera and controls; `actor.js` animates the skinned Jones GLB and attaches the remote.",
+  "scriptPaths": [],
+  "places": [
+    "space 1 - lounge and outdoor lot in one scene; `stage.yml` places `decor` at origin, `you.yml` starts each player's Jones there, `follow.js` places lamps/neon, and x≈5 marks the doorway"
+  ],
+  "kit": [
+    "interface - `controls.js`: `buttons` makes remote, four-color selector and couch press boxes; `panel(pick,seated)` positions/colors them. Palette #bd8aff, #ffb555, #6dffd2, #ff638d; HUD uses pictograms, no text",
+    "screens - the in-game HUD in `controls.js` draws its controls with CSS; play logic is in `follow.js`; no other named screen is listed",
+    "mods - no `mods/<name>` folders or mod catalogs are listed",
+    "characters/models - `you.yml` starts one `jones` per player; `jones.js` uses `cdn/value.cc3ceeb1dfe024c9a0c09ffb227cce5ec49dfb1c83ff3090d4a96b66718ab595.glb`; `actor.js` attaches remote to RightHand",
+    "pictures - Jones uses the GLB's own textured materials; `jones.js` samples the NormalGL map `cdn/value.e4ddad7a3153259e1ce256ce16c76a1ae1b000c0591aa4140e65f85f980e66eb.jpg`; controls are CSS pictograms",
+    "sounds - `follow.js`: late-night muted trumpet/bass loop, sofa squeak, door clunk, switch tick, remote beep, footsteps; `arrival.js`: fluorescent buzz-click",
+    "effects and materials - `jones.js` silhouette and `rim.js` edge; `clicker.js` adds mask to `cjOutline`; `arrival.js` times surge/click/lamp. `decor.js` supplies set PBR; Jones uses GLB maps",
+    "repeated play parts - `follow.js` loops movement, doorway transitions and light selection with footsteps while moving; `arrival.js` is a timed lamp event"
+  ],
+  "roots": [
+    "`world.yml` - tools in order: `lib/light`, `lib/sky`, `arrival`, `lib/sound`, `follow`",
+    "`you.yml` - per-player `you` starts with `walk` and `jones` at space 1 origin, size [1.75,1.75,1.75]",
+    "`eye.js` - creates local `eye` camera; `follow.js` tracks the player and changes camera framing",
+    "`stage.yml` - starts `decor` at space 1 origin; `decor.js` draws the set",
+    "`follow.js` - last world tool; initializes lamps/strips and runs movement, lighting, audio, camera and HUD"
+  ],
+  "shared": [
+    "`lib/mesh` supplies `build`, `material` and attributes to `decor.js` and `clicker.js`",
+    "`lib/sound` is a world tool and is imported by `arrival.js` and `follow.js` for game sounds",
+    "`lib/motion/stored` and `lib/motion` let `actor.js` load Jones's rig, play/stop clips, pose bones and morph blinks; `actor.js` imports the model from `jones.js`",
+    "`look.js` owns `nightInk` and its shader/buffer; `follow.js` sets it to the lot color and calls `gpu.writeBuffer(nightInk)`"
+  ],
+  "ownership": [
+    "`follow.js` - writes player `at`/`rotation.y`, Jones `rim`/`sit`/`point`, lamp hue/intensity, neon colors, eye pose/camera, `nightInk` and HUD state",
+    "`actor.js` - `perform` plays tracks, writes `jones.act`/`blink`, applies morphs and bone poses; spawns and updates hand-attached `clicker` remote",
+    "`jones.js` - schema `sit`, `point`, `blink`, `rim`, `act`; renders skinned GLB and exports silhouette pass and bounds",
+    "`controls.js` - owns three press boxes and draws/positions pictogram HUD; clears matching leftover text boxes on first call",
+    "`decor.js` and `neon.js` - `decor` bool draws set with bounds 100 and PBR surfaces; `neon` vec3f draws colored strips",
+    "`arrival.js` - local bool `arrival`; step writes `surge`, plays a timed click and spawns a short-lived lamp",
+    "`eye.js` - local bool camera property; creates `eye` with `at`, `rotation` and `camera`",
+    "`clicker.js` - local bool property; draws remote body/buttons and its `cjRemoteMask` pass into `cjOutline`"
+  ],
+  "flows": [
+    "`you.yml` gives each player `walk` and `jones` → `follow.js` reads stick/buttons and `at`, then moves and animates them",
+    "`walk.js` maps `remote` to Space, `next` to C, `sit` to E, `dash` to Shift → `follow.js` also reads `controls.js` press boxes",
+    "`follow.js` reads stick/touch power → moves within x [-4.38,13.24], z [-0.51,1.44], handles snag near x=5 and turns Jones toward travel",
+    "`follow.js` applies selected color → writes lamp hue/intensity, neon RGB and `jones.rim`; `look.js` receives lot color via `nightInk`",
+    "`arrival.js` raises `surge` from seconds 3–7 → `follow.js` flickers lounge lights; arrival plays a click and spawns transient lamp",
+    "`follow.js` chooses movement/response/sit action → `actor.js` maps it to `idle`, `walk`, `run`, `wave`, `talk_gesture`, `react_laugh` tracks",
+    "`actor.js` loads `jones.js` GLB via `lib/motion/stored` → plays clips, sets blink morphs and bone poses; attaches `clicker` to named `RightHand`",
+    "`follow.js` writes `jones.sit` and `jones.point` → `actor.js` poses limbs; `jones.js` uses sit/rim in its silhouette and shader",
+    "`jones.js` and `clicker.js` draw silhouette masks to `cjOutline` → `rim.js` samples the target for the screen-space edge",
+    "`follow.js` moves the `eye` thing and changes framing for lot/speaking state → local camera follows Jones",
+    "`stage.yml` starts `decor` → `decor.js` draws the set; `follow.js` spawns neon strips → `neon.js` draws their colors",
+    "`follow.js` and `arrival.js` call `sound` from `lib/sound`; `controls.js` creates remote/color/couch presses read by `follow.js` → music, switches, remote, doorway, sofa, footsteps and event sounds"
+  ],
+  "behaviorFamilies": [
+    "`jones.js` and `actor.js` - one skinned character has `sit`, `point`, `blink`, `rim`, `act`; six stored tracks and pose/rim vary by player and moment",
+    "`neon.js` - one vec3f drawing property is reused for strips; `follow.js` varies RGB by lounge/lot lighting",
+    "`follow.js` - shared lamps and four-color selector vary hue, intensity and flicker by location, selection, sitting and `arrival.surge`"
+  ],
+  "probableOrphans": [
+    "`geometry/scatter.js`",
+    "`land/ground.js`",
+    "`pad.js`"
+  ],
+  "migrationNotes": [
+    "One place only: doorway near x=5 is an x-coordinate transition, not a portal; short snag clamps movement there.",
+    "`follow.js` sets `room.solo=true`; `actor.js` speeds are [0,1.216,2.66] m/s. Touch runs above 0.81 power and returns to walk below 0.72; keyboard uses `dash`.",
+    "Initial `colors=[2,1]`; indices are purple, amber, mint, pink. `pick` resets at set transition; remote applies selection to the current set.",
+    "`actor.js` uses 0.25-second transition fades and randomized 2–5-second blinks; motion data is credited in `credits.md` and the game description.",
+    "`jones.js` has `bounds=1024` and writes silhouette to `cjOutline`; `clicker.js` contributes its mask to the same target and `rim.js` samples it. Keep pass/target names coupled.",
+    "`actor.js` resolves `RightHand` by name on rig changes; remote uses offset [.107,-.048,-.008], rotation [3.14159,1.571,-.09], scale [.78,.78,.88]. GLB has 140 joints and shoulder helpers/collarbone lift."
+  ],
+  "basedOnManifest": "071d9149f4cad8c803aa80e91e52ed490fa2741832e058d2548b46eb08941b95"
+}

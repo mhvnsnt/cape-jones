@@ -21,7 +21,8 @@ Drawing sets used, all from the owner's own sheets already in the repo
   side   (90)   side-pack-new-20261101/ (Mars side sheet), side-rig-fixed
                 layout of record
   back   (180)  back-pack-base-20261101/ (Mars back sheet), batch-b layout
-  3/4 back (135) back drawings squashed (real 3/4-back drawings still owed)
+  3/4 back (135) set A: the back sheet's pieces turned as a rig (round 4);
+                set B: his 3/4-back model sheet
 
 Controls: render(body=deg, head=deg (relative to body), look=(x, y) in -1..1,
 blink=0..1, eyes='white'|'pupils', mouth=None|shape).
@@ -114,7 +115,7 @@ HEADS_A = {
 }
 HEADS_B = {
     "F": (os.path.join(SL, "Head_Front.png"), 0),
-    "Q": (os.path.join(HERE, "parts", "head_Q_clean.png"), +1),  # his 3/4-front sheet, cape cut off
+    "Q": (os.path.join(HERE, "parts", "head_Q_wrap.png"), +1),   # his 3/4-front sheet, cape cut off, far cowl wrapped under the jaw (make_head_q_wrap.py)
     "S": (os.path.join(SIDE, "side_head_profile.png"), +1),
     "BQ": (os.path.join(HERE, "parts", "head_BQ.png"), +1),    # his 3/4-back sheet
     "B": (os.path.join(BACK, "back_cowl_head.png"), 0),
@@ -192,11 +193,137 @@ def eye_set(name):
     return eyes
 
 
+# ------------------------------------------------------------ turned mouths
+# Round 4: the front rig's drawn mouth set (render_clean_rig_cut.mouth_shape:
+# closed, halfsmile, A, E, O, TH, in the head's own ink line, no lips piece
+# pasted on) on the turned heads. Each head's painted mouth is found in the
+# drawing (the widest dark line across the lower face, inside the skin), so
+# nothing is placed by hand. The shape is turned with the same cylinder warp
+# as the body (x' = v * (A + B * v), v = +1 at the corner on the cheek side):
+# at 3/4 the corner nearer the cheek stays wide and the far corner tucks in
+# toward the front of the face; in profile the far half folds onto the lip
+# line and only the near half shows, clipped to the face outline.
+MOUTH_TURN = {"Q": (0.75, 0.25), "S": (0.5, 0.5)}
+FRONT_SKIN_H = 65.0          # Head_Front.png skin height (rows 96..161)
+_mouths = {}
+
+
+def mouth_spot(name):
+    """Sensor: (x0, x1, y, skin_h, face mask) of the head drawing's painted
+    mouth, or None. The front head reads 39..77 at y 120.2, the rig's own
+    MOUTH_C (58, 121) and width."""
+    key = HEADS[name][0]
+    if key in _mouths:
+        return _mouths[key]
+    a = np.array(load(key)).astype(int)
+    r, g, b, al = a[..., 0], a[..., 1], a[..., 2], a[..., 3]
+    skin = (al > 200) & (r > 170) & (r > g + 25) & (g > b + 15)
+    out = None
+    if skin.sum() > 200:
+        ys = np.nonzero(skin)[0]
+        sy0, sy1 = ys.min(), ys.max()
+        hull = ndimage.binary_fill_holes(ndimage.binary_closing(skin, iterations=4))
+        dark = (a[..., :3].max(2) < 140) & (al > 200) & hull & ~skin
+        lab, n = ndimage.label(dark)
+        best = None
+        for i in range(1, n + 1):
+            yy, xx = np.nonzero(lab == i)
+            w, h = np.ptp(xx) + 1, np.ptp(yy) + 1
+            cy = yy.mean()
+            if w < 6 or w < 1.5 * h or not (sy0 + 0.35 * (sy1 - sy0) < cy < sy0 + 0.85 * (sy1 - sy0)):
+                continue
+            if best is None or w > best[1] - best[0] + 1:
+                best = (xx.min(), xx.max(), float(cy))
+        if best:
+            out = best + (float(sy1 - sy0), hull)
+    _mouths[key] = out
+    return out
+
+
+def draw_mouth_turned(im, name, mouth):
+    """pl.mouth_shape drawn on a turned head (Q or S), in its native px."""
+    spot = mouth_spot(name)
+    if mouth in (None, "rest") or spot is None or name not in MOUTH_TURN:
+        return im
+    x0, x1, my, skin_h, hull = spot
+    faces = HEADS[name][1] or 1
+    A_, B_ = MOUTH_TURN[name]
+    sc = skin_h / FRONT_SKIN_H
+    a = np.array(im).copy()
+    # 1. cover the painted mouth with the face's own skin (column blend
+    #    between the rows just above and below it), inside the face only
+    py0, py1 = int(my - 8 * sc), int(my + 17 * sc)
+    face = ndimage.binary_erosion(hull, iterations=2)
+    patched = np.zeros(face.shape, bool)
+    for x in range(max(0, x0 - 3), min(a.shape[1] - 1, x1 + 4)):
+        col = np.nonzero(face[:, x])[0]
+        if not len(col):
+            continue
+        y0, y1 = max(py0, col.min() + 1), min(py1, col.max() - 1)
+        if y1 <= y0:
+            continue
+        top, bot = a[y0 - 1, x, :3].astype(float), a[y1 + 1, x, :3].astype(float)
+        for y in range(y0, y1 + 1):
+            if face[y, x]:
+                t = (y - y0) / max(1, y1 - y0)
+                a[y, x, :3] = (top * (1 - t) + bot * t).astype(np.uint8)
+                patched[y, x] = True
+    # soften the column seams of the patch (only inside it, so no ink moves)
+    soft = np.stack([ndimage.uniform_filter(a[..., c].astype(float), size=(1, 7)) for c in range(3)], -1)
+    a[patched, :3] = soft[patched].astype(np.uint8)
+    im = Image.fromarray(a)
+    # 2. the shape, turned: v = +1 is the cheek-side corner (away from the
+    #    way the head faces); mapped so the turned shape spans the painted one
+    poly, lines = pl.mouth_shape(mouth)
+
+    def turn(x):
+        v = -faces * x / 18.0
+        return -faces * 18.0 * v * (A_ + B_ * v)
+    lo, hi = sorted((turn(-18.0), turn(18.0)))
+    kx = (x1 - x0 + 1) / (hi - lo)
+    SS = pl.MOUTH_SS
+
+    def pts(seq):
+        return [((x0 + (turn(x) - lo) * kx) * SS, (my + y * sc) * SS) for x, y in seq]
+    ov = Image.new("RGBA", (im.width * SS, im.height * SS), (0, 0, 0, 0))
+    d = ImageDraw.Draw(ov)
+    if poly:
+        d.polygon(pts(poly), fill=pl.GUM)
+        inner = Image.new("L", ov.size, 0)
+        ImageDraw.Draw(inner).polygon(pts(poly), fill=255)
+        det = Image.new("RGBA", ov.size, (0, 0, 0, 0))
+        dd = ImageDraw.Draw(det)
+        ys = [y for _, y in poly]
+        ytop, ybot = min(ys), max(ys)
+        if mouth in ("A", "E", "TH"):
+            dd.polygon(pts([(-20, ytop - 1), (20, ytop - 1), (20, ytop + (ybot - ytop) * (0.4 if mouth != "A" else 0.22)),
+                            (-20, ytop + (ybot - ytop) * (0.4 if mouth != "A" else 0.22))]), fill=pl.TEETH)
+        if mouth in ("A", "O"):
+            q = pts([(-6, ybot - 3.5), (6, ybot + 4)])
+            dd.ellipse((min(q[0][0], q[1][0]), q[0][1], max(q[0][0], q[1][0]), q[1][1]), fill=pl.TONGUE)
+        if mouth == "TH":
+            q = pts([(-4, ytop + 2.5), (4, ybot + 3)])
+            dd.ellipse((min(q[0][0], q[1][0]), q[0][1], max(q[0][0], q[1][0]), q[1][1]), fill=pl.TONGUE)
+        det.putalpha(Image.fromarray(np.minimum(np.array(det.getchannel("A")), np.array(inner))))
+        ov.alpha_composite(det)
+    for ln in lines:
+        d.line(pts(ln), fill=pl.INK, width=max(2, round(1.8 * sc * SS)), joint="curve")
+    ov = ov.resize(im.size, Image.LANCZOS)
+    # clipped to the face: in profile nothing crosses the lip outline
+    clip = ndimage.binary_dilation(hull, iterations=1)
+    oa = np.array(ov)
+    oa[~clip, 3] = 0
+    im.alpha_composite(Image.fromarray(oa))
+    return im
+
+
 def dress_head(name, look=(0.0, 0.0), blink=0.0, eyes="pupils", mouth=None):
     """The head drawing with its eye controls applied (native px)."""
     im = load(HEADS[name][0])
     if name == "F" and mouth:
         im = pl.draw_mouth(im, mouth, 1.0)
+    elif mouth:
+        im = draw_mouth_turned(im, name, mouth)
     es = eye_set(name)
     if not es:
         return im
@@ -275,11 +402,23 @@ def _mirrored_leg():
     return (out[:-4], (w - ax, ay), (w - bx, by, br), None)
 
 
+# Round 4: his 3/4-back sheet draws the body turned the other way from the
+# head (looking back over his shoulder: cape swung to one side, near arm on
+# the other). In the turn the head is its own control, so the body must face
+# the turn: past the side view (facing screen right) his back comes round to
+# face screen left, cape over to the left, near arm on the right. The sheet
+# body is used unmirrored for that; the head keeps facing the turn.
+SHEET_BODY_FLIP = {"BQ"}
+
+
 def view_sheet(name):
     """Whole-figure angle drawing from his model sheet (head cut off; the head
     is its own control). axis = midway between the boots."""
     _, bp = sheet_parts(name)
     body = load(bp)
+    flip = name in SHEET_BODY_FLIP
+    if flip:
+        body = body.transpose(Image.FLIP_LEFT_RIGHT)
     # axis = between the boots: light (suit/boot) pixels in the bottom 6%
     arr = np.array(body).astype(int)
     bb = body.getchannel("A").getbbox()
@@ -293,7 +432,11 @@ def view_sheet(name):
     folder, cut = SHEET_CUTS[name]
     full = load(os.path.join(MODEL, folder, "Row1_1.png"), flip=True)
     hbb = Image.fromarray(np.where(np.arange(full.height)[:, None, None] < cut, np.array(full), 0).astype(np.uint8)).getchannel("A").getbbox()
-    return {"body": body, "head": (hbb[0] + hcx, float(cut)), "axis": axis}
+    hx = hbb[0] + hcx
+    if flip:
+        # the neck sits where the unmirrored sheet had it
+        hx = body.width - 1 - hx
+    return {"body": body, "head": (hx, float(cut)), "axis": axis}
 
 
 def _fill_belt_hole(im, scale):
@@ -310,6 +453,33 @@ def _fill_belt_hole(im, scale):
         if len(ys) > 250 * scale * scale and ys.max() < 0.62 * h:
             a[ys, xs, :3] = (238, 238, 242)
     return Image.fromarray(a.astype(np.uint8))
+
+
+def _belt_34(width):
+    """Round 4: set A's 3/4 belt is the approved front rig's own standing belt
+    (sliced/Belt_Overlay), turned 45 degrees by a cylinder warp: the buckle
+    moves toward the side he faces and that side is foreshortened, the far
+    side keeps its width. Replaces piece-12, the belt + briefs drawn for a
+    SITTING pose (its waistband dipped like a diaper on a standing figure).
+    The sheet faces screen LEFT here, so the near/facing side is the left."""
+    b = load(os.path.join(SL, "Belt_Overlay.png"))
+    a = np.array(b).astype(np.float32)
+    h, w = a.shape[:2]
+    A_, B_ = 0.80, 0.20                     # x' = u * (A_ + B_ * u), u in -1..1
+    span = A_ + B_ + (A_ - B_)              # out width in half-widths (1.6)
+    hw = width / span
+    out_w = int(round(width)) + 2
+    xo = np.arange(out_w, dtype=np.float32) - (A_ - B_) * hw   # x' relative to the buckle
+    v = xo / hw
+    u = (-A_ + np.sqrt(np.maximum(A_ * A_ + 4 * B_ * v, 0))) / (2 * B_)
+    src = (u + 1) / 2 * (w - 1)
+    x0 = np.clip(np.floor(src).astype(int), 0, w - 2)
+    f = (src - x0)[None, :, None]
+    o = a[:, x0] * (1 - f) + a[:, x0 + 1] * f
+    o[:, (u < -1) | (u > 1)] = 0
+    im = Image.fromarray(np.clip(o, 0, 255).astype(np.uint8))
+    k = width / float(w)                    # keep the band's height in scale
+    return im.resize((out_w, max(1, round(h * k * 1.05))), Image.LANCZOS)
 
 
 Q_CAPE = (400, 330, 1.15)    # set A 3/4 cape: hangs behind the shoulders (round 1: 470, 305, 1.25 stuck out like a panel)
@@ -333,13 +503,13 @@ def view_quarter(cape=None):
     cx_, cy_, cs_ = cape or Q_CAPE
     cape = piece("piece-13-743x723.png", cs_)
     torso = piece("piece-03-500x406.png", 1.65)
-    belt = _fill_belt_hole(piece("piece-12-498x677.png", 1.55), 1.55 * r)
+    belt12 = piece("piece-12-498x677.png", 1.55)   # layout only (hips), not drawn
     tx, ty = at(360, 290)
     bx_, by_ = at(360, 640)
     # cape behind everything
     c.alpha_composite(cape, at(cx_, cy_))
     # legs: far (screen-left) then near (screen-right), hips under the belt
-    hip_y = by_ + belt.height * 0.72
+    hip_y = by_ + belt12.height * 0.72
     hips = {"L": (tx + torso.width * 0.36, hip_y), "R": (tx + torso.width * 0.70, hip_y)}
     legs = {s: pl.chain("leg_" + s, hips[s], 0, 0) for s in ("L", "R")}
     for s in ("L", "R"):
@@ -357,20 +527,34 @@ def view_quarter(cape=None):
     for k in ("upper", "lower", "hand"):
         c.alpha_composite(arms["L"][k])
     c.alpha_composite(arms["R"]["upper"])
-    c.alpha_composite(belt, (bx_, by_))
     c.alpha_composite(torso, (tx, ty))
+    # standing belt over the waist, sat on the briefs as on the front rig
+    # (its bottom edge overlaps the pelvis top), as wide as the torso at
+    # the waist plus the band's own thickness
+    ta = np.array(torso)[..., 3] > 40
+    pel_top = round(hip_y - 62)
+    rows = [y for y in range(torso.height) if ta[y].any()]
+    wy = min(max(rows), max(0, pel_top - 40 - ty))
+    wxs = np.nonzero(ta[wy])[0]
+    ww = wxs.max() - wxs.min()
+    belt = _belt_34(ww * 1.08)
+    c.alpha_composite(belt, (round(tx + wxs.min() - ww * 0.04), pel_top + 26 - belt.height))
     c.alpha_composite(arms["R"]["lower"])
     c.alpha_composite(arms["R"]["hand"])
     hd = piece("piece-01-559x241.png", 1.65)
     hx, hy = at(445, 95)
     c = c.transpose(Image.FLIP_LEFT_RIGHT)
-    return {"body": c, "head": (CW - (hx + hd.width / 2.0), hy + hd.height), "axis": CW - (tx + torso.width * 0.53)}
+    return {"body": c, "head": (CW - (hx + hd.width / 2.0), hy + hd.height), "axis": CW - (tx + torso.width * 0.53),
+            "belt": "Belt_Overlay"}
 
 
 # side cape (round 3): the long cape hangs straight from the shoulder blade to
 # the calf behind the back, the drape bunched over the shoulder and the back
 # of the neck. Round 2 had the drape flying back off the neck like a scarf.
-SIDE_CAPE = (1.3, (430, 365), -1, 0.85, (470, 345), 15)   # long: scale, xy, rot; drape: scale, xy, rot
+# Round 4: the shoulder drape piece is left off; behind the neck it read as
+# cloth bunched at the neck (coordinator's look at round 3). The long cape
+# alone hangs from behind the shoulder blade.
+SIDE_CAPE = (1.3, (430, 365), -1, None, None, 0)   # long: scale, xy, rot; drape: scale, xy, rot (None = off)
 
 
 def view_side(cape=None):
@@ -384,7 +568,8 @@ def view_side(cape=None):
             im = im.rotate(rot, expand=True, resample=Image.BICUBIC)
         c.alpha_composite(im, xy)
     put("side_cape_long.png", ls, lxy, lr)
-    put("side_cape_drape.png", ds, dxy, dr)
+    if ds:
+        put("side_cape_drape.png", ds, dxy, dr)
     put("side_upper_arm_right.png", 1.15, (570, 410))                    # far arm behind body
     sys.path.insert(0, os.path.join(REPO, "side-rig-fixed-20261101", "tools"))
     from fk_pivot_rotate import rotate_about_pivot
@@ -467,6 +652,87 @@ def view_back(arm_in=0.0, leg_out=0.0, cape_w=None):
         c.alpha_composite(im, (round(cx - im.width / 2), round(cy - im.height / 2)))
     hd = load(HEADS["B"][0], 1.2)
     return {"body": c, "head": (700.0, 288 + hd.height / 2.0), "axis": 700.0}
+
+
+# 3/4 back (135) for set A, built from the back sheet's own pieces as a rig
+# turn instead of the round 1-3 squeeze of the whole back view. Turned 45
+# degrees past the side view, his back faces the viewer and screen left, so
+# the side that was nearest in the side view (screen right) is the near side:
+# the back's flat planes (torso, belt, cape, cowl) are foreshortened by a
+# cylinder warp, x' = u * (QB_A + QB_B * u) of the half-width R (near side
+# kept wide, far side squeezed, the spine moves toward screen left), and the
+# limbs ride the warp at their own centres: the far arm tucks behind the
+# torso, the near arm hangs clear at his side with the cape over its inner
+# edge.
+QB_A, QB_B, QB_R = 0.75, 0.20, 217.0
+QB_TUCK = 46.0     # the far arm sits this much further in, behind the torso's far edge
+
+
+def _qb_x(x, cx=700.0):
+    u = (x - cx) / QB_R
+    return cx + QB_R * u * (QB_A + QB_B * u)
+
+
+def _qb_warp(im, ox, cx=700.0):
+    """Horizontally warp a layer placed at x offset ox on the 1400 canvas."""
+    a = np.array(im).astype(np.float32)
+    w = a.shape[1]
+    xs_out = np.arange(1400, dtype=np.float32)
+    # invert x' = cx + R*u*(A + B*u)
+    v = (xs_out - cx) / QB_R
+    disc = np.maximum(QB_A * QB_A + 4 * QB_B * v, 0)
+    u = (-QB_A + np.sqrt(disc)) / (2 * QB_B)
+    src = cx + u * QB_R - ox
+    x0 = np.floor(src).astype(int)
+    f = (src - x0)[None, :, None]
+    ok = (x0 >= 0) & (x0 + 1 < w)
+    x0c = np.clip(x0, 0, w - 2)
+    out = a[:, x0c] * (1 - f) + a[:, x0c + 1] * f
+    out[:, ~ok] = 0
+    # premultiplied-free: alpha already interpolated with colour (pieces have
+    # clean edges, line art is dark on light so no fringing shows)
+    lay = Image.fromarray(np.clip(out, 0, 255).astype(np.uint8))
+    full = _layer((1400, im.height))
+    full.alpha_composite(lay)
+    return full
+
+
+def view_back_quarter(arm_in=0.0, leg_out=0.0, cape_w=None):
+    c = _layer((1400, 1700))
+    order = ["back_upper_arm_left.png", "back_forearm_gauntlet_hand_left.png",
+             "back_thigh_left.png", "back_shin_boot_left.png",
+             "back_thigh_right.png", "back_shin_boot_right.png",
+             "back_belt_pelvis.png", "back_torso.png",
+             "back_upper_arm_right.png", "back_forearm_gauntlet_hand_right.png",
+             "back_cape_full_SECONDARY.png", "back_cape_drape_top.png", "back_cowl_neck.png"]
+    pos = dict(BACK_PLANES)
+    for fn in order:
+        cx, cy = pos[fn]
+        side = -1 if "left" in fn else 1 if "right" in fn else 0
+        limb = side != 0
+        if "arm" in fn or "forearm" in fn:
+            cx = cx - side * arm_in
+        elif "thigh" in fn or "shin" in fn:
+            cx = cx + side * leg_out
+        if "forearm_gauntlet_hand" in fn:
+            im = _back_forearm(fn)
+            im = im.resize((round(im.width * 1.2), round(im.height * 1.2)), Image.LANCZOS)
+            tx = _qb_x(cx) + (QB_TUCK if side < 0 else 0)
+            c.alpha_composite(im, (round(tx - (im.width - 48) / 2 - 24), round(cy - (im.height - 48) / 2)))
+            continue
+        im = load(os.path.join(BACK, fn), 1.2)
+        if fn == "back_cape_full_SECONDARY.png":
+            im = im.resize((round(im.width * (cape_w or BACK_CAPE_W)), im.height), Image.LANCZOS)
+        if limb:
+            tx = _qb_x(cx) + (QB_TUCK if side < 0 and "arm" in fn else 0)
+            c.alpha_composite(im, (round(tx - im.width / 2), round(cy - im.height / 2)))
+        else:
+            ox = round(cx - im.width / 2)
+            lay = _layer((im.width, 1700))
+            lay.alpha_composite(im, (0, round(cy - im.height / 2)))
+            c.alpha_composite(_qb_warp(lay, ox))
+    hd = load(HEADS["B"][0], 1.2)
+    return {"body": c, "head": (_qb_x(700.0), 288 + hd.height / 2.0), "axis": _qb_x(700.0)}
 
 
 def _feet_centre(img, frac=0.12, contact=14):
@@ -729,7 +995,9 @@ def view(slot):
         v["head"] = (v["head"][0] + dx, v["head"][1])
         v["solve"]["shift_px"] = dx
     elif slot == 45:
-        v = _normalise(view_quarter() if RIG_SET == "A" else view_sheet("Q"), SLOT_HEAD[45])
+        src = view_quarter() if RIG_SET == "A" else view_sheet("Q")
+        v = _normalise(src, SLOT_HEAD[45])
+        v["solve"]["belt"] = src.get("belt", "sheet")
     elif slot == 90:
         v = _normalise(view_side(), SLOT_HEAD[90])
     elif slot == 180:
@@ -760,16 +1028,12 @@ def view(slot):
         v["solve"].update(arm_in=arm_in, leg_out=leg_out, grow=r, cape_w=cape_w,
                           arm_outside=arm_outside(v["body"]), proportions=p, front=front)
     elif slot == 135 and RIG_SET == "A":
-        # set A has no 3/4-back drawing: the round 1 way, the back view
-        # narrowed and its head eased toward the turn
-        b = view(180)
-        body = b["body"].resize((round(CW * 0.86), CH), Image.LANCZOS)
-        out = _layer((CW, CH))
-        out.alpha_composite(body, (round(AXIS - AXIS * 0.86), 0))
-        hx, hb = b["head"]
-        hx = AXIS + (hx - AXIS) * 0.86
-        hx -= _neck_x(out, hx, "B") - AXIS         # neck sensor: neck back on the axis
-        v = {"body": out, "head": (hx, hb), "solve": dict(b["solve"], squeezed=0.86)}
+        # set A has no 3/4-back drawing: the back sheet's pieces turned as a
+        # rig (view_back_quarter), with the back view's proportion solve
+        b = view(180)["solve"]
+        v = _normalise(view_back_quarter(b["arm_in"], b["leg_out"], b["cape_w"]), "B")
+        v["body"] = _grow_about_feet(v["body"], b["grow"])
+        v["solve"].update(grow=b["grow"], turned="rig")
     elif slot == 135:
         v = _normalise(view_sheet("BQ"), SLOT_HEAD[135])
     _views[key] = v
@@ -835,8 +1099,11 @@ def place_head(name, ht, hx, htop, look=(0.0, 0.0), blink=0.0, eyes="pupils", mo
     return hd, round(left), round(htop)
 
 
-def render(body=0.0, head=0.0, look=(0.0, 0.0), blink=0.0, eyes="pupils", mouth=None,
+def layers(body=0.0, head=0.0, look=(0.0, 0.0), blink=0.0, eyes="pupils", mouth=None,
            info=None):
+    """The two layers of a frame: the body drawing on the full canvas, and
+    the dressed head drawing with its top-left on the canvas. render() is
+    their composite; the Blender and Tahoma2D lanes use them as levels."""
     head = max(-100.0, min(100.0, head))   # a neck turns about 100 deg each way
     slot, mirror, resid, t = body_slot(body)
     v = view(slot)
@@ -853,17 +1120,24 @@ def render(body=0.0, head=0.0, look=(0.0, 0.0), blink=0.0, eyes="pupils", mouth=
     if mirror:
         b = b.transpose(Image.FLIP_LEFT_RIGHT)
         hx = CW - hx
-    out = _layer((CW, CH))
-    out.alpha_composite(b)
     # head: its own drawing for (body + head), scaled to this view's head size
     # a back-facing body with a front-facing head is not a turn a neck makes:
     # the head control is clamped to +-100 deg of the body
     name, hflip, ht = head_slot(t + head)
     hd, left, top = place_head(name, ht, hx, htop, look=look, blink=blink, eyes=eyes, mouth=mouth)
-    out.alpha_composite(hd, (left, top))
     if info is not None:
         info.update(slot=slot, mirror=mirror, head=name, head_flip=hflip,
+                    head_img_flip=_head_geom(HEADS, name, ht, hx)[0],
                     head_box=(left, top, hd.width, hd.height))
+    return b, hd, left, top
+
+
+def render(body=0.0, head=0.0, look=(0.0, 0.0), blink=0.0, eyes="pupils", mouth=None,
+           info=None):
+    b, hd, left, top = layers(body, head, look, blink, eyes, mouth, info)
+    out = _layer((CW, CH))
+    out.alpha_composite(b)
+    out.alpha_composite(hd, (left, top))
     return out
 
 

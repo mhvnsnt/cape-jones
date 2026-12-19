@@ -1,0 +1,122 @@
+{
+ "character": "Velvet",
+ "source": "cape-jones production/cold-open-pensive-window/tools/dancers.py",
+ "canvas": [
+  620,
+  1080
+ ],
+ "feet_px": [
+  310,
+  1034
+ ],
+ "scale": 0.92,
+ "height_units": 1000.0,
+ "design": {
+  "label": "Velvet",
+  "skin": "#6b3f2a",
+  "skin_shade": "#4f2c1d",
+  "hair": "#2a1a14",
+  "hair_hi": "#4a3226",
+  "hair_style": "curls",
+  "lips": "#8e2f3a",
+  "height": 1.0,
+  "hip_w": 1.0,
+  "bust_w": 1.0,
+  "print": "cheetah",
+  "suit": "#e3ae3a",
+  "suit_dark": "#3a2410",
+  "eyes_hidden": true,
+  "seed": 3,
+  "outfit": "onepiece",
+  "trim": "#2a1408",
+  "hardware": "#d8b25a"
+ },
+ "neutral_pose": {
+  "uaL": -18,
+  "faL": -6,
+  "uaR": 18,
+  "faR": 6,
+  "thL": 5,
+  "shLk": -2,
+  "thR": -5,
+  "shRk": 2,
+  "smile": 0.7
+ },
+ "joints_neutral": {
+  "hip": [
+   0.0,
+   -520.0
+  ],
+  "chest": [
+   0.0,
+   -820.0
+  ],
+  "neck": [
+   0.0,
+   -860.0
+  ],
+  "head": [
+   0.0,
+   -935.0
+  ],
+  "shL": [
+   -105.0,
+   -800.0
+  ],
+  "elL": [
+   -156.0,
+   -643.1
+  ],
+  "wrL": [
+   -217.0,
+   -506.0
+  ],
+  "hpL": [
+   -70.0,
+   -520.0
+  ],
+  "knL": [
+   -48.2,
+   -271.0
+  ],
+  "anL": [
+   -35.1,
+   -21.3
+  ],
+  "shR": [
+   105.0,
+   -800.0
+  ],
+  "elR": [
+   156.0,
+   -643.1
+  ],
+  "wrR": [
+   217.0,
+   -506.0
+  ],
+  "hpR": [
+   70.0,
+   -520.0
+  ],
+  "knR": [
+   48.2,
+   -271.0
+  ],
+  "anR": [
+   35.1,
+   -21.3
+  ]
+ },
+ "layers": [
+  "01_hair_back",
+  "02_arm_L",
+  "03_arm_R",
+  "04_leg_L",
+  "05_leg_R",
+  "06_torso_outfit",
+  "07_head_hair_front"
+ ],
+ "dance": "dance_pose(t_beats, phase, style 0/1/2, energy, freeze) in dancers.py",
+ "note": "Layer PNGs are the neutral-pose render of each rig layer in shared pivot space; animation is joint-pose driven (uaL/faL/uaR/faR/thL/shLk/thR/shRk/hip_x/bounce/lean/head/hair_swing)."
+}
