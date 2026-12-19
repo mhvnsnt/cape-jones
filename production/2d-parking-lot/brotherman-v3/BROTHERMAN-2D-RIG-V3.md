@@ -61,7 +61,8 @@ locked by docs/BROTHERMAN.md) plus the two older rig folders.
     limb directions in screen degrees (0 = down, clockwise +).
 
 Rebuild: `python3 make_parts_v3.py && python3 make_swaps_v3.py && python3
-render_test_cut_v3.py && python3 check_rig_v3.py` (pillow, numpy, scipy,
+make_flex_swaps_v3.py && python3 render_test_cut_v3.py && python3
+render_flex_proof_v3.py && python3 check_rig_v3.py` (pillow, numpy, scipy,
 opencv-headless; rembg only if the mattes in `work/` are missing).
 
 ## ACCEPTED (owner, 2026-12-18 11:23 CT)
@@ -164,13 +165,46 @@ lower it.
 - `renders/brotherman-rj3-test-cut.mp4` (5 s, silent line test "keep up with
   the Joneses") + `proof/brotherman-rj3-test-cut-sheet.jpg`
 
+## Round 4 (2026-12-19): flex arms, open hands, grab hands
+
+The gap named below in earlier rounds — double-bicep flex, open hands, grab
+hands — with no source drawing for any of them in the concepts. Built from
+the accepted cut pieces themselves (`make_flex_swaps_v3.py`), same pivots,
+parents, planes and z as the pieces they replace:
+
+- **Flex swaps** (`UpperArmL/R_flex`, `ForearmL/R_flex`): the cut piece is
+  rotated into the double-bicep pose (aim targets UpperArm -82/+82, Forearm
+  165/-165, recorded per swap in rig_v3.json), warped so the bicep peak
+  rises and the forearm belly swells, cut-corner spikes at the joints
+  rounded off, ink separation line and vein added in the concept's ink,
+  then rotated back into the rest frame. They read correctly in the flex
+  pose they were authored for; the hanging-arm pieces stay the default.
+- **Open / grab hands** (`HandL/R_open`, `HandL/R_grab`): hand shapes follow
+  the older brotheman-v2 `Hand_Open` reference shapes (shape reference only,
+  that blocky art is not used); skin fill is the fist piece's own concept
+  pixels spread over the new silhouette, outline and creases at the
+  concept's ink weight. Open hand is palm-forward (no nails show); grab is
+  fingers curled toward the viewer with the thumb opposed across the palm.
+  Fingertip reach from the wrist pivot: open 227 px, grab 177 px.
+- **Gate raised** (`check_rig_v3.py` `flex_swaps()`): every round-4 swap one
+  solid shape, 0 alpha px on its crop border (no square crop, no invisible
+  window), alpha covers its joint pivot, hand reaches above, and the
+  assembled flex pose has 0 px loose bits (the unswapped pieces leave
+  238 px loose in that pose). Floors frozen in APPROVED-FLOOR.json round 4.
+- **Proof**: `renders/brotherman-rj3-flex-laugh-grab.mp4` (6.5 s, assembled
+  character: rest -> double-bicep flex -> laugh with open hands -> grab claw
+  -> flex) + `proof/rj3-flex-laugh-grab-sheet.jpg`, rendered by
+  `render_flex_proof_v3.py`. Eye-checked frame by frame; hands stay attached
+  at the wristbands, no fringe or gaps at the swaps.
+- Known pre-existing seams, not introduced here: the trapezius corner points
+  beside the tank straps on any big arm raise, and a 237 px detached crumb
+  at the left elbow in bent-arm poses using the original forearm piece (the
+  flex forearm swap removes it in the flex pose).
+
 ## Not done yet (honest)
 
-- Big arm raises (double-bicep flex) need drawn flex-arm swaps; rotating the
-  hanging arm that far looks wrong, so the test cut does not use it.
 - 3/4 kit: legs are still one piece with the Body (thigh/shin/boot cut next), and
   no 3/4 mouth/blink set yet. Side and back views not started.
-- Open and grab hands, and flex arms: no source drawing in his concepts yet.
 - Mouth timing waits for the owner's recorded read.
 - Small seams at the elbow inner side and armpit when an arm swings far.
 - Blender/Grease Pencil export of this rig.

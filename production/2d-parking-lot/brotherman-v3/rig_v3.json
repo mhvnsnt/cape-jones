@@ -434,6 +434,94 @@
     "turn": -8.0
    },
    "cloth_px": 26064
+  },
+  "UpperArmL_flex": {
+   "piece": "UpperArmL",
+   "file": "swaps/UpperArmL_flex.png",
+   "offset": [
+    714,
+    538
+   ],
+   "source": "parts/UpperArmL.png warped in the flex pose (make_flex_swaps_v3.py), no flex drawing in the concepts",
+   "flex_pose_deg": -82,
+   "turn_deg": -55.2
+  },
+  "ForearmL_flex": {
+   "piece": "ForearmL",
+   "file": "swaps/ForearmL_flex.png",
+   "offset": [
+    783,
+    770
+   ],
+   "source": "parts/ForearmL.png warped in the flex pose (make_flex_swaps_v3.py), no flex drawing in the concepts",
+   "flex_pose_deg": 165,
+   "turn_deg": 134.3
+  },
+  "HandL_open": {
+   "piece": "HandL",
+   "file": "swaps/HandL_open.png",
+   "offset": [
+    706,
+    978
+   ],
+   "source": "brotheman-v2 Hand_Open reference shape; skin/ink from parts/HandL.png (make_flex_swaps_v3.py)",
+   "turn_deg": 210.7,
+   "scale": 0.6
+  },
+  "HandL_grab": {
+   "piece": "HandL",
+   "file": "swaps/HandL_grab.png",
+   "offset": [
+    720,
+    977
+   ],
+   "source": "brotheman-v2 Hand_Open reference shape; skin/ink from parts/HandL.png (make_flex_swaps_v3.py)",
+   "turn_deg": 210.7,
+   "scale": 0.6
+  },
+  "UpperArmR_flex": {
+   "piece": "UpperArmR",
+   "file": "swaps/UpperArmR_flex.png",
+   "offset": [
+    96,
+    559
+   ],
+   "source": "parts/UpperArmR.png warped in the flex pose (make_flex_swaps_v3.py), no flex drawing in the concepts",
+   "flex_pose_deg": 82,
+   "turn_deg": 57.3
+  },
+  "ForearmR_flex": {
+   "piece": "ForearmR",
+   "file": "swaps/ForearmR_flex.png",
+   "offset": [
+    74,
+    774
+   ],
+   "source": "parts/ForearmR.png warped in the flex pose (make_flex_swaps_v3.py), no flex drawing in the concepts",
+   "flex_pose_deg": -165,
+   "turn_deg": -135.7
+  },
+  "HandR_open": {
+   "piece": "HandR",
+   "file": "swaps/HandR_open.png",
+   "offset": [
+    210,
+    984
+   ],
+   "source": "brotheman-v2 Hand_Open reference shape; skin/ink from parts/HandR.png (make_flex_swaps_v3.py)",
+   "turn_deg": 150.7,
+   "scale": 0.6
+  },
+  "HandR_grab": {
+   "piece": "HandR",
+   "file": "swaps/HandR_grab.png",
+   "offset": [
+    207,
+    982
+   ],
+   "source": "brotheman-v2 Hand_Open reference shape; skin/ink from parts/HandR.png (make_flex_swaps_v3.py)",
+   "turn_deg": 150.7,
+   "scale": 0.6
   }
  }
 }

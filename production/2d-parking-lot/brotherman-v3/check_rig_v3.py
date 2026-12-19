@@ -22,7 +22,9 @@ FLOOR = {
     "pieces": 15,
     "mouths": ["rest", "closed", "smile", "A", "E", "O", "TH"],
     "eyelids": ["open", "half", "closed"],
-    "swaps": ["HandL_point", "Head_fullhair", "Head_bandana"],
+    "swaps": ["HandL_point", "Head_fullhair", "Head_bandana",
+              "UpperArmL_flex", "UpperArmR_flex", "ForearmL_flex", "ForearmR_flex",
+              "HandL_open", "HandR_open", "HandL_grab", "HandR_grab"],
     "shoulder_rise_max_px": 12,
     # mustache close-up (round 2): horseshoe plate gone, sides are hair
     # (the raw concept scores plate 1946 px, 10 nail holes, strands 2.29, square heels)
@@ -40,7 +42,15 @@ FLOOR = {
     "v34_piece_crumbs_max": 0,            # every piece is one solid shape
     "v34_rom_fragments_px_max": 10,       # loose bits at any range-of-motion end (today 8)
     "v34_rom_extra_holes_px_max": 30,     # see-through holes opened by a bend (today 23)
-    "v34_rom_dark_growth_px_max": 150,    # no dark wedge/streak opens at a joint (today 69)           # arms-down pose: deltoid may not spike up (today 9; the old trap tip rose 100+)
+    "v34_rom_dark_growth_px_max": 150,
+    # flex / open / grab swaps (round 4, make_flex_swaps_v3.py)
+    "flex_swap_crumbs_max": 0,            # every swap is one solid clean-alpha shape
+    "flex_swap_border_alpha_max": 0,      # no alpha on the crop border: no square crop / window
+    "flex_swap_pivot_gap_px_max": 2,      # swap alpha covers its own joint pivot
+    "open_hand_reach_min": 210,           # wrist pivot to fingertip, concept px (today 227)
+    "grab_hand_reach_min": 165,           # today 177
+    "flex_pose_fragments_px_max": 10,     # assembled double-bicep flex: loose bits (today 0;
+                                          # the unswapped pieces leave 238 px loose in this pose)    # no dark wedge/streak opens at a joint (today 69)           # arms-down pose: deltoid may not spike up (today 9; the old trap tip rose 100+)
 }
 CONCEPT_SHA = "8879ad707b12"              # brotherman-v3-exact-bald-top.webp (BROTHERMAN.md)
 ORDER_RULE = [  # (lower layer, upper layer) pairs, 2D-RIG-LAYER-ORDER family
@@ -152,7 +162,8 @@ def main():
                 holes = (ha & ~sa[hy:hy + ha.shape[0], hx:hx + ha.shape[1]]).sum()
                 check(holes == 0, "swap %s covers the whole rig head (%d px open)" % (sw, holes))
             else:
-                wx, wy = J["wrist_" + s["piece"][-1]]
+                joint = {"UpperArm": "shoulder_", "Forearm": "elbow_", "Hand": "wrist_"}
+                wx, wy = J[next(v for k, v in joint.items() if s["piece"].startswith(k)) + s["piece"][-1]]
             check(x0 - 40 <= wx <= x0 + im.size[0] + 40 and y0 - 40 <= wy <= y0 + im.size[1] + 40,
                   "swap %s sits on the %s pivot" % (sw, s["piece"]))
 
@@ -222,10 +233,46 @@ def main():
         rise = top_of({}, "UpperArm" + s) - top_of(down, "UpperArm" + s)
         check(rise <= FLOOR["shoulder_rise_max_px"], "arms-down UpperArm%s rises %d px <= %d" % (s, rise, FLOOR["shoulder_rise_max_px"]))
 
+    flex_swaps(r)
     view34()
 
     print("\n%d failed" % len(fails) if fails else "\nRig Jones 3 gate: all floors hold")
     sys.exit(1 if fails else 0)
+
+
+def flex_swaps(r):
+    """Round 4: flex upper-arm/forearm swaps and open/grab hand swaps, both
+    sides. Each is one solid clean-alpha shape on its piece's own pivot, and
+    the assembled double-bicep flex pose has no loose bits."""
+    spec, J = r.spec, r.spec["joints"]
+    joint = {"UpperArm": "shoulder_", "Forearm": "elbow_", "Hand": "wrist_"}
+    for name in [k for k in FLOOR["swaps"] if k.endswith(("_flex", "_open", "_grab"))]:
+        s = spec["swaps"][name]
+        im = Image.open(os.path.join(HERE, s["file"]))
+        a = np.array(im)[..., 3]
+        crumbs = ndi.label(a > 40)[1] - 1
+        check(crumbs <= FLOOR["flex_swap_crumbs_max"], "swap %s is one solid shape (%d loose bits)" % (name, crumbs))
+        border = int((a[0] > 8).sum() + (a[-1] > 8).sum() + (a[:, 0] > 8).sum() + (a[:, -1] > 8).sum())
+        check(border <= FLOOR["flex_swap_border_alpha_max"],
+              "swap %s clean alpha, no square crop/window (%d border px)" % (name, border))
+        px, py = J[next(v for k, v in joint.items() if s["piece"].startswith(k)) + s["piece"][-1]]
+        ys, xs = np.nonzero(a > 60)
+        dist = np.hypot(xs + s["offset"][0] - px, ys + s["offset"][1] - py)
+        check(dist.min() <= FLOOR["flex_swap_pivot_gap_px_max"],
+              "swap %s alpha covers its %s pivot (gap %.1f px)" % (name, s["piece"], dist.min()))
+        if name.endswith("_open"):
+            check(dist.max() >= FLOOR["open_hand_reach_min"], "swap %s fingertip reach %.0f px" % (name, dist.max()))
+        if name.endswith("_grab"):
+            check(dist.max() >= FLOOR["grab_hand_reach_min"], "swap %s fingertip reach %.0f px" % (name, dist.max()))
+    pose = aim(r, {"UpperArmL": -82, "ForearmL": 165, "UpperArmR": 82, "ForearmR": -165})
+    sw = {p: p + "_flex" for p in ("UpperArmL", "ForearmL", "UpperArmR", "ForearmR")}
+    c = Image.new("RGBA", (1700, 2240), (0, 0, 0, 0))
+    r.draw(c, pose, at=(850, J["waist"][1]), swaps=sw)
+    al = np.array(c)[..., 3] > 127
+    lab, _ = ndi.label(al); sz = np.bincount(lab.ravel()); sz[0] = 0
+    frag = int(sz.sum() - sz.max())
+    check(frag <= FLOOR["flex_pose_fragments_px_max"],
+          "assembled flex pose: %d px loose bits <= %d" % (frag, FLOOR["flex_pose_fragments_px_max"]))
 
 
 def view34():
