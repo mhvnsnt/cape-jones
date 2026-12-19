@@ -1,0 +1,282 @@
+{
+ "character": "BROTHERMAN",
+ "source": "cape-jones production/2d-parking-lot/brotherman-v3 (Rig Jones 3, accepted)",
+ "joints": {
+  "neck": [
+   542,
+   548
+  ],
+  "shoulder_R": [
+   265,
+   645
+  ],
+  "shoulder_L": [
+   850,
+   640
+  ],
+  "elbow_R": [
+   165,
+   862
+  ],
+  "elbow_L": [
+   960,
+   858
+  ],
+  "wrist_R": [
+   262,
+   1035
+  ],
+  "wrist_L": [
+   858,
+   1030
+  ],
+  "waist": [
+   545,
+   1010
+  ],
+  "hip_R": [
+   418,
+   1195
+  ],
+  "hip_L": [
+   660,
+   1190
+  ],
+  "knee_R": [
+   420,
+   1592
+  ],
+  "knee_L": [
+   718,
+   1572
+  ],
+  "ankle_R": [
+   432,
+   1975
+  ],
+  "ankle_L": [
+   768,
+   1995
+  ]
+ },
+ "pieces": {
+  "ThighR": {
+   "offset": [
+    310,
+    1102
+   ],
+   "pivot": [
+    418,
+    1195
+   ],
+   "parent": "Pelvis",
+   "z": 0
+  },
+  "ShinR": {
+   "offset": [
+    301,
+    1528
+   ],
+   "pivot": [
+    420,
+    1592
+   ],
+   "parent": "ThighR",
+   "z": 1
+  },
+  "FootR": {
+   "offset": [
+    205,
+    1913
+   ],
+   "pivot": [
+    432,
+    1975
+   ],
+   "parent": "ShinR",
+   "z": 2
+  },
+  "ThighL": {
+   "offset": [
+    528,
+    1099
+   ],
+   "pivot": [
+    660,
+    1190
+   ],
+   "parent": "Pelvis",
+   "z": 3
+  },
+  "ShinL": {
+   "offset": [
+    653,
+    1508
+   ],
+   "pivot": [
+    718,
+    1572
+   ],
+   "parent": "ThighL",
+   "z": 4
+  },
+  "FootL": {
+   "offset": [
+    733,
+    1933
+   ],
+   "pivot": [
+    768,
+    1995
+   ],
+   "parent": "ShinL",
+   "z": 5
+  },
+  "Torso": {
+   "offset": [
+    286,
+    455
+   ],
+   "pivot": [
+    545,
+    1010
+   ],
+   "parent": "Pelvis",
+   "z": 6
+  },
+  "Pelvis": {
+   "offset": [
+    318,
+    993
+   ],
+   "pivot": [
+    545,
+    1010
+   ],
+   "parent": null,
+   "z": 7
+  },
+  "UpperArmR": {
+   "offset": [
+    125,
+    563
+   ],
+   "pivot": [
+    265,
+    645
+   ],
+   "parent": "Torso",
+   "z": 8
+  },
+  "ForearmR": {
+   "offset": [
+    80,
+    778
+   ],
+   "pivot": [
+    165,
+    862
+   ],
+   "parent": "UpperArmR",
+   "z": 9
+  },
+  "HandR": {
+   "offset": [
+    241,
+    994
+   ],
+   "pivot": [
+    262,
+    1035
+   ],
+   "parent": "ForearmR",
+   "z": 10
+  },
+  "UpperArmL": {
+   "offset": [
+    715,
+    541
+   ],
+   "pivot": [
+    850,
+    640
+   ],
+   "parent": "Torso",
+   "z": 11
+  },
+  "ForearmL": {
+   "offset": [
+    719,
+    774
+   ],
+   "pivot": [
+    960,
+    858
+   ],
+   "parent": "UpperArmL",
+   "z": 12
+  },
+  "HandL": {
+   "offset": [
+    670,
+    993
+   ],
+   "pivot": [
+    858,
+    1030
+   ],
+   "parent": "ForearmL",
+   "z": 13
+  },
+  "Head": {
+   "offset": [
+    388,
+    194
+   ],
+   "pivot": [
+    542,
+    548
+   ],
+   "parent": "Torso",
+   "z": 14
+  }
+ },
+ "swaps": {
+  "HandL_point": [
+   743,
+   1014
+  ]
+ },
+ "poses": {
+  "rest": {},
+  "flex": {
+   "UpperArmR": -55,
+   "ForearmR": -148,
+   "HandR": -30,
+   "UpperArmL": 55,
+   "ForearmL": 148,
+   "HandL": 30,
+   "Head": -3
+  },
+  "open_arms": {
+   "UpperArmR": -30,
+   "ForearmR": -18,
+   "HandR": 8,
+   "UpperArmL": 30,
+   "ForearmL": 18,
+   "HandL": -8,
+   "Head": 2
+  },
+  "point_laugh": {
+   "UpperArmL": 42,
+   "ForearmL": 58,
+   "HandL": 0,
+   "UpperArmR": -16,
+   "ForearmR": -26,
+   "Head": -10,
+   "Torso": -2
+  }
+ },
+ "convention": "degrees CCW positive (PIL), relative to parent, around own pivot; point_laugh uses HandL_point swap",
+ "owed": "drawn flex-arm + open/grab hand swap source art (paid FLUX Kontext, waiting Marq money word); v1 poses rotate accepted cut parts at socket pivots"
+}
