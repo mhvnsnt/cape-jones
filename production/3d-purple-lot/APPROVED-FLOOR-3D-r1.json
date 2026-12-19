@@ -1,0 +1,16 @@
+{
+  "label": "Purple Lot 3D round 1 floor (Dec 18): the 3D cut can only go up from here",
+  "note": "Set from Marq's standing rules for 3D work (Dec 14): full skeleton, shoulders/collarbones/spine/hips move, never elbow-only, real cloth cape. Picture and sound limits follow the approved 2D v4 floor (APPROVED-FLOOR-v4.json) so the 3D cut grades and plays at the same bar.",
+  "motion": {
+    "rest_frame": 72,
+    "raise_frames": [150, 168, 196, 260],
+    "min_deg": {"RightShoulder": 6.0, "RightArm": 45.0, "Spine2": 3.0, "Hips": 1.5, "Neck": 2.0},
+    "elbow_only_ratio_max": 6.0
+  },
+  "cloth": {"hem_swing_deg_min": 25.0},
+  "jaw": {"line_frames": [380, 448], "open_deg": 3.0, "min_open_frames": 20},
+  "grade": {"after_frames": [222, 250, 280, 310, 340, 400, 440], "before_frames": [20, 60, 100, 150, 190],
+            "after_min": 0.95, "before_max": 0.10},
+  "picture": {"min_w": 1280, "min_h": 720, "fps": 24, "min_frames": 480},
+  "sound": {"lufs_min": -15.5, "lufs_max": -13.5, "true_peak_max": -1.0}
+}
