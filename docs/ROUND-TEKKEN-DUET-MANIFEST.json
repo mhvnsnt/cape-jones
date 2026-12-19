@@ -1,0 +1,267 @@
+{
+ "round": "tekken-duet-2026-12-18",
+ "files": [
+  {
+   "path": "docs/DUET-STANDARD.md",
+   "bytes": 20816,
+   "sha256": "584851982d2b0ba8597b76ef3fc701ebba8abb508c81a5e4337d8947b17aeb9a"
+  },
+  {
+   "path": "docs/ROUND-TEKKEN-DUET-2026-12-18.md",
+   "bytes": 3254,
+   "sha256": "6058dea5d56894ac239b89da68a12039cc985bd9a3b04fb98d30d967c1dbae24"
+  },
+  {
+   "path": "docs/TEKKEN-SHOW-WAVES-2026-12-18.md",
+   "bytes": 12204,
+   "sha256": "d41da7190cd5bc71621c2a4cc82f5c6900f21b28ab3c318b35300218c7204f82"
+  },
+  {
+   "path": "production/dancers-brotherman-ready/PACK.md",
+   "bytes": 7184,
+   "sha256": "7c5a2751c0a3627e804aa209b343bd6189aa881e29770341f9ba2c7ef48d6ec7"
+  },
+  {
+   "path": "production/dancers-brotherman-ready/prompts/brotherman-flex-openhands-flux-kontext.txt",
+   "bytes": 720,
+   "sha256": "049ad9d7aa9ec2ec23acda0560103a213c673232c49216f5b3f0a904e86fc0ea"
+  },
+  {
+   "path": "production/dancers-brotherman-ready/prompts/group-lineup.txt",
+   "bytes": 2016,
+   "sha256": "95476d40c2a5ace8e62ebb4ab83f4fa94f99bfbc44d13770126c0b6883680c91"
+  },
+  {
+   "path": "production/dancers-brotherman-ready/prompts/roxie-concept.txt",
+   "bytes": 986,
+   "sha256": "dfad1109df540d62d9d1cf8f0180de04fb8ce457aaedb5d12565710094465fdf"
+  },
+  {
+   "path": "production/dancers-brotherman-ready/prompts/roxie-i2v-dance.txt",
+   "bytes": 463,
+   "sha256": "9f9491ce6fd005a41a9a9f89029f865628936fe5b7c3874fbf1ecf541c3f812f"
+  },
+  {
+   "path": "production/dancers-brotherman-ready/prompts/roxie-sheet-poses.txt",
+   "bytes": 1244,
+   "sha256": "9dffe014ffede0c86ae3ad0b61e8e8d17a094732fdd3ffd7f1cc2516db3b51cc"
+  },
+  {
+   "path": "production/dancers-brotherman-ready/prompts/sable-concept.txt",
+   "bytes": 978,
+   "sha256": "6f05773791cffcba0096200213331bb918a703538e271cc90a62541ea2f3c29c"
+  },
+  {
+   "path": "production/dancers-brotherman-ready/prompts/sable-i2v-dance.txt",
+   "bytes": 463,
+   "sha256": "21af529b8f37f8a4ace1058f298786952fd20456142f692ca8249d053af55ffc"
+  },
+  {
+   "path": "production/dancers-brotherman-ready/prompts/sable-sheet-poses.txt",
+   "bytes": 1236,
+   "sha256": "50190315cdd27699ab2646bb9e79bea629ff646ea6e43211fe9ac64468eaa4ac"
+  },
+  {
+   "path": "production/dancers-brotherman-ready/prompts/velvet-concept.txt",
+   "bytes": 981,
+   "sha256": "a01bd9330e3024239f6fc1937af0c67859955ee19f9c1015fe20003fa8669af8"
+  },
+  {
+   "path": "production/dancers-brotherman-ready/prompts/velvet-i2v-dance.txt",
+   "bytes": 464,
+   "sha256": "f0e795e6eddbada6e31082af0078ea968a02d973f15375edf259c15f05e16963"
+  },
+  {
+   "path": "production/dancers-brotherman-ready/prompts/velvet-sheet-poses.txt",
+   "bytes": 1239,
+   "sha256": "784f3f255efc435a31cb407958ff61e190a8f0debf8c28dbd1dda1aa869b614c"
+  },
+  {
+   "path": "production/cold-open-pensive-window/proof/dancers-dance-proof-2026-12-18-frame.png",
+   "bytes": 186183,
+   "sha256": "36a023cc09d7e59d638c7d279f97f28723c67eaf557cdd80246646899c16a16e"
+  },
+  {
+   "path": "production/cold-open-pensive-window/proof/dancers-dance-proof-2026-12-18.mp4",
+   "bytes": 1936140,
+   "sha256": "982e127d04c4f9bd02430897648b57a3230d1b270858780950a8a74a557a9e22"
+  },
+  {
+   "path": "production/cold-open-pensive-window/tools/render_dancers_dance_proof.py",
+   "bytes": 1913,
+   "sha256": "52388e7abafcc9f317e211167482915f51597ba4daaf70e99d5862a7a45315ad"
+  },
+  {
+   "path": "production/tools/anim-decode/README.md",
+   "bytes": 1206,
+   "sha256": "8e133bbfc16613d7cec8076b49109b1ace1aab2ecd83b92c7e05f706cc40ee52"
+  },
+  {
+   "path": "production/tools/anim-decode/t7_anim64.py",
+   "bytes": 5987,
+   "sha256": "ec05b0e8a024cfdd38e143394c2fa2180a495f73c0d778023cf09e9727e17bb6"
+  },
+  {
+   "path": "production/tools/anim-decode/t7_anim64_to_c8.py",
+   "bytes": 5704,
+   "sha256": "8908c6c372e4d2b3f10cd346438782d5e44fc63ad0c92c6870cef49014660eee"
+  },
+  {
+   "path": "production/tools/anim-decode/t7_c8_pantera_stance_bake.py",
+   "bytes": 10239,
+   "sha256": "8c5fac392c2111d0237f5eab9a768c691e5ec0665f77d75780a5127367366992"
+  },
+  {
+   "path": "production/tools/anim-decode/t7_clip_formats.py",
+   "bytes": 2297,
+   "sha256": "8743b916ee8157354cf68c3a75553249b2106f0ace1b6cf041058ef85ad42072"
+  },
+  {
+   "path": "production/tools/anim-decode/t7_clipmap.py",
+   "bytes": 3471,
+   "sha256": "c538dd35942629c4cf7c4ed4bce2013c0a4880fa9f55ff0d02ac22f43656f2a1"
+  },
+  {
+   "path": "production/tools/anim-decode/t7_codes.json",
+   "bytes": 2644,
+   "sha256": "f5035f4799084257c2bc666be60fcf20acfcca94612076b06f6932662ec7a791"
+  },
+  {
+   "path": "production/tools/anim-decode/t7_generic_slots.py",
+   "bytes": 7289,
+   "sha256": "14ea5840a173c43dd2032a83409ddc7daa176854547208e3bc60d9e9c47992ba"
+  },
+  {
+   "path": "production/tools/anim-decode/t7_move_bake.py",
+   "bytes": 12149,
+   "sha256": "dafee82d2a5da32185222afa37453f791bad5906ccb70977668e82bb3e21499c"
+  },
+  {
+   "path": "production/tools/anim-decode/t7_move_resolve.py",
+   "bytes": 18535,
+   "sha256": "ab6550a42031b8647c182955c31f236ba1832335a0ca885c7d8695c5e0cad3be"
+  },
+  {
+   "path": "production/tools/anim-decode/t7_show_bank.py",
+   "bytes": 2212,
+   "sha256": "e4415961c15e119235a6a65e1fb945252935ce954715b8286db411b80f8ddcf4"
+  },
+  {
+   "path": "production/tools/anim-decode/t7_generic_slots/kin.json",
+   "bytes": 3234,
+   "sha256": "ebd1eb2c4161c5818a4cacbdd3b563b3b8f83bb9a503c92daefe5f9e4b096a0a"
+  },
+  {
+   "path": "production/tools/anim-decode/t7_generic_slots/pan.json",
+   "bytes": 3242,
+   "sha256": "f79b4b14bb39b7eafe49066ae103e59c4d5dc1b9648d3744a65e67a54987f890"
+  },
+  {
+   "path": "production/stages/dojo/README.md",
+   "bytes": 950,
+   "sha256": "c741dd3f3f70818e0096de47851d3dc0c57b492b535dd3e07aac968f0e734c73"
+  },
+  {
+   "path": "production/stages/dojo/stage.glb",
+   "bytes": 5493832,
+   "sha256": "996713a238f7f899b62a21b9b825a55529a4c4f7b64e44d257ee4b4f6186dfec"
+  },
+  {
+   "path": "characters/shared-rigs/finger-rig/README.md",
+   "bytes": 1241,
+   "sha256": "01c52e470c93837459b03362ca0bfbc0f05edcdfb29150a9df13333df5d7a080"
+  },
+  {
+   "path": "characters/shared-rigs/finger-rig/fix_finger_asymmetry.py",
+   "bytes": 11293,
+   "sha256": "a2de98d0d2e48d866f585a65d03367f23651fdcd8ff701fabf958ef626aabb77"
+  },
+  {
+   "path": "characters/shared-rigs/finger-rig/skeleton_template.json",
+   "bytes": 8410,
+   "sha256": "7074ce67e6c5f440ace455f524c7f75a7cbc72fc86b95d4466acbb9561deb639"
+  },
+  {
+   "path": "characters/shared-rigs/finger-rig/super_finger.py",
+   "bytes": 4571,
+   "sha256": "9f56eca268572e7a2d226855164526c075938ba586f92445c5a52e2c44ad8165"
+  },
+  {
+   "path": "characters/shared-rigs/reference-skeleton/lower-item.glb",
+   "bytes": 305292,
+   "sha256": "eefbd6dbf8ec725581a5ccad57f942e94cd5a0f0017f8df014df6c0003d79c67"
+  },
+  {
+   "path": "characters/shared-rigs/reference-skeleton/upper-item.glb",
+   "bytes": 867760,
+   "sha256": "161b547ec43e214a4da961a62d99bc94cf8ecd5ecbeb15505eceef3fb1723122"
+  },
+  {
+   "path": "characters/cape-jones/animation/show/SOURCES.md",
+   "bytes": 767,
+   "sha256": "0a3d39edde00f3d2a1fea0b1dedb62ddc8ca0ef2a2be3d9c0d132daf512b97cf"
+  },
+  {
+   "path": "characters/cape-jones/animation/show/drink.glb",
+   "bytes": 201892,
+   "sha256": "e25a285a9e728ef5edb70a2cb480b0775f090bc522584e2a876c9a73c9f19432"
+  },
+  {
+   "path": "characters/cape-jones/animation/show/guard_stance.glb",
+   "bytes": 211388,
+   "sha256": "19ee11b67ce5d2f38b69dd9805d9448715f779b0f7dc9320b343b17a3b845049"
+  },
+  {
+   "path": "characters/cape-jones/animation/show/idle.glb",
+   "bytes": 211380,
+   "sha256": "a9dfa8cbba65714595ed686c3f074e79187a1ecedf3f44e20b12b20ae36625d4"
+  },
+  {
+   "path": "characters/cape-jones/animation/show/prefight_intro.glb",
+   "bytes": 211388,
+   "sha256": "2746b6962b30d25787749ec7c108b648c5260da98b2a9f1c57852edb5d90f7ea"
+  },
+  {
+   "path": "characters/cape-jones/animation/show/react_anger.glb",
+   "bytes": 211384,
+   "sha256": "f7af939d138ef4e7d811860c2d1700a718bb8e869df2d8f18b6d552d36291901"
+  },
+  {
+   "path": "characters/cape-jones/animation/show/react_laugh.glb",
+   "bytes": 211384,
+   "sha256": "3aae281b903f5fab8c0c7d5823bbb8e54b9f46d35f6051dd528e1928cf67e322"
+  },
+  {
+   "path": "characters/cape-jones/animation/show/run.glb",
+   "bytes": 177432,
+   "sha256": "dd28a23004be48598cf879d9704033727087fa487f0768b79443af754c88af0c"
+  },
+  {
+   "path": "characters/cape-jones/animation/show/sit_idle.glb",
+   "bytes": 211384,
+   "sha256": "fca32ef61b3cf9fdc88a03774926d67076c42de72d58e5d5c12f1ab50bc444ee"
+  },
+  {
+   "path": "characters/cape-jones/animation/show/sit_stand.glb",
+   "bytes": 213168,
+   "sha256": "06d126dbc590748322982098379b2f5fd0e356967cb423cdd3f9970c90fde76a"
+  },
+  {
+   "path": "characters/cape-jones/animation/show/talk_gesture.glb",
+   "bytes": 211388,
+   "sha256": "ab56c801f5d54fe0224a2dbb4b512cf86ab6ff52805e32ca3149bc4492ca4e8f"
+  },
+  {
+   "path": "characters/cape-jones/animation/show/walk.glb",
+   "bytes": 191628,
+   "sha256": "325659ec78465a2765d97f93662f63b67d5e7d5f05745186ade904a7d2567847"
+  },
+  {
+   "path": "characters/cape-jones/animation/show/wave.glb",
+   "bytes": 211380,
+   "sha256": "d1fc1dbfc674d863816e697c74b972c1ea4bb6590b8d47fcf7250ae754e40e3e"
+  }
+ ],
+ "count": 52,
+ "total_bytes": 11426005
+}
