@@ -40,3 +40,8 @@ For Pantera: the Gumball way and how this pipeline raises it is listed in `READM
 ## Round 3 — Dec 18, 2026 (Marq: get to 100%, stop listing)
 
 See ROUND3-2026-12-18.md. Rig/weights 90->94, motion 85->92, swaps 85->90, composite 60->80; Cape Tripo motion 88->91, mouth/blinks 85->88. Proof videos in production/pantera-show/ and 3d-assets/cape-jones-tripo/proof/. Not 100 yet, remaining defects named in ROUND3.
+
+
+## Round 4 — Dec 18, 2026 (Marq: stop listing, keep working to 100)
+
+See ROUND4-2026-12-18.md. Composite 80->90, swaps 90->94; Cape Tripo motion 91->94, cloth/cape 85->89, mouth/blinks 88->92. Leopard King fixed GLB landed chunked de1da6e2. Proof videos production/pantera-show/test-shot-03-swap-round4/ and 3d-assets/cape-jones-tripo/proof/. Not 100, gaps named in ROUND4.

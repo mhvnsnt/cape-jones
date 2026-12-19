@@ -1,0 +1,140 @@
+{
+ "source": "/home/hatch/workspace/cape-pantera-100-dec18/laneB/work/cape-jones-tripo-rigged-walks.glb",
+ "target_toe_y_m": 0.016,
+ "clips": {
+  "idle_r4": {
+   "derived_from": "idle",
+   "frames_cycle": 120,
+   "foot_plant": {
+    "hips_drop_m_mean": 0.0121,
+    "hips_drop_m_max": 0.0134,
+    "ik_delta_m_max": 0.0167,
+    "ik_reach_shortfall_m_max": 0.0062
+   },
+   "jaw_open_deg_before_max": 0.0,
+   "jaw_open_deg_after_max": 2.2,
+   "jaw_open_deg_after_mean": 1.4,
+   "blinks_baked": 3
+  },
+  "talk_gesture_r4": {
+   "derived_from": "talk_gesture",
+   "frames_cycle": 120,
+   "foot_plant": {
+    "hips_drop_m_mean": 0.0128,
+    "hips_drop_m_max": 0.0153,
+    "ik_delta_m_max": 0.0177,
+    "ik_reach_shortfall_m_max": 0.0094
+   },
+   "jaw_open_deg_before_max": 10.6,
+   "jaw_open_deg_after_max": 12.36,
+   "jaw_open_deg_after_mean": 3.37,
+   "blinks_baked": 3
+  },
+  "wave_r4": {
+   "derived_from": "wave",
+   "frames_cycle": 120,
+   "foot_plant": {
+    "hips_drop_m_mean": 0.0151,
+    "hips_drop_m_max": 0.02,
+    "ik_delta_m_max": 0.0231,
+    "ik_reach_shortfall_m_max": 0.0057
+   },
+   "jaw_open_deg_before_max": 0.0,
+   "jaw_open_deg_after_max": 2.3,
+   "jaw_open_deg_after_mean": 1.5,
+   "blinks_baked": 2
+  },
+  "react_laugh_r4": {
+   "derived_from": "react_laugh",
+   "frames_cycle": 120,
+   "foot_plant": {
+    "hips_drop_m_mean": 0.0067,
+    "hips_drop_m_max": 0.0112,
+    "ik_delta_m_max": 0.0165,
+    "ik_reach_shortfall_m_max": 0.0
+   },
+   "jaw_open_deg_before_max": 15.91,
+   "jaw_open_deg_after_max": 15.91,
+   "jaw_open_deg_after_mean": 4.76,
+   "blinks_baked": 2
+  },
+  "run_r4": {
+   "derived_from": "run",
+   "frames_cycle": 23,
+   "foot_plant": {
+    "hips_drop_m_mean": 0.0052,
+    "hips_drop_m_max": 0.0089,
+    "ik_delta_m_max": 0.0124,
+    "ik_reach_shortfall_m_max": 0.0
+   },
+   "jaw_open_deg_before_max": 0.0,
+   "jaw_open_deg_after_max": 0.0,
+   "jaw_open_deg_after_mean": 0.0,
+   "blinks_baked": 0
+  },
+  "walk_clean_r4": {
+   "derived_from": "walk_clean",
+   "frames_cycle": 33,
+   "foot_plant": {
+    "hips_drop_m_mean": 0.0147,
+    "hips_drop_m_max": 0.016,
+    "ik_delta_m_max": 0.018,
+    "ik_reach_shortfall_m_max": 0.0112
+   },
+   "jaw_open_deg_before_max": 0.0,
+   "jaw_open_deg_after_max": 0.0,
+   "jaw_open_deg_after_mean": 0.0,
+   "blinks_baked": 0
+  },
+  "bended up comedic arms and walk - fixed campy_r4": {
+   "derived_from": "bended up comedic arms and walk - fixed campy",
+   "frames_cycle": 33,
+   "foot_plant": {
+    "hips_drop_m_mean": 0.0111,
+    "hips_drop_m_max": 0.0146,
+    "ik_delta_m_max": 0.0141,
+    "ik_reach_shortfall_m_max": 0.007
+   },
+   "jaw_open_deg_before_max": 0.0,
+   "jaw_open_deg_after_max": 4.5,
+   "jaw_open_deg_after_mean": 3.5,
+   "blinks_baked": 0
+  },
+  "bended up comedic arms and walk_r4": {
+   "derived_from": "bended up comedic arms and walk",
+   "frames_cycle": 33,
+   "foot_plant": {
+    "hips_drop_m_mean": 0.011,
+    "hips_drop_m_max": 0.016,
+    "ik_delta_m_max": 0.0104,
+    "ik_reach_shortfall_m_max": 0.0
+   },
+   "jaw_open_deg_before_max": 0.0,
+   "jaw_open_deg_after_max": 12.0,
+   "jaw_open_deg_after_mean": 10.0,
+   "blinks_baked": 0
+  },
+  "viseme_sequence_procedural": {
+   "sequence": [
+    "A",
+    "E",
+    "I",
+    "O",
+    "U",
+    "MBP",
+    "FV",
+    "S"
+   ],
+   "jaw_deg": {
+    "A": 14.0,
+    "E": 6.0,
+    "I": 4.0,
+    "O": 10.0,
+    "U": 7.0,
+    "MBP": 0.0,
+    "FV": 2.0,
+    "S": 3.0
+   }
+  }
+ }
+}
