@@ -32,8 +32,14 @@ then and his actual canon usable look is nowhere close to that anymore."
   Pendant is a black-fill gold-outline CROSS on gold chain; letter J
   retired, never make it the J again (JEROME-CROSS-PENDANT-LOCK.md,
   77c9c866, owner Dec 18 22:38 CST). Note: V2 sheet still shows J
-  pendant and no grill — a corrected locked sheet (cross + grill) is
-  owed for owner approval before any Jerome rig/scene build.
+  pendant and no grill.
+- NOT APPROVED (pending owner verdict, Dec 19 2026): corrected locked
+  sheet V3 — front + head close-up + diamond-grill detail + cross-pendant
+  detail callouts, cross not J, grill visible
+  (production/cold-open-pensive-window/concepts/jerome-locked-sheet-v3.webp
+  / .png / .md). Composite of existing canon art only, eye-checked.
+  No Jerome rig/scene build from V3 (or any Jerome) until the owner
+  approves this sheet in words.
 
 ## Velvet
 - APPROVED direction: painted concept v2 (velvet-concept-painted-v2.webp,
