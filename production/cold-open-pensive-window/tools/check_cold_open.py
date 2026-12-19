@@ -302,5 +302,10 @@ check(all(k in _hsrc for k in ('porch light', 'shutters', 'gutter', 'shingle', '
 check('tapers into the armpits' in dsrc and "line_to(sr[0] - 0.01 * H * cs, sr[1] + 0.07 * H)" not in dsrc,
       "dancer shoulders taper into the armpits (no boxy girdle corners)")
 
+# 24. Dancer hands (round 6): palm + four separate fingers + thumb (no mittens), hand >= 0.08 of body height.
+_hm = re.search(r"hl, hw = ([\d.]+) \* H", dsrc)
+check('def finger(k)' in dsrc and 'for k in range(4)' in dsrc and _hm and float(_hm.group(1)) >= 0.08,
+      "dancer hands have four separate fingers and a thumb, full size")
+
 print("\nRESULT:", "FAIL" if fails else "PASS")
 sys.exit(1 if fails else 0)

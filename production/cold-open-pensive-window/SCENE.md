@@ -150,3 +150,8 @@ the face close-up showed one eye; show both and blink both. Keep all the sounds 
 
 ## Round 6 (Dec 19): dancer shoulders and necks
 - The shoulder girdle no longer has boxy corners under the arms: the upper chest tapers into the armpits with curves, and the top edge dips toward the neck like a trapezius. Necks flare at the base; arms have a softer bicep-to-elbow-to-wrist taper. Gate 23 holds it. Concept sheets re-rendered from the same rig.
+
+## Status after the Dec 19 golden rigs (registry: docs/APPROVAL-REGISTRY.md)
+- The vector dancers in tools/dancers.py (rounds 1-6, incl. r6 shoulders and r6b finger hands) are SUPERSEDED by the golden rigs in rigs-golden/ (Velvet + Roxie APPROVED PERFECT Dec 19, Sable pending). They stay only because the original cut, which upgraded-cut/ copies beat for beat, was rendered from them. Never use them as a build base again.
+- The vector concept sheets in concepts/sheets/ are SUPERSEDED by the painted concepts (velvet-concept-painted-v2, roxie/sable-concept-v2, group-lineup-v2) and the owner's exploded cutout sheets. The paid-GPU concept question is withdrawn: the concepts exist.
+- The build base for the cold open is now upgraded-cut/render_upgrade.py on the golden rigs.

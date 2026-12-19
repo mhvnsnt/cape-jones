@@ -402,36 +402,56 @@ class Dancer:
         a = J['fa_ang' + side]
         # hand: palm, fingers held together with two finger lines, thumb lobe on the inside, nails
         c.save(); c.translate(wr[0], wr[1]); c.rotate(-a)
-        hl, hw = 0.066 * H, 0.019 * H
+        hl, hw = 0.082 * H, 0.021 * H   # round 6: hand about 3/4 of the face length
         th = 1 if side == 'R' else -1   # thumb toward the body
-        def hand():
+        # round 6: a palm plus four separate fingers (slight fan, middle longest) and a thumb, so the
+        # hand reads as a hand and not a mitten; one outer ink pass, then fills
+        FING = [(-0.66, 0.86, -0.10), (-0.22, 1.0, -0.03), (0.22, 0.97, 0.03), (0.64, 0.8, 0.10)]
+        fr = hw * 0.23
+        def palm():
             c.move_to(-hw * 0.85, -hl * 0.04)
-            c.curve_to(-hw * 1.05, hl * 0.3, -hw * 1.0, hl * 0.7, -hw * 0.55, hl * 0.97)
-            c.curve_to(-hw * 0.2, hl * 1.06, hw * 0.35, hl * 1.06, hw * 0.65, hl * 0.95)
-            c.curve_to(hw * 1.0, hl * 0.7, hw * 1.05, hl * 0.3, hw * 0.85, -hl * 0.04)
+            c.curve_to(-hw * 1.0, hl * 0.2, -hw * 0.98, hl * 0.45, -hw * 0.82, hl * 0.52)
+            c.line_to(hw * 0.82, hl * 0.52)
+            c.curve_to(hw * 0.98, hl * 0.45, hw * 1.0, hl * 0.2, hw * 0.85, -hl * 0.04)
             c.close_path()
+        def finger(k):
+            fx, ln, a = FING[k]
+            x0, y0 = fx * hw, hl * 0.44
+            x1, y1 = x0 + math.sin(a) * hl * 0.62 * ln, y0 + math.cos(a) * hl * 0.62 * ln
+            d = math.hypot(x1 - x0, y1 - y0); nx, ny = -(y1 - y0) / d * fr, (x1 - x0) / d * fr
+            c.new_sub_path()
+            c.move_to(x0 + nx, y0 + ny); c.line_to(x1 + nx, y1 + ny)
+            c.arc(x1, y1, fr, math.atan2(ny, nx), math.atan2(ny, nx) + math.pi)
+            c.line_to(x0 - nx, y0 - ny); c.close_path()
+        def hand():
+            palm()
+            for k in range(4):
+                finger(k)
         def thumb():
-            c.move_to(th * hw * 0.7, hl * 0.12)
-            c.curve_to(th * hw * 1.6, hl * 0.2, th * hw * 1.75, hl * 0.45, th * hw * 1.35, hl * 0.6)
-            c.curve_to(th * hw * 1.15, hl * 0.66, th * hw * 0.85, hl * 0.5, th * hw * 0.75, hl * 0.42)
+            c.new_sub_path()
+            c.move_to(th * hw * 0.7, hl * 0.08)
+            c.curve_to(th * hw * 1.55, hl * 0.18, th * hw * 1.75, hl * 0.42, th * hw * 1.4, hl * 0.58)
+            c.curve_to(th * hw * 1.18, hl * 0.66, th * hw * 0.9, hl * 0.48, th * hw * 0.75, hl * 0.4)
             c.close_path()
         if mode == 'silhouette':
             hand(); c.set_source_rgba(*sil); c.fill(); thumb(); c.fill()
         else:
             for f_ in (thumb, hand):
-                f_(); c.set_source_rgb(*INK); c.set_line_width(lw * 1.6); c.set_line_join(cairo.LINE_JOIN_ROUND); c.stroke()
+                f_(); c.set_source_rgb(*INK); c.set_line_width(lw * 1.4); c.set_line_join(cairo.LINE_JOIN_ROUND); c.stroke()
             for f_ in (thumb, hand):
                 f_(); c.set_source_rgb(*self.skin); c.fill()
             c.save(); hand(); c.clip()
             g = cairo.LinearGradient(-hw, 0, hw, 0)
-            g.add_color_stop_rgba(0, *self.shade, 0.0); g.add_color_stop_rgba(0.6, *self.shade, 0.0); g.add_color_stop_rgba(1, *self.shade, 0.7)
+            g.add_color_stop_rgba(0, *self.shade, 0.0); g.add_color_stop_rgba(0.6, *self.shade, 0.0); g.add_color_stop_rgba(1, *self.shade, 0.6)
             c.set_source(g); c.paint(); c.restore()
-            c.set_source_rgba(*INK, 0.75); c.set_line_width(lw * 0.45)
-            for fx in (-0.3, 0.3):
-                c.move_to(fx * hw, hl * 0.55); c.line_to(fx * hw * 1.05, hl * 0.98); c.stroke()
-            c.set_source_rgb(*self.lips)
-            for fx in (-0.62, -0.02, 0.58):
-                c.arc(fx * hw, hl * 0.95, hw * 0.16, 0, 2 * math.pi); c.fill()
+            c.set_source_rgba(*INK, 0.7); c.set_line_width(lw * 0.4)
+            for k in range(3):   # finger splits
+                xs = (FING[k][0] + FING[k + 1][0]) / 2 * hw
+                c.move_to(xs, hl * 0.5); c.line_to(xs + (FING[k][2] + FING[k + 1][2]) * hl * 0.25, hl * 0.86); c.stroke()
+            c.set_source_rgb(*self.lips)   # nails
+            for fx, ln, a in FING:
+                x1, y1 = fx * hw + math.sin(a) * hl * 0.62 * ln, hl * 0.44 + math.cos(a) * hl * 0.62 * ln
+                c.arc(x1, y1 - fr * 0.1, fr * 0.6, 0, 2 * math.pi); c.fill()
         c.restore()
 
     def _leg(self, c, J, H, side, lw, mode, sil):
