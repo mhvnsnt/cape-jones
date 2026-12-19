@@ -1,92 +1,80 @@
-# Wave 3 — Dojo stage reskinned to Cape Jones purple-lot night
+# Dojo stage reskinned to Cape Jones purple-lot night — GRADE FIX
 
-One small finished piece: the held dojo stage (`landing/production/stages/dojo/stage.glb`,
-wave-1 landing) reskinned to the purple-lot night grade, with the existing
-Cape Jones Tripo character performing his baked wave inside it.
-Existing material only, no redraws, 3D is 3D. Pantera rigs/walk clips untouched.
+Supersedes the failed first proof (landed a98c82ca: purple washed flat pink,
+Cape white/grey, giant broken dark shadow, stage unreadable). Existing
+material only, 3D is 3D, no square crops/windows.
 
 ## Proof
 
-- `dojo-purple-lot-proof.mp4` — 8.21 s, 1280x720, 24 fps, H.264, 1,574,168 bytes
-  (sha256 b0268f001d7ee7c5db2d879ab37a5998dff2ea4f76fbd4b1b6e16a570a683217)
-- `dojo-purple-lot-frame.png` — frame 60 of the render, 1280x720
-- `stage-purple-lot.glb` — reskinned stage only (all 545 materials remapped,
-  flat base colours carry into glTF), 15 MB, for repo landing next to the
-  original dojo stage
-- `reskin_dojo_purple_lot.py` — reproducible reskin + scene + bake script
-- `rasterize_purple_lot.c` — fast proof renderer (see "How" for why)
+- `dojo-purple-lot-proof.mp4` — 8.0 s, 1280x720, 24 fps, 192 frames, H.264,
+  3,800,519 bytes
+  (sha256 05692c324446149c954bfa7eb34036cc43e52e001f16dd6cc6dfa5dc849f16b4)
+- `dojo-purple-lot-frame.png` — frame 40 of the render, 1280x720
+- `stage-purple-lot.glb` — reskinned stage only, 5,481,256 bytes, 146 meshes,
+  44 family materials (sha256
+  c1c48c9b19a7387eef2e052b7f7252dbd540553f0dcf9a4503568c3767c6832d)
+- `reskin_dojo_purple_lot.py` — reskin + scene + bake/export script
+- `rasterize_purple_lot.c` — CPU proof renderer (Eevee is 60-100+ s/frame on
+  this VM's software GL; the Eevee scene is in the script for a beauty pass)
 
-## What was reskinned, how
+Cape Jones (existing Tripo rig, `cape-jones-tripo-rigged-walks.glb`,
+`wave_Character` clip looped x2, materials untouched) performs in the dojo
+centre on the floor emblem; camera arcs -26..+24 degrees with a push-in
+(radius 5.9 -> 4.9 m, height 2.05 -> 1.75 m).
 
-- Stage scaled 0.01 (authored in cm-like units, bbox ~1618x1619x482 ->
-  ~16 m across), floor found by raycast (z=0.002), Cape placed at centre.
-- All 545/545 stage materials remapped: keep 30% of the original colour,
-  pull 70% onto an indigo -> purple -> magenta -> pink ramp by luminance
-  (palette from the dancers purple-lot proof), roughness 0.95 flat = ink/toon
-  feel. The 1 originally-brightest material gets magenta emission.
-  Source stage has no textures (0 images), so this is a pure colour reskin.
-- Character: `cape-jones-tripo-rigged-round5.glb` read-only, baked action
-  `wave_r5_capepush_Character` (96-frame loop; NOT the campy walk), standing
-  in the stage centre. Camera arcs -34..+28 degrees with a push-in
-  (radius 6.9 -> 5.2 m, height 2.7 -> 2.0 m).
-- Lighting in the proof render: indigo ambient, pink key, magenta rim,
-  violet fill, depth fog to deep purple, gradient night background,
-  neutral hero key on Cape so the white suit/black cape/purple cowl read,
-  soft contact ellipse under him, ffmpeg vignette + slight saturation.
+## Root causes of the failed proof, fixed
 
-## How it was rendered (honest route)
+1. **Scale.** `production/stages/dojo/stage.glb` is already metres: dojo
+   floor x -10..10, statue/back wall at +Y (Blender), sky/mountains/landscape
+   are far environment. The first proof scaled everything 0.01, shrinking
+   the whole dojo to a dollhouse prop at Cape's feet and turning the
+   landscape into the floor — that was the flat pink terrain bowl and the
+   giant dark "shadow" pit. Now: no scaling, Cape stands in the real dojo.
+2. **Colour.** The source GLB has no textures, no vertex colours and
+   placeholder debug base colours (0.9/0.3 combos), so remapping by
+   luminance collapsed all 545 materials to one magenta. Now remapped by
+   material-name family (floor/wood/woodpanel/wall/statue/stone/candle/
+   bonfire/decor/accent/rock/landscape/mountain/sky) into a dark purple-lot
+   palette with value separation and per-variant jitter: 443 material slots
+   remapped into 47 palette materials, candle/bonfire keep warm amber glow.
+3. **Helpers/duplicates never render:** shadowmodel, opacity-mask, broken
+   (`brk`, keeping `nobrk`), damage (`_DM`), `_SH`, duplicate red sky, the
+   centre Cube prop, and the character Icosphere helper dome (139 of 285
+   stage meshes hidden as duplicates/helpers).
+4. **Grade/render:** dark indigo ambient, violet moon key, magenta lot
+   points with distance falloff, warm candle back-light, neutral-warm hero
+   key on Cape only (white suit reads, not blown; purple cowl and skin keep
+   colour; black cape separates via purple rim), deep fog, filmic soft-clip
+   tonemap, feathered contact shadow under his feet only — no giant blob.
 
-Eevee/Workbench on this VM's software GL took 20-100+ s/frame under heavy
-multi-crew contention (and Blender vanished in a mid-task VM restart and had
-to be reinstalled from the apt cache). So the proof frames come from:
-Blender bakes evaluated geometry (`WAVE3_BAKE=1`: stage tris with bucket
-colours, character topology + per-frame skinned positions, textures), then
-`rasterize_purple_lot.c` (z-buffer, flat shading, texture sampling,
-near-plane clipping) renders 1280x720 frames. The Blender script also
-contains the Eevee scene (`WAVE3_EEVEE=1`) for a beauty re-render on a
-quieter machine. Bake timed out at frame 116/192 under contention, so the
-116 baked frames (4.83 s at 24 fps) were stretched to 8.21 s with
-blend interpolation — the wave plays at ~60% speed.
+## Eye-check (frames 0, 40, 96, 180 + encoded mp4 at 5 s, full-size)
 
-Reproduce:
+Defect list empty for the grade fix: purple-lot night is dark and readable
+(not flat pink); floor emblem, plank floor, rubble, candle braziers and back
+architecture all read; Cape's white suit/cowl/skin/cape read at every angle;
+shadow is contact-only; wave pose changes across frames; feet planted on
+the emblem. Iterated v1 (helper dome + neon floor) -> v2 (darkened) ->
+v3 (emblem emissive tamed) before rendering the full clip.
+
+Honest limits: flat-shaded untextured stage (source has no textures to
+grade), no real cast shadows (contact ellipse only), background architecture
+is silhouette-dark by design at night. Next: Eevee beauty re-render on a
+quiet machine from the same script, then reskin wave continues stage by stage.
+
+## Reproduce
+
 ```
-WAVE3_BAKE=1 blender -b --python reskin_dojo_purple_lot.py   # bake to /tmp/wave3bake
+# inputs beside the script: stage.glb (production/stages/dojo/stage.glb),
+# cape-jones-tripo-rigged-walks.glb  (or STAGE_GLB / CHAR_GLB env)
+MODE=bake OUT=bake blender -b --python reskin_dojo_purple_lot.py
+for i in 0 1; do ffmpeg -i bake/tex_$i.png bake/tex_$i.ppm; done
 gcc -O3 -o rasterize_purple_lot rasterize_purple_lot.c -lm
-./rasterize_purple_lot /tmp/wave3bake                        # PPM frames
-ffmpeg -framerate 24 -i frames/f%04d.ppm -vf "setpts=1.656*PTS,minterpolate=fps=24:mi_mode=blend,vignette=PI/5,eq=saturation=1.08" -c:v libx264 -pix_fmt yuv420p dojo-purple-lot-proof.mp4
+./rasterize_purple_lot bake
+ffmpeg -framerate 24 -i bake/frames/f%04d.ppm -c:v libx264 -pix_fmt yuv420p \
+  -crf 18 dojo-purple-lot-proof.mp4
+MODE=export OUT=. blender -b --python reskin_dojo_purple_lot.py  # stage GLB
 ```
-Note: bake textures must be the base-colour images (script fixed to follow
-the Principled Base Color link; an earlier bake grabbed the normal map and
-turned Cape violet-blue — caught by eye-check, fixed).
 
-## Eye-check (frames 10, 60, 110 viewed full-size)
-
-Good: Cape reads clearly (white suit, black cape, purple cowl, face visible),
-wave pose changes across frames, purple/magenta night grade is unmistakable,
-wall panels of the dojo visible behind, rocks/floor facets give depth.
-
-Defects, named:
-1. Floor is still saturated flat magenta — source stage is untextured, so
-   there is no surface detail to grade; it reads more "purple lot" than dojo.
-2. Big black pit in the right foreground is the source stage's broken-floor
-   hole, unlit; it dominates the lower right.
-3. Dojo architecture is only hinted (back wall panels); the broken terrain
-   bowl fills most of the frame at this camera height.
-4. Flat-shaded facets everywhere, no real shadows (contact ellipse only,
-   and the ellipse edge is visible), no bloom/glow on the emissive material.
-5. Wave is slowed to ~60% with blend interpolation; slight ghosting possible
-   on fast arm moves. Eyes action could not be assigned (rooted-path error),
-   so no blink layer.
-6. He stands on a small pale block/prop at stage centre (source geometry at
-   the origin), feet slightly above the surrounding floor plane.
-
-## Percentages (with denominators)
-
-- Stages reskinned: 1/21 held stages (stg01-stg21 per dojo README) — dojo done
-- Stage materials reskinned: 545/545 (100%)
-- Render buckets for proof: 12 palette materials from the 545
-- Cape actions shown in-stage: 1 (wave) of the round-5 baked set
-- Proof frames baked: 116/192 planned (bake timeout under contention)
-
-Next: beauty re-render in Eevee when the VM is quiet, camera lower/closer to
-show dojo structure over terrain, then reskin wave continues stage by stage.
+Percentages: stages reskinned 1/21 held (dojo); stage material slots
+remapped 443/443 visible (139 helper/duplicate meshes hidden of 285);
+proof frames 192/192 rendered at full speed (no slowdown/interpolation).
