@@ -41,14 +41,31 @@ then and his actual canon usable look is nowhere close to that anymore."
   (owner Dec 18 21:26 CST), cheetah one-piece, gold hip ring, pink
   platforms. Dancers loop verdict Dec 18 21:58 CST: "perfect", saved as
   Rig Jones V2 (f75b30652a).
-- NOT APPROVED yet: Rig Jones V3 cut-from-concept rig (Dec 19) — pending
-  owner verdict on proof. Pose-panel clip movement is not a rig (owner
-  Dec 19 00:00 CST).
+- NOT APPROVED: Rig Jones V3/V4 cut-from-sheet rigs (Dec 19) — owner
+  verdict "really bad and broken" / slop, superseded by golden rig.
+  Pose-panel clip movement is not a rig (owner Dec 19 00:00 CST).
+- APPROVED PERFECT: Velvet golden rig (rigs-golden/velvet, c4072011) —
+  owner Dec 19 05:00 CST: "way way better... This one is done perfectly",
+  Velvet is the standard the other girls are measured against.
 
 ## Roxie / Sable
-- Design locked in vector sheets (tiger / snow-leopard, DANCERS.md);
-  painted concept sheets NOT APPROVED / not yet made (generation blocked
-  Dec 18, named in MANIFEST.md). No rigs until painted concepts approved.
+- Owner exploded cutout sheets supplied Dec 19 00:22 CST are the approved
+  build base for all three dancers.
+- APPROVED PERFECT: Roxie golden rig (rigs-golden/roxie, a61cca17) —
+  owner Dec 19 05:01 CST: "Roxie (middle, red hair) perfect too."
+- Sable golden rig (rigs-golden/sable): neck/head seated to the
+  Velvet/Roxie standard Dec 19 (neck_base 15.4px below shoulder line,
+  matching Roxie's 15.0px; was 29.7px above it, head extended) —
+  NOT APPROVED yet, pending owner verdict on the fixed proof.
+- Design heights: Velvet 1.00, Roxie 1.07 (tallest), Sable 0.94.
+
+## Dances / movements (library: rigs-golden/dance-library/)
+- APPROVED: original-party-dance (V1/V2 movement) — owner Dec 19 05:02
+  CST: keep V1/V2 dance movements, moving good; scene needed scenery +
+  rig upgrade, not movement change. All dances/movements made are saved
+  named in the library with approval status; upgrade/add more dances.
+- NOT APPROVED yet: golden-keyframe-dance, arms-up-sway,
+  hand-on-hip-shimmy, bounce-arm-waves (pending owner verdict).
 
 ## BROTHERMAN
 - APPROVED: Rig Jones 3 (owner Dec 18 11:23 CT, accepted), locked

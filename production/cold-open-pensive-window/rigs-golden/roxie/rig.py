@@ -102,7 +102,7 @@ SPECS = {
       joints={'waist': [120, 18], 'hip_L': [58, 82], 'hip_R': [182, 82],
               'ring_L': [58, 35], 'ring_R': [182, 35]}),
   'upper_torso': dict(parent='lower_torso', joint='waist', pivot=[114, 278], z=40,
-      joints={'neck_base': [114, 58], 'shoulder_L': [18.4, 90.3],
+      joints={'neck_base': [114, 107], 'shoulder_L': [18.4, 90.3],  # seated 45px: neck_base 15.4px below shoulder line = Roxie standard
               'shoulder_R': [209.4, 90.6], 'ring': [114, 193]}),
   'neck': dict(parent='upper_torso', joint='neck_base', pivot=[56, 96], z=35,
       joints={'head_base': [56.6, 14.7]}),
