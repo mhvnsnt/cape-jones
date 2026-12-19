@@ -14,10 +14,19 @@ fn fragment(c:VertexOutput)->vec4f {
  let X=cross(ny,nn);let Y=cross(nn,nx);let T=X*tx.x+Y*ty.x;let B=X*tx.y+Y*ty.y;
  let tex=textureSample(cjNormals,linearSampler,c.uv).xyz*2.-1.;let orm=textureSample(cjORM,linearSampler,c.uv).xyz;
  let n=normalize(nn+ (T*tex.x+B*tex.y)*inverseSqrt(max(max(dot(T,T),dot(B,B)),1e-18)));
- let key=normalize(vec3f(-.42,.74,.62));let light=.68+.48*max(dot(key,n),0.)+.08*n.y;
+ // wave-1 3-point rig (light.js): amber key fades lounge->lot, cool fill
+ // holds, purple rim takes over; nightInk.w is follow.js lotMix. The
+ // player's rim pick still shows, blended toward the lot purple.
+ let lot=nightInk.w;
+ let key=normalize(vec3f(-.42,.74,.62));let fillDir=normalize(vec3f(.55,.35,.65));
+ let rimDir=normalize(vec3f(.35,.45,-.82));
+ let light=.30+.55*cjKeyStrength(lot)*max(dot(key,n),0.)+.18*max(dot(fillDir,n),0.)+.08*n.y;
+ let keyTint=mix(cjKeyAmber,vec3f(1.),.45);
  let gloss=mix(.038,1.,orm.b)*pow(max(0.,dot(n,normalize(eye+key))),mix(100.,6.,orm.g));
- let color=albedo*light*mix(.7,1.,orm.r)+gloss;
+ let color=albedo*light*keyTint*mix(.7,1.,orm.r)+gloss*cjKeyAmber;
  let edge=1.-smoothstep(.035,.32,abs(dot(nn,eye)));
- return vec4f(color+edge*jones_rim(c.thing)*.38,1.);
+ let rimCol=mix(jones_rim(c.thing),cjRimPurple,lot*.65);
+ let rimAmt=edge*(.20+.30*cjRimStrength(lot))*(.35+.65*max(dot(rimDir,n),0.));
+ return vec4f(tonemap(color+rimCol*rimAmt),1.);
 }`
 export const passes=[{label:'Jones silhouette',shader:'cjMask',target:'cjOutline'}]

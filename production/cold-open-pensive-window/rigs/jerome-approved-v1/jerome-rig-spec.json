@@ -1,0 +1,636 @@
+{
+ "name": "jerome-golden-approved-v1",
+ "source_sha256": "f69ef9efde9f90222f6f39c3277a59911028ff9dd8f530dd537545a10e035cc2",
+ "canvas": [
+  1080,
+  1350
+ ],
+ "scale": 1.02,
+ "ground_y": 1215,
+ "fps": 24,
+ "on_twos": true,
+ "joint_centres_sheet_xy": {
+  "pelvis": [
+   419,
+   560
+  ],
+  "waist": [
+   419,
+   545
+  ],
+  "neck_base": [
+   420,
+   305
+  ],
+  "head_base": [
+   420,
+   266
+  ],
+  "mouth": [
+   420,
+   224
+  ],
+  "hair": [
+   420,
+   180
+  ],
+  "shoulder_L": [
+   315,
+   325
+  ],
+  "shoulder_R": [
+   523,
+   325
+  ],
+  "elbow_L": [
+   248,
+   478
+  ],
+  "elbow_R": [
+   590,
+   478
+  ],
+  "wrist_L": [
+   222,
+   590
+  ],
+  "wrist_R": [
+   616,
+   590
+  ],
+  "hip_L": [
+   365,
+   575
+  ],
+  "hip_R": [
+   473,
+   575
+  ],
+  "knee_L": [
+   340,
+   800
+  ],
+  "knee_R": [
+   498,
+   800
+  ],
+  "ankle_L": [
+   320,
+   1002
+  ],
+  "ankle_R": [
+   518,
+   1002
+  ]
+ },
+ "pieces": {
+  "lower_torso": {
+   "parent": null,
+   "joint": null,
+   "pivot": [
+    69,
+    20
+   ],
+   "z": 30,
+   "joints": {
+    "waist": [
+     69,
+     5
+    ],
+    "hip_L": [
+     15,
+     35
+    ],
+    "hip_R": [
+     123,
+     35
+    ]
+   }
+  },
+  "upper_torso": {
+   "parent": "lower_torso",
+   "joint": "waist",
+   "pivot": [
+    130,
+    294
+   ],
+   "z": 40,
+   "joints": {
+    "neck_base": [
+     131,
+     54
+    ],
+    "shoulder_L": [
+     26,
+     74
+    ],
+    "shoulder_R": [
+     234,
+     74
+    ]
+   }
+  },
+  "neck": {
+   "parent": "upper_torso",
+   "joint": "neck_base",
+   "pivot": [
+    54,
+    45
+   ],
+   "z": 35,
+   "joints": {
+    "head_base": [
+     54,
+     6
+    ]
+   }
+  },
+  "head": {
+   "parent": "neck",
+   "joint": "head_base",
+   "pivot": [
+    118,
+    264
+   ],
+   "z": 60,
+   "joints": {
+    "mouth": [
+     118,
+     222
+    ],
+    "hair_back": [
+     118,
+     178
+    ],
+    "hair_front": [
+     118,
+     178
+    ]
+   }
+  },
+  "back_hair": {
+   "parent": "head",
+   "joint": "hair_back",
+   "pivot": [
+    138,
+    24
+   ],
+   "z": 5,
+   "joints": {}
+  },
+  "front_hair": {
+   "parent": "head",
+   "joint": "hair_front",
+   "pivot": [
+    106,
+    24
+   ],
+   "z": 70,
+   "joints": {}
+  },
+  "upper_arm_L": {
+   "parent": "upper_torso",
+   "joint": "shoulder_L",
+   "pivot": [
+    114,
+    44
+   ],
+   "z": 20,
+   "joints": {
+    "elbow": [
+     47,
+     197
+    ]
+   }
+  },
+  "upper_arm_R": {
+   "parent": "upper_torso",
+   "joint": "shoulder_R",
+   "pivot": [
+    21,
+    47
+   ],
+   "z": 20,
+   "joints": {
+    "elbow": [
+     88,
+     200
+    ]
+   }
+  },
+  "forearm_L": {
+   "parent": "upper_arm_L",
+   "joint": "elbow",
+   "pivot": [
+    58,
+    16
+   ],
+   "z": 45,
+   "joints": {
+    "wrist": [
+     32,
+     128
+    ]
+   }
+  },
+  "forearm_R": {
+   "parent": "upper_arm_R",
+   "joint": "elbow",
+   "pivot": [
+    49,
+    16
+   ],
+   "z": 45,
+   "joints": {
+    "wrist": [
+     75,
+     128
+    ]
+   }
+  },
+  "thigh_L": {
+   "parent": "lower_torso",
+   "joint": "hip_L",
+   "pivot": [
+    64,
+    8
+   ],
+   "z": 25,
+   "joints": {
+    "knee": [
+     39,
+     233
+    ]
+   }
+  },
+  "thigh_R": {
+   "parent": "lower_torso",
+   "joint": "hip_R",
+   "pivot": [
+    55,
+    8
+   ],
+   "z": 23,
+   "joints": {
+    "knee": [
+     80,
+     233
+    ]
+   }
+  },
+  "calf_L": {
+   "parent": "thigh_L",
+   "joint": "knee",
+   "pivot": [
+    73,
+    34
+   ],
+   "z": 24,
+   "joints": {
+    "ankle": [
+     53,
+     236
+    ]
+   }
+  },
+  "calf_R": {
+   "parent": "thigh_R",
+   "joint": "knee",
+   "pivot": [
+    41,
+    34
+   ],
+   "z": 22,
+   "joints": {
+    "ankle": [
+     61,
+     236
+    ]
+   }
+  },
+  "shoe_L": {
+   "parent": "calf_L",
+   "joint": "ankle",
+   "pivot": [
+    106,
+    7
+   ],
+   "z": 21,
+   "joints": {}
+  },
+  "shoe_R": {
+   "parent": "calf_R",
+   "joint": "ankle",
+   "pivot": [
+    31,
+    7
+   ],
+   "z": 21,
+   "joints": {}
+  }
+ },
+ "hand_swaps": {
+  "relaxed": {
+   "pivot": [
+    110,
+    34
+   ],
+   "dir": [
+    -30,
+    130
+   ],
+   "scale": 0.4
+  },
+  "open": {
+   "pivot": [
+    128,
+    334
+   ],
+   "dir": [
+    0,
+    -130
+   ],
+   "scale": 0.38
+  },
+  "fist": {
+   "pivot": [
+    78,
+    229
+   ],
+   "dir": [
+    0,
+    -90
+   ],
+   "scale": 0.45
+  },
+  "point": {
+   "pivot": [
+    29,
+    79
+   ],
+   "dir": [
+    130,
+    0
+   ],
+   "scale": 0.42
+  },
+  "grip": {
+   "pivot": [
+    92,
+    249
+   ],
+   "dir": [
+    0,
+    -95
+   ],
+   "scale": 0.45
+  },
+  "gesture": {
+   "pivot": [
+    74,
+    259
+   ],
+   "dir": [
+    80,
+    -110
+   ],
+   "scale": 0.4
+  }
+ },
+ "mouth_swaps": {
+  "rest": {
+   "pivot": [
+    121,
+    39
+   ],
+   "scale": 0.34
+  },
+  "smile": {
+   "pivot": [
+    125,
+    39
+   ],
+   "scale": 0.34
+  },
+  "grill_e": {
+   "pivot": [
+    124,
+    39
+   ],
+   "scale": 0.34
+  },
+  "ah": {
+   "pivot": [
+    118,
+    39
+   ],
+   "scale": 0.34
+  },
+  "o": {
+   "pivot": [
+    118,
+    39
+   ],
+   "scale": 0.34
+  },
+  "laugh": {
+   "pivot": [
+    124,
+    39
+   ],
+   "scale": 0.34
+  }
+ },
+ "underlaps": {
+  "waist": {
+   "piece": "upper_torso",
+   "r": 42,
+   "color": [
+    25,
+    25,
+    28
+   ]
+  },
+  "shoulder_L": {
+   "piece": "upper_arm_L",
+   "r": 26,
+   "color": [
+    232,
+    168,
+    32
+   ]
+  },
+  "shoulder_R": {
+   "piece": "upper_arm_R",
+   "r": 26,
+   "color": [
+    232,
+    168,
+    32
+   ]
+  },
+  "elbow_L": {
+   "piece": "forearm_L",
+   "r": 16,
+   "color": [
+    150,
+    85,
+    50
+   ]
+  },
+  "elbow_R": {
+   "piece": "forearm_R",
+   "r": 16,
+   "color": [
+    150,
+    85,
+    50
+   ]
+  },
+  "wrist_L": {
+   "piece": "hand_L",
+   "r": 10,
+   "color": [
+    175,
+    105,
+    65
+   ]
+  },
+  "wrist_R": {
+   "piece": "hand_R",
+   "r": 10,
+   "color": [
+    175,
+    105,
+    65
+   ]
+  },
+  "hip_L": {
+   "piece": "thigh_L",
+   "r": 32,
+   "color": [
+    25,
+    25,
+    28
+   ]
+  },
+  "hip_R": {
+   "piece": "thigh_R",
+   "r": 32,
+   "color": [
+    25,
+    25,
+    28
+   ]
+  },
+  "knee_L": {
+   "piece": "calf_L",
+   "r": 18,
+   "color": [
+    25,
+    25,
+    28
+   ]
+  },
+  "knee_R": {
+   "piece": "calf_R",
+   "r": 18,
+   "color": [
+    25,
+    25,
+    28
+   ]
+  },
+  "ankle_L": {
+   "piece": "shoe_L",
+   "r": 18,
+   "color": [
+    25,
+    25,
+    28
+   ]
+  },
+  "ankle_R": {
+   "piece": "shoe_R",
+   "r": 18,
+   "color": [
+    25,
+    25,
+    28
+   ]
+  },
+  "neck_base": {
+   "piece": "neck",
+   "r": 30,
+   "color": [
+    175,
+    105,
+    65
+   ]
+  },
+  "head_base": {
+   "piece": "head",
+   "r": 28,
+   "color": [
+    175,
+    105,
+    65
+   ]
+  },
+  "pelvis": {
+   "piece": "lower_torso",
+   "r": 36,
+   "color": [
+    25,
+    25,
+    28
+   ]
+  }
+ },
+ "rom_deg": {
+  "upper_arm": [
+   -170,
+   60
+  ],
+  "forearm": [
+   -150,
+   10
+  ],
+  "thigh": [
+   -70,
+   45
+  ],
+  "calf": [
+   0,
+   120
+  ],
+  "head": [
+   -28,
+   28
+  ],
+  "upper_torso": [
+   -24,
+   24
+  ]
+ },
+ "segment_lengths_pivot_to_pivot": {
+  "lower_torso->waist": 15.0,
+  "lower_torso->hip_L": 56.0,
+  "lower_torso->hip_R": 56.0,
+  "upper_torso->neck_base": 240.0,
+  "upper_torso->shoulder_L": 243.3,
+  "upper_torso->shoulder_R": 243.3,
+  "neck->head_base": 39.0,
+  "head->mouth": 42.0,
+  "head->hair_back": 86.0,
+  "head->hair_front": 86.0,
+  "upper_arm_L->elbow": 167.0,
+  "upper_arm_R->elbow": 167.0,
+  "forearm_L->wrist": 115.0,
+  "forearm_R->wrist": 115.0,
+  "thigh_L->knee": 226.4,
+  "thigh_R->knee": 226.4,
+  "calf_L->ankle": 203.0,
+  "calf_R->ankle": 203.0
+ }
+}

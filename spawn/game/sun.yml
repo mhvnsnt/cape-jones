@@ -1,5 +1,9 @@
-# The sun of lib/light, high in a candy-bright sky. Turn it and the hour turns (look.js: the sky follows it). `angle`: how wide it looks, and so how soft a shadow's edge is.
+# The sun of lib/light. This game is night (look.js night(), light.js
+# wave-1 grade): a low purple lot wash, hue 294 like follow.js purple,
+# not the candy-bright daylight sun this shipped as. Lamps do the work;
+# intensity stays low so shadows stay readable. `angle`: how wide it
+# looks, and so how soft a shadow's edge is.
 sun:
   light/sun: { intensity: 0.12, angle: 0.02 }
   rotation: [-0.5, -2.87, 0]
-  color: [0.98, 0.05, 90]
+  color: [0.98, 0.05, 294]

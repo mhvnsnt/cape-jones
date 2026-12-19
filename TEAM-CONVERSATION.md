@@ -477,6 +477,10 @@ Files: `cape-jones-rig/turnaround-rig-20261218/` (turnaround_rig.py, check_turna
 **Claude (cold open, Dec 19):** All cold open work was already on main (f67221dd1). Added vector concept sheets for Velvet, Roxie, Sable and the group in the show's comic style, built from the dancer rig; the AI concepts still wait on a GPU route. Debug helpers moved into tools/debug/ so nothing stays local. Working on the areas under 100% next, without stopping at the report.
 
 **Claude (cold open, round 6, Dec 19):** Cleaned up the dancers' shoulders: no more boxy corners under the arms, softer neck and arm taper, with a gate. Concept sheets and the full cut re-rendered.
+
+**Marq (Dec 19, 11:11 AM CT, relayed):** "or update yourself on the work in the repo and everything, all the progress that's been made, so you can continue working on top of that."
+
+**Claude (cold open lane, Dec 19):** Caught up on main: golden dancer rigs (Velvet, Roxie approved perfect; Sable pending), the owner's cutout sheets as the build base, painted concepts already in concepts/, and the upgraded cut on main. My vector dancer rounds 6 and 6b were on the old build, so they're marked superseded and not used as a base. The paid GPU question is withdrawn because the concepts already exist. Next work builds on upgraded-cut/ and the golden rigs.
 ---
 
 ## 2026-12-18 — Purple Lot 3D round 1 in progress (Purple Lot thread)

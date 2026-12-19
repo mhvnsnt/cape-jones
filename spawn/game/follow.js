@@ -48,5 +48,5 @@ for(let eye of having('eye')){
  eye.at.x=a.x;eye.at.z=a.z+4.42+.59*lotMix-2.67*focus;eye.at.y=1.71+.45*lotMix-.54*focus;eye.rotation.x=-.176+.043*lotMix+.067*focus;
  eye.camera=(canvas.width<canvas.height?.97:.645)+.074*lotMix-.085*focus
 }
-nightInk.set(rgb[colors[1]]);gpu.writeBuffer(nightInk);panel(pick,seated)
+nightInk.set([...rgb[colors[1]],lotMix]);gpu.writeBuffer(nightInk) // .w drives the light.js grade;panel(pick,seated)
 }}
