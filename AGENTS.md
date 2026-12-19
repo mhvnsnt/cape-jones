@@ -387,3 +387,11 @@ Owner rejected the BROTHERMAN flex proof: square crops, non-clean alphas, visibl
 - Standard: `docs/GOLDEN-RIG-GATE.md` + `docs/RIG-STANDARD.md`; approval state: `docs/APPROVAL-REGISTRY.md`.
 - Gate: `python3 tools/rig/golden_rig_gate.py <piece.png|dir ...>`; BROTHERMAN: `python3 production/2d-parking-lot/brotherman-v3/golden_gate.py` + `check_rig_v3.py`. CI: `.github/workflows/golden-rig-gate.yml`. A FAIL is never shown as done.
 - Legacy straight partition cuts are floored at measured values (may only improve, owed golden rebuild); every swap/new piece is hard-gated, no floor.
+
+---
+## UNIVERSAL ANATOMY RULE — FEET/KNEES (owner 2026-12-19 14:36 CST, permanent, all characters)
+Standing idle facing forward: feet point opposite directions (left toe left, right toe right). Facing or walking a direction: knees and feet point that same direction. Anatomy rule, not character rule — applies to every character (Cape Jones, BROTHERMAN, dancers, all) unless owner specifies different anatomy/walk/movement for that character. Gate checks idle toe directions opposite and walk/facing knee+toe direction matching facing before proof is shown.
+## PIVOTS NEVER ON FLA ART (owner 2026-12-19 14:37-14:38 CST, permanent)
+No pivot/joint points drawn on actual FLA rig pieces — industry standard. Pivots live in rig data/assembly only; rig shown clean. Pivot points on a sheet/guide image are OK to instruct agents, labelled GUIDE; pieces extracted/built from it must be clean. Gate fails pivot dots on pieces.
+## GREASE PENCIL PLACEMENT (owner 2026-12-19 14:36 CST)
+Before assembling/correcting a rig, Grease Pencil overlay on concept art/turnaround (front/3-4/side/back saved in repo) places body parts/joints; placement measured from overlay landmarks, not guessed. BROTHERMAN: production/2d-parking-lot/brotherman-fla/grease-pencil/
