@@ -35,3 +35,13 @@ For Pantera: the Gumball way and how this pipeline raises it is listed in `READM
 - Test shot 01 lighting: the first composite read muddy, so a warm bounce light from the camera side was added to the render and the grade was lifted. 8 s, 192 frames at 24 fps; Pantera animated on twos, Jones on the 2D clean rig, Jones reaction close-up at 5.4 to 6.7 s while Pantera changes clothes off frame.
 - Leopard King's show export took over 30 minutes because the decimate was left as a live modifier and re-evaluated on every sampled frame of all 29 clips. The builder now applies it once before export and writes the report before the export, so a slow export can't leave the gate without data.
 - Proof sheets (`tools/show/pantera/proof_sheets.py`): six-attire lineup, full-body motion strip, test-shot contact sheet.
+
+### Round 3 (this thread, Dec 18 evening)
+
+Coordinator note after the round 2 post (not Marq's words): add the toon and ink pass, grade him and the lot to the approved v4 purple floor, fix Leo Man's hunch.
+
+- Toon + ink (`render_pantera.py --toon --light neutral`): Cycles' own light passes snapped to three cel bands (shadow / mid / lit) over the flat albedo, the light's hue kept, a touch of gloss, Freestyle ink on silhouettes and contours. Card borders (fur, hair) are left out because they scribble.
+- Found why the PBR renders read dark and muddy: every Tripo material is exported fully metallic. The toon pass flattens metallic to 0 so his real texture colours read; the Classic black head and boots now read black, the purple tights purple.
+- One grade: test shot v2 runs the lot, Cape Jones AND Pantera through the approved Purple Lot v4 colour key (`color_key.py`: keyed plate + lamp bloom, `key_figure`, purple rim, Level 5 finish). Pantera is lit white in 3D so the key tints him exactly as it tints the 2D cast.
+- Leo Man: measured, his skeleton is 8 degrees MORE upright than Classic's; the hunch was his mane hanging over his shoulders, plus the leg/foot rest alignment tipping his paws onto their toes. Manifest now gives him a constant back-tilt posture layer (Spine 4, Chest 9, Neck 14, Head 16 degrees) and no rest alignment.
+- Gate raised (`check_pantera_rig.py` items 7 to 10): toon/ink pass kept, the v4 key on both figures, Leo Man's posture, and test shot v2 at 95% purple in every sampled frame.
