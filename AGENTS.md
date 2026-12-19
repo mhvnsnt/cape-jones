@@ -395,3 +395,29 @@ Standing idle facing forward: feet point opposite directions (left toe left, rig
 No pivot/joint points drawn on actual FLA rig pieces — industry standard. Pivots live in rig data/assembly only; rig shown clean. Pivot points on a sheet/guide image are OK to instruct agents, labelled GUIDE; pieces extracted/built from it must be clean. Gate fails pivot dots on pieces.
 ## GREASE PENCIL PLACEMENT (owner 2026-12-19 14:36 CST)
 Before assembling/correcting a rig, Grease Pencil overlay on concept art/turnaround (front/3-4/side/back saved in repo) places body parts/joints; placement measured from overlay landmarks, not guessed. BROTHERMAN: production/2d-parking-lot/brotherman-fla/grease-pencil/
+
+<!-- APPROVED-DEFAULT-WALK-2026-12-19 -->
+## Cape Jones approved default walk/idle (owner Dec 19, 2026 17:22 CST)
+- APPROVED PERFECT / NEW DEFAULT: frontfix walk/idle in
+  `spawn/quality/walkmasc-capecloth-frontfix/` (landed 69e235a9c1).
+  Owner: "Okay perfect make that the approved new default... he should
+  never regress or do any other different walk unless I say so. Or unless
+  we are planning it for like a scene or something like that or like you
+  just author something new or it's in the animation."
+- Default clips: `walk_default_masc` / `idle_default_masc` (front-fixed:
+  upright unhunched, arms outward never inward, elbows clear of waist,
+  hands outside thighs, feet flat floor-tracked heel-strike/flat/toe-off,
+  cape bone-collider cloth). Actor speed 1.12 m/s.
+- Model: `cape-jones-spawn-walkmasc-capecloth-frontfix.glb`
+  48,276,016 B sha256
+  1674299887f8eb84dd81cdcac9a885766fc2049ba8d326523d9b6e76e9cf4acd
+  (chunks + manifest + reassemble.py in the folder above).
+- NEVER REGRESS: no other walk/idle as Cape Jones default in Spawn, 3D
+  show, game, or proof renders. Campy hunched bent-arm walk is a labelled
+  OPTION only. Exceptions only: owner says so, a planned scene reason, or
+  a newly authored animation with a stated reason. Any different default
+  is a regression and fails the gate before showing.
+- Spawn/Savi: swap this GLB in as the Jones model, default walk/idle clips
+  above, speed 1.12 m/s, campy selectable only; play-test front+side.
+  Full instructions: docs/APPROVED-DEFAULT-WALK.md.
+<!-- /APPROVED-DEFAULT-WALK-2026-12-19 -->
