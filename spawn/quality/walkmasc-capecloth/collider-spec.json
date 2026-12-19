@@ -1,0 +1,579 @@
+{
+ "version": 1,
+ "space": "model space (Z-up, bind front +Y); runtime: transform bind_center by bone delta D=world(bone)@inv(world_bind(bone)), capsules endpoints are the two joint world positions",
+ "cloth": {
+  "grid": [
+   11,
+   8
+  ],
+  "bone_pattern": "cape_{col:02d}_{row}",
+  "substeps": 5,
+  "solver_rounds": 2,
+  "gravity_z": -3.0,
+  "velocity_damping_per_s": 2.0,
+  "guide_attract_per_row": [
+   1.0,
+   0.35,
+   0.18,
+   0.1,
+   0.1,
+   0.1,
+   0.1,
+   0.1
+  ],
+  "structural_stiffness": 0.9,
+  "shear_stiffness": 0.45,
+  "bend_stiffness": 0.25,
+  "friction_mu": 0.55,
+  "gate_margin_m": 0.003,
+  "thickness_m": 0.003,
+  "pin_row": 0,
+  "back_bias": 1.4,
+  "note": "guide = authored cape bone animation (input-attract, cf. Maya nCloth input attract / UE cloth anim-drive); colliders override guide on contact"
+ },
+ "colliders": [
+  {
+   "name": "capsule_LeftUpLeg_LeftLeg",
+   "type": "capsule",
+   "bone_a": "LeftUpLeg",
+   "bone_b": "LeftLeg",
+   "radius": 0.12794081136632135,
+   "bind_a": [
+    -0.09656999810249545,
+    0.028779672014087473,
+    1.008580185421148
+   ],
+   "bind_b": [
+    -0.11042001305076041,
+    0.08938966737188396,
+    0.5751403555859015
+   ],
+   "bind_offset": [
+    0.0001286165031860085,
+    0.028813966389833447,
+    0.0040250870098830945
+   ],
+   "measured": {
+    "n_verts": 2691,
+    "radial_p50": 0.10338949429797031,
+    "radial_p70": 0.12951571507287613,
+    "radial_p85": 0.13997485613912414,
+    "radial_p95": 0.16831952914425863,
+    "front_extent_p97": 0.15703484045247323,
+    "back_extent_p97": 0.09884678228016944,
+    "axis_offset_front": 0.0290940290861519,
+    "segment_len": 0.4378761018129977
+   }
+  },
+  {
+   "name": "capsule_RightUpLeg_RightLeg",
+   "type": "capsule",
+   "bone_a": "RightUpLeg",
+   "bone_b": "RightLeg",
+   "radius": 0.12721974110242926,
+   "bind_a": [
+    0.0990500022599008,
+    0.026629674559356897,
+    1.0085801032175958
+   ],
+   "bind_b": [
+    0.11025001275779571,
+    0.08939989581891436,
+    0.5755300719994481
+   ],
+   "bind_offset": [
+    -0.00011049700604070824,
+    0.029494767167684358,
+    0.0042723827736084975
+   ],
+   "measured": {
+    "n_verts": 2833,
+    "radial_p50": 0.09771741442440195,
+    "radial_p70": 0.12416468999729122,
+    "radial_p85": 0.13815192544815422,
+    "radial_p95": 0.16885239126274523,
+    "front_extent_p97": 0.15702253889430523,
+    "back_extent_p97": 0.09741694331055328,
+    "axis_offset_front": 0.029802797791875973,
+    "segment_len": 0.43771894001763906
+   }
+  },
+  {
+   "name": "capsule_LeftLeg_LeftFoot",
+   "type": "capsule",
+   "bone_a": "LeftLeg",
+   "bone_b": "LeftFoot",
+   "radius": 0.07471762570923314,
+   "bind_a": [
+    -0.11042001305076041,
+    0.08938966737188396,
+    0.5751403555859015
+   ],
+   "bind_b": [
+    -0.13662001131374293,
+    0.031249757356125427,
+    0.13222013827551457
+   ],
+   "bind_offset": [
+    0.00018963899149805125,
+    -0.02450868434114434,
+    0.0032059140799071857
+   ],
+   "measured": {
+    "n_verts": 3113,
+    "radial_p50": 0.0654302958096733,
+    "radial_p70": 0.07480779097623921,
+    "radial_p85": 0.09283015363459445,
+    "radial_p95": 0.10612996790379295,
+    "front_extent_p97": 0.0499994247754855,
+    "back_extent_p97": 0.09943582664298077,
+    "axis_offset_front": -0.024718200933747634,
+    "segment_len": 0.44748743887164155
+   }
+  },
+  {
+   "name": "capsule_RightLeg_RightFoot",
+   "type": "capsule",
+   "bone_a": "RightLeg",
+   "bone_b": "RightFoot",
+   "radius": 0.0749729279914505,
+   "bind_a": [
+    0.11025001275779571,
+    0.08939989581891436,
+    0.5755300719994481
+   ],
+   "bind_b": [
+    0.13643999822223574,
+    0.031200093123750654,
+    0.13222009853585784
+   ],
+   "bind_offset": [
+    -0.00019690611096510183,
+    -0.025475961426203668,
+    0.0033329702662599175
+   ],
+   "measured": {
+    "n_verts": 3136,
+    "radial_p50": 0.06346999108869593,
+    "radial_p70": 0.07487272189886592,
+    "radial_p85": 0.09242415457445051,
+    "radial_p95": 0.1067599046918434,
+    "front_extent_p97": 0.04927911405242308,
+    "back_extent_p97": 0.10066674193047793,
+    "axis_offset_front": -0.025693813939027428,
+    "segment_len": 0.4478804136649343
+   }
+  },
+  {
+   "name": "capsule_LeftFoot_LeftToeBase",
+   "type": "capsule",
+   "bone_a": "LeftFoot",
+   "bone_b": "LeftToeBase",
+   "radius": 0.07662726404491048,
+   "bind_a": [
+    -0.13662001131374293,
+    0.031249757356125427,
+    0.13222013827551457
+   ],
+   "bind_b": [
+    -0.16618000319338125,
+    0.1716697587117869,
+    0.014070153798738562
+   ],
+   "bind_offset": [
+    -0.005316439858807595,
+    -0.018998653603443428,
+    -0.021249575755888747
+   ],
+   "measured": {
+    "n_verts": 768,
+    "radial_p50": 0.049710561790594424,
+    "radial_p70": 0.06558814637841535,
+    "radial_p85": 0.08941555424623282,
+    "radial_p95": 0.10548048368625743,
+    "front_extent_p97": 0.04763143945088413,
+    "back_extent_p97": 0.10562308863893682,
+    "axis_offset_front": -0.028995824594026345,
+    "segment_len": 0.18587896258724565
+   }
+  },
+  {
+   "name": "capsule_RightFoot_RightToeBase",
+   "type": "capsule",
+   "bone_a": "RightFoot",
+   "bone_b": "RightToeBase",
+   "radius": 0.0770731372066598,
+   "bind_a": [
+    0.13643999822223574,
+    0.031200093123750654,
+    0.13222009853585784
+   ],
+   "bind_b": [
+    0.16577999349042713,
+    0.17170017401005724,
+    0.014070152053055647
+   ],
+   "bind_offset": [
+    0.005411153700581896,
+    -0.019453988043959446,
+    -0.021790307540611203
+   ],
+   "measured": {
+    "n_verts": 768,
+    "radial_p50": 0.049738355151289486,
+    "radial_p70": 0.06784941525974653,
+    "radial_p85": 0.09573743913435014,
+    "radial_p95": 0.1079417983414857,
+    "front_extent_p97": 0.047365297490589466,
+    "back_extent_p97": 0.10678097692273014,
+    "axis_offset_front": -0.029707839716070338,
+    "segment_len": 0.1859045935561712
+   }
+  },
+  {
+   "name": "capsule_LeftArm_LeftForeArm",
+   "type": "capsule",
+   "bone_a": "LeftArm",
+   "bone_b": "LeftForeArm",
+   "radius": 0.08168514381241468,
+   "bind_a": [
+    -0.31279994816198115,
+    0.043459527359072894,
+    1.3630801813101996
+   ],
+   "bind_b": [
+    -0.52679991145612,
+    0.05816951928656686,
+    1.3679803849129673
+   ],
+   "bind_offset": [
+    0.0007233597029809936,
+    0.010528905499261798,
+    -1.656360014311036e-05
+   ],
+   "measured": {
+    "n_verts": 1188,
+    "radial_p50": 0.06558143996544921,
+    "radial_p70": 0.07101844959877987,
+    "radial_p85": 0.08937481785485214,
+    "radial_p95": 0.09668455908292647,
+    "front_extent_p97": 0.09223888129486231,
+    "back_extent_p97": 0.07113140632996706,
+    "axis_offset_front": 0.010553737482447624,
+    "segment_len": 0.21456090078984175
+   }
+  },
+  {
+   "name": "capsule_RightArm_RightForeArm",
+   "type": "capsule",
+   "bone_a": "RightArm",
+   "bone_b": "RightForeArm",
+   "radius": 0.0822178231883823,
+   "bind_a": [
+    0.3112799402510126,
+    0.04261946276005764,
+    1.3615400875123493
+   ],
+   "bind_b": [
+    0.5252799522155842,
+    0.057709465563438894,
+    1.3677301397249266
+   ],
+   "bind_offset": [
+    -0.000746388955658112,
+    0.010593827491012321,
+    -2.158965583226059e-05
+   ],
+   "measured": {
+    "n_verts": 1262,
+    "radial_p50": 0.06521203634793152,
+    "radial_p70": 0.07265031146630627,
+    "radial_p85": 0.09201520599169075,
+    "radial_p95": 0.09727069207604928,
+    "front_extent_p97": 0.09283793353252792,
+    "back_extent_p97": 0.07159771284423667,
+    "axis_offset_front": 0.010620110344145624,
+    "segment_len": 0.21462066548176875
+   }
+  },
+  {
+   "name": "capsule_LeftForeArm_LeftHand",
+   "type": "capsule",
+   "bone_a": "LeftForeArm",
+   "bone_b": "LeftHand",
+   "radius": 0.07232213301433318,
+   "bind_a": [
+    -0.52679991145612,
+    0.05816951928656686,
+    1.3679803849129673
+   ],
+   "bind_b": [
+    -0.7127998478574332,
+    0.07095951103364752,
+    1.3722403118418145
+   ],
+   "bind_offset": [
+    6.17590399754043e-05,
+    0.0008986091015794221,
+    -1.4144574594011577e-06
+   ],
+   "measured": {
+    "n_verts": 2182,
+    "radial_p50": 0.06837324440333992,
+    "radial_p70": 0.07391824224149618,
+    "radial_p85": 0.07929482015525023,
+    "radial_p95": 0.08393303815767565,
+    "front_extent_p97": 0.073222862995391,
+    "back_extent_p97": 0.07142140303327536,
+    "axis_offset_front": 0.0009007299810578212,
+    "segment_len": 0.1864878205342699
+   }
+  },
+  {
+   "name": "capsule_RightForeArm_RightHand",
+   "type": "capsule",
+   "bone_a": "RightForeArm",
+   "bone_b": "RightHand",
+   "radius": 0.07494214951590572,
+   "bind_a": [
+    0.5252799522155842,
+    0.057709465563438894,
+    1.3677301397249266
+   ],
+   "bind_b": [
+    0.7112800293847681,
+    0.07081945662560929,
+    1.3731101198332871
+   ],
+   "bind_offset": [
+    -4.4991458053028534e-05,
+    0.0006388574884289354,
+    -1.3013604782070055e-06
+   ],
+   "measured": {
+    "n_verts": 2085,
+    "radial_p50": 0.06952054417945472,
+    "radial_p70": 0.07517448116545612,
+    "radial_p85": 0.07923355180251947,
+    "radial_p95": 0.0841691369882809,
+    "front_extent_p97": 0.07558259062653254,
+    "back_extent_p97": 0.07430170840527889,
+    "axis_offset_front": 0.0006404411106268257,
+    "segment_len": 0.18653912393532598
+   }
+  },
+  {
+   "name": "ellipsoid_Hips",
+   "type": "ellipsoid",
+   "bone": "Hips",
+   "bind_center": [
+    -0.0005516871809959356,
+    0.1034781988710165,
+    1.0613101720809937
+   ],
+   "radii": [
+    0.16375893503427505,
+    0.13836607076227667,
+    0.085
+   ],
+   "measured": {
+    "n_verts": 1741,
+    "slice_x": [
+     -0.16431062221527098,
+     0.1632072478532791
+    ],
+    "slice_y": [
+     -0.03488787189126015,
+     0.24184426963329317
+    ]
+   }
+  },
+  {
+   "name": "ellipsoid_Spine",
+   "type": "ellipsoid",
+   "bone": "Spine",
+   "bind_center": [
+    0.0038436114788055614,
+    0.0970947913825512,
+    1.1313101460854162
+   ],
+   "radii": [
+    0.1694392651319504,
+    0.13305719122290613,
+    0.085
+   ],
+   "measured": {
+    "n_verts": 2356,
+    "slice_x": [
+     -0.16559565365314483,
+     0.17328287661075595
+    ],
+    "slice_y": [
+     -0.03596239984035492,
+     0.23015198260545733
+    ]
+   }
+  },
+  {
+   "name": "ellipsoid_Spine1",
+   "type": "ellipsoid",
+   "bone": "Spine1",
+   "bind_center": [
+    0.005337925255298595,
+    0.0667203475534916,
+    1.2129802872040207
+   ],
+   "radii": [
+    0.2026371970772743,
+    0.15221241638064384,
+    0.085
+   ],
+   "measured": {
+    "n_verts": 1697,
+    "slice_x": [
+     -0.1972992718219757,
+     0.2079751223325729
+    ],
+    "slice_y": [
+     -0.08549206882715225,
+     0.21893276393413544
+    ]
+   }
+  },
+  {
+   "name": "ellipsoid_Spine2",
+   "type": "ellipsoid",
+   "bone": "Spine2",
+   "bind_center": [
+    -0.0003371383249759635,
+    0.05915917858481408,
+    1.3063103376091783
+   ],
+   "radii": [
+    0.23304030761122702,
+    0.1694673602283001,
+    0.085
+   ],
+   "measured": {
+    "n_verts": 2144,
+    "slice_x": [
+     -0.233377445936203,
+     0.23270316928625107
+    ],
+    "slice_y": [
+     -0.11030818164348602,
+     0.22862653881311418
+    ]
+   }
+  },
+  {
+   "name": "capsule_Neck_Head",
+   "type": "capsule",
+   "bone_a": "Neck",
+   "bone_b": "Head",
+   "radius": 0.065,
+   "bind_a": [
+    -0.00038000004133209586,
+    0.007059509055614919,
+    1.4113102110802254
+   ],
+   "bind_b": [
+    -1.0333368501689623e-09,
+    -5.383430202736525e-07,
+    1.5150004041957266
+   ],
+   "bind_offset": [
+    0,
+    0,
+    0
+   ],
+   "measured": {
+    "note": "neck slice z~1.41-1.45 half-depth; no dominant Neck verts in body skin"
+   }
+  },
+  {
+   "name": "sphere_LeftShoulder",
+   "type": "sphere",
+   "bone": "LeftArm",
+   "bind_center": [
+    -0.31279994816198115,
+    0.043459527359072894,
+    1.3630801813101996
+   ],
+   "radius": 0.08168514381241468,
+   "measured": {
+    "note": "upper-arm capsule radius (deltoid cap)"
+   }
+  },
+  {
+   "name": "sphere_LeftHip",
+   "type": "sphere",
+   "bone": "LeftUpLeg",
+   "bind_center": [
+    -0.09656999810249545,
+    0.028779672014087473,
+    1.008580185421148
+   ],
+   "radius": 0.12794081136632135,
+   "measured": {
+    "note": "thigh capsule radius"
+   }
+  },
+  {
+   "name": "sphere_LeftHand",
+   "type": "sphere",
+   "bone": "LeftHand",
+   "bind_center": [
+    -0.7127998478574332,
+    0.07095951103364752,
+    1.3722403118418145
+   ],
+   "radius": 0.05,
+   "measured": {
+    "note": "hand half-width"
+   }
+  },
+  {
+   "name": "sphere_RightShoulder",
+   "type": "sphere",
+   "bone": "RightArm",
+   "bind_center": [
+    0.3112799402510126,
+    0.04261946276005764,
+    1.3615400875123493
+   ],
+   "radius": 0.0822178231883823,
+   "measured": {
+    "note": "upper-arm capsule radius (deltoid cap)"
+   }
+  },
+  {
+   "name": "sphere_RightHip",
+   "type": "sphere",
+   "bone": "RightUpLeg",
+   "bind_center": [
+    0.0990500022599008,
+    0.026629674559356897,
+    1.0085801032175958
+   ],
+   "radius": 0.12721974110242926,
+   "measured": {
+    "note": "thigh capsule radius"
+   }
+  },
+  {
+   "name": "sphere_RightHand",
+   "type": "sphere",
+   "bone": "RightHand",
+   "bind_center": [
+    0.7112800293847681,
+    0.07081945662560929,
+    1.3731101198332871
+   ],
+   "radius": 0.05,
+   "measured": {
+    "note": "hand half-width"
+   }
+  }
+ ]
+}

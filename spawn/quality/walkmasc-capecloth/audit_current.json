@@ -1,0 +1,470 @@
+{
+ "walk_default_r7": {
+  "clip": "walk_default_r7",
+  "duration_s": 1.100000023841858,
+  "extras": {
+   "frames": 34,
+   "fps": 30,
+   "loop": true,
+   "derived_from": "walk_clean_r4",
+   "round": "cape-pantera-round5 laneA",
+   "description": "Round5 cape shoulder push: cape bone translations offset backward (+Z world) tapered by down-row [0.03, 0.024, 0.016, 0.008, 0.003, 0.0, 0.0, 0.0] m x across factor, to reduce upper-cape/body penetration measured in reports/metrics.json. All other channels identical to walk_clean_r4; original preserved.",
+   "foot_plant": {
+    "hips_drop_m_mean": 0.0147,
+    "hips_drop_m_max": 0.016,
+    "ik_delta_m_max": 0.018,
+    "ik_reach_shortfall_m_max": 0.0112
+   },
+   "cape_morph_weights": {
+    "cape_drape_collision": 1.0,
+    "cape_corr_talk_r7": 1.0
+   },
+   "cape_morph_r8": {
+    "shared": 1.0,
+    "basis_family": "upright",
+    "residual_refine": true
+   }
+  },
+  "hips_x_sway_pp_m": 0.023599065861357457,
+  "hips_y_bob_pp_m": 0.02255959382158801,
+  "hips_y_range": [
+   0.9746129501359347,
+   0.9971725439575228
+  ],
+  "pelvis_roll_pp_deg": 15.379768884714096,
+  "pelvis_yaw_pp_deg": 11.010411594255938,
+  "shoulder_yaw_pp_deg": 3.427051597845526,
+  "Left": {
+   "ankle_z_excursion_m": 0.6700257538966994,
+   "ankle_x_mean": -0.03932336840623502,
+   "ankle_x_range": [
+    -0.06719562456320831,
+    -0.02337432122196064
+   ],
+   "sole_pitch_deg_range": [
+    -51.041968793395064,
+    46.42328304521217
+   ],
+   "stance_frames_frac": 0.8541666666666666,
+   "stance_pitch_mean_deg": 16.411467284405003,
+   "stance_heel_y_mean": -0.016873651149993122,
+   "stance_tip_y_mean": 0.06215072014535672,
+   "stance_tip_minus_heel_y_mean": 0.07902437129534984,
+   "heel_y_min": -0.0690586503072049,
+   "tip_y_min": -0.0172788786850524,
+   "ball_y_min": 0.014273381550006195,
+   "hand_z_swing_pp_m": 0.2666037038255973,
+   "elbow_deg_range": [
+    146.0712824822968,
+    165.47694608580352
+   ],
+   "knee_deg_range": [
+    107.36150319477055,
+    174.87461459685488
+   ]
+  },
+  "Right": {
+   "ankle_z_excursion_m": 0.7074501981324718,
+   "ankle_x_mean": 0.03844756592445188,
+   "ankle_x_range": [
+    0.01415312031125273,
+    0.08689636911929585
+   ],
+   "sole_pitch_deg_range": [
+    -48.80898512737199,
+    47.99941783502045
+   ],
+   "stance_frames_frac": 0.8791666666666667,
+   "stance_pitch_mean_deg": 15.197143797616254,
+   "stance_heel_y_mean": -0.006334109925801513,
+   "stance_tip_y_mean": 0.0666188288190837,
+   "stance_tip_minus_heel_y_mean": 0.07295293874488522,
+   "heel_y_min": -0.06056287711661615,
+   "tip_y_min": -0.021398436939849108,
+   "ball_y_min": 0.02054571365890523,
+   "hand_z_swing_pp_m": 0.2880326280593379,
+   "elbow_deg_range": [
+    149.27535877569755,
+    164.81066510417588
+   ],
+   "knee_deg_range": [
+    109.14626350933997,
+    174.87454818689682
+   ]
+  },
+  "ankle_x_separation_mean_m": 0.07777093433068691,
+  "ankle_x_separation_min_m": 0.051191961079095835,
+  "crossover_frames": 0
+ },
+ "walk_default_ik": {
+  "clip": "walk_default_ik",
+  "duration_s": 1.100000023841858,
+  "extras": {
+   "frames": 34,
+   "fps": 30,
+   "loop": true,
+   "derived_from": "walk_clean_r4",
+   "round": "cape-pantera-round5 laneA",
+   "description": "Round5 cape shoulder push: cape bone translations offset backward (+Z world) tapered by down-row [0.03, 0.024, 0.016, 0.008, 0.003, 0.0, 0.0, 0.0] m x across factor, to reduce upper-cape/body penetration measured in reports/metrics.json. All other channels identical to walk_clean_r4; original preserved.",
+   "foot_plant": {
+    "hips_drop_m_mean": 0.0147,
+    "hips_drop_m_max": 0.016,
+    "ik_delta_m_max": 0.018,
+    "ik_reach_shortfall_m_max": 0.0112
+   },
+   "cape_morph_weights": {
+    "cape_drape_collision": 1.0,
+    "cape_corr_talk_r7": 1.0
+   },
+   "cape_morph_r8": {
+    "shared": 1.0,
+    "basis_family": "upright",
+    "residual_refine": true
+   }
+  },
+  "hips_x_sway_pp_m": 0.032090682461809655,
+  "hips_y_bob_pp_m": 0.02233011162057985,
+  "hips_y_range": [
+   0.9747342681515335,
+   0.9970643797721134
+  ],
+  "pelvis_roll_pp_deg": 15.379768884714128,
+  "pelvis_yaw_pp_deg": 11.010411594255945,
+  "shoulder_yaw_pp_deg": 3.427051597845526,
+  "Left": {
+   "ankle_z_excursion_m": 0.660620606065214,
+   "ankle_x_mean": -0.037737069753444916,
+   "ankle_x_range": [
+    -0.06185324344935636,
+    -0.023818668429072563
+   ],
+   "sole_pitch_deg_range": [
+    -49.75860393420338,
+    46.183962990060024
+   ],
+   "stance_frames_frac": 0.8125,
+   "stance_pitch_mean_deg": 34.40796226215905,
+   "stance_heel_y_mean": -0.023344504192287507,
+   "stance_tip_y_mean": 0.1349029826124613,
+   "stance_tip_minus_heel_y_mean": 0.15824748680474882,
+   "heel_y_min": -0.06442618838799913,
+   "tip_y_min": -0.0022146342490289572,
+   "ball_y_min": 0.0492202608564323,
+   "hand_z_swing_pp_m": 0.2666037038255973,
+   "elbow_deg_range": [
+    146.0712824822968,
+    165.47694608580352
+   ],
+   "knee_deg_range": [
+    107.36150319477055,
+    174.87461459685488
+   ]
+  },
+  "Right": {
+   "ankle_z_excursion_m": 0.7016830952339526,
+   "ankle_x_mean": 0.040033864577241986,
+   "ankle_x_range": [
+    0.019592630714338498,
+    0.086471397887186
+   ],
+   "sole_pitch_deg_range": [
+    -47.22437614354005,
+    48.058952245667825
+   ],
+   "stance_frames_frac": 0.825,
+   "stance_pitch_mean_deg": 32.16662262647594,
+   "stance_heel_y_mean": -0.013323432990947598,
+   "stance_tip_y_mean": 0.13466883431387325,
+   "stance_tip_minus_heel_y_mean": 0.14799226730482082,
+   "heel_y_min": -0.05657354608342369,
+   "tip_y_min": -0.007731180490241879,
+   "ball_y_min": 0.046790503833951474,
+   "hand_z_swing_pp_m": 0.2880326280593379,
+   "elbow_deg_range": [
+    149.27535877569755,
+    164.81066510417588
+   ],
+   "knee_deg_range": [
+    109.14626350933997,
+    174.87454818689682
+   ]
+  },
+  "ankle_x_separation_mean_m": 0.0777709343306869,
+  "ankle_x_separation_min_m": 0.05119196107909583,
+  "crossover_frames": 0
+ },
+ "idle_default_r7": {
+  "clip": "idle_default_r7",
+  "duration_s": 4.0,
+  "extras": {
+   "frames": 121,
+   "fps": 30,
+   "loop": true,
+   "derived_from": "idle_r4",
+   "round": "cape-pantera-round5 laneA",
+   "description": "Round5 cape shoulder push: cape bone translations offset backward (+Z world) tapered by down-row [0.03, 0.024, 0.016, 0.008, 0.003, 0.0, 0.0, 0.0] m x across factor, to reduce upper-cape/body penetration measured in reports/metrics.json. All other channels identical to idle_r4; original preserved.",
+   "foot_plant": {
+    "hips_drop_m_mean": 0.0121,
+    "hips_drop_m_max": 0.0134,
+    "ik_delta_m_max": 0.0167,
+    "ik_reach_shortfall_m_max": 0.0062
+   },
+   "cape_morph_weights": {
+    "cape_corr_talk_r7": 1.0
+   },
+   "cape_morph_r8": {
+    "shared": 1.0,
+    "basis_family": "upright",
+    "residual_refine": true
+   }
+  },
+  "hips_x_sway_pp_m": 0.005834126797669755,
+  "hips_y_bob_pp_m": 0.0026260613772206565,
+  "hips_y_range": [
+   1.0086846110278738,
+   1.0113106724050944
+  ],
+  "pelvis_roll_pp_deg": 2.428160334848363,
+  "pelvis_yaw_pp_deg": 2.641156984066088,
+  "shoulder_yaw_pp_deg": 1.7429287047924071,
+  "Left": {
+   "ankle_z_excursion_m": 0.014343258453303788,
+   "ankle_x_mean": -0.04183247530963641,
+   "ankle_x_range": [
+    -0.04658325961985743,
+    -0.031334297528861826
+   ],
+   "sole_pitch_deg_range": [
+    20.39301212597699,
+    21.062651497064945
+   ],
+   "stance_frames_frac": 1.0,
+   "stance_pitch_mean_deg": 20.69354269401516,
+   "stance_heel_y_mean": -0.057842542150810326,
+   "stance_tip_y_mean": 0.04316162351443347,
+   "stance_tip_minus_heel_y_mean": 0.10100416566524381,
+   "heel_y_min": -0.06025834034117339,
+   "tip_y_min": 0.0407757073442416,
+   "ball_y_min": 0.01271069409829298,
+   "hand_z_swing_pp_m": 0.023817514457100772,
+   "elbow_deg_range": [
+    160.6810128165016,
+    163.5044682304387
+   ],
+   "knee_deg_range": [
+    168.76623150102137,
+    174.87458772905748
+   ]
+  },
+  "Right": {
+   "ankle_z_excursion_m": 0.011046743331582086,
+   "ankle_x_mean": 0.2341500514349305,
+   "ankle_x_range": [
+    0.22967117902479986,
+    0.2438858876233322
+   ],
+   "sole_pitch_deg_range": [
+    17.60589234082327,
+    18.60517636734425
+   ],
+   "stance_frames_frac": 1.0,
+   "stance_pitch_mean_deg": 18.17630892202182,
+   "stance_heel_y_mean": -0.05239003663399084,
+   "stance_tip_y_mean": 0.036937175220594594,
+   "stance_tip_minus_heel_y_mean": 0.08932721185458543,
+   "heel_y_min": -0.05413879428772139,
+   "tip_y_min": 0.034523490979716784,
+   "ball_y_min": 0.01045148015183038,
+   "hand_z_swing_pp_m": 0.02467531963257824,
+   "elbow_deg_range": [
+    160.24998347512522,
+    162.97887589426952
+   ],
+   "knee_deg_range": [
+    174.87454499645867,
+    174.8745463609715
+   ]
+  },
+  "ankle_x_separation_mean_m": 0.2759825267445669,
+  "ankle_x_separation_min_m": 0.2741010748055788,
+  "crossover_frames": 0
+ },
+ "idle_default_ik": {
+  "clip": "idle_default_ik",
+  "duration_s": 4.0,
+  "extras": {
+   "frames": 121,
+   "fps": 30,
+   "loop": true,
+   "derived_from": "idle_r4",
+   "round": "cape-pantera-round5 laneA",
+   "description": "Round5 cape shoulder push: cape bone translations offset backward (+Z world) tapered by down-row [0.03, 0.024, 0.016, 0.008, 0.003, 0.0, 0.0, 0.0] m x across factor, to reduce upper-cape/body penetration measured in reports/metrics.json. All other channels identical to idle_r4; original preserved.",
+   "foot_plant": {
+    "hips_drop_m_mean": 0.0121,
+    "hips_drop_m_max": 0.0134,
+    "ik_delta_m_max": 0.0167,
+    "ik_reach_shortfall_m_max": 0.0062
+   },
+   "cape_morph_weights": {
+    "cape_corr_talk_r7": 1.0
+   },
+   "cape_morph_r8": {
+    "shared": 1.0,
+    "basis_family": "upright",
+    "residual_refine": true
+   }
+  },
+  "hips_x_sway_pp_m": 0.0052919538825780725,
+  "hips_y_bob_pp_m": 0.0023441083266710905,
+  "hips_y_range": [
+   1.00879144708468,
+   1.011135555411351
+  ],
+  "pelvis_roll_pp_deg": 2.428160334848363,
+  "pelvis_yaw_pp_deg": 2.641156984066088,
+  "shoulder_yaw_pp_deg": 1.7429287047924071,
+  "Left": {
+   "ankle_z_excursion_m": 0.015127331798565381,
+   "ankle_x_mean": -0.04183107985608787,
+   "ankle_x_range": [
+    -0.04659102140898858,
+    -0.031306867691232004
+   ],
+   "sole_pitch_deg_range": [
+    40.172564180848454,
+    41.009178750892474
+   ],
+   "stance_frames_frac": 1.0,
+   "stance_pitch_mean_deg": 40.71862906585537,
+   "stance_heel_y_mean": -0.054039126579608736,
+   "stance_tip_y_mean": 0.13242169140560778,
+   "stance_tip_minus_heel_y_mean": 0.1864608179852165,
+   "heel_y_min": -0.05660797669926354,
+   "tip_y_min": 0.13007183933015096,
+   "ball_y_min": 0.07822151111931819,
+   "hand_z_swing_pp_m": 0.023817514457100772,
+   "elbow_deg_range": [
+    160.6810128165016,
+    163.50446823043868
+   ],
+   "knee_deg_range": [
+    168.76623150102137,
+    174.87458772905748
+   ]
+  },
+  "Right": {
+   "ankle_z_excursion_m": 0.012201269784870891,
+   "ankle_x_mean": 0.234151446888479,
+   "ankle_x_range": [
+    0.2296711794384431,
+    0.243913317460962
+   ],
+   "sole_pitch_deg_range": [
+    41.00062740007119,
+    41.326927267261986
+   ],
+   "stance_frames_frac": 1.0,
+   "stance_pitch_mean_deg": 41.16011743499071,
+   "stance_heel_y_mean": -0.04906331186391881,
+   "stance_tip_y_mean": 0.1394087342402221,
+   "stance_tip_minus_heel_y_mean": 0.18847204610414092,
+   "heel_y_min": -0.05077013793594631,
+   "tip_y_min": 0.13771097057667503,
+   "ball_y_min": 0.08535510710094686,
+   "hand_z_swing_pp_m": 0.02467531963257824,
+   "elbow_deg_range": [
+    160.24998347512522,
+    162.9788758942695
+   ],
+   "knee_deg_range": [
+    174.87454499645867,
+    174.8745463609715
+   ]
+  },
+  "ankle_x_separation_mean_m": 0.2759825267445669,
+  "ankle_x_separation_min_m": 0.2741010748055788,
+  "crossover_frames": 0
+ },
+ "walk_legacy_hunched_option": {
+  "clip": "walk_legacy_hunched_option",
+  "duration_s": 1.0666667222976685,
+  "extras": {
+   "cj_speed_mps": 1.216,
+   "frames": 33,
+   "fps": 30,
+   "loop": true,
+   "source": "CMU 02_01 frames 104-236 @120fps",
+   "jaw": "closed"
+  },
+  "hips_x_sway_pp_m": 0.02357576335427818,
+  "hips_y_bob_pp_m": 0.022895153561789394,
+  "hips_y_range": [
+   0.9834820498917627,
+   1.006377203453552
+  ],
+  "pelvis_roll_pp_deg": 6.207895015307312,
+  "pelvis_yaw_pp_deg": 16.399940776445565,
+  "shoulder_yaw_pp_deg": 12.35185028355474,
+  "Left": {
+   "ankle_z_excursion_m": 0.6802232754335417,
+   "ankle_x_mean": -0.03879941947037303,
+   "ankle_x_range": [
+    -0.0672324137470191,
+    -0.02319835394601738
+   ],
+   "sole_pitch_deg_range": [
+    -51.034192553381686,
+    46.43258469496753
+   ],
+   "stance_frames_frac": 0.8,
+   "stance_pitch_mean_deg": 18.836161958897595,
+   "stance_heel_y_mean": 0.004735190588786298,
+   "stance_tip_y_mean": 0.09488653534937797,
+   "stance_tip_minus_heel_y_mean": 0.09015134476059167,
+   "heel_y_min": -0.028787617143380073,
+   "tip_y_min": 0.00916299395867265,
+   "ball_y_min": 0.04229281062234426,
+   "hand_z_swing_pp_m": 0.2646689936369029,
+   "elbow_deg_range": [
+    108.59099407621258,
+    164.79651726375292
+   ],
+   "knee_deg_range": [
+    107.24486351022439,
+    171.03475450868865
+   ]
+  },
+  "Right": {
+   "ankle_z_excursion_m": 0.7192380810683776,
+   "ankle_x_mean": 0.0388713745856828,
+   "ankle_x_range": [
+    0.013608966885162208,
+    0.08689349227571422
+   ],
+   "sole_pitch_deg_range": [
+    -48.89810243527487,
+    48.08554570213348
+   ],
+   "stance_frames_frac": 0.8416666666666667,
+   "stance_pitch_mean_deg": 15.92038365988252,
+   "stance_heel_y_mean": 0.010561280620928011,
+   "stance_tip_y_mean": 0.08670772813644503,
+   "stance_tip_minus_heel_y_mean": 0.07614644751551702,
+   "heel_y_min": -0.0327098576493246,
+   "tip_y_min": -0.006749459412809855,
+   "ball_y_min": 0.03241696510913472,
+   "hand_z_swing_pp_m": 0.34676911451082837,
+   "elbow_deg_range": [
+    125.6108610169419,
+    170.3910977406849
+   ],
+   "knee_deg_range": [
+    109.12576608126238,
+    170.07852183873777
+   ]
+  },
+  "ankle_x_separation_mean_m": 0.0776707940560558,
+  "ankle_x_separation_min_m": 0.05084789945151007,
+  "crossover_frames": 0
+ }
+}

@@ -1,0 +1,225 @@
+{
+ "kin_King": {
+  "path": "/home/hatch/workspace/cape-tekken-bankB-dec19/proof/kinrotsm.arc",
+  "bytes": 7794048,
+  "mota_blocks": [
+   {
+    "clips": 1138,
+    "formats": {
+     "0x64": 1046,
+     "0xc8": 92
+    }
+   },
+   {
+    "clips": 286,
+    "formats": {
+     "0x64": 286
+    }
+   },
+   {
+    "clips": 0,
+    "formats": {}
+   },
+   {
+    "clips": 0,
+    "formats": {}
+   },
+   {
+    "clips": 117,
+    "formats": {
+     "0xc8": 117
+    }
+   },
+   {
+    "clips": 0,
+    "formats": {}
+   }
+  ]
+ },
+ "dnc": {
+  "path": "/home/hatch/workspace/cape-tekken-bankB-dec19/src/dncrotsm.arc",
+  "bytes": 5446560,
+  "mota_blocks": [
+   {
+    "clips": 604,
+    "formats": {
+     "0x64": 517,
+     "0xc8": 87
+    }
+   },
+   {
+    "clips": 286,
+    "formats": {
+     "0x64": 286
+    }
+   },
+   {
+    "clips": 10,
+    "formats": {
+     "0x64": 10
+    }
+   },
+   {
+    "clips": 0,
+    "formats": {}
+   },
+   {
+    "clips": 117,
+    "formats": {
+     "0xc8": 117
+    }
+   },
+   {
+    "clips": 0,
+    "formats": {}
+   }
+  ]
+ },
+ "common": {
+  "path": "/home/hatch/workspace/cape-tekken-bankB-dec19/src/common.arc",
+  "bytes": 5049396,
+  "mota_blocks": [
+   {
+    "clips": 1711,
+    "formats": {
+     "0x64": 1566,
+     "0xc8": 145
+    }
+   }
+  ]
+ },
+ "dnc_named_walk_rows": {
+  "count": 22,
+  "formats": {
+   "0x64": 22
+  },
+  "examples": [
+   [
+    "Wg_item_OKIlp",
+    "kmwg_kyon_walk(DVD)",
+    "0x810D",
+    "common",
+    "common.arc",
+    "269",
+    "0x64",
+    "100"
+   ],
+   [
+    "Dc_sWALKF",
+    "dcss_fwalk2st(DVD)",
+    "0x40D1",
+    "own",
+    "dncrotsm.arc",
+    "209",
+    "0x64",
+    "20"
+   ],
+   [
+    "sWALK_00FMv",
+    "dcss_fwalk2st(DVD)",
+    "0x40D1",
+    "own",
+    "dncrotsm.arc",
+    "209",
+    "0x64",
+    "20"
+   ],
+   [
+    "Dc_sWALKFLp",
+    "dcss_fwalk(DVD)",
+    "0x40D3",
+    "own",
+    "dncrotsm.arc",
+    "211",
+    "0x64",
+    "20"
+   ],
+   [
+    "Dc_sWALKB",
+    "dcss_bwalk2st(DVD)",
+    "0x40D4",
+    "own",
+    "dncrotsm.arc",
+    "212",
+    "0x64",
+    "22"
+   ],
+   [
+    "sWALK_00BMv",
+    "dcto_kamae1(DVD)",
+    "0x4081",
+    "own",
+    "dncrotsm.arc",
+    "129",
+    "0x64",
+    "120"
+   ],
+   [
+    "Dc_sWALKBLp",
+    "dcss_bwalk(DVD)",
+    "0x40D6",
+    "own",
+    "dncrotsm.arc",
+    "214",
+    "0x64",
+    "42"
+   ],
+   [
+    "Dc_cWALKF",
+    "dcss_sywalk2st(DVD)",
+    "0x40E2",
+    "own",
+    "dncrotsm.arc",
+    "226",
+    "0x64",
+    "20"
+   ],
+   [
+    "Dc_cWALKFLp",
+    "dcss_sywalk(DVD)",
+    "0x40E3",
+    "own",
+    "dncrotsm.arc",
+    "227",
+    "0x64",
+    "20"
+   ],
+   [
+    "Kz_cWALKB",
+    "dcto_skamae(DVD)",
+    "0x40DB",
+    "own",
+    "dncrotsm.arc",
+    "219",
+    "0x64",
+    "120"
+   ],
+   [
+    "cWALK_10BL",
+    "ygco_syamukir(DVD)",
+    "0x40E5",
+    "own",
+    "dncrotsm.arc",
+    "229",
+    "0x64",
+    "20"
+   ],
+   [
+    "cWALK_10BR",
+    "ygco_syamukir(DVD)",
+    "0x40E5",
+    "own",
+    "dncrotsm.arc",
+    "229",
+    "0x64",
+    "20"
+   ]
+  ]
+ },
+ "exe_sampler_present": false,
+ "kin_decoded_clip_held": {
+  "file": "cape-tekken-bankB-dec19/proof/kin_stance_wh.json",
+  "clip": "kinrotsm block0 clip132 nakg_kg2kam(DVD) 0xC8 King kamae stance (fighting stance, not walk/idle)"
+ },
+ "verdict": "No usable male walk clip in held banks: every named walk clip in the held move table is 0x64 compressed; the 0x64->pose path (t7_anim64_to_c8.py) requires the game exe sampler (tools/exe_re/emulate_sampler.py + TekkenGame-Win64-Shipping.exe), neither held in this workspace; per TEKKEN-SHOW-WAVES.md 0x64 clips pose crumpled without it and no guessed rotation ships. Only decoded King clip held is the 0xC8 kamae fighting stance. Parametric masculine rebuild used, labelled."
+}
