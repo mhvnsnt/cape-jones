@@ -1,0 +1,477 @@
+{
+ "char": "roxie",
+ "source": "6391_2_xfct.jpg",
+ "source_sha256": "3111de76f0a0bf0a66d4b760356812a16e05b90d1a34d7ee96cf65089590ab1f",
+ "source_size": [
+  2048,
+  1152
+ ],
+ "mark_kind": "dot",
+ "pieces": {
+  "back_hair": {
+   "file": "parts/back_hair.png",
+   "offset": [
+    38,
+    155
+   ],
+   "size": [
+    349,
+    440
+   ],
+   "area_px": 103538,
+   "pivot_marks_local": []
+  },
+  "front_hair": {
+   "file": "parts/front_hair.png",
+   "offset": [
+    410,
+    179
+   ],
+   "size": [
+    191,
+    140
+   ],
+   "area_px": 21077,
+   "pivot_marks_local": []
+  },
+  "head": {
+   "file": "parts/head.png",
+   "offset": [
+    413,
+    395
+   ],
+   "size": [
+    184,
+    271
+   ],
+   "area_px": 32448,
+   "pivot_marks_local": []
+  },
+  "neck": {
+   "file": "parts/neck.png",
+   "offset": [
+    126,
+    704
+   ],
+   "size": [
+    171,
+    164
+   ],
+   "area_px": 15653,
+   "pivot_marks_local": [
+    [
+     85.2,
+     27.7
+    ]
+   ]
+  },
+  "necklace": {
+   "file": "parts/necklace.png",
+   "offset": [
+    451,
+    753
+   ],
+   "size": [
+    109,
+    113
+   ],
+   "area_px": 1951,
+   "pivot_marks_local": []
+  },
+  "upper_torso": {
+   "file": "parts/upper_torso.png",
+   "offset": [
+    667,
+    151
+   ],
+   "size": [
+    304,
+    333
+   ],
+   "area_px": 63187,
+   "pivot_marks_local": [
+    [
+     28.5,
+     118.8
+    ],
+    [
+     273.7,
+     118.7
+    ]
+   ]
+  },
+  "lower_torso": {
+   "file": "parts/lower_torso.png",
+   "offset": [
+    654,
+    554
+   ],
+   "size": [
+    330,
+    309
+   ],
+   "area_px": 74746,
+   "pivot_marks_local": []
+  },
+  "upper_arm_L": {
+   "file": "parts/upper_arm_L.png",
+   "offset": [
+    1138,
+    225
+   ],
+   "size": [
+    83,
+    227
+   ],
+   "area_px": 12186,
+   "pivot_marks_local": [
+    [
+     44.0,
+     34.6
+    ],
+    [
+     24.1,
+     202.5
+    ]
+   ]
+  },
+  "upper_arm_R": {
+   "file": "parts/upper_arm_R.png",
+   "offset": [
+    1242,
+    225
+   ],
+   "size": [
+    83,
+    227
+   ],
+   "area_px": 12129,
+   "pivot_marks_local": [
+    [
+     36.8,
+     34.6
+    ],
+    [
+     57.1,
+     202.5
+    ]
+   ]
+  },
+  "forearm_L": {
+   "file": "parts/forearm_L.png",
+   "offset": [
+    1122,
+    458
+   ],
+   "size": [
+    64,
+    221
+   ],
+   "area_px": 9765,
+   "pivot_marks_local": [
+    [
+     35.0,
+     23.6
+    ],
+    [
+     27.0,
+     203.7
+    ]
+   ]
+  },
+  "forearm_R": {
+   "file": "parts/forearm_R.png",
+   "offset": [
+    1276,
+    458
+   ],
+   "size": [
+    64,
+    221
+   ],
+   "area_px": 9726,
+   "pivot_marks_local": [
+    [
+     28.5,
+     23.4
+    ],
+    [
+     36.0,
+     203.8
+    ]
+   ]
+  },
+  "thigh_L": {
+   "file": "parts/thigh_L.png",
+   "offset": [
+    1560,
+    151
+   ],
+   "size": [
+    124,
+    311
+   ],
+   "area_px": 28712,
+   "pivot_marks_local": [
+    [
+     73.9,
+     42.0
+    ],
+    [
+     62.8,
+     279.6
+    ]
+   ]
+  },
+  "thigh_R": {
+   "file": "parts/thigh_R.png",
+   "offset": [
+    1758,
+    151
+   ],
+   "size": [
+    125,
+    311
+   ],
+   "area_px": 28726,
+   "pivot_marks_local": [
+    [
+     49.4,
+     42.1
+    ],
+    [
+     60.4,
+     279.5
+    ]
+   ]
+  },
+  "calf_L": {
+   "file": "parts/calf_L.png",
+   "offset": [
+    1586,
+    466
+   ],
+   "size": [
+    82,
+    257
+   ],
+   "area_px": 15033,
+   "pivot_marks_local": [
+    [
+     36.9,
+     29.0
+    ]
+   ]
+  },
+  "calf_R": {
+   "file": "parts/calf_R.png",
+   "offset": [
+    1775,
+    466
+   ],
+   "size": [
+    81,
+    256
+   ],
+   "area_px": 15039,
+   "pivot_marks_local": [
+    [
+     43.7,
+     28.6
+    ]
+   ]
+  },
+  "shoe_L": {
+   "file": "parts/shoe_L.png",
+   "offset": [
+    1547,
+    723
+   ],
+   "size": [
+    111,
+    146
+   ],
+   "area_px": 9135,
+   "pivot_marks_local": [
+    [
+     78.0,
+     22.0
+    ]
+   ]
+  },
+  "shoe_R": {
+   "file": "parts/shoe_R.png",
+   "offset": [
+    1784,
+    723
+   ],
+   "size": [
+    111,
+    146
+   ],
+   "area_px": 9115,
+   "pivot_marks_local": [
+    [
+     32.0,
+     22.0
+    ]
+   ]
+  },
+  "hand_relaxed": {
+   "file": "parts/hand_relaxed.png",
+   "offset": [
+    57,
+    1000
+   ],
+   "size": [
+    129,
+    85
+   ],
+   "area_px": 5313,
+   "pivot_marks_local": []
+  },
+  "hand_fist": {
+   "file": "parts/hand_fist.png",
+   "offset": [
+    214,
+    1005
+   ],
+   "size": [
+    103,
+    74
+   ],
+   "area_px": 5368,
+   "pivot_marks_local": []
+  },
+  "hand_point": {
+   "file": "parts/hand_point.png",
+   "offset": [
+    346,
+    1003
+   ],
+   "size": [
+    144,
+    71
+   ],
+   "area_px": 5483,
+   "pivot_marks_local": []
+  },
+  "hand_grip": {
+   "file": "parts/hand_grip.png",
+   "offset": [
+    510,
+    1000
+   ],
+   "size": [
+    126,
+    84
+   ],
+   "area_px": 5684,
+   "pivot_marks_local": []
+  },
+  "hand_open": {
+   "file": "parts/hand_open.png",
+   "offset": [
+    659,
+    993
+   ],
+   "size": [
+    147,
+    91
+   ],
+   "area_px": 6692,
+   "pivot_marks_local": []
+  },
+  "hand_gesture": {
+   "file": "parts/hand_gesture.png",
+   "offset": [
+    829,
+    993
+   ],
+   "size": [
+    147,
+    94
+   ],
+   "area_px": 6019,
+   "pivot_marks_local": []
+  },
+  "mouth_rest": {
+   "file": "parts/mouth_rest.png",
+   "offset": [
+    1076,
+    995
+   ],
+   "size": [
+    130,
+    88
+   ],
+   "area_px": 9049,
+   "pivot_marks_local": []
+  },
+  "mouth_smile": {
+   "file": "parts/mouth_smile.png",
+   "offset": [
+    1234,
+    995
+   ],
+   "size": [
+    130,
+    88
+   ],
+   "area_px": 9075,
+   "pivot_marks_local": []
+  },
+  "mouth_A": {
+   "file": "parts/mouth_A.png",
+   "offset": [
+    1392,
+    995
+   ],
+   "size": [
+    129,
+    88
+   ],
+   "area_px": 9064,
+   "pivot_marks_local": []
+  },
+  "mouth_O": {
+   "file": "parts/mouth_O.png",
+   "offset": [
+    1549,
+    995
+   ],
+   "size": [
+    127,
+    88
+   ],
+   "area_px": 8942,
+   "pivot_marks_local": []
+  },
+  "mouth_E": {
+   "file": "parts/mouth_E.png",
+   "offset": [
+    1704,
+    995
+   ],
+   "size": [
+    129,
+    88
+   ],
+   "area_px": 9054,
+   "pivot_marks_local": []
+  },
+  "mouth_FV": {
+   "file": "parts/mouth_FV.png",
+   "offset": [
+    1861,
+    995
+   ],
+   "size": [
+    129,
+    88
+   ],
+   "area_px": 9101,
+   "pivot_marks_local": []
+  }
+ }
+}

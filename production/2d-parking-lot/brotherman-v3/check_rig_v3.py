@@ -22,7 +22,9 @@ FLOOR = {
     "pieces": 15,
     "mouths": ["rest", "closed", "smile", "A", "E", "O", "TH"],
     "eyelids": ["open", "half", "closed"],
-    "swaps": ["HandL_point", "Head_fullhair", "Head_bandana"],
+    "swaps": ["HandL_point", "Head_fullhair", "Head_bandana",
+              "UpperArmL_flex", "UpperArmR_flex", "ForearmL_flex", "ForearmR_flex",
+              "HandL_open", "HandR_open", "HandL_grab", "HandR_grab"],
     "shoulder_rise_max_px": 12,
     # mustache close-up (round 2): horseshoe plate gone, sides are hair
     # (the raw concept scores plate 1946 px, 10 nail holes, strands 2.29, square heels)
@@ -30,8 +32,25 @@ FLOOR = {
     "mustache_nail_holes_max": 0,         # today 0
     "mustache_strand_aniso_min": 3.5,     # today 4.25 (edges across strands / along them)
     "mustache_tip_taper_max": 0.35,       # today 0.25 (tip width / mid-side width)
-    "mustache_tip_smudge_px_max": 140,    # round 2b: grey smear where the heels were (blended inpaint 206, two-layer 111)
-    "swap_talk_offset_px_max": 0,         # a talking swap head lands exactly where the swap head does           # arms-down pose: deltoid may not spike up (today 9; the old trap tip rose 100+)
+    "mustache_tip_smudge_px_max": 100,    # grey smear where the heels were (blended inpaint 206, round 2b 111, round 2c 68)
+    "mustache_tip_points_max": 1,         # round 2c: each side ends in one clean point (two locks read as torn ends)
+    "swap_talk_offset_px_max": 0,         # a talking swap head lands exactly where the swap head does
+    # 3/4 view kit (round 3, view34/): cut from his v4 concept, gated over its range of motion
+    "v34_pieces": ["Body", "Head", "UpperArmNear", "ForearmNear", "HandNear", "UpperArmFar", "ForearmFar", "HandFar"],
+    "v34_rest_mean_abs_diff_max": 2.0,    # today 1.71 (0-255, figure pixels)
+    "v34_rest_coverage_min": 0.99,        # today 0.9952
+    "v34_piece_crumbs_max": 0,            # every piece is one solid shape
+    "v34_rom_fragments_px_max": 10,       # loose bits at any range-of-motion end (today 8)
+    "v34_rom_extra_holes_px_max": 30,     # see-through holes opened by a bend (today 23)
+    "v34_rom_dark_growth_px_max": 150,
+    # flex / open / grab swaps (round 4, make_flex_swaps_v3.py)
+    "flex_swap_crumbs_max": 0,            # every swap is one solid clean-alpha shape
+    "flex_swap_border_alpha_max": 0,      # no alpha on the crop border: no square crop / window
+    "flex_swap_pivot_gap_px_max": 2,      # swap alpha covers its own joint pivot
+    "open_hand_reach_min": 210,           # wrist pivot to fingertip, concept px (today 227)
+    "grab_hand_reach_min": 165,           # today 177
+    "flex_pose_fragments_px_max": 10,     # assembled double-bicep flex: loose bits (today 0;
+                                          # the unswapped pieces leave 238 px loose in this pose)    # no dark wedge/streak opens at a joint (today 69)           # arms-down pose: deltoid may not spike up (today 9; the old trap tip rose 100+)
 }
 CONCEPT_SHA = "8879ad707b12"              # brotherman-v3-exact-bald-top.webp (BROTHERMAN.md)
 ORDER_RULE = [  # (lower layer, upper layer) pairs, 2D-RIG-LAYER-ORDER family
@@ -143,7 +162,8 @@ def main():
                 holes = (ha & ~sa[hy:hy + ha.shape[0], hx:hx + ha.shape[1]]).sum()
                 check(holes == 0, "swap %s covers the whole rig head (%d px open)" % (sw, holes))
             else:
-                wx, wy = J["wrist_" + s["piece"][-1]]
+                joint = {"UpperArm": "shoulder_", "Forearm": "elbow_", "Hand": "wrist_"}
+                wx, wy = J[next(v for k, v in joint.items() if s["piece"].startswith(k)) + s["piece"][-1]]
             check(x0 - 40 <= wx <= x0 + im.size[0] + 40 and y0 - 40 <= wy <= y0 + im.size[1] + 40,
                   "swap %s sits on the %s pivot" % (sw, s["piece"]))
 
@@ -161,8 +181,13 @@ def main():
     inner = ndi.binary_erosion(mus_hair, iterations=3)
     dark = (rest.sum(-1) < 330) & inner
     lab, n = ndi.label(dark)
-    holes = sum(1 for i in range(1, n + 1) if 6 <= (lab == i).sum() <= 120
-                and ndi.binary_fill_holes(ndi.binary_dilation(lab == i, iterations=1)).sum() > (lab == i).sum() + 4)
+    def _ring(comp):
+        # a nail hole is a closed ink box at least 4 px each way (the concept's are
+        # 5-20 px); a 1-3 px wide drawn strand stroke is not a ring (raw concept: 8 rings)
+        ys_, xs_ = np.nonzero(comp)
+        return (6 <= comp.sum() <= 120 and np.ptp(ys_) >= 3 and np.ptp(xs_) >= 3
+                and ndi.binary_fill_holes(ndi.binary_dilation(comp, iterations=1)).sum() > comp.sum() + 4)
+    holes = sum(1 for i in range(1, n + 1) if _ring(lab == i))
     check(holes <= FLOOR["mustache_nail_holes_max"], "mustache close-up: %d nail-hole rings in the hair <= %d" % (holes, FLOOR["mustache_nail_holes_max"]))
     lum = rest.astype(float) @ [0.299, 0.587, 0.114]
     gx = np.abs(ndi.sobel(lum, 1)); gy = np.abs(ndi.sobel(lum, 0))
@@ -173,6 +198,10 @@ def main():
         col = mus_hair[:, x0_:x1_]
         rows = np.nonzero(col.any(1))[0]
         mid = col[470].sum(); low = col[rows.max() - 3].sum()
+        # one clean point: in the lowest 14 rows of the side the hair is one run per row
+        runs = max(len(np.nonzero(np.diff(np.r_[0, col[y].astype(int), 0]) == 1)[0])
+                   for y in range(rows.max() - 13, rows.max() + 1))
+        check(runs <= FLOOR["mustache_tip_points_max"], "mustache close-up: %s side ends in %d point(s) <= %d" % (side, runs, FLOOR["mustache_tip_points_max"]))
         check(low <= FLOOR["mustache_tip_taper_max"] * mid, "mustache close-up: %s side ends in hair tips (width %d at tip vs %d mid)" % (side, low, mid))
     # where the old square heels were: skin and jaw ink only, no grey smear
     zone = mus_region & ~ndi.binary_dilation(mus_hair, iterations=2)
@@ -204,8 +233,91 @@ def main():
         rise = top_of({}, "UpperArm" + s) - top_of(down, "UpperArm" + s)
         check(rise <= FLOOR["shoulder_rise_max_px"], "arms-down UpperArm%s rises %d px <= %d" % (s, rise, FLOOR["shoulder_rise_max_px"]))
 
+    flex_swaps(r)
+    view34()
+
     print("\n%d failed" % len(fails) if fails else "\nRig Jones 3 gate: all floors hold")
     sys.exit(1 if fails else 0)
+
+
+def flex_swaps(r):
+    """Round 4: flex upper-arm/forearm swaps and open/grab hand swaps, both
+    sides. Each is one solid clean-alpha shape on its piece's own pivot, and
+    the assembled double-bicep flex pose has no loose bits."""
+    spec, J = r.spec, r.spec["joints"]
+    joint = {"UpperArm": "shoulder_", "Forearm": "elbow_", "Hand": "wrist_"}
+    for name in [k for k in FLOOR["swaps"] if k.endswith(("_flex", "_open", "_grab"))]:
+        s = spec["swaps"][name]
+        im = Image.open(os.path.join(HERE, s["file"]))
+        a = np.array(im)[..., 3]
+        crumbs = ndi.label(a > 40)[1] - 1
+        check(crumbs <= FLOOR["flex_swap_crumbs_max"], "swap %s is one solid shape (%d loose bits)" % (name, crumbs))
+        border = int((a[0] > 8).sum() + (a[-1] > 8).sum() + (a[:, 0] > 8).sum() + (a[:, -1] > 8).sum())
+        check(border <= FLOOR["flex_swap_border_alpha_max"],
+              "swap %s clean alpha, no square crop/window (%d border px)" % (name, border))
+        px, py = J[next(v for k, v in joint.items() if s["piece"].startswith(k)) + s["piece"][-1]]
+        ys, xs = np.nonzero(a > 60)
+        dist = np.hypot(xs + s["offset"][0] - px, ys + s["offset"][1] - py)
+        check(dist.min() <= FLOOR["flex_swap_pivot_gap_px_max"],
+              "swap %s alpha covers its %s pivot (gap %.1f px)" % (name, s["piece"], dist.min()))
+        if name.endswith("_open"):
+            check(dist.max() >= FLOOR["open_hand_reach_min"], "swap %s fingertip reach %.0f px" % (name, dist.max()))
+        if name.endswith("_grab"):
+            check(dist.max() >= FLOOR["grab_hand_reach_min"], "swap %s fingertip reach %.0f px" % (name, dist.max()))
+    pose = aim(r, {"UpperArmL": -82, "ForearmL": 165, "UpperArmR": 82, "ForearmR": -165})
+    sw = {p: p + "_flex" for p in ("UpperArmL", "ForearmL", "UpperArmR", "ForearmR")}
+    c = Image.new("RGBA", (1700, 2240), (0, 0, 0, 0))
+    r.draw(c, pose, at=(850, J["waist"][1]), swaps=sw)
+    al = np.array(c)[..., 3] > 127
+    lab, _ = ndi.label(al); sz = np.bincount(lab.ravel()); sz[0] = 0
+    frag = int(sz.sum() - sz.max())
+    check(frag <= FLOOR["flex_pose_fragments_px_max"],
+          "assembled flex pose: %d px loose bits <= %d" % (frag, FLOOR["flex_pose_fragments_px_max"]))
+
+
+def view34():
+    """3/4 kit: rest pose rebuilds his v4 concept; every joint at both ends of its range
+    of motion stays one solid figure with no new holes and no dark wedges."""
+    spec_p = os.path.join(HERE, "view34", "rig_34.json")
+    r = Rig(spec_p)
+    W, H = r.spec["canvas"]
+    at = r.spec["joints"]["waist"]
+    check(sorted(r.spec["pieces"]) == sorted(FLOOR["v34_pieces"]), "3/4 kit: %d pieces" % len(r.spec["pieces"]))
+    src_p = os.path.join(HERE, "view34", r.spec["source"])
+    check(hashlib.sha256(open(src_p, "rb").read()).hexdigest() == r.spec["source_sha256"], "3/4 kit cut from his v4 concept (sha matches)")
+
+    def comp(pose):
+        c = Image.new("RGBA", (W, H), (0, 0, 0, 0))
+        r.draw(c, pose, at=at)
+        return np.array(c).astype(np.float32)
+    src = np.array(Image.open(src_p).convert("RGB")).astype(np.float32)
+    m = np.array(Image.open(os.path.join(HERE, "work", "v4bald_matte_isnet.png")).convert("L")) > 127
+    rest = comp({})
+    a = rest[..., 3] > 127
+    d = np.abs(rest[..., :3] - src)[a & m].mean()
+    cov = (a & m).sum() / max(m[:, :1200].sum(), 1)
+    check(d <= FLOOR["v34_rest_mean_abs_diff_max"], "3/4 rest pose mean diff %.2f <= %.1f" % (d, FLOOR["v34_rest_mean_abs_diff_max"]))
+    check(cov >= FLOOR["v34_rest_coverage_min"], "3/4 rest pose covers %.4f of his figure" % cov)
+    for k, p in r.spec["pieces"].items():
+        al = np.array(r.img[k])[..., 3] > 40
+        n = ndi.label(al)[1]
+        check(n - 1 <= FLOOR["v34_piece_crumbs_max"], "3/4 %s is one solid shape (%d loose bits)" % (k, n - 1))
+
+    def stats(c):
+        al = c[..., 3] > 127
+        lab, _ = ndi.label(al)
+        sz = np.bincount(lab.ravel()); sz[0] = 0
+        lum = c[..., :3] @ np.array([0.299, 0.587, 0.114], np.float32)
+        return int(sz.sum() - sz.max()), int((ndi.binary_fill_holes(al) & ~al).sum()), int((al & (lum < 45)).sum())
+    f0, h0, d0 = stats(rest)
+    wf = wh = wd = 0
+    for k, (lo, hi) in r.spec["rom_deg"].items():
+        for v in (lo, hi):
+            f, h, dk = stats(comp({k: v}))
+            wf, wh, wd = max(wf, f - f0), max(wh, h - h0), max(wd, dk - d0)
+    check(wf <= FLOOR["v34_rom_fragments_px_max"], "3/4 range of motion: %d px loose bits <= %d" % (wf, FLOOR["v34_rom_fragments_px_max"]))
+    check(wh <= FLOOR["v34_rom_extra_holes_px_max"], "3/4 range of motion: %d px new holes <= %d" % (wh, FLOOR["v34_rom_extra_holes_px_max"]))
+    check(wd <= FLOOR["v34_rom_dark_growth_px_max"], "3/4 range of motion: %d px new dark at joints <= %d" % (wd, FLOOR["v34_rom_dark_growth_px_max"]))
 
 
 if __name__ == "__main__":

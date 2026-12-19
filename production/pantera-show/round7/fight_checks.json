@@ -1,0 +1,40 @@
+{
+ "pantera_yaw_deg": -65.0,
+ "dimension_casting": {
+  "cape_jones": "2D approved clean rig (Duet cape-jones-rig/sliced, floor v4 29f543a7b/v5 5d34d084f)",
+  "pantera": "3D classic V5 King skeleton",
+  "cape_3d_tripo": "FORBIDDEN in this cut (Spawn/3D only, user Dec19 00:20)"
+ },
+ "facing": {
+  "faceoff": {
+   "pantera_mean": -0.901,
+   "pantera_toward_jones": true,
+   "jones": "2D rig posed toward Pantera (screen-right arm/head)"
+  },
+  "pantera medium, cape talks": {
+   "pantera_mean": -0.879,
+   "pantera_toward_jones": true,
+   "jones": "2D rig posed toward Pantera (screen-right arm/head)"
+  },
+  "heavy, cape recoils": {
+   "pantera_mean": -0.854,
+   "pantera_toward_jones": true,
+   "jones": "2D rig posed toward Pantera (screen-right arm/head)"
+  },
+  "cape rushes, pantera blocks": {
+   "pantera_mean": -0.798,
+   "pantera_toward_jones": true,
+   "jones": "2D rig posed toward Pantera (screen-right arm/head)"
+  },
+  "light exchange": {
+   "pantera_mean": -0.891,
+   "pantera_toward_jones": true,
+   "jones": "2D rig posed toward Pantera (screen-right arm/head)"
+  },
+  "pantera win pose": {
+   "pantera_mean": -0.605,
+   "pantera_toward_jones": true,
+   "jones": "2D rig posed toward Pantera (screen-right arm/head)"
+  }
+ }
+}

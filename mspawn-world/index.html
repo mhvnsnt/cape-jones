@@ -62,7 +62,8 @@ if (view === '2d') {
   const { cameraFor } = await import('./engine/cameras.js');
   const renderer = new THREE.WebGLRenderer({ canvas, antialias: true });
   renderer.setPixelRatio(Math.min(2, devicePixelRatio));
-  const game = await createWorld({ base: new URL('./', location.href).href, view: '3d' });
+  // ?variant=open_front: the sitcom-set gag (no front wall, the room opens straight onto the lot)
+  const game = await createWorld({ base: new URL('./', location.href).href, view: '3d', variant: params.get('variant') });
   const { world } = game;
   const cam = cameraFor(world, innerWidth / innerHeight, renderer);
   function fit() { renderer.setSize(innerWidth, innerHeight, false); cam.resize(innerWidth / innerHeight); }

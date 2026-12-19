@@ -1,0 +1,50 @@
+{
+ "file": "leopard_king.glb",
+ "bytes": 49260072,
+ "sha256": "f76fdbbce88555b6589493c122707aceadc84710defd55b00c0acd57d0097c59",
+ "chunk_bytes": 6291456,
+ "parts": [
+  {
+   "path": "part-00.b64",
+   "bytes": 6291456,
+   "sha256": "4bda0df4b5680c1395baa0b9581895de3f9b09ddcc18898723700754b9ed667c"
+  },
+  {
+   "path": "part-01.b64",
+   "bytes": 6291456,
+   "sha256": "eba8b8f17f23380218fd5195620be39076a8ee740580c14646ba980546cb4df4"
+  },
+  {
+   "path": "part-02.b64",
+   "bytes": 6291456,
+   "sha256": "0c4e061838ff4e9cce08b17626985cd88dda792aef18c7a2a583e2b5684fe6c3"
+  },
+  {
+   "path": "part-03.b64",
+   "bytes": 6291456,
+   "sha256": "815037d994d9ed13b0a0ab99d238ad29d86be80e57edafafcb3dec1fb8385647"
+  },
+  {
+   "path": "part-04.b64",
+   "bytes": 6291456,
+   "sha256": "f57cd424bf4a5084446949fa13f09e9d2e2e0d2fb9e979c3693cfadc2a922a22"
+  },
+  {
+   "path": "part-05.b64",
+   "bytes": 6291456,
+   "sha256": "7ce9c6c976e329bccbbd50917a66f1f05cbf45bd0d0b31d6665bd041bc4de9f6"
+  },
+  {
+   "path": "part-06.b64",
+   "bytes": 6291456,
+   "sha256": "13ed7060c74e2f3393ba542226bd24348eeb6e56c89482e6bcde6d53ff2177f5"
+  },
+  {
+   "path": "part-07.b64",
+   "bytes": 5219880,
+   "sha256": "9e1ead61f23777d6d26b8bd3b916bf435c6739855227f7738885ad3794df62dd"
+  }
+ ],
+ "reassemble": "python3 reassemble.py  (stdlib only; verifies sha256, writes ../leopard_king.glb)",
+ "note": "Round3 fixed Leopard King show GLB. Single blob/contents route failed at 47MB; landed as base64 chunks under GitHub limits per standing chunk precedent. Repo glb/leopard_king.glb is still the pre-round3 file until reassembled/committed via git push route."
+}

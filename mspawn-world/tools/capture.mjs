@@ -33,7 +33,7 @@ const canvas = { width: W, height: H, style: {}, addEventListener() {}, removeEv
 const renderer = new THREE.WebGLRenderer({ canvas, context: gl, antialias: true });
 renderer.setSize(W, H, false);
 
-const game = await createWorld({ base, view: VIEW, decodeImage });
+const game = await createWorld({ base, view: VIEW, decodeImage, variant: arg('variant', null) });
 const { world } = game;
 const { webgl1Skinning } = await import('./webgl1_skinning.mjs');
 webgl1Skinning(THREE, world.scene);

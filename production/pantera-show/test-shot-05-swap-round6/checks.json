@@ -1,0 +1,195 @@
+{
+ "plate_cache": "work/plate_raw_cache.npy (delete to rebuild temporal plate)",
+ "lot_mean_raw": [
+  43.70000076293945,
+  45.400001525878906,
+  56.599998474121094
+ ],
+ "pool_mean_raw": [
+  151.10000610351562,
+  89.4000015258789,
+  58.79999923706055
+ ],
+ "plate_streak_score_r5style": 6.06,
+ "plate_streak_score_r6": -0.07,
+ "plate_streak_alpha_core": 0.712,
+ "plate_streak_zone": [
+  770,
+  238,
+  1020,
+  605
+ ],
+ "lot_mean_graded": [
+  41.0,
+  43.70000076293945,
+  71.0
+ ],
+ "pool_mean_graded": [
+  132.6999969482422,
+  91.4000015258789,
+  89.9000015258789
+ ],
+ "jones_eye_px": 32,
+ "jones_eyes": [
+  [
+   450,
+   240,
+   460,
+   245
+  ],
+  [
+   464,
+   240,
+   473,
+   245
+  ]
+ ],
+ "jones_mask_purple": [
+  86,
+  37,
+  121
+ ],
+ "jones_layer_px": 37856,
+ "jones_cape_px": 6730,
+ "jones_limb_px": {
+  "armR_up": 1434,
+  "armR_lo": 2176,
+  "armL_up": 1212,
+  "armL_lo": 2536,
+  "legR_up": 3047,
+  "legR_lo": 3806,
+  "legL_up": 2970,
+  "legL_lo": 3501
+ },
+ "jones_torso_px": 10606,
+ "seg0_classic_intro_b": {
+  "frames": 48,
+  "t": [
+   0.2,
+   2.2
+  ],
+  "resumed": true
+ },
+ "seg1_classic_neutral": {
+  "frames": 24,
+  "t": [
+   0.0,
+   1.0
+  ],
+  "resumed": true
+ },
+ "seg2_leo_man_t3_heavy": {
+  "frames": 24,
+  "t": [
+   0.0,
+   0.79
+  ],
+  "resumed": true
+ },
+ "seg3_leopard_king_win_a": {
+  "frames": 24,
+  "t": [
+   0.6,
+   1.6
+  ],
+  "resumed": true
+ },
+ "seg4_snow_leopard_t3_block": {
+  "frames": 24,
+  "t": [
+   0.0,
+   1.0
+  ],
+  "resumed": true
+ },
+ "seg5_crimson_rage_t3_medium": {
+  "frames": 24,
+  "t": [
+   0.0,
+   1.04
+  ],
+  "resumed": true
+ },
+ "seg6_bronze_intro_c": {
+  "frames": 24,
+  "t": [
+   1.1,
+   2.1
+  ],
+  "resumed": true
+ },
+ "seg7_classic_win_b": {
+  "frames": 48,
+  "t": [
+   0.6,
+   2.6
+  ],
+  "resumed": true
+ },
+ "frames": 240,
+ "duration_s": 10.0,
+ "mean_frame_diff": 2.859,
+ "jones_lean_deg_range": [
+  -3.8,
+  4.03
+ ],
+ "jones_cape_sway_px_range": [
+  -6.1,
+  10.6
+ ],
+ "jones_limb_deg_range": {
+  "armL_shoulder": [
+   1.0,
+   132.0
+  ],
+  "armL_elbow": [
+   -36.0,
+   -4
+  ],
+  "armR_shoulder": [
+   -132.0,
+   -1.0
+  ],
+  "armR_elbow": [
+   4,
+   36.0
+  ],
+  "legL_hip": [
+   2,
+   15.0
+  ],
+  "legL_knee": [
+   -9.0,
+   -1
+  ],
+  "legR_hip": [
+   -13,
+   -2
+  ],
+  "legR_knee": [
+   1,
+   4.0
+  ]
+ },
+ "jones_legL_foot_step_px": 42.0,
+ "jones_legL_foot_dx_dy": [
+  40.8,
+  -10.1
+ ],
+ "jones_armL_fist_point_displacement_px": 107.9,
+ "min_segment_motion": 1.229,
+ "audio_source": "CJEP01_PURPLE_LOT_cut_v2_tight_sfx.mp4 (existing SFX, voice-removed cut)",
+ "audio_peak_db": -1.72,
+ "audio_rms_db": -30.94,
+ "audio_swap_pops_s": [
+  3.0,
+  4.0,
+  5.0,
+  6.0,
+  7.0,
+  8.0
+ ],
+ "frame_diff_vs_round5_mean": 3.438,
+ "frame_diff_vs_round5_jones_crop": 14.102,
+ "frame_diff_vs_round5_streak_zone": 6.145
+}

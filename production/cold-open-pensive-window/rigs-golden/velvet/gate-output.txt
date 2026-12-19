@@ -1,0 +1,18 @@
+PASS  source sha locked: 9f6c1fa66484e665
+PASS  piece count: 16 body + 12 swaps
+PASS  no cap pieces: none named cap
+PASS  parents valid: pelvis root=lower_torso
+PASS  layer pairs: back_hair5<head60<front70
+PASS  head after torso/neck: head z=60
+PASS  pivots == measured joint dots: max err 1.41px over 9 pieces
+PASS  clean alpha, no square-crop edges: 0 opaque border px across 28 parts
+PASS  fringe audit: 0/0 near-white edge px (0.00%)
+PASS  neutral coverage: coverage 0.128, bbox x340-732 y240-1210
+PASS  no alpha touching frame edges: margins L340 R347 T240 B139
+PASS  heels grounded neutral: sole L y=1207 R y=1207 ground=1207
+PASS  unmoving-plaid pattern only on outfit: 2250 pattern px, all inside outfit mask by construction
+PASS  mouth placed: mouth canvas [543. 456.]
+PASS  ROM ends fragments/holes/dark: 18 poses, max frag 1, max holes 2209px, max dark 0.0311
+PASS  dance 72 poses connected, in frame: bad=[]
+
+GATE PASS

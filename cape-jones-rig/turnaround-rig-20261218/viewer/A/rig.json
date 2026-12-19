@@ -1,0 +1,204 @@
+{
+ "set": "A",
+ "canvas": [
+  1100,
+  1500
+ ],
+ "axis": 550,
+ "feet": 1338,
+ "head_h": 163.4,
+ "slots": [
+  0,
+  45,
+  90,
+  135,
+  180
+ ],
+ "bodies": {
+  "0": {
+   "file": "body_000.png",
+   "x": 316,
+   "y": 359,
+   "head": [
+    554.0,
+    413.4
+   ]
+  },
+  "45": {
+   "file": "body_045.png",
+   "x": 323,
+   "y": 375,
+   "head": [
+    550.0,
+    413.4
+   ]
+  },
+  "90": {
+   "file": "body_090.png",
+   "x": 350,
+   "y": 335,
+   "head": [
+    562.05,
+    413.4
+   ]
+  },
+  "135": {
+   "file": "body_135.png",
+   "x": 432,
+   "y": 280,
+   "head": [
+    549.95,
+    413.4
+   ]
+  },
+  "180": {
+   "file": "body_180.png",
+   "x": 331,
+   "y": 280,
+   "head": [
+    549.95,
+    413.4
+   ]
+  }
+ },
+ "heads": {
+  "F": {
+   "file": "head_F.png",
+   "w": 119,
+   "h": 172,
+   "faces": 0,
+   "eyes": [
+    {
+     "mask": "eye_F_0.png",
+     "lid": "lid_F_0.png",
+     "cx": 34.29,
+     "cy": 76.41,
+     "w": 20,
+     "h": 9,
+     "y0": 72,
+     "y1": 80,
+     "cowl": [
+      69,
+      41,
+      82
+     ]
+    },
+    {
+     "mask": "eye_F_1.png",
+     "lid": "lid_F_1.png",
+     "cx": 82.62,
+     "cy": 76.34,
+     "w": 20,
+     "h": 9,
+     "y0": 72,
+     "y1": 80,
+     "cowl": [
+      71,
+      39,
+      88
+     ]
+    }
+   ],
+   "scale": 1.0,
+   "cran": 58.44,
+   "mouths": {
+    "closed": "mouth_F_closed.png",
+    "halfsmile": "mouth_F_halfsmile.png",
+    "A": "mouth_F_A.png",
+    "E": "mouth_F_E.png",
+    "O": "mouth_F_O.png",
+    "TH": "mouth_F_TH.png"
+   }
+  },
+  "Q": {
+   "file": "head_Q.png",
+   "w": 100,
+   "h": 151,
+   "faces": -1,
+   "eyes": [
+    {
+     "mask": "eye_Q_0.png",
+     "lid": "lid_Q_0.png",
+     "cx": 19.83,
+     "cy": 67.26,
+     "w": 17,
+     "h": 9,
+     "y0": 63,
+     "y1": 71,
+     "cowl": [
+      51,
+      21,
+      59
+     ]
+    },
+    {
+     "mask": "eye_Q_1.png",
+     "lid": "lid_Q_1.png",
+     "cx": 64.11,
+     "cy": 67.62,
+     "w": 18,
+     "h": 8,
+     "y0": 64,
+     "y1": 71,
+     "cowl": [
+      55,
+      23,
+      70
+     ]
+    }
+   ],
+   "scale": 1.0,
+   "cran": 49.46,
+   "mouths": {
+    "closed": "mouth_Q_closed.png",
+    "halfsmile": "mouth_Q_halfsmile.png",
+    "A": "mouth_Q_A.png",
+    "E": "mouth_Q_E.png",
+    "O": "mouth_Q_O.png",
+    "TH": "mouth_Q_TH.png"
+   }
+  },
+  "S": {
+   "file": "head_S.png",
+   "w": 173,
+   "h": 193,
+   "faces": 1,
+   "eyes": [
+    {
+     "mask": "eye_S_0.png",
+     "lid": "lid_S_0.png",
+     "cx": 130.34,
+     "cy": 84.44,
+     "w": 22,
+     "h": 9,
+     "y0": 81,
+     "y1": 89,
+     "cowl": [
+      50,
+      38,
+      60
+     ]
+    }
+   ],
+   "scale": 1.0,
+   "cran": 82.47,
+   "mouths": {
+    "closed": "mouth_S_closed.png",
+    "halfsmile": "mouth_S_halfsmile.png",
+    "A": "mouth_S_A.png",
+    "E": "mouth_S_E.png",
+    "O": "mouth_S_O.png",
+    "TH": "mouth_S_TH.png"
+   }
+  },
+  "B": {
+   "file": "head_B.png",
+   "w": 167,
+   "h": 207,
+   "faces": 0,
+   "eyes": [],
+   "scale": 1.1979,
+   "cran": 83.09
+  }
+ }
+}

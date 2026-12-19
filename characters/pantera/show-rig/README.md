@@ -93,6 +93,15 @@ Next ceiling to reach: toon-shaded pass option (cel ramp + line art), per-shot
 light rigs read from each plate's light layer, a cloth/secondary pass for tails
 and manes, and lip/face controls for dialogue.
 
+
+### Toon and ink (round 3)
+
+1. Render with `render_pantera.py <rig.blend> <action> <out> --toon --light neutral`.
+2. Tripo's all-metallic materials are flattened (metallic 0) so the albedo is his real colour.
+3. Compositor: diffuse direct + indirect light, snapped to three cel bands (ColorRamp, constant), the light's hue kept at 45%, times the flat albedo, plus 6% gloss and emission.
+4. Freestyle ink (2 px, silhouette + external contour; `--crease`, `--matlines`, `--borderlines` add more lines when a costume needs them).
+5. In the comp, `color_key.key_figure()` lights him with the measured key the same way it lights Cape Jones, then the purple rim, a 2 px 2D ink outline and the Level 5 finish.
+
 ## Gate
 
 `python3 tools/show/pantera/check_pantera_rig.py` (in `.mspawn/still_works.txt`).

@@ -857,6 +857,12 @@
  },
  "front": "-y",
  "sides_swapped": false,
+ "posture_back_deg": {
+  "Spine": 4.0,
+  "Chest": 9.0,
+  "Neck": 14.0,
+  "Head": 16.0
+ },
  "repaired_bones": [],
  "facing_flip": false,
  "rest_diff_deg": {
@@ -876,10 +882,5 @@
   "RightLeg": 13.2,
   "RightFoot": 11.9
  },
- "aligned": [
-  "LeftFoot",
-  "LeftLeg",
-  "RightFoot",
-  "RightLeg"
- ]
+ "aligned": []
 }

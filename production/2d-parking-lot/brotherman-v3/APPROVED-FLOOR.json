@@ -20,6 +20,34 @@
     "mustache_tip_smudge_px_max 140 (two-layer paint-back: 111; old blended inpaint: 206)",
     "swap_talk_offset_px_max 0 (talking swap heads land on their own offset)"
    ]
+  },
+  {
+   "round": "2c",
+   "when": "2026-12-18",
+   "added": [
+    "mustache_tip_points_max 1 (one clean point per side; round 2b's two locks gave 2)",
+    "mustache_tip_smudge_px_max raised 140 -> 100 (today 68)",
+    "nail-hole ring test counts only closed boxes >= 4 px each way, so drawn strand strokes are not counted (raw concept still 8)"
+   ]
+  },
+  {
+   "round": "3",
+   "when": "2026-12-18",
+   "added": [
+    "3/4 view kit (view34/, 8 pieces) cut from his v4 concept: rest diff <= 2.0 (today 1.70), coverage >= 0.99 (today 0.9952)",
+    "every 3/4 piece one solid shape (0 loose bits)",
+    "every 3/4 joint at both ends of its range of motion: loose bits <= 10 px (8), new holes <= 30 px (23), new dark at joints <= 150 px (69)"
+   ]
+  },
+  {
+   "round": "4",
+   "date": "2026-12-19",
+   "added": [
+    "flex upper-arm/forearm swaps both sides (UpperArmL/R_flex, ForearmL/R_flex) warped from the cut pieces in the double-bicep pose; open/grab hand swaps both sides (HandL/R_open, HandL/R_grab), v2 reference shapes, concept skin/ink",
+    "every round-4 swap one solid shape (0 loose bits), 0 alpha px on the crop border (no square crop/window), alpha covers its joint pivot (gap <= 2 px)",
+    "open hand fingertip reach >= 210 px (today 227), grab >= 165 px (today 177)",
+    "assembled flex pose loose bits <= 10 px (today 0; unswapped pieces leave 238 px loose in that pose)"
+   ]
   }
  ],
  "floor": {
@@ -44,14 +72,45 @@
   "swaps": [
    "HandL_point",
    "Head_fullhair",
-   "Head_bandana"
+   "Head_bandana",
+   "UpperArmL_flex",
+   "UpperArmR_flex",
+   "ForearmL_flex",
+   "ForearmR_flex",
+   "HandL_open",
+   "HandR_open",
+   "HandL_grab",
+   "HandR_grab"
   ],
   "shoulder_rise_max_px": 12,
   "mustache_plate_px_max": 30,
   "mustache_nail_holes_max": 0,
   "mustache_strand_aniso_min": 3.5,
   "mustache_tip_taper_max": 0.35,
-  "mustache_tip_smudge_px_max": 140,
-  "swap_talk_offset_px_max": 0
+  "mustache_tip_smudge_px_max": 100,
+  "swap_talk_offset_px_max": 0,
+  "mustache_tip_points_max": 1,
+  "v34_pieces": [
+   "Body",
+   "Head",
+   "UpperArmNear",
+   "ForearmNear",
+   "HandNear",
+   "UpperArmFar",
+   "ForearmFar",
+   "HandFar"
+  ],
+  "v34_rest_mean_abs_diff_max": 2.0,
+  "v34_rest_coverage_min": 0.99,
+  "v34_piece_crumbs_max": 0,
+  "v34_rom_fragments_px_max": 10,
+  "v34_rom_extra_holes_px_max": 30,
+  "v34_rom_dark_growth_px_max": 150,
+  "flex_swap_crumbs_max": 0,
+  "flex_swap_border_alpha_max": 0,
+  "flex_swap_pivot_gap_px_max": 2,
+  "open_hand_reach_min": 210,
+  "grab_hand_reach_min": 165,
+  "flex_pose_fragments_px_max": 10
  }
 }

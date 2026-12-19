@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Cape Jones turnaround rig controller</title>
-<meta name="claude:search" content="A controller for a 2D cartoon character turnaround rig. Drag sliders to turn the body through front, three-quarter, side and back drawings, turn the head on its own, scroll the eyes on a pad and blink. A dark studio stage with the figure and a control panel beside it.">
+<meta name="claude:search" content="A controller for a 2D cartoon character turnaround rig. Drag sliders to turn the body through front, three-quarter, side and back drawings, turn the head on its own, scroll the eyes on a pad, blink and pick a mouth shape. A dark studio stage with the figure and a control panel beside it.">
 <style>
   body { margin: 0; background: #2a2830; color: #eee; font: 14px system-ui, sans-serif; display: flex; flex-wrap: wrap; }
   #stage { flex: 1 1 520px; display: flex; justify-content: center; align-items: center; }
@@ -22,38 +22,44 @@
 <body>
 <div id="stage"><canvas id="c" width="1100" height="1500"></canvas></div>
 <div id="ui">
-  <b>Cape Jones turnaround rig</b><br><small>2D rig only: his front, 3/4-front, side, 3/4-back and back drawings. Same controls as turnaround_rig.render().</small>
+  <b>Cape Jones turnaround rig</b><br><small>2D rig only. Two piece sets: A (round 1 pieces) and B (his model-sheet 3/4 drawings). Same controls as turnaround_rig.render().</small>
   <label>Body turn <span id="bv">0</span>&deg;</label>
   <input id="body" type="range" min="-180" max="180" value="0">
   <label>Head turn <span id="hv">0</span>&deg; <small>(clamped &plusmn;100 to the body)</small></label>
   <input id="head" type="range" min="-100" max="100" value="0">
   <label>Eye scroller <small>(drag; switch Eyes to pupils first. White eyes are his default, pupils only for a beat)</small></label>
   <div id="pad"><div id="dot"></div></div>
+  <label>Mouth <small>(his drawn mouth set, turned with the head)</small></label>
+  <select id="mouth"><option>rest</option><option>closed</option><option>halfsmile</option><option>A</option><option>E</option><option>O</option><option>TH</option></select>
   <label>Blink <span id="kv">0</span></label>
   <input id="blink" type="range" min="0" max="100" value="0">
   <div class="row">
     <button id="eyes">Eyes: white</button>
     <button id="spin">Play turn</button>
     <button id="reset">Reset</button>
+    <button id="set">Pieces: set A</button>
   </div>
   <p><small>Run from a web server (python3 -m http.server) in this folder or the repo root.</small></p>
 </div>
 <script>
 const R = {};
-let rig, imgs = {}, state = { body: 0, head: 0, lx: 0, ly: 0, blink: 0, eyes: "white" };
+let rig, imgs = {}, state = { body: 0, head: 0, lx: 0, ly: 0, blink: 0, eyes: "white", mouth: "rest" }, SET = "A";
 const c = document.getElementById("c"), g = c.getContext("2d");
 
 function load(src) { return new Promise((ok, no) => { const i = new Image(); i.onload = () => ok(i); i.onerror = no; i.src = src; }); }
 
 async function init() {
-  rig = await (await fetch("rig.json")).json();
+  rig = await (await fetch(SET + "/rig.json")).json();
+  imgs = {};
+  const D = SET + "/", ld = src => load(D + src);
   const jobs = [];
-  for (const s in rig.bodies) jobs.push(load(rig.bodies[s].file).then(i => imgs["b" + s] = i));
+  for (const s in rig.bodies) jobs.push(ld(rig.bodies[s].file).then(i => imgs["b" + s] = i));
   for (const n in rig.heads) {
-    jobs.push(load(rig.heads[n].file).then(i => imgs["h" + n] = i));
+    jobs.push(ld(rig.heads[n].file).then(i => imgs["h" + n] = i));
+    for (const m in (rig.heads[n].mouths || {})) jobs.push(ld(rig.heads[n].mouths[m]).then(i => imgs["m" + n + m] = i));
     rig.heads[n].eyes.forEach((e, k) => {
-      jobs.push(load(e.mask).then(i => imgs["e" + n + k] = i));
-      jobs.push(load(e.lid).then(i => imgs["l" + n + k] = i));
+      jobs.push(ld(e.mask).then(i => imgs["e" + n + k] = i));
+      jobs.push(ld(e.lid).then(i => imgs["l" + n + k] = i));
     });
   }
   await Promise.all(jobs);
@@ -64,7 +70,7 @@ const wrap = t => ((t + 180) % 360 + 360) % 360 - 180;
 
 function headSlot(total) {
   const t = wrap(total), a = Math.abs(t);
-  const name = a < 22.5 ? "F" : a < 67.5 ? "Q" : a < 112.5 ? "S" : a < 157.5 ? "BQ" : "B";
+  const name = a < 22.5 ? "F" : a < 67.5 ? "Q" : a < 112.5 ? "S" : (a < 157.5 && rig.heads.BQ) ? "BQ" : "B";
   const faces = rig.heads[name].faces;
   return { name, flip: faces !== 0 && ((t < 0) === (faces > 0)), t };
 }
@@ -78,7 +84,7 @@ function bodySlot(angle) {
 
 // head drawing with eye controls (mirrors dress_head)
 function dressHead(name, lx, ly, blink, eyes) {
-  const H = rig.heads[name], im = imgs["h" + name];
+  const H = rig.heads[name], im = imgs["m" + name + state.mouth] || imgs["h" + name];
   const cv = document.createElement("canvas"); cv.width = H.w; cv.height = H.h;
   const x = cv.getContext("2d"); x.drawImage(im, 0, 0);
   H.eyes.forEach((e, k) => {
@@ -123,17 +129,27 @@ function draw() {
   const hs = headSlot(B.t + head);
   const lx = hs.flip ? -state.lx : state.lx;
   const hd = dressHead(hs.name, lx, state.ly, state.blink, state.eyes);
-  const k = HH / hd.height;
+  const H = rig.heads[hs.name], hh = HH * (H.scale || 1);      // top stays at the front head's top
+  const k = H.fit ? 1 : hh / hd.height, dh = H.fit ? hd.height : hh;
   const hres = hs.t - Math.round(hs.t / 45) * 45;
   const hsx = 1 - 0.08 * Math.min(1, Math.abs(hres) / 22.5);
   const w = hd.width * k * hsx;
-  const faces = rig.heads[hs.name].faces * (hs.flip ? -1 : 1);
-  const shift = hs.name === "S" ? faces * 0.10 * HH : hs.name === "Q" ? faces * 0.04 * HH : 0;
+  const faces = H.faces * (hs.flip ? -1 : 1);
+  const shift = hs.name === "S" ? faces * 0.10 * hh : hs.name === "Q" ? faces * 0.04 * hh : 0;
   const hx2 = hx + shift + hres * 0.35;
+  let left = hx2 - w / 2;
+  // neckless sheet head: exported already scaled, its cowl carried down as a neck
+  if (H.fit) left += H.fit.dx * (hs.flip ? -1 : 1) * (H.faces >= 0 ? 1 : -1);
+  if (H.align) {   // set B's own head on set A's (round 1) head-turn path: skull on skull
+    const A = H.align, fA = A.faces !== 0 && ((hs.t < 0) === (A.faces > 0));
+    const kA = HH / A.h, wA = A.w * kA * hsx;
+    const cA = (fA ? A.w - A.cran : A.cran) * kA * hsx, cB = (hs.flip ? H.w - H.cran : H.cran) * k * hsx;
+    left = (hx2 - wA / 2) + cA - cB;
+  }
   g.save();
-  g.translate(hx2, hb - HH);
-  if (hs.flip) g.scale(-1, 1);
-  g.drawImage(hd, -w / 2, 0, w, HH);
+  g.translate(Math.round(left), Math.round(hb - HH));
+  if (hs.flip) { g.translate(w, 0); g.scale(-1, 1); }
+  g.drawImage(hd, 0, 0, w, dh);
   g.restore();
   document.getElementById("bv").textContent = Math.round(state.body);
   document.getElementById("hv").textContent = Math.round(state.head);
@@ -143,10 +159,12 @@ function draw() {
 const $ = id => document.getElementById(id);
 $("body").oninput = e => { state.body = +e.target.value; draw(); };
 $("head").oninput = e => { state.head = +e.target.value; draw(); };
+$("mouth").onchange = e => { state.mouth = e.target.value; draw(); };
 $("blink").oninput = e => { state.blink = e.target.value / 100; draw(); };
 $("eyes").onclick = () => { state.eyes = state.eyes === "pupils" ? "white" : "pupils"; $("eyes").textContent = "Eyes: " + state.eyes; draw(); };
-$("reset").onclick = () => { state = { body: 0, head: 0, lx: 0, ly: 0, blink: 0, eyes: "white" };
+$("reset").onclick = () => { state = { body: 0, head: 0, lx: 0, ly: 0, blink: 0, eyes: "white", mouth: "rest" }; $("mouth").value = "rest";
   ["body", "head", "blink"].forEach(i => $(i).value = 0); placeDot(); draw(); };
+$("set").onclick = () => { SET = SET === "A" ? "B" : "A"; $("set").textContent = "Pieces: set " + SET; init(); };
 let spinning = null;
 $("spin").onclick = () => {
   if (spinning) { clearInterval(spinning); spinning = null; return; }

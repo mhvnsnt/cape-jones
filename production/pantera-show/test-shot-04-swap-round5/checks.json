@@ -1,0 +1,141 @@
+{
+ "plate_mode_clean_px": 99474,
+ "plate_inpaint_px": 1326,
+ "plate_speckle_px": 3364,
+ "plate_r5_extra_clean_px": 4220,
+ "lot_mean_raw": [
+  43.70000076293945,
+  45.400001525878906,
+  56.599998474121094
+ ],
+ "pool_mean_raw": [
+  151.10000610351562,
+  89.4000015258789,
+  58.79999923706055
+ ],
+ "lot_mean_graded": [
+  41.0,
+  43.70000076293945,
+  71.0
+ ],
+ "pool_mean_graded": [
+  130.0,
+  89.4000015258789,
+  88.19999694824219
+ ],
+ "jones_eye_px": 32,
+ "jones_eyes": [
+  [
+   450,
+   240,
+   460,
+   245
+  ],
+  [
+   464,
+   240,
+   473,
+   245
+  ]
+ ],
+ "jones_mask_purple": [
+  86,
+  37,
+  121
+ ],
+ "jones_layer_px": 37856,
+ "jones_cape_px": 6730,
+ "classic_tris_rendered": 16683,
+ "seg0_classic_intro_b": {
+  "frames": 48,
+  "t": [
+   0.2,
+   2.2
+  ],
+  "ground_y": 0.017
+ },
+ "seg1_classic_neutral": {
+  "frames": 24,
+  "t": [
+   0.0,
+   1.0
+  ],
+  "ground_y": 0.002
+ },
+ "leo_man_tris_rendered": 47963,
+ "seg2_leo_man_t3_heavy": {
+  "frames": 24,
+  "t": [
+   0.0,
+   0.79
+  ],
+  "ground_y": -0.116
+ },
+ "leopard_king_tris_rendered": 73212,
+ "seg3_leopard_king_win_a": {
+  "frames": 24,
+  "t": [
+   0.6,
+   1.6
+  ],
+  "ground_y": -0.005
+ },
+ "snow_leopard_tris_rendered": 16683,
+ "seg4_snow_leopard_t3_block": {
+  "frames": 24,
+  "t": [
+   0.0,
+   1.0
+  ],
+  "ground_y": -0.003
+ },
+ "crimson_rage_tris_rendered": 17547,
+ "seg5_crimson_rage_t3_medium": {
+  "frames": 24,
+  "t": [
+   0.0,
+   1.04
+  ],
+  "ground_y": -0.051
+ },
+ "bronze_tris_rendered": 17547,
+ "seg6_bronze_intro_c": {
+  "frames": 24,
+  "t": [
+   1.1,
+   2.1
+  ],
+  "ground_y": 0.012
+ },
+ "seg7_classic_win_b": {
+  "frames": 48,
+  "t": [
+   0.6,
+   2.6
+  ],
+  "ground_y": 0.021
+ },
+ "frames": 240,
+ "duration_s": 10.0,
+ "mean_frame_diff": 2.409,
+ "jones_lean_deg_range": [
+  -3.8,
+  4.03
+ ],
+ "jones_cape_sway_px_range": [
+  -6.1,
+  10.6
+ ],
+ "min_segment_motion": 1.181,
+ "audio_source": "CJEP01_PURPLE_LOT_cut_v2_tight_sfx.mp4 (existing SFX, voice-removed cut)",
+ "audio_peak_db": -1.72,
+ "audio_rms_db": -30.94,
+ "audio_swap_pops_s": [
+  3.0,
+  4.0,
+  5.0,
+  6.0,
+  7.0,
+  8.0
+ ]
+}

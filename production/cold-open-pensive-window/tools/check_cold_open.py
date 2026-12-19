@@ -10,6 +10,7 @@ Checks:
     above the wrists, below the chin line (between head centre and pelvis).
  5. Arms alive: across the push-in the hand positions move (breathing/taps), not frozen.
  6. Window shot: two dancers fully inside the window, the third only partly.
+ 21. Velvet's curly bangs cover her eyes.
  7. Covered: every dancer's outfit covers chest and hips (one-piece / bandeau+bikini / strappy),
     and exterior dancers are silhouettes.
  8. Beat sheet timing: scratch, silence and music-back frames match SCENE.md.
@@ -41,6 +42,10 @@ forearms "supposed to be triangling just like the hands, like going towards each
 18. Face close-up shows his whole mask with BOTH eyes, traced from his head piece into smoothed
     vector curves; both eyes share one lid value (blink/twitch together); the traced eye
     outlines are smooth (no stair-step jitter: turning-angle noise below a set limit).
+20. Steeple, not crossed hands (coordinator review of r4, Dec 18): only the fingertips touch.
+    Below the fingertip contact band (contact point + 12% of hand height) the hands do not overlap
+    (<= 20 px), the palms stay apart with a gap at mid-hand height, and each thumb points
+    OUTWARD (palms to camera: the screen-left hand's thumb is on screen left).
 19. Sound design approved by Marq (party music, muffled-to-loud fade, scratch, grunt slot):
     sound.py keeps its cue frames, and the grunt stays a clean replaceable slot.
 """
@@ -121,6 +126,11 @@ check("mode='silhouette'" in src.split('def render_ext')[1].split('def render_in
 # 7
 dsrc = open(f"{HERE}/dancers.py").read()
 check('def _torso' in dsrc and 'one-piece' in dsrc.lower(), "dancers wear one-piece suits over the torso")
+# 21. Marq Dec 18: Velvet (black, big dark curls) has curly bangs over her eyes, like Roxie's red bangs.
+import dancers as _DN
+check(_DN.DESIGNS['velvet']['hair_style'] == 'curls' and _DN.DESIGNS['velvet']['eyes_hidden']
+      and _DN.DESIGNS['roxie']['eyes_hidden'] and 'curly bangs' in dsrc and 'def _curl_marks' in dsrc,
+      "Velvet: curly bangs cover her eyes (Roxie's red bangs too)")
 
 # 8
 scene = open(f"{ROOT}/SCENE.md").read()
@@ -233,6 +243,39 @@ check(tri_ok, f"forearms form a converging triangle every frame (leans L/R e.g. 
 check(side_ok, "sides: screen-left arm (his right) and screen-right arm (his left) each stay on their own side")
 check("his RIGHT arm" in src_rig or "his LEFT arm" in src_rig, "side naming written into the rig file")
 
+# 20 steeple: fingertips touch, palms apart
+import cv2
+
+
+def _hand_masks(mm):
+    out = []
+    for p_ in ('handL', 'handR'):
+        a_ = (rig.img[p_][..., 3] > 0.5).astype(np.uint8)
+        out.append(cv2.warpAffine(a_, mm[p_][:2], (1500, 1500), flags=cv2.INTER_NEAREST))
+    return out
+
+
+hand_h = R.STEEPLE_HAND_SIZE[1]
+ov_low, gap_min, thumbs_out = 0, 1e9, True
+for f in list(range(216, 408, 8)) + list(range(528, 624, 8)):
+    mm = RC.cj_pose(f)
+    mL, mR = _hand_masks(mm)
+    ys_, xs_ = np.where(mL & mR)
+    top = min(np.where(mL.any(1))[0].min(), np.where(mR.any(1))[0].min())
+    contact = max(rig.point(mm, 'handL', *R.STEEPLE['hand_tip'])[1], rig.point(mm, 'handR', *R.STEEPLE['hand_tip'])[1])
+    ov_low = max(ov_low, int((ys_ > contact + 0.12 * hand_h).sum()))
+    bot = max(np.where(mL.any(1))[0].max(), np.where(mR.any(1))[0].max())
+    mid = int(top + 0.5 * (bot - top))
+    gap_min = min(gap_min, np.where(mR[mid])[0].min() - np.where(mL[mid])[0].max())
+    # thumb = the side of the hand piece away from the fingertip contact; it must face outward
+    cL = rig.point(mm, 'handL', 0.5, 0.5); cR = rig.point(mm, 'handR', 0.5, 0.5)
+    thL = rig.point(mm, 'handL', 0.9, 0.55); thR = rig.point(mm, 'handR', 0.9, 0.55)
+    if not (thL[0] < cL[0] and thR[0] > cR[0]):
+        thumbs_out = False
+check(ov_low <= 20, f"steeple: palms do not overlap below the fingertips (max {ov_low} px)")
+check(gap_min > 8, f"steeple: palms apart, triangle gap at mid-hand ({gap_min} px)")
+check(thumbs_out, "steeple: palms to camera, both thumbs point outward")
+
 # 19
 ssrc = open(f"{HERE}/sound.py").read()
 check("os.path.exists(GRUNT_WAV) else grunt(rng), 440)" in ssrc and 'add(tick(), 422); add(tick(), 438)' in ssrc
@@ -246,6 +289,18 @@ x0f, y0f, x1f, y1f = floor['window_box_480']
 mean = fr[y0f:y1f, x0f:x1f].reshape(-1, 3).mean(0)
 dev = float(np.abs(mean - np.array(floor['window_mean_rgb'])).max())
 check(dev <= floor['tolerance'], f"approved window look held (colour drift {dev:.1f} <= {floor['tolerance']})")
+
+# 22. House upgrade (round 5): the exterior keeps its detail (siding, shingles, trim, porch light,
+# shutters, gutter, meter, AC, walkway). Edge density of the house on frame 12 may only rise.
+_hsrc = open(f"{HERE}/sets.py").read()
+_ext = cv2.cvtColor(RC.render_frame(12, 1920, 1080).astype(np.uint8), cv2.COLOR_RGB2GRAY)
+_dens = float(cv2.Canny(_ext[260:830, 320:1660], 40, 120).mean() / 255 * 100)
+check(all(k in _hsrc for k in ('porch light', 'shutters', 'gutter', 'shingle', 'walkway', 'AC unit'))
+      and _dens >= 8.5, f"house exterior detail held (edge density {_dens:.2f}% >= 8.5%; round 4 was 6.9%)")
+
+# 23. Dancer shoulders (round 6): the upper chest tapers into the armpits with curves, no boxy corners.
+check('tapers into the armpits' in dsrc and "line_to(sr[0] - 0.01 * H * cs, sr[1] + 0.07 * H)" not in dsrc,
+      "dancer shoulders taper into the armpits (no boxy girdle corners)")
 
 print("\nRESULT:", "FAIL" if fails else "PASS")
 sys.exit(1 if fails else 0)

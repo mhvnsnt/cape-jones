@@ -1,0 +1,122 @@
+{
+ "character": "Roxie",
+ "source": "cape-jones production/cold-open-pensive-window/tools/dancers.py",
+ "canvas": [
+  620,
+  1080
+ ],
+ "feet_px": [
+  310,
+  1034
+ ],
+ "scale": 0.92,
+ "height_units": 1070.0,
+ "design": {
+  "label": "Roxie",
+  "skin": "#f3d3c0",
+  "skin_shade": "#d9ad97",
+  "hair": "#c4321f",
+  "hair_hi": "#e8583a",
+  "hair_style": "long_bangs",
+  "lips": "#d0142a",
+  "height": 1.07,
+  "hip_w": 0.94,
+  "bust_w": 0.95,
+  "print": "tiger",
+  "suit": "#ef7d22",
+  "suit_dark": "#231207",
+  "eyes_hidden": true,
+  "seed": 7,
+  "outfit": "bandeau",
+  "trim": "#1a0a04",
+  "hardware": "#e8c27a"
+ },
+ "neutral_pose": {
+  "uaL": -18,
+  "faL": -6,
+  "uaR": 18,
+  "faR": 6,
+  "thL": 5,
+  "shLk": -2,
+  "thR": -5,
+  "shRk": 2,
+  "smile": 0.7
+ },
+ "joints_neutral": {
+  "hip": [
+   0.0,
+   -556.4
+  ],
+  "chest": [
+   0.0,
+   -877.4
+  ],
+  "neck": [
+   0.0,
+   -920.2
+  ],
+  "head": [
+   0.0,
+   -1000.4
+  ],
+  "shL": [
+   -106.7,
+   -856.0
+  ],
+  "elL": [
+   -161.3,
+   -688.1
+  ],
+  "wrL": [
+   -226.6,
+   -541.5
+  ],
+  "hpL": [
+   -70.4,
+   -556.4
+  ],
+  "knL": [
+   -47.1,
+   -289.9
+  ],
+  "anL": [
+   -33.1,
+   -22.8
+  ],
+  "shR": [
+   106.7,
+   -856.0
+  ],
+  "elR": [
+   161.3,
+   -688.1
+  ],
+  "wrR": [
+   226.6,
+   -541.5
+  ],
+  "hpR": [
+   70.4,
+   -556.4
+  ],
+  "knR": [
+   47.1,
+   -289.9
+  ],
+  "anR": [
+   33.1,
+   -22.8
+  ]
+ },
+ "layers": [
+  "01_hair_back",
+  "02_arm_L",
+  "03_arm_R",
+  "04_leg_L",
+  "05_leg_R",
+  "06_torso_outfit",
+  "07_head_hair_front"
+ ],
+ "dance": "dance_pose(t_beats, phase, style 0/1/2, energy, freeze) in dancers.py",
+ "note": "Layer PNGs are the neutral-pose render of each rig layer in shared pivot space; animation is joint-pose driven (uaL/faL/uaR/faR/thL/shLk/thR/shRk/hip_x/bounce/lean/head/hair_swing)."
+}

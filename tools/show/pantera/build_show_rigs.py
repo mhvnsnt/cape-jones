@@ -35,6 +35,10 @@ for at in man["attires"]:
     cmd = [a.py, os.path.join(HERE, "pantera_rig.py"), src, anim, os.path.join(a.work, at["id"] + ".blend"),
            "--fixweights", "--allclips", "--front", at["mesh_front"],
            "--report", os.path.join(SR, "reports", at["id"] + ".json")]
+    if at.get("rest_align") is False:
+        cmd += ["--noalign"]
+    if at.get("posture_back_deg"):
+        cmd += ["--posture", ",".join("%s:%g" % kv for kv in at["posture_back_deg"].items())]
     if not a.no_export:
         cmd += ["--export", os.path.join(SR, "glb", at["id"] + ".glb")]
         if at.get("export_decimate"):

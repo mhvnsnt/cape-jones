@@ -1,0 +1,114 @@
+{
+ "schema": "cape-jones-dnc-bank-manifest/1",
+ "bank": "dncrotsm.arc",
+ "landed": "2026-12-19",
+ "source": "mhvnsnt/game-reverse-engineering teardown/tkdata/mothead/ (held extraction, byte-exact)",
+ "decode_summary": {
+  "moves_total": 2183,
+  "resolved": 2183,
+  "unresolved": 0,
+  "by_bank": {
+   "own": 514,
+   "common": 1527,
+   "inline": 142
+  },
+  "by_format": {
+   "0x64": 2074,
+   "0xC8": 109
+  },
+  "attacks": 389,
+  "attacks_resolved": 389,
+  "own_bank_unique_clips_all_blocks": {
+   "total": 715,
+   "0x64": 592,
+   "0xc8": 123,
+   "frames_0x64": 91229,
+   "decode_errors": 0
+  },
+  "mvl_entries": 138
+ },
+ "proof_clips_on_pantera": [
+  {
+   "clip": 129,
+   "anim": "dcto_kamae1(DVD)",
+   "format": "0x64",
+   "frames": 120
+  },
+  {
+   "clip": 586,
+   "anim": "ygcp_kamae1(DVD)",
+   "move": "Dc_Direct",
+   "format": "0xC8",
+   "frames": 124
+  },
+  {
+   "clip": 34,
+   "anim": "vlc_round2co_co_01_a_f1_1p(DVD)",
+   "move": "vra_1p_f1_01",
+   "format": "0xC8",
+   "frames": 90
+  }
+ ],
+ "files": {
+  "production/animation/banks/DNC-BANK-2026-12-19.md": {
+   "bytes": 3400,
+   "sha256": "d10ca16faa18ade59acd77f79c411e8b7d23f75ef62ca9145b541fb7b4c37d8c"
+  },
+  "production/animation/banks/README.md": {
+   "bytes": 1113,
+   "sha256": "08e3b65a3646ab63022c5591982149664a31ca6cd9c15ad5c7aeb3bbc4779e31"
+  },
+  "production/animation/banks/dncrotsm.arc": {
+   "bytes": 5446560,
+   "sha256": "59fabb27077f2ce06222a6e6c68e941432a29b43ec0b067af8a6ac3bd56633f1"
+  },
+  "production/animation/banks/proof-dnc/bake_render.py": {
+   "bytes": 7898,
+   "sha256": "116f2174e7dedacccf0a24a7af165511ef607ad84b3b6471f6d68aa275c66bc4"
+  },
+  "production/animation/banks/proof-dnc/dnc_bake_clips.json": {
+   "bytes": 286088,
+   "sha256": "1b76e8a79b0df7242fdd040f0b43aa541dc36b359f5cb02626dddcde35d307b9"
+  },
+  "production/animation/banks/proof-dnc/dnc_bank_on_pantera_proof.mp4": {
+   "bytes": 347476,
+   "sha256": "7ce27c4ccad5d40d208d159586ca1012bf21913e22c46b596a0b4034007de354"
+  },
+  "production/animation/banks/proof-dnc/pantera_dnc_bank_proof.glb": {
+   "bytes": 9735584,
+   "sha256": "6edf5130f5b6429916183c1316b33869717f955067f7ac322dfcd38b6ba39ffb"
+  },
+  "production/animation/banks/proof-dnc/video_frames_sheet.png": {
+   "bytes": 168037,
+   "sha256": "aa77cd67663e4da2dffe30b4e0f5daeb922bb576f4bef9a8061d6260fa3e27b5"
+  },
+  "production/animation/move-data/decode_dnc_moves.py": {
+   "bytes": 5964,
+   "sha256": "98ddd84612dd26b780b5b7c12f12b7742a990eb4fc6231226b82ae7d4fd66f44"
+  },
+  "production/animation/move-data/dnc-move-table.csv": {
+   "bytes": 203268,
+   "sha256": "26e60b558656368a44f1e69decfc8e5b79c6ac6ead66a7bc326bf195f4df3377"
+  },
+  "production/animation/move-data/dnc-move-table.json": {
+   "bytes": 697582,
+   "sha256": "391e29821460c0373a7de0ce1679e86ad767df34681e6733163d318d05ccf54a"
+  },
+  "production/animation/move-data/dnc-movelist-mvl.csv": {
+   "bytes": 12926,
+   "sha256": "0835ac1a0b5bc3b65daffc42d0fba6aa89b57de0f8dfbac38ac0f9a8727eeb28"
+  },
+  "production/animation/move-data/dnc-movelist-mvl.json": {
+   "bytes": 28765,
+   "sha256": "0371fd652913623aa6c4e14ab603a46d66a04d07dee7aa51eda048155a263302"
+  },
+  "production/animation/move-data/dnc.mvl": {
+   "bytes": 116724,
+   "sha256": "0c38e818c0658281d98f4cf081d61008b59070370936d1b0dfa397268d9203f3"
+  },
+  "production/animation/move-data/dncmot.bin": {
+   "bytes": 2621500,
+   "sha256": "067b2d27898f0383e229b57f1323bfc1a6458779cc4fc8b6ffa96776c135b2cb"
+  }
+ }
+}
