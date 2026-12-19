@@ -1,0 +1,122 @@
+{
+ "character": "Sable",
+ "source": "cape-jones production/cold-open-pensive-window/tools/dancers.py",
+ "canvas": [
+  620,
+  1080
+ ],
+ "feet_px": [
+  310,
+  1034
+ ],
+ "scale": 0.92,
+ "height_units": 940.0,
+ "design": {
+  "label": "Sable",
+  "skin": "#c08a5e",
+  "skin_shade": "#9c6b45",
+  "hair": "#5a3520",
+  "hair_hi": "#7d5133",
+  "hair_style": "waves",
+  "lips": "#a8484a",
+  "height": 0.94,
+  "hip_w": 1.06,
+  "bust_w": 1.02,
+  "print": "snow",
+  "suit": "#e9e6ec",
+  "suit_dark": "#6d6873",
+  "eyes_hidden": false,
+  "seed": 11,
+  "outfit": "strappy",
+  "trim": "#141018",
+  "hardware": "#c9ccd6"
+ },
+ "neutral_pose": {
+  "uaL": -18,
+  "faL": -6,
+  "uaR": 18,
+  "faR": 6,
+  "thL": 5,
+  "shLk": -2,
+  "thR": -5,
+  "shRk": 2,
+  "smile": 0.7
+ },
+ "joints_neutral": {
+  "hip": [
+   0.0,
+   -488.8
+  ],
+  "chest": [
+   0.0,
+   -770.8
+  ],
+  "neck": [
+   0.0,
+   -808.4
+  ],
+  "head": [
+   0.0,
+   -878.9
+  ],
+  "shL": [
+   -100.7,
+   -752.0
+  ],
+  "elL": [
+   -148.6,
+   -604.5
+  ],
+  "wrL": [
+   -206.0,
+   -475.7
+  ],
+  "hpL": [
+   -69.7,
+   -488.8
+  ],
+  "knL": [
+   -49.3,
+   -254.7
+  ],
+  "anL": [
+   -37.0,
+   -20.0
+  ],
+  "shR": [
+   100.7,
+   -752.0
+  ],
+  "elR": [
+   148.6,
+   -604.5
+  ],
+  "wrR": [
+   206.0,
+   -475.7
+  ],
+  "hpR": [
+   69.7,
+   -488.8
+  ],
+  "knR": [
+   49.3,
+   -254.7
+  ],
+  "anR": [
+   37.0,
+   -20.0
+  ]
+ },
+ "layers": [
+  "01_hair_back",
+  "02_arm_L",
+  "03_arm_R",
+  "04_leg_L",
+  "05_leg_R",
+  "06_torso_outfit",
+  "07_head_hair_front"
+ ],
+ "dance": "dance_pose(t_beats, phase, style 0/1/2, energy, freeze) in dancers.py",
+ "note": "Layer PNGs are the neutral-pose render of each rig layer in shared pivot space; animation is joint-pose driven (uaL/faL/uaR/faR/thL/shLk/thR/shRk/hip_x/bounce/lean/head/hair_swing)."
+}
