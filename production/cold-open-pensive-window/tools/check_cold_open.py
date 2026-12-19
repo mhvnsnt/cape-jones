@@ -298,5 +298,9 @@ _dens = float(cv2.Canny(_ext[260:830, 320:1660], 40, 120).mean() / 255 * 100)
 check(all(k in _hsrc for k in ('porch light', 'shutters', 'gutter', 'shingle', 'walkway', 'AC unit'))
       and _dens >= 8.5, f"house exterior detail held (edge density {_dens:.2f}% >= 8.5%; round 4 was 6.9%)")
 
+# 23. Dancer shoulders (round 6): the upper chest tapers into the armpits with curves, no boxy corners.
+check('tapers into the armpits' in dsrc and "line_to(sr[0] - 0.01 * H * cs, sr[1] + 0.07 * H)" not in dsrc,
+      "dancer shoulders taper into the armpits (no boxy girdle corners)")
+
 print("\nRESULT:", "FAIL" if fails else "PASS")
 sys.exit(1 if fails else 0)
