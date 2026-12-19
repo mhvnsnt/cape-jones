@@ -77,6 +77,10 @@ then and his actual canon usable look is nowhere close to that anymore."
 - APPROVED: Rig Jones 3 (owner Dec 18 11:23 CT, accepted), locked
   likeness docs/BROTHERMAN.md. Rig Jones 1/2 SUPERSEDED (draft/redrawn,
   reference only, never graft onto v3).
+- REJECTED: flex/open/grab swaps v1 (owner Dec 19 12:53 CST: square crops,
+  visible stretch/distortion, beneath golden standard).
+- NOT APPROVED pending owner verdict: golden rebuild flex/open/grab swaps
+  (Dec 19, make_golden_swaps.py, docs/GOLDEN-RIG-GATE.md).
 
 ## Cape Jones
 - APPROVED: existing clean built rig / clean alphas (owner Dec 18

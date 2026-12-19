@@ -378,3 +378,12 @@ Show fixes/improvements on VIDEO and keep improving by pulling GTA VI, Lyra/Unre
 ### Top Rope convergence note (owner order 2026-12-18 20:41 CST)
 
 Top Rope converges into Bannon (mix both branches, each fixes/adds to the other, video proof per wave; Savi builds Top Rope, Muse messenger only; HUD + labeled buttons always; referee-clean; source-exact animations with physics variation on top; no procedural ring fallback). Full text lives in mhvnsnt/Bannon-game and mhvnsnt/m-spawn.
+
+---
+
+## GOLDEN RIG GATE (owner law 2026-12-19 12:53 CST, permanent)
+
+Owner rejected the BROTHERMAN flex proof: square crops, non-clean alphas, visible crops/stretching/distortion are unprofessional and beneath the golden rig standard (Velvet/Roxie golden dancers, APPROVED PERFECT). Never regress beneath golden. Every rig/piece/swap: cut from approved art, shaped clean alpha (zero opaque border px, no square crop, no invisible window), ink-socket underlap so rotation never exposes a straight cut, similarity transforms only (approved pixels never warped/stretched to fake a pose), fringe <2%, one solid shape, no straight alpha run >70px. Proof = assembled character performing, eye-checked, self-audit empty before showing.
+- Standard: `docs/GOLDEN-RIG-GATE.md` + `docs/RIG-STANDARD.md`; approval state: `docs/APPROVAL-REGISTRY.md`.
+- Gate: `python3 tools/rig/golden_rig_gate.py <piece.png|dir ...>`; BROTHERMAN: `python3 production/2d-parking-lot/brotherman-v3/golden_gate.py` + `check_rig_v3.py`. CI: `.github/workflows/golden-rig-gate.yml`. A FAIL is never shown as done.
+- Legacy straight partition cuts are floored at measured values (may only improve, owed golden rebuild); every swap/new piece is hard-gated, no floor.

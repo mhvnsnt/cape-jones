@@ -84,8 +84,8 @@
   "ThighR": {
    "file": "parts/ThighR.png",
    "offset": [
-    310,
-    1102
+    300,
+    1092
    ],
    "pivot": [
     418,
@@ -98,8 +98,8 @@
   "ShinR": {
    "file": "parts/ShinR.png",
    "offset": [
-    301,
-    1528
+    291,
+    1518
    ],
    "pivot": [
     420,
@@ -112,8 +112,8 @@
   "FootR": {
    "file": "parts/FootR.png",
    "offset": [
-    205,
-    1913
+    195,
+    1903
    ],
    "pivot": [
     432,
@@ -126,8 +126,8 @@
   "ThighL": {
    "file": "parts/ThighL.png",
    "offset": [
-    528,
-    1099
+    518,
+    1089
    ],
    "pivot": [
     660,
@@ -140,8 +140,8 @@
   "ShinL": {
    "file": "parts/ShinL.png",
    "offset": [
-    653,
-    1508
+    643,
+    1498
    ],
    "pivot": [
     718,
@@ -154,8 +154,8 @@
   "FootL": {
    "file": "parts/FootL.png",
    "offset": [
-    733,
-    1933
+    723,
+    1923
    ],
    "pivot": [
     768,
@@ -168,8 +168,8 @@
   "Torso": {
    "file": "parts/Torso.png",
    "offset": [
-    286,
-    455
+    276,
+    445
    ],
    "pivot": [
     545,
@@ -182,8 +182,8 @@
   "Pelvis": {
    "file": "parts/Pelvis.png",
    "offset": [
-    318,
-    993
+    308,
+    983
    ],
    "pivot": [
     545,
@@ -196,8 +196,8 @@
   "UpperArmR": {
    "file": "parts/UpperArmR.png",
    "offset": [
-    125,
-    563
+    115,
+    553
    ],
    "pivot": [
     265,
@@ -210,8 +210,8 @@
   "ForearmR": {
    "file": "parts/ForearmR.png",
    "offset": [
-    80,
-    778
+    70,
+    768
    ],
    "pivot": [
     165,
@@ -224,8 +224,8 @@
   "HandR": {
    "file": "parts/HandR.png",
    "offset": [
-    241,
-    994
+    231,
+    984
    ],
    "pivot": [
     262,
@@ -238,8 +238,8 @@
   "UpperArmL": {
    "file": "parts/UpperArmL.png",
    "offset": [
-    715,
-    541
+    705,
+    531
    ],
    "pivot": [
     850,
@@ -252,8 +252,8 @@
   "ForearmL": {
    "file": "parts/ForearmL.png",
    "offset": [
-    719,
-    774
+    709,
+    764
    ],
    "pivot": [
     960,
@@ -266,8 +266,8 @@
   "HandL": {
    "file": "parts/HandL.png",
    "offset": [
-    670,
-    993
+    660,
+    983
    ],
    "pivot": [
     858,
@@ -280,8 +280,8 @@
   "Head": {
    "file": "parts/Head.png",
    "offset": [
-    388,
-    194
+    378,
+    184
    ],
    "pivot": [
     542,
@@ -367,8 +367,8 @@
    "piece": "HandL",
    "file": "swaps/HandL_point.png",
    "offset": [
-    743,
-    1014
+    733,
+    1004
    ],
    "source": "../brotherman/brotherman-v4-cape-jones-correct.webp",
    "source_sha256": "1d181cfb2b033b3ce66a140be361592a7f890ea487905327402bbce2bd2210b3",
@@ -379,8 +379,8 @@
    "piece": "Head",
    "file": "swaps/Head_fullhair.png",
    "offset": [
-    358,
-    163
+    348,
+    153
    ],
    "source": "../brotherman/brotherman-v3-no-bandana-full-hair.webp",
    "source_sha256": "7f33c58726ead15a8cbcad7566b323c51b555c9d99bf44db46bec6c5837f8540",
@@ -421,8 +421,8 @@
    "piece": "Head",
    "file": "swaps/Head_bandana.png",
    "offset": [
-    324,
-    172
+    314,
+    162
    ],
    "kind": "accessory over the rig head",
    "source": "../brotherman/brotherman-v3-pink-bandana.webp",
@@ -439,89 +439,93 @@
    "piece": "UpperArmL",
    "file": "swaps/UpperArmL_flex.png",
    "offset": [
-    714,
-    538
+    708,
+    534
    ],
-   "source": "parts/UpperArmL.png warped in the flex pose (make_flex_swaps_v3.py), no flex drawing in the concepts",
+   "source": "parts/UpperArmL.png golden rebuild: approved pixels untouched, rounded socket underlap + ink separation only, NO warp/stretch (make_golden_swaps.py, owner verdict 2026-12-19)",
    "flex_pose_deg": -82,
-   "turn_deg": -55.2
+   "method": "golden"
   },
   "ForearmL_flex": {
    "piece": "ForearmL",
    "file": "swaps/ForearmL_flex.png",
    "offset": [
-    783,
-    770
+    777,
+    767
    ],
-   "source": "parts/ForearmL.png warped in the flex pose (make_flex_swaps_v3.py), no flex drawing in the concepts",
+   "source": "parts/ForearmL.png golden rebuild: approved pixels untouched, rounded socket underlap + ink separation only, NO warp/stretch (make_golden_swaps.py, owner verdict 2026-12-19)",
    "flex_pose_deg": 165,
-   "turn_deg": 134.3
+   "method": "golden"
   },
   "HandL_open": {
    "piece": "HandL",
    "file": "swaps/HandL_open.png",
    "offset": [
-    706,
-    978
+    703,
+    975
    ],
-   "source": "brotheman-v2 Hand_Open reference shape; skin/ink from parts/HandL.png (make_flex_swaps_v3.py)",
+   "source": "no open/grab drawing in concepts; shaped silhouette filled with parts/HandL.png skin/ink, uniform scale, wrist socket underlap (make_golden_swaps.py)",
    "turn_deg": 210.7,
-   "scale": 0.6
+   "scale": 0.6,
+   "method": "golden"
   },
   "HandL_grab": {
    "piece": "HandL",
    "file": "swaps/HandL_grab.png",
    "offset": [
-    720,
-    977
+    717,
+    974
    ],
-   "source": "brotheman-v2 Hand_Open reference shape; skin/ink from parts/HandL.png (make_flex_swaps_v3.py)",
+   "source": "no open/grab drawing in concepts; shaped silhouette filled with parts/HandL.png skin/ink, uniform scale, wrist socket underlap (make_golden_swaps.py)",
    "turn_deg": 210.7,
-   "scale": 0.6
+   "scale": 0.6,
+   "method": "golden"
   },
   "UpperArmR_flex": {
    "piece": "UpperArmR",
    "file": "swaps/UpperArmR_flex.png",
    "offset": [
-    96,
-    559
+    119,
+    556
    ],
-   "source": "parts/UpperArmR.png warped in the flex pose (make_flex_swaps_v3.py), no flex drawing in the concepts",
+   "source": "parts/UpperArmR.png golden rebuild: approved pixels untouched, rounded socket underlap + ink separation only, NO warp/stretch (make_golden_swaps.py, owner verdict 2026-12-19)",
    "flex_pose_deg": 82,
-   "turn_deg": 57.3
+   "method": "golden"
   },
   "ForearmR_flex": {
    "piece": "ForearmR",
    "file": "swaps/ForearmR_flex.png",
    "offset": [
-    74,
-    774
+    73,
+    771
    ],
-   "source": "parts/ForearmR.png warped in the flex pose (make_flex_swaps_v3.py), no flex drawing in the concepts",
+   "source": "parts/ForearmR.png golden rebuild: approved pixels untouched, rounded socket underlap + ink separation only, NO warp/stretch (make_golden_swaps.py, owner verdict 2026-12-19)",
    "flex_pose_deg": -165,
-   "turn_deg": -135.7
+   "method": "golden"
   },
   "HandR_open": {
    "piece": "HandR",
    "file": "swaps/HandR_open.png",
    "offset": [
-    210,
-    984
+    204,
+    981
    ],
-   "source": "brotheman-v2 Hand_Open reference shape; skin/ink from parts/HandR.png (make_flex_swaps_v3.py)",
+   "source": "no open/grab drawing in concepts; shaped silhouette filled with parts/HandR.png skin/ink, uniform scale, wrist socket underlap (make_golden_swaps.py)",
    "turn_deg": 150.7,
-   "scale": 0.6
+   "scale": 0.6,
+   "method": "golden"
   },
   "HandR_grab": {
    "piece": "HandR",
    "file": "swaps/HandR_grab.png",
    "offset": [
-    207,
-    982
+    204,
+    979
    ],
-   "source": "brotheman-v2 Hand_Open reference shape; skin/ink from parts/HandR.png (make_flex_swaps_v3.py)",
+   "source": "no open/grab drawing in concepts; shaped silhouette filled with parts/HandR.png skin/ink, uniform scale, wrist socket underlap (make_golden_swaps.py)",
    "turn_deg": 150.7,
-   "scale": 0.6
+   "scale": 0.6,
+   "method": "golden"
   }
  }
 }

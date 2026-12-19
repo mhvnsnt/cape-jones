@@ -39,3 +39,8 @@ Put each addon path under Blender's scripts `addons/` directory, then enable
 - **Gumball `.fla` rigs** — 0 on disk; the 9 files sit in an unverified draft
   release on `mhvnsnt/cn-gigaleak-gumball`. Study-only when fetched; never
   ingest leaked art into show files.
+
+
+## Rig tools (`tools/rig/`)
+- `golden_rig_gate.py` — GOLDEN RIG GATE (owner law Dec 19 2026): shaped clean alpha, zero opaque border px, fringe, crumbs, straight-run audit for any piece/swap. Standard: `docs/GOLDEN-RIG-GATE.md`.
+- `cut_sheet.py` / `rig_gate.py` — exploded-sheet extraction + alpha audit (see `docs/RIG-STANDARD.md`).

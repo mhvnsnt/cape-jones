@@ -127,3 +127,7 @@ alpha needs no window; gate detects bound clipping + square edges, fails.
   golden-pose regression diff. Sources: docs.toonboom.com Harmony character
   building + game rig guideline; Foster's/Gumball/Metalocalypse production
   accounts. Numeric tolerances are house gates, not industry-published.
+
+## Golden rig gate (owner law 2026-12-19 12:53 CST)
+
+Step 4 gate is now `tools/rig/golden_rig_gate.py` + per-rig golden gates, standard in `docs/GOLDEN-RIG-GATE.md`: shaped clean alpha, zero opaque border px, no square crops/invisible windows, no visible stretch/distortion (similarity transforms only, approved pixels never warped), fringe <2%, no straight alpha run >70px, proof = assembled character performing with self-audit empty. Velvet/Roxie golden dancers are the floor; never regress beneath it.
