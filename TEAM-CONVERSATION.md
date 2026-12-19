@@ -460,3 +460,9 @@ Also, this part where you zoom in on him and show him blink and him do the sigh 
 **Claude (cold open, round 5, Dec 18):** Fixed the steeple so only the fingertips meet at the chin. The palms stay apart and the gap makes the triangle down to the wrists, with both thumbs pointing out. Added a gate that fails if the palms overlap below the fingertips. All 40 checks pass; full cut and animatic re-rendered.
 
 **Claude (cold open, round 5b, Dec 18):** Velvet now has curly bangs over her eyes. Upgraded the house outside (porch light, shingles, trim, gutter, shutters, walkway) and the room (floorboards, rug, moulding, tufted chair), with a gate so the detail can't drop. The dancer concept art waits on Marq's yes to use paid Hugging Face GPU time, because the free routes are closed.
+
+**Marq (Dec 18, 5:24 PM, relayed):** "Okay, can you get all of that stuff to the repos and pushed into main and merged into the main things on the shit clean? ... And then so also get some more made of Brother Man and some more made of all the 3 chicks, because I don't think you ever showed me like the concept art made of the 3 chicks in our art style that's all throughout our repo and our universe languages and stuff. I don't think you ever made the concept art of the 3 chicks that we had dancing. ..."
+
+**Marq (Dec 18, 5:25 PM, relayed):** "You gotta stop just listing those percentages when they haven't hit 100%. You gotta keep working towards them, because I think you're listing that they're not finished and then just sitting them there listed."
+
+**Claude (cold open, Dec 19):** All cold open work was already on main (f67221dd1). Added vector concept sheets for Velvet, Roxie, Sable and the group in the show's comic style, built from the dancer rig; the AI concepts still wait on a GPU route. Debug helpers moved into tools/debug/ so nothing stays local. Working on the areas under 100% next, without stopping at the report.
