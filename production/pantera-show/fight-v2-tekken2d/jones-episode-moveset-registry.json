@@ -1,0 +1,421 @@
+{
+ "schema": "cape-jones-episode-moveset/1",
+ "character": "Cape Jones (2D approved clean rig, duet-rig sliced pieces)",
+ "dimension_gate": "Jones 2D only in this cut; Pantera 3D only (user Dec19 00:20). 2D is 2D, 3D is 3D.",
+ "western_heart_base": {
+  "note": "Alisa (asa) is the Western Heart base (chainsaws). This episode moveset is a separate swappable registry; nothing here writes to or changes the Western Heart moveset. asa stance clip is borrowed read-only for the closing relaxed stance only; no chainsaw moves used.",
+  "asa_stance_borrowed_readonly": {
+   "pack": "asa_stance.json",
+   "character_file_given": "Alisa Bosconovitch (Tekken 7)",
+   "t7_source": {
+    "file": "asarotsm.arc (private GRE repo)",
+    "sha256": "cd879ae0b2b8acfd4289ec328af7bf15c75b505b6c663dd458221062f648bc92",
+    "mota_block": 0,
+    "clip": 128,
+    "anim": "kmaa_fighting2(DVD)",
+    "format": "0x64",
+    "frames": 550,
+    "moves": [
+     "Story_CmnPostBtlRt_7CS"
+    ],
+    "decoder": {
+     "tool": "TKMovesets2 (native build, tools/anim/tkmovesets2/native/tkm_bake)",
+     "repo": "https://github.com/Kiloutre/TKMovesets",
+     "license": "GPL-3.0",
+     "function": "TAnimUtils::FromMemory::ParseAnimation0x64 / raw 0xC8 floats"
+    }
+   },
+   "fps": 60.0
+  }
+ },
+ "retarget": {
+  "method": "FK 21-joint canonical T7 skeleton (faces +Z, left=+X), project joint positions to side view (forward=+Z -> screen right), segment angle from straight-down drives Jones rig upper/fore/thigh/shin params; Tekken Left(lead)->Jones R piece, Right(rear)->Jones L piece; root travel/hips height/chest lean -> root_x/breath; grounding offset from rig leg FK so lower foot plants.",
+  "scripts": [
+   "scripts/retarget.py",
+   "scripts/build_fight_v2.py"
+  ],
+  "clean_alpha": "approved duet-rig clean-sliced pieces only, full-canvas alpha, rotation only, no square crops, no stretch, no invisible window",
+  "source_exact_gate": "segment angles measured from source FK positions (not guessed); contact gaps measured from alpha edges in checks.json; Pantera facing from round8 facing_gate run (same GLB/yaw/clips)"
+ },
+ "slots": {
+  "stance": {
+   "source": {
+    "pack": "jin_stance.json",
+    "character_file_given": "Jin Kazama (Tekken 7)",
+    "t7_source": {
+     "file": "jinrotsm.arc (private GRE repo)",
+     "sha256": "8963a0fb38335aeaeae3c9c2ffaada73c0970c6b1377a67d19d1072e4f296595",
+     "mota_block": 0,
+     "clip": 127,
+     "anim": "kmjz_kamae(DVD)",
+     "format": "0x64",
+     "frames": 128,
+     "moves": [
+      "Story_CmnPostBtlRt_7CS"
+     ],
+     "decoder": {
+      "tool": "TKMovesets2 (native build, tools/anim/tkmovesets2/native/tkm_bake)",
+      "repo": "https://github.com/Kiloutre/TKMovesets",
+      "license": "GPL-3.0",
+      "function": "TAnimUtils::FromMemory::ParseAnimation0x64 / raw 0xC8 floats"
+     }
+    },
+    "fps": 60.0
+   },
+   "use": "guard/faceoff loops"
+  },
+  "taunt_come_on": {
+   "source": {
+    "pack": "jin_moves.rin.pack.json",
+    "character_file_given": "Jin Kazama (Tekken 7)",
+    "clip_key": "rotsm_393",
+    "t7_source": {
+     "anim": "amkz_rp_lp(DVD)",
+     "clip": 393,
+     "decoder": {
+      "function": "TAnimUtils::FromMemory::ParseAnimation0x64 / raw 0xC8 floats",
+      "license": "GPL-3.0",
+      "repo": "https://github.com/Kiloutre/TKMovesets",
+      "tool": "TKMovesets2 (native build, tools/anim/tkmovesets2/native/tkm_bake)"
+     },
+     "file": "jinrotsm.arc (private GRE repo)",
+     "format": "0x64",
+     "frames": 71,
+     "mota_block": 0,
+     "moves": [
+      "Jz_rplp00"
+     ],
+     "sha256": "8963a0fb38335aeaeae3c9c2ffaada73c0970c6b1377a67d19d1072e4f296595"
+    },
+    "fps": 60.0,
+    "inputs": [
+     {
+      "input": "f+1+2~t7.jin",
+      "motbin_move": "Jz_rplp00",
+      "motbin_id": 1723,
+      "active_frames": [
+       14,
+       14
+      ],
+      "damage": 14
+     },
+     {
+      "input": "f+1,f+1+2~t7.jin",
+      "motbin_move": "Jz_rplp00",
+      "motbin_id": 1723,
+      "active_frames": [
+       14,
+       14
+      ],
+      "damage": 14
+     },
+     {
+      "input": "f+2,f+1+2~t7.jin",
+      "motbin_move": "Jz_rplp00",
+      "motbin_id": 1723,
+      "active_frames": [
+       14,
+       14
+      ],
+      "damage": 14
+     },
+     {
+      "input": "1,f+1+2~t7.jin",
+      "motbin_move": "Jz_rplp00",
+      "motbin_id": 1723,
+      "active_frames": [
+       14,
+       14
+      ],
+      "damage": 14
+     }
+    ]
+   },
+   "segment": "src frames 24-44 arm-out hold (lead upper ~89deg, fore ~0deg measured), played slow",
+   "show_layer": "wrist beckon oscillation on rig wrist_R (23-bone T7 clips have no hand-direction channel; same class as finger-curl rig layer). Silent, halfsmile.",
+   "honest_note": "No dedicated taunt clip exists in held FIGHT packs (t7_move_bake excludes taunt/win/intro); this is a real clip hold segment, not a named taunt clip."
+  },
+  "jab": {
+   "source": {
+    "pack": "jin_moves.rin.pack.json",
+    "character_file_given": "Jin Kazama (Tekken 7)",
+    "clip_key": "rotsm_302",
+    "t7_source": {
+     "anim": "ygjz_lp00(DVD)",
+     "clip": 302,
+     "decoder": {
+      "function": "TAnimUtils::FromMemory::ParseAnimation0x64 / raw 0xC8 floats",
+      "license": "GPL-3.0",
+      "repo": "https://github.com/Kiloutre/TKMovesets",
+      "tool": "TKMovesets2 (native build, tools/anim/tkmovesets2/native/tkm_bake)"
+     },
+     "file": "jinrotsm.arc (private GRE repo)",
+     "format": "0x64",
+     "frames": 39,
+     "mota_block": 0,
+     "moves": [
+      "Jz_lp00F"
+     ],
+     "sha256": "8963a0fb38335aeaeae3c9c2ffaada73c0970c6b1377a67d19d1072e4f296595"
+    },
+    "fps": 60.0,
+    "inputs": [
+     {
+      "input": "1~t7.jin",
+      "motbin_move": "Jz_lp00F",
+      "motbin_id": 1555,
+      "active_frames": [
+       10,
+       10
+      ],
+      "damage": 7
+     },
+     {
+      "input": "f+1~t7.jin",
+      "motbin_move": "Jz_lp00F",
+      "motbin_id": 1555,
+      "active_frames": [
+       10,
+       10
+      ],
+      "damage": 7
+     },
+     {
+      "input": "f+1,3~t7.jin",
+      "motbin_move": "Jz_narucom_01",
+      "motbin_id": 1568,
+      "active_frames": [
+       10,
+       10
+      ],
+      "damage": 7
+     }
+    ]
+   }
+  },
+  "cross": {
+   "source": {
+    "pack": "ste_moves.pack.json",
+    "character_file_given": "Steve Fox (Tekken 7)",
+    "clip_key": "rotsm_358",
+    "t7_source": {
+     "anim": "ikbo_rp(DVD)",
+     "clip": 358,
+     "decoder": {
+      "function": "TAnimUtils::FromMemory::ParseAnimation0x64 / raw 0xC8 floats",
+      "license": "GPL-3.0",
+      "repo": "https://github.com/Kiloutre/TKMovesets",
+      "tool": "TKMovesets2 (native build, tools/anim/tkmovesets2/native/tkm_bake)"
+     },
+     "file": "sterotsm.arc (private GRE repo)",
+     "format": "0x64",
+     "frames": 42,
+     "mota_block": 0,
+     "moves": [
+      "Uk_rp00"
+     ],
+     "sha256": "b8e4f75cb550c0f7ac445a1e646ae995abe790e49d872d52bf494cae41e38282"
+    },
+    "fps": 60.0,
+    "inputs": [
+     {
+      "input": "2",
+      "motbin_move": "Uk_rp00",
+      "motbin_id": 1653,
+      "active_frames": [
+       12,
+       12
+      ],
+      "damage": 12
+     }
+    ]
+   }
+  },
+  "rush_body_punch": {
+   "source": {
+    "pack": "pau_moves.tou.pack.json",
+    "character_file_given": "Paul Phoenix (Tekken 7)",
+    "clip_key": "rotsm_321",
+    "t7_source": {
+     "anim": "ikpl_rakurai(DVD)",
+     "clip": 321,
+     "decoder": {
+      "function": "TAnimUtils::FromMemory::ParseAnimation0x64 / raw 0xC8 floats",
+      "license": "GPL-3.0",
+      "repo": "https://github.com/Kiloutre/TKMovesets",
+      "tool": "TKMovesets2 (native build, tools/anim/tkmovesets2/native/tkm_bake)"
+     },
+     "file": "paurotsm.arc (private GRE repo)",
+     "format": "0x64",
+     "frames": 58,
+     "mota_block": 0,
+     "moves": [
+      "Pl_midlp"
+     ],
+     "sha256": "e80cafa97c74bf8461781583061218fd2eee1467e8d856533b125f6ca6e70077"
+    },
+    "fps": 60.0,
+    "inputs": [
+     {
+      "input": "f+1+2~t7.paul",
+      "motbin_move": "Pl_midlp",
+      "motbin_id": 1608,
+      "active_frames": [
+       20,
+       21
+      ],
+      "damage": 22
+     },
+     {
+      "input": "1+2,f+1+2~t7.pau",
+      "motbin_move": "Pl_midlp",
+      "motbin_id": 1608,
+      "active_frames": [
+       20,
+       21
+      ],
+      "damage": 22
+     },
+     {
+      "input": "f+1,f+1+2~t7.pau",
+      "motbin_move": "Pl_midlp",
+      "motbin_id": 1608,
+      "active_frames": [
+       20,
+       21
+      ],
+      "damage": 22
+     },
+     {
+      "input": "f+2,f+1+2~t7.pau",
+      "motbin_move": "Pl_midlp",
+      "motbin_id": 1608,
+      "active_frames": [
+       20,
+       21
+      ],
+      "damage": 22
+     }
+    ]
+   }
+  },
+  "kick": {
+   "source": {
+    "pack": "law_moves.pack.json",
+    "character_file_given": "Marshall Law (Tekken 7)",
+    "clip_key": "rotsm_335",
+    "t7_source": {
+     "anim": "amlw_rk(DVD)",
+     "clip": 335,
+     "decoder": {
+      "function": "TAnimUtils::FromMemory::ParseAnimation0x64 / raw 0xC8 floats",
+      "license": "GPL-3.0",
+      "repo": "https://github.com/Kiloutre/TKMovesets",
+      "tool": "TKMovesets2 (native build, tools/anim/tkmovesets2/native/tkm_bake)"
+     },
+     "file": "lawrotsm.arc (private GRE repo)",
+     "format": "0x64",
+     "frames": 64,
+     "mota_block": 0,
+     "moves": [
+      "Lw_rk00"
+     ],
+     "sha256": "91e61e1ff32deb086e47370e59c3f87f6ec3ce7f0e84152964475822525010c2"
+    },
+    "fps": 60.0,
+    "inputs": [
+     {
+      "input": "4~t7.law",
+      "motbin_move": "Lw_rk00",
+      "motbin_id": 1612,
+      "active_frames": [
+       11,
+       11
+      ],
+      "damage": 14
+     }
+    ]
+   }
+  },
+  "block_guard": {
+   "source": {
+    "bank": "common.arc",
+    "clip_index": 312,
+    "clip_key": "common_312",
+    "anim_file_given": "Bco_gurd_hl(DVD)",
+    "move_file_given": "sGrd_AokihR18",
+    "role": "standing high guard reaction (hit-reaction block slot chain)",
+    "baked_source": "western-heart game/assets/anim/t7/hit-reactions/clips.01.json (wh-t7-hit-reaction-pack/1)",
+    "name_source": "dnc move table decode (cape-tekken-bankB-dec19/stage/out/dnc-move-table.csv) common-bank rows"
+   }
+  },
+  "recoil_mid": {
+   "source": {
+    "bank": "common.arc",
+    "clip_index": 310,
+    "clip_key": "common_310",
+    "anim_file_given": "Tco_styoro(DVD)",
+    "move_file_given": "sDm_Aokimid00",
+    "role": "front hit reaction to jin 3 (hit-reaction table rin)",
+    "baked_source": "western-heart game/assets/anim/t7/hit-reactions/clips.01.json (wh-t7-hit-reaction-pack/1)",
+    "name_source": "dnc move table decode (cape-tekken-bankB-dec19/stage/out/dnc-move-table.csv) common-bank rows"
+   }
+  },
+  "recoil_head": {
+   "source": {
+    "bank": "common.arc",
+    "clip_index": 750,
+    "clip_key": "common_750",
+    "anim_file_given": "Tco_y_kaoL(DVD)",
+    "move_file_given": "sDm_IKAO00R",
+    "role": "front hit reaction to 2 (hit-reaction table)",
+    "baked_source": "western-heart game/assets/anim/t7/hit-reactions/clips.01.json (wh-t7-hit-reaction-pack/1)",
+    "name_source": "dnc move table decode (cape-tekken-bankB-dec19/stage/out/dnc-move-table.csv) common-bank rows"
+   }
+  },
+  "closing_stance": {
+   "source": {
+    "pack": "asa_stance.json",
+    "character_file_given": "Alisa Bosconovitch (Tekken 7)",
+    "t7_source": {
+     "file": "asarotsm.arc (private GRE repo)",
+     "sha256": "cd879ae0b2b8acfd4289ec328af7bf15c75b505b6c663dd458221062f648bc92",
+     "mota_block": 0,
+     "clip": 128,
+     "anim": "kmaa_fighting2(DVD)",
+     "format": "0x64",
+     "frames": 550,
+     "moves": [
+      "Story_CmnPostBtlRt_7CS"
+     ],
+     "decoder": {
+      "tool": "TKMovesets2 (native build, tools/anim/tkmovesets2/native/tkm_bake)",
+      "repo": "https://github.com/Kiloutre/TKMovesets",
+      "license": "GPL-3.0",
+      "function": "TAnimUtils::FromMemory::ParseAnimation0x64 / raw 0xC8 floats"
+     }
+    },
+    "fps": 60.0
+   },
+   "use": "relaxed arrogant end stance, read-only borrow"
+  }
+ },
+ "pantera": {
+  "model": "classic_V6_warpfix.glb (round8, 3D only)",
+  "clips": [
+   "neutral",
+   "t3_medium",
+   "t3_heavy",
+   "t3_block",
+   "t3_light",
+   "win_a"
+  ],
+  "renders": "round8 cached layer renders reused (cache/pantera), yaw -65"
+ },
+ "inventory_held_banks": {
+  "local": "cape-tekken-bankB-dec19: dncrotsm.arc + common.arc + kinrotsm.arc (proof) + decoded dnc move table; cape-jones repo production/animation/banks: kinrotsm.arc, dncrotsm.arc, common.arc",
+  "western_heart_baked": "game/assets/anim/t7/<code>/ moves packs + stance + graph-clips + hit-reactions for asa/jin/pau/law/ste/bry etc (0x64 attacks already baked via TKMovesets2; raw 0x64 direct application crumples, baked route is proven path)",
+  "gre": "57 rotsm banks + common held in game-reverse-engineering (per TEKKEN-SHOW-WAVES.md inventory)"
+ },
+ "swap_rule": "Replace any slot source with another baked clip (same wh-anim/1 format) and rerun build; slots are independent. Western Heart moveset untouched."
+}

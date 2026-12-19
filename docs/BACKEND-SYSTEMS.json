@@ -1,0 +1,147 @@
+{
+  "lane": "C",
+  "date": "2026-12-19",
+  "honest_held": {
+    "tekken7": "57 banks, mot tables, pakchunk0 item GLBs, pakchunk1 stage/story/common/mob uassets in game-reverse-engineering",
+    "western_heart": "t7 decoder suite, auto-rig/finger tools, baked show clips, customization parts, wired game JS",
+    "gta6": "saves/layout/catalogue only - NO RAGE code, NO meshes, NO clips, NO solver values",
+    "spawn": "own WGSL engine, purple-lot grade wired Dec19, cape morph ceiling 116"
+  },
+  "rule": "systems/methods only; no GTA/Tekken environment, characters, names, costumes, music ship; 2D is 2D, 3D is 3D",
+  "systems": [
+    {
+      "id": "animation-banks-decoder",
+      "status": "partial",
+      "source_held": "GRE 57 rotsm.arc+common, mot.bin/json; WH t7 decoder suite; baked show clips",
+      "lawful_route": "bake on demand from held banks; fix 0x64 joint frame",
+      "apply_2d": "rig timing/poses, boards start/end",
+      "apply_3d": "retarget Jones/Pantera, Tekken King skeleton for Tekken attires",
+      "gate": "clipmap resolves; side-by-side eye-check; facing gate"
+    },
+    {
+      "id": "frame-data-combat",
+      "status": "partial",
+      "source_held": "teardown schema; WH combat-core wired",
+      "lawful_route": "port schema/state prefixes, own moves",
+      "apply_2d": "hit-stop/smear from frame windows",
+      "apply_3d": "hitbox windows",
+      "gate": "startup/active/recovery measured per move"
+    },
+    {
+      "id": "lighting-grade",
+      "status": "wired-3d/partial-2d",
+      "source_held": "Spawn light.js grade; dojo purple-lot grade; stage rigs in uassets",
+      "lawful_route": "export stage rigs per stage; GTA method only",
+      "apply_2d": "colour script, painted wrap/shadow",
+      "apply_3d": "WGSL grade once in tonemap",
+      "gate": "grade once; suit reads; cape rim separates"
+    },
+    {
+      "id": "god-rays",
+      "status": "partial-proof-dec19",
+      "source_held": "no solver held; brazier practicals in frame",
+      "lawful_route": "own screen-space radial blur WGSL/compositor; Eevee volumetrics beauty",
+      "apply_2d": "additive shaft layer masked by silhouette",
+      "apply_3d": "screen-space pass / depth raymarch",
+      "gate": "source visible; breaks around character; face not washed"
+    },
+    {
+      "id": "occlusion-ao-contact",
+      "status": "partial-proof-dec19",
+      "source_held": "contact ellipse; PhysicsAssets reference",
+      "lawful_route": "own SSAO/GTAO WGSL; 2D cavity from layer order",
+      "apply_2d": "contact shadow core+penumbra; cavity darkening",
+      "apply_3d": "SSAO + contact-hardening shadows",
+      "gate": "feet planted; no blob; clean alpha; no clip window"
+    },
+    {
+      "id": "light-wrap-rim",
+      "status": "partial-proof-dec19",
+      "source_held": "Spawn purple rim 0.32->1.47",
+      "lawful_route": "own edge-band wrap 2D; fresnel+wrap WGSL",
+      "apply_2d": "amber wrap outer, purple rim, inside ink bleed",
+      "apply_3d": "pow(1-NdotV) rim tinted by rig",
+      "gate": "follows silhouette; no square fringe"
+    },
+    {
+      "id": "physics-ragdoll-reaction",
+      "status": "partial",
+      "source_held": "PhysicsAssets; hit-reaction bake; M-Endorphin",
+      "lawful_route": "open physics (Jolt/Rapier class) tuned to teardown shapes",
+      "apply_2d": "sim as drawn reference",
+      "apply_3d": "ragdoll blend KO/wall",
+      "gate": "no slide-through; yaw earned by force"
+    },
+    {
+      "id": "collision-stage-character",
+      "status": "partial",
+      "source_held": "stage wall/break structure; dojo GLB",
+      "lawful_route": "author collision shells per reskinned stage",
+      "apply_2d": "floor line/wall plane, contact anchor",
+      "apply_3d": "capsule vs shell, break triggers",
+      "gate": "penetration measured zero phase"
+    },
+    {
+      "id": "cloth-cape",
+      "status": "partial",
+      "source_held": "cape morphs 116/116 peak21; cloth material instances",
+      "lawful_route": "morph master; XPBD on fitted material",
+      "apply_2d": "rigged cape, sim arcs",
+      "apply_3d": "morph cape Spawn variant37; solver Godot",
+      "gate": "morph<=116; no skin clipping"
+    },
+    {
+      "id": "camera-cutscene",
+      "status": "partial",
+      "source_held": "StoryMode 97 uassets camera not separated; dojo cam arc",
+      "lawful_route": "extract camera tracks; teardown framing",
+      "apply_2d": "layout pan/push",
+      "apply_3d": "fight+cutscene cam",
+      "gate": "both framed at wall; no stage clip"
+    },
+    {
+      "id": "post-tonemap-bloom-fog",
+      "status": "wired-grade/partial",
+      "source_held": "Spawn tonemap/grade/haze; dojo fog filmic",
+      "lawful_route": "own WGSL bloom/fog following grade mix",
+      "apply_2d": "same stack compositor same values",
+      "apply_3d": "WGSL passes",
+      "gate": "post once; no daylight haze at night"
+    },
+    {
+      "id": "streaming-lod-world",
+      "status": "missing-partial",
+      "source_held": "GTA saves/layout/catalogue ONLY, no RAGE/meshes",
+      "lawful_route": "reimplement cell streaming/HLOD own world",
+      "apply_2d": "parallax cards by scene",
+      "apply_3d": "cell load, LOD distance",
+      "gate": "no pop-in proof walk; honest labels"
+    },
+    {
+      "id": "customization-parts",
+      "status": "partial",
+      "source_held": "200 item GLBs; 1980 parts-converted; CI/CCI tables",
+      "lawful_route": "parts by show use, reskin identity items",
+      "apply_2d": "attire rig layers",
+      "apply_3d": "fitted shells same weights",
+      "gate": "equipped=fitted proof worn"
+    },
+    {
+      "id": "input-notation",
+      "status": "partial",
+      "source_held": "4-limb notation teardown; WH input wired",
+      "lawful_route": "port notation own UI art",
+      "apply_2d": "n/a authoring",
+      "apply_3d": "buffer+notation display",
+      "gate": "input log matches startup"
+    }
+  ],
+  "proof": {
+    "still": "proof/backend-proof-still.png",
+    "video": "proof/backend-proof.mp4",
+    "before_after": "proof/backend-proof-before-after.png",
+    "diagnostic": "proof/backend-proof-diagnostic-mask-rays-contact.png",
+    "script": "proof/backend_proof.py",
+    "base_frame": "cape-waves-dec19/laneA/dojo-purple-lot-frame.png (existing, untouched)"
+  }
+}

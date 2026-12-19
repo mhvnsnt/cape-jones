@@ -1,0 +1,630 @@
+{
+ "source_glb": "/home/hatch/workspace/cape-pantera-round8/cape/cape-jones-tripo-rigged-round8.glb",
+ "collider_count": 18,
+ "xpbd": {
+  "substeps": 2,
+  "iterations": 4,
+  "gravity": -9.8,
+  "friction": 0.55,
+  "thickness_m": 0.006,
+  "edges": 48867,
+  "bend_pairs": 39447,
+  "attachment_pinned_verts": 2389,
+  "self_collision": "spatial-hash pairs, bind-neighbour exempt, min dist 12mm"
+ },
+ "idle_pose_metrics_mean": {
+  "idle_default_r7_BEFORE": {
+   "spine_lean_deg": 7.8,
+   "head_y": 1.46,
+   "Left_elbow_interior_deg": 162.08,
+   "Left_upperarm_from_down_deg": 8.14,
+   "Left_forearm_from_down_deg": 18.06,
+   "Left_hand_y": 0.9,
+   "Right_elbow_interior_deg": 161.99,
+   "Right_upperarm_from_down_deg": 8.15,
+   "Right_forearm_from_down_deg": 17.95,
+   "Right_hand_y": 0.9
+  },
+  "idle_default_fixed_AFTER": {
+   "spine_lean_deg": 4.0,
+   "head_y": 1.5,
+   "Left_elbow_interior_deg": 171.6,
+   "Left_upperarm_from_down_deg": 7.23,
+   "Left_forearm_from_down_deg": 10.72,
+   "Left_hand_y": 0.91,
+   "Right_elbow_interior_deg": 171.58,
+   "Right_upperarm_from_down_deg": 7.21,
+   "Right_forearm_from_down_deg": 10.74,
+   "Right_hand_y": 0.91
+  },
+  "idle_r6_clothsim_round8_shown": {
+   "spine_lean_deg": 4.24,
+   "head_y": 1.49,
+   "Left_elbow_interior_deg": 150.63,
+   "Left_upperarm_from_down_deg": 4.98,
+   "Left_forearm_from_down_deg": 25.08,
+   "Left_hand_y": 0.89,
+   "Right_elbow_interior_deg": 152.25,
+   "Right_upperarm_from_down_deg": 5.24,
+   "Right_forearm_from_down_deg": 25.45,
+   "Right_hand_y": 0.94
+  },
+  "walk_campy_OPTION": {
+   "spine_lean_deg": 1.45,
+   "head_y": 1.47,
+   "Left_elbow_interior_deg": 144.17,
+   "Left_upperarm_from_down_deg": 10.12,
+   "Left_forearm_from_down_deg": 29.08,
+   "Left_hand_y": 0.93,
+   "Right_elbow_interior_deg": 151.32,
+   "Right_upperarm_from_down_deg": 11.53,
+   "Right_forearm_from_down_deg": 30.12,
+   "Right_hand_y": 0.91
+  },
+  "walk_default_r7_BEFORE": {
+   "spine_lean_deg": 6.6,
+   "head_y": 1.44,
+   "Left_elbow_interior_deg": 158.38,
+   "Left_upperarm_from_down_deg": 13.71,
+   "Left_forearm_from_down_deg": 24.25,
+   "Left_hand_y": 0.9,
+   "Right_elbow_interior_deg": 158.22,
+   "Right_upperarm_from_down_deg": 14.96,
+   "Right_forearm_from_down_deg": 24.15,
+   "Right_hand_y": 0.9
+  },
+  "walk_default_fixed_AFTER": {
+   "spine_lean_deg": 1.51,
+   "head_y": 1.48,
+   "Left_elbow_interior_deg": 158.38,
+   "Left_upperarm_from_down_deg": 13.71,
+   "Left_forearm_from_down_deg": 24.25,
+   "Left_hand_y": 0.92,
+   "Right_elbow_interior_deg": 158.22,
+   "Right_upperarm_from_down_deg": 14.96,
+   "Right_forearm_from_down_deg": 24.15,
+   "Right_hand_y": 0.92
+  }
+ },
+ "clips": {
+  "idle_default_fixed": {
+   "clip": "idle_default_r7",
+   "pose_fix": "{'idle_fix': True}",
+   "frames": 60,
+   "collider_penetration_shipped_drape": {
+    "all_cape": {
+     "pen_pct": 27.628,
+     "pen_worst_frame_pct": 30.209,
+     "max_depth_mm": 113.3,
+     "mean_clearance_mm": 54.2
+    },
+    "attachment_y>=1.25": {
+     "pen_pct": 29.137,
+     "pen_worst_frame_pct": 31.398,
+     "max_depth_mm": 77.3,
+     "mean_clearance_mm": 29.3
+    },
+    "free_cape": {
+     "pen_pct": 24.318,
+     "pen_worst_frame_pct": 26.803,
+     "max_depth_mm": 113.3,
+     "mean_clearance_mm": 61.0
+    }
+   },
+   "collider_penetration_before": {
+    "all_cape": {
+     "pen_pct": 7.641,
+     "pen_worst_frame_pct": 8.29,
+     "max_depth_mm": 97.8,
+     "mean_clearance_mm": 101.7
+    },
+    "attachment_y>=1.25": {
+     "pen_pct": 35.302,
+     "pen_worst_frame_pct": 37.582,
+     "max_depth_mm": 97.8,
+     "mean_clearance_mm": 17.0
+    },
+    "free_cape": {
+     "pen_pct": 1.182,
+     "pen_worst_frame_pct": 1.912,
+     "max_depth_mm": 40.2,
+     "mean_clearance_mm": 116.5
+    }
+   },
+   "collider_penetration_after": {
+    "all_cape": {
+     "pen_pct": 5.993,
+     "pen_worst_frame_pct": 6.401,
+     "max_depth_mm": 97.8,
+     "mean_clearance_mm": 101.7
+    },
+    "attachment_y>=1.25": {
+     "pen_pct": 28.162,
+     "pen_worst_frame_pct": 30.082,
+     "max_depth_mm": 97.8,
+     "mean_clearance_mm": 18.5
+    },
+    "free_cape": {
+     "pen_pct": 0.0,
+     "pen_worst_frame_pct": 0.005,
+     "max_depth_mm": 2.9,
+     "mean_clearance_mm": 116.3
+    }
+   },
+   "body_signed_dist_attachment_before": {
+    "att_pen_pct": 1.9,
+    "att_max_depth_mm": 83.3,
+    "collar_gap40_pct": 0.09,
+    "collar_mean_sd_mm": 17.6
+   },
+   "body_signed_dist_attachment_after": {
+    "att_pen_pct": 2.75,
+    "att_max_depth_mm": 83.3,
+    "collar_gap40_pct": 0.09,
+    "collar_mean_sd_mm": 17.6
+   },
+   "edge_stretch_last_frame": {
+    "p50": 1.002,
+    "p95": 1.107,
+    "p99": 1.44
+   },
+   "self_collision_pairs_pushed_total": 33741,
+   "contact_verts_mean": 1105.3
+  },
+  "walk_default_fixed": {
+   "clip": "walk_default_r7",
+   "pose_fix": "{'spine_fix': True}",
+   "frames": 33,
+   "collider_penetration_shipped_drape": {
+    "all_cape": {
+     "pen_pct": 26.8,
+     "pen_worst_frame_pct": 36.589,
+     "max_depth_mm": 112.3,
+     "mean_clearance_mm": 29.4
+    },
+    "attachment_y>=1.25": {
+     "pen_pct": 44.253,
+     "pen_worst_frame_pct": 52.863,
+     "max_depth_mm": 88.5,
+     "mean_clearance_mm": 4.2
+    },
+    "free_cape": {
+     "pen_pct": 21.966,
+     "pen_worst_frame_pct": 32.082,
+     "max_depth_mm": 112.3,
+     "mean_clearance_mm": 34.5
+    }
+   },
+   "collider_penetration_before": {
+    "all_cape": {
+     "pen_pct": 11.737,
+     "pen_worst_frame_pct": 12.751,
+     "max_depth_mm": 108.0,
+     "mean_clearance_mm": 249.1
+    },
+    "attachment_y>=1.25": {
+     "pen_pct": 47.636,
+     "pen_worst_frame_pct": 55.356,
+     "max_depth_mm": 108.0,
+     "mean_clearance_mm": -0.8
+    },
+    "free_cape": {
+     "pen_pct": 5.285,
+     "pen_worst_frame_pct": 7.038,
+     "max_depth_mm": 89.9,
+     "mean_clearance_mm": 284.2
+    }
+   },
+   "collider_penetration_after": {
+    "all_cape": {
+     "pen_pct": 6.242,
+     "pen_worst_frame_pct": 7.53,
+     "max_depth_mm": 108.0,
+     "mean_clearance_mm": 250.2
+    },
+    "attachment_y>=1.25": {
+     "pen_pct": 29.333,
+     "pen_worst_frame_pct": 35.388,
+     "max_depth_mm": 108.0,
+     "mean_clearance_mm": 4.9
+    },
+    "free_cape": {
+     "pen_pct": 0.014,
+     "pen_worst_frame_pct": 0.101,
+     "max_depth_mm": 18.9,
+     "mean_clearance_mm": 285.2
+    }
+   },
+   "body_signed_dist_attachment_before": {
+    "att_pen_pct": 2.36,
+    "att_max_depth_mm": 83.1,
+    "collar_gap40_pct": 1.23,
+    "collar_mean_sd_mm": 18.3
+   },
+   "body_signed_dist_attachment_after": {
+    "att_pen_pct": 4.7,
+    "att_max_depth_mm": 97.2,
+    "collar_gap40_pct": 1.23,
+    "collar_mean_sd_mm": 18.3
+   },
+   "edge_stretch_last_frame": {
+    "p50": 1.001,
+    "p95": 1.181,
+    "p99": 1.957
+   },
+   "self_collision_pairs_pushed_total": 21089,
+   "contact_verts_mean": 1639.3
+  },
+  "talk_gesture_r7": {
+   "clip": "talk_gesture_r7",
+   "pose_fix": "{}",
+   "frames": 60,
+   "collider_penetration_shipped_drape": {
+    "all_cape": {
+     "pen_pct": 11.079,
+     "pen_worst_frame_pct": 16.962,
+     "max_depth_mm": 112.8,
+     "mean_clearance_mm": 91.7
+    },
+    "attachment_y>=1.25": {
+     "pen_pct": 33.638,
+     "pen_worst_frame_pct": 59.984,
+     "max_depth_mm": 112.8,
+     "mean_clearance_mm": 14.0
+    },
+    "free_cape": {
+     "pen_pct": 5.79,
+     "pen_worst_frame_pct": 12.346,
+     "max_depth_mm": 63.0,
+     "mean_clearance_mm": 104.7
+    }
+   },
+   "collider_penetration_before": {
+    "all_cape": {
+     "pen_pct": 11.079,
+     "pen_worst_frame_pct": 16.962,
+     "max_depth_mm": 112.8,
+     "mean_clearance_mm": 91.7
+    },
+    "attachment_y>=1.25": {
+     "pen_pct": 33.638,
+     "pen_worst_frame_pct": 59.984,
+     "max_depth_mm": 112.8,
+     "mean_clearance_mm": 14.0
+    },
+    "free_cape": {
+     "pen_pct": 5.79,
+     "pen_worst_frame_pct": 12.346,
+     "max_depth_mm": 63.0,
+     "mean_clearance_mm": 104.7
+    }
+   },
+   "collider_penetration_after": {
+    "all_cape": {
+     "pen_pct": 5.548,
+     "pen_worst_frame_pct": 6.817,
+     "max_depth_mm": 112.8,
+     "mean_clearance_mm": 93.3
+    },
+    "attachment_y>=1.25": {
+     "pen_pct": 26.041,
+     "pen_worst_frame_pct": 32.037,
+     "max_depth_mm": 112.8,
+     "mean_clearance_mm": 16.6
+    },
+    "free_cape": {
+     "pen_pct": 0.046,
+     "pen_worst_frame_pct": 0.954,
+     "max_depth_mm": 39.4,
+     "mean_clearance_mm": 106.3
+    }
+   },
+   "body_signed_dist_attachment_before": {
+    "att_pen_pct": 1.37,
+    "att_max_depth_mm": 109.6,
+    "collar_gap40_pct": 1.61,
+    "collar_mean_sd_mm": 16.6
+   },
+   "body_signed_dist_attachment_after": {
+    "att_pen_pct": 4.04,
+    "att_max_depth_mm": 109.6,
+    "collar_gap40_pct": 1.61,
+    "collar_mean_sd_mm": 16.6
+   },
+   "edge_stretch_last_frame": {
+    "p50": 1.005,
+    "p95": 1.344,
+    "p99": 2.737
+   },
+   "self_collision_pairs_pushed_total": 51602,
+   "contact_verts_mean": 1308.9
+  },
+  "wave_r7": {
+   "clip": "wave_r7",
+   "pose_fix": "{}",
+   "frames": 60,
+   "collider_penetration_shipped_drape": {
+    "all_cape": {
+     "pen_pct": 10.791,
+     "pen_worst_frame_pct": 18.677,
+     "max_depth_mm": 112.8,
+     "mean_clearance_mm": 105.7
+    },
+    "attachment_y>=1.25": {
+     "pen_pct": 37.614,
+     "pen_worst_frame_pct": 65.25,
+     "max_depth_mm": 112.8,
+     "mean_clearance_mm": 10.3
+    },
+    "free_cape": {
+     "pen_pct": 6.372,
+     "pen_worst_frame_pct": 14.524,
+     "max_depth_mm": 77.1,
+     "mean_clearance_mm": 119.5
+    }
+   },
+   "collider_penetration_before": {
+    "all_cape": {
+     "pen_pct": 10.791,
+     "pen_worst_frame_pct": 18.677,
+     "max_depth_mm": 112.8,
+     "mean_clearance_mm": 105.7
+    },
+    "attachment_y>=1.25": {
+     "pen_pct": 37.614,
+     "pen_worst_frame_pct": 65.25,
+     "max_depth_mm": 112.8,
+     "mean_clearance_mm": 10.3
+    },
+    "free_cape": {
+     "pen_pct": 6.372,
+     "pen_worst_frame_pct": 14.524,
+     "max_depth_mm": 77.1,
+     "mean_clearance_mm": 119.5
+    }
+   },
+   "collider_penetration_after": {
+    "all_cape": {
+     "pen_pct": 4.626,
+     "pen_worst_frame_pct": 6.957,
+     "max_depth_mm": 112.8,
+     "mean_clearance_mm": 107.7
+    },
+    "attachment_y>=1.25": {
+     "pen_pct": 21.696,
+     "pen_worst_frame_pct": 32.695,
+     "max_depth_mm": 112.8,
+     "mean_clearance_mm": 15.3
+    },
+    "free_cape": {
+     "pen_pct": 0.05,
+     "pen_worst_frame_pct": 0.458,
+     "max_depth_mm": 49.5,
+     "mean_clearance_mm": 121.6
+    }
+   },
+   "body_signed_dist_attachment_before": {
+    "att_pen_pct": 0.95,
+    "att_max_depth_mm": 65.9,
+    "collar_gap40_pct": 1.17,
+    "collar_mean_sd_mm": 19.0
+   },
+   "body_signed_dist_attachment_after": {
+    "att_pen_pct": 4.92,
+    "att_max_depth_mm": 112.1,
+    "collar_gap40_pct": 1.17,
+    "collar_mean_sd_mm": 19.0
+   },
+   "edge_stretch_last_frame": {
+    "p50": 1.003,
+    "p95": 1.588,
+    "p99": 3.896
+   },
+   "self_collision_pairs_pushed_total": 25296,
+   "contact_verts_mean": 1391.8
+  },
+  "run_r7": {
+   "clip": "run_r7",
+   "pose_fix": "{}",
+   "frames": 46,
+   "collider_penetration_shipped_drape": {
+    "all_cape": {
+     "pen_pct": 11.937,
+     "pen_worst_frame_pct": 16.766,
+     "max_depth_mm": 96.5,
+     "mean_clearance_mm": 169.8
+    },
+    "attachment_y>=1.25": {
+     "pen_pct": 38.184,
+     "pen_worst_frame_pct": 50.17,
+     "max_depth_mm": 96.5,
+     "mean_clearance_mm": 9.9
+    },
+    "free_cape": {
+     "pen_pct": 6.012,
+     "pen_worst_frame_pct": 11.764,
+     "max_depth_mm": 89.9,
+     "mean_clearance_mm": 193.5
+    }
+   },
+   "collider_penetration_before": {
+    "all_cape": {
+     "pen_pct": 11.937,
+     "pen_worst_frame_pct": 16.766,
+     "max_depth_mm": 96.5,
+     "mean_clearance_mm": 169.8
+    },
+    "attachment_y>=1.25": {
+     "pen_pct": 38.184,
+     "pen_worst_frame_pct": 50.17,
+     "max_depth_mm": 96.5,
+     "mean_clearance_mm": 9.9
+    },
+    "free_cape": {
+     "pen_pct": 6.012,
+     "pen_worst_frame_pct": 11.764,
+     "max_depth_mm": 89.9,
+     "mean_clearance_mm": 193.5
+    }
+   },
+   "collider_penetration_after": {
+    "all_cape": {
+     "pen_pct": 6.261,
+     "pen_worst_frame_pct": 7.454,
+     "max_depth_mm": 96.5,
+     "mean_clearance_mm": 172.4
+    },
+    "attachment_y>=1.25": {
+     "pen_pct": 29.418,
+     "pen_worst_frame_pct": 35.029,
+     "max_depth_mm": 96.5,
+     "mean_clearance_mm": 13.3
+    },
+    "free_cape": {
+     "pen_pct": 0.002,
+     "pen_worst_frame_pct": 0.014,
+     "max_depth_mm": 10.7,
+     "mean_clearance_mm": 196.3
+    }
+   },
+   "body_signed_dist_attachment_before": {
+    "att_pen_pct": 1.15,
+    "att_max_depth_mm": 79.0,
+    "collar_gap40_pct": 0.28,
+    "collar_mean_sd_mm": 15.2
+   },
+   "body_signed_dist_attachment_after": {
+    "att_pen_pct": 2.3,
+    "att_max_depth_mm": 121.6,
+    "collar_gap40_pct": 0.28,
+    "collar_mean_sd_mm": 15.2
+   },
+   "edge_stretch_last_frame": {
+    "p50": 0.999,
+    "p95": 1.681,
+    "p99": 5.769
+   },
+   "self_collision_pairs_pushed_total": 29530,
+   "contact_verts_mean": 1141.6
+  },
+  "walk_campy_OPTION": {
+   "clip": "campy walk",
+   "pose_fix": "{}",
+   "frames": 33,
+   "collider_penetration_shipped_drape": {
+    "all_cape": {
+     "pen_pct": 9.182,
+     "pen_worst_frame_pct": 11.448,
+     "max_depth_mm": 100.2,
+     "mean_clearance_mm": 230.4
+    },
+    "attachment_y>=1.25": {
+     "pen_pct": 38.164,
+     "pen_worst_frame_pct": 48.634,
+     "max_depth_mm": 100.2,
+     "mean_clearance_mm": 7.8
+    },
+    "free_cape": {
+     "pen_pct": 3.211,
+     "pen_worst_frame_pct": 4.658,
+     "max_depth_mm": 89.7,
+     "mean_clearance_mm": 262.4
+    }
+   },
+   "collider_penetration_before": {
+    "all_cape": {
+     "pen_pct": 9.182,
+     "pen_worst_frame_pct": 11.448,
+     "max_depth_mm": 100.2,
+     "mean_clearance_mm": 230.4
+    },
+    "attachment_y>=1.25": {
+     "pen_pct": 38.164,
+     "pen_worst_frame_pct": 48.634,
+     "max_depth_mm": 100.2,
+     "mean_clearance_mm": 7.8
+    },
+    "free_cape": {
+     "pen_pct": 3.211,
+     "pen_worst_frame_pct": 4.658,
+     "max_depth_mm": 89.7,
+     "mean_clearance_mm": 262.4
+    }
+   },
+   "collider_penetration_after": {
+    "all_cape": {
+     "pen_pct": 5.976,
+     "pen_worst_frame_pct": 7.577,
+     "max_depth_mm": 100.2,
+     "mean_clearance_mm": 231.1
+    },
+    "attachment_y>=1.25": {
+     "pen_pct": 28.083,
+     "pen_worst_frame_pct": 35.607,
+     "max_depth_mm": 100.2,
+     "mean_clearance_mm": 11.6
+    },
+    "free_cape": {
+     "pen_pct": 0.003,
+     "pen_worst_frame_pct": 0.014,
+     "max_depth_mm": 19.4,
+     "mean_clearance_mm": 263.0
+    }
+   },
+   "body_signed_dist_attachment_before": {
+    "att_pen_pct": 1.08,
+    "att_max_depth_mm": 79.4,
+    "collar_gap40_pct": 0.26,
+    "collar_mean_sd_mm": 16.4
+   },
+   "body_signed_dist_attachment_after": {
+    "att_pen_pct": 2.85,
+    "att_max_depth_mm": 91.2,
+    "collar_gap40_pct": 0.26,
+    "collar_mean_sd_mm": 16.4
+   },
+   "edge_stretch_last_frame": {
+    "p50": 1.001,
+    "p95": 1.222,
+    "p99": 3.223
+   },
+   "self_collision_pairs_pushed_total": 26365,
+   "contact_verts_mean": 1074.3
+  }
+ },
+ "glb_variant": {
+  "animations": 79,
+  "new_clips": [
+   "idle_default_fixed_dec19",
+   "walk_default_fixed_dec19",
+   "walk_campy_bent_arms_OPTION_dec19"
+  ],
+  "idle_default_fixed_dec19_pose": {
+   "spine_lean_deg": 4.28,
+   "head_y": 1.497,
+   "Left_elbow_interior_deg": 171.7,
+   "Left_upperarm_from_down_deg": 7.2,
+   "Left_forearm_from_down_deg": 10.7,
+   "Left_hand_y": 0.906,
+   "Right_elbow_interior_deg": 171.6,
+   "Right_upperarm_from_down_deg": 7.2,
+   "Right_forearm_from_down_deg": 10.7,
+   "Right_hand_y": 0.915
+  },
+  "walk_default_fixed_dec19_pose": {
+   "spine_lean_deg": 1.08,
+   "head_y": 1.484,
+   "Left_elbow_interior_deg": 161.4,
+   "Left_upperarm_from_down_deg": 9.2,
+   "Left_forearm_from_down_deg": 20.8,
+   "Left_hand_y": 0.908,
+   "Right_elbow_interior_deg": 154.3,
+   "Right_upperarm_from_down_deg": 14.0,
+   "Right_forearm_from_down_deg": 35.1,
+   "Right_hand_y": 0.939
+  },
+  "bytes": 46908280,
+  "sha256": "611448913a79753e4aab05871f6f08446ff51578c524593d61f22c146a599d60"
+ },
+ "elapsed_s": 929
+}

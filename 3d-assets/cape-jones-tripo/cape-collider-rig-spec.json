@@ -1,0 +1,366 @@
+{
+ "source_glb": "/home/hatch/workspace/cape-pantera-round8/cape/cape-jones-tripo-rigged-round8.glb",
+ "method": "capsule/sphere per bone; radius = percentile of distance from dominantly-weighted body verts to bind bone segment + margin; torso lower percentile so cape is not floated off the back",
+ "colliders": [
+  {
+   "name": "head",
+   "type": "sphere",
+   "bone_a": "Head",
+   "bone_b": null,
+   "radius_m": 0.0989,
+   "radius_x_m": 0.0989,
+   "radius_z_m": 0.0989,
+   "measured_from_verts": 14734,
+   "bind_a": [
+    -0.0,
+    1.605,
+    0.0
+   ],
+   "bind_b": [
+    -0.0,
+    1.605,
+    0.0
+   ]
+  },
+  {
+   "name": "neck",
+   "type": "capsule",
+   "bone_a": "Neck",
+   "bone_b": "Head",
+   "radius_m": 0.0559,
+   "radius_x_m": 0.0559,
+   "radius_z_m": 0.0559,
+   "measured_from_verts": 3424,
+   "bind_a": [
+    -0.0004,
+    1.4113,
+    -0.0071
+   ],
+   "bind_b": [
+    -0.0,
+    1.515,
+    0.0
+   ]
+  },
+  {
+   "name": "chest",
+   "type": "elliptical_capsule",
+   "bone_a": "Spine1",
+   "bone_b": "Spine2",
+   "radius_m": 0.1134,
+   "radius_x_m": 0.1672,
+   "radius_z_m": 0.1134,
+   "measured_from_verts": 2675,
+   "bind_a": [
+    -0.0004,
+    1.213,
+    -0.0871
+   ],
+   "bind_b": [
+    -0.0004,
+    1.3063,
+    -0.0628
+   ]
+  },
+  {
+   "name": "abdomen",
+   "type": "elliptical_capsule",
+   "bone_a": "Spine",
+   "bone_b": "Spine1",
+   "radius_m": 0.1134,
+   "radius_x_m": 0.1601,
+   "radius_z_m": 0.1134,
+   "measured_from_verts": 2062,
+   "bind_a": [
+    -0.0004,
+    1.1313,
+    -0.0964
+   ],
+   "bind_b": [
+    -0.0004,
+    1.213,
+    -0.0871
+   ]
+  },
+  {
+   "name": "pelvis",
+   "type": "elliptical_capsule",
+   "bone_a": "Hips",
+   "bone_b": "Spine",
+   "radius_m": 0.0972,
+   "radius_x_m": 0.1463,
+   "radius_z_m": 0.0972,
+   "measured_from_verts": 2581,
+   "bind_a": [
+    -0.0004,
+    1.0613,
+    -0.0391
+   ],
+   "bind_b": [
+    -0.0004,
+    1.1313,
+    -0.0964
+   ]
+  },
+  {
+   "name": "pelvis_bar",
+   "type": "capsule",
+   "bone_a": "LeftUpLeg",
+   "bone_b": "RightUpLeg",
+   "radius_m": 0.0836,
+   "radius_x_m": 0.0836,
+   "radius_z_m": 0.0836,
+   "measured_from_verts": 1428,
+   "bind_a": [
+    -0.0966,
+    1.0086,
+    -0.0288
+   ],
+   "bind_b": [
+    0.0991,
+    1.0086,
+    -0.0266
+   ]
+  },
+  {
+   "name": "shoulder_L",
+   "type": "sphere",
+   "bone_a": "LeftArm",
+   "bone_b": null,
+   "radius_m": 0.0774,
+   "radius_x_m": 0.0774,
+   "radius_z_m": 0.0774,
+   "measured_from_verts": 793,
+   "bind_a": [
+    -0.3128,
+    1.3631,
+    -0.0435
+   ],
+   "bind_b": [
+    -0.3128,
+    1.3631,
+    -0.0435
+   ]
+  },
+  {
+   "name": "shoulder_R",
+   "type": "sphere",
+   "bone_a": "RightArm",
+   "bone_b": null,
+   "radius_m": 0.0774,
+   "radius_x_m": 0.0774,
+   "radius_z_m": 0.0774,
+   "measured_from_verts": 862,
+   "bind_a": [
+    0.3113,
+    1.3615,
+    -0.0426
+   ],
+   "bind_b": [
+    0.3113,
+    1.3615,
+    -0.0426
+   ]
+  },
+  {
+   "name": "upperarm_L",
+   "type": "capsule",
+   "bone_a": "LeftArm",
+   "bone_b": "LeftForeArm",
+   "radius_m": 0.0645,
+   "radius_x_m": 0.0645,
+   "radius_z_m": 0.0645,
+   "measured_from_verts": 1037,
+   "bind_a": [
+    -0.3128,
+    1.3631,
+    -0.0435
+   ],
+   "bind_b": [
+    -0.5268,
+    1.368,
+    -0.0582
+   ]
+  },
+  {
+   "name": "upperarm_R",
+   "type": "capsule",
+   "bone_a": "RightArm",
+   "bone_b": "RightForeArm",
+   "radius_m": 0.0645,
+   "radius_x_m": 0.0645,
+   "radius_z_m": 0.0645,
+   "measured_from_verts": 1072,
+   "bind_a": [
+    0.3113,
+    1.3615,
+    -0.0426
+   ],
+   "bind_b": [
+    0.5253,
+    1.3677,
+    -0.0577
+   ]
+  },
+  {
+   "name": "forearm_L",
+   "type": "capsule",
+   "bone_a": "LeftForeArm",
+   "bone_b": "LeftHand",
+   "radius_m": 0.0559,
+   "radius_x_m": 0.0559,
+   "radius_z_m": 0.0559,
+   "measured_from_verts": 1807,
+   "bind_a": [
+    -0.5268,
+    1.368,
+    -0.0582
+   ],
+   "bind_b": [
+    -0.7128,
+    1.3722,
+    -0.071
+   ]
+  },
+  {
+   "name": "forearm_R",
+   "type": "capsule",
+   "bone_a": "RightForeArm",
+   "bone_b": "RightHand",
+   "radius_m": 0.0559,
+   "radius_x_m": 0.0559,
+   "radius_z_m": 0.0559,
+   "measured_from_verts": 1693,
+   "bind_a": [
+    0.5253,
+    1.3677,
+    -0.0577
+   ],
+   "bind_b": [
+    0.7113,
+    1.3731,
+    -0.0708
+   ]
+  },
+  {
+   "name": "hand_L",
+   "type": "capsule",
+   "bone_a": "LeftHand",
+   "bone_b": "LeftHandMiddle1",
+   "radius_m": 0.0447,
+   "radius_x_m": 0.0447,
+   "radius_z_m": 0.0447,
+   "measured_from_verts": 152,
+   "bind_a": [
+    -0.7128,
+    1.3722,
+    -0.071
+   ],
+   "bind_b": [
+    -0.8517,
+    1.3722,
+    -0.071
+   ]
+  },
+  {
+   "name": "hand_R",
+   "type": "capsule",
+   "bone_a": "RightHand",
+   "bone_b": "RightHandMiddle1",
+   "radius_m": 0.0447,
+   "radius_x_m": 0.0447,
+   "radius_z_m": 0.0447,
+   "measured_from_verts": 137,
+   "bind_a": [
+    0.7113,
+    1.3731,
+    -0.0708
+   ],
+   "bind_b": [
+    0.852,
+    1.3731,
+    -0.0708
+   ]
+  },
+  {
+   "name": "thigh_L",
+   "type": "capsule",
+   "bone_a": "LeftUpLeg",
+   "bone_b": "LeftLeg",
+   "radius_m": 0.0903,
+   "radius_x_m": 0.0903,
+   "radius_z_m": 0.0903,
+   "measured_from_verts": 2327,
+   "bind_a": [
+    -0.0966,
+    1.0086,
+    -0.0288
+   ],
+   "bind_b": [
+    -0.1104,
+    0.5751,
+    -0.0894
+   ]
+  },
+  {
+   "name": "thigh_R",
+   "type": "capsule",
+   "bone_a": "RightUpLeg",
+   "bone_b": "RightLeg",
+   "radius_m": 0.0903,
+   "radius_x_m": 0.0903,
+   "radius_z_m": 0.0903,
+   "measured_from_verts": 2413,
+   "bind_a": [
+    0.0991,
+    1.0086,
+    -0.0266
+   ],
+   "bind_b": [
+    0.1103,
+    0.5755,
+    -0.0894
+   ]
+  },
+  {
+   "name": "shin_L",
+   "type": "capsule",
+   "bone_a": "LeftLeg",
+   "bone_b": "LeftFoot",
+   "radius_m": 0.0774,
+   "radius_x_m": 0.0774,
+   "radius_z_m": 0.0774,
+   "measured_from_verts": 2742,
+   "bind_a": [
+    -0.1104,
+    0.5751,
+    -0.0894
+   ],
+   "bind_b": [
+    -0.1366,
+    0.1322,
+    -0.0312
+   ]
+  },
+  {
+   "name": "shin_R",
+   "type": "capsule",
+   "bone_a": "RightLeg",
+   "bone_b": "RightFoot",
+   "radius_m": 0.0774,
+   "radius_x_m": 0.0774,
+   "radius_z_m": 0.0774,
+   "measured_from_verts": 2799,
+   "bind_a": [
+    0.1103,
+    0.5755,
+    -0.0894
+   ],
+   "bind_b": [
+    0.1364,
+    0.1322,
+    -0.0312
+   ]
+  }
+ ]
+}
