@@ -1,0 +1,56 @@
+{
+ "rest_silhouette_iou": 0.9526,
+ "rest_mean_abs_diff_inside_silhouette": 10.5,
+ "rest_px_diff_gt40_frac": 0.0692,
+ "pieces": {
+  "boot_L.png": {
+   "alpha_fill_ratio": 0.508
+  },
+  "boot_R.png": {
+   "alpha_fill_ratio": 0.498
+  },
+  "forearm_L.png": {
+   "alpha_fill_ratio": 0.764
+  },
+  "forearm_R.png": {
+   "alpha_fill_ratio": 0.756
+  },
+  "hand_L.png": {
+   "alpha_fill_ratio": 0.78
+  },
+  "hand_R.png": {
+   "alpha_fill_ratio": 0.782
+  },
+  "head.png": {
+   "alpha_fill_ratio": 0.78
+  },
+  "neck.png": {
+   "alpha_fill_ratio": 0.602
+  },
+  "pelvis.png": {
+   "alpha_fill_ratio": 0.837
+  },
+  "shin_L.png": {
+   "alpha_fill_ratio": 0.761
+  },
+  "shin_R.png": {
+   "alpha_fill_ratio": 0.755
+  },
+  "thigh_L.png": {
+   "alpha_fill_ratio": 0.772
+  },
+  "thigh_R.png": {
+   "alpha_fill_ratio": 0.768
+  },
+  "torso.png": {
+   "alpha_fill_ratio": 0.918
+  },
+  "upper_arm_L.png": {
+   "alpha_fill_ratio": 0.629
+  },
+  "upper_arm_R.png": {
+   "alpha_fill_ratio": 0.629
+  }
+ },
+ "pass": true
+}
