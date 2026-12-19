@@ -35,3 +35,8 @@ For Pantera: the Gumball way and how this pipeline raises it is listed in `READM
 - Test shot 01 lighting: the first composite read muddy, so a warm bounce light from the camera side was added to the render and the grade was lifted. 8 s, 192 frames at 24 fps; Pantera animated on twos, Jones on the 2D clean rig, Jones reaction close-up at 5.4 to 6.7 s while Pantera changes clothes off frame.
 - Leopard King's show export took over 30 minutes because the decimate was left as a live modifier and re-evaluated on every sampled frame of all 29 clips. The builder now applies it once before export and writes the report before the export, so a slow export can't leave the gate without data.
 - Proof sheets (`tools/show/pantera/proof_sheets.py`): six-attire lineup, full-body motion strip, test-shot contact sheet.
+
+
+## Round 3 — Dec 18, 2026 (Marq: get to 100%, stop listing)
+
+See ROUND3-2026-12-18.md. Rig/weights 90->94, motion 85->92, swaps 85->90, composite 60->80; Cape Tripo motion 88->91, mouth/blinks 85->88. Proof videos in production/pantera-show/ and 3d-assets/cape-jones-tripo/proof/. Not 100 yet, remaining defects named in ROUND3.
