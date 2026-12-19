@@ -32,11 +32,11 @@ PURPLE = np.array([0.80, 0.68, 1.00])
 def clean_plate(plate):
     """Clone-stamp the ghost rectangle out of plate_nojones (1280x720)."""
     a = np.asarray(plate).astype(np.float32)
-    x0, x1, y0, y1 = 378, 552, 200, 552
+    x0, x1, y0, y1 = 360, 570, 195, 640
     patch = np.empty_like(a[y0:y1, x0:x1])
     # lower asphalt: clone from clean lot to the right; upper barrier/fence:
     # clone from the left. Vertical blend across the asphalt horizon.
-    lower = a[y0:y1, x0 + 222:x1 + 222]
+    lower = a[y0:y1, x0 + 260:x1 + 260]
     upper = a[y0:y1, x0 - 218:x1 - 218]
     ys = np.arange(y0, y1, dtype=np.float32)
     w = np.clip((ys - 252) / 36.0, 0, 1)[:, None, None]
@@ -50,10 +50,11 @@ def clean_plate(plate):
     corr = np.stack([np.convolve(np.pad(corr[:, c], k // 2, mode='edge'),
                                  np.ones(k) / k, 'valid') for c in range(3)], axis=1)
     patch = np.clip(patch + corr[:, None, :], 0, 255)
-    # feathered mask, 20 px ramp
-    my = np.minimum(np.arange(y1 - y0), np.arange(y1 - y0)[::-1]) / 20.0
-    mx = np.minimum(np.arange(x1 - x0), np.arange(x1 - x0)[::-1]) / 20.0
+    # feathered mask, 44 px smoothstep ramp (rect covers baked contact shadow too)
+    my = np.minimum(np.arange(y1 - y0), np.arange(y1 - y0)[::-1]) / 44.0
+    mx = np.minimum(np.arange(x1 - x0), np.arange(x1 - x0)[::-1]) / 44.0
     mask = np.clip(np.minimum(my[:, None], mx[None, :]), 0, 1)[..., None]
+    mask = mask * mask * (3 - 2 * mask)  # smoothstep feather
     a[y0:y1, x0:x1] = a[y0:y1, x0:x1] * (1 - mask) + patch * mask
     return Image.fromarray(a.astype(np.uint8))
 
