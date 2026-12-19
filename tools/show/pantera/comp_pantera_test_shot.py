@@ -16,8 +16,16 @@ Beat (8 s, 24 fps, 192 frames, no dialogue, no on-screen text):
   B3 f161-192 Back to the two-shot: Pantera finishes the win pose, Jones's
               half smile.
 
-python comp_pantera_test_shot.py <renders_dir> <out_dir> [first last]
+python comp_pantera_test_shot.py <renders_dir> <out_dir> [first last] [--grade purple|sodium]
   renders_dir holds shotA/ and shotB/ from render_pantera.py (on twos).
+
+Grade (round 3): purple by default. The shot takes place after the click, so
+the whole lot, Cape Jones AND Pantera go through the approved Purple Lot v4
+colour key (production/2d-parking-lot/clean-rig-cut/color_key.py): keyed
+plate + lamp bloom, key_figure() on both figures, the purple rim, then the
+Level 5 finish. Pantera is rendered toon (cel bands + ink, neutral white
+light) so the key tints him exactly the way it tints the 2D cast.
+"--grade sodium" keeps the round 2 look (orange lot, PBR-lit Pantera).
 """
 import json
 import math
@@ -31,6 +39,10 @@ HERE = os.path.dirname(os.path.abspath(__file__))
 REPO = os.path.abspath(os.path.join(HERE, "..", "..", ".."))
 sys.path.insert(0, os.path.join(REPO, "production", "2d-parking-lot", "clean-rig-cut"))
 import render_clean_rig_cut as cj  # noqa: E402  (2D Cape Jones rig of record)
+import color_key as CK             # noqa: E402  (approved Purple Lot v4 colour key)
+
+GRADE = sys.argv[sys.argv.index("--grade") + 1] if "--grade" in sys.argv else "purple"
+POST_CLICK = 300                   # colour-key frame offset: lamp on and humming
 
 W, H = cj.W, cj.H
 NF = 192
@@ -112,7 +124,11 @@ def place_pantera(out, renders, f, x0, y0, k):
     im = Image.open(path).convert("RGBA")
     s = P_PLATE_PX_PER_M / an["px_per_m"] * k
     im = im.resize((round(im.size[0] * s), round(im.size[1] * s)), Image.LANCZOS)
-    im = ink_outline(grade(im), px=2)
+    if GRADE == "purple":
+        im = cj.rim(CK.key_figure(im, POST_CLICK + f), cj.PURPLE, 1.0, side=-1)
+        im = ink_outline(im, px=2)
+    else:
+        im = ink_outline(grade(im), px=2)
     ox, oy = an["origin_px"][0] * s, an["origin_px"][1] * s
     fx, fy = (P_FEET[0] - x0) * k, (P_FEET[1] - y0) * k
     # 2D contact shadow under his stance, as the 2D cast gets
@@ -126,25 +142,33 @@ def render(f, renders):
     cam = cam_for(f)
     x0, y0, w, h = cj.cam_rect(cam)
     k = W / w
-    out = cj.plate(0.0).crop((round(x0), round(y0), round(x0 + w), round(y0 + h))).resize((W, H), Image.LANCZOS)
+    full = CK.plate_for(cj.plate(0.0), POST_CLICK + f) if GRADE == "purple" else cj.plate(0.0)
+    out = full.crop((round(x0), round(y0), round(x0 + w), round(y0 + h))).resize((W, H), Image.LANCZOS)
     out = out.convert("RGBA")
     # Jones: contact shadow + 2D rig, exactly as the approved Purple Lot cut
     fx, fy = (cj.FEET[0] - x0) * k, (cj.FEET[1] - y0) * k
     sh = Image.new("RGBA", (W, H), (0, 0, 0, 0))
     ImageDraw.Draw(sh).ellipse((fx - 95 * k, fy - 14 * k, fx + 95 * k, fy + 14 * k), fill=(0, 0, 0, 120))
     out.alpha_composite(sh.filter(ImageFilter.GaussianBlur(max(2, 8 * k))))
-    fig = cj.rim(cj.figure(jones_pose(f - ((f - 1) % 2))), SODIUM, 0.55, side=-1)
+    fig = cj.figure(jones_pose(f - ((f - 1) % 2)))
+    if GRADE == "purple":
+        fig = cj.rim(CK.key_figure(fig, POST_CLICK + f), cj.PURPLE, 1.0, side=-1)
+    else:
+        fig = cj.rim(fig, SODIUM, 0.55, side=-1)
     # Pantera stands a step further back than Jones: draw him first
     if cam is CAM:
         place_pantera(out, renders, f, x0, y0, k)
     cj.place_fig(out, fig, k, x0, y0)
+    if GRADE == "purple":
+        return CK.finish(out.convert("RGB"), POST_CLICK + f)
     return out.convert("RGB")
 
 
 def main():
     renders, outd = sys.argv[1], sys.argv[2]
-    a = int(sys.argv[3]) if len(sys.argv) > 3 else 1
-    b = int(sys.argv[4]) if len(sys.argv) > 4 else NF
+    pos = [x for i, x in enumerate(sys.argv) if not x.startswith("--") and sys.argv[i - 1] != "--grade"]
+    a = int(pos[3]) if len(pos) > 3 else 1
+    b = int(pos[4]) if len(pos) > 4 else NF
     os.makedirs(outd, exist_ok=True)
     for f in range(a, b + 1):
         render(f, renders).save(os.path.join(outd, "f%04d.png" % f))

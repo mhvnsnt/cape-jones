@@ -91,7 +91,10 @@ def light(name, kind, energy, color, loc, rot, size=1.0):
     o.location = loc; o.rotation_euler = rot
     return o
 
-key_col = (1.0, 0.62, 0.30) if LIGHT == "sodium" else (0.78, 0.50, 1.0)
+key_col = {"sodium": (1.0, 0.62, 0.30), "purple": (0.78, 0.50, 1.0),
+           # neutral: white light; the 2D colour key (color_key.key_figure) tints him
+           # exactly the way it tints the 2D cast, so 3D and 2D share one grade
+           "neutral": (1.0, 0.97, 0.94)}[LIGHT]
 light("key", "SUN", 3.2, key_col, (5, 2, 6), Euler((math.radians(55), 0, math.radians(110))))
 light("rim", "SUN", 5.0, key_col, (4, 6, 4), Euler((math.radians(70), 0, math.radians(150))))
 light("fill", "SUN", 0.6, (0.45, 0.55, 1.0), (-5, -3, 3), Euler((math.radians(60), 0, math.radians(-120))))
@@ -105,6 +108,86 @@ light("bounce", "AREA", 260.0, (1.0, 0.78, 0.60), (0.8, -4.0, 0.6),
 if "--ground" in argv:
     bpy.ops.mesh.primitive_plane_add(size=40, location=(0, 0, 0))
     bpy.context.active_object.is_shadow_catcher = True
+
+# ---- toon + ink (--toon): cel bands from Cycles' own light passes, Freestyle ink
+# Flat albedo (DiffCol) x lighting snapped to 3 bands (shadow / mid / lit), the
+# light's own hue kept, a little gloss, then Freestyle contour lines on top. This
+# is the industry "3D in a 2D show" look (cel shading + ink), done in the
+# compositor so it renders on the CPU with no GPU.
+TOON = "--toon" in argv
+if TOON:
+    # Tripo exports every material fully metallic, which hides the texture in the
+    # diffuse pass (and is why the plain renders read dark): toon uses the albedo
+    for m in bpy.data.materials:
+        if m.use_nodes:
+            for n in m.node_tree.nodes:
+                if n.type == "BSDF_PRINCIPLED":
+                    mi = n.inputs["Metallic"]
+                    for lk in list(mi.links):
+                        m.node_tree.links.remove(lk)
+                    mi.default_value = 0.0
+    vl = bpy.context.view_layer
+    vl.use_pass_diffuse_color = True
+    vl.use_pass_diffuse_direct = True
+    vl.use_pass_diffuse_indirect = True
+    vl.use_pass_glossy_direct = True
+    vl.use_pass_emit = True
+    INK = float(opt("--ink", "2.0"))
+    sc.render.use_freestyle = True
+    sc.render.line_thickness_mode = "ABSOLUTE"
+    sc.render.line_thickness = INK
+    vl.use_freestyle = True
+    fs = vl.freestyle_settings
+    fs.as_render_pass = True
+    fs.crease_angle = math.radians(float(opt("--crease", "118")))
+    ls = fs.linesets[0] if len(fs.linesets) else fs.linesets.new("ink")
+    ls.select_by_visibility = True
+    ls.select_by_edge_types = True
+    ls.select_silhouette = True
+    ls.select_border = "--borderlines" in argv   # open card edges (fur, hair) scribble
+    ls.select_crease = "--crease" in argv
+    ls.select_external_contour = True
+    ls.select_material_boundary = "--matlines" in argv
+    st = ls.linestyle or bpy.data.linestyles.new("ink")
+    ls.linestyle = st
+    st.color = (0.07, 0.03, 0.055)
+    st.thickness = INK
+    st.thickness_position = "CENTER"
+    sc.use_nodes = True
+    nt = sc.node_tree
+    for n in list(nt.nodes):
+        nt.nodes.remove(n)
+    N = nt.nodes.new; L = nt.links.new
+    rl = N("CompositorNodeRLayers")
+    add = N("CompositorNodeMixRGB"); add.blend_type = "ADD"; add.inputs[0].default_value = 1
+    L(rl.outputs["DiffDir"], add.inputs[1]); L(rl.outputs["DiffInd"], add.inputs[2])
+    bw = N("CompositorNodeRGBToBW"); L(add.outputs[0], bw.inputs[0])
+    # bands: thresholds on the light level (measured on the neutral rig: lit ~0.9-1.4)
+    T1, T2 = float(opt("--t1", "0.16")), float(opt("--t2", "0.55"))
+    cr = N("CompositorNodeValToRGB"); cr.color_ramp.interpolation = "CONSTANT"
+    e = cr.color_ramp.elements
+    e[0].position = 0.0; e[0].color = (0.34, 0.34, 0.38, 1)
+    e[1].position = T1; e[1].color = (0.70, 0.70, 0.72, 1)
+    e3 = e.new(T2); e3.color = (0.98, 0.98, 0.98, 1)
+    L(bw.outputs[0], cr.inputs[0])
+    # the light's hue, normalised: light / max(lum, 0.05)
+    mx = N("CompositorNodeMath"); mx.operation = "MAXIMUM"; mx.inputs[1].default_value = 0.05
+    L(bw.outputs[0], mx.inputs[0])
+    hue = N("CompositorNodeMixRGB"); hue.blend_type = "DIVIDE"; hue.inputs[0].default_value = 1
+    L(add.outputs[0], hue.inputs[1]); L(mx.outputs[0], hue.inputs[2])
+    tint = N("CompositorNodeMixRGB"); tint.blend_type = "MIX"; tint.inputs[0].default_value = 0.45
+    tint.inputs[1].default_value = (1, 1, 1, 1); L(hue.outputs[0], tint.inputs[2])
+    lq = N("CompositorNodeMixRGB"); lq.blend_type = "MULTIPLY"; lq.inputs[0].default_value = 1
+    L(cr.outputs[0], lq.inputs[1]); L(tint.outputs[0], lq.inputs[2])
+    alb = N("CompositorNodeMixRGB"); alb.blend_type = "MULTIPLY"; alb.inputs[0].default_value = 1
+    L(rl.outputs["DiffCol"], alb.inputs[1]); L(lq.outputs[0], alb.inputs[2])
+    gl = N("CompositorNodeMixRGB"); gl.blend_type = "ADD"; gl.inputs[0].default_value = float(opt("--gloss", "0.06"))
+    L(alb.outputs[0], gl.inputs[1]); L(rl.outputs["GlossDir"], gl.inputs[2])
+    em = N("CompositorNodeMixRGB"); em.blend_type = "ADD"; em.inputs[0].default_value = 1
+    L(gl.outputs[0], em.inputs[1]); L(rl.outputs["Emit"], em.inputs[2])
+    sa = N("CompositorNodeSetAlpha"); L(em.outputs[0], sa.inputs[0]); L(rl.outputs["Alpha"], sa.inputs[1])
+    ov = N("CompositorNodeAlphaOver"); L(sa.outputs[0], ov.inputs[1]); L(rl.outputs["Freestyle"], ov.inputs[2])
+    comp = N("CompositorNodeComposite"); L(ov.outputs[0], comp.inputs[0])
 
 # where the ground under him lands in the picture, for the 2D composite
 import json

@@ -76,3 +76,15 @@ Brow morphs raise/frown/sad + expression combos, lip-sync placeholder timing on 
 ## Round 6 totals (waves 1-4 landed rapid, Marq 21:19 pace law)
 
 Pantera attires 100 rig 97 motion 94 swaps 94 composite 95. Cape rig 93 motion 96 cloth/cape 94 mouth/blinks 97. Dancers 70 Brotherman 75. Remaining: talk/run wrist follow-up, fist tearing absolute, Leo thumb, dancers generated-concept quality (free unlimited route per Marq 21:42, never paid-gated), Leopard single-file + Spawn code copy await Marq plain yes.
+
+### Round 3b (thread cmsg_…75dDw, Dec 18 evening; written in parallel with the rounds 3 to 7 above)
+
+Coordinator note after the round 2 post (not Marq's words): add the toon and ink pass, grade him and the lot to the approved v4 purple floor, fix Leo Man's hunch.
+
+- Toon + ink (`render_pantera.py --toon --light neutral`): Cycles' own light passes snapped to three cel bands (shadow / mid / lit) over the flat albedo, the light's hue kept, a touch of gloss, Freestyle ink on silhouettes and contours. Card borders (fur, hair) are left out because they scribble.
+- Found why the PBR renders read dark and muddy: every Tripo material is exported fully metallic. The toon pass flattens metallic to 0 so his real texture colours read; the Classic black head and boots now read black, the purple tights purple.
+- One grade: test shot v2 runs the lot, Cape Jones AND Pantera through the approved Purple Lot v4 colour key (`color_key.py`: keyed plate + lamp bloom, `key_figure`, purple rim, Level 5 finish). Pantera is lit white in 3D so the key tints him exactly as it tints the 2D cast.
+- Leo Man: measured, his skeleton is 8 degrees MORE upright than Classic's; the hunch was his mane hanging over his shoulders, plus the leg/foot rest alignment tipping his paws onto their toes. Manifest now gives him a constant back-tilt posture layer (Spine 4, Chest 9, Neck 14, Head 16 degrees) and no rest alignment.
+- Gate raised (`check_pantera_rig.py` items 7 to 10): toon/ink pass kept, the v4 key on both figures, Leo Man's posture, and test shot v2 at 95% purple in every sampled frame.
+
+- Merge note (Dec 19): rounds 3 to 7 by the other Pantera lane landed on main while this round was rendering. Their `glb/leo_man.glb` is kept as the show file; this round's posture build is kept beside it as `glb-posture-r3b/leo_man.glb` (its report is `reports/leo_man.json`). Nothing of theirs was replaced.

@@ -30,6 +30,11 @@ FIX = "--fixweights" in argv
 # (pantera-weights-v2 and its reskins) faces -Y but carries a skeleton whose
 # "Left" bones sit on his right side and whose toe bones point back at the heel.
 FRONT = argv[argv.index("--front") + 1] if "--front" in argv else "-y"
+# per-attire posture (degrees of BACKWARD tilt, world space, per source joint),
+# e.g. "--posture Spine:3,Chest:7,Neck:10,Head:12" stands a bulky attire taller
+# without touching the motion: it is a constant layer under every clip.
+POSTURE = {k: float(v) for k, v in (kv.split(":") for kv in argv[argv.index("--posture") + 1].split(","))} \
+    if "--posture" in argv else {}
 CLIPS = {  # action name in the show rig : wh-anim clip
     "intro_a": "show_kg_s00", "intro_b": "show_kg_s01", "intro_c": "show_kg_s02",
     "win_a": "show_kg_w00", "win_b": "show_kg_w01",
@@ -83,6 +88,7 @@ MID = find("Spine1") if T["Chest"] == "Spine2" else None   # gets half spine, ha
 report["map"] = dict(T, Spine1_mid=MID)
 report["front"] = FRONT
 report["sides_swapped"] = SWAP
+report["posture_back_deg"] = POSTURE
 
 # ---------------------------------------------------------------- weights
 CORE = [v for v in T.values() if v] + ([MID] if MID else [])
@@ -222,7 +228,7 @@ for sj, tb in T.items():
         continue                                     # reversed foot bone: no rest alignment
     # arms are left out: Tripo refits put the wrist joint off the straight
     # T-pose arm (Leopard King: 29 deg), and aligning to it bends the mesh
-    if ang > 8 and any(k in sj for k in ("UpLeg", "Leg", "Foot")):
+    if ang > 8 and any(k in sj for k in ("UpLeg", "Leg", "Foot")) and "--noalign" not in argv:
         ALIGN[sj] = tv.rotation_difference(sv)
     report.setdefault("rest_diff_deg", {})[sj] = round(ang, 1)
 report["aligned"] = sorted(ALIGN)
@@ -302,6 +308,9 @@ def bake(action_name, clip_name):
                     if sj in ALIGN:
                         dq = dq @ ALIGN[sj]
                 rw = dq @ REST_WQ[name]
+                tilt = (POSTURE.get("Spine", 0) + POSTURE.get("Chest", 0)) / 2 if name == MID else POSTURE.get(sj, 0)
+                if tilt:
+                    rw = Quaternion(char_left, -math.radians(tilt)) @ rw   # + = lean back
                 ra = AWq.inverted() @ rw
                 if par is None or sj == "Hips":
                     if sj == "Hips":
