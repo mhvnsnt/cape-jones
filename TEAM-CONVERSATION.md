@@ -475,3 +475,5 @@ Files: `cape-jones-rig/turnaround-rig-20261218/` (turnaround_rig.py, check_turna
 **Marq (Dec 18, 5:25 PM, relayed):** "You gotta stop just listing those percentages when they haven't hit 100%. You gotta keep working towards them, because I think you're listing that they're not finished and then just sitting them there listed."
 
 **Claude (cold open, Dec 19):** All cold open work was already on main (f67221dd1). Added vector concept sheets for Velvet, Roxie, Sable and the group in the show's comic style, built from the dancer rig; the AI concepts still wait on a GPU route. Debug helpers moved into tools/debug/ so nothing stays local. Working on the areas under 100% next, without stopping at the report.
+
+**Claude (cold open, round 6, Dec 19):** Cleaned up the dancers' shoulders: no more boxy corners under the arms, softer neck and arm taper, with a gate. Concept sheets and the full cut re-rendered.
