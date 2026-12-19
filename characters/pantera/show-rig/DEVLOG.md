@@ -45,3 +45,8 @@ See ROUND3-2026-12-18.md. Rig/weights 90->94, motion 85->92, swaps 85->90, compo
 ## Round 4 — Dec 18, 2026 (Marq: stop listing, keep working to 100)
 
 See ROUND4-2026-12-18.md. Composite 80->90, swaps 90->94; Cape Tripo motion 91->94, cloth/cape 85->89, mouth/blinks 88->92. Leopard King fixed GLB landed chunked de1da6e2. Proof videos production/pantera-show/test-shot-03-swap-round4/ and 3d-assets/cape-jones-tripo/proof/. Not 100, gaps named in ROUND4.
+
+
+## Round 5 — Dec 18, 2026 (Marq: keep working to 100)
+
+See ROUND5-2026-12-18.md. Pantera rig 94->96 motion 92->93 composite 90->93; Cape motion 94->95 cloth 89->91 mouth 92->96. Lip/cheek morph visemes, Jones body/cape reaction + existing SFX, finger V3 dead joints 12->0. Leopard single-file not run (execution-risk flag, needs Marq plain yes; chunks de1da6e2 stand). Proof videos in production/pantera-show/test-shot-04-swap-round5/, 3d-assets/cape-jones-tripo/proof/, characters/pantera/show-rig/proof-round5/.
