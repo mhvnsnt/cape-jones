@@ -95,3 +95,9 @@ then and his actual canon usable look is nowhere close to that anymore."
   Tekken attires: Tekken King skeleton/rig on Tekken skins (ordered,
   pending proof). Facing gate: talking/interacting characters face each
   other unless scene direction says otherwise.
+
+## BROTHERMAN FLA rig v1 (Dec 19, 2026)
+- NOT APPROVED pending owner verdict: clean FLA exploded-sheet rig
+  `production/2d-parking-lot/brotherman-fla/` (owner Dec 19 14:03 CST:
+  stop cutting rig from concept art square crops; clean FLA pieces/sheets
+  all angles Gumball-level). Concept-cut approach rejected for new rig work.
