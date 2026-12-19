@@ -62,7 +62,8 @@ def motion(blend):
 
 
 def main():
-    blend, cut = sys.argv[1], sys.argv[2]
+    args = sys.argv[sys.argv.index("--") + 1:] if "--" in sys.argv else sys.argv[1:]
+    blend, cut = args[0], args[1]
     fails = []
     peak, jaw = motion(blend)
     for n, lim in FL["motion"]["min_deg"].items():
