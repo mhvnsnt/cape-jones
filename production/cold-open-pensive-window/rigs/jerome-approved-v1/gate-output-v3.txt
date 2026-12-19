@@ -1,0 +1,20 @@
+PASS  source sha locked: f69ef9efde9f9022
+PASS  piece count: 16 body + 12 swaps
+PASS  no cap pieces: none named cap
+PASS  parents valid: pelvis root=lower_torso
+PASS  layer pairs: back_hair5<head60<front70
+PASS  head after torso/neck: head z=60
+PASS  pivots measured centres near dots, on alpha: [('neck', 39.2, True), ('head', 0.3, True), ('upper_arm_L', 33.7, True), ('upper_arm_R', 44.7, True), ('forearm_L', 29.7, True), ('forearm_R', 37.5, True), ('thigh_L', 29.2, True), ('thigh_R', 27.8, True), ('calf_L', 7.0, True), ('calf_R', 5.8, True), ('shoe_L', 17.6, True), ('shoe_R', 17.7, True)]
+PASS  clean alpha, no square-crop edges: 0 opaque border px across 28 parts
+PASS  magenta fringe audit: 32/38541 magenta edge px (0.08%)
+PASS  neutral coverage: coverage 0.173, bbox x298-782 y126-1213
+PASS  no alpha touching frame edges: margins L298 R297 T126 B136
+PASS  loafers grounded neutral: sole L y=1211 R y=1213 ground=1215
+PASS  unmoving-plaid leopard only on jacket: 849 pattern px, all inside jacket mask by construction
+PASS  mouth placed: mouth canvas [541. 347.]
+PASS  gold chain/cross in chest: 2442 gold px
+PASS  ROM ends fragments/holes/dark: 18 poses, max frag 1, max holes 1997px, max dark 0.1249
+PASS  HAND/WRIST every frame gap/overlap/pivot (permanent floor): 144 hand-frames, max pivot err 0.0, max gap 0.0px, min overlap 370px, bad=[]
+PASS  proof 72 poses connected, in frame: bad=[]
+
+GATE PASS
