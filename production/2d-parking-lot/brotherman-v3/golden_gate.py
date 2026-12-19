@@ -30,7 +30,7 @@ MAX_STRAIGHT_RUN = 70  # golden dancers max 61 (forearm socket); square partitio
 # partition cuts. They are floored at measured values: may only improve,
 # never worsen, and are owed a golden rebuild from an exploded sheet.
 # Every swap / new piece is hard-gated at MAX_STRAIGHT_RUN, no floor.
-LEGACY_STRAIGHT_FLOOR = {"ThighR": 330, "ThighL": 329, "Torso": 319, "Pelvis": 92}
+LEGACY_STRAIGHT_FLOOR = {"ThighR": 70, "ThighL": 70, "Torso": 70, "Pelvis": 70}  # v2 base heal Dec19: all <=70, no legacy exemption
 MAX_FRINGE_FRAC = 0.02
 MAX_INK_CHANGE_FRAC = 0.03
 HERE = os.path.dirname(os.path.abspath(__file__))

@@ -1,0 +1,34 @@
+== GOLDEN GATE: pieces + swaps ==
+PASS ThighR: border=0 fringe=0.00% crumbs=0 straight_run=52px
+PASS ShinR: border=0 fringe=0.00% crumbs=0 straight_run=36px
+PASS FootR: border=0 fringe=0.00% crumbs=0 straight_run=48px
+PASS ThighL: border=0 fringe=0.00% crumbs=0 straight_run=42px
+PASS ShinL: border=0 fringe=0.00% crumbs=0 straight_run=45px
+PASS FootL: border=0 fringe=0.00% crumbs=0 straight_run=25px
+PASS Torso: border=0 fringe=0.00% crumbs=0 straight_run=57px
+PASS Pelvis: border=0 fringe=0.00% crumbs=0 straight_run=55px
+PASS UpperArmR: border=0 fringe=0.00% crumbs=0 straight_run=21px
+PASS ForearmR: border=0 fringe=0.00% crumbs=0 straight_run=20px
+PASS HandR: border=0 fringe=0.00% crumbs=0 straight_run=26px
+PASS UpperArmL: border=0 fringe=0.00% crumbs=0 straight_run=36px
+PASS ForearmL: border=0 fringe=0.00% crumbs=0 straight_run=23px
+PASS HandL: border=0 fringe=0.00% crumbs=0 straight_run=13px
+PASS Head: border=0 fringe=0.00% crumbs=0 straight_run=28px
+PASS HandL_point: border=0 fringe=0.00% crumbs=0 straight_run=14px
+PASS Head_fullhair: border=0 fringe=0.00% crumbs=0 straight_run=66px
+PASS Head_bandana: border=0 fringe=0.00% crumbs=0 straight_run=25px
+PASS UpperArmL_flex: border=0 fringe=0.00% crumbs=0 straight_run=44px
+PASS ForearmL_flex: border=0 fringe=0.00% crumbs=0 straight_run=23px
+PASS HandL_open: border=0 fringe=0.00% crumbs=0 straight_run=37px
+PASS HandL_grab: border=0 fringe=0.00% crumbs=0 straight_run=13px
+PASS UpperArmR_flex: border=0 fringe=0.00% crumbs=0 straight_run=21px
+PASS ForearmR_flex: border=0 fringe=0.00% crumbs=0 straight_run=20px
+PASS HandR_open: border=0 fringe=0.00% crumbs=0 straight_run=24px
+PASS HandR_grab: border=0 fringe=0.00% crumbs=0 straight_run=17px
+== GOLDEN GATE: no warp/stretch of approved pixels ==
+PASS UpperArmL_flex: approved px changed 2.24% (ink only, max 3%; warp would change ~100%)
+PASS ForearmL_flex: approved px changed 1.79% (ink only, max 3%; warp would change ~100%)
+PASS UpperArmR_flex: approved px changed 2.30% (ink only, max 3%; warp would change ~100%)
+PASS ForearmR_flex: approved px changed 2.08% (ink only, max 3%; warp would change ~100%)
+
+GOLDEN GATE PASS

@@ -6,8 +6,8 @@ Uses only Rig Jones 3 pieces and the round-4 swaps (make_flex_swaps_v3.py):
 flex upper-arm/forearm swaps in the double-bicep pose, HandL/R_open for the
 laugh, HandL/R_grab for the grab. Swap changes crossfade over 8 frames while
 the arms are moving, the way a swap drawing is covered in cutout animation.
-Outputs renders/brotherman-golden-flex-laugh-grab.mp4 and
-proof/golden-flex-laugh-grab-sheet.jpg.
+Outputs renders/brotherman-golden-v2-flex-laugh-grab.mp4 and
+proof/golden-v2-flex-laugh-grab-sheet.jpg.
 """
 import os, sys, math, subprocess, shutil
 import numpy as np
@@ -135,8 +135,8 @@ def main():
             if f == sf:
                 thumb = im.convert("RGB"); thumb.thumbnail((440, 600))
                 sheet.paste(thumb, (i * 450 + 5, 34)); d.text((i * 450 + 12, 10), label, fill=(255, 255, 255))
-    sheet.save(os.path.join(proof_dir, "golden-flex-laugh-grab-sheet.jpg"), quality=88)
-    mp4 = os.path.join(out_dir, "brotherman-golden-flex-laugh-grab.mp4")
+    sheet.save(os.path.join(proof_dir, "golden-v2-flex-laugh-grab-sheet.jpg"), quality=88)
+    mp4 = os.path.join(out_dir, "brotherman-golden-v2-flex-laugh-grab.mp4")
     subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-framerate", str(FPS),
                     "-i", os.path.join(tmp, "f%04d.png"), "-c:v", "libx264",
                     "-pix_fmt", "yuv420p", "-crf", "18", mp4], check=True)
