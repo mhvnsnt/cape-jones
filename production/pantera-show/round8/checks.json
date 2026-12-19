@@ -1,0 +1,101 @@
+{
+ "pantera_glb": {
+  "classic": "/home/hatch/workspace/cape-pantera-round8/pantera/out/classic_V6_warpfix.glb",
+  "snow_leopard": "/home/hatch/workspace/cape-pantera-round8/pantera/out/snow_leopard_V6_warpfix.glb",
+  "crimson_rage": "/home/hatch/workspace/cape-pantera-round8/pantera/out/crimson_rage_V6_warpfix.glb",
+  "bronze": "/home/hatch/workspace/cape-pantera-round8/pantera/out/bronze_V6_warpfix.glb",
+  "leo_man": "/home/hatch/workspace/cape-pantera-round7/pantera/out/leo_man_V3_fist_thumb.glb",
+  "leopard_king": "/home/hatch/workspace/cape-pantera-100-dec18/laneA/out/glb/leopard_king.glb"
+ },
+ "pantera_yaw_deg": -65.0,
+ "facing": {
+  "fight neutral": {
+   "mean": -0.901,
+   "toward_jones": true
+  },
+  "fight medium": {
+   "mean": -0.879,
+   "toward_jones": true
+  },
+  "fight heavy": {
+   "mean": -0.854,
+   "toward_jones": true
+  },
+  "fight block": {
+   "mean": -0.776,
+   "toward_jones": true
+  },
+  "fight light": {
+   "mean": -0.891,
+   "toward_jones": true
+  },
+  "fight win": {
+   "mean": -0.605,
+   "toward_jones": true
+  },
+  "swap classic intro": {
+   "mean": -0.735,
+   "toward_jones": true
+  },
+  "swap classic neutral": {
+   "mean": -0.902,
+   "toward_jones": true
+  },
+  "swap leo heavy": {
+   "mean": -0.802,
+   "toward_jones": true
+  },
+  "swap leopard win": {
+   "mean": -0.574,
+   "toward_jones": true
+  },
+  "swap snow block": {
+   "mean": -0.798,
+   "toward_jones": true
+  },
+  "swap crimson medium": {
+   "mean": -0.906,
+   "toward_jones": true
+  },
+  "swap bronze intro": {
+   "mean": -0.954,
+   "toward_jones": true
+  },
+  "swap classic win": {
+   "mean": -0.829,
+   "toward_jones": true
+  }
+ },
+ "contacts": {
+  "58": {
+   "what": "medium kick->Jones chest",
+   "pantera_left_x": 504.0,
+   "jones_cx": 465.0,
+   "jones_right_rel": 197.7
+  },
+  "106": {
+   "what": "heavy kick->Jones chest",
+   "pantera_left_x": 475.0,
+   "jones_cx": 458.0,
+   "jones_right_rel": 121.9
+  },
+  "149": {
+   "what": "Jones punch->Pantera block",
+   "pantera_left_x": 668.0,
+   "jones_cx": 478,
+   "jones_right_rel": 200.9
+  },
+  "191": {
+   "what": "light jab->Jones face",
+   "pantera_left_x": 505.0,
+   "jones_cx": 472,
+   "jones_right_rel": 117.2
+  },
+  "210": {
+   "what": "Jones counter->Pantera block",
+   "pantera_left_x": 663.0,
+   "jones_cx": 472,
+   "jones_right_rel": 200.9
+  }
+ }
+}
