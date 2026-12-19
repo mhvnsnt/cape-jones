@@ -62,3 +62,8 @@ Marq Dec 18 20:52 CST: "That's good but he has to be able to curl all his finger
 ## Round 6 wave 2 — dancers + Brotherman + Duet standard (Dec 18, 2026)
 
 Marq 20:52: dancers Velvet/Roxie/Sable concept art + rigs, more Brotherman rigs, study Duet workflow match speed/quality never lower bar. 21:26 verdict: Velvet bang too low covering nose/face, raise to Roxie level keep curly texture; concept art must reach Cape Jones/Brotherman approved level. Shipped: dance loop video 8s + Brotherman flex/laugh video 8s, concept sheets v1 + group lineup, layered rigs, Brotherman pose rigs, DUET_STANDARD.md, Velvet bang raised in tools/dancers.py. Honest: v1 vector sheets do NOT yet reach Brotherman-concept level, generated concept route paid HF waiting Marq money word, no credits spent. Dancers 70% Brotherman 75% pose-complete.
+
+
+## Round 6 wave 3 — composite Jones arms/legs + clean plate (Dec 18, 2026)
+
+Jones 2D arms/legs reaction from segmented existing plate art (rig-pose material searched, none matched plate scale/grade, transplant would regress): recoil fling, point+brace+jab, both-arms-up punchline, shoulder to 132deg, brace step 42px. Clean lot plate streak residual 6.06->-0.07. Composite 93->95 proof-backed. Video production/pantera-show/test-shot-05-swap-round6/pantera-swap-scene-round6.mp4, existing SFX, owner voice placeholder.
