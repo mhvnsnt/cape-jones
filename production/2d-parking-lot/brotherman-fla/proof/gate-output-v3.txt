@@ -1,0 +1,53 @@
+landmark head: err 0.00px
+landmark neck: err 0.00px
+landmark sh_R: err 0.00px
+landmark sh_L: err 0.00px
+landmark el_R: err 0.00px
+landmark el_L: err 0.00px
+landmark wr_R: err 0.00px
+landmark wr_L: err 0.00px
+landmark waist: err 0.00px
+landmark hip_R: err 0.00px
+landmark hip_L: err 0.00px
+landmark knee_R: err 0.00px
+landmark knee_L: err 0.00px
+landmark ank_R: err 0.00px
+landmark ank_L: err 0.00px
+landmark toe_R: err 0.00px
+landmark toe_L: err 0.00px
+endpoint upper_arm_R->el_R: err 0.00px scale 1.429
+endpoint upper_arm_L->el_L: err 0.00px scale 1.433
+endpoint forearm_R->wr_R: err 0.00px scale 1.324
+endpoint forearm_L->wr_L: err 0.00px scale 1.341
+endpoint thigh_R->knee_R: err 0.00px scale 1.348
+endpoint thigh_L->knee_L: err 0.00px scale 1.350
+endpoint shin_R->ank_R: err 0.00px scale 1.308
+endpoint shin_L->ank_L: err 0.00px scale 1.307
+endpoint boot_R->toe_R: err 0.00px scale 1.038
+endpoint boot_L->toe_L: err 0.00px scale 1.054
+piece boot_L.png: border alpha max 0
+piece boot_R.png: border alpha max 0
+piece forearm_L.png: border alpha max 0
+piece forearm_R.png: border alpha max 0
+piece hand_fist_L.png: border alpha max 0
+piece hand_fist_R.png: border alpha max 0
+piece hand_grab_L.png: border alpha max 0
+piece hand_grab_R.png: border alpha max 0
+piece hand_open_L.png: border alpha max 0
+piece hand_open_R.png: border alpha max 0
+piece hand_point.png: border alpha max 0
+piece head.png: border alpha max 0
+piece head_closed.png: border alpha max 0
+piece head_laugh.png: border alpha max 0
+piece neck.png: border alpha max 0
+piece pelvis.png: border alpha max 0
+piece shin_L.png: border alpha max 0
+piece shin_R.png: border alpha max 0
+piece thigh_L.png: border alpha max 0
+piece thigh_R.png: border alpha max 0
+piece torso.png: border alpha max 0
+piece upper_arm_L.png: border alpha max 0
+piece upper_arm_R.png: border alpha max 0
+walk_right: toes both facing +1, knee swing R -13 L 14
+walk_left: toes both facing -1, knee swing R -14 L 13
+GATE PASS landmark_max_err=0.00px endpoint_max_err=0.00px border=0 anatomy=ok
