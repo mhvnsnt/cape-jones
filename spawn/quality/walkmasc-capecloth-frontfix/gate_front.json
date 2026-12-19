@@ -1,0 +1,439 @@
+{
+ "stats": {
+  "walk_default_r7": {
+   "shoulder_w": {
+    "mean": 0.615,
+    "min": 0.613,
+    "max": 0.616
+   },
+   "elbow_w": {
+    "mean": 0.688,
+    "min": 0.679,
+    "max": 0.692
+   },
+   "wrist_w": {
+    "mean": 0.733,
+    "min": 0.721,
+    "max": 0.74
+   },
+   "Left_ua_abd": {
+    "mean": 10.013,
+    "min": 8.156,
+    "max": 12.3
+   },
+   "Left_fa_abd": {
+    "mean": 8.023,
+    "min": 6.156,
+    "max": 10.3
+   },
+   "Left_elbow_out": {
+    "mean": 0.037,
+    "min": 0.03,
+    "max": 0.045
+   },
+   "Left_wrist_out": {
+    "mean": 0.059,
+    "min": 0.05,
+    "max": 0.07
+   },
+   "Right_ua_abd": {
+    "mean": 10.037,
+    "min": 7.198,
+    "max": 13.3
+   },
+   "Right_fa_abd": {
+    "mean": 8.044,
+    "min": 5.198,
+    "max": 11.3
+   },
+   "Right_elbow_out": {
+    "mean": 0.037,
+    "min": 0.025,
+    "max": 0.047
+   },
+   "Right_wrist_out": {
+    "mean": 0.059,
+    "min": 0.042,
+    "max": 0.071
+   }
+  },
+  "idle_default_r7": {
+   "shoulder_w": {
+    "mean": 0.612,
+    "min": 0.611,
+    "max": 0.612
+   },
+   "elbow_w": {
+    "mean": 0.672,
+    "min": 0.67,
+    "max": 0.674
+   },
+   "wrist_w": {
+    "mean": 0.709,
+    "min": 0.706,
+    "max": 0.713
+   },
+   "Left_ua_abd": {
+    "mean": 8.001,
+    "min": 7.616,
+    "max": 8.504
+   },
+   "Left_fa_abd": {
+    "mean": 6.002,
+    "min": 5.616,
+    "max": 6.504
+   },
+   "Left_elbow_out": {
+    "mean": 0.03,
+    "min": 0.028,
+    "max": 0.032
+   },
+   "Left_wrist_out": {
+    "mean": 0.049,
+    "min": 0.046,
+    "max": 0.052
+   },
+   "Right_ua_abd": {
+    "mean": 7.999,
+    "min": 7.525,
+    "max": 8.513
+   },
+   "Right_fa_abd": {
+    "mean": 5.999,
+    "min": 5.525,
+    "max": 6.514
+   },
+   "Right_elbow_out": {
+    "mean": 0.03,
+    "min": 0.028,
+    "max": 0.032
+   },
+   "Right_wrist_out": {
+    "mean": 0.049,
+    "min": 0.045,
+    "max": 0.052
+   }
+  },
+  "walk_default_masc": {
+   "shoulder_w": {
+    "mean": 0.612,
+    "min": 0.612,
+    "max": 0.612
+   },
+   "elbow_w": {
+    "mean": 0.706,
+    "min": 0.698,
+    "max": 0.719
+   },
+   "wrist_w": {
+    "mean": 0.757,
+    "min": 0.745,
+    "max": 0.775
+   },
+   "Left_ua_abd": {
+    "mean": 13.465,
+    "min": 11.524,
+    "max": 14.569
+   },
+   "Left_fa_abd": {
+    "mean": 10.408,
+    "min": 7.779,
+    "max": 15.475
+   },
+   "Left_elbow_out": {
+    "mean": 0.047,
+    "min": 0.043,
+    "max": 0.054
+   },
+   "Left_wrist_out": {
+    "mean": 0.073,
+    "min": 0.066,
+    "max": 0.082
+   },
+   "Right_ua_abd": {
+    "mean": 13.429,
+    "min": 11.491,
+    "max": 14.535
+   },
+   "Right_fa_abd": {
+    "mean": 10.461,
+    "min": 7.761,
+    "max": 15.447
+   },
+   "Right_elbow_out": {
+    "mean": 0.047,
+    "min": 0.043,
+    "max": 0.054
+   },
+   "Right_wrist_out": {
+    "mean": 0.072,
+    "min": 0.066,
+    "max": 0.082
+   }
+  },
+  "idle_default_masc": {
+   "shoulder_w": {
+    "mean": 0.612,
+    "min": 0.612,
+    "max": 0.612
+   },
+   "elbow_w": {
+    "mean": 0.701,
+    "min": 0.701,
+    "max": 0.701
+   },
+   "wrist_w": {
+    "mean": 0.75,
+    "min": 0.75,
+    "max": 0.75
+   },
+   "Left_ua_abd": {
+    "mean": 12.027,
+    "min": 12.023,
+    "max": 12.034
+   },
+   "Left_fa_abd": {
+    "mean": 8.589,
+    "min": 8.466,
+    "max": 8.719
+   },
+   "Left_elbow_out": {
+    "mean": 0.045,
+    "min": 0.045,
+    "max": 0.045
+   },
+   "Left_wrist_out": {
+    "mean": 0.069,
+    "min": 0.069,
+    "max": 0.069
+   },
+   "Right_ua_abd": {
+    "mean": 11.994,
+    "min": 11.99,
+    "max": 12.001
+   },
+   "Right_fa_abd": {
+    "mean": 8.57,
+    "min": 8.447,
+    "max": 8.7
+   },
+   "Right_elbow_out": {
+    "mean": 0.045,
+    "min": 0.045,
+    "max": 0.045
+   },
+   "Right_wrist_out": {
+    "mean": 0.069,
+    "min": 0.069,
+    "max": 0.069
+   }
+  },
+  "walk": {
+   "shoulder_w": {
+    "mean": 0.612,
+    "min": 0.612,
+    "max": 0.612
+   },
+   "elbow_w": {
+    "mean": 0.706,
+    "min": 0.698,
+    "max": 0.719
+   },
+   "wrist_w": {
+    "mean": 0.757,
+    "min": 0.745,
+    "max": 0.775
+   },
+   "Left_ua_abd": {
+    "mean": 13.465,
+    "min": 11.524,
+    "max": 14.569
+   },
+   "Left_fa_abd": {
+    "mean": 10.408,
+    "min": 7.779,
+    "max": 15.475
+   },
+   "Left_elbow_out": {
+    "mean": 0.047,
+    "min": 0.043,
+    "max": 0.054
+   },
+   "Left_wrist_out": {
+    "mean": 0.073,
+    "min": 0.066,
+    "max": 0.082
+   },
+   "Right_ua_abd": {
+    "mean": 13.429,
+    "min": 11.491,
+    "max": 14.535
+   },
+   "Right_fa_abd": {
+    "mean": 10.461,
+    "min": 7.761,
+    "max": 15.447
+   },
+   "Right_elbow_out": {
+    "mean": 0.047,
+    "min": 0.043,
+    "max": 0.054
+   },
+   "Right_wrist_out": {
+    "mean": 0.072,
+    "min": 0.066,
+    "max": 0.082
+   }
+  },
+  "idle": {
+   "shoulder_w": {
+    "mean": 0.612,
+    "min": 0.612,
+    "max": 0.612
+   },
+   "elbow_w": {
+    "mean": 0.701,
+    "min": 0.701,
+    "max": 0.701
+   },
+   "wrist_w": {
+    "mean": 0.75,
+    "min": 0.75,
+    "max": 0.75
+   },
+   "Left_ua_abd": {
+    "mean": 12.027,
+    "min": 12.023,
+    "max": 12.034
+   },
+   "Left_fa_abd": {
+    "mean": 8.589,
+    "min": 8.466,
+    "max": 8.719
+   },
+   "Left_elbow_out": {
+    "mean": 0.045,
+    "min": 0.045,
+    "max": 0.045
+   },
+   "Left_wrist_out": {
+    "mean": 0.069,
+    "min": 0.069,
+    "max": 0.069
+   },
+   "Right_ua_abd": {
+    "mean": 11.994,
+    "min": 11.99,
+    "max": 12.001
+   },
+   "Right_fa_abd": {
+    "mean": 8.57,
+    "min": 8.447,
+    "max": 8.7
+   },
+   "Right_elbow_out": {
+    "mean": 0.045,
+    "min": 0.045,
+    "max": 0.045
+   },
+   "Right_wrist_out": {
+    "mean": 0.069,
+    "min": 0.069,
+    "max": 0.069
+   }
+  }
+ },
+ "checks": [
+  {
+   "name": "walk_default_masc/walk_default_r7 shoulder_w ratio",
+   "value": 0.995,
+   "pass": true
+  },
+  {
+   "name": "walk_default_masc/walk_default_r7 elbow_w ratio",
+   "value": 1.026,
+   "pass": true
+  },
+  {
+   "name": "walk_default_masc/walk_default_r7 wrist_w ratio",
+   "value": 1.033,
+   "pass": true
+  },
+  {
+   "name": "walk_default_masc Left ua_abd mean>=10",
+   "value": 13.465,
+   "pass": true
+  },
+  {
+   "name": "walk_default_masc Left ua_abd min>=5 (never adducted inward)",
+   "value": 11.524,
+   "pass": true
+  },
+  {
+   "name": "walk_default_masc Left elbow_out mean>=0.035",
+   "value": 0.047,
+   "pass": true
+  },
+  {
+   "name": "walk_default_masc Right ua_abd mean>=10",
+   "value": 13.429,
+   "pass": true
+  },
+  {
+   "name": "walk_default_masc Right ua_abd min>=5 (never adducted inward)",
+   "value": 11.491,
+   "pass": true
+  },
+  {
+   "name": "walk_default_masc Right elbow_out mean>=0.035",
+   "value": 0.047,
+   "pass": true
+  },
+  {
+   "name": "idle_default_masc/idle_default_r7 shoulder_w ratio",
+   "value": 1.0,
+   "pass": true
+  },
+  {
+   "name": "idle_default_masc/idle_default_r7 elbow_w ratio",
+   "value": 1.043,
+   "pass": true
+  },
+  {
+   "name": "idle_default_masc/idle_default_r7 wrist_w ratio",
+   "value": 1.058,
+   "pass": true
+  },
+  {
+   "name": "idle_default_masc Left ua_abd mean>=10",
+   "value": 12.027,
+   "pass": true
+  },
+  {
+   "name": "idle_default_masc Left ua_abd min>=5 (never adducted inward)",
+   "value": 12.023,
+   "pass": true
+  },
+  {
+   "name": "idle_default_masc Left elbow_out mean>=0.035",
+   "value": 0.045,
+   "pass": true
+  },
+  {
+   "name": "idle_default_masc Right ua_abd mean>=10",
+   "value": 11.994,
+   "pass": true
+  },
+  {
+   "name": "idle_default_masc Right ua_abd min>=5 (never adducted inward)",
+   "value": 11.99,
+   "pass": true
+  },
+  {
+   "name": "idle_default_masc Right elbow_out mean>=0.035",
+   "value": 0.045,
+   "pass": true
+  }
+ ],
+ "gate": true
+}

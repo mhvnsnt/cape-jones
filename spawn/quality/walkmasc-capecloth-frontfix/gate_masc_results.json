@@ -1,0 +1,106 @@
+{
+ "glb": "/home/hatch/workspace/cape-walk-cape-fix-dec19/../cape-walk-frontfix-dec19/cape-jones-spawn-walkmasc-frontfix.glb",
+ "walk": {
+  "duration_s": 0.9333333373069763,
+  "speed_mps": 1.12,
+  "hips_x_sway_pp_m": 0.02800000082488382,
+  "hips_y_bob_pp_m": 0.02799999713897794,
+  "pelvis_roll_pp_deg": 6.999999821805607,
+  "pelvis_yaw_pp_deg": 7.999999844865011,
+  "ankle_x_separation_mean_m": 0.23899055003988817,
+  "ankle_x_separation_min_m": 0.22997547074723762,
+  "Left": {
+   "loading_heel_y_maxabs_m": 4.2021405839337556e-05,
+   "flat_heel_y_maxabs_m": 1.736420173101272e-05,
+   "flat_ball_y_maxabs_m": 3.403489252412628e-05,
+   "flat_tip_y_maxabs_m": 0.00016713840794031418,
+   "heelrise_ball_y_maxabs_m": 0.0012138530655381174,
+   "heelrise_tip_y_maxabs_m": 0.0013350518458631888,
+   "flat_pitch_maxabs_deg": 0.012166927114316651,
+   "pitch_range_deg": [
+    -38.10379731904061,
+    16.083588757950547
+   ],
+   "loading_heel_skate_err_max_mps": 0.0038783699044910858,
+   "flat_heel_skate_err_max_mps": 0.0009603982173396197,
+   "heelrise_ball_skate_err_max_mps": 0.009190869980975291,
+   "swing_tip_clearance_min_m": 0.03244295166171084,
+   "sole_y_min_m": -0.00016713840794031418,
+   "hand_z_swing_pp_m": 0.35954767808505805,
+   "elbow_deg_range": [
+    141.30370667681174,
+    154.66547605842058
+   ],
+   "knee_stance_range_deg": [
+    128.85905018550903,
+    165.40767652966883
+   ],
+   "knee_swing_min_deg": 113.98770510696939
+  },
+  "Right": {
+   "loading_heel_y_maxabs_m": 0.00031667401715287924,
+   "flat_heel_y_maxabs_m": 0.00025486366802790483,
+   "flat_ball_y_maxabs_m": 0.0002547495379096043,
+   "flat_tip_y_maxabs_m": 0.00040460369462812576,
+   "heelrise_ball_y_maxabs_m": 0.0010538075234587108,
+   "heelrise_tip_y_maxabs_m": 0.0011258951589471437,
+   "flat_pitch_maxabs_deg": 0.012166736329210922,
+   "pitch_range_deg": [
+    -38.10380515507204,
+    16.083584442710798
+   ],
+   "loading_heel_skate_err_max_mps": 0.013430375319585242,
+   "flat_heel_skate_err_max_mps": 0.0016005258366202924,
+   "heelrise_ball_skate_err_max_mps": 0.008318286676741726,
+   "swing_tip_clearance_min_m": 0.03225733947407457,
+   "sole_y_min_m": -0.00040460369462812576,
+   "hand_z_swing_pp_m": 0.35961680957707404,
+   "elbow_deg_range": [
+    141.25495182403765,
+    154.6203256806199
+   ],
+   "knee_stance_range_deg": [
+    129.99058827615008,
+    169.1025201539418
+   ],
+   "knee_swing_min_deg": 114.78456924050401
+  }
+ },
+ "idle": {
+  "duration_s": 4.0,
+  "Left": {
+   "heel_y_maxabs_m": 2.3029750889635991e-07,
+   "tip_y_maxabs_m": 0.00015029050336907122,
+   "pitch_maxabs_deg": 8.455368011753308e-06,
+   "ankle_x_mean": -0.16000000252766053,
+   "ankle_move_pp_m": 2.86897794410379e-07,
+   "elbow_deg_mean": 149.9813023817161
+  },
+  "Right": {
+   "heel_y_maxabs_m": 0.00023013128258722593,
+   "tip_y_maxabs_m": 0.0003800919871293617,
+   "pitch_maxabs_deg": 6.933320744739153e-06,
+   "ankle_x_mean": 0.1600017138372891,
+   "ankle_move_pp_m": 1.4017171832345077e-05,
+   "elbow_deg_mean": 149.9343670761224
+  }
+ },
+ "clips_present": {
+  "walk": true,
+  "idle": true,
+  "walk_default_masc": true,
+  "idle_default_masc": true,
+  "campy_hunched_walk": true,
+  "campy_walk": true,
+  "walk_default_ik": true,
+  "idle_default_ik": true
+ },
+ "alias_walk_is_masc": true,
+ "alias_idle_is_masc": true,
+ "walk_default_masc_loop_hips_gap_m": 0.0,
+ "walk_default_masc_loop_ankle_gap_m": 0.0,
+ "idle_default_masc_loop_hips_gap_m": 1.9594349475926567e-18,
+ "idle_default_masc_loop_ankle_gap_m": 0.0,
+ "fails": [],
+ "PASS": true
+}

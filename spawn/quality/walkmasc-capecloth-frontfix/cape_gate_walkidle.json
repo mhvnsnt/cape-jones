@@ -1,0 +1,239 @@
+{
+ "params": {
+  "substeps": 5,
+  "solver_rounds": 2,
+  "gravity_z": -3.0,
+  "velocity_damping_per_s": 2.0,
+  "guide_attract_per_row": [
+   1.0,
+   0.35,
+   0.18,
+   0.1,
+   0.1,
+   0.1,
+   0.1,
+   0.1
+  ],
+  "structural_stiffness": 0.9,
+  "shear_stiffness": 0.45,
+  "bend_stiffness": 0.25,
+  "friction_mu": 0.55,
+  "gate_margin_m": 0.003,
+  "thickness_m": 0.003,
+  "pin_row": 0,
+  "back_bias": 1.4,
+  "note": "guide = authored cape bone animation (input-attract, cf. Maya nCloth input attract / UE cloth anim-drive); colliders override guide on contact"
+ },
+ "inflate_mm": 6.0,
+ "clips": {
+  "idle": {
+   "before": {
+    "all": {
+     "pen_pct": 19.423,
+     "pen_gt5mm_pct": 17.419,
+     "max_depth_mm": 130.67,
+     "p99_depth_mm": 103.24,
+     "mean_depth_mm": 8.469
+    },
+    "free_cape": {
+     "pen_pct": 23.839,
+     "pen_gt5mm_pct": 21.877,
+     "max_depth_mm": 130.67,
+     "p99_depth_mm": 105.9,
+     "mean_depth_mm": 10.726
+    },
+    "attachment": {
+     "pen_pct": 3.084,
+     "pen_gt5mm_pct": 0.926,
+     "max_depth_mm": 22.49,
+     "p99_depth_mm": 4.76,
+     "mean_depth_mm": 0.123
+    },
+    "top_colliders_gt5mm": [
+     [
+      "capsule_RightUpLeg_RightLeg",
+      77345
+     ],
+     [
+      "capsule_LeftUpLeg_LeftLeg",
+      76036
+     ],
+     [
+      "capsule_RightForeArm_RightHand",
+      49128
+     ],
+     [
+      "capsule_RightArm_RightForeArm",
+      20222
+     ],
+     [
+      "sphere_LeftHip",
+      10723
+     ]
+    ],
+    "frames_gated": 61
+   },
+   "after": {
+    "all": {
+     "pen_pct": 0.968,
+     "pen_gt5mm_pct": 0.445,
+     "max_depth_mm": 74.61,
+     "p99_depth_mm": 0.0,
+     "mean_depth_mm": 0.084
+    },
+    "free_cape": {
+     "pen_pct": 0.42,
+     "pen_gt5mm_pct": 0.324,
+     "max_depth_mm": 74.61,
+     "p99_depth_mm": 0.0,
+     "mean_depth_mm": 0.074
+    },
+    "attachment": {
+     "pen_pct": 2.995,
+     "pen_gt5mm_pct": 0.892,
+     "max_depth_mm": 22.49,
+     "p99_depth_mm": 4.67,
+     "mean_depth_mm": 0.119
+    },
+    "top_colliders_gt5mm": [
+     [
+      "capsule_LeftLeg_LeftFoot",
+      3220
+     ],
+     [
+      "capsule_Neck_Head",
+      2701
+     ],
+     [
+      "capsule_RightLeg_RightFoot",
+      447
+     ],
+     [
+      "ellipsoid_Spine2",
+      24
+     ],
+     [
+      "sphere_LeftHip",
+      2
+     ]
+    ],
+    "frames_gated": 61
+   },
+   "delta_accel_mm_p95": 6.23,
+   "delta_accel_mm_max": 25.01,
+   "edge_p95_max": 1.227,
+   "delta_max_mm": 412.9,
+   "delta_mean_mm": 113.1,
+   "attachment_row_delta_mm": 0.0
+  },
+  "walk": {
+   "before": {
+    "all": {
+     "pen_pct": 5.895,
+     "pen_gt5mm_pct": 4.89,
+     "max_depth_mm": 84.02,
+     "p99_depth_mm": 46.33,
+     "mean_depth_mm": 1.467
+    },
+    "free_cape": {
+     "pen_pct": 5.15,
+     "pen_gt5mm_pct": 4.551,
+     "max_depth_mm": 84.02,
+     "p99_depth_mm": 48.84,
+     "mean_depth_mm": 1.482
+    },
+    "attachment": {
+     "pen_pct": 8.654,
+     "pen_gt5mm_pct": 6.148,
+     "max_depth_mm": 73.29,
+     "p99_depth_mm": 36.49,
+     "mean_depth_mm": 1.415
+    },
+    "top_colliders_gt5mm": [
+     [
+      "capsule_RightArm_RightForeArm",
+      22210
+     ],
+     [
+      "sphere_RightShoulder",
+      12009
+     ],
+     [
+      "capsule_RightForeArm_RightHand",
+      9201
+     ],
+     [
+      "capsule_LeftArm_LeftForeArm",
+      7317
+     ],
+     [
+      "capsule_LeftLeg_LeftFoot",
+      5888
+     ]
+    ],
+    "frames_gated": 57
+   },
+   "after": {
+    "all": {
+     "pen_pct": 1.789,
+     "pen_gt5mm_pct": 1.231,
+     "max_depth_mm": 73.7,
+     "p99_depth_mm": 8.04,
+     "mean_depth_mm": 0.24
+    },
+    "free_cape": {
+     "pen_pct": 0.028,
+     "pen_gt5mm_pct": 0.011,
+     "max_depth_mm": 73.7,
+     "p99_depth_mm": 0.0,
+     "mean_depth_mm": 0.002
+    },
+    "attachment": {
+     "pen_pct": 8.304,
+     "pen_gt5mm_pct": 5.744,
+     "max_depth_mm": 60.01,
+     "p99_depth_mm": 29.0,
+     "mean_depth_mm": 1.12
+    },
+    "top_colliders_gt5mm": [
+     [
+      "sphere_RightShoulder",
+      11340
+     ],
+     [
+      "capsule_RightArm_RightForeArm",
+      4259
+     ],
+     [
+      "capsule_Neck_Head",
+      514
+     ],
+     [
+      "ellipsoid_Spine2",
+      243
+     ],
+     [
+      "capsule_LeftFoot_LeftToeBase",
+      74
+     ]
+    ],
+    "frames_gated": 57
+   },
+   "delta_accel_mm_p95": 1.68,
+   "delta_accel_mm_max": 37.93,
+   "edge_p95_max": 1.03,
+   "delta_max_mm": 156.8,
+   "delta_mean_mm": 4.1,
+   "attachment_row_delta_mm": 0.0
+  }
+ },
+ "output": {
+  "path": "/tmp/frontfix-cloth-tmp.glb",
+  "bytes": 47357444,
+  "sha256": "93e74e3b66bcad68f160d4fa66aeba8db13c0239b62d0c58c5052a8392f62c2c",
+  "input_sha256": "5f6355c90e55f7997bbebfcfee2bd0dce98cb7232fb6adfcbf0096e61c2f5195",
+  "accessors_edited": 154,
+  "bytes_changed": 160517,
+  "structural_change": "none: JSON chunk identical, only cape translation accessor float32 payloads rewritten"
+ }
+}
