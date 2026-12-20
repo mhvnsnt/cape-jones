@@ -1,0 +1,240 @@
+{
+ "owner_order": "Dec 20 14:50 CST moving Chowder textures, outfit consistent per scene, off-camera trope changes one/two/all matching or similar colourway never random, different cuts/vibes/colours/textures, texture behind linework/shadows",
+ "status": "NOT APPROVED pending owner verdict",
+ "texture": {
+  "mode": "unmoving-plaid final-frame coordinates",
+  "identity": {
+   "velvet": "cheetah spots",
+   "roxie": "tiger stripes",
+   "sable": "snow-leopard spots"
+  },
+  "seed": 19,
+  "mask": "outfit fill only",
+  "ink_patterned": false,
+  "shadow_over_print": true
+ },
+ "trope": {
+  "consistent_per_scene": true,
+  "change_on": "cut only, off camera",
+  "who_changes": "written per beat: one/two/all",
+  "matching": "matching or similar colourway sets named per beat",
+  "random": false
+ },
+ "cuts": {
+  "spy-catsuit": {
+   "kind": "catsuit",
+   "detail": "zipper+belt+pants",
+   "colors": {
+    "velvet": [
+     16,
+     132,
+     92
+    ],
+    "roxie": [
+     190,
+     28,
+     56
+    ],
+    "sable": [
+     104,
+     56,
+     184
+    ]
+   },
+   "matching": {
+    "velvet": [
+     14,
+     128,
+     128
+    ],
+    "roxie": [
+     20,
+     140,
+     140
+    ],
+    "sable": [
+     10,
+     116,
+     124
+    ]
+   },
+   "trim": [
+    240,
+    220,
+    120
+   ]
+  },
+  "detective-trench": {
+   "kind": "trench",
+   "detail": "coat overlay+collar+belt+buttons",
+   "colors": {
+    "velvet": [
+     172,
+     136,
+     88
+    ],
+    "roxie": [
+     146,
+     114,
+     80
+    ],
+    "sable": [
+     192,
+     160,
+     112
+    ]
+   },
+   "matching": {
+    "velvet": [
+     168,
+     132,
+     86
+    ],
+    "roxie": [
+     158,
+     124,
+     82
+    ],
+    "sable": [
+     178,
+     142,
+     94
+    ]
+   },
+   "trim": [
+    70,
+    48,
+    30
+   ]
+  },
+  "disco-dress": {
+   "kind": "disco",
+   "detail": "pleated mini skirt overlay+sash",
+   "colors": {
+    "velvet": [
+     216,
+     38,
+     156
+    ],
+    "roxie": [
+     18,
+     166,
+     186
+    ],
+    "sable": [
+     238,
+     176,
+     28
+    ]
+   },
+   "matching": {
+    "velvet": [
+     196,
+     40,
+     170
+    ],
+    "roxie": [
+     214,
+     52,
+     164
+    ],
+    "sable": [
+     226,
+     66,
+     150
+    ]
+   },
+   "trim": [
+    255,
+    245,
+    220
+   ]
+  },
+  "evening-gown": {
+   "kind": "gown",
+   "detail": "long skirt overlay+slit+sash",
+   "colors": {
+    "velvet": [
+     96,
+     20,
+     120
+    ],
+    "roxie": [
+     140,
+     16,
+     44
+    ],
+    "sable": [
+     20,
+     60,
+     140
+    ]
+   },
+   "matching": {
+    "velvet": [
+     84,
+     24,
+     128
+    ],
+    "roxie": [
+     96,
+     30,
+     122
+    ],
+    "sable": [
+     72,
+     36,
+     134
+    ]
+   },
+   "trim": [
+    240,
+    220,
+    150
+   ]
+  },
+  "varsity-cheer": {
+   "kind": "cheer",
+   "detail": "cropped top midriff+pleated skirt+stripes",
+   "colors": {
+    "velvet": [
+     240,
+     200,
+     30
+    ],
+    "roxie": [
+     220,
+     40,
+     40
+    ],
+    "sable": [
+     40,
+     90,
+     220
+    ]
+   },
+   "matching": {
+    "velvet": [
+     238,
+     238,
+     240
+    ],
+    "roxie": [
+     244,
+     244,
+     246
+    ],
+    "sable": [
+     232,
+     234,
+     238
+    ]
+   },
+   "trim": [
+    30,
+    30,
+    60
+   ]
+  }
+ }
+}
