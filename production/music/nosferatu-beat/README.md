@@ -69,3 +69,9 @@ songs, not raw redistribution.
   royalty-free 100 files challenge-blocked, Surge Free Metro email-gated.
   Registered exact source pages, live-browser pull owed, not claimed in hand.
 - Lunch77 named kits $5 paid, Drive/Reddit copies unlicensed: none bought/pirated.
+- IN HAND Metro/808 Mafia/Southside type: Clark Audio Ghost Trap free
+  royalty-free (clarkaudio.com/free-trap-drum-kit): 84 audio, 83 WAV +
+  1 MP3; 63 one-shots (8 808s, 9 kicks, 10 snares, 5 claps, 7 hats,
+  7 hat accents, 5 open hats, 3 crashes, 4 perc, 4 snare rolls, 1 SFX),
+  3 drum loops, 18 melody loops. Cache ~/workspace/music-packs/
+  clark-ghost-trap-metro, loader packs.py keys metro/ghost/clark.
