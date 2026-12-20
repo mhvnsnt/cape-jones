@@ -1,0 +1,29 @@
+{
+ "border_alpha_max": 0,
+ "pieces": 22,
+ "canonical_ink_w_src_px": {
+  "eyes": 104,
+  "mouth": 64,
+  "hand": 56
+ },
+ "swap_deviation_pct": 0.0,
+ "wrist_bend_max_deg": 0,
+ "rest_recomposite_iou": 0.8891,
+ "gold_px_chain_on": 4583,
+ "gold_px_chain_off": 9,
+ "shoulder_sweep_wedge_bg": 0,
+ "wedge_samples": 240,
+ "expressions": "v1 exact piece files kept (owner good keep exact)",
+ "mesh_skinning": "not opted in; overlap auto-patch behind torso",
+ "poses": [
+  "idle",
+  "idle_nochain",
+  "rap_point",
+  "rap_open",
+  "grab_mic",
+  "laugh",
+  "shout",
+  "walk"
+ ],
+ "pass": true
+}

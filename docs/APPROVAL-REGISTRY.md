@@ -149,3 +149,5 @@ then and his actual canon usable look is nowhere close to that anymore."
 - AfroBeatz voice: V3 mix DRAFT voice/vocal chain saved (lead 206.6Hz G#3 octave 3); V4 deep official candidate lead -12st about 103Hz G#2 octave 2 Pop Smoke/RZA centre zone + extra-deep -24st variant: NOT APPROVED pending owner ear verdict Dec 19 2026 22:21 CST. Path production/music/took-all-my-hoes/AFROBEATZ-VOICE-REGISTRY.md
 
 - BROTHERMAN full-GP rig v12 interior triangle behind torso straps exact outside fill removed circled regions: NOT APPROVED pending owner verdict Dec 19 2026 22:05 CST. Path production/2d-parking-lot/brotherman-fla/full-gp-v12/
+
+- AfroBeatz rig v1: SUPERSEDED Dec 19 2026 22:19 CST owner ('thrown together trash rig', no overlay/Grease Pencil BROTHERMAN method; facial expressions good keep exact). Rig v2 BROTHERMAN GP method dual overlays skeleton+full landmarks contour-cut body canonical swaps chain continuity gate PASS: NOT APPROVED pending verdict, build base replacing v1. Path production/characters/afrobeatz/rig-v2/
