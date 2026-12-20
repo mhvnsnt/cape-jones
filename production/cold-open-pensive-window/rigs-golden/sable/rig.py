@@ -94,7 +94,7 @@ SPECS = {
 ),
 'sable': dict(
  name='sable-golden', source_sha256=META['source_sha256'] if CHAR == 'sable' else None,
- canvas=[1080, 1350], chowder_outfit=dict(default=True, pattern='snow-leopard', seed=19, mode='unmoving-plaid-print', pattern_scale='cold-open rig-units x SPEC scale (owner Dec20 15:13 CST)', source='owner Dec20 14:46 CST moving Chowder pattern on clothes, screen-space identity print seed19, baked print removed, shadow/linework kept', identity_locked=True), scale=0.92, ground_y=1207, fps=24, on_twos=True,
+ canvas=[1080, 1350], chowder_outfit=dict(default=True, pattern='snow-leopard', seed=19, mode='unmoving-plaid-print', pattern_scale='DEFAULT pixel sizing (owner Dec20 15:40 CST): cold-open rig-units x SPEC scale, snow-leopard rosette step40 ring4.4-6.4 dot0.9-1.6 pale mauve-grey; Velvet cheetah/Roxie tiger perfect as-is; never bigger/smaller/different unless owner orders', source='owner Dec20 14:46 CST moving Chowder pattern on clothes, screen-space identity print seed19, baked print removed, shadow/linework kept', identity_locked=True), scale=0.92, ground_y=1207, fps=24, on_twos=True,
  pelvis_default=[587, 843], ankle_dx=78, ankle_dy=368, hand_inset=26,
  skin=[196, 128, 84], skin_d=[160, 98, 62], outfit='leopard',
  pieces={
@@ -396,7 +396,7 @@ def chowder_spots(canvas):
 # stays fixed to the final frame, not to the character.
 _CHOWDER_MARK = {'cheetah': (np.array([62., 34, 12]), 0.92),
                  'tiger': (np.array([38., 20, 10]), 0.90),
-                 'snow-leopard': (np.array([102., 108, 116]), 0.88)}
+                 'snow-leopard': (np.array([158., 144, 148]), 0.66)}
 # PATTERN SCALE LAW (owner Dec 20 15:13 CST): pattern feature size is
 # measured from the cold-open outfit art itself (baked print in torso
 # pieces: Velvet spot median ~12px wide, Roxie stripe ~10px, Sable spot
@@ -406,7 +406,7 @@ _CHOWDER_MARK = {'cheetah': (np.array([62., 34, 12]), 0.92),
 # Never absolute canvas pixels: that made spots 16-34px wide (2.5x too
 # big) and bigger still relative to the outfit in small-in-frame shots.
 _CHOWDER_SCALE = {'cheetah': dict(step=30.0, rx=(3.5, 7.0), ry=(2.5, 5.0)),
-                  'snow-leopard': dict(step=27.0, rx=(3.0, 6.0), ry=(2.0, 4.5)),
+                  'snow-leopard': dict(step=40.0, ring=(4.4, 6.4), dot=(0.9, 1.6)),
                   'tiger': dict(period=34.0, width=9.0)}
 def chowder_pattern(canvas, kind=None, scale=None):
     canvas = tuple(canvas); kind = kind or SPEC['chowder_outfit']['pattern']
@@ -425,6 +425,28 @@ def _chowder_pattern_raw(canvas, kind, s):
     p = _CHOWDER_SCALE.get(kind, _CHOWDER_SCALE['cheetah'])
     im = Image.new('L', canvas, 0); dr = ImageDraw.Draw(im)
     rng = np.random.default_rng(19); step = p['step'] * s
+    if kind == 'snow-leopard':
+        # SABLE DEFAULT (owner Dec 20 15:40 CST): cold-open print is small
+        # pale ROSETTE clusters (measured baked marks: ~3px dots, rgb
+        # ~141,129,130, core coverage 0.07-0.15), not solid ellipses.
+        # Ring of 5-7 tiny dots around a pale centre, cluster ~9-11px at
+        # rig scale, sparse step 40 rig units. Velvet/Roxie unchanged.
+        for gy in np.arange(-step, h + step, step):
+            for gx in np.arange(-step, w + step, step):
+                cx = gx + rng.uniform(4 * s, step - 4 * s)
+                cy = gy + rng.uniform(4 * s, step - 4 * s)
+                ring = rng.uniform(*p['ring']) * s
+                nd = int(rng.integers(5, 8)); a0 = rng.uniform(0, 6.283)
+                for i in range(nd):
+                    a = a0 + i * 6.283 / nd + rng.uniform(-0.25, 0.25)
+                    dx, dy = cx + ring * np.cos(a), cy + ring * 0.82 * np.sin(a)
+                    r = rng.uniform(*p['dot']) * s
+                    dr.ellipse([dx - r, dy - r * 0.8, dx + r, dy + r * 0.8], fill=255)
+                if rng.uniform() < 0.4:  # lone satellite dot
+                    dx, dy = cx + rng.uniform(-9, 9) * s, cy + rng.uniform(-9, 9) * s
+                    r = rng.uniform(0.9, 1.6) * s
+                    dr.ellipse([dx - r, dy - r, dx + r, dy + r], fill=255)
+        return np.asarray(im) > 0
     for gy in np.arange(-step, h + step, step):
         for gx in np.arange(-step, w + step, step):
             cx = gx + rng.uniform(3 * s, step - 3 * s); cy = gy + rng.uniform(3 * s, step - 3 * s)
