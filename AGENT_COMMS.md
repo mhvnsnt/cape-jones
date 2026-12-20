@@ -108,3 +108,7 @@ Owner: moving Chowder pattern on their clothes, shadows/linework kept; previous 
 
 ## 2026-12-20 15:13 CST - Chowder pattern SCALE cold-open fix
 Owner: pattern too big, must be same scale as cold open, correct for any texture/pattern/colour/outfit. Measured baked cold-open print (Velvet spot ~12px, Roxie stripe ~10px, Sable spot ~8-9px rig units); old absolute-canvas spots 16-34px were 2.5x too big. Fix in rigs-golden/{velvet,roxie,sable}/rig.py: _CHOWDER_SCALE features in rig units x SPEC scale (cheetah step30 rx3.5-7, snow step27 rx3-6, tiger period34 width9), screen-space masked to outfit, shadows/linework over print, identity unchanged. Scenes pass scale=scene_scale. Gate spot med width 11px rig scale / 5px scene, pattern screen-fixed, outside-outfit 0. Proof scene-dancers-chowder-scale/, NOT APPROVED pending owner verdict.
+
+
+## Jerome voice v2 Chatterbox (Dec 20 2026 15:14 CST owner correction)
+v1 Kokoro am_liam pitch-2 REJECTED robot/no prosody, SUPERSEDED do not use. v2 = Wizard Gang Chatterbox weights (Echo/Cipher/Static pipe), owner-voice ref, exaggeration 0.70, chain -1 semitone, sample+scene in production/characters/jerome/voice/, NOT APPROVED pending ear verdict. Weights chunking into weights-chunks/ 32MiB pieces + manifest, reassemble_weights.py, no re-download. wizard-gang-voice-pipe character=jerome wired, PR #11 merged.
