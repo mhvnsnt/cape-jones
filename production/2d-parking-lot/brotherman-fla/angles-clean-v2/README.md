@@ -47,3 +47,26 @@ Industry-standard top-level exporters/extractors/importers only.
 
 Status: NOT APPROVED pending owner verdict. Approved rigs unchanged
 (BROTHERMAN v16 front, AfroBeatz v7, dancers golden, intro v5).
+
+## Side torso CLEAN replacement (owner Dec 20 2026 16:47 CST)
+Owner: side angle needs clean torso FLA pieces with arms removed, replace
+the torso piece that has the second set of arms down his side, show it.
+Root cause: side torso piece was only the chest crescent (dark hole-fill
+smear where the arm occludes it, no back strap/side panel) and the far-arm
+clone stayed at rest angle in every side pose, reading as a second brown
+arm + hand hanging down his side when the near arm raised/fought.
+Fix, side torso only: `pieces/side/torso.png` replaced with a complete
+tank-top torso, arms removed (back strap + chest exact visible pixels,
+occluded side panel painted shirt teal from the torso's own teal, cel
+shaded, ink armhole seam, trap skin above seam, shaped clean alpha,
+border alpha 0). Side poses pair far arm with near arm angles in
+`build_clean.py` render(), never left hanging down the clean torso.
+Gate `proof/gate-side-torso-clean.json` PASS: torso skin px below armhole
+0, border alpha 0, rest IoU 0.9903. Proof
+`proof/side-torso-clean-before-after.jpg`,
+`proof/side-torso-clean-piece.jpg`,
+`renders/brotherman-side-torso-clean-proof.mp4`.
+Status: NOT APPROVED pending owner verdict. Approved v16 front unchanged.
+Honest hole outside this fix: side pelvis piece still has a cap-fill hole
+where the rest hand occluded it, visible at the hip in arm-raised poses;
+next piece fix, not hidden.

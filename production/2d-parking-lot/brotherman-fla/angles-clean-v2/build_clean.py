@@ -102,6 +102,80 @@ def seg_dist(shape,a,b):
  ax,ay=a; bx,by=b; vx,vy=bx-ax,by-ay; L2=vx*vx+vy*vy
  t=np.clip(((xx-ax)*vx+(yy-ay)*vy)/max(L2,1),0,1)
  return np.hypot(xx-(ax+t*vx),yy-(ay+t*vy))
+# --- side torso CLEAN replacement (owner Dec20 16:47 CST): complete
+# tank torso, arms removed, no second arm down his side. See README.
+OUTLINE=[(45,222),(90,208),(140,204),(180,220),(215,248),(245,290),
+ (276,365),(272,430),(264,490),(238,502),(180,512),(115,530),(75,542),
+ (52,505),(38,455),(24,395),(14,330),(16,285),(28,245)]
+ARMHOLE=[(22,302),(70,284),(140,274),(198,278)]  # strap bottom / armhole seam
+def smooth_poly(pts,iters=3):
+ p=[np.array(q,float) for q in pts]
+ for _ in range(iters):
+  q=[]
+  for i in range(len(p)):
+   a,b=p[i],p[(i+1)%len(p)]; q += [0.75*a+0.25*b,0.25*a+0.75*b]
+  p=q
+ return [tuple(v) for v in p]
+def clean_side_torso(fig_rgba):
+ fa=np.array(fig_rgba).copy(); H,W=fa.shape[:2]
+ rgb=fa[:,:,:3].astype(int); R,G,B=rgb[:,:,0],rgb[:,:,1],rgb[:,:,2]
+ alpha=fa[:,:,3]>20
+ teal=(G>110)&(B>110)&(R<120)&alpha
+ m=Image.new("L",(W,H),0); ImageDraw.Draw(m).polygon(smooth_poly(OUTLINE),fill=255)
+ mask=np.array(m)>0
+ # exact visible shirt pixels inside mask stay exact
+ exact=mask&teal
+ # fill occluded panel: smooth cel field from torso's OWN teal row medians
+ # (never skin/belt, no nearest-pixel Voronoi fan)
+ row=np.zeros((H,3),np.float32); have=np.zeros(H,bool)
+ for y in range(H):
+  px=fa[y][exact[y]][:,:3]
+  if len(px)>=8: row[y]=np.median(px,axis=0); have[y]=True
+ ys=np.where(have)[0]; row=np.stack([np.interp(np.arange(H),ys,row[ys,c]) for c in range(3)],axis=1)
+ row=ndimage.gaussian_filter1d(row,18,axis=0)
+ fill=np.repeat(row[:,None,:],W,axis=1)
+ yy,xx=np.mgrid[0:H,0:W].astype(np.float32)
+ # cel shade: darker toward back edge + under armhole, lighter chest
+ shade=0.66+0.34*np.clip((xx-15)/195,0,1)**0.8
+ shade*=1-0.10*np.exp(-((yy-430)/90)**2)*np.clip((170-xx)/120,0,1)
+ fill*=shade[:,:,None]
+ out=np.where(exact[:,:,None],fa[:,:,:3].astype(np.float32),fill)
+ # trap/shoulder-girdle skin above armhole seam (arm removed, strap exact
+ # teal retained): smooth field from figure's own skin row medians
+ skin=(R>140)&(R>G+20)&(G>B+5)&(B<195)&alpha
+ srow=np.zeros((H,3),np.float32); shave=np.zeros(H,bool)
+ for y in range(H):
+  px=fa[y][skin[y]][:,:3]
+  if len(px)>=8: srow[y]=np.median(px,axis=0); shave[y]=True
+ sy=np.where(shave)[0]; srow=np.stack([np.interp(np.arange(H),sy,srow[sy,c]) for c in range(3)],axis=1)
+ srow=ndimage.gaussian_filter1d(srow,14,axis=0)
+ sfill=np.repeat(srow[:,None,:],W,axis=1)*(0.86+0.14*np.clip((xx-20)/170,0,1))[:,:,None]
+ seam_y=302-28*np.clip((xx-22)/176,0,1)**0.7
+ trap=mask&~exact&(yy<seam_y)
+ out[trap]=sfill[trap]
+ # ink: outline band inside mask edge + armhole seam, dark brown-black
+ dist=ndimage.distance_transform_edt(mask)
+ ink=(dist<=2.2)&mask
+ seam=Image.new("L",(W,H),0); sd=ImageDraw.Draw(seam); sd.line(smooth_poly(ARMHOLE+ARMHOLE[::-1],2)[:len(ARMHOLE)*4],fill=255,width=4,joint="curve")
+ seam=np.array(seam)>0
+ # shadow band just inside armhole seam (side panel side)
+ seam_d=ndimage.distance_transform_edt(~seam)
+ shadow=(seam_d<14)&(yy>seam_y)&mask&~exact
+ out[shadow]*=0.86
+ fold=Image.new("L",(W,H),0); ImageDraw.Draw(fold).line([(158,438),(120,482),(86,520)],fill=90,width=4,joint="curve")
+ fm=np.array(fold)>0; out[fm&mask&~exact]*=0.82
+ out[ink|seam]=[38,26,22]
+ a=np.where(mask,255,0).astype(np.uint8)
+ a=np.array(Image.fromarray(a).filter(ImageFilter.GaussianBlur(0.8)))
+ piece=np.dstack([np.clip(out,0,255).astype(np.uint8),a])
+ ys,xs=np.where(a>10); x0,x1,y0,y1=xs.min(),xs.max(),ys.min(),ys.max()
+ crop=Image.fromarray(piece[y0:y1+1,x0:x1+1])
+ padded=Image.new("RGBA",(crop.width+2*PAD,crop.height+2*PAD),(0,0,0,0))
+ padded.alpha_composite(crop,(PAD,PAD))
+ stats={"mask_px":int(mask.sum()),"exact_teal_px":int(exact.sum()),
+  "painted_panel_px":int((mask&~exact).sum())}
+ return padded,(int(x0-PAD),int(y0-PAD)),stats,mask
+
 META={}; BASE={}
 def build():
  for view in VIEWS:
@@ -179,6 +253,17 @@ def build():
   BASE[view]={}
   for i,name in enumerate(names):
    base=(assign==i)&alpha
+   if view=="side" and name=="torso":
+    padded,origin,stats,mask=clean_side_torso(fig)
+    BASE[view][name]=mask
+    padded.save(f"{ROOT}/pieces/{view}/{name}.png")
+    piv=Jp[sp[name][4]]
+    META[view]["pieces"][name]={"origin":list(origin),"size":padded.size,
+     "pivot":[round(piv[0]-origin[0]),round(piv[1]-origin[1])],
+     "pivot_canvas":[round(piv[0]),round(piv[1])],"z":sp[name][3],
+     "base_alpha_px":stats["mask_px"],"cap_px":stats["painted_panel_px"],
+     "clean_torso_no_arms":True}
+    continue
    BASE[view][name]=base
    mask=base.copy(); rgb=fa[:,:,:3].astype(np.float32)
    # socket cap / underlap: extend mask, fill from nearest OWN pixel only
@@ -254,6 +339,10 @@ def render(view,pose=None,W=1500,H=1700):
   if name in absang:return
   parent=chain.get(name)
   own=pose.get(name,0)+(pose.get("_lean",0) if name=="torso" else 0)
+  # side far arm pairs with near arm, never hangs down the clean torso
+  if view=="side" and name in ("upper_arm_far","forearm_far","hand_far"):
+   near=name.replace("_far","_near")
+   if near in pose and name not in pose: own=pose[near]
   base=np.array(META[view]["pieces"][name]["pivot_canvas"],float)+[ox,oy]
   if parent and parent in META[view]["pieces"]:
    resolve(parent)
