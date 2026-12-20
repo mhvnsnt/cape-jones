@@ -1,0 +1,16 @@
+{
+ "rule": "Owner Dec20 15:57 CST: zoom in + slow down to prove Chowder movement; proof only, finished product unchanged",
+ "zoom": {
+  "sable": "520x400 crop -> 1040x800 (2.0x), screen-fixed crop x380 y220",
+  "velvet": "380x300 crop -> 1040x800 (2.7x), screen-fixed crop x215 y120",
+  "roxie": "380x300 crop -> 1040x800 (2.7x), screen-fixed crop x505 y120"
+ },
+ "slow_factor": 0.25,
+ "slow_method": "12fps source read at 3fps, output 24fps; 1.5s source -> 6s per girl, 18s total",
+ "guides": "screen-fixed vertical lines every 208px, proof only",
+ "measured_prior_gates": {
+  "velvet_roxie_scale": "cape-dancers-chowder-scale-dec20 gate PASS spot med 11px rig/5px scene, pattern byte-identical screen-fixed, outside-outfit 0",
+  "sable_rosette": "cape-sable-chowder-default-dec20 gate PASS dot med 3px, screen-fixed travel 202px, outside-outfit 0"
+ },
+ "status": "NOT APPROVED pending owner verdict"
+}
