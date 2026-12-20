@@ -157,3 +157,5 @@ then and his actual canon usable look is nowhere close to that anymore."
 - AfroBeatz rig v2: SUPERSEDED Dec 19 2026 22:44 CST owner (amateur hand-tooled, alphas not clean, white spaces behind arms, stiff no bones/joints; expressions covering nose). Rig v3 flood-matte clean alpha white fringe 0, FK shoulder-elbow-wrist fluid, feature-only expressions nose ROI diff <=1 all swaps, chain continuity, gate PASS: NOT APPROVED pending verdict, build base replacing v2. Path production/characters/afrobeatz/rig-v3/
 
 - Scene BROTHERMAN introduces AfroBeatz (Dec 19 2026): BROTHERMAN v11 rig, locked approved funny voice Kokoro am_onyx chain new intro lines, AfroBeatz approved identity walks in katana chain ON whole scene, performs rap_point to Took All My Hoes v3 mix snippet, BROTHERMAN laugh react, title card name only no subtitle, no em dash. NOT APPROVED pending owner verdict. Path production/scenes/afrobeatz-intro/
+
+- BROTHERMAN full-GP rig v14 extra straps removed skin strips removed full-res crf12 video matches stills: NOT APPROVED pending owner verdict Dec 20 2026 00:00 CST. Path production/2d-parking-lot/brotherman-fla/full-gp-v14/
