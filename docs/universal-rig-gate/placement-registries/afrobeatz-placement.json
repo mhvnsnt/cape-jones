@@ -1,0 +1,134 @@
+{
+ "character": "AfroBeatz",
+ "method": "computed alpha-bbox anchors; eye/mouth swaps anchored at bbox centre, locked scale, cover brows/eyes/mouth beneath, nose visible; zoom-in face + zoom-out full proof required per rig",
+ "swaps": {
+  "eyes_angry.png": {
+   "size": [
+    200,
+    103
+   ],
+   "anchor_centre": [
+    99.0167534844432,
+    53.45445586371955
+   ],
+   "bbox": [
+    15,
+    15,
+    184,
+    87
+   ]
+  },
+  "eyes_closed.png": {
+   "size": [
+    203,
+    90
+   ],
+   "anchor_centre": [
+    101.71908942121708,
+    44.5591429846749
+   ],
+   "bbox": [
+    15,
+    15,
+    187,
+    74
+   ]
+  },
+  "eyes_half.png": {
+   "size": [
+    202,
+    89
+   ],
+   "anchor_centre": [
+    100.61750073163594,
+    43.617500731635936
+   ],
+   "bbox": [
+    15,
+    15,
+    186,
+    73
+   ]
+  },
+  "eyes_wide.png": {
+   "size": [
+    212,
+    96
+   ],
+   "anchor_centre": [
+    105.07642503491176,
+    47.53142059159578
+   ],
+   "bbox": [
+    15,
+    15,
+    196,
+    80
+   ]
+  },
+  "mouth_grin.png": {
+   "size": [
+    159,
+    110
+   ],
+   "anchor_centre": [
+    79.17647058823529,
+    51.60836255031814
+   ],
+   "bbox": [
+    19,
+    14,
+    139,
+    94
+   ]
+  },
+  "mouth_o.png": {
+   "size": [
+    98,
+    105
+   ],
+   "anchor_centre": [
+    49.044589178356716,
+    50.07164328657315
+   ],
+   "bbox": [
+    16,
+    14,
+    81,
+    89
+   ]
+  },
+  "mouth_rest.png": {
+   "size": [
+    154,
+    106
+   ],
+   "anchor_centre": [
+    76.31131296449216,
+    50.90297274979356
+   ],
+   "bbox": [
+    19,
+    14,
+    134,
+    90
+   ]
+  },
+  "mouth_shout.png": {
+   "size": [
+    145,
+    141
+   ],
+   "anchor_centre": [
+    71.79170414792604,
+    67.78120939530235
+   ],
+   "bbox": [
+    18,
+    14,
+    126,
+    125
+   ]
+  }
+ }
+}

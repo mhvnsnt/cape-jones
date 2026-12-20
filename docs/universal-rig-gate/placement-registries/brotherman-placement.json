@@ -1,0 +1,102 @@
+{
+ "character": "BROTHERMAN",
+ "method": "computed alpha-bbox anchors; eye/mouth swaps anchored at bbox centre, locked scale, cover brows/eyes/mouth beneath, nose visible; zoom-in face + zoom-out full proof required per rig",
+ "swaps": {
+  "face_blink.png": {
+   "size": [
+    188,
+    191
+   ],
+   "anchor_centre": [
+    94.0,
+    87.5
+   ],
+   "bbox": [
+    43,
+    77,
+    145,
+    98
+   ]
+  },
+  "face_blink_half.png": {
+   "size": [
+    188,
+    191
+   ],
+   "anchor_centre": [
+    94.0,
+    85.38475499092559
+   ],
+   "bbox": [
+    43,
+    77,
+    145,
+    95
+   ]
+  },
+  "face_viseme_A.png": {
+   "size": [
+    188,
+    191
+   ],
+   "anchor_centre": [
+    94.0,
+    146.68653846153848
+   ],
+   "bbox": [
+    67,
+    131,
+    121,
+    164
+   ]
+  },
+  "face_viseme_E.png": {
+   "size": [
+    188,
+    191
+   ],
+   "anchor_centre": [
+    94.0,
+    141.0
+   ],
+   "bbox": [
+    65,
+    132,
+    123,
+    150
+   ]
+  },
+  "face_viseme_M.png": {
+   "size": [
+    188,
+    191
+   ],
+   "anchor_centre": [
+    94.0,
+    139.8876404494382
+   ],
+   "bbox": [
+    66,
+    131,
+    122,
+    150
+   ]
+  },
+  "face_viseme_O.png": {
+   "size": [
+    188,
+    191
+   ],
+   "anchor_centre": [
+    94.0,
+    147.0
+   ],
+   "bbox": [
+    79,
+    132,
+    109,
+    162
+   ]
+  }
+ }
+}

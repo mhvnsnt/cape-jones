@@ -1,0 +1,37 @@
+{
+ "Velvet": {
+  "pieces": "~/workspace/cape-velvet-golden-dec19/parts",
+  "status": "APPROVED PERFECT - report only, never modify",
+  "placement_registry": "placement-registries/velvet-placement.json"
+ },
+ "Roxie": {
+  "pieces": "~/workspace/cape-dancers-golden-dec19/roxie/parts",
+  "status": "APPROVED PERFECT - report only, never modify",
+  "placement_registry": "placement-registries/roxie-placement.json",
+  "grease_pencil": "grease-pencil/roxie"
+ },
+ "Sable": {
+  "pieces": "~/workspace/cape-dancers-golden-dec19/sable/parts",
+  "status": "NOT APPROVED pending verdict",
+  "placement_registry": "placement-registries/sable-placement.json",
+  "grease_pencil": "grease-pencil/sable"
+ },
+ "BROTHERMAN": {
+  "pieces": "~/workspace/cape-brotherman-gp-v14-dec19/pieces",
+  "grease_pencil": "~/workspace/cape-brotherman-gp-v14-dec19/grease-pencil",
+  "status": "v14 lane active Dec20, NOT APPROVED",
+  "placement_registry": "placement-registries/brotherman-placement.json"
+ },
+ "AfroBeatz": {
+  "pieces": "~/workspace/cape-afrobeatz-rig-v4-dec20/pieces",
+  "grease_pencil": "~/workspace/cape-afrobeatz-rig-v4-dec20/grease-pencil",
+  "status": "v4 lane active Dec20, NOT APPROVED",
+  "placement_registry": "placement-registries/afrobeatz-placement.json"
+ },
+ "Jerome": {
+  "pieces": "~/workspace/cape-jerome-rig-dec19/pieces",
+  "grease_pencil": "~/workspace/cape-jerome-rig-dec19/grease-pencil",
+  "status": "rebuild lane active Dec20, NOT APPROVED",
+  "placement_registry": "placement-registries/jerome-placement.json"
+ }
+}

@@ -1,0 +1,166 @@
+{
+ "character": "Sable",
+ "method": "computed alpha-bbox anchors; eye/mouth swaps anchored at bbox centre, locked scale, cover brows/eyes/mouth beneath, nose visible; zoom-in face + zoom-out full proof required per rig",
+ "swaps": {
+  "eye_closed.png": {
+   "size": [
+    107,
+    79
+   ],
+   "anchor_centre": [
+    53.046320630749015,
+    38.67674113009198
+   ],
+   "bbox": [
+    7,
+    6,
+    99,
+    71
+   ]
+  },
+  "eye_open.png": {
+   "size": [
+    107,
+    80
+   ],
+   "anchor_centre": [
+    52.59511228533685,
+    39.72011228533685
+   ],
+   "bbox": [
+    7,
+    7,
+    99,
+    72
+   ]
+  },
+  "eye_side.png": {
+   "size": [
+    107,
+    79
+   ],
+   "anchor_centre": [
+    53.446797948039055,
+    38.76154228032434
+   ],
+   "bbox": [
+    7,
+    6,
+    99,
+    71
+   ]
+  },
+  "eye_wink.png": {
+   "size": [
+    108,
+    79
+   ],
+   "anchor_centre": [
+    53.996388706500326,
+    38.823703217334206
+   ],
+   "bbox": [
+    7,
+    6,
+    100,
+    71
+   ]
+  },
+  "mouth_A.png": {
+   "size": [
+    99,
+    80
+   ],
+   "anchor_centre": [
+    48.54381161007667,
+    39.75684556407448
+   ],
+   "bbox": [
+    7,
+    7,
+    90,
+    72
+   ]
+  },
+  "mouth_E.png": {
+   "size": [
+    98,
+    80
+   ],
+   "anchor_centre": [
+    48.36216902430178,
+    39.676822633297064
+   ],
+   "bbox": [
+    7,
+    7,
+    90,
+    72
+   ]
+  },
+  "mouth_FV.png": {
+   "size": [
+    98,
+    80
+   ],
+   "anchor_centre": [
+    48.4579945799458,
+    39.552845528455286
+   ],
+   "bbox": [
+    7,
+    7,
+    90,
+    72
+   ]
+  },
+  "mouth_O.png": {
+   "size": [
+    98,
+    79
+   ],
+   "anchor_centre": [
+    48.40504262651913,
+    38.682749863957916
+   ],
+   "bbox": [
+    7,
+    6,
+    90,
+    71
+   ]
+  },
+  "mouth_U.png": {
+   "size": [
+    98,
+    80
+   ],
+   "anchor_centre": [
+    48.332911621182,
+    39.61485631664558
+   ],
+   "bbox": [
+    6,
+    7,
+    90,
+    72
+   ]
+  },
+  "mouth_rest.png": {
+   "size": [
+    98,
+    80
+   ],
+   "anchor_centre": [
+    48.45865749954768,
+    39.542247150352814
+   ],
+   "bbox": [
+    7,
+    7,
+    90,
+    72
+   ]
+  }
+ }
+}

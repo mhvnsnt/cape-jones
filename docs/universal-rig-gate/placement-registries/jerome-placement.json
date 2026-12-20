@@ -1,0 +1,70 @@
+{
+ "character": "Jerome",
+ "method": "computed alpha-bbox anchors; eye/mouth swaps anchored at bbox centre, locked scale, cover brows/eyes/mouth beneath, nose visible; zoom-in face + zoom-out full proof required per rig",
+ "swaps": {
+  "mouth_grill.png": {
+   "size": [
+    251,
+    146
+   ],
+   "anchor_centre": [
+    126.16142169566827,
+    71.1820313464149
+   ],
+   "bbox": [
+    24,
+    22,
+    227,
+    123
+   ]
+  },
+  "mouth_laugh.png": {
+   "size": [
+    261,
+    153
+   ],
+   "anchor_centre": [
+    131.18250908690385,
+    74.64500495649301
+   ],
+   "bbox": [
+    24,
+    22,
+    237,
+    130
+   ]
+  },
+  "mouth_rest.png": {
+   "size": [
+    95,
+    76
+   ],
+   "anchor_centre": [
+    47.17371601208459,
+    37.15785498489426
+   ],
+   "bbox": [
+    23,
+    22,
+    71,
+    53
+   ]
+  },
+  "mouth_talk.png": {
+   "size": [
+    186,
+    126
+   ],
+   "anchor_centre": [
+    92.98826784726066,
+    61.51986718317654
+   ],
+   "bbox": [
+    23,
+    22,
+    162,
+    103
+   ]
+  }
+ }
+}

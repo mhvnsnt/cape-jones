@@ -1,0 +1,2318 @@
+[
+ {
+  "character": "Velvet",
+  "status": "APPROVED PERFECT - report only, never modify",
+  "pieces": 28,
+  "grease_pencil": {},
+  "face_swaps": {
+   "mouth": {
+    "widths": [
+     102,
+     107,
+     109,
+     68,
+     90,
+     104
+    ],
+    "deviation": 0.3761
+   }
+  },
+  "piece_results": [
+   {
+    "piece": "back_hair.png",
+    "size": [
+     402,
+     316
+    ],
+    "border_alpha_max": 37,
+    "straight_run_px": 1,
+    "white_fringe_px": 0,
+    "fails": [],
+    "warns": [
+     "border feather touch alpha=37 (pad-fixable)"
+    ]
+   },
+   {
+    "piece": "calf_L.png",
+    "size": [
+     81,
+     251
+    ],
+    "border_alpha_max": 24,
+    "straight_run_px": 1,
+    "white_fringe_px": 0,
+    "fails": [],
+    "warns": [
+     "border feather touch alpha=24 (pad-fixable)"
+    ]
+   },
+   {
+    "piece": "calf_R.png",
+    "size": [
+     80,
+     250
+    ],
+    "border_alpha_max": 32,
+    "straight_run_px": 1,
+    "white_fringe_px": 0,
+    "fails": [],
+    "warns": [
+     "border feather touch alpha=32 (pad-fixable)"
+    ]
+   },
+   {
+    "piece": "forearm_L.png",
+    "size": [
+     75,
+     209
+    ],
+    "border_alpha_max": 45,
+    "straight_run_px": 1,
+    "white_fringe_px": 0,
+    "fails": [],
+    "warns": [
+     "border feather touch alpha=45 (pad-fixable)"
+    ]
+   },
+   {
+    "piece": "forearm_R.png",
+    "size": [
+     77,
+     210
+    ],
+    "border_alpha_max": 18,
+    "straight_run_px": 1,
+    "white_fringe_px": 0,
+    "fails": [],
+    "warns": [
+     "border feather touch alpha=18 (pad-fixable)"
+    ]
+   },
+   {
+    "piece": "front_hair.png",
+    "size": [
+     189,
+     151
+    ],
+    "border_alpha_max": 32,
+    "straight_run_px": 1,
+    "white_fringe_px": 0,
+    "fails": [],
+    "warns": [
+     "border feather touch alpha=32 (pad-fixable)"
+    ]
+   },
+   {
+    "piece": "hand_fist.png",
+    "size": [
+     91,
+     80
+    ],
+    "border_alpha_max": 29,
+    "straight_run_px": 1,
+    "white_fringe_px": 0,
+    "fails": [],
+    "warns": [
+     "border feather touch alpha=29 (pad-fixable)"
+    ]
+   },
+   {
+    "piece": "hand_gesture.png",
+    "size": [
+     135,
+     85
+    ],
+    "border_alpha_max": 26,
+    "straight_run_px": 1,
+    "white_fringe_px": 0,
+    "fails": [],
+    "warns": [
+     "border feather touch alpha=26 (pad-fixable)"
+    ]
+   },
+   {
+    "piece": "hand_grip.png",
+    "size": [
+     99,
+     70
+    ],
+    "border_alpha_max": 21,
+    "straight_run_px": 1,
+    "white_fringe_px": 0,
+    "fails": [],
+    "warns": [
+     "border feather touch alpha=21 (pad-fixable)"
+    ]
+   },
+   {
+    "piece": "hand_open.png",
+    "size": [
+     113,
+     94
+    ],
+    "border_alpha_max": 24,
+    "straight_run_px": 1,
+    "white_fringe_px": 0,
+    "fails": [],
+    "warns": [
+     "border feather touch alpha=24 (pad-fixable)"
+    ]
+   },
+   {
+    "piece": "hand_point.png",
+    "size": [
+     136,
+     64
+    ],
+    "border_alpha_max": 32,
+    "straight_run_px": 1,
+    "white_fringe_px": 0,
+    "fails": [],
+    "warns": [
+     "border feather touch alpha=32 (pad-fixable)"
+    ]
+   },
+   {
+    "piece": "hand_relaxed.png",
+    "size": [
+     112,
+     98
+    ],
+    "border_alpha_max": 32,
+    "straight_run_px": 1,
+    "white_fringe_px": 0,
+    "fails": [],
+    "warns": [
+     "border feather touch alpha=32 (pad-fixable)"
+    ]
+   },
+   {
+    "piece": "head.png",
+    "size": [
+     189,
+     235
+    ],
+    "border_alpha_max": 26,
+    "straight_run_px": 1,
+    "white_fringe_px": 0,
+    "fails": [],
+    "warns": [
+     "border feather touch alpha=26 (pad-fixable)"
+    ]
+   },
+   {
+    "piece": "lower_torso.png",
+    "size": [
+     222,
+     243
+    ],
+    "border_alpha_max": 24,
+    "straight_run_px": 1,
+    "white_fringe_px": 0,
+    "fails": [],
+    "warns": [
+     "border feather touch alpha=24 (pad-fixable)"
+    ]
+   },
+   {
+    "piece": "mouth_A.png",
+    "size": [
+     102,
+     84
+    ],
+    "border_alpha_max": 13,
+    "straight_run_px": 1,
+    "white_fringe_px": 0,
+    "fails": [],
+    "warns": [
+     "border feather touch alpha=13 (pad-fixable)"
+    ]
+   },
+   {
+    "piece": "mouth_E.png",
+    "size": [
+     107,
+     73
+    ],
+    "border_alpha_max": 34,
+    "straight_run_px": 1,
+    "white_fringe_px": 0,
+    "fails": [],
+    "warns": [
+     "border feather touch alpha=34 (pad-fixable)"
+    ]
+   },
+   {
+    "piece": "mouth_FV.png",
+    "size": [
+     109,
+     63
+    ],
+    "border_alpha_max": 37,
+    "straight_run_px": 1,
+    "white_fringe_px": 0,
+    "fails": [],
+    "warns": [
+     "border feather touch alpha=37 (pad-fixable)"
+    ]
+   },
+   {
+    "piece": "mouth_O.png",
+    "size": [
+     68,
+     86
+    ],
+    "border_alpha_max": 40,
+    "straight_run_px": 1,
+    "white_fringe_px": 0,
+    "fails": [],
+    "warns": [
+     "border feather touch alpha=40 (pad-fixable)"
+    ]
+   },
+   {
+    "piece": "mouth_U.png",
+    "size": [
+     90,
+     76
+    ],
+    "border_alpha_max": 26,
+    "straight_run_px": 1,
+    "white_fringe_px": 0,
+    "fails": [],
+    "warns": [
+     "border feather touch alpha=26 (pad-fixable)"
+    ]
+   },
+   {
+    "piece": "mouth_rest.png",
+    "size": [
+     104,
+     57
+    ],
+    "border_alpha_max": 21,
+    "straight_run_px": 1,
+    "white_fringe_px": 0,
+    "fails": [],
+    "warns": [
+     "border feather touch alpha=21 (pad-fixable)"
+    ]
+   },
+   {
+    "piece": "neck.png",
+    "size": [
+     145,
+     143
+    ],
+    "border_alpha_max": 37,
+    "straight_run_px": 1,
+    "white_fringe_px": 0,
+    "fails": [],
+    "warns": [
+     "border feather touch alpha=37 (pad-fixable)"
+    ]
+   },
+   {
+    "piece": "shoe_L.png",
+    "size": [
+     99,
+     139
+    ],
+    "border_alpha_max": 45,
+    "straight_run_px": 1,
+    "white_fringe_px": 0,
+    "fails": [],
+    "warns": [
+     "border feather touch alpha=45 (pad-fixable)"
+    ]
+   },
+   {
+    "piece": "shoe_R.png",
+    "size": [
+     99,
+     139
+    ],
+    "border_alpha_max": 51,
+    "straight_run_px": 1,
+    "white_fringe_px": 0,
+    "fails": [],
+    "warns": [
+     "border feather touch alpha=51 (pad-fixable)"
+    ]
+   },
+   {
+    "piece": "thigh_L.png",
+    "size": [
+     138,
+     329
+    ],
+    "border_alpha_max": 24,
+    "straight_run_px": 1,
+    "white_fringe_px": 0,
+    "fails": [],
+    "warns": [
+     "border feather touch alpha=24 (pad-fixable)"
+    ]
+   },
+   {
+    "piece": "thigh_R.png",
+    "size": [
+     139,
+     330
+    ],
+    "border_alpha_max": 26,
+    "straight_run_px": 1,
+    "white_fringe_px": 0,
+    "fails": [],
+    "warns": [
+     "border feather touch alpha=26 (pad-fixable)"
+    ]
+   },
+   {
+    "piece": "upper_arm_L.png",
+    "size": [
+     99,
+     213
+    ],
+    "border_alpha_max": 34,
+    "straight_run_px": 1,
+    "white_fringe_px": 0,
+    "fails": [],
+    "warns": [
+     "border feather touch alpha=34 (pad-fixable)"
+    ]
+   },
+   {
+    "piece": "upper_arm_R.png",
+    "size": [
+     98,
+     213
+    ],
+    "border_alpha_max": 24,
+    "straight_run_px": 1,
+    "white_fringe_px": 0,
+    "fails": [],
+    "warns": [
+     "border feather touch alpha=24 (pad-fixable)"
+    ]
+   },
+   {
+    "piece": "upper_torso.png",
+    "size": [
+     201,
+     285
+    ],
+    "border_alpha_max": 24,
+    "straight_run_px": 1,
+    "white_fringe_px": 0,
+    "fails": [],
+    "warns": [
+     "border feather touch alpha=24 (pad-fixable)"
+    ]
+   }
+  ],
+  "fails": [
+   "grease_pencil overlays not registered"
+  ],
+  "verdict": "FAIL"
+ },
+ {
+  "character": "Roxie",
+  "status": "APPROVED PERFECT - report only, never modify",
+  "pieces": 29,
+  "grease_pencil": {
+   "skeleton": true,
+   "full_linework": true,
+   "combined": true,
+   "landmarks": true
+  },
+  "face_swaps": {
+   "mouth": {
+    "widths": [
+     129,
+     129,
+     129,
+     127,
+     130,
+     130
+    ],
+    "deviation": 0.0231
+   }
+  },
+  "piece_results": [
+   {
+    "piece": "back_hair.png",
+    "size": [
+     349,
+     440
+    ],
+    "border_alpha_max": 123,
+    "straight_run_px": 1,
+    "white_fringe_px": 0,
+    "fails": [],
+    "warns": [
+     "border feather touch alpha=123 (pad-fixable)"
+    ]
+   },
+   {
+    "piece": "calf_L.png",
+    "size": [
+     82,
+     257
+    ],
+    "border_alpha_max": 34,
+    "straight_run_px": 1,
+    "white_fringe_px": 0,
+    "fails": [],
+    "warns": [
+     "border feather touch alpha=34 (pad-fixable)"
+    ]
+   },
+   {
+    "piece": "calf_R.png",
+    "size": [
+     81,
+     256
+    ],
+    "border_alpha_max": 29,
+    "straight_run_px": 1,
+    "white_fringe_px": 0,
+    "fails": [],
+    "warns": [
+     "border feather touch alpha=29 (pad-fixable)"
+    ]
+   },
+   {
+    "piece": "forearm_L.png",
+    "size": [
+     64,
+     221
+    ],
+    "border_alpha_max": 29,
+    "straight_run_px": 1,
+    "white_fringe_px": 0,
+    "fails": [],
+    "warns": [
+     "border feather touch alpha=29 (pad-fixable)"
+    ]
+   },
+   {
+    "piece": "forearm_R.png",
+    "size": [
+     64,
+     221
+    ],
+    "border_alpha_max": 24,
+    "straight_run_px": 1,
+    "white_fringe_px": 0,
+    "fails": [],
+    "warns": [
+     "border feather touch alpha=24 (pad-fixable)"
+    ]
+   },
+   {
+    "piece": "front_hair.png",
+    "size": [
+     191,
+     140
+    ],
+    "border_alpha_max": 255,
+    "straight_run_px": 1,
+    "white_fringe_px": 0,
+    "fails": [
+     "border_alpha=255 (clipped/square crop)"
+    ],
+    "warns": []
+   },
+   {
+    "piece": "hand_fist.png",
+    "size": [
+     103,
+     74
+    ],
+    "border_alpha_max": 29,
+    "straight_run_px": 1,
+    "white_fringe_px": 0,
+    "fails": [],
+    "warns": [
+     "border feather touch alpha=29 (pad-fixable)"
+    ]
+   },
+   {
+    "piece": "hand_gesture.png",
+    "size": [
+     147,
+     94
+    ],
+    "border_alpha_max": 40,
+    "straight_run_px": 1,
+    "white_fringe_px": 0,
+    "fails": [],
+    "warns": [
+     "border feather touch alpha=40 (pad-fixable)"
+    ]
+   },
+   {
+    "piece": "hand_grip.png",
+    "size": [
+     126,
+     84
+    ],
+    "border_alpha_max": 21,
+    "straight_run_px": 1,
+    "white_fringe_px": 0,
+    "fails": [],
+    "warns": [
+     "border feather touch alpha=21 (pad-fixable)"
+    ]
+   },
+   {
+    "piece": "hand_open.png",
+    "size": [
+     147,
+     91
+    ],
+    "border_alpha_max": 29,
+    "straight_run_px": 1,
+    "white_fringe_px": 0,
+    "fails": [],
+    "warns": [
+     "border feather touch alpha=29 (pad-fixable)"
+    ]
+   },
+   {
+    "piece": "hand_point.png",
+    "size": [
+     144,
+     71
+    ],
+    "border_alpha_max": 48,
+    "straight_run_px": 1,
+    "white_fringe_px": 0,
+    "fails": [],
+    "warns": [
+     "border feather touch alpha=48 (pad-fixable)"
+    ]
+   },
+   {
+    "piece": "hand_relaxed.png",
+    "size": [
+     129,
+     85
+    ],
+    "border_alpha_max": 34,
+    "straight_run_px": 1,
+    "white_fringe_px": 0,
+    "fails": [],
+    "warns": [
+     "border feather touch alpha=34 (pad-fixable)"
+    ]
+   },
+   {
+    "piece": "head.png",
+    "size": [
+     184,
+     271
+    ],
+    "border_alpha_max": 26,
+    "straight_run_px": 1,
+    "white_fringe_px": 0,
+    "fails": [],
+    "warns": [
+     "border feather touch alpha=26 (pad-fixable)"
+    ]
+   },
+   {
+    "piece": "lower_torso.png",
+    "size": [
+     330,
+     309
+    ],
+    "border_alpha_max": 118,
+    "straight_run_px": 1,
+    "white_fringe_px": 0,
+    "fails": [],
+    "warns": [
+     "border feather touch alpha=118 (pad-fixable)"
+    ]
+   },
+   {
+    "piece": "mouth_A.png",
+    "size": [
+     129,
+     88
+    ],
+    "border_alpha_max": 36,
+    "straight_run_px": 1,
+    "white_fringe_px": 0,
+    "fails": [],
+    "warns": [
+     "border feather touch alpha=36 (pad-fixable)"
+    ]
+   },
+   {
+    "piece": "mouth_E.png",
+    "size": [
+     129,
+     88
+    ],
+    "border_alpha_max": 36,
+    "straight_run_px": 1,
+    "white_fringe_px": 0,
+    "fails": [],
+    "warns": [
+     "border feather touch alpha=36 (pad-fixable)"
+    ]
+   },
+   {
+    "piece": "mouth_FV.png",
+    "size": [
+     129,
+     88
+    ],
+    "border_alpha_max": 36,
+    "straight_run_px": 1,
+    "white_fringe_px": 0,
+    "fails": [],
+    "warns": [
+     "border feather touch alpha=36 (pad-fixable)"
+    ]
+   },
+   {
+    "piece": "mouth_O.png",
+    "size": [
+     127,
+     88
+    ],
+    "border_alpha_max": 36,
+    "straight_run_px": 1,
+    "white_fringe_px": 0,
+    "fails": [],
+    "warns": [
+     "border feather touch alpha=36 (pad-fixable)"
+    ]
+   },
+   {
+    "piece": "mouth_rest.png",
+    "size": [
+     130,
+     88
+    ],
+    "border_alpha_max": 36,
+    "straight_run_px": 1,
+    "white_fringe_px": 0,
+    "fails": [],
+    "warns": [
+     "border feather touch alpha=36 (pad-fixable)"
+    ]
+   },
+   {
+    "piece": "mouth_smile.png",
+    "size": [
+     130,
+     88
+    ],
+    "border_alpha_max": 25,
+    "straight_run_px": 1,
+    "white_fringe_px": 0,
+    "fails": [],
+    "warns": [
+     "border feather touch alpha=25 (pad-fixable)"
+    ]
+   },
+   {
+    "piece": "neck.png",
+    "size": [
+     171,
+     164
+    ],
+    "border_alpha_max": 29,
+    "straight_run_px": 1,
+    "white_fringe_px": 0,
+    "fails": [],
+    "warns": [
+     "border feather touch alpha=29 (pad-fixable)"
+    ]
+   },
+   {
+    "piece": "necklace.png",
+    "size": [
+     109,
+     113
+    ],
+    "border_alpha_max": 21,
+    "straight_run_px": 1,
+    "white_fringe_px": 0,
+    "fails": [],
+    "warns": [
+     "border feather touch alpha=21 (pad-fixable)"
+    ]
+   },
+   {
+    "piece": "shoe_L.png",
+    "size": [
+     111,
+     146
+    ],
+    "border_alpha_max": 34,
+    "straight_run_px": 1,
+    "white_fringe_px": 0,
+    "fails": [],
+    "warns": [
+     "border feather touch alpha=34 (pad-fixable)"
+    ]
+   },
+   {
+    "piece": "shoe_R.png",
+    "size": [
+     111,
+     146
+    ],
+    "border_alpha_max": 26,
+    "straight_run_px": 1,
+    "white_fringe_px": 0,
+    "fails": [],
+    "warns": [
+     "border feather touch alpha=26 (pad-fixable)"
+    ]
+   },
+   {
+    "piece": "thigh_L.png",
+    "size": [
+     124,
+     311
+    ],
+    "border_alpha_max": 16,
+    "straight_run_px": 1,
+    "white_fringe_px": 0,
+    "fails": [],
+    "warns": [
+     "border feather touch alpha=16 (pad-fixable)"
+    ]
+   },
+   {
+    "piece": "thigh_R.png",
+    "size": [
+     125,
+     311
+    ],
+    "border_alpha_max": 18,
+    "straight_run_px": 1,
+    "white_fringe_px": 0,
+    "fails": [],
+    "warns": [
+     "border feather touch alpha=18 (pad-fixable)"
+    ]
+   },
+   {
+    "piece": "upper_arm_L.png",
+    "size": [
+     83,
+     227
+    ],
+    "border_alpha_max": 48,
+    "straight_run_px": 1,
+    "white_fringe_px": 0,
+    "fails": [],
+    "warns": [
+     "border feather touch alpha=48 (pad-fixable)"
+    ]
+   },
+   {
+    "piece": "upper_arm_R.png",
+    "size": [
+     83,
+     227
+    ],
+    "border_alpha_max": 32,
+    "straight_run_px": 1,
+    "white_fringe_px": 0,
+    "fails": [],
+    "warns": [
+     "border feather touch alpha=32 (pad-fixable)"
+    ]
+   },
+   {
+    "piece": "upper_torso.png",
+    "size": [
+     304,
+     333
+    ],
+    "border_alpha_max": 18,
+    "straight_run_px": 1,
+    "white_fringe_px": 0,
+    "fails": [],
+    "warns": [
+     "border feather touch alpha=18 (pad-fixable)"
+    ]
+   }
+  ],
+  "fails": [
+   "front_hair.png: border_alpha=255 (clipped/square crop)"
+  ],
+  "verdict": "FAIL"
+ },
+ {
+  "character": "Sable",
+  "status": "NOT APPROVED pending verdict",
+  "pieces": 33,
+  "grease_pencil": {
+   "skeleton": true,
+   "full_linework": true,
+   "combined": true,
+   "landmarks": true
+  },
+  "face_swaps": {
+   "eye": {
+    "widths": [
+     107,
+     107,
+     107,
+     108
+    ],
+    "deviation": 0.0093
+   },
+   "mouth": {
+    "widths": [
+     99,
+     98,
+     98,
+     98,
+     98,
+     98
+    ],
+    "deviation": 0.0101
+   }
+  },
+  "piece_results": [
+   {
+    "piece": "back_hair.png",
+    "size": [
+     251,
+     287
+    ],
+    "border_alpha_max": 255,
+    "straight_run_px": 1,
+    "white_fringe_px": 0,
+    "fails": [
+     "border_alpha=255 (clipped/square crop)"
+    ],
+    "warns": []
+   },
+   {
+    "piece": "calf_L.png",
+    "size": [
+     76,
+     198
+    ],
+    "border_alpha_max": 40,
+    "straight_run_px": 1,
+    "white_fringe_px": 0,
+    "fails": [],
+    "warns": [
+     "border feather touch alpha=40 (pad-fixable)"
+    ]
+   },
+   {
+    "piece": "calf_R.png",
+    "size": [
+     76,
+     198
+    ],
+    "border_alpha_max": 37,
+    "straight_run_px": 1,
+    "white_fringe_px": 0,
+    "fails": [],
+    "warns": [
+     "border feather touch alpha=37 (pad-fixable)"
+    ]
+   },
+   {
+    "piece": "eye_closed.png",
+    "size": [
+     107,
+     79
+    ],
+    "border_alpha_max": 36,
+    "straight_run_px": 1,
+    "white_fringe_px": 0,
+    "fails": [],
+    "warns": [
+     "border feather touch alpha=36 (pad-fixable)"
+    ]
+   },
+   {
+    "piece": "eye_open.png",
+    "size": [
+     107,
+     80
+    ],
+    "border_alpha_max": 6,
+    "straight_run_px": 1,
+    "white_fringe_px": 0,
+    "fails": [],
+    "warns": [
+     "border feather touch alpha=6 (pad-fixable)"
+    ]
+   },
+   {
+    "piece": "eye_side.png",
+    "size": [
+     107,
+     79
+    ],
+    "border_alpha_max": 36,
+    "straight_run_px": 1,
+    "white_fringe_px": 0,
+    "fails": [],
+    "warns": [
+     "border feather touch alpha=36 (pad-fixable)"
+    ]
+   },
+   {
+    "piece": "eye_wink.png",
+    "size": [
+     108,
+     79
+    ],
+    "border_alpha_max": 36,
+    "straight_run_px": 1,
+    "white_fringe_px": 0,
+    "fails": [],
+    "warns": [
+     "border feather touch alpha=36 (pad-fixable)"
+    ]
+   },
+   {
+    "piece": "forearm_L.png",
+    "size": [
+     102,
+     157
+    ],
+    "border_alpha_max": 80,
+    "straight_run_px": 1,
+    "white_fringe_px": 0,
+    "fails": [],
+    "warns": [
+     "border feather touch alpha=80 (pad-fixable)"
+    ]
+   },
+   {
+    "piece": "forearm_R.png",
+    "size": [
+     102,
+     157
+    ],
+    "border_alpha_max": 53,
+    "straight_run_px": 1,
+    "white_fringe_px": 0,
+    "fails": [],
+    "warns": [
+     "border feather touch alpha=53 (pad-fixable)"
+    ]
+   },
+   {
+    "piece": "front_hair.png",
+    "size": [
+     225,
+     266
+    ],
+    "border_alpha_max": 255,
+    "straight_run_px": 1,
+    "white_fringe_px": 0,
+    "fails": [
+     "border_alpha=255 (clipped/square crop)"
+    ],
+    "warns": []
+   },
+   {
+    "piece": "hand_fist.png",
+    "size": [
+     64,
+     84
+    ],
+    "border_alpha_max": 13,
+    "straight_run_px": 1,
+    "white_fringe_px": 0,
+    "fails": [],
+    "warns": [
+     "border feather touch alpha=13 (pad-fixable)"
+    ]
+   },
+   {
+    "piece": "hand_gesture.png",
+    "size": [
+     104,
+     85
+    ],
+    "border_alpha_max": 26,
+    "straight_run_px": 1,
+    "white_fringe_px": 0,
+    "fails": [],
+    "warns": [
+     "border feather touch alpha=26 (pad-fixable)"
+    ]
+   },
+   {
+    "piece": "hand_grip.png",
+    "size": [
+     88,
+     72
+    ],
+    "border_alpha_max": 21,
+    "straight_run_px": 1,
+    "white_fringe_px": 0,
+    "fails": [],
+    "warns": [
+     "border feather touch alpha=21 (pad-fixable)"
+    ]
+   },
+   {
+    "piece": "hand_open.png",
+    "size": [
+     93,
+     99
+    ],
+    "border_alpha_max": 45,
+    "straight_run_px": 1,
+    "white_fringe_px": 0,
+    "fails": [],
+    "warns": [
+     "border feather touch alpha=45 (pad-fixable)"
+    ]
+   },
+   {
+    "piece": "hand_point.png",
+    "size": [
+     114,
+     75
+    ],
+    "border_alpha_max": 32,
+    "straight_run_px": 1,
+    "white_fringe_px": 0,
+    "fails": [],
+    "warns": [
+     "border feather touch alpha=32 (pad-fixable)"
+    ]
+   },
+   {
+    "piece": "hand_relaxed.png",
+    "size": [
+     105,
+     88
+    ],
+    "border_alpha_max": 32,
+    "straight_run_px": 1,
+    "white_fringe_px": 0,
+    "fails": [],
+    "warns": [
+     "border feather touch alpha=32 (pad-fixable)"
+    ]
+   },
+   {
+    "piece": "head.png",
+    "size": [
+     259,
+     275
+    ],
+    "border_alpha_max": 24,
+    "straight_run_px": 1,
+    "white_fringe_px": 0,
+    "fails": [],
+    "warns": [
+     "border feather touch alpha=24 (pad-fixable)"
+    ]
+   },
+   {
+    "piece": "lower_torso.png",
+    "size": [
+     240,
+     145
+    ],
+    "border_alpha_max": 61,
+    "straight_run_px": 1,
+    "white_fringe_px": 0,
+    "fails": [],
+    "warns": [
+     "border feather touch alpha=61 (pad-fixable)"
+    ]
+   },
+   {
+    "piece": "mouth_A.png",
+    "size": [
+     99,
+     80
+    ],
+    "border_alpha_max": 25,
+    "straight_run_px": 1,
+    "white_fringe_px": 0,
+    "fails": [],
+    "warns": [
+     "border feather touch alpha=25 (pad-fixable)"
+    ]
+   },
+   {
+    "piece": "mouth_E.png",
+    "size": [
+     98,
+     80
+    ],
+    "border_alpha_max": 36,
+    "straight_run_px": 1,
+    "white_fringe_px": 0,
+    "fails": [],
+    "warns": [
+     "border feather touch alpha=36 (pad-fixable)"
+    ]
+   },
+   {
+    "piece": "mouth_FV.png",
+    "size": [
+     98,
+     80
+    ],
+    "border_alpha_max": 25,
+    "straight_run_px": 1,
+    "white_fringe_px": 0,
+    "fails": [],
+    "warns": [
+     "border feather touch alpha=25 (pad-fixable)"
+    ]
+   },
+   {
+    "piece": "mouth_O.png",
+    "size": [
+     98,
+     79
+    ],
+    "border_alpha_max": 36,
+    "straight_run_px": 1,
+    "white_fringe_px": 0,
+    "fails": [],
+    "warns": [
+     "border feather touch alpha=36 (pad-fixable)"
+    ]
+   },
+   {
+    "piece": "mouth_U.png",
+    "size": [
+     98,
+     80
+    ],
+    "border_alpha_max": 36,
+    "straight_run_px": 1,
+    "white_fringe_px": 0,
+    "fails": [],
+    "warns": [
+     "border feather touch alpha=36 (pad-fixable)"
+    ]
+   },
+   {
+    "piece": "mouth_rest.png",
+    "size": [
+     98,
+     80
+    ],
+    "border_alpha_max": 25,
+    "straight_run_px": 1,
+    "white_fringe_px": 0,
+    "fails": [],
+    "warns": [
+     "border feather touch alpha=25 (pad-fixable)"
+    ]
+   },
+   {
+    "piece": "neck.png",
+    "size": [
+     113,
+     104
+    ],
+    "border_alpha_max": 21,
+    "straight_run_px": 1,
+    "white_fringe_px": 0,
+    "fails": [],
+    "warns": [
+     "border feather touch alpha=21 (pad-fixable)"
+    ]
+   },
+   {
+    "piece": "shoe_L.png",
+    "size": [
+     92,
+     136
+    ],
+    "border_alpha_max": 24,
+    "straight_run_px": 1,
+    "white_fringe_px": 0,
+    "fails": [],
+    "warns": [
+     "border feather touch alpha=24 (pad-fixable)"
+    ]
+   },
+   {
+    "piece": "shoe_R.png",
+    "size": [
+     92,
+     136
+    ],
+    "border_alpha_max": 29,
+    "straight_run_px": 1,
+    "white_fringe_px": 0,
+    "fails": [],
+    "warns": [
+     "border feather touch alpha=29 (pad-fixable)"
+    ]
+   },
+   {
+    "piece": "straps.png",
+    "size": [
+     193,
+     160
+    ],
+    "border_alpha_max": 255,
+    "straight_run_px": 1,
+    "white_fringe_px": 0,
+    "fails": [
+     "border_alpha=255 (clipped/square crop)"
+    ],
+    "warns": []
+   },
+   {
+    "piece": "thigh_L.png",
+    "size": [
+     112,
+     271
+    ],
+    "border_alpha_max": 48,
+    "straight_run_px": 1,
+    "white_fringe_px": 0,
+    "fails": [],
+    "warns": [
+     "border feather touch alpha=48 (pad-fixable)"
+    ]
+   },
+   {
+    "piece": "thigh_R.png",
+    "size": [
+     112,
+     271
+    ],
+    "border_alpha_max": 42,
+    "straight_run_px": 1,
+    "white_fringe_px": 0,
+    "fails": [],
+    "warns": [
+     "border feather touch alpha=42 (pad-fixable)"
+    ]
+   },
+   {
+    "piece": "upper_arm_L.png",
+    "size": [
+     121,
+     178
+    ],
+    "border_alpha_max": 37,
+    "straight_run_px": 1,
+    "white_fringe_px": 0,
+    "fails": [],
+    "warns": [
+     "border feather touch alpha=37 (pad-fixable)"
+    ]
+   },
+   {
+    "piece": "upper_arm_R.png",
+    "size": [
+     120,
+     179
+    ],
+    "border_alpha_max": 34,
+    "straight_run_px": 1,
+    "white_fringe_px": 0,
+    "fails": [],
+    "warns": [
+     "border feather touch alpha=34 (pad-fixable)"
+    ]
+   },
+   {
+    "piece": "upper_torso.png",
+    "size": [
+     228,
+     307
+    ],
+    "border_alpha_max": 26,
+    "straight_run_px": 1,
+    "white_fringe_px": 0,
+    "fails": [],
+    "warns": [
+     "border feather touch alpha=26 (pad-fixable)"
+    ]
+   }
+  ],
+  "fails": [
+   "back_hair.png: border_alpha=255 (clipped/square crop)",
+   "front_hair.png: border_alpha=255 (clipped/square crop)",
+   "straps.png: border_alpha=255 (clipped/square crop)"
+  ],
+  "verdict": "FAIL"
+ },
+ {
+  "character": "BROTHERMAN",
+  "status": "v14 lane active Dec20, NOT APPROVED",
+  "pieces": 23,
+  "grease_pencil": {
+   "skeleton": false,
+   "full_linework": true,
+   "combined": false,
+   "landmarks": false
+  },
+  "face_swaps": {},
+  "piece_results": [
+   {
+    "piece": "boot_L.png",
+    "size": [
+     260,
+     397
+    ],
+    "border_alpha_max": 0,
+    "straight_run_px": 1,
+    "white_fringe_px": 0,
+    "fails": [],
+    "warns": []
+   },
+   {
+    "piece": "boot_R.png",
+    "size": [
+     262,
+     398
+    ],
+    "border_alpha_max": 0,
+    "straight_run_px": 1,
+    "white_fringe_px": 0,
+    "fails": [],
+    "warns": []
+   },
+   {
+    "piece": "face_blink.png",
+    "size": [
+     188,
+     191
+    ],
+    "border_alpha_max": 0,
+    "straight_run_px": 1,
+    "white_fringe_px": 0,
+    "fails": [],
+    "warns": []
+   },
+   {
+    "piece": "face_blink_half.png",
+    "size": [
+     188,
+     191
+    ],
+    "border_alpha_max": 0,
+    "straight_run_px": 1,
+    "white_fringe_px": 0,
+    "fails": [],
+    "warns": []
+   },
+   {
+    "piece": "face_viseme_A.png",
+    "size": [
+     188,
+     191
+    ],
+    "border_alpha_max": 0,
+    "straight_run_px": 1,
+    "white_fringe_px": 52,
+    "fails": [],
+    "warns": []
+   },
+   {
+    "piece": "face_viseme_E.png",
+    "size": [
+     188,
+     191
+    ],
+    "border_alpha_max": 0,
+    "straight_run_px": 1,
+    "white_fringe_px": 0,
+    "fails": [],
+    "warns": []
+   },
+   {
+    "piece": "face_viseme_M.png",
+    "size": [
+     188,
+     191
+    ],
+    "border_alpha_max": 0,
+    "straight_run_px": 1,
+    "white_fringe_px": 0,
+    "fails": [],
+    "warns": []
+   },
+   {
+    "piece": "face_viseme_O.png",
+    "size": [
+     188,
+     191
+    ],
+    "border_alpha_max": 0,
+    "straight_run_px": 1,
+    "white_fringe_px": 0,
+    "fails": [],
+    "warns": []
+   },
+   {
+    "piece": "face_viseme_rest.png",
+    "size": [
+     188,
+     191
+    ],
+    "border_alpha_max": 0,
+    "straight_run_px": 0,
+    "white_fringe_px": 0,
+    "fails": [
+     "empty piece"
+    ],
+    "warns": []
+   },
+   {
+    "piece": "forearm_L.png",
+    "size": [
+     192,
+     276
+    ],
+    "border_alpha_max": 0,
+    "straight_run_px": 1,
+    "white_fringe_px": 137,
+    "fails": [],
+    "warns": []
+   },
+   {
+    "piece": "forearm_R.png",
+    "size": [
+     194,
+     276
+    ],
+    "border_alpha_max": 0,
+    "straight_run_px": 1,
+    "white_fringe_px": 124,
+    "fails": [],
+    "warns": []
+   },
+   {
+    "piece": "hand_L.png",
+    "size": [
+     192,
+     212
+    ],
+    "border_alpha_max": 0,
+    "straight_run_px": 1,
+    "white_fringe_px": 105,
+    "fails": [],
+    "warns": []
+   },
+   {
+    "piece": "hand_R.png",
+    "size": [
+     192,
+     212
+    ],
+    "border_alpha_max": 0,
+    "straight_run_px": 1,
+    "white_fringe_px": 132,
+    "fails": [],
+    "warns": []
+   },
+   {
+    "piece": "head.png",
+    "size": [
+     284,
+     287
+    ],
+    "border_alpha_max": 0,
+    "straight_run_px": 1,
+    "white_fringe_px": 8,
+    "fails": [],
+    "warns": []
+   },
+   {
+    "piece": "neck.png",
+    "size": [
+     285,
+     170
+    ],
+    "border_alpha_max": 0,
+    "straight_run_px": 1,
+    "white_fringe_px": 0,
+    "fails": [],
+    "warns": []
+   },
+   {
+    "piece": "pelvis.png",
+    "size": [
+     371,
+     300
+    ],
+    "border_alpha_max": 0,
+    "straight_run_px": 1,
+    "white_fringe_px": 5,
+    "fails": [],
+    "warns": []
+   },
+   {
+    "piece": "shin_L.png",
+    "size": [
+     211,
+     269
+    ],
+    "border_alpha_max": 0,
+    "straight_run_px": 1,
+    "white_fringe_px": 0,
+    "fails": [],
+    "warns": []
+   },
+   {
+    "piece": "shin_R.png",
+    "size": [
+     211,
+     269
+    ],
+    "border_alpha_max": 0,
+    "straight_run_px": 1,
+    "white_fringe_px": 0,
+    "fails": [],
+    "warns": []
+   },
+   {
+    "piece": "thigh_L.png",
+    "size": [
+     250,
+     422
+    ],
+    "border_alpha_max": 0,
+    "straight_run_px": 1,
+    "white_fringe_px": 0,
+    "fails": [],
+    "warns": []
+   },
+   {
+    "piece": "thigh_R.png",
+    "size": [
+     251,
+     422
+    ],
+    "border_alpha_max": 0,
+    "straight_run_px": 1,
+    "white_fringe_px": 3,
+    "fails": [],
+    "warns": []
+   },
+   {
+    "piece": "torso.png",
+    "size": [
+     390,
+     372
+    ],
+    "border_alpha_max": 0,
+    "straight_run_px": 1,
+    "white_fringe_px": 0,
+    "fails": [],
+    "warns": []
+   },
+   {
+    "piece": "upper_arm_L.png",
+    "size": [
+     253,
+     374
+    ],
+    "border_alpha_max": 0,
+    "straight_run_px": 1,
+    "white_fringe_px": 0,
+    "fails": [],
+    "warns": []
+   },
+   {
+    "piece": "upper_arm_R.png",
+    "size": [
+     253,
+     374
+    ],
+    "border_alpha_max": 0,
+    "straight_run_px": 1,
+    "white_fringe_px": 0,
+    "fails": [],
+    "warns": []
+   }
+  ],
+  "fails": [
+   "face_viseme_rest.png: empty piece",
+   "grease_pencil missing skeleton overlay/landmarks",
+   "grease_pencil missing combined overlay/landmarks",
+   "grease_pencil missing landmarks overlay/landmarks"
+  ],
+  "verdict": "FAIL"
+ },
+ {
+  "character": "AfroBeatz",
+  "status": "v4 lane active Dec20, NOT APPROVED",
+  "pieces": 25,
+  "grease_pencil": {
+   "skeleton": true,
+   "full_linework": true,
+   "combined": true,
+   "landmarks": true
+  },
+  "face_swaps": {
+   "eye": {
+    "widths": [
+     200,
+     203,
+     202,
+     212
+    ],
+    "deviation": 0.0566
+   },
+   "mouth": {
+    "widths": [
+     159,
+     98,
+     154,
+     145
+    ],
+    "deviation": 0.3836
+   }
+  },
+  "piece_results": [
+   {
+    "piece": "body_core.png",
+    "size": [
+     304,
+     820
+    ],
+    "border_alpha_max": 0,
+    "straight_run_px": 1,
+    "white_fringe_px": 0,
+    "fails": [],
+    "warns": []
+   },
+   {
+    "piece": "chain.png",
+    "size": [
+     201,
+     309
+    ],
+    "border_alpha_max": 0,
+    "straight_run_px": 1,
+    "white_fringe_px": 0,
+    "fails": [],
+    "warns": []
+   },
+   {
+    "piece": "eyes_angry.png",
+    "size": [
+     200,
+     103
+    ],
+    "border_alpha_max": 0,
+    "straight_run_px": 1,
+    "white_fringe_px": 0,
+    "fails": [],
+    "warns": []
+   },
+   {
+    "piece": "eyes_closed.png",
+    "size": [
+     203,
+     90
+    ],
+    "border_alpha_max": 0,
+    "straight_run_px": 1,
+    "white_fringe_px": 0,
+    "fails": [],
+    "warns": []
+   },
+   {
+    "piece": "eyes_half.png",
+    "size": [
+     202,
+     89
+    ],
+    "border_alpha_max": 0,
+    "straight_run_px": 1,
+    "white_fringe_px": 0,
+    "fails": [],
+    "warns": []
+   },
+   {
+    "piece": "eyes_wide.png",
+    "size": [
+     212,
+     96
+    ],
+    "border_alpha_max": 0,
+    "straight_run_px": 1,
+    "white_fringe_px": 0,
+    "fails": [],
+    "warns": []
+   },
+   {
+    "piece": "fist_l.png",
+    "size": [
+     130,
+     124
+    ],
+    "border_alpha_max": 0,
+    "straight_run_px": 1,
+    "white_fringe_px": 0,
+    "fails": [],
+    "warns": []
+   },
+   {
+    "piece": "fist_r.png",
+    "size": [
+     122,
+     118
+    ],
+    "border_alpha_max": 0,
+    "straight_run_px": 1,
+    "white_fringe_px": 0,
+    "fails": [],
+    "warns": []
+   },
+   {
+    "piece": "fore_l.png",
+    "size": [
+     106,
+     186
+    ],
+    "border_alpha_max": 0,
+    "straight_run_px": 1,
+    "white_fringe_px": 0,
+    "fails": [],
+    "warns": []
+   },
+   {
+    "piece": "fore_r.png",
+    "size": [
+     93,
+     186
+    ],
+    "border_alpha_max": 0,
+    "straight_run_px": 1,
+    "white_fringe_px": 0,
+    "fails": [],
+    "warns": []
+   },
+   {
+    "piece": "hand_grab.png",
+    "size": [
+     182,
+     140
+    ],
+    "border_alpha_max": 0,
+    "straight_run_px": 1,
+    "white_fringe_px": 0,
+    "fails": [],
+    "warns": []
+   },
+   {
+    "piece": "hand_native_l.png",
+    "size": [
+     109,
+     134
+    ],
+    "border_alpha_max": 0,
+    "straight_run_px": 1,
+    "white_fringe_px": 0,
+    "fails": [],
+    "warns": []
+   },
+   {
+    "piece": "hand_native_r.png",
+    "size": [
+     87,
+     134
+    ],
+    "border_alpha_max": 0,
+    "straight_run_px": 1,
+    "white_fringe_px": 0,
+    "fails": [],
+    "warns": []
+   },
+   {
+    "piece": "hand_open_back.png",
+    "size": [
+     171,
+     163
+    ],
+    "border_alpha_max": 0,
+    "straight_run_px": 1,
+    "white_fringe_px": 0,
+    "fails": [],
+    "warns": []
+   },
+   {
+    "piece": "hand_open_palm.png",
+    "size": [
+     160,
+     167
+    ],
+    "border_alpha_max": 0,
+    "straight_run_px": 1,
+    "white_fringe_px": 0,
+    "fails": [],
+    "warns": []
+   },
+   {
+    "piece": "hand_point.png",
+    "size": [
+     225,
+     120
+    ],
+    "border_alpha_max": 0,
+    "straight_run_px": 1,
+    "white_fringe_px": 0,
+    "fails": [],
+    "warns": []
+   },
+   {
+    "piece": "head.png",
+    "size": [
+     249,
+     315
+    ],
+    "border_alpha_max": 0,
+    "straight_run_px": 1,
+    "white_fringe_px": 2,
+    "fails": [],
+    "warns": []
+   },
+   {
+    "piece": "head_clean.png",
+    "size": [
+     249,
+     315
+    ],
+    "border_alpha_max": 0,
+    "straight_run_px": 1,
+    "white_fringe_px": 2,
+    "fails": [],
+    "warns": []
+   },
+   {
+    "piece": "headband_tails.png",
+    "size": [
+     284,
+     125
+    ],
+    "border_alpha_max": 0,
+    "straight_run_px": 1,
+    "white_fringe_px": 0,
+    "fails": [],
+    "warns": []
+   },
+   {
+    "piece": "mouth_grin.png",
+    "size": [
+     159,
+     110
+    ],
+    "border_alpha_max": 0,
+    "straight_run_px": 1,
+    "white_fringe_px": 0,
+    "fails": [],
+    "warns": []
+   },
+   {
+    "piece": "mouth_o.png",
+    "size": [
+     98,
+     105
+    ],
+    "border_alpha_max": 0,
+    "straight_run_px": 1,
+    "white_fringe_px": 0,
+    "fails": [],
+    "warns": []
+   },
+   {
+    "piece": "mouth_rest.png",
+    "size": [
+     154,
+     106
+    ],
+    "border_alpha_max": 0,
+    "straight_run_px": 1,
+    "white_fringe_px": 0,
+    "fails": [],
+    "warns": []
+   },
+   {
+    "piece": "mouth_shout.png",
+    "size": [
+     145,
+     141
+    ],
+    "border_alpha_max": 0,
+    "straight_run_px": 1,
+    "white_fringe_px": 0,
+    "fails": [],
+    "warns": []
+   },
+   {
+    "piece": "sleeve_l.png",
+    "size": [
+     139,
+     294
+    ],
+    "border_alpha_max": 0,
+    "straight_run_px": 1,
+    "white_fringe_px": 0,
+    "fails": [],
+    "warns": []
+   },
+   {
+    "piece": "sleeve_r.png",
+    "size": [
+     126,
+     294
+    ],
+    "border_alpha_max": 0,
+    "straight_run_px": 1,
+    "white_fringe_px": 0,
+    "fails": [],
+    "warns": []
+   }
+  ],
+  "fails": [],
+  "verdict": "PASS"
+ },
+ {
+  "character": "Jerome",
+  "status": "rebuild lane active Dec20, NOT APPROVED",
+  "pieces": 25,
+  "grease_pencil": {
+   "skeleton": true,
+   "full_linework": true,
+   "combined": true,
+   "landmarks": true
+  },
+  "face_swaps": {
+   "mouth": {
+    "widths": [
+     251,
+     261,
+     95,
+     186
+    ],
+    "deviation": 0.636
+   }
+  },
+  "piece_results": [
+   {
+    "piece": "cross.png",
+    "size": [
+     109,
+     201
+    ],
+    "border_alpha_max": 0,
+    "straight_run_px": 1,
+    "white_fringe_px": 0,
+    "fails": [],
+    "warns": []
+   },
+   {
+    "piece": "fist_l.png",
+    "size": [
+     151,
+     120
+    ],
+    "border_alpha_max": 0,
+    "straight_run_px": 1,
+    "white_fringe_px": 0,
+    "fails": [],
+    "warns": []
+   },
+   {
+    "piece": "fist_r.png",
+    "size": [
+     133,
+     121
+    ],
+    "border_alpha_max": 0,
+    "straight_run_px": 1,
+    "white_fringe_px": 0,
+    "fails": [],
+    "warns": []
+   },
+   {
+    "piece": "fore_l.png",
+    "size": [
+     111,
+     146
+    ],
+    "border_alpha_max": 0,
+    "straight_run_px": 1,
+    "white_fringe_px": 0,
+    "fails": [],
+    "warns": []
+   },
+   {
+    "piece": "fore_r.png",
+    "size": [
+     100,
+     149
+    ],
+    "border_alpha_max": 0,
+    "straight_run_px": 1,
+    "white_fringe_px": 0,
+    "fails": [],
+    "warns": []
+   },
+   {
+    "piece": "glasses.png",
+    "size": [
+     166,
+     87
+    ],
+    "border_alpha_max": 0,
+    "straight_run_px": 1,
+    "white_fringe_px": 0,
+    "fails": [],
+    "warns": []
+   },
+   {
+    "piece": "hand_l.png",
+    "size": [
+     123,
+     139
+    ],
+    "border_alpha_max": 0,
+    "straight_run_px": 1,
+    "white_fringe_px": 0,
+    "fails": [],
+    "warns": []
+   },
+   {
+    "piece": "hand_r.png",
+    "size": [
+     105,
+     141
+    ],
+    "border_alpha_max": 0,
+    "straight_run_px": 1,
+    "white_fringe_px": 0,
+    "fails": [],
+    "warns": []
+   },
+   {
+    "piece": "head.png",
+    "size": [
+     300,
+     369
+    ],
+    "border_alpha_max": 0,
+    "straight_run_px": 1,
+    "white_fringe_px": 0,
+    "fails": [],
+    "warns": []
+   },
+   {
+    "piece": "mouth_grill.png",
+    "size": [
+     251,
+     146
+    ],
+    "border_alpha_max": 0,
+    "straight_run_px": 1,
+    "white_fringe_px": 0,
+    "fails": [],
+    "warns": []
+   },
+   {
+    "piece": "mouth_laugh.png",
+    "size": [
+     261,
+     153
+    ],
+    "border_alpha_max": 0,
+    "straight_run_px": 1,
+    "white_fringe_px": 0,
+    "fails": [],
+    "warns": []
+   },
+   {
+    "piece": "mouth_rest.png",
+    "size": [
+     95,
+     76
+    ],
+    "border_alpha_max": 0,
+    "straight_run_px": 1,
+    "white_fringe_px": 0,
+    "fails": [],
+    "warns": []
+   },
+   {
+    "piece": "mouth_talk.png",
+    "size": [
+     186,
+     126
+    ],
+    "border_alpha_max": 0,
+    "straight_run_px": 1,
+    "white_fringe_px": 0,
+    "fails": [],
+    "warns": []
+   },
+   {
+    "piece": "pelvis.png",
+    "size": [
+     249,
+     177
+    ],
+    "border_alpha_max": 0,
+    "straight_run_px": 1,
+    "white_fringe_px": 0,
+    "fails": [],
+    "warns": []
+   },
+   {
+    "piece": "point_l.png",
+    "size": [
+     191,
+     179
+    ],
+    "border_alpha_max": 0,
+    "straight_run_px": 1,
+    "white_fringe_px": 0,
+    "fails": [],
+    "warns": []
+   },
+   {
+    "piece": "point_r.png",
+    "size": [
+     189,
+     161
+    ],
+    "border_alpha_max": 0,
+    "straight_run_px": 1,
+    "white_fringe_px": 0,
+    "fails": [],
+    "warns": []
+   },
+   {
+    "piece": "shin_l.png",
+    "size": [
+     123,
+     225
+    ],
+    "border_alpha_max": 0,
+    "straight_run_px": 1,
+    "white_fringe_px": 0,
+    "fails": [],
+    "warns": []
+   },
+   {
+    "piece": "shin_r.png",
+    "size": [
+     109,
+     220
+    ],
+    "border_alpha_max": 0,
+    "straight_run_px": 1,
+    "white_fringe_px": 0,
+    "fails": [],
+    "warns": []
+   },
+   {
+    "piece": "shoe_l.png",
+    "size": [
+     127,
+     118
+    ],
+    "border_alpha_max": 0,
+    "straight_run_px": 1,
+    "white_fringe_px": 0,
+    "fails": [],
+    "warns": []
+   },
+   {
+    "piece": "shoe_r.png",
+    "size": [
+     183,
+     107
+    ],
+    "border_alpha_max": 0,
+    "straight_run_px": 1,
+    "white_fringe_px": 0,
+    "fails": [],
+    "warns": []
+   },
+   {
+    "piece": "sleeve_l.png",
+    "size": [
+     146,
+     272
+    ],
+    "border_alpha_max": 0,
+    "straight_run_px": 1,
+    "white_fringe_px": 0,
+    "fails": [],
+    "warns": []
+   },
+   {
+    "piece": "sleeve_r.png",
+    "size": [
+     127,
+     256
+    ],
+    "border_alpha_max": 0,
+    "straight_run_px": 1,
+    "white_fringe_px": 0,
+    "fails": [],
+    "warns": []
+   },
+   {
+    "piece": "thigh_l.png",
+    "size": [
+     171,
+     262
+    ],
+    "border_alpha_max": 0,
+    "straight_run_px": 1,
+    "white_fringe_px": 0,
+    "fails": [],
+    "warns": []
+   },
+   {
+    "piece": "thigh_r.png",
+    "size": [
+     138,
+     263
+    ],
+    "border_alpha_max": 0,
+    "straight_run_px": 1,
+    "white_fringe_px": 0,
+    "fails": [],
+    "warns": []
+   },
+   {
+    "piece": "torso.png",
+    "size": [
+     231,
+     354
+    ],
+    "border_alpha_max": 0,
+    "straight_run_px": 1,
+    "white_fringe_px": 0,
+    "fails": [],
+    "warns": []
+   }
+  ],
+  "fails": [],
+  "verdict": "PASS"
+ }
+]

@@ -1,0 +1,102 @@
+{
+ "character": "Roxie",
+ "method": "computed alpha-bbox anchors; eye/mouth swaps anchored at bbox centre, locked scale, cover brows/eyes/mouth beneath, nose visible; zoom-in face + zoom-out full proof required per rig",
+ "swaps": {
+  "mouth_A.png": {
+   "size": [
+    129,
+    88
+   ],
+   "anchor_centre": [
+    63.63698732289336,
+    38.681431767337806
+   ],
+   "bbox": [
+    6,
+    6,
+    121,
+    81
+   ]
+  },
+  "mouth_E.png": {
+   "size": [
+    129,
+    88
+   ],
+   "anchor_centre": [
+    63.90023894862605,
+    38.7078853046595
+   ],
+   "bbox": [
+    7,
+    6,
+    121,
+    80
+   ]
+  },
+  "mouth_FV.png": {
+   "size": [
+    129,
+    88
+   ],
+   "anchor_centre": [
+    63.926459664240085,
+    38.823800326845934
+   ],
+   "bbox": [
+    6,
+    7,
+    121,
+    81
+   ]
+  },
+  "mouth_O.png": {
+   "size": [
+    127,
+    88
+   ],
+   "anchor_centre": [
+    63.0780303030303,
+    38.76621212121212
+   ],
+   "bbox": [
+    7,
+    6,
+    119,
+    81
+   ]
+  },
+  "mouth_rest.png": {
+   "size": [
+    130,
+    88
+   ],
+   "anchor_centre": [
+    64.79431988041854,
+    38.97070254110613
+   ],
+   "bbox": [
+    7,
+    7,
+    122,
+    81
+   ]
+  },
+  "mouth_smile.png": {
+   "size": [
+    130,
+    88
+   ],
+   "anchor_centre": [
+    64.31679332439279,
+    38.6845477574132
+   ],
+   "bbox": [
+    7,
+    7,
+    122,
+    80
+   ]
+  }
+ }
+}
