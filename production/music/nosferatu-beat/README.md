@@ -75,3 +75,17 @@ songs, not raw redistribution.
   7 hat accents, 5 open hats, 3 crashes, 4 perc, 4 snare rolls, 1 SFX),
   3 drum loops, 18 melody loops. Cache ~/workspace/music-packs/
   clark-ghost-trap-metro, loader packs.py keys metro/ghost/clark.
+
+## Individual song titles (owner order 2026-12-20 15:26 CST)
+Owner verbatim substance: "name these songs something other than Nosferatu
+so they don't get mixed up with each other or with anything else they all
+need their own individual names." Titles below are the names to use; rank,
+chat order, original version and BPM stay in filename suffix so nothing
+mixes up. Vocal-ready/WAV variants carry the same title. MP3s in repo,
+WAV masters workspace out/titled (same convention as ranked).
+| Rank | Title | Was | File |
+|---|---|---|---|
+| 1 | VELVET COFFIN | second, v2 vocal-ready 170 grid, liked most | rank1-velvet-coffin--second-v2-vocal-ready-170grid.mp3 |
+| 2 | SWITCHBLADE TEMPO | fourth, v4 rage tempo-switch 125 to 144 BPM | rank2-switchblade-tempo--fourth-v4-master-125-to-144bpm.mp3 (+vocal-ready, WAV) |
+| 3 | SIREN BLOOD | first, v1 loud master 170 grid | rank3-siren-blood--first-v1-loud-master-170grid.mp3 (+WAV) |
+| 4 | MIDNIGHT STATIC | third, v3 rage 135 BPM | rank4-midnight-static--third-v3-master-135bpm.mp3 (+vocal-ready, WAV) |
