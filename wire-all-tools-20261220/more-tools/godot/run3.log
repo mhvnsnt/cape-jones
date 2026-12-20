@@ -1,0 +1,104 @@
+Godot Engine v4.8.stable.official.6b1d9928d - https://godotengine.org
+WARNING: Could not set V-Sync mode, as changing V-Sync mode is not supported by the graphics driver.
+     at: set_use_vsync (platform/linuxbsd/x11/gl_manager_x11.cpp:372)
+OpenGL API 4.5 (Core Profile) Mesa 25.2.8-0ubuntu0.24.04.5 - Compatibility - Using Device: Mesa - llvmpipe (LLVM 20.1.2, 256 bits)
+
+WARNING: No Bone2D children of node root. Cannot calculate bone length or angle reliably.
+Using transform rotation for bone angle.
+     at: calculate_length_and_rotation (scene/2d/skeleton_2d.cpp:451)
+     GDScript backtrace (most recent call first):
+         [0] _ready (res://main.gd:33)
+WARNING: No Bone2D children of node cape_back. Cannot calculate bone length or angle reliably.
+Using transform rotation for bone angle.
+     at: calculate_length_and_rotation (scene/2d/skeleton_2d.cpp:451)
+     GDScript backtrace (most recent call first):
+         [0] _ready (res://main.gd:38)
+WARNING: No Bone2D children of node leg_back. Cannot calculate bone length or angle reliably.
+Using transform rotation for bone angle.
+     at: calculate_length_and_rotation (scene/2d/skeleton_2d.cpp:451)
+     GDScript backtrace (most recent call first):
+         [0] _ready (res://main.gd:38)
+WARNING: No Bone2D children of node leg_front. Cannot calculate bone length or angle reliably.
+Using transform rotation for bone angle.
+     at: calculate_length_and_rotation (scene/2d/skeleton_2d.cpp:451)
+     GDScript backtrace (most recent call first):
+         [0] _ready (res://main.gd:38)
+WARNING: No Bone2D children of node arm_back. Cannot calculate bone length or angle reliably.
+Using transform rotation for bone angle.
+     at: calculate_length_and_rotation (scene/2d/skeleton_2d.cpp:451)
+     GDScript backtrace (most recent call first):
+         [0] _ready (res://main.gd:38)
+WARNING: No Bone2D children of node torso. Cannot calculate bone length or angle reliably.
+Using transform rotation for bone angle.
+     at: calculate_length_and_rotation (scene/2d/skeleton_2d.cpp:451)
+     GDScript backtrace (most recent call first):
+         [0] _ready (res://main.gd:38)
+WARNING: No Bone2D children of node pelvis. Cannot calculate bone length or angle reliably.
+Using transform rotation for bone angle.
+     at: calculate_length_and_rotation (scene/2d/skeleton_2d.cpp:451)
+     GDScript backtrace (most recent call first):
+         [0] _ready (res://main.gd:38)
+WARNING: No Bone2D children of node belt. Cannot calculate bone length or angle reliably.
+Using transform rotation for bone angle.
+     at: calculate_length_and_rotation (scene/2d/skeleton_2d.cpp:451)
+     GDScript backtrace (most recent call first):
+         [0] _ready (res://main.gd:38)
+WARNING: No Bone2D children of node arm_front. Cannot calculate bone length or angle reliably.
+Using transform rotation for bone angle.
+     at: calculate_length_and_rotation (scene/2d/skeleton_2d.cpp:451)
+     GDScript backtrace (most recent call first):
+         [0] _ready (res://main.gd:38)
+WARNING: No Bone2D children of node neck. Cannot calculate bone length or angle reliably.
+Using transform rotation for bone angle.
+     at: calculate_length_and_rotation (scene/2d/skeleton_2d.cpp:451)
+     GDScript backtrace (most recent call first):
+         [0] _ready (res://main.gd:38)
+WARNING: No Bone2D children of node head. Cannot calculate bone length or angle reliably.
+Using transform rotation for bone angle.
+     at: calculate_length_and_rotation (scene/2d/skeleton_2d.cpp:451)
+     GDScript backtrace (most recent call first):
+         [0] _ready (res://main.gd:38)
+WARNING: No Bone2D children of node cape_collar. Cannot calculate bone length or angle reliably.
+Using transform rotation for bone angle.
+     at: calculate_length_and_rotation (scene/2d/skeleton_2d.cpp:451)
+     GDScript backtrace (most recent call first):
+         [0] _ready (res://main.gd:38)
+GODOT_CAPE_JONES_READY bones=11 out=/home/hatch/workspace/cape-jones-rig/wire-all-tools-20261220/more-tools/godot/cape-jones-godot/../frames
+ERROR: Condition "det == 0" is true.
+   at: affine_invert (core/math/transform_2d.cpp:51)
+ERROR: Condition "det == 0" is true.
+   at: affine_invert (core/math/transform_2d.cpp:51)
+ERROR: Condition "det == 0" is true.
+   at: affine_invert (core/math/transform_2d.cpp:51)
+ERROR: Condition "det == 0" is true.
+   at: affine_invert (core/math/transform_2d.cpp:51)
+ERROR: Condition "det == 0" is true.
+   at: affine_invert (core/math/transform_2d.cpp:51)
+ERROR: Condition "det == 0" is true.
+   at: affine_invert (core/math/transform_2d.cpp:51)
+ERROR: Condition "det == 0" is true.
+   at: affine_invert (core/math/transform_2d.cpp:51)
+ERROR: Condition "det == 0" is true.
+   at: affine_invert (core/math/transform_2d.cpp:51)
+ERROR: Condition "det == 0" is true.
+   at: affine_invert (core/math/transform_2d.cpp:51)
+ERROR: Condition "det == 0" is true.
+   at: affine_invert (core/math/transform_2d.cpp:51)
+ERROR: Condition "det == 0" is true.
+   at: affine_invert (core/math/transform_2d.cpp:51)
+ERROR: Condition "det == 0" is true.
+   at: affine_invert (core/math/transform_2d.cpp:51)
+frame 0 saved=true /home/hatch/workspace/cape-jones-rig/wire-all-tools-20261220/more-tools/godot/cape-jones-godot/../frames/frame00.png
+frame 1 saved=true /home/hatch/workspace/cape-jones-rig/wire-all-tools-20261220/more-tools/godot/cape-jones-godot/../frames/frame01.png
+frame 2 saved=true /home/hatch/workspace/cape-jones-rig/wire-all-tools-20261220/more-tools/godot/cape-jones-godot/../frames/frame02.png
+frame 3 saved=true /home/hatch/workspace/cape-jones-rig/wire-all-tools-20261220/more-tools/godot/cape-jones-godot/../frames/frame03.png
+frame 4 saved=true /home/hatch/workspace/cape-jones-rig/wire-all-tools-20261220/more-tools/godot/cape-jones-godot/../frames/frame04.png
+frame 5 saved=true /home/hatch/workspace/cape-jones-rig/wire-all-tools-20261220/more-tools/godot/cape-jones-godot/../frames/frame05.png
+frame 6 saved=true /home/hatch/workspace/cape-jones-rig/wire-all-tools-20261220/more-tools/godot/cape-jones-godot/../frames/frame06.png
+frame 7 saved=true /home/hatch/workspace/cape-jones-rig/wire-all-tools-20261220/more-tools/godot/cape-jones-godot/../frames/frame07.png
+frame 8 saved=true /home/hatch/workspace/cape-jones-rig/wire-all-tools-20261220/more-tools/godot/cape-jones-godot/../frames/frame08.png
+frame 9 saved=true /home/hatch/workspace/cape-jones-rig/wire-all-tools-20261220/more-tools/godot/cape-jones-godot/../frames/frame09.png
+frame 10 saved=true /home/hatch/workspace/cape-jones-rig/wire-all-tools-20261220/more-tools/godot/cape-jones-godot/../frames/frame10.png
+frame 11 saved=true /home/hatch/workspace/cape-jones-rig/wire-all-tools-20261220/more-tools/godot/cape-jones-godot/../frames/frame11.png
+frame 12 saved=true /home/hatch/workspace/cape-jones-rig/wire-all-tools-20261220/more-tools/godot/cape-jones-godot/../frames/frame12.png
+frame 13 saved=true /home/hatch/workspace/cape-jones-rig/wire-all-tools-20261220/more-tools/godot/cape-jones-godot/../frames/frame13.png
