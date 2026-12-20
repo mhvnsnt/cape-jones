@@ -151,3 +151,5 @@ then and his actual canon usable look is nowhere close to that anymore."
 - BROTHERMAN full-GP rig v12 interior triangle behind torso straps exact outside fill removed circled regions: NOT APPROVED pending owner verdict Dec 19 2026 22:05 CST. Path production/2d-parking-lot/brotherman-fla/full-gp-v12/
 
 - AfroBeatz rig v1: SUPERSEDED Dec 19 2026 22:19 CST owner ('thrown together trash rig', no overlay/Grease Pencil BROTHERMAN method; facial expressions good keep exact). Rig v2 BROTHERMAN GP method dual overlays skeleton+full landmarks contour-cut body canonical swaps chain continuity gate PASS: NOT APPROVED pending verdict, build base replacing v1. Path production/characters/afrobeatz/rig-v2/
+
+- BROTHERMAN full-GP rig v13 strap patches removed interior triangle kept hip ball-cap no pop: NOT APPROVED pending owner verdict Dec 19 2026 22:38 CST. Path production/2d-parking-lot/brotherman-fla/full-gp-v13/
