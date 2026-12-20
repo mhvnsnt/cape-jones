@@ -1,0 +1,15 @@
+Fontconfig error: Cannot load default config file: No such file: (null)
+Fontconfig error: Cannot load default config file: No such file: (null)
+Fontconfig error: Cannot load default config file: No such file: (null)
+running: "build_kra" "__main__"
+()
+	Python path: ""
+Creating engine
+Could not find platform independent libraries <prefix>
+Could not find platform dependent libraries <exec_prefix>
+Fatal Python error: Failed to import encodings module
+Python runtime state: core initialized
+ModuleNotFoundError: No module named 'encodings'
+
+Current thread 0x00007a380682b840 (most recent call first):
+  <no Python frame>
