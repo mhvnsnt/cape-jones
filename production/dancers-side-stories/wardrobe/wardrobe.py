@@ -282,11 +282,24 @@ def upper_overlay_piece(mod, girl, cut, colorway='own'):
     y0, y1 = float(ys.min()), float(ys.max()); h = y1 - y0
     base = np.array(CUTS[cut][colorway if colorway == 'matching' else 'colors'][girl], float)
     trim = CUTS[cut]['trim']
-    top_y = y0 + h * (0.30 if kind == 'gown' else 0.10)
+    # STRAP LAW (owner Dec20 16:29 CST): trench/apron straps run all the
+    # way up over the shoulders and around the neck like the other girls,
+    # never dangling front strips. Sable root cause: panel width/top were
+    # measured from her narrow bikini outfit mask, so panels hung as two
+    # apron strips. Trench geometry is measured from shoulder/neck joints.
+    _j = mod.SPEC['pieces']['upper_torso'].get('joints', {})
+    _sh_y = float(np.mean([_j['shoulder_L'][1], _j['shoulder_R'][1]])) if 'shoulder_L' in _j else y0
+    _half_sh = abs(_j['shoulder_R'][0] - _j['shoulder_L'][0]) / 2 if 'shoulder_L' in _j else 0
+    top_y = (_sh_y - 16) if kind == 'trench' else y0 + h * (0.30 if kind == 'gown' else 0.10)
     bot_y = y1 + (78 if kind == 'catsuit' else 34)  # panel meets lower piece, no midriff gap
     rows = [np.where(mask[int(y0 + h * t)])[0] for t in (0.15, 0.25, 0.35, 0.5)]
     widths = [r.max() - r.min() for r in rows if len(r)]
     half_top = float(np.median(widths)) / 2 * 0.99
+    if kind == 'trench':
+        half_top = max(half_top, _half_sh * 0.98)
+    elif kind in ('catsuit', 'gown'):
+        # same root cause: narrow bikini mask made Sable a front strip
+        half_top = max(half_top, _half_sh * (0.88 if kind == 'catsuit' else 0.82))
     half_bot = half_top * 0.84
     pad = 24
     W = int(src.shape[1] + pad * 2); H = int(bot_y + 24)
@@ -297,10 +310,14 @@ def upper_overlay_piece(mod, girl, cut, colorway='own'):
             y = top_y + (bot_y - top_y) * t
             half = half_top + (half_bot - half_top) * t
             pts.append((pad + cx + side * half, y))
-        if kind == 'trench':  # V opening: inner edge slopes to center waist
-            pts += [(pad + cx + side * 8, bot_y),
-                    (pad + cx + side * half_top * 0.34, top_y + h * 0.34),
-                    (pad + cx + side * half_top * 0.55, top_y)]
+        if kind == 'trench':  # strap over shoulder to neck, V to center waist
+            pts = [(pad + cx + side * half_top * 1.02, _sh_y - 2),
+                   (pad + cx + side * half_top * 0.97, _sh_y + h * 0.45),
+                   (pad + cx + side * half_bot, bot_y),
+                   (pad + cx + side * 8, bot_y),
+                   (pad + cx + side * half_top * 0.30, top_y + h * 0.42),
+                   (pad + cx + side * half_top * 0.32, _sh_y - 30),
+                   (pad + cx + side * half_top * 0.66, _sh_y - 18)]
         else:
             pts += [(pad + cx - side * half_bot, bot_y),
                     (pad + cx - side * half_top, top_y)]
@@ -325,6 +342,13 @@ def upper_overlay_piece(mod, girl, cut, colorway='own'):
         for yy2 in range(int(top_y + h * 0.4), int(bot_y - 14), 40):
             d.ellipse([pad + cx - 30, yy2, pad + cx - 18, yy2 + 12], fill=trim + (255,))
             d.ellipse([pad + cx + 18, yy2, pad + cx + 30, yy2 + 12], fill=trim + (255,))
+        # neck choker connector: same outfit colour, joins both straps
+        # around the neck so the cut reads connected (owner Dec20 16:29)
+        _cw = half_top * 0.46; _cy = _sh_y - 38
+        d.rounded_rectangle([pad + cx - _cw, _cy, pad + cx + _cw, _cy + 20],
+                            radius=9, fill=tuple(base.astype(int)) + (255,),
+                            outline=ink, width=4)
+        d.ellipse([pad + cx - 7, _cy + 4, pad + cx + 7, _cy + 18], fill=trim + (255,))
     else:
         d.line(panel(-1) + [panel(-1)[0]], fill=ink, width=4, joint='curve')
     if kind == 'catsuit':
