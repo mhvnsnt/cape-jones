@@ -17,3 +17,30 @@ Status: NOT APPROVED, pending owner ear verdict. He records vocals after beat ap
 - Production: half-time snare/clap stack beat 3, syncopated kick, tuned 808 locked to kick with end-of-bar slides, 16th hat bursts and triplet rolls on 170 grid, open hats, rim/cowbell/perc bounce, crash/reverse transitions, source highpassed 170 Hz and stereo widened, sidechain duck under kick/808, 808/drum saturation, glue compression, soft-clip ceiling.
 - Masters: `nosferatu-beat-master.mp3` loudnorm target -10 LUFS / TP -1 (mean -10.1 dB, max -0.6 dB measured), sha256 70a7552e082070501ded027f07293789521a550596920e755c866707e9516ff3. `nosferatu-beat-vocal-ready.mp3` -14 LUFS target for recording, sha256 d685f1ac3e76b22bec71dec7a79bb236c35f1c560d3be03ac6963923ad89e3ba.
 - Build script `make_beat.py` reproduces premaster and stems (music/drums/808) from source + packs.
+
+## v1/v2 saved named + v3/v4 rage (owner verdict 2026-12-20 12:04 CST)
+Owner: likes v1 better than v2; save both named by difference, downloadable,
+in repo, may publish/make songs later, not song beat yet. Build v3+v4 faster
+BPM like Destroy Lonely ship her off / Carti JumpOutTheHouse, middle or
+switch; better instruments/mixing/mastering/chains, more rage Carti/Lonely;
+generic drums rejected; get TM88/Metro/808 Mafia/Southside/Lil Peep packs.
+- Refs: SHIP HER OFF 125 BPM, JumpOutTheHouse 144 BPM. v3=135 BPM middle,
+  v4=tempo-switch 125<->144 sections. 56 bars ~1:43, C minor Cm-Cm-Ab-G.
+- Saved: nosferatu-v1-loud-master-170grid-liked-best.mp3 (loud, liked best),
+  nosferatu-v2-vocal-ready-quieter-recording-level.mp3 (quieter recording).
+- v3/v4 master+vocal-ready mp3s named in full in this folder; masters
+  measured -9.4 LUFS TP~-0.8, vocal-ready -13.8 LUFS. WAV masters held in
+  workspace out/ (repo mp3 to keep pushes landing on busy main).
+- Named-pack truth: TM88/Metro/Southside/808 Mafia kits found paid ($5
+  Lunch77) or leaked uploads; none pirated/bought. Legit free rage kits used:
+  CRATE Rage Distortion royalty-free crate.hiphop/packs/rage-distortion
+  zip sha256 fe7e1e9daf8f4621a5152fcb0c220a307e25ed37af8c4fb25ecc39559742bf79
+  (wavefolded/clipped 808s C/Eb/G/Bb, hard kick, sharp snare/clap);
+  Audizer Blown Fuse royalty-free audizer.com/free-drum-kits/blown-fuse
+  zip sha256 4b41448be7d470c771a4c16b1fe45a782564e6a8dd318cba6093378e54332509;
+  Clipabay CC0 crash/cowbell. Raw samples not redistributed.
+- Instruments/chains: detuned saw rage lead+octave, FM bells, distorted
+  guitar power chords, pads, Nosferatu source stretched/chopped; EQ,
+  saturation, chorus, ping-pong delay, convolution reverb, sidechain,
+  drum-bus drive, 808 sub+growl slides/octave pops, glue comp, soft-clip.
+  Build make_beat_v34.py. v3/v4 pending owner ear verdict.
