@@ -1,0 +1,41 @@
+{
+ "owner": "Dec20 15:56 CST Sable pattern not moving like Chowder",
+ "fix": "baked large grey blotches were never removed (median clean plate failed) so visible print moved WITH body, tiny rosettes invisible on top; now percentile clean plate removes baked blotches, same-scale blotch clusters step46 rgb130,126,134 laid screen-fixed in final-frame coordinates, masked to outfit, shadow/linework over print",
+ "pattern_screen_fixed_all_frames": true,
+ "pattern_hash": "9c9fbced935047e3",
+ "outfit_cx_travel_px": 680.0,
+ "pattern_shift_px": 0,
+ "pattern_on_outfit_jaccard_left_vs_right": 0.0,
+ "frames": {
+  "left": {
+   "pelvis_screen_x": 300.0,
+   "outfit_cx": 299.5,
+   "outfit_px": 10264,
+   "pattern_on_outfit_px": 1570,
+   "pattern_coverage_on_outfit": 0.153,
+   "outside_outfit_changed_px": 0,
+   "pattern_hash": "9c9fbced935047e3",
+   "contrast_grey_levels": 90.5
+  },
+  "center": {
+   "pelvis_screen_x": 640.0,
+   "outfit_cx": 639.5,
+   "outfit_px": 10264,
+   "pattern_on_outfit_px": 1618,
+   "pattern_coverage_on_outfit": 0.158,
+   "outside_outfit_changed_px": 0,
+   "pattern_hash": "9c9fbced935047e3",
+   "contrast_grey_levels": 90.0
+  },
+  "right": {
+   "pelvis_screen_x": 980.0,
+   "outfit_cx": 979.5,
+   "outfit_px": 10264,
+   "pattern_on_outfit_px": 1688,
+   "pattern_coverage_on_outfit": 0.164,
+   "outside_outfit_changed_px": 0,
+   "pattern_hash": "9c9fbced935047e3",
+   "contrast_grey_levels": 91.9
+  }
+ }
+}

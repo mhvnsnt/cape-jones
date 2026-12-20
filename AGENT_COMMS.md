@@ -124,3 +124,6 @@ Owner: patterns/masking has to be behind/within their clothing like Chowder, not
 
 ## 2026-12-20 15:57 CST - Chowder ZOOM + SLOW proof gate
 Owner: stop worrying about size, zoom in and slow it down to prove the Chowder movement; slow/zoom is proof-only inspection, never finished product. Gate from now on: every Chowder proof ships >=2x screen-fixed outfit zoom crop + <=1/4 speed proof video + measured pattern identity/travel/outside-outfit 0. Proof scene-chowder-zoom-slow-proof/ (Sable 2x, Velvet/Roxie 2.7x, 1/4 speed, 18s, screen-fixed guides proof only). Pattern scale/identity unchanged. NOT APPROVED pending owner verdict.
+
+## 2026-12-20 15:56 CST - Sable Chowder pattern actually moving, visible slide
+Owner: pattern not moving like Chowder. Root cause measured: baked large grey blotches were never removed by median clean plate, so visible print moved WITH body; tiny pale rosettes screen-space on top invisible. Fix Sable rig only (Velvet/Roxie untouched perfect): percentile clean plate removes baked blotches, same-scale blotch clusters step46 rig units rgb130,126,134 seed19 laid screen-fixed final-frame, masked outfit only behind linework/shadows/body. Gate: outfit travel 680px, pattern shift 0, hash identical, Jaccard left/right 0.0, contrast ~90 grey, outside-outfit 0. Proof scene-sable-chowder-moving-visible/. NOT APPROVED pending owner verdict.

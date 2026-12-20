@@ -94,7 +94,7 @@ SPECS = {
 ),
 'sable': dict(
  name='sable-golden', source_sha256=META['source_sha256'] if CHAR == 'sable' else None,
- canvas=[1080, 1350], chowder_outfit=dict(default=True, pattern='snow-leopard', seed=19, mode='unmoving-plaid-print', pattern_scale='DEFAULT pixel sizing (owner Dec20 15:40 CST): cold-open rig-units x SPEC scale, snow-leopard rosette step40 ring4.4-6.4 dot0.9-1.6 pale mauve-grey; Velvet cheetah/Roxie tiger perfect as-is; never bigger/smaller/different unless owner orders', source='owner Dec20 14:46 CST moving Chowder pattern on clothes, screen-space identity print seed19, baked print removed, shadow/linework kept', identity_locked=True), scale=0.92, ground_y=1207, fps=24, on_twos=True,
+ canvas=[1080, 1350], chowder_outfit=dict(default=True, pattern='snow-leopard', seed=19, mode='unmoving-plaid-print', pattern_scale='DEFAULT pixel sizing (owner Dec20 15:40 CST): cold-open rig-units x SPEC scale, snow-leopard blotch clusters step46 at baked-print scale rgb130,126,134, baked blotches removed to clean plate, screen-fixed visible slide (owner Dec20 15:56 CST); Velvet cheetah/Roxie tiger perfect as-is; never bigger/smaller/different unless owner orders', source='owner Dec20 14:46 CST moving Chowder pattern on clothes, screen-space identity print seed19, baked print removed, shadow/linework kept', identity_locked=True), scale=0.92, ground_y=1207, fps=24, on_twos=True,
  pelvis_default=[587, 843], ankle_dx=78, ankle_dy=368, hand_inset=26,
  skin=[196, 128, 84], skin_d=[160, 98, 62], outfit='leopard',
  pieces={
@@ -396,7 +396,7 @@ def chowder_spots(canvas):
 # stays fixed to the final frame, not to the character.
 _CHOWDER_MARK = {'cheetah': (np.array([62., 34, 12]), 0.92),
                  'tiger': (np.array([38., 20, 10]), 0.90),
-                 'snow-leopard': (np.array([158., 144, 148]), 0.66)}
+                 'snow-leopard': (np.array([130., 126, 134]), 0.94)}  # measured baked rgb, full strength: 0.66 alpha washed it invisible in motion (owner Dec20 15:56 CST)
 # PATTERN SCALE LAW (owner Dec 20 15:13 CST): pattern feature size is
 # measured from the cold-open outfit art itself (baked print in torso
 # pieces: Velvet spot median ~12px wide, Roxie stripe ~10px, Sable spot
@@ -406,7 +406,7 @@ _CHOWDER_MARK = {'cheetah': (np.array([62., 34, 12]), 0.92),
 # Never absolute canvas pixels: that made spots 16-34px wide (2.5x too
 # big) and bigger still relative to the outfit in small-in-frame shots.
 _CHOWDER_SCALE = {'cheetah': dict(step=30.0, rx=(3.5, 7.0), ry=(2.5, 5.0)),
-                  'snow-leopard': dict(step=40.0, ring=(4.4, 6.4), dot=(0.9, 1.6)),
+                  'snow-leopard': dict(step=46.0, ring=(5.0, 7.0), dot=(1.2, 2.0)),
                   'tiger': dict(period=34.0, width=9.0)}
 def chowder_pattern(canvas, kind=None, scale=None):
     canvas = tuple(canvas); kind = kind or SPEC['chowder_outfit']['pattern']
@@ -426,26 +426,24 @@ def _chowder_pattern_raw(canvas, kind, s):
     im = Image.new('L', canvas, 0); dr = ImageDraw.Draw(im)
     rng = np.random.default_rng(19); step = p['step'] * s
     if kind == 'snow-leopard':
-        # SABLE DEFAULT (owner Dec 20 15:40 CST): cold-open print is small
-        # pale ROSETTE clusters (measured baked marks: ~3px dots, rgb
-        # ~141,129,130, core coverage 0.07-0.15), not solid ellipses.
-        # Ring of 5-7 tiny dots around a pale centre, cluster ~9-11px at
-        # rig scale, sparse step 40 rig units. Velvet/Roxie unchanged.
+        # SABLE (owner Dec20 15:56 CST 'pattern not moving'): her baked
+        # outfit print is LARGE grey snow-leopard blotches (~18-28 rig
+        # units), not tiny dots. Tiny rosettes on top of un-removed baked
+        # blotches read as print glued to the body. Print = irregular
+        # blotch clusters at baked scale, seed 19, coverage ~0.10.
         for gy in np.arange(-step, h + step, step):
             for gx in np.arange(-step, w + step, step):
-                cx = gx + rng.uniform(4 * s, step - 4 * s)
-                cy = gy + rng.uniform(4 * s, step - 4 * s)
-                ring = rng.uniform(*p['ring']) * s
-                nd = int(rng.integers(5, 8)); a0 = rng.uniform(0, 6.283)
-                for i in range(nd):
-                    a = a0 + i * 6.283 / nd + rng.uniform(-0.25, 0.25)
-                    dx, dy = cx + ring * np.cos(a), cy + ring * 0.82 * np.sin(a)
-                    r = rng.uniform(*p['dot']) * s
-                    dr.ellipse([dx - r, dy - r * 0.8, dx + r, dy + r * 0.8], fill=255)
-                if rng.uniform() < 0.4:  # lone satellite dot
-                    dx, dy = cx + rng.uniform(-9, 9) * s, cy + rng.uniform(-9, 9) * s
-                    r = rng.uniform(0.9, 1.6) * s
-                    dr.ellipse([dx - r, dy - r, dx + r, dy + r], fill=255)
+                cx = gx + rng.uniform(6 * s, step - 6 * s)
+                cy = gy + rng.uniform(6 * s, step - 6 * s)
+                for _ in range(int(rng.integers(3, 7))):
+                    dx = cx + rng.uniform(-8, 8) * s
+                    dy = cy + rng.uniform(-6, 6) * s
+                    rx, ry = rng.uniform(3.5, 8.5) * s, rng.uniform(2.5, 6.0) * s
+                    dr.ellipse([dx - rx, dy - ry, dx + rx, dy + ry], fill=255)
+                if rng.uniform() < 0.6:  # satellite blotch
+                    dx, dy = cx + rng.uniform(-16, 16) * s, cy + rng.uniform(-13, 13) * s
+                    rx, ry = rng.uniform(2.0, 4.5) * s, rng.uniform(1.6, 3.5) * s
+                    dr.ellipse([dx - rx, dy - ry, dx + rx, dy + ry], fill=255)
         return np.asarray(im) > 0
     for gy in np.arange(-step, h + step, step):
         for gx in np.arange(-step, w + step, step):
@@ -463,15 +461,36 @@ def _apply_chowder(base, outfit_mask, canvas, spots):
     ys, xs = np.where(outfit_mask)
     y0, y1, x0, x1 = ys.min(), ys.max() + 1, xs.min(), xs.max() + 1
     sub = rgb[y0:y1, x0:x1]; msub = outfit_mask[y0:y1, x0:x1]
+    div, msz = (6, 15) if kind == 'snow-leopard' else (3, 9)  # sable baked blotches are large; small median left them as cow-print remnants
     small = np.asarray(Image.fromarray(np.clip(sub, 0, 255).astype(np.uint8)).resize(
-        (max(8, (x1 - x0) // 3), max(8, (y1 - y0) // 3)), Image.BILINEAR)).astype(float)
-    med_s = np.stack([ndimage.median_filter(small[..., c], size=9, mode='nearest')
+        (max(8, (x1 - x0) // div), max(8, (y1 - y0) // div)), Image.BILINEAR)).astype(float)
+    med_s = np.stack([ndimage.median_filter(small[..., c], size=msz, mode='nearest')
                       for c in range(3)], axis=2)
     med = np.asarray(Image.fromarray(np.clip(med_s, 0, 255).astype(np.uint8)).resize(
         (x1 - x0, y1 - y0), Image.BILINEAR)).astype(float)
-    baked = ndimage.binary_dilation(
-        msub & (sub.mean(axis=2) < med.mean(axis=2) - 26), iterations=1) & msub
-    clean = sub.copy(); clean[baked] = med[baked]  # clean plate: base+shadow
+    if kind == 'snow-leopard':
+        # large baked blotches survive a median; estimate local background
+        # (white top -> grey shadow bottom) by block 92nd percentile
+        grey = sub.mean(axis=2); sat = sub.max(axis=2) - sub.min(axis=2)
+        bh, bw = max(4, sub.shape[0] // 24), max(4, sub.shape[1] // 24)
+        blocks = np.zeros((bh, bw))
+        for by in range(bh):
+            for bx in range(bw):
+                cell = grey[by * 24:(by + 1) * 24, bx * 24:(bx + 1) * 24]
+                cm = msub[by * 24:(by + 1) * 24, bx * 24:(bx + 1) * 24]
+                blocks[by, bx] = np.percentile(cell[cm], 92) if cm.sum() > 20 else 235
+        bg_est = np.asarray(Image.fromarray(blocks.astype(np.uint8)).resize(
+            (sub.shape[1], sub.shape[0]), Image.BILINEAR)).astype(float)
+        bg_est = ndimage.gaussian_filter(bg_est, 10)
+        baked = ndimage.binary_dilation(
+            msub & (grey < bg_est - 20) & (sat < 70), iterations=1) & msub
+        clean = sub.copy()
+        clean[baked] = (bg_est[..., None] * np.array([1.0, 0.99, 1.02]))[baked]
+        med = clean
+    else:
+        baked = ndimage.binary_dilation(
+            msub & (sub.mean(axis=2) < med.mean(axis=2) - 26), iterations=1) & msub
+        clean = sub.copy(); clean[baked] = med[baked]  # clean plate: base+shadow
     rgb[y0:y1, x0:x1] = clean
     if spots is None: spots = chowder_pattern(canvas, kind)
     pat = spots & outfit_mask
