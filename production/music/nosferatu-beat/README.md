@@ -44,3 +44,28 @@ generic drums rejected; get TM88/Metro/808 Mafia/Southside/Lil Peep packs.
   saturation, chorus, ping-pong delay, convolution reverb, sidechain,
   drum-bus drive, 808 sub+growl slides/octave pops, glue comp, soft-clip.
   Build make_beat_v34.py. v3/v4 pending owner ear verdict.
+
+## Owner ranking 2026-12-20 14:39 CST (saved all, ranked)
+Chat order first/second/third/fourth = v1 loud master / v2 vocal-ready /
+v3 rage 135 / v4 tempo-switch. Owner rank: second most, then fourth,
+then first, then third. He may record vocals on them; mix/master actual
+songs later. Ranked copies (mp3 in repo, WAV masters workspace out/ranked):
+| Rank | Chat order | File | What it is |
+|---|---|---|---|
+| 1 | second | rank1-second-nosferatu-v2-vocal-ready-quieter-recording-level.mp3 | v2 quieter recording level, liked most |
+| 2 | fourth | rank2-fourth-nosferatu-v4-rage-tempo-switch-125-to-144-master.mp3 (+vocal-ready, WAV) | v4 rage tempo-switch 125 SHIP HER OFF to 144 JumpOutTheHouse |
+| 3 | first | rank3-first-nosferatu-v1-loud-master-170grid.mp3 (+WAV) | v1 loud master 170 grid |
+| 4 | third | rank4-third-nosferatu-v3-rage-135bpm-master.mp3 (+vocal-ready, WAV) | v3 rage 135 BPM middle |
+
+## Free producer packs pulled/wired 2026-12-20 (search harder order)
+Registry packs-registry.json, loader packs.py, local cache
+~/workspace/music-packs. Raw samples not in repo: licenses grant use in
+songs, not raw redistribution.
+- IN HAND Southside/808 Mafia: THP kit free since 2019, publisher states
+  100% royalty-free inspired-by: 468 files, 404 WAV + 10 MP3 + 21 SF2 + 10 MIDI.
+- IN HAND TM88: THP TM88 Nightmare free since 2017: 149 files, 81 WAV + 4 FLP;
+  bundled VST dll not extracted/run. Vol2/3 paid, leaked copies skipped.
+- Metro Boomin: THP free kit download-host blocked here, BVKER Drip free
+  royalty-free 100 files challenge-blocked, Surge Free Metro email-gated.
+  Registered exact source pages, live-browser pull owed, not claimed in hand.
+- Lunch77 named kits $5 paid, Drive/Reddit copies unlicensed: none bought/pirated.
