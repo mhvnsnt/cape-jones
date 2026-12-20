@@ -173,3 +173,5 @@ then and his actual canon usable look is nowhere close to that anymore."
 - AfroBeatz face rigging form v5: APPROVED PERFECT Dec 20 2026 01:25 CST owner (face perfect, placement saved exact). AfroBeatz rig v6: NOT APPROVED candidate pending verdict (hands canonical length/rotation/limits universal standard, full chain+long blade restored present every frame, face unchanged). Path production/characters/afrobeatz/rig-v6/
 
 - Jerome rig v3 NO CROP WINDOW (owner Dec 20 10:14 CST: wrists good flush cleanest = wrist standard all characters; square/invisible crop window banned forever any character): v2 render SUPERSEDED (y=-70 paste crop), v3 full-canvas alpha border 0 min margin 316px 69 frames gate PASS, NOT APPROVED pending verdict. Path production/characters/jerome/rig-v3/ Law docs/NO-CROP-WINDOW-LAW.md gate tools/rig/no_crop_window_gate.py
+
+- BROTHERMAN full-GP rig v15 wrist sensed-centroid +5 toward center hands centered/scaled per-type length: NOT APPROVED pending owner verdict Dec 20 2026 10:10 CST. Path production/2d-parking-lot/brotherman-fla/full-gp-v15/

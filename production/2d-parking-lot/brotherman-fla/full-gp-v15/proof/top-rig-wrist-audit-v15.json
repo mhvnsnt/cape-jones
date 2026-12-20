@@ -1,0 +1,439 @@
+{
+ "BROTHERMAN_v15_R": {
+  "forearm_distal_centroid_canvas": [
+   66.0,
+   594.6
+  ],
+  "forearm_width": 66,
+  "wrist_pivot": [
+   71,
+   595
+  ],
+  "offset_from_centroid": [
+   5.0,
+   0.4
+  ],
+  "note": "sensed centroid +5 toward center owner Dec20 10:10"
+ },
+ "BROTHERMAN_v15_L": {
+  "forearm_distal_centroid_canvas": [
+   529.2,
+   594.5
+  ],
+  "forearm_width": 67,
+  "wrist_pivot": [
+   524,
+   595
+  ],
+  "offset_from_centroid": [
+   -5.2,
+   0.5
+  ],
+  "note": "sensed centroid +5 toward center owner Dec20 10:10"
+ },
+ "Jerome_v2_r": {
+  "forearm_distal_centroid_local": [
+   39.2,
+   147.5
+  ],
+  "forearm_width": 46,
+  "wrist_landmark": [
+   142,
+   598
+  ],
+  "meta_keys": [
+   "pieces",
+   "pivots",
+   "canonical",
+   "status"
+  ]
+ },
+ "Jerome_v2_l": {
+  "forearm_distal_centroid_local": [
+   47.5,
+   147.4
+  ],
+  "forearm_width": 50,
+  "wrist_landmark": [
+   438,
+   598
+  ],
+  "meta_keys": [
+   "pieces",
+   "pivots",
+   "canonical",
+   "status"
+  ]
+ },
+ "AfroBeatz_v7_gate": {
+  "border_alpha_max": 0,
+  "pieces": 25,
+  "white_fringe_dark_pieces": {
+   "chain": 0,
+   "eyes_angry": 0,
+   "eyes_closed": 0,
+   "eyes_half": 0,
+   "eyes_wide": 0,
+   "fist_l": 0,
+   "fist_r": 0,
+   "fore_l": 0,
+   "fore_r": 0,
+   "hand_grab": 0,
+   "hand_native_l": 0,
+   "hand_native_r": 0,
+   "hand_open_back": 0,
+   "hand_open_palm": 0,
+   "hand_point": 0,
+   "headband_tails": 0,
+   "mouth_grin": 0,
+   "mouth_o": 0,
+   "mouth_rest": 0,
+   "mouth_shout": 0,
+   "sleeve_l": 0,
+   "sleeve_r": 0
+  },
+  "white_fringe_total": 0,
+  "nose_roi_max_diff_all_swaps": 0,
+  "arm_gap_samples": 0,
+  "arm_samples": 3072,
+  "gold_px_chain_on": 3960,
+  "gold_px_chain_off": 105,
+  "canonical_ink_w_src_px": {
+   "eyes": 86,
+   "mouth": 50,
+   "hand_len_native": 98
+  },
+  "fk": "shoulder->elbow->wrist cumulative Euler",
+  "poses": [
+   "idle",
+   "idle_nochain",
+   "rap_point",
+   "rap_open",
+   "grab_mic",
+   "laugh",
+   "shout",
+   "walk"
+  ],
+  "mouth_white_corner_bright_px": {
+   "mouth_rest": 274,
+   "mouth_grin": 274,
+   "mouth_shout": 274,
+   "mouth_o": 274
+  },
+  "native_eye_feature_covered_frac": 1.0,
+  "native_mouth_feature_covered_frac": 1.0,
+  "arm_body_light_edge_speckle_px": 0,
+  "hand_standard": {
+   "hand_point_r": {
+    "canon_len": 100,
+    "rendered_len": 100.0,
+    "deviation_pct": 0.0,
+    "rendered_ink_w": 109.1,
+    "rendered_ink_h": 48.5,
+    "rest_rotation_deg": -86.3
+   },
+   "hand_point_l": {
+    "canon_len": 100,
+    "rendered_len": 100.0,
+    "deviation_pct": 0.0,
+    "rendered_ink_w": 109.1,
+    "rendered_ink_h": 48.5,
+    "rest_rotation_deg": 86.3
+   },
+   "hand_open_palm_r": {
+    "canon_len": 98,
+    "rendered_len": 98.0,
+    "deviation_pct": 0.0,
+    "rendered_ink_w": 91.9,
+    "rendered_ink_h": 97.0,
+    "rest_rotation_deg": 33.8
+   },
+   "hand_open_palm_l": {
+    "canon_len": 98,
+    "rendered_len": 98.0,
+    "deviation_pct": 0.0,
+    "rendered_ink_w": 91.9,
+    "rendered_ink_h": 97.0,
+    "rest_rotation_deg": -33.8
+   },
+   "hand_open_back_r": {
+    "canon_len": 98,
+    "rendered_len": 98.0,
+    "deviation_pct": 0.0,
+    "rendered_ink_w": 98.4,
+    "rendered_ink_h": 92.5,
+    "rest_rotation_deg": 38.2
+   },
+   "hand_open_back_l": {
+    "canon_len": 98,
+    "rendered_len": 98.0,
+    "deviation_pct": 0.0,
+    "rendered_ink_w": 98.4,
+    "rendered_ink_h": 92.5,
+    "rest_rotation_deg": -38.2
+   },
+   "hand_grab_r": {
+    "canon_len": 86,
+    "rendered_len": 86.0,
+    "deviation_pct": 0.0,
+    "rendered_ink_w": 96.3,
+    "rendered_ink_h": 68.6,
+    "rest_rotation_deg": 60.5
+   },
+   "hand_grab_l": {
+    "canon_len": 86,
+    "rendered_len": 86.0,
+    "deviation_pct": 0.0,
+    "rendered_ink_w": 96.3,
+    "rendered_ink_h": 68.6,
+    "rest_rotation_deg": -60.5
+   },
+   "fist_r_r": {
+    "canon_len": 72,
+    "rendered_len": 72.0,
+    "deviation_pct": 0.0,
+    "rendered_ink_w": 87.8,
+    "rendered_ink_h": 83.7,
+    "rest_rotation_deg": 4.0
+   },
+   "fist_r_l": {
+    "canon_len": 72,
+    "rendered_len": 72.0,
+    "deviation_pct": 0.0,
+    "rendered_ink_w": 87.8,
+    "rendered_ink_h": 83.7,
+    "rest_rotation_deg": -4.0
+   },
+   "fist_l_r": {
+    "canon_len": 72,
+    "rendered_len": 72.0,
+    "deviation_pct": 0.0,
+    "rendered_ink_w": 90.3,
+    "rendered_ink_h": 84.5,
+    "rest_rotation_deg": -1.6
+   },
+   "fist_l_l": {
+    "canon_len": 72,
+    "rendered_len": 72.0,
+    "deviation_pct": 0.0,
+    "rendered_ink_w": 90.3,
+    "rendered_ink_h": 84.5,
+    "rest_rotation_deg": 1.6
+   }
+  },
+  "joint_limits": {
+   "shoulder": 85,
+   "elbow_bend": 130,
+   "elbow_hyper": 15,
+   "wrist": 35
+  },
+  "pose_joint_limit_violations": [],
+  "blade_gold_px_chain_on": {
+   "idle": 2311,
+   "rap_point": 2345,
+   "rap_open": 2345,
+   "grab_mic": 2342,
+   "laugh": 2346,
+   "shout": 2344,
+   "walk": 2348
+  },
+  "neck_chain_gold_px_chain_on": {
+   "idle": 1495,
+   "rap_point": 1534,
+   "rap_open": 1569,
+   "grab_mic": 1517,
+   "laugh": 1547,
+   "shout": 1564,
+   "walk": 1559
+  },
+  "blade_gold_px_chain_off": 0,
+  "chain_swing_gold_min": 3904,
+  "chain_swing_gold": [
+   3914,
+   3948,
+   3904,
+   3960,
+   3948,
+   3929,
+   3928
+  ],
+  "wrist_attachment": {
+   "idle_r": {
+    "junction_bg": 0,
+    "junction_samples": 119,
+    "overlap_src_px": 14.0,
+    "fore_width_src": 31.0,
+    "hand_prox_width_ratio": null
+   },
+   "idle_l": {
+    "junction_bg": 0,
+    "junction_samples": 119,
+    "overlap_src_px": 13.5,
+    "fore_width_src": 30.0,
+    "hand_prox_width_ratio": null
+   },
+   "idle_nochain_r": {
+    "junction_bg": 0,
+    "junction_samples": 119,
+    "overlap_src_px": 14.0,
+    "fore_width_src": 31.0,
+    "hand_prox_width_ratio": null
+   },
+   "idle_nochain_l": {
+    "junction_bg": 0,
+    "junction_samples": 119,
+    "overlap_src_px": 13.5,
+    "fore_width_src": 30.0,
+    "hand_prox_width_ratio": null
+   },
+   "rap_point_r": {
+    "junction_bg": 0,
+    "junction_samples": 119,
+    "overlap_src_px": 14.0,
+    "fore_width_src": 31.0,
+    "hand_prox_width_ratio": 0.844
+   },
+   "rap_point_l": {
+    "junction_bg": 0,
+    "junction_samples": 119,
+    "overlap_src_px": 13.5,
+    "fore_width_src": 30.0,
+    "hand_prox_width_ratio": null
+   },
+   "rap_open_r": {
+    "junction_bg": 0,
+    "junction_samples": 119,
+    "overlap_src_px": 14.0,
+    "fore_width_src": 31.0,
+    "hand_prox_width_ratio": 1.087
+   },
+   "rap_open_l": {
+    "junction_bg": 0,
+    "junction_samples": 119,
+    "overlap_src_px": 13.5,
+    "fore_width_src": 30.0,
+    "hand_prox_width_ratio": 1.062
+   },
+   "grab_mic_r": {
+    "junction_bg": 0,
+    "junction_samples": 119,
+    "overlap_src_px": 14.0,
+    "fore_width_src": 31.0,
+    "hand_prox_width_ratio": 0.974
+   },
+   "grab_mic_l": {
+    "junction_bg": 0,
+    "junction_samples": 119,
+    "overlap_src_px": 13.5,
+    "fore_width_src": 30.0,
+    "hand_prox_width_ratio": null
+   },
+   "laugh_r": {
+    "junction_bg": 0,
+    "junction_samples": 119,
+    "overlap_src_px": 14.0,
+    "fore_width_src": 31.0,
+    "hand_prox_width_ratio": null
+   },
+   "laugh_l": {
+    "junction_bg": 0,
+    "junction_samples": 119,
+    "overlap_src_px": 13.5,
+    "fore_width_src": 30.0,
+    "hand_prox_width_ratio": null
+   },
+   "shout_r": {
+    "junction_bg": 0,
+    "junction_samples": 119,
+    "overlap_src_px": 14.0,
+    "fore_width_src": 31.0,
+    "hand_prox_width_ratio": 1.85
+   },
+   "shout_l": {
+    "junction_bg": 0,
+    "junction_samples": 119,
+    "overlap_src_px": 13.5,
+    "fore_width_src": 30.0,
+    "hand_prox_width_ratio": 2.113
+   },
+   "walk_r": {
+    "junction_bg": 0,
+    "junction_samples": 119,
+    "overlap_src_px": 14.0,
+    "fore_width_src": 31.0,
+    "hand_prox_width_ratio": null
+   },
+   "walk_l": {
+    "junction_bg": 0,
+    "junction_samples": 119,
+    "overlap_src_px": 13.5,
+    "fore_width_src": 30.0,
+    "hand_prox_width_ratio": null
+   }
+  },
+  "fore_sense": {
+   "r": {
+    "center": [
+     24.5,
+     1096
+    ],
+    "width": 31.0
+   },
+   "l": {
+    "center": [
+     261.0,
+     1096
+    ],
+    "width": 30.0
+   }
+  },
+  "hand_sense": {
+   "hand_point": {
+    "prox_centroid": [
+     32.2,
+     42.1
+    ],
+    "prox_width": 45.3
+   },
+   "hand_open_palm": {
+    "prox_centroid": [
+     118.8,
+     36.4
+    ],
+    "prox_width": 45.5
+   },
+   "hand_open_back": {
+    "prox_centroid": [
+     130.9,
+     36.8
+    ],
+    "prox_width": 43.7
+   },
+   "hand_grab": {
+    "prox_centroid": [
+     146.0,
+     39.0
+    ],
+    "prox_width": 45.8
+   },
+   "fist_r": {
+    "prox_centroid": [
+     65.9,
+     27.2
+    ],
+    "prox_width": 56.2
+   },
+   "fist_l": {
+    "prox_centroid": [
+     62.9,
+     28.4
+    ],
+    "prox_width": 66.0
+   }
+  },
+  "pass": true
+ },
+ "Velvet_Roxie": "APPROVED PERFECT golden, report only never modify; wrist sockets circle-cap measured in golden gate",
+ "Sable": "pending verdict, same golden socket method, neck fix only",
+ "Jones_2D": "approved rig, contour hands native pivot; apply wrist standard on next version, never regress approved"
+}
