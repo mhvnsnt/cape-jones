@@ -66,3 +66,6 @@ in docs/verbatim-log/, append+check via tools/verbatim_log.py, land on
 main same session batched with the turn's work. Summary is not verbatim.
 Only secret values redacted. Full law docs/verbatim-log/README.md.
 Backfill of "Cape Jones spawn games and repos" chat landed with this ping.
+
+## 2026-12-20 13:12 CST BROTHERMAN vs Pantera rivalry canon + proof
+Ep4/5 rivalry history/match, 2D vs 3D, source-exact 2K26/GTA/Tekken moves, top-level tools only. Canon docs/story/BROTHERMAN-PANTERA-RIVALRY-CANON.md, proof production/scenes/brotherman-vs-pantera-rivalry/ NOT APPROVED pending verdict. Pick up from there, no new-direction draft.

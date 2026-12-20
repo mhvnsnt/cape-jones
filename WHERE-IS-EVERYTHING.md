@@ -77,3 +77,4 @@ contents API. A truncated tree listing is not proof of absence.
 - Backfill: `docs/verbatim-log/cape-jones-spawn-games-and-repos-part-*.md`
   (chat 2026-12-14..20, user+assistant visible text from chat record).
   New turns append to `docs/verbatim-log/cape-jones-spawn-games-and-repos.md`.
+| BROTHERMAN vs Pantera rivalry Ep4/5 canon+proof | `production/scenes/brotherman-vs-pantera-rivalry/` + `docs/story/BROTHERMAN-PANTERA-RIVALRY-CANON.md` | NOT APPROVED pending verdict | Dec20 13:12 CST |

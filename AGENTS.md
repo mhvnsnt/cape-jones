@@ -443,3 +443,6 @@ Never build from guessed placement. We have been working on rigs and this is a f
 - RIG-09 (locked perfect mouth): clean mouth substitution, inner art only, transparent background, never black outline / crop / oval / skin patch around a swapped mouth.
 - RIG-10: donor/tool additions attach on top of approved positioning/pegging/placement, no guessed placement, improving never breaks approved, compare vs approved frame before showing. Blink inside exact eye interiors, two eyes always.
 - Put this in every response, every conversation, every handoff: never guessed placement, Grease Pencil overlays + measurements + supplied + approved only.
+
+## BROTHERMAN vs Pantera rivalry (owner Dec 20 2026 13:12 CST)
+Wrestlers, rivals, Ep4/5 history + match, 2D BROTHERMAN vs 3D Pantera, WWE 2K26/GTA VI/Tekken level source animations, actual rigs/commercial files in repos + lawful internet/mod-community pulls, industry-standard top-level exporters/extractors/importers only, never broken tools, never make owner repeat. Canon: docs/story/BROTHERMAN-PANTERA-RIVALRY-CANON.md
