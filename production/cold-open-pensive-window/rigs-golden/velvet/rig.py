@@ -16,7 +16,7 @@ SKIN = (166, 96, 62); SKIN_D = (128, 70, 44); INK = (38, 20, 14); HAIR = (62, 34
 SPEC = {
  'name': 'velvet-golden', 'source_sha256': META['source_sha256'],
  'canvas': [1080, 1350],
- 'chowder_outfit': dict(default=True, pattern='cheetah', seed=19, strength=0.80),  # owner Dec20: attached to model, always on
+ 'chowder_outfit': dict(default=True, pattern='cheetah', seed=19, strength=0.93, source='cold-open exact pattern layer seed19 count300 rx7-16 ry5-11 x0.93', identity_locked=True),  # owner Dec20: attached to model, always on
  'scale': 0.82, 'ground_y': 1207, 'fps': 24, 'on_twos': True,
  'pieces': {
   'lower_torso': dict(parent=None, pivot=[110.5, 205], z=30,
@@ -300,7 +300,7 @@ def render_character(pose, canvas=None, spots=None, return_mask=False, chowder=N
     if spots is None: spots = chowder_spots(canvas)
     if chowder:
         m = spots & outfit_mask
-        base[..., :3][m] *= SPEC.get('chowder_outfit', {}).get('strength', 0.80)
+        base[..., :3][m] *= SPEC.get('chowder_outfit', {}).get('strength', 0.93)
     if return_mask:
         return base, outfit_mask, spots, W, ang
     return base
@@ -328,12 +328,15 @@ def club_bg(canvas):
     bg += bok[..., None] * np.array([46, 16, 58.])
     return np.clip(bg, 0, 255)
 
+# CHOWDER IDENTITY LOCK (owner Dec20 13:07 CST): exact cold-open pattern
+# layer only (seed19, 300, rx7-16, ry5-11, x0.93) over her own outfit
+# print/color. Never randomize/densify/recolor unless owner orders it.
 def _spots(canvas):
     im = Image.new('L', canvas, 0); dr = ImageDraw.Draw(im)
     rng = np.random.default_rng(19)
-    for _ in range(int(1100 * canvas[0] * canvas[1] / (1080 * 1350)) + 120):
+    for _ in range(int(300 * canvas[0] * canvas[1] / (1080 * 1350)) + 60):
         cx, cy = rng.uniform(0, canvas[0]), rng.uniform(0, canvas[1])
-        rx, ry = rng.uniform(10, 24), rng.uniform(7, 16)
+        rx, ry = rng.uniform(7, 16), rng.uniform(5, 11)
         dr.ellipse([cx - rx, cy - ry, cx + rx, cy + ry], fill=255)
     return np.asarray(im) > 0
 SPOTS = _spots(tuple(SPEC['canvas']))

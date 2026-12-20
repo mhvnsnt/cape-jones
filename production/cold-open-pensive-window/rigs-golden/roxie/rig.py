@@ -25,7 +25,7 @@ META = json.load(open(f'{ROOT}/extract-meta.json'))
 SPECS = {
 'roxie': dict(
  name='roxie-golden', source_sha256=META['source_sha256'] if CHAR == 'roxie' else None,
- canvas=[1080, 1350], chowder_outfit=dict(default=True, pattern='tiger', seed=19, strength=0.80), scale=0.78, ground_y=1207, fps=24, on_twos=True,
+ canvas=[1080, 1350], chowder_outfit=dict(default=True, pattern='tiger', seed=19, strength=0.93, source='cold-open exact pattern layer seed19 count300 rx7-16 ry5-11 x0.93', identity_locked=True), scale=0.78, ground_y=1207, fps=24, on_twos=True,
  pelvis_default=[692, 990], ankle_dx=92, ankle_dy=446, hand_inset=30,
  skin=[243, 205, 182], skin_d=[214, 160, 132], outfit='tiger',
  pieces={
@@ -94,7 +94,7 @@ SPECS = {
 ),
 'sable': dict(
  name='sable-golden', source_sha256=META['source_sha256'] if CHAR == 'sable' else None,
- canvas=[1080, 1350], chowder_outfit=dict(default=True, pattern='snow-leopard', seed=19, strength=0.80), scale=0.92, ground_y=1207, fps=24, on_twos=True,
+ canvas=[1080, 1350], chowder_outfit=dict(default=True, pattern='snow-leopard', seed=19, strength=0.93, source='cold-open exact pattern layer seed19 count300 rx7-16 ry5-11 x0.93', identity_locked=True), scale=0.92, ground_y=1207, fps=24, on_twos=True,
  pelvis_default=[587, 843], ankle_dx=78, ankle_dy=368, hand_inset=26,
  skin=[196, 128, 84], skin_d=[160, 98, 62], outfit='leopard',
  pieces={
@@ -364,12 +364,15 @@ UNDER = {k: underlap_img(v['r'], v['color']) for k, v in SPEC['underlaps'].items
 JOINT_OF_PIECE = {}
 for jn, u in SPEC['underlaps'].items(): JOINT_OF_PIECE[u['piece']] = jn
 
+# CHOWDER IDENTITY LOCK (owner Dec20 13:07 CST): exact cold-open pattern
+# layer only (seed19, 300, rx7-16, ry5-11, x0.93) over her own outfit
+# print/color. Never randomize/densify/recolor unless owner orders it.
 def _spots(canvas, seed=19):
     im = Image.new('L', canvas, 0); dr = ImageDraw.Draw(im)
     rng = np.random.default_rng(seed)
-    for _ in range(int(1100 * canvas[0] * canvas[1] / (1080 * 1350)) + 120):
+    for _ in range(int(300 * canvas[0] * canvas[1] / (1080 * 1350)) + 60):
         cx, cy = rng.uniform(0, canvas[0]), rng.uniform(0, canvas[1])
-        rx, ry = rng.uniform(10, 24), rng.uniform(7, 16)
+        rx, ry = rng.uniform(7, 16), rng.uniform(5, 11)
         dr.ellipse([cx - rx, cy - ry, cx + rx, cy + ry], fill=255)
     return np.asarray(im) > 0
 SPOTS = _spots(tuple(SPEC['canvas']))
@@ -432,7 +435,7 @@ def render_character(pose, canvas=None, spots=None, return_mask=False, chowder=N
     if spots is None: spots = chowder_spots(canvas)
     if chowder:
         m = spots & outfit_mask
-        base[..., :3][m] *= SPEC.get('chowder_outfit', {}).get('strength', 0.80)
+        base[..., :3][m] *= SPEC.get('chowder_outfit', {}).get('strength', 0.93)
     if return_mask:
         return base, outfit_mask, spots, W, ang
     return base

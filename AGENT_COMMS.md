@@ -55,3 +55,6 @@ rigs only, voice-context law, Jerome/Sunset/title-card verdicts next.
 
 ## 2026-12-20 12:44 CST — Sable only rig + Chowder attached
 Owner: Sable elbow rig perfect, only rig for her. Chowder clothes texture attached to model always for Sable/Velvet/Roxie in rig SPEC/render, no per-scene attach. Pickup: rigs-golden/{sable,velvet,roxie}/rig.py.
+
+## 2026-12-20 13:07 CST - Chowder exact cold-open pattern identity lock
+Owner: actual cold-open patterns, not random; never change pattern under mask or outfit color unless he orders it. Exact layer restored in rigs-golden/{velvet,roxie,sable}/rig.py: seed19 count300 rx7-16 ry5-11 x0.93, identity_locked, Velvet yellow cheetah / Roxie orange tiger / Sable white snow-leopard unchanged. Dense random x0.80 layer rejected/superseded. Proof scene-dancers-chowder-exact/, NOT APPROVED pending owner verdict.
