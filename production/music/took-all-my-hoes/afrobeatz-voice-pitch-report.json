@@ -1,0 +1,49 @@
+{
+ "owner_order": "2026-12-19 22:21 CST save current as draft voice/vocal chain, Pop Smoke/RZA octave research, current octave measured, take down more octaves deeper official candidate",
+ "draft_voice": {
+  "file": "took-all-my-hoes-mix-v3.mp3",
+  "status": "DRAFT voice and vocal chain saved, not official",
+  "lead_median_f0_hz": 206.6,
+  "lead_note": "G#3",
+  "octave": 3,
+  "chain": "autotune D minor 92% snap, lead original pitch, doubles, echo, slap, deep -12/-24/-36 under"
+ },
+ "reference_voices": {
+  "pop_smoke": {
+   "centre_pitch_hz_about": 95,
+   "centre_note": "F#2",
+   "octave": 2,
+   "measured_range": "G#2-F#4 18 songs, mostly C#3-G3",
+   "sources": [
+    "https://onkey.fm/vocal-range/pop-smoke/",
+    "https://voicechange.io/voice-changer-for-pop-smoke"
+   ]
+  },
+  "rza": {
+   "centre_pitch_hz_about": 100,
+   "centre_note": "G2",
+   "octave": 2,
+   "estimated_range": "C3-A4 estimate pending verification",
+   "sources": [
+    "https://voicechange.io/voice-changer-for-rza",
+    "https://hummatch.me/song/kiss-of-a-black-widow-rza"
+   ]
+  }
+ },
+ "official_candidate": {
+  "file": "took-all-my-hoes-mix-v4-deep-official-candidate.mp3",
+  "status": "NOT APPROVED pending owner ear verdict",
+  "lead_shift_semitones": -12,
+  "lead_median_f0_hz_about": 103.3,
+  "lead_note": "G#2",
+  "octave": 2
+ },
+ "extra_deep_variant": {
+  "file": "took-all-my-hoes-mix-v4-extra-deep-2oct.mp3",
+  "lead_shift_semitones": -24,
+  "lead_median_f0_hz_about": 51.6,
+  "lead_note": "G#1",
+  "octave": 1
+ },
+ "note_three_octaves": "Lead -36 centres about 25.8 Hz below phone/ear reproduction, kept as sub layer."
+}
