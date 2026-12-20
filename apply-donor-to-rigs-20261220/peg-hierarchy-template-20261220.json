@@ -1,0 +1,22 @@
+{
+ "system": "Charlie 9-layer XFL + Rick 66 elements/120 pegs -> Cape Jones peg tree for Tahoma2D/OpenToonz",
+ "peg_tree": [
+  "root/cape_back",
+  "root/leg_L(upper>knee_cap>lower)",
+  "root/leg_R(upper>knee_cap>lower)",
+  "root/arm_L_upper",
+  "root/arm_R_upper",
+  "root/pelvis",
+  "root/cape_collar(torso-parented)",
+  "root/torso",
+  "root/belt",
+  "root/arm_L_lower+cap (snap slot above torso)",
+  "root/arm_R_lower+cap (snap slot above torso)",
+  "root/neck",
+  "root/head",
+  "root/head/mouth_substitution",
+  "root/head/eyes_substitution"
+ ],
+ "spongebob_lesson": "separate LIVE meshes from deformer/blendshape targets (47 live of 214 Orig in v041 report); parent hands/feet controls explicitly; noodle-arm = stretch deformation reference for cape/arm, not shipped art",
+ "blender_slot": "legs-fixed hips (470,740)/(615,740), snap-early arm Z above torso, head above snapped arm on chest-cross"
+}
