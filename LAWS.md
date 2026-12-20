@@ -5,3 +5,13 @@
 > When GitHub Actions minutes run out, use the Oracle self-hosted runners. When those run out, find another free industry-standard one that does the same thing and use that. Keep finding the next free one whenever one runs out — for every repo, every blocker, anything that stops anything.
 
 — Mars, Dec 5, 2026 (verbatim, his words)
+
+## NEVER-GUESSED-PLACEMENT LAW (Mars, 2026-12-20 13:24 CST, standing forever until Mars changes it himself)
+
+Never build from guessed placement. We have been working on rigs and this is a full-stack production studio — you never need to guess anything. Always use Grease Pencil overlays, measurements, what we have supplied, and what has been approved. Never guess.
+
+- Donor/tool additions attach ON TOP of approved positioning / pegging / placement. Improving never breaks or regresses approved working stuff.
+- Compare vs the approved frame before showing. If the approved system/placement cannot be found, say so plainly and stop — do not invent placement, do not throw stuff together randomly.
+- RIG-09 (locked perfect mouth): clean mouth substitution, inner art only, transparent background, never black outline / crop / oval / skin patch around a swapped mouth.
+- RIG-10: donor/tool additions attach on top of approved positioning/pegging/placement, no guessed placement, improving never breaks approved, compare vs approved frame before showing. Blink inside exact eye interiors, two eyes always.
+- Put this in every response, every conversation, every handoff: never guessed placement, Grease Pencil overlays + measurements + supplied + approved only.
