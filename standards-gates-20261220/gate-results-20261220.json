@@ -1,0 +1,380 @@
+{
+ "title": "Cape Jones Standards and Gates \u2014 check results",
+ "date": "2026-12-20",
+ "total_gates": 40,
+ "summary": {
+  "PASS": {
+   "count": 14,
+   "percent": 35.0
+  },
+  "FAIL": {
+   "count": 4,
+   "percent": 10.0
+  },
+  "NOT_CHECKED": {
+   "count": 22,
+   "percent": 55.0
+  }
+ },
+ "by_group": {
+  "Files and repo": {
+   "PASS": 2,
+   "FAIL": 2,
+   "NOT_CHECKED": 2,
+   "total": 6
+  },
+  "Honesty and labelling": {
+   "PASS": 1,
+   "FAIL": 1,
+   "NOT_CHECKED": 4,
+   "total": 6
+  },
+  "Layering": {
+   "PASS": 1,
+   "FAIL": 0,
+   "NOT_CHECKED": 5,
+   "total": 6
+  },
+  "Movement": {
+   "PASS": 3,
+   "FAIL": 1,
+   "NOT_CHECKED": 3,
+   "total": 7
+  },
+  "Rig": {
+   "PASS": 5,
+   "FAIL": 0,
+   "NOT_CHECKED": 3,
+   "total": 8
+  },
+  "Show and workflow": {
+   "PASS": 2,
+   "FAIL": 0,
+   "NOT_CHECKED": 5,
+   "total": 7
+  }
+ },
+ "results": [
+  {
+   "id": "RIG-01",
+   "group": "Rig",
+   "name": "Use the approved sitting three-quarter rig as the default",
+   "automation": "auto",
+   "status": "PASS",
+   "evidence": "5/5 V6 default files present: ['OFFICIAL-V6-20261101.md', 'MANIFEST-CAPE-COLLAR-V6-20261101.json', 'poses/default-sitting-pose-locked-neck-v6-cape-collar-20261101.png', 'animation-idle/sit-idle-neck-v6-cape-collar-20261101.mp4', 'animation-lean/sit-lean-neck-v6-cape-collar-20261101.mp4']"
+  },
+  {
+   "id": "RIG-02",
+   "group": "Rig",
+   "name": "Use the approved front rig for front-facing work",
+   "automation": "partial",
+   "status": "NOT_CHECKED",
+   "evidence": "front-rig folders found locally (14: ['clips-v7c', 'clips-v7c-clean-20261031', 'cut-limbs-v7c', 'cut-limbs-v7c-flex-final', 'cut-limbs-v7c-flex-final2', 'cut-limbs-v7c-flex-out']); which rig a given shot used must be named in that shot's build log (manual)"
+  },
+  {
+   "id": "RIG-03",
+   "group": "Rig",
+   "name": "Keep the locked Blender leg placements exactly",
+   "automation": "auto",
+   "status": "PASS",
+   "evidence": "check=PASS_WITH_KNOWN_LIMITS; pivots leg1=[0, 0] leg2=[0, 0]; known limits recorded: 2"
+  },
+  {
+   "id": "RIG-04",
+   "group": "Rig",
+   "name": "Knees and toes point the same way, every frame",
+   "automation": "auto",
+   "status": "PASS",
+   "evidence": "30 shots in log; total knee-feet FAIL entries = 0 (log evidence)"
+  },
+  {
+   "id": "RIG-05",
+   "group": "Rig",
+   "name": "Elbow joins have zero gap",
+   "automation": "auto",
+   "status": "PASS",
+   "evidence": "30 shots; max elbow gap = 0.0 px (log evidence)"
+  },
+  {
+   "id": "RIG-06",
+   "group": "Rig",
+   "name": "Chest emblem matches the reference image exactly",
+   "automation": "manual",
+   "status": "NOT_CHECKED",
+   "evidence": "manual gate: needs a human/visual check or repo verification; not faked as PASS"
+  },
+  {
+   "id": "RIG-07",
+   "group": "Rig",
+   "name": "Use the newest corrected character build, never a superseded one",
+   "automation": "partial",
+   "status": "PASS",
+   "evidence": "corrected Charlie build v3.4: 4/4 key files present; 6 local layer files ['back_arm.png', 'body.png', 'body_back.png', 'front_arm.png', 'head.png', 'legs.png']. Note: donor layered file has 9 layers; this local corrected build stores 6 layer files \u2014 do not claim 9 locally. Builders must still name v3.4 as source (manual)."
+  },
+  {
+   "id": "RIG-08",
+   "group": "Rig",
+   "name": "Donor rigs give structure and mechanics only, never shipped art",
+   "automation": "manual",
+   "status": "NOT_CHECKED",
+   "evidence": "manual gate: needs a human/visual check or repo verification; not faked as PASS"
+  },
+  {
+   "id": "MOV-01",
+   "group": "Movement",
+   "name": "A clip must actually move, not be a slideshow",
+   "automation": "auto",
+   "status": "FAIL",
+   "evidence": "pose density min=22.33/sec over 30 shots, but finished video files outside scratch in high-density folder: []; scratch-only segments: [{'path': 'sunset-punch-high-density-20261102/scratch/seg-CJ-01.mp4', 'bytes': 40960}]. Density alone does not make a clip claim true."
+  },
+  {
+   "id": "MOV-02",
+   "group": "Movement",
+   "name": "At least twelve new poses per second, twenty-four for action",
+   "automation": "auto",
+   "status": "PASS",
+   "evidence": "unique poses/sec min=22.33 max=24.0 over 30 shots; below the 24 action target: ['CJ-03']"
+  },
+  {
+   "id": "MOV-03",
+   "group": "Movement",
+   "name": "Effects never replace movement",
+   "automation": "auto",
+   "status": "PASS",
+   "evidence": "movement groups/frame mean-of-shot range 4.56-4.96; effects column present as an extra layer in every row: True"
+  },
+  {
+   "id": "MOV-04",
+   "group": "Movement",
+   "name": "Arms snap in front of the torso early, before crossing",
+   "automation": "auto",
+   "status": "PASS",
+   "evidence": "snap starts frame 13 (old peak frame 25), held [13, 14, 25, 32, 36], off frame 37; snap height 0.11 above torso 0.08, head 0.12"
+  },
+  {
+   "id": "MOV-05",
+   "group": "Movement",
+   "name": "Approved kick stays the kick standard",
+   "automation": "manual",
+   "status": "NOT_CHECKED",
+   "evidence": "manual gate: needs a human/visual check or repo verification; not faked as PASS"
+  },
+  {
+   "id": "MOV-06",
+   "group": "Movement",
+   "name": "Approved spinning bust stays the spinning standard",
+   "automation": "manual",
+   "status": "NOT_CHECKED",
+   "evidence": "manual gate: needs a human/visual check or repo verification; not faked as PASS"
+  },
+  {
+   "id": "MOV-07",
+   "group": "Movement",
+   "name": "Study donor timing, then animate our character",
+   "automation": "manual",
+   "status": "NOT_CHECKED",
+   "evidence": "manual gate: needs a human/visual check or repo verification; not faked as PASS"
+  },
+  {
+   "id": "LAY-01",
+   "group": "Layering",
+   "name": "Cape is two parts: collar moves with shoulders, back stays pinned",
+   "automation": "manual",
+   "status": "NOT_CHECKED",
+   "evidence": "manual gate: needs a human/visual check or repo verification; not faked as PASS"
+  },
+  {
+   "id": "LAY-02",
+   "group": "Layering",
+   "name": "Legs stay in front of the back cape from the knees down",
+   "automation": "auto",
+   "status": "PASS",
+   "evidence": "30/30 shots shin/boot visible PASS; failing: []"
+  },
+  {
+   "id": "LAY-03",
+   "group": "Layering",
+   "name": "Remove layers, never erase finished pictures",
+   "automation": "manual",
+   "status": "NOT_CHECKED",
+   "evidence": "manual gate: needs a human/visual check or repo verification; not faked as PASS"
+  },
+  {
+   "id": "LAY-04",
+   "group": "Layering",
+   "name": "Never square-crop the character",
+   "automation": "partial",
+   "status": "NOT_CHECKED",
+   "evidence": "checked still dimensions {'sunset-punch-high-density-contact-sheet-20261102.png': (1920, 900), 'default-sitting-pose-locked-neck-v6-cape-collar-20261101.png': (1400, 1600)}; square files: []. Whether a crop cuts content is a visual check (manual)."
+  },
+  {
+   "id": "LAY-05",
+   "group": "Layering",
+   "name": "Hands and feet stay parented to their limbs",
+   "automation": "manual",
+   "status": "NOT_CHECKED",
+   "evidence": "manual gate: needs a human/visual check or repo verification; not faked as PASS"
+  },
+  {
+   "id": "LAY-06",
+   "group": "Layering",
+   "name": "Layer order is named and checked per shot",
+   "automation": "manual",
+   "status": "NOT_CHECKED",
+   "evidence": "manual gate: needs a human/visual check or repo verification; not faked as PASS"
+  },
+  {
+   "id": "HON-01",
+   "group": "Honesty and labelling",
+   "name": "Label schematic, proof and real render honestly",
+   "automation": "partial",
+   "status": "PASS",
+   "evidence": "honestly labelled test still in this folder: ['TEST-STILL-contact-sheet-copy-from-verified-frames-20261220.png']; label note: ['TEST-STILL-LABEL-20261220.md']"
+  },
+  {
+   "id": "HON-02",
+   "group": "Honesty and labelling",
+   "name": "Donor placeholders are marked do-not-ship",
+   "automation": "manual",
+   "status": "NOT_CHECKED",
+   "evidence": "manual gate: needs a human/visual check or repo verification; not faked as PASS"
+  },
+  {
+   "id": "HON-03",
+   "group": "Honesty and labelling",
+   "name": "Done means verified, nothing else",
+   "automation": "manual",
+   "status": "NOT_CHECKED",
+   "evidence": "manual gate: needs a human/visual check or repo verification; not faked as PASS"
+  },
+  {
+   "id": "HON-04",
+   "group": "Honesty and labelling",
+   "name": "Reports are short and in plain words",
+   "automation": "manual",
+   "status": "NOT_CHECKED",
+   "evidence": "manual gate: needs a human/visual check or repo verification; not faked as PASS"
+  },
+  {
+   "id": "HON-05",
+   "group": "Honesty and labelling",
+   "name": "Known mistakes are written down where builders will see them",
+   "automation": "auto",
+   "status": "FAIL",
+   "evidence": "plainly named mistake notes found in showcase: none (this standards doc now records the known mistakes; a showcase mistake note is still owed)"
+  },
+  {
+   "id": "HON-06",
+   "group": "Honesty and labelling",
+   "name": "Stick to the reference image, do not invent details",
+   "automation": "manual",
+   "status": "NOT_CHECKED",
+   "evidence": "manual gate: needs a human/visual check or repo verification; not faked as PASS"
+  },
+  {
+   "id": "FIL-01",
+   "group": "Files and repo",
+   "name": "Every version is a checkpoint with a new dated name",
+   "automation": "partial",
+   "status": "NOT_CHECKED",
+   "evidence": "dated files in this folder: ['REFER-BACK-INDEX-ADDITION-20261220.md', 'STANDARDS-AND-GATES-20261220.md', 'TEST-STILL-LABEL-20261220.md', 'TEST-STILL-contact-sheet-copy-from-verified-frames-20261220.png', 'gates-20261220.json']. No-overwrite of Mars-seen versions is checked per delivery (manual)."
+  },
+  {
+   "id": "FIL-02",
+   "group": "Files and repo",
+   "name": "Work is pushed and verified in the repo before disc cleanup",
+   "automation": "manual",
+   "status": "NOT_CHECKED",
+   "evidence": "manual gate: needs a human/visual check or repo verification; not faked as PASS"
+  },
+  {
+   "id": "FIL-03",
+   "group": "Files and repo",
+   "name": "Nothing important lives only in temporary storage",
+   "automation": "auto",
+   "status": "FAIL",
+   "evidence": "key outputs in workspace: ['sunset-punch-high-density-20261102/sunset-punch-high-density-per-shot-log-20261102.csv', 'sunset-punch-high-density-20261102/sunset-punch-high-density-contact-sheet-20261102.png']; scratch-only video segments: [{'path': 'sunset-punch-high-density-20261102/scratch/seg-CJ-01.mp4', 'bytes': 40960}] (sole copy in scratch = the temporary-storage failure this gate bans)"
+  },
+  {
+   "id": "FIL-04",
+   "group": "Files and repo",
+   "name": "A finished clip claim needs a finished video file",
+   "automation": "auto",
+   "status": "FAIL",
+   "evidence": "finished video files outside scratch: []; scratch segments: [{'path': 'sunset-punch-high-density-20261102/scratch/seg-CJ-01.mp4', 'bytes': 40960}]; out/ folder files: []"
+  },
+  {
+   "id": "FIL-05",
+   "group": "Files and repo",
+   "name": "Everything is named so any agent can find and use it",
+   "automation": "auto",
+   "status": "PASS",
+   "evidence": "5/5 plainly named standards files present: ['README.md', 'STANDARDS-AND-GATES-20261220.md', 'gates-20261220.json', 'check_gates.py', 'REFER-BACK-INDEX-ADDITION-20261220.md']"
+  },
+  {
+   "id": "FIL-06",
+   "group": "Files and repo",
+   "name": "Originals are untouched by checks",
+   "automation": "auto",
+   "status": "PASS",
+   "evidence": "this checker only reads source folders and writes gate-results-20261220.json in its own folder"
+  },
+  {
+   "id": "SHO-01",
+   "group": "Show and workflow",
+   "name": "Clean episode shots are complete, thirty of thirty",
+   "automation": "auto",
+   "status": "PASS",
+   "evidence": "30/30 clean shots present (numbers [1, 2, 3]..[28, 29, 30]); clean episode video files: [('episode-cj01-cj30-clean-20261101.mp4', 39085468), ('episode-cj01-cj30-clean-20261101-chat.mp4', 8729599)]"
+  },
+  {
+   "id": "SHO-02",
+   "group": "Show and workflow",
+   "name": "Check the standards before every build",
+   "automation": "manual",
+   "status": "NOT_CHECKED",
+   "evidence": "manual gate: needs a human/visual check or repo verification; not faked as PASS"
+  },
+  {
+   "id": "SHO-03",
+   "group": "Show and workflow",
+   "name": "Combine donor systems, ship only original work",
+   "automation": "manual",
+   "status": "NOT_CHECKED",
+   "evidence": "manual gate: needs a human/visual check or repo verification; not faked as PASS"
+  },
+  {
+   "id": "SHO-04",
+   "group": "Show and workflow",
+   "name": "Free tools first for Harmony-style work",
+   "automation": "manual",
+   "status": "NOT_CHECKED",
+   "evidence": "manual gate: needs a human/visual check or repo verification; not faked as PASS"
+  },
+  {
+   "id": "SHO-05",
+   "group": "Show and workflow",
+   "name": "Do not waste effort panning across sheets",
+   "automation": "manual",
+   "status": "NOT_CHECKED",
+   "evidence": "manual gate: needs a human/visual check or repo verification; not faked as PASS"
+  },
+  {
+   "id": "SHO-06",
+   "group": "Show and workflow",
+   "name": "Unfinished lists carry counts and percentages",
+   "automation": "manual",
+   "status": "NOT_CHECKED",
+   "evidence": "manual gate: needs a human/visual check or repo verification; not faked as PASS"
+  },
+  {
+   "id": "SHO-07",
+   "group": "Show and workflow",
+   "name": "Western-heart animation work is findable locally",
+   "automation": "auto",
+   "status": "PASS",
+   "evidence": "western-heart folders found locally: [{'path': 'mochiichao-work/western-heart-anims', 'top_level_files': 5790, 'summaries': 3194, 'videos_top_level': []}, {'path': 'western-heart-update-20261102', 'top_level_files': 8, 'summaries': 0, 'videos_top_level': []}]. Cut/video files were not found at top level of these folders; this PASS covers findability only, not a finished cut."
+  }
+ ],
+ "note": "PASS only with evidence on disc. Manual gates are NOT_CHECKED, never faked."
+}
