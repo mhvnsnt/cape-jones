@@ -1,5 +1,17 @@
 # REFER-BACK INDEX — CHECK BEFORE EVERY FUTURE BUILD, 2026-11-01
 
+## AGENT PING CHECK — every agent, every turn, FIRST (2026-12-20)
+
+Before any build, check `AGENT-PING.md` at the repo root and its ping
+date. If the ping date is newer than the last time you acted on it:
+message Mars in your own chat first (exact template in AGENT-PING.md),
+run `python3 scripts/agent-storage-check.py`, push all local work into
+the repos PR-only verified, then clean only verified duplicates and
+rebuildables — never sole copies or checkpoints — and report back
+with counts in-repo / needs-Mars-input / still-owed. If storage full
+blocks you, message Mars the exact blocker instead of stopping silently.
+
+
 Mars, 2026-11-01 16:29 CST: land it, remember it, refer back to the
 research, study materials, and tools constantly. No regression.
 This file is the standing checklist. A build that contradicts a
