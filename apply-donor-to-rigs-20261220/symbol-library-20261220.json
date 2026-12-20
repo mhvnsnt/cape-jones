@@ -1,0 +1,321 @@
+{
+ "system": "Frankie/Foster OLE symbol-library structure applied to Cape Jones sliced pieces",
+ "donor_art_used": false,
+ "counts": {
+  "mouth": 5,
+  "hand": 7,
+  "eye_face": 4,
+  "body": 6,
+  "cape": 2,
+  "limb_whole": 7
+ },
+ "total_sliced_png": 31,
+ "substitution_sets": {
+  "mouth": [
+   {
+    "symbol": "Mouth_Closed",
+    "file": "sliced/Mouth_Closed.png",
+    "size": [
+     101,
+     59
+    ],
+    "slot": "head/mouth"
+   },
+   {
+    "symbol": "Mouth_Open",
+    "file": "sliced/Mouth_Open.png",
+    "size": [
+     105,
+     95
+    ],
+    "slot": "head/mouth"
+   },
+   {
+    "symbol": "Mouth_Shout",
+    "file": "sliced/Mouth_Shout.png",
+    "size": [
+     89,
+     80
+    ],
+    "slot": "head/mouth"
+   },
+   {
+    "symbol": "Mouth_Smile",
+    "file": "sliced/Mouth_Smile.png",
+    "size": [
+     96,
+     63
+    ],
+    "slot": "head/mouth"
+   },
+   {
+    "symbol": "Mouth_Teeth",
+    "file": "sliced/Mouth_Teeth.png",
+    "size": [
+     101,
+     55
+    ],
+    "slot": "head/mouth"
+   }
+  ],
+  "hand": [
+   {
+    "symbol": "Hand_1_Fist",
+    "file": "sliced/Hand_1_Fist.png",
+    "size": [
+     90,
+     108
+    ],
+    "slot": "arm_lower/hand (wrist end, never cut wrist)"
+   },
+   {
+    "symbol": "Hand_2_FistBack",
+    "file": "sliced/Hand_2_FistBack.png",
+    "size": [
+     94,
+     131
+    ],
+    "slot": "arm_lower/hand (wrist end, never cut wrist)"
+   },
+   {
+    "symbol": "Hand_3_Open",
+    "file": "sliced/Hand_3_Open.png",
+    "size": [
+     103,
+     141
+    ],
+    "slot": "arm_lower/hand (wrist end, never cut wrist)"
+   },
+   {
+    "symbol": "Hand_4_Point",
+    "file": "sliced/Hand_4_Point.png",
+    "size": [
+     83,
+     148
+    ],
+    "slot": "arm_lower/hand (wrist end, never cut wrist)"
+   },
+   {
+    "symbol": "Hand_5_Point2",
+    "file": "sliced/Hand_5_Point2.png",
+    "size": [
+     97,
+     148
+    ],
+    "slot": "arm_lower/hand (wrist end, never cut wrist)"
+   },
+   {
+    "symbol": "Hand_6_Relaxed",
+    "file": "sliced/Hand_6_Relaxed.png",
+    "size": [
+     101,
+     142
+    ],
+    "slot": "arm_lower/hand (wrist end, never cut wrist)"
+   },
+   {
+    "symbol": "Hand_7_Grip",
+    "file": "sliced/Hand_7_Grip.png",
+    "size": [
+     103,
+     129
+    ],
+    "slot": "arm_lower/hand (wrist end, never cut wrist)"
+   }
+  ],
+  "eye_face": [
+   {
+    "symbol": "Eye_White_L",
+    "file": "sliced/Eye_White_L.png",
+    "size": [
+     93,
+     49
+    ],
+    "slot": "head/eyes"
+   },
+   {
+    "symbol": "Eye_White_R",
+    "file": "sliced/Eye_White_R.png",
+    "size": [
+     91,
+     49
+    ],
+    "slot": "head/eyes"
+   },
+   {
+    "symbol": "Eyes_AngryStrip",
+    "file": "sliced/Eyes_AngryStrip.png",
+    "size": [
+     213,
+     84
+    ],
+    "slot": "head/eyes"
+   },
+   {
+    "symbol": "Face_Angry",
+    "file": "sliced/Face_Angry.png",
+    "size": [
+     103,
+     86
+    ],
+    "slot": "head/eyes"
+   }
+  ],
+  "body": [
+   {
+    "symbol": "Belt_Overlay",
+    "file": "sliced/Belt_Overlay.png",
+    "size": [
+     215,
+     78
+    ],
+    "slot": "body"
+   },
+   {
+    "symbol": "Head_Front",
+    "file": "sliced/Head_Front.png",
+    "size": [
+     119,
+     172
+    ],
+    "slot": "body"
+   },
+   {
+    "symbol": "Head_Profile",
+    "file": "sliced/Head_Profile.png",
+    "size": [
+     149,
+     249
+    ],
+    "slot": "body"
+   },
+   {
+    "symbol": "Neck",
+    "file": "sliced/Neck.png",
+    "size": [
+     104,
+     83
+    ],
+    "slot": "body"
+   },
+   {
+    "symbol": "Pelvis",
+    "file": "sliced/Pelvis.png",
+    "size": [
+     230,
+     130
+    ],
+    "slot": "body"
+   },
+   {
+    "symbol": "Torso_Chest",
+    "file": "sliced/Torso_Chest.png",
+    "size": [
+     315,
+     319
+    ],
+    "slot": "body"
+   }
+  ],
+  "cape": [
+   {
+    "symbol": "Cape_Back_Main",
+    "file": "sliced/Cape_Back_Main.png",
+    "size": [
+     490,
+     833
+    ],
+    "slot": "cape/collar+back separate"
+   },
+   {
+    "symbol": "Cape_Collar",
+    "file": "sliced/Cape_Collar.png",
+    "size": [
+     360,
+     185
+    ],
+    "slot": "cape/collar+back separate"
+   }
+  ],
+  "limb_whole": [
+   {
+    "symbol": "Arm_Back",
+    "file": "sliced/Arm_Back.png",
+    "size": [
+     158,
+     510
+    ],
+    "slot": "limb whole (v7c cut versions in cut-limbs-v7c/)"
+   },
+   {
+    "symbol": "Arm_Front",
+    "file": "sliced/Arm_Front.png",
+    "size": [
+     153,
+     511
+    ],
+    "slot": "limb whole (v7c cut versions in cut-limbs-v7c/)"
+   },
+   {
+    "symbol": "Leg_Back",
+    "file": "sliced/Leg_Back.png",
+    "size": [
+     168,
+     637
+    ],
+    "slot": "limb whole (v7c cut versions in cut-limbs-v7c/)"
+   },
+   {
+    "symbol": "Leg_Back_CLEAN",
+    "file": "sliced/Leg_Back_CLEAN.png",
+    "size": [
+     207,
+     631
+    ],
+    "slot": "limb whole (v7c cut versions in cut-limbs-v7c/)"
+   },
+   {
+    "symbol": "Leg_Back_GRAFTED",
+    "file": "sliced/Leg_Back_GRAFTED.png",
+    "size": [
+     228,
+     637
+    ],
+    "slot": "limb whole (v7c cut versions in cut-limbs-v7c/)"
+   },
+   {
+    "symbol": "Leg_Front",
+    "file": "sliced/Leg_Front.png",
+    "size": [
+     155,
+     637
+    ],
+    "slot": "limb whole (v7c cut versions in cut-limbs-v7c/)"
+   },
+   {
+    "symbol": "Leg_Front_CLEAN",
+    "file": "sliced/Leg_Front_CLEAN.png",
+    "size": [
+     187,
+     633
+    ],
+    "slot": "limb whole (v7c cut versions in cut-limbs-v7c/)"
+   }
+  ]
+ },
+ "v7c_cut_limbs": [
+  "Arm_Back_Cap.png",
+  "Arm_Back_Lower.png",
+  "Arm_Back_Upper.png",
+  "Arm_Front_Cap.png",
+  "Arm_Front_Lower.png",
+  "Arm_Front_Upper.png",
+  "Leg_Back_Cap.png",
+  "Leg_Back_Lower.png",
+  "Leg_Back_Upper.png",
+  "Leg_Front_Cap.png",
+  "Leg_Front_Lower.png",
+  "Leg_Front_Upper.png"
+ ],
+ "rule": "swap whole symbol in slot; never erase pixels; mouth scale to face width 54px at 1100x1500 in test clip"
+}
