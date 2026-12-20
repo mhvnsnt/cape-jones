@@ -14,8 +14,14 @@ BROTHERMAN = am_onyx at 0.92 speed, original 80s wrestler promo
 performance (big chest voice, promo pauses), pitch 0.92 plus compressor
 and presence EQ. This is an original performance in that style, not a
 claim of an exact real-person clone. Registry: voice/voices.json.
-Status NOT APPROVED pending owner ear pick. A/B alternates am_fenrir and
-am_adam lines kept in voice/.
+Status APPROVED LOCKED Dec 19 2026 22:16 CST. Owner: the voice does not
+sound like Hulk Hogan, but it is funny; save it as BROTHERMAN's voice
+permanently and never use a different voice unless he says so. Weights
+preserved in this repo as 8MiB binary chunks in voice/weights-chunks/
+with sha256 manifest voice/weights-manifest.json and reassembler
+voice/reassemble_weights.py (whole files also stored once in
+God-Molecule-Show-Studio voice/kokoro/, each under 100MB). A/B alternates
+am_fenrir/am_adam are superseded, do not use.
 
 Lines: "Jones... brother... you wanna know a secret?" / "This used to
 be me." / "This... used to be me, brother." / "Still is."
@@ -32,4 +38,5 @@ is."
 
 Build: build_scene.py (frames plus contact sheet plus timeline.json),
 voice/gen_voice.py. Proof: brotherman-this-used-to-be-me.mp4,
-proof-contact-sheet.jpg. Status NOT APPROVED pending owner verdict.
+proof-contact-sheet.jpg. Scene APPROVED Dec 19 2026 22:16 CST, owner:
+no change needed.
