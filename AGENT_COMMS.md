@@ -95,3 +95,8 @@ Owner: Chowder fixed + rigs perfected, upgrade rigs, more outfits/FLA swaps same
 - v17 candidate landed production/2d-parking-lot/brotherman-fla/full-gp-v17/ NOT APPROVED: approved v16 + wrist socket, junction bg 0 all 28 pose/sides dense 0, border 0, dev max 2.71%, min margin 97, pieces hash-identical v16.
 - Jerome v3 sensed gate fields landed art unchanged (junction 0, overlap 52, dev 0%).
 - CI rig-gate NOT ACTIVE: gh token scopes gist/read:org/repo no workflow; GitHub App connector 403 integration. Blocker docs/CI-RIG-GATE.md. Pre-commit fixed+active (afrobeatz v7/jerome v3/brotherman v17), gate PASS proof, regressed fixture FAIL.
+
+## Dec 20 14:50 CST auto-land runner
+- Merged PR #502 "Studio tools manifest+fetch: reassemble from in-repo parts" after Cast CI pass; merge commit 127036f6 verified on origin/main, production/tools/fetch-studio-tools.sh present (2462 bytes).
+- western-heart #1929 studio-tools parts merged by its lane during this run; not touched here.
+- All other core repos 0 open PRs; dream-girl #89/#9 held DO NOT MERGE/review. Active-lane dirty clones (xxxsl-assets, m-endorphin, bannon-*) held untouched, nothing deleted.
