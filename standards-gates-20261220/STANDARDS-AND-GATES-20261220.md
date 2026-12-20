@@ -362,3 +362,9 @@ Mars, 2026-12-20 11:20 CST: the mouth is PERFECT now. Save that as the way to do
 - Why: earlier versions regressed with outline/crop/oval/skin-patch mouths that read as a pasted sticker; the clean inner-art-only transparent substitution is Mars-approved perfect.
 - How checked: inspect mouth piece PNG alpha (transparent outside inner art, no opaque rectangle/oval), zoomed still of face, and clip frames; any outline/crop/oval/skin patch = FAIL, rebuild from inner art only.
 - PASS: inner art only, transparent, no outline/crop/oval/skin patch, matches Applied Dance v1 v2 clean mouth reference. FAIL: any of those artefacts present.
+
+
+## RIG-10 — Donor/tool additions never break approved placement (Mars 2026-12-20 12:58 CST, locked)
+Adding donor systems or a new tool (Tahoma/OpenToonz/Harmony/Blender/GP overlay) attaches ON TOP of approved perfected rig placement: exact approved pieces, pivots, peg/layer order, mouth (RIG-09) and blink placement imported from approved builders. No guessed centres/pivots, no whole-limb substitution for split v7c pieces, no random throwing together. Improving must not break or regress old working; compare render vs approved reference frame before showing.
+Checked: Builder imports approved pose/pivot constants; column/layer order equals peg template; frame diff vs approved v4; mouth alpha/zoom audit; GP overlay pivots match approved joints.
+Pass: Approved placement unchanged, donor/tool layer only adds xsheet/levels/timing/structure. Fail: Any guessed placement, broken peg order, oval/outline mouth, extra eyes, or regressed approved pose.
