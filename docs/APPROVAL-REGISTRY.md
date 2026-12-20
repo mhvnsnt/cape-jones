@@ -141,3 +141,5 @@ then and his actual canon usable look is nowhere close to that anymore."
 - BROTHERMAN full-GP rig v9 elbow pegs removed hands swapped wrist auto-center trap mesh evaluated: NOT APPROVED pending owner verdict Dec 19 2026 20:02 CST. Path production/2d-parking-lot/brotherman-fla/full-gp-v9/
 
 - BROTHERMAN full-GP rig v10 girdle/pec-deltoid stretch belt black fill chin teal removed elbow stretch: 80-90% close approved direction, NOT APPROVED pending owner verdict Dec 19 2026 20:47 CST. Path production/2d-parking-lot/brotherman-fla/full-gp-v10/
+
+- BROTHERMAN full-GP rig v11 shoulder triangle closed mesh behind torso clavicle blue removed: NOT APPROVED pending owner verdict Dec 19 2026 21:40 CST. Path production/2d-parking-lot/brotherman-fla/full-gp-v11/
