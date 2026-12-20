@@ -147,3 +147,5 @@ then and his actual canon usable look is nowhere close to that anymore."
 - Jerome locked sheet v3 concept: NOT APPROVED, owner verdict pending. Rig v1 (25 shaped clean-alpha pieces, dual GP overlays, canonical swaps, idle/talk/laugh/point/walk): NOT APPROVED pending verdict, built Dec 19 22:18 CST owner order. Path production/characters/jerome/rig-v1/
 
 - AfroBeatz voice: V3 mix DRAFT voice/vocal chain saved (lead 206.6Hz G#3 octave 3); V4 deep official candidate lead -12st about 103Hz G#2 octave 2 Pop Smoke/RZA centre zone + extra-deep -24st variant: NOT APPROVED pending owner ear verdict Dec 19 2026 22:21 CST. Path production/music/took-all-my-hoes/AFROBEATZ-VOICE-REGISTRY.md
+
+- BROTHERMAN full-GP rig v12 interior triangle behind torso straps exact outside fill removed circled regions: NOT APPROVED pending owner verdict Dec 19 2026 22:05 CST. Path production/2d-parking-lot/brotherman-fla/full-gp-v12/
