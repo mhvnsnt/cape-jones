@@ -18,3 +18,6 @@ Never build from guessed placement. We have been working on rigs and this is a f
 
 ## NO WINDOW CROP LAW (Mars, 2026-12-20 15:49 CST, standing forever)
 Pantera all6 no-crop clip APPROVED. Never put a window crop / square-crop window around ANY model ever, in any scene or anything — we already have clean alphas, use the clean alpha, full model in scene, no invisible window cropping body parts. Eye-check edges before showing. See NO-WINDOW-CROP-LAW-20261220.md.
+
+## NO SQUARE CROP — STRENGTHENED (Mars, 2026-12-20 17:01 CST, all agents, permanent)
+Square crop windows around clean rigs/FLAs cropping hands/arms out to the side: BANNED permanently. Oversized canvas, trim empty alpha only, no fixed character crop box, placement/scale/ghost/camera drift never push limbs past frame edge — shrink whole character instead. Mandatory gate: alpha bbox >=24px inside edges every frame + eye-check hands at widest reach (check_no_crop_gate.py). See NO-CROP-GATE-STRENGTHENED-20261220.md.
