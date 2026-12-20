@@ -142,3 +142,7 @@ Owner: patterns/masking behind within clothing like Chowder, not covering rig/bo
 
 ## 2026-12-20 16:42 CST - Sable exact strap cut restored, choker connector only
 Owner correction: strap thickness/cut was changed, he did not ask to change the cut, only to add something, edit nothing else. Restored wardrobe.py to the exact pre-strap-fix cut (thin Sable straps, Velvet/Roxie/catsuit/gown panels exact) and added ONLY a same-colour neck choker connector joining Sable's two existing trench strap tops at neck base. Gate proof/gate-strap-restore.json PASS add-only: every upper overlay piece pixel-identical to original for all girls/cuts except Sable trench diff confined to the choker band; pattern mask 0 px outside outfit / on body. Proof trench-exact-cut-choker-only.jpg, zoom-sable-exact-straps-choker.jpg. Supersedes the widened-strap c2c860a6 geometry. NOT APPROVED pending owner verdict.
+
+
+## Jerome voice v3 Houston melodic (Dec 20 2026 16:38-16:39 CST owner correction)
+v2 sounded British/enunciated, SUPERSEDED. v3: ref = steady melodic rap segment owner vocal 14-26s (jerome-ref-v3.wav, also updated in wizard-gang-voice-pipe refs/), lines in Houston melodic cadence with ad-libs, original lines only, exaggeration 0.80 cfg 0.35 laid-back, chain tempo 0.96 autotune sheen slap throws reverb -14 LUFS. Sample+scene production/characters/jerome/voice/jerome-voice-v3-sample.mp3 / -scene.mp4, NOT APPROVED pending ear verdict. Weights-chunks unchanged in repo, no re-download. Original character voice, no artist clone claim.
