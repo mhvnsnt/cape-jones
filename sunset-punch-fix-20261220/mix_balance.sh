@@ -1,0 +1,7 @@
+set -e; cd /tmp/sunset-fix2
+ffmpeg -y -v error -i dialogue.wav -af "highpass=f=75,equalizer=f=180:width_type=o:width=1:g=1.5,equalizer=f=300:width_type=o:width=1:g=-1.5,equalizer=f=3200:width_type=o:width=1:g=3,equalizer=f=6500:width_type=o:width=1:g=-2.5,highshelf=f=10000:g=2.5,acompressor=threshold=-20dB:ratio=3:attack=8:release=180:makeup=3,chorus=0.5:0.8:16|24:0.25|0.18:0.22|0.3:2|1.6,aecho=0.85:0.5:375|743:0.10|0.05,loudnorm=I=-17:TP=-2:LRA=9" -ac 2 -ar 48000 voice.wav
+for stem in music sfx; do ffmpeg -y -v error -i $stem.wav -i $stem.wav -filter_complex "[1:a]atrim=0:17.52,asetpts=PTS-STARTPTS[loop];[0:a][loop]acrossfade=d=0.5:c1=tri:c2=tri[a]" -map "[a]" -ac 2 -ar 48000 ${stem}107.wav; done
+ffmpeg -y -v error -i music107.wav -af "volume=-7dB,afade=t=in:d=0.4,afade=t=out:st=106.5:d=1.0" -ac 2 -ar 48000 music-mix.wav
+ffmpeg -y -v error -i sfx107.wav -af "volume=-14dB,lowpass=f=6500,afade=t=in:d=0.8,afade=t=out:st=105.5:d=2.0" -ac 2 -ar 48000 sfx-mix.wav
+ffmpeg -y -v error -i voice.wav -i music-mix.wav -i sfx-mix.wav -filter_complex "[1:a][0:a]sidechaincompress=threshold=0.02:ratio=8:attack=15:release=400[mduck];[2:a][0:a]sidechaincompress=threshold=0.015:ratio=10:attack=10:release=350[sduck];[mduck][sduck][0:a]amix=inputs=3:weights=0.85 0.8 1.25:normalize=0,alimiter=limit=0.89,loudnorm=I=-14.5:TP=-1.5:LRA=10[a]" -map "[a]" -ac 2 -ar 48000 -t 107.52 final-audio.wav
+for f in voice.wav music-mix.wav sfx-mix.wav final-audio.wav; do echo $f; ffmpeg -i $f -af loudnorm=print_format=json -f null - 2>&1 | grep -E 'input_i|input_tp'; done
