@@ -1,0 +1,63 @@
+{
+ "status": "NOT APPROVED pending owner verdict; concept sheet v3 NOT APPROVED",
+ "owner_dec20_1014": "wrists good flush cleanest = wrist standard all characters; square crop window banned forever any character",
+ "wrist_standard": {
+  "pivots_front_space": {
+   "wrist_r": [
+    142,
+    598
+   ],
+   "wrist_l": [
+    438,
+    598
+   ]
+  },
+  "rule": "hand pivot at wrist cut end, hand under forearm, FK shoulder>elbow>wrist single-axis Euler, native hand scale (no swap rescale), flush overlap under forearm"
+ },
+ "no_crop_window": {
+  "character_canvas": [
+   2400,
+   2000
+  ],
+  "frames_checked": 69,
+  "border_alpha_max": 0,
+  "min_margin_px": 316,
+  "extreme_poses": [
+   {
+    "label": "arms_up",
+    "border_alpha": 0,
+    "margin_px": 318,
+    "bbox": [
+     853,
+     318,
+     1561,
+     1583
+    ]
+   },
+   {
+    "label": "arms_out",
+    "border_alpha": 0,
+    "margin_px": 332,
+    "bbox": [
+     611,
+     332,
+     1788,
+     1583
+    ]
+   },
+   {
+    "label": "split",
+    "border_alpha": 0,
+    "margin_px": 332,
+    "bbox": [
+     675,
+     332,
+     1732,
+     1568
+    ]
+   }
+  ],
+  "rule": "oversized full-canvas alpha, assert border 0 margin>=40 before composite, whole layer fit scene frame, never negative paste, never character box/clip rect"
+ },
+ "pass": true
+}
