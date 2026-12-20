@@ -1,0 +1,1148 @@
+{
+ "velvet": {
+  "cold-open": {
+   "lower_torso": {
+    "slot": "lower_torso",
+    "pivot": [
+     110.5,
+     205
+    ],
+    "parent": null,
+    "z": 30,
+    "fill_px": 20516,
+    "layers": [
+     "fill",
+     "chowder-pattern-screen-space",
+     "shadow-linework",
+     "body-z-order"
+    ]
+   },
+   "upper_torso": {
+    "slot": "upper_torso",
+    "pivot": [
+     100.5,
+     222
+    ],
+    "parent": "lower_torso",
+    "z": 40,
+    "fill_px": 16977,
+    "layers": [
+     "fill",
+     "chowder-pattern-screen-space",
+     "shadow-linework",
+     "body-z-order"
+    ]
+   }
+  },
+  "spy-catsuit": {
+   "_overlay_upper": {
+    "slot": "upper_torso",
+    "pivot": [
+     100.5,
+     222
+    ],
+    "parent": "lower_torso",
+    "z": 44,
+    "fill_px": 35061,
+    "layers": [
+     "fill",
+     "chowder-pattern-screen-space",
+     "shadow-linework",
+     "body-z-order"
+    ]
+   },
+   "calf_L": {
+    "slot": "calf_L",
+    "pivot": [
+     40.4,
+     30.7
+    ],
+    "parent": "thigh_L",
+    "z": 24,
+    "fill_px": 12303,
+    "layers": [
+     "fill",
+     "chowder-pattern-screen-space",
+     "shadow-linework",
+     "body-z-order"
+    ]
+   },
+   "calf_R": {
+    "slot": "calf_R",
+    "pivot": [
+     38.6,
+     30.4
+    ],
+    "parent": "thigh_R",
+    "z": 22,
+    "fill_px": 12288,
+    "layers": [
+     "fill",
+     "chowder-pattern-screen-space",
+     "shadow-linework",
+     "body-z-order"
+    ]
+   },
+   "lower_torso": {
+    "slot": "lower_torso",
+    "pivot": [
+     110.5,
+     205
+    ],
+    "parent": null,
+    "z": 30,
+    "fill_px": 18951,
+    "layers": [
+     "fill",
+     "chowder-pattern-screen-space",
+     "shadow-linework",
+     "body-z-order"
+    ]
+   },
+   "thigh_L": {
+    "slot": "thigh_L",
+    "pivot": [
+     76.3,
+     43.5
+    ],
+    "parent": "lower_torso",
+    "z": 25,
+    "fill_px": 28171,
+    "layers": [
+     "fill",
+     "chowder-pattern-screen-space",
+     "shadow-linework",
+     "body-z-order"
+    ]
+   },
+   "thigh_R": {
+    "slot": "thigh_R",
+    "pivot": [
+     60.9,
+     44.8
+    ],
+    "parent": "lower_torso",
+    "z": 23,
+    "fill_px": 28195,
+    "layers": [
+     "fill",
+     "chowder-pattern-screen-space",
+     "shadow-linework",
+     "body-z-order"
+    ]
+   },
+   "upper_torso": {
+    "slot": "upper_torso",
+    "pivot": [
+     100.5,
+     222
+    ],
+    "parent": "lower_torso",
+    "z": 40,
+    "fill_px": 16977,
+    "layers": [
+     "fill",
+     "chowder-pattern-screen-space",
+     "shadow-linework",
+     "body-z-order"
+    ]
+   }
+  },
+  "detective-trench": {
+   "_overlay": {
+    "slot": "lower_torso",
+    "pivot": [
+     110.5,
+     205
+    ],
+    "parent": null,
+    "z": 44,
+    "fill_px": 92284,
+    "layers": [
+     "fill",
+     "chowder-pattern-screen-space",
+     "shadow-linework",
+     "body-z-order"
+    ]
+   },
+   "_overlay_upper": {
+    "slot": "upper_torso",
+    "pivot": [
+     100.5,
+     222
+    ],
+    "parent": "lower_torso",
+    "z": 44,
+    "fill_px": 19032,
+    "layers": [
+     "fill",
+     "chowder-pattern-screen-space",
+     "shadow-linework",
+     "body-z-order"
+    ]
+   },
+   "lower_torso": {
+    "slot": "lower_torso",
+    "pivot": [
+     110.5,
+     205
+    ],
+    "parent": null,
+    "z": 30,
+    "fill_px": 18951,
+    "layers": [
+     "fill",
+     "chowder-pattern-screen-space",
+     "shadow-linework",
+     "body-z-order"
+    ]
+   },
+   "upper_torso": {
+    "slot": "upper_torso",
+    "pivot": [
+     100.5,
+     222
+    ],
+    "parent": "lower_torso",
+    "z": 40,
+    "fill_px": 16977,
+    "layers": [
+     "fill",
+     "chowder-pattern-screen-space",
+     "shadow-linework",
+     "body-z-order"
+    ]
+   }
+  },
+  "disco-dress": {
+   "_overlay": {
+    "slot": "lower_torso",
+    "pivot": [
+     110.5,
+     205
+    ],
+    "parent": null,
+    "z": 44,
+    "fill_px": 74205,
+    "layers": [
+     "fill",
+     "chowder-pattern-screen-space",
+     "shadow-linework",
+     "body-z-order"
+    ]
+   },
+   "lower_torso": {
+    "slot": "lower_torso",
+    "pivot": [
+     110.5,
+     205
+    ],
+    "parent": null,
+    "z": 30,
+    "fill_px": 19180,
+    "layers": [
+     "fill",
+     "chowder-pattern-screen-space",
+     "shadow-linework",
+     "body-z-order"
+    ]
+   },
+   "upper_torso": {
+    "slot": "upper_torso",
+    "pivot": [
+     100.5,
+     222
+    ],
+    "parent": "lower_torso",
+    "z": 40,
+    "fill_px": 16977,
+    "layers": [
+     "fill",
+     "chowder-pattern-screen-space",
+     "shadow-linework",
+     "body-z-order"
+    ]
+   }
+  },
+  "evening-gown": {
+   "_overlay": {
+    "slot": "lower_torso",
+    "pivot": [
+     110.5,
+     205
+    ],
+    "parent": null,
+    "z": 44,
+    "fill_px": 140573,
+    "layers": [
+     "fill",
+     "chowder-pattern-screen-space",
+     "shadow-linework",
+     "body-z-order"
+    ]
+   },
+   "_overlay_upper": {
+    "slot": "upper_torso",
+    "pivot": [
+     100.5,
+     222
+    ],
+    "parent": "lower_torso",
+    "z": 44,
+    "fill_px": 24490,
+    "layers": [
+     "fill",
+     "chowder-pattern-screen-space",
+     "shadow-linework",
+     "body-z-order"
+    ]
+   },
+   "lower_torso": {
+    "slot": "lower_torso",
+    "pivot": [
+     110.5,
+     205
+    ],
+    "parent": null,
+    "z": 30,
+    "fill_px": 18951,
+    "layers": [
+     "fill",
+     "chowder-pattern-screen-space",
+     "shadow-linework",
+     "body-z-order"
+    ]
+   },
+   "upper_torso": {
+    "slot": "upper_torso",
+    "pivot": [
+     100.5,
+     222
+    ],
+    "parent": "lower_torso",
+    "z": 40,
+    "fill_px": 16977,
+    "layers": [
+     "fill",
+     "chowder-pattern-screen-space",
+     "shadow-linework",
+     "body-z-order"
+    ]
+   }
+  },
+  "varsity-cheer": {
+   "_overlay": {
+    "slot": "lower_torso",
+    "pivot": [
+     110.5,
+     205
+    ],
+    "parent": null,
+    "z": 44,
+    "fill_px": 72122,
+    "layers": [
+     "fill",
+     "chowder-pattern-screen-space",
+     "shadow-linework",
+     "body-z-order"
+    ]
+   },
+   "lower_torso": {
+    "slot": "lower_torso",
+    "pivot": [
+     110.5,
+     205
+    ],
+    "parent": null,
+    "z": 30,
+    "fill_px": 19180,
+    "layers": [
+     "fill",
+     "chowder-pattern-screen-space",
+     "shadow-linework",
+     "body-z-order"
+    ]
+   },
+   "upper_torso": {
+    "slot": "upper_torso",
+    "pivot": [
+     100.5,
+     222
+    ],
+    "parent": "lower_torso",
+    "z": 40,
+    "fill_px": 6382,
+    "layers": [
+     "fill",
+     "chowder-pattern-screen-space",
+     "shadow-linework",
+     "body-z-order"
+    ]
+   }
+  }
+ },
+ "roxie": {
+  "cold-open": {
+   "lower_torso": {
+    "slot": "lower_torso",
+    "pivot": [
+     166,
+     202
+    ],
+    "parent": null,
+    "z": 30,
+    "fill_px": 16519,
+    "layers": [
+     "fill",
+     "chowder-pattern-screen-space",
+     "shadow-linework",
+     "body-z-order"
+    ]
+   },
+   "upper_torso": {
+    "slot": "upper_torso",
+    "pivot": [
+     152,
+     302
+    ],
+    "parent": "lower_torso",
+    "z": 40,
+    "fill_px": 16548,
+    "layers": [
+     "fill",
+     "chowder-pattern-screen-space",
+     "shadow-linework",
+     "body-z-order"
+    ]
+   }
+  },
+  "spy-catsuit": {
+   "_overlay_upper": {
+    "slot": "upper_torso",
+    "pivot": [
+     152,
+     302
+    ],
+    "parent": "lower_torso",
+    "z": 44,
+    "fill_px": 51790,
+    "layers": [
+     "fill",
+     "chowder-pattern-screen-space",
+     "shadow-linework",
+     "body-z-order"
+    ]
+   },
+   "calf_L": {
+    "slot": "calf_L",
+    "pivot": [
+     36.9,
+     29.0
+    ],
+    "parent": "thigh_L",
+    "z": 24,
+    "fill_px": 13545,
+    "layers": [
+     "fill",
+     "chowder-pattern-screen-space",
+     "shadow-linework",
+     "body-z-order"
+    ]
+   },
+   "calf_R": {
+    "slot": "calf_R",
+    "pivot": [
+     43.7,
+     28.6
+    ],
+    "parent": "thigh_R",
+    "z": 22,
+    "fill_px": 13535,
+    "layers": [
+     "fill",
+     "chowder-pattern-screen-space",
+     "shadow-linework",
+     "body-z-order"
+    ]
+   },
+   "lower_torso": {
+    "slot": "lower_torso",
+    "pivot": [
+     166,
+     202
+    ],
+    "parent": null,
+    "z": 30,
+    "fill_px": 16508,
+    "layers": [
+     "fill",
+     "chowder-pattern-screen-space",
+     "shadow-linework",
+     "body-z-order"
+    ]
+   },
+   "thigh_L": {
+    "slot": "thigh_L",
+    "pivot": [
+     73.9,
+     42.0
+    ],
+    "parent": "lower_torso",
+    "z": 25,
+    "fill_px": 26660,
+    "layers": [
+     "fill",
+     "chowder-pattern-screen-space",
+     "shadow-linework",
+     "body-z-order"
+    ]
+   },
+   "thigh_R": {
+    "slot": "thigh_R",
+    "pivot": [
+     49.4,
+     42.1
+    ],
+    "parent": "lower_torso",
+    "z": 23,
+    "fill_px": 26644,
+    "layers": [
+     "fill",
+     "chowder-pattern-screen-space",
+     "shadow-linework",
+     "body-z-order"
+    ]
+   },
+   "upper_torso": {
+    "slot": "upper_torso",
+    "pivot": [
+     152,
+     302
+    ],
+    "parent": "lower_torso",
+    "z": 40,
+    "fill_px": 16548,
+    "layers": [
+     "fill",
+     "chowder-pattern-screen-space",
+     "shadow-linework",
+     "body-z-order"
+    ]
+   }
+  },
+  "detective-trench": {
+   "_overlay": {
+    "slot": "lower_torso",
+    "pivot": [
+     166,
+     202
+    ],
+    "parent": null,
+    "z": 44,
+    "fill_px": 162352,
+    "layers": [
+     "fill",
+     "chowder-pattern-screen-space",
+     "shadow-linework",
+     "body-z-order"
+    ]
+   },
+   "_overlay_upper": {
+    "slot": "upper_torso",
+    "pivot": [
+     152,
+     302
+    ],
+    "parent": "lower_torso",
+    "z": 44,
+    "fill_px": 29629,
+    "layers": [
+     "fill",
+     "chowder-pattern-screen-space",
+     "shadow-linework",
+     "body-z-order"
+    ]
+   },
+   "lower_torso": {
+    "slot": "lower_torso",
+    "pivot": [
+     166,
+     202
+    ],
+    "parent": null,
+    "z": 30,
+    "fill_px": 16508,
+    "layers": [
+     "fill",
+     "chowder-pattern-screen-space",
+     "shadow-linework",
+     "body-z-order"
+    ]
+   },
+   "upper_torso": {
+    "slot": "upper_torso",
+    "pivot": [
+     152,
+     302
+    ],
+    "parent": "lower_torso",
+    "z": 40,
+    "fill_px": 16548,
+    "layers": [
+     "fill",
+     "chowder-pattern-screen-space",
+     "shadow-linework",
+     "body-z-order"
+    ]
+   }
+  },
+  "disco-dress": {
+   "_overlay": {
+    "slot": "lower_torso",
+    "pivot": [
+     166,
+     202
+    ],
+    "parent": null,
+    "z": 44,
+    "fill_px": 132672,
+    "layers": [
+     "fill",
+     "chowder-pattern-screen-space",
+     "shadow-linework",
+     "body-z-order"
+    ]
+   },
+   "lower_torso": {
+    "slot": "lower_torso",
+    "pivot": [
+     166,
+     202
+    ],
+    "parent": null,
+    "z": 30,
+    "fill_px": 16508,
+    "layers": [
+     "fill",
+     "chowder-pattern-screen-space",
+     "shadow-linework",
+     "body-z-order"
+    ]
+   },
+   "upper_torso": {
+    "slot": "upper_torso",
+    "pivot": [
+     152,
+     302
+    ],
+    "parent": "lower_torso",
+    "z": 40,
+    "fill_px": 16548,
+    "layers": [
+     "fill",
+     "chowder-pattern-screen-space",
+     "shadow-linework",
+     "body-z-order"
+    ]
+   }
+  },
+  "evening-gown": {
+   "_overlay": {
+    "slot": "lower_torso",
+    "pivot": [
+     166,
+     202
+    ],
+    "parent": null,
+    "z": 44,
+    "fill_px": 244705,
+    "layers": [
+     "fill",
+     "chowder-pattern-screen-space",
+     "shadow-linework",
+     "body-z-order"
+    ]
+   },
+   "_overlay_upper": {
+    "slot": "upper_torso",
+    "pivot": [
+     152,
+     302
+    ],
+    "parent": "lower_torso",
+    "z": 44,
+    "fill_px": 37070,
+    "layers": [
+     "fill",
+     "chowder-pattern-screen-space",
+     "shadow-linework",
+     "body-z-order"
+    ]
+   },
+   "lower_torso": {
+    "slot": "lower_torso",
+    "pivot": [
+     166,
+     202
+    ],
+    "parent": null,
+    "z": 30,
+    "fill_px": 16508,
+    "layers": [
+     "fill",
+     "chowder-pattern-screen-space",
+     "shadow-linework",
+     "body-z-order"
+    ]
+   },
+   "upper_torso": {
+    "slot": "upper_torso",
+    "pivot": [
+     152,
+     302
+    ],
+    "parent": "lower_torso",
+    "z": 40,
+    "fill_px": 16548,
+    "layers": [
+     "fill",
+     "chowder-pattern-screen-space",
+     "shadow-linework",
+     "body-z-order"
+    ]
+   }
+  },
+  "varsity-cheer": {
+   "_overlay": {
+    "slot": "lower_torso",
+    "pivot": [
+     166,
+     202
+    ],
+    "parent": null,
+    "z": 44,
+    "fill_px": 129082,
+    "layers": [
+     "fill",
+     "chowder-pattern-screen-space",
+     "shadow-linework",
+     "body-z-order"
+    ]
+   },
+   "lower_torso": {
+    "slot": "lower_torso",
+    "pivot": [
+     166,
+     202
+    ],
+    "parent": null,
+    "z": 30,
+    "fill_px": 16508,
+    "layers": [
+     "fill",
+     "chowder-pattern-screen-space",
+     "shadow-linework",
+     "body-z-order"
+    ]
+   },
+   "upper_torso": {
+    "slot": "upper_torso",
+    "pivot": [
+     152,
+     302
+    ],
+    "parent": "lower_torso",
+    "z": 40,
+    "fill_px": 4851,
+    "layers": [
+     "fill",
+     "chowder-pattern-screen-space",
+     "shadow-linework",
+     "body-z-order"
+    ]
+   }
+  }
+ },
+ "sable": {
+  "cold-open": {
+   "lower_torso": {
+    "slot": "lower_torso",
+    "pivot": [
+     120,
+     82
+    ],
+    "parent": null,
+    "z": 41,
+    "fill_px": 15398,
+    "layers": [
+     "fill",
+     "chowder-pattern-screen-space",
+     "shadow-linework",
+     "body-z-order"
+    ]
+   },
+   "upper_torso": {
+    "slot": "upper_torso",
+    "pivot": [
+     114,
+     278
+    ],
+    "parent": "lower_torso",
+    "z": 40,
+    "fill_px": 8180,
+    "layers": [
+     "fill",
+     "chowder-pattern-screen-space",
+     "shadow-linework",
+     "body-z-order"
+    ]
+   }
+  },
+  "spy-catsuit": {
+   "_overlay_upper": {
+    "slot": "upper_torso",
+    "pivot": [
+     114,
+     278
+    ],
+    "parent": "lower_torso",
+    "z": 44,
+    "fill_px": 23478,
+    "layers": [
+     "fill",
+     "chowder-pattern-screen-space",
+     "shadow-linework",
+     "body-z-order"
+    ]
+   },
+   "calf_L": {
+    "slot": "calf_L",
+    "pivot": [
+     36.7,
+     20.1
+    ],
+    "parent": "thigh_L",
+    "z": 24,
+    "fill_px": 9617,
+    "layers": [
+     "fill",
+     "chowder-pattern-screen-space",
+     "shadow-linework",
+     "body-z-order"
+    ]
+   },
+   "calf_R": {
+    "slot": "calf_R",
+    "pivot": [
+     39.5,
+     19.5
+    ],
+    "parent": "thigh_R",
+    "z": 22,
+    "fill_px": 9597,
+    "layers": [
+     "fill",
+     "chowder-pattern-screen-space",
+     "shadow-linework",
+     "body-z-order"
+    ]
+   },
+   "lower_torso": {
+    "slot": "lower_torso",
+    "pivot": [
+     120,
+     82
+    ],
+    "parent": null,
+    "z": 41,
+    "fill_px": 13827,
+    "layers": [
+     "fill",
+     "chowder-pattern-screen-space",
+     "shadow-linework",
+     "body-z-order"
+    ]
+   },
+   "thigh_L": {
+    "slot": "thigh_L",
+    "pivot": [
+     78.8,
+     41.7
+    ],
+    "parent": "lower_torso",
+    "z": 25,
+    "fill_px": 21047,
+    "layers": [
+     "fill",
+     "chowder-pattern-screen-space",
+     "shadow-linework",
+     "body-z-order"
+    ]
+   },
+   "thigh_R": {
+    "slot": "thigh_R",
+    "pivot": [
+     32.5,
+     41.7
+    ],
+    "parent": "lower_torso",
+    "z": 23,
+    "fill_px": 21059,
+    "layers": [
+     "fill",
+     "chowder-pattern-screen-space",
+     "shadow-linework",
+     "body-z-order"
+    ]
+   },
+   "upper_torso": {
+    "slot": "upper_torso",
+    "pivot": [
+     114,
+     278
+    ],
+    "parent": "lower_torso",
+    "z": 40,
+    "fill_px": 8180,
+    "layers": [
+     "fill",
+     "chowder-pattern-screen-space",
+     "shadow-linework",
+     "body-z-order"
+    ]
+   }
+  },
+  "detective-trench": {
+   "_overlay": {
+    "slot": "lower_torso",
+    "pivot": [
+     120,
+     82
+    ],
+    "parent": null,
+    "z": 44,
+    "fill_px": 91386,
+    "layers": [
+     "fill",
+     "chowder-pattern-screen-space",
+     "shadow-linework",
+     "body-z-order"
+    ]
+   },
+   "_overlay_upper": {
+    "slot": "upper_torso",
+    "pivot": [
+     114,
+     278
+    ],
+    "parent": "lower_torso",
+    "z": 44,
+    "fill_px": 11596,
+    "layers": [
+     "fill",
+     "chowder-pattern-screen-space",
+     "shadow-linework",
+     "body-z-order"
+    ]
+   },
+   "lower_torso": {
+    "slot": "lower_torso",
+    "pivot": [
+     120,
+     82
+    ],
+    "parent": null,
+    "z": 41,
+    "fill_px": 13827,
+    "layers": [
+     "fill",
+     "chowder-pattern-screen-space",
+     "shadow-linework",
+     "body-z-order"
+    ]
+   },
+   "upper_torso": {
+    "slot": "upper_torso",
+    "pivot": [
+     114,
+     278
+    ],
+    "parent": "lower_torso",
+    "z": 40,
+    "fill_px": 8180,
+    "layers": [
+     "fill",
+     "chowder-pattern-screen-space",
+     "shadow-linework",
+     "body-z-order"
+    ]
+   }
+  },
+  "disco-dress": {
+   "_overlay": {
+    "slot": "lower_torso",
+    "pivot": [
+     120,
+     82
+    ],
+    "parent": null,
+    "z": 44,
+    "fill_px": 63582,
+    "layers": [
+     "fill",
+     "chowder-pattern-screen-space",
+     "shadow-linework",
+     "body-z-order"
+    ]
+   },
+   "lower_torso": {
+    "slot": "lower_torso",
+    "pivot": [
+     120,
+     82
+    ],
+    "parent": null,
+    "z": 41,
+    "fill_px": 13669,
+    "layers": [
+     "fill",
+     "chowder-pattern-screen-space",
+     "shadow-linework",
+     "body-z-order"
+    ]
+   },
+   "upper_torso": {
+    "slot": "upper_torso",
+    "pivot": [
+     114,
+     278
+    ],
+    "parent": "lower_torso",
+    "z": 40,
+    "fill_px": 8180,
+    "layers": [
+     "fill",
+     "chowder-pattern-screen-space",
+     "shadow-linework",
+     "body-z-order"
+    ]
+   }
+  },
+  "evening-gown": {
+   "_overlay": {
+    "slot": "lower_torso",
+    "pivot": [
+     120,
+     82
+    ],
+    "parent": null,
+    "z": 44,
+    "fill_px": 149441,
+    "layers": [
+     "fill",
+     "chowder-pattern-screen-space",
+     "shadow-linework",
+     "body-z-order"
+    ]
+   },
+   "_overlay_upper": {
+    "slot": "upper_torso",
+    "pivot": [
+     114,
+     278
+    ],
+    "parent": "lower_torso",
+    "z": 44,
+    "fill_px": 16951,
+    "layers": [
+     "fill",
+     "chowder-pattern-screen-space",
+     "shadow-linework",
+     "body-z-order"
+    ]
+   },
+   "lower_torso": {
+    "slot": "lower_torso",
+    "pivot": [
+     120,
+     82
+    ],
+    "parent": null,
+    "z": 41,
+    "fill_px": 13827,
+    "layers": [
+     "fill",
+     "chowder-pattern-screen-space",
+     "shadow-linework",
+     "body-z-order"
+    ]
+   },
+   "upper_torso": {
+    "slot": "upper_torso",
+    "pivot": [
+     114,
+     278
+    ],
+    "parent": "lower_torso",
+    "z": 40,
+    "fill_px": 8180,
+    "layers": [
+     "fill",
+     "chowder-pattern-screen-space",
+     "shadow-linework",
+     "body-z-order"
+    ]
+   }
+  },
+  "varsity-cheer": {
+   "_overlay": {
+    "slot": "lower_torso",
+    "pivot": [
+     120,
+     82
+    ],
+    "parent": null,
+    "z": 44,
+    "fill_px": 60408,
+    "layers": [
+     "fill",
+     "chowder-pattern-screen-space",
+     "shadow-linework",
+     "body-z-order"
+    ]
+   },
+   "lower_torso": {
+    "slot": "lower_torso",
+    "pivot": [
+     120,
+     82
+    ],
+    "parent": null,
+    "z": 41,
+    "fill_px": 13669,
+    "layers": [
+     "fill",
+     "chowder-pattern-screen-space",
+     "shadow-linework",
+     "body-z-order"
+    ]
+   },
+   "upper_torso": {
+    "slot": "upper_torso",
+    "pivot": [
+     114,
+     278
+    ],
+    "parent": "lower_torso",
+    "z": 40,
+    "fill_px": 6815,
+    "layers": [
+     "fill",
+     "chowder-pattern-screen-space",
+     "shadow-linework",
+     "body-z-order"
+    ]
+   }
+  }
+ }
+}

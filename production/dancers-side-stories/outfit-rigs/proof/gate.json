@@ -1,0 +1,41 @@
+{
+ "velvet": {
+  "cut": "detective-trench",
+  "outfit_px": 74424,
+  "pattern_px": 6274,
+  "diff_px": 5318,
+  "diff_outside_outfit_px": 0,
+  "diff_on_ink_px": 3,
+  "pattern_subset_outfit": true,
+  "pattern_layer_screen_fixed": true,
+  "pattern_coverage": 0.0871
+ },
+ "roxie": {
+  "cut": "spy-catsuit",
+  "outfit_px": 89929,
+  "pattern_px": 23768,
+  "diff_px": 17932,
+  "diff_outside_outfit_px": 0,
+  "diff_on_ink_px": 4,
+  "pattern_subset_outfit": true,
+  "pattern_layer_screen_fixed": true,
+  "pattern_coverage": 0.2647
+ },
+ "sable": {
+  "cut": "disco-dress",
+  "outfit_px": 61057,
+  "pattern_px": 1699,
+  "diff_px": 1620,
+  "diff_outside_outfit_px": 0,
+  "diff_on_ink_px": 1,
+  "pattern_subset_outfit": true,
+  "pattern_layer_screen_fixed": true,
+  "pattern_coverage": 0.0282
+ },
+ "layer_order": [
+  "outfit-fill-plate",
+  "chowder-pattern-inside-outline",
+  "shadow-linework-overlay",
+  "body-pieces-z-order"
+ ]
+}

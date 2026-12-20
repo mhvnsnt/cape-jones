@@ -84,3 +84,4 @@ contents API. A truncated tree listing is not proof of absence.
 | Dancers wardrobe cuts/trope | `production/dancers-side-stories/wardrobe/` | NOT APPROVED pending verdict |
 
 - BROTHERMAN angle/fighting FLA pack v2 CLEAN (exclusive segmentation, no duplicate cropped arms, supersedes angles-fighting v1): `production/2d-parking-lot/brotherman-fla/angles-clean-v2/` NOT APPROVED pending verdict Dec 20 2026.
+| Dancer outfit rigs Chowder inside | `production/dancers-side-stories/outfit-rigs/` | NOT APPROVED pending verdict |
