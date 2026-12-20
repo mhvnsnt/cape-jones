@@ -1,0 +1,27 @@
+{
+ "system": "Gumball XFL timing description only, Cape Jones pieces only",
+ "sources": [
+  {
+   "scene": "Sc057 dance",
+   "frames": 198,
+   "fps": 25,
+   "pairs_diff_gt_0.5": "59/197"
+  },
+  {
+   "scene": "Sc059 twist",
+   "frames": 105,
+   "fps": 25,
+   "pairs_diff_gt_0.5": "35/104"
+  }
+ ],
+ "derived_preset": {
+  "name": "cape-dance-twist-hold",
+  "fps_out": 24,
+  "beat_frames": 24,
+  "held_accent": "last 2 of every 12 frames",
+  "arm_twist_deg": 18,
+  "bob_px": 14,
+  "mouth_swap_every_frames": 12
+ },
+ "not_claimed": "not original Gumball playback, no donor art/audio/dialogue"
+}
