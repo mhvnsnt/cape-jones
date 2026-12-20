@@ -51,7 +51,10 @@ Build: make_v4_deep.py. Report: afrobeatz-voice-pitch-report.json.
 Owner voices AfroBeatz himself; mixing, mastering and vocal change
 build the identity. No generated voice replaces him.
 
-## Selectable voice zones (owner Dec 20, 2026 00:52 CST)
+## REJECTED voice zones (owner Dec 20, 2026 01:15 CST)
+Owner verdict Dec 20, 2026 01:15 CST: neither Pop Smoke zone nor RZA zone is good, both too deep, distorted demon voices. Do not save either as a voice option. Both REJECTED / SUPERSEDED, do not use, do not re-present as selectable speaking or song voices. Files remain in repo history only as rejected renders. Draft song voice stays: took-all-my-hoes-mix-v3.mp3 lead G#3 206.6 Hz octave 3.
+
+### Rejected zones as rendered (owner Dec 20, 2026 00:52 CST order, rejected 01:15 CST)
 Owner: draft lead stays the song draft, it sounds cool on the clip.
 Make the Pop Smoke zone and RZA zone so he can hear them and choose
 one as the speaking voice if he asks. Neither zone is official or
@@ -69,4 +72,4 @@ approved until his ear pick. Owner vocal only, vocal-change chain.
   Speaking sample: afrobeatz-speaking-rza-zone.mp3
 - Build: make_voice_zones.py. Report:
   afrobeatz-voice-zones-report.json with SHA-256 per file.
-- Status: SELECTABLE OPTIONS, NOT APPROVED pending owner ear pick.
+- Status: REJECTED / SUPERSEDED Dec 20, 2026 01:15 CST. Not selectable, not approved, do not use.
