@@ -465,6 +465,19 @@
       "automation": "manual-visual-plus-alpha-check",
       "locked": true,
       "approved": "Mars 2026-12-20 11:20 CST PERFECT"
+    },
+    {
+      "id": "RIG-10",
+      "group": "Rig",
+      "name": "Donor/tool additions never break approved positioning pegging placement",
+      "rule": "Adding donor systems or a new tool (Tahoma/OpenToonz/Harmony/Blender/GP overlay) attaches ON TOP of approved perfected rig placement: exact approved pieces, pivots, peg/layer order, mouth (RIG-09) and blink placement imported from approved builders. No guessed centres/pivots, no whole-limb substitution for split v7c pieces, no random throwing together. Improving must not break or regress old working; compare render vs approved reference frame before showing.",
+      "why": "Mars 2026-12-20 12:52-12:58 CST: Tahoma dance broke approved rig/pegging and RIG-09 mouth; donor must attach to approved working.",
+      "how_checked": "Builder imports approved pose/pivot constants; column/layer order equals peg template; frame diff vs approved v4; mouth alpha/zoom audit; GP overlay pivots match approved joints.",
+      "pass": "Approved placement unchanged, donor/tool layer only adds xsheet/levels/timing/structure.",
+      "fail": "Any guessed placement, broken peg order, oval/outline mouth, extra eyes, or regressed approved pose.",
+      "automation": "partial",
+      "locked": true,
+      "approved": "Mars 2026-12-20 12:58 CST"
     }
   ],
   "how_to_use": "Read before every build, every turn. Run check_gates.py for the automated checks. Results are PASS, FAIL or NOT_CHECKED; never mark PASS without evidence.",
