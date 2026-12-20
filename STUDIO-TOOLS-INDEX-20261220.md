@@ -1,21 +1,5 @@
 # STUDIO TOOLS INDEX — 2026-12-20 (read this first, every agent, every turn)
 
-## AGENT PING CHECK — every agent, every turn, FIRST (2026-12-20)
-
-Before any work, check `AGENT-PING.md` at the repo root and its ping
-date. If the ping date is newer than the last time you acted on it:
-message Mars in your own chat first (exact template at the top of
-AGENT-PING.md — storage status, local work you have, that you are
-pushing everything into the repos and cleaning your computer, any
-blocker; do not clean silently, your own chat is the only way Mars
-hears from your account), run `python3 scripts/agent-storage-check.py`,
-push all local work into the repos PR-only verified on main, then clean
-only verified duplicates and rebuildables — never sole copies or
-checkpoints — and report back with counts in-repo / needs-Mars-input /
-still-owed. If storage full blocks you, message Mars the exact blocker
-instead of stopping silently.
-
-
 Mars order 2026-12-20: pull ALL free Harmony equivalents into the repo, wire them up, label and name everything so all agents can see and use it every turn, high production studio standard. It was some other stuff other than Tahoma2D also — so this index covers all of them, not Tahoma alone.
 
 **Closest free Harmony equivalent: Tahoma2D** (OpenToonz family) — xsheet/timeline, levels, pegbars, FX schematic nodes, cut-out + plastic/skeleton rigging, Rhubarb lip-sync, MP4/GIF export. Blender is the second wired route (cut-out planes + pegs + compositor, COA Tools for Spine-like rigging). Synfig is the tween/bone route.
@@ -51,3 +35,6 @@ Mars order 2026-12-20: pull ALL free Harmony equivalents into the repo, wire the
 ## Rules
 - No proprietary Harmony code, no licence bypass. Originals untouched, approval 0/1, PR-only, verified on main.
 - Sources: https://drawnfilms.com/blog/free-2d-animation-software/ , https://github.com/friction2d/friction , https://github.com/Aodaruma/coa_tools2 , https://docs.godotengine.org/en/4.2/tutorials/animation/2d_skeletons.html , https://opentoonz.readthedocs.io/en/latest/working_in_xsheet.html
+
+## Wired and running 2026-12-20 (Mars: don't just index, pull in and wire)
+See wire-all-tools-20261220/README-WIRE-ALL-TOOLS-20261220.md in repo: Tahoma2D+OpenToonz rendered .tnz dance, Synfig/Krita/Pencil2D MP4s, Glaxnimate/Godot MP4s, Friction GUI, Rigby/DragonBones JSON, GDevelop project, Unreal/Kaggle routes, full-quality rendering preset. Large binaries NOT in repo: restore-tools.sh pinned versions+checksums.
