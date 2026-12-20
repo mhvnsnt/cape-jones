@@ -160,3 +160,5 @@ Approval of landed content remains 0/1 until Mars says so, EXCEPT:
   trials (back sitting, knee pivot, palm, belt, beat-sync
   option are all UNDECIDED — Mars-only picks, do not decide
   them from this index).
+
+- STUDIO TOOLS (2026-12-20, read first): STUDIO-TOOLS-INDEX-20261220.md + .json at repo root and free-harmony-equivalents-20261220/ — Tahoma2D/OpenToonz, Blender+COA, Synfig, Krita, Friction, Glaxnimate, Wick, Pencil2D, DragonBones, Godot Skeleton2D, Brinimate, Rigby2D, Cape Jones Toon. Tested vs owed labelled per tool.
