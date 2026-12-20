@@ -1,0 +1,89 @@
+{
+ "owner": "Dec20 16:42 CST strap thickness/cut changed, only add connector, edit nothing else",
+ "pieces": {
+  "velvet/detective-trench": {
+   "same_shape": true,
+   "pad_same": true,
+   "diff_px": 0,
+   "fill_diff_px": 0,
+   "diff_bbox": null
+  },
+  "velvet/spy-catsuit": {
+   "same_shape": true,
+   "pad_same": true,
+   "diff_px": 0,
+   "fill_diff_px": 0,
+   "diff_bbox": null
+  },
+  "velvet/evening-gown": {
+   "same_shape": true,
+   "pad_same": true,
+   "diff_px": 0,
+   "fill_diff_px": 0,
+   "diff_bbox": null
+  },
+  "roxie/detective-trench": {
+   "same_shape": true,
+   "pad_same": true,
+   "diff_px": 0,
+   "fill_diff_px": 0,
+   "diff_bbox": null
+  },
+  "roxie/spy-catsuit": {
+   "same_shape": true,
+   "pad_same": true,
+   "diff_px": 0,
+   "fill_diff_px": 0,
+   "diff_bbox": null
+  },
+  "roxie/evening-gown": {
+   "same_shape": true,
+   "pad_same": true,
+   "diff_px": 0,
+   "fill_diff_px": 0,
+   "diff_bbox": null
+  },
+  "sable/detective-trench": {
+   "same_shape": true,
+   "pad_same": true,
+   "diff_px": 1046,
+   "fill_diff_px": 318,
+   "diff_bbox": [
+    115,
+    51,
+    176,
+    69
+   ]
+  },
+  "sable/spy-catsuit": {
+   "same_shape": true,
+   "pad_same": true,
+   "diff_px": 0,
+   "fill_diff_px": 0,
+   "diff_bbox": null
+  },
+  "sable/evening-gown": {
+   "same_shape": true,
+   "pad_same": true,
+   "diff_px": 0,
+   "fill_diff_px": 0,
+   "diff_bbox": null
+  }
+ },
+ "add_only_pass": true,
+ "mask": {
+  "velvet": {
+   "changed_outside_visible_outfit": 0,
+   "changed_on_body_hair_hand_ink": 0
+  },
+  "roxie": {
+   "changed_outside_visible_outfit": 0,
+   "changed_on_body_hair_hand_ink": 0
+  },
+  "sable": {
+   "changed_outside_visible_outfit": 0,
+   "changed_on_body_hair_hand_ink": 0
+  }
+ },
+ "result": "PASS"
+}
