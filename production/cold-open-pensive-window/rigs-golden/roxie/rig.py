@@ -25,7 +25,7 @@ META = json.load(open(f'{ROOT}/extract-meta.json'))
 SPECS = {
 'roxie': dict(
  name='roxie-golden', source_sha256=META['source_sha256'] if CHAR == 'roxie' else None,
- canvas=[1080, 1350], chowder_outfit=dict(default=True, pattern='tiger', seed=19, mode='unmoving-plaid-print', source='owner Dec20 14:46 CST moving Chowder pattern on clothes, screen-space identity print seed19, baked print removed, shadow/linework kept', identity_locked=True), scale=0.78, ground_y=1207, fps=24, on_twos=True,
+ canvas=[1080, 1350], chowder_outfit=dict(default=True, pattern='tiger', seed=19, mode='unmoving-plaid-print', pattern_scale='cold-open rig-units x SPEC scale (owner Dec20 15:13 CST)', source='owner Dec20 14:46 CST moving Chowder pattern on clothes, screen-space identity print seed19, baked print removed, shadow/linework kept', identity_locked=True), scale=0.78, ground_y=1207, fps=24, on_twos=True,
  pelvis_default=[692, 990], ankle_dx=92, ankle_dy=446, hand_inset=30,
  skin=[243, 205, 182], skin_d=[214, 160, 132], outfit='tiger',
  pieces={
@@ -94,7 +94,7 @@ SPECS = {
 ),
 'sable': dict(
  name='sable-golden', source_sha256=META['source_sha256'] if CHAR == 'sable' else None,
- canvas=[1080, 1350], chowder_outfit=dict(default=True, pattern='snow-leopard', seed=19, mode='unmoving-plaid-print', source='owner Dec20 14:46 CST moving Chowder pattern on clothes, screen-space identity print seed19, baked print removed, shadow/linework kept', identity_locked=True), scale=0.92, ground_y=1207, fps=24, on_twos=True,
+ canvas=[1080, 1350], chowder_outfit=dict(default=True, pattern='snow-leopard', seed=19, mode='unmoving-plaid-print', pattern_scale='cold-open rig-units x SPEC scale (owner Dec20 15:13 CST)', source='owner Dec20 14:46 CST moving Chowder pattern on clothes, screen-space identity print seed19, baked print removed, shadow/linework kept', identity_locked=True), scale=0.92, ground_y=1207, fps=24, on_twos=True,
  pelvis_default=[587, 843], ankle_dx=78, ankle_dy=368, hand_inset=26,
  skin=[196, 128, 84], skin_d=[160, 98, 62], outfit='leopard',
  pieces={
@@ -395,23 +395,42 @@ def chowder_spots(canvas):
 _CHOWDER_MARK = {'cheetah': (np.array([62., 34, 12]), 0.92),
                  'tiger': (np.array([38., 20, 10]), 0.90),
                  'snow-leopard': (np.array([102., 108, 116]), 0.88)}
-def chowder_pattern(canvas, kind=None):
+# PATTERN SCALE LAW (owner Dec 20 15:13 CST): pattern feature size is
+# measured from the cold-open outfit art itself (baked print in torso
+# pieces: Velvet spot median ~12px wide, Roxie stripe ~10px, Sable spot
+# ~8-9px, in piece/rig units) and expressed in RIG UNITS multiplied by
+# SPEC['scale'], so the print is the same size relative to her outfit
+# at any render/shot scale, for any texture/pattern/colour/outfit.
+# Never absolute canvas pixels: that made spots 16-34px wide (2.5x too
+# big) and bigger still relative to the outfit in small-in-frame shots.
+_CHOWDER_SCALE = {'cheetah': dict(step=30.0, rx=(3.5, 7.0), ry=(2.5, 5.0)),
+                  'snow-leopard': dict(step=27.0, rx=(3.0, 6.0), ry=(2.0, 4.5)),
+                  'tiger': dict(period=34.0, width=9.0)}
+def chowder_pattern(canvas, kind=None, scale=None):
     canvas = tuple(canvas); kind = kind or SPEC['chowder_outfit']['pattern']
+    s = float(SPEC['scale'] if scale is None else scale)
+    if s < 0.65:  # supersample so small-shot coverage does not inflate
+        big = _chowder_pattern_raw((canvas[0] * 2, canvas[1] * 2), kind, s * 2)
+        return big.reshape(canvas[1], 2, canvas[0], 2).mean(axis=(1, 3)) > 0.5
+    return _chowder_pattern_raw(canvas, kind, s)
+def _chowder_pattern_raw(canvas, kind, s):
     h, w = canvas[1], canvas[0]
     if kind == 'tiger':
+        p = _CHOWDER_SCALE['tiger']; period, width = p['period'] * s, p['width'] * s
         yy, xx = np.mgrid[0:h, 0:w].astype(float)
-        phase = yy + 16 * np.sin(xx / 95.0) + 9 * np.sin((xx + yy) / 61.0)
-        return np.mod(phase, 68.0) < 21.0
+        phase = yy + 8 * s * np.sin(xx / (48.0 * s)) + 4.5 * s * np.sin((xx + yy) / (31.0 * s))
+        return np.mod(phase, period) < width
+    p = _CHOWDER_SCALE.get(kind, _CHOWDER_SCALE['cheetah'])
     im = Image.new('L', canvas, 0); dr = ImageDraw.Draw(im)
-    rng = np.random.default_rng(19); step = 62
-    for gy in range(-step, h + step, step):
-        for gx in range(-step, w + step, step):
-            cx = gx + rng.uniform(6, step - 6); cy = gy + rng.uniform(6, step - 6)
-            rx, ry = rng.uniform(8, 17), rng.uniform(6, 12)
+    rng = np.random.default_rng(19); step = p['step'] * s
+    for gy in np.arange(-step, h + step, step):
+        for gx in np.arange(-step, w + step, step):
+            cx = gx + rng.uniform(3 * s, step - 3 * s); cy = gy + rng.uniform(3 * s, step - 3 * s)
+            rx, ry = rng.uniform(*p['rx']) * s, rng.uniform(*p['ry']) * s
             dr.ellipse([cx - rx, cy - ry, cx + rx, cy + ry], fill=255)
             if rng.uniform() < 0.55:  # satellite spot, cheetah/leopard cluster
-                dr.ellipse([cx + rx, cy - ry * 0.4, cx + rx + rng.uniform(4, 8),
-                            cy + rng.uniform(3, 7)], fill=255)
+                dr.ellipse([cx + rx, cy - ry * 0.4, cx + rx + rng.uniform(2, 4) * s,
+                            cy + rng.uniform(1.5, 3.5) * s], fill=255)
     return np.asarray(im) > 0
 def _apply_chowder(base, outfit_mask, canvas, spots):
     kind = SPEC['chowder_outfit']['pattern']
