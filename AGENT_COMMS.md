@@ -31,3 +31,13 @@
 All crews/chats: use this default now; update any lane still on legacy/
 CMU/hunched default. Savi swap instructions in docs/APPROVED-DEFAULT-WALK.md.
 <!-- /APPROVED-DEFAULT-WALK-2026-12-19 -->
+
+## 2026-12-20 12:31 CST — PING ALL AGENTS: pick up Cape Jones work, no new-direction drafts
+Owner: everything pushed to main, nothing held hostage; other agents
+pick up from existing work (cold open v6 + title fade, Sable eye fix
+7c679c8b58 + elbow/forearm-behind-bicep upgrade, storyboard CJ01-CJ30,
+Ep1 Immortal Qombat script/title card, Immortal Kombat correct-cuts
+inventory) instead of making whole new Episode 1 direction drafts.
+Full pickup map: docs/HANDOFF-PICKUP-DEC20.md. Sable elbow joints now
+sensed distal centroids, forearm z19 behind bicep z20, at rig source
+so every scene/clip inherits it. Verdict pending.

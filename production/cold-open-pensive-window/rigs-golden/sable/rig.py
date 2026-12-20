@@ -114,12 +114,12 @@ SPECS = {
   'straps': dict(parent=None, pivot=[99, 16], z=44, joints={},
       anchors={'top': [99, 16], 'ring_L': [20, 138], 'ring_R': [177, 138]}),
   'upper_arm_L': dict(parent='upper_torso', joint='shoulder_L', pivot=[102.2, 35.4], z=20,
-      joints={'elbow': [37.0, 159.0]}),
+      joints={'elbow': [27.5, 159.1]}),  # sensed distal centroid (was 37.0, 9.5px off centerline)
   'upper_arm_R': dict(parent='upper_torso', joint='shoulder_R', pivot=[18.6, 35.7], z=20,
-      joints={'elbow': [82.0, 162.8]}),
-  'forearm_L': dict(parent='upper_arm_L', joint='elbow', pivot=[72.7, 26.2], z=45,
+      joints={'elbow': [92.1, 159.7]}),  # sensed distal centroid (was 82.0, 10.1px off centerline)
+  'forearm_L': dict(parent='upper_arm_L', joint='elbow', pivot=[75.5, 26.2], z=19,  # sensed prox centroid x; BEHIND bicep z20 (owner Dec20)
       joints={'wrist': [16, 138]}),
-  'forearm_R': dict(parent='upper_arm_R', joint='elbow', pivot=[28.0, 25.7], z=45,
+  'forearm_R': dict(parent='upper_arm_R', joint='elbow', pivot=[25.2, 25.7], z=19,  # sensed prox centroid x; BEHIND bicep z20 (owner Dec20)
       joints={'wrist': [85, 138]}),
   'thigh_L': dict(parent='lower_torso', joint='hip_L', pivot=[78.8, 41.7], z=25,
       joints={'knee': [57.2, 250.8]}),
