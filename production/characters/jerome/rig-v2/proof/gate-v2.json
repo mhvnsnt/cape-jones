@@ -1,0 +1,120 @@
+{
+ "status": "NOT APPROVED - concept v3 NOT APPROVED, rig v1 SUPERSEDED (owner Dec 20 00:02 CST clipped arms), rig v2 NOT APPROVED pending verdict",
+ "method": "whole-figure flood-fill clean-alpha mask partitioned at joints; outer contour = art ink contour, no polygon crop",
+ "border_alpha_max": 0,
+ "arm_outer_clip_max_px": 0,
+ "arm_check": {
+  "sleeve_l": {
+   "figure_extent": [
+    380,
+    320,
+    487,
+    519
+   ],
+   "piece_bbox": [
+    388,
+    290,
+    490,
+    551
+   ],
+   "outer_clip_px": 0
+  },
+  "fore_l": {
+   "figure_extent": [
+    400,
+    530,
+    476,
+    599
+   ],
+   "piece_bbox": [
+    402,
+    490,
+    490,
+    629
+   ],
+   "outer_clip_px": 0
+  },
+  "hand_l": {
+   "figure_extent": [
+    400,
+    610,
+    458,
+    689
+   ],
+   "piece_bbox": [
+    392,
+    574,
+    467,
+    692
+   ],
+   "outer_clip_px": 0
+  },
+  "sleeve_r": {
+   "figure_extent": [
+    125,
+    320,
+    199,
+    519
+   ],
+   "piece_bbox": [
+    123,
+    307,
+    197,
+    551
+   ],
+   "outer_clip_px": 0
+  },
+  "fore_r": {
+   "figure_extent": [
+    122,
+    530,
+    189,
+    599
+   ],
+   "piece_bbox": [
+    118,
+    490,
+    191,
+    629
+   ],
+   "outer_clip_px": 0
+  },
+  "hand_r": {
+   "figure_extent": [
+    116,
+    610,
+    170,
+    689
+   ],
+   "piece_bbox": [
+    114,
+    574,
+    173,
+    693
+   ],
+   "outer_clip_px": 0
+  }
+ },
+ "rest_recomposite_iou": 0.9792,
+ "navy_fringe_px": 0,
+ "pieces": 16,
+ "canonical": {
+  "mouth_w": 54
+ },
+ "baked_LR": true,
+ "single_axis_euler_fk": true,
+ "hand_under_forearm": true,
+ "pivot_dots_on_art": false,
+ "dual_gp_overlays": "separate + combined",
+ "idle_feet": "opposite",
+ "walk": "knees+feet same direction",
+ "poses": [
+  "idle",
+  "talk",
+  "laugh",
+  "raise",
+  "walk_r",
+  "walk_l"
+ ],
+ "pass": true
+}
