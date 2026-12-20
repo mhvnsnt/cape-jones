@@ -70,3 +70,29 @@ Status: NOT APPROVED pending owner verdict. Approved v16 front unchanged.
 Honest hole outside this fix: side pelvis piece still has a cap-fill hole
 where the rest hand occluded it, visible at the hip in arm-raised poses;
 next piece fix, not hidden.
+
+## Side lower-body + arm CLEAN completion (owner Dec 20 2026 16:58 CST)
+Owner: lower body removing spots around pants when arms move; clean FLA
+pieces / clean alphas for pants and arms from the side, updated/approved
+rigs only, never square window cropping / square crops / invisible windows,
+clean alpha industry-standard Gumball-level rigs.
+Root cause: side pelvis piece was a belt fragment with a cap-fill hole
+where the rest hand occluded it, thigh_near had a hand-shaped hole, and
+forearm/hand pieces carried pants chunks. Moving the arm exposed missing
+pants spots.
+Fix, side angle only, approved v16 front unchanged: complete clean FLA
+pieces in `build_clean.py` (`clean_side_lower`), reproduced on rebuild:
+- `pieces/side/pelvis.png`: complete belt + pants hip, arm/hand removed,
+  exact belt plate/pants retained, occluded belt/pants painted from own
+  belt black/gold trim and own tie-dye, shaped clean alpha, holes 0.
+- `pieces/side/thigh_near.png` (+ far clone): complete tie-dye thigh,
+  hand removed, occluded panel painted from own pants tie-dye.
+- `pieces/side/forearm_near.png` / `hand_near.png` (+ far clones):
+  complete skin/tape/fist, pants chunks removed.
+Gate `proof/gate-side-lower-clean.json`: holes 0, border alpha 0, skin px
+in pelvis/thigh pieces ~0, pants px in forearm/hand pieces ~0, arm-up /
+clothesline / punch / big-boot poses border alpha 0. Proof
+`proof/side-lower-clean-before-after.jpg`,
+`proof/side-lower-clean-pieces.jpg`, `proof/side-lower-clean-zoom.jpg`,
+`renders/brotherman-side-lower-clean-proof.mp4`.
+Status: NOT APPROVED pending owner verdict.

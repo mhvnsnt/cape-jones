@@ -871,24 +871,26 @@
    },
    "pelvis": {
     "origin": [
-     91,
-     358
+     19,
+     458
     ],
     "size": [
-     213,
-     366
+     273,
+     280
     ],
     "pivot": [
-     65,
-     170
+     137,
+     70
     ],
     "pivot_canvas": [
      156,
      528
     ],
     "z": 28,
-    "base_alpha_px": 15880,
-    "cap_px": 6573
+    "base_alpha_px": 39447,
+    "cap_px": 23418,
+    "clean_completion_no_occluder_art": true,
+    "holes_px": 0
    },
    "upper_arm_near": {
     "origin": [
@@ -913,66 +915,72 @@
    },
    "forearm_near": {
     "origin": [
-     18,
-     464
+     9,
+     462
     ],
     "size": [
-     238,
+     201,
      257
     ],
     "pivot": [
-     71,
-     70
+     80,
+     72
     ],
     "pivot_canvas": [
      89,
      534
     ],
     "z": 45,
-    "base_alpha_px": 11774,
-    "cap_px": 10054
+    "base_alpha_px": 19443,
+    "cap_px": 7659,
+    "clean_completion_no_occluder_art": true,
+    "holes_px": 0
    },
    "hand_near": {
     "origin": [
-     81,
-     633
+     66,
+     595
     ],
     "size": [
-     181,
-     155
+     184,
+     184
     ],
     "pivot": [
-     50,
-     15
+     65,
+     53
     ],
     "pivot_canvas": [
      131,
      648
     ],
     "z": 43,
-    "base_alpha_px": 5837,
-    "cap_px": 2474
+    "base_alpha_px": 12308,
+    "cap_px": 4754,
+    "clean_completion_no_occluder_art": true,
+    "holes_px": 0
    },
    "thigh_near": {
     "origin": [
-     18,
-     530
+     28,
+     555
     ],
     "size": [
-     259,
-     412
+     253,
+     369
     ],
     "pivot": [
-     117,
-     124
+     107,
+     99
     ],
     "pivot_canvas": [
      135,
      654
     ],
     "z": 24,
-    "base_alpha_px": 25198,
-    "cap_px": 11103
+    "base_alpha_px": 47938,
+    "cap_px": 20124,
+    "clean_completion_no_occluder_art": true,
+    "holes_px": 0
    },
    "shin_near": {
     "origin": [
@@ -1040,68 +1048,74 @@
    },
    "forearm_far": {
     "origin": [
-     18,
-     464
+     9,
+     462
     ],
     "size": [
-     238,
+     201,
      257
     ],
     "pivot": [
-     71,
-     70
+     80,
+     72
     ],
     "pivot_canvas": [
      111,
      538
     ],
     "z": 15,
-    "base_alpha_px": 11774,
-    "cap_px": 10054,
+    "base_alpha_px": 19443,
+    "cap_px": 7659,
+    "clean_completion_no_occluder_art": true,
+    "holes_px": 0,
     "derived_occluded": true
    },
    "hand_far": {
     "origin": [
-     81,
-     633
+     66,
+     595
     ],
     "size": [
-     181,
-     155
+     184,
+     184
     ],
     "pivot": [
-     50,
-     15
+     65,
+     53
     ],
     "pivot_canvas": [
      153,
      652
     ],
     "z": 13,
-    "base_alpha_px": 5837,
-    "cap_px": 2474,
+    "base_alpha_px": 12308,
+    "cap_px": 4754,
+    "clean_completion_no_occluder_art": true,
+    "holes_px": 0,
     "derived_occluded": true
    },
    "thigh_far": {
     "origin": [
-     18,
-     530
+     28,
+     555
     ],
     "size": [
-     259,
-     412
+     253,
+     369
     ],
     "pivot": [
-     117,
-     124
+     107,
+     99
     ],
     "pivot_canvas": [
      157,
      658
     ],
     "z": 18,
-    "base_alpha_px": 25198,
-    "cap_px": 11103,
+    "base_alpha_px": 47938,
+    "cap_px": 20124,
+    "clean_completion_no_occluder_art": true,
+    "holes_px": 0,
     "derived_occluded": true
    },
    "shin_far": {

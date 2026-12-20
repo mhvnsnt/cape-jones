@@ -176,6 +176,111 @@ def clean_side_torso(fig_rgba):
   "painted_panel_px":int((mask&~exact).sum())}
  return padded,(int(x0-PAD),int(y0-PAD)),stats,mask
 
+# --- side lower-body + arm CLEAN completion (owner Dec20 16:58 CST):
+# pelvis/pants/thigh/forearm/hand are complete FLA pieces, arms/hand removed
+# from pants, pants removed from arm pieces, no missing spots when arm moves.
+def _poly_mask(shape,pts,iters=3):
+ H,W=shape; m=Image.new("L",(W,H),0)
+ ImageDraw.Draw(m).polygon(smooth_poly(pts,iters),fill=255)
+ return np.array(m)>0
+def _materials(fa):
+ rgb=fa[:,:,:3].astype(int); R,G,B=rgb[:,:,0],rgb[:,:,1],rgb[:,:,2]; alpha=fa[:,:,3]>20
+ skin=(R>140)&(R>G+20)&(G>B+5)&(B<195)&alpha
+ pants=(((B>115)&(R>75)&(G<175))|((B>R+35)&(G>R+10)&(B>110)))&alpha&~skin&((np.maximum(np.maximum(R,G),B)-np.minimum(np.minimum(R,G),B))>42)
+ teal=(G>110)&(B>110)&(R<120)&alpha
+ white=(R>205)&(G>205)&(B>205)&alpha
+ belt=alpha&(((R+G+B)<300)|((R>130)&(G>95)&(B<110)))
+ return skin,pants,teal,white,belt
+def _tiedye_fill(fa,pants):
+ # occluded pants painted from the pants' OWN tie-dye (mirrored/shifted
+ # sample of visible pants), never skin/hand art, never flat colour
+ H,W=pants.shape; yy,xx=np.mgrid[0:H,0:W]
+ sx=np.clip(302-xx,0,W-1); sy=np.clip(yy+165,0,H-1)
+ src_ok=pants[sy,sx]&(fa[sy,sx][:,:,2]>90)
+ _,inds=ndimage.distance_transform_edt(~pants,return_indices=True)
+ fill=np.where(src_ok[:,:,None],fa[sy,sx][:,:,:3].astype(np.float32),
+               fa[inds[0],inds[1]][:,:,:3].astype(np.float32))
+ fill=np.stack([ndimage.gaussian_filter(fill[:,:,c],1.1) for c in range(3)],axis=2)
+ # cel shade toward back edge so the completed panel sits in the form
+ fill*= (0.78+0.22*np.clip((xx-45)/200,0,1))[:,:,None]
+ return fill
+def _skin_fill(fa,skin):
+ H,W=skin.shape; yy,xx=np.mgrid[0:H,0:W].astype(np.float32)
+ row=np.zeros((H,3),np.float32); have=np.zeros(H,bool)
+ for y in range(H):
+  px=fa[y][skin[y]][:,:3]
+  if len(px)>=6: row[y]=np.median(px,axis=0); have[y]=True
+ ys=np.where(have)[0]
+ row=np.stack([np.interp(np.arange(H),ys,row[ys,c]) for c in range(3)],axis=1)
+ row=ndimage.gaussian_filter1d(row,12,axis=0)
+ return np.repeat(row[:,None,:],W,axis=1)*(0.88+0.12*np.clip((xx-40)/170,0,1))[:,:,None]
+def _finish_clean(mask,exact,fa,fill,ink_lines=(),ink_exclude_below=None):
+ out=np.where(exact[:,:,None],fa[:,:,:3].astype(np.float32),fill)
+ H,W=mask.shape
+ dist=ndimage.distance_transform_edt(mask); ink=(dist<=2.2)&mask
+ if ink_exclude_below is not None:
+  ink[:]=ink&(np.mgrid[0:H,0:W][0]<ink_exclude_below)
+ for pts,w in ink_lines:
+  lm=Image.new("L",(W,H),0); ImageDraw.Draw(lm).line(smooth_poly(pts+pts[::-1],2)[:len(pts)*4],fill=255,width=w,joint="curve")
+  ink|=(np.array(lm)>0)&mask
+ out[ink]=[38,26,22]
+ a=np.where(mask,255,0).astype(np.uint8)
+ a=np.array(Image.fromarray(a).filter(ImageFilter.GaussianBlur(0.8)))
+ piece=np.dstack([np.clip(out,0,255).astype(np.uint8),a])
+ ys,xs=np.where(a>10); x0,x1,y0,y1=xs.min(),xs.max(),ys.min(),ys.max()
+ crop=Image.fromarray(piece[y0:y1+1,x0:x1+1])
+ padded=Image.new("RGBA",(crop.width+2*PAD,crop.height+2*PAD),(0,0,0,0))
+ padded.alpha_composite(crop,(PAD,PAD))
+ stats={"mask_px":int(mask.sum()),"exact_px":int(exact.sum()),
+  "painted_px":int((mask&~exact).sum()),
+  "holes_px":int((ndimage.binary_fill_holes(mask)&~mask).sum())}
+ return padded,(int(x0-PAD),int(y0-PAD)),stats,mask
+PELVIS_OUTLINE=[(78,498),(150,488),(225,492),(258,515),(262,565),(252,625),
+ (238,675),(205,700),(150,708),(95,700),(62,670),(50,620),(52,560),(62,518)]
+THIGH_OUTLINE=[(62,600),(120,585),(205,590),(248,625),(250,700),(238,785),
+ (218,855),(185,888),(135,895),(95,875),(76,800),(68,700),(58,640)]
+FOREARM_OUTLINE=[(42,540),(72,492),(126,498),(154,548),(174,618),(180,666),
+ (142,690),(90,680),(54,622),(40,575)]
+HAND_OUTLINE=[(102,642),(148,624),(206,634),(220,672),(212,722),(178,748),
+ (122,746),(100,714),(96,672)]
+def clean_side_lower(fig_rgba,name):
+ fa=np.array(fig_rgba).copy(); H,W=fa.shape[:2]
+ skin,pants,teal,white,belt=_materials(fa)
+ yy,xx=np.mgrid[0:H,0:W].astype(np.float32)
+ if name=="pelvis":
+  mask=_poly_mask((H,W),PELVIS_OUTLINE)
+  exact=mask&(((yy>=505)&(yy<622)&(xx>=168)&~skin&~teal&~white)|(pants&(yy>=600)&~skin))
+  fill=_tiedye_fill(fa,pants)
+  # completed belt band where forearm occluded it: black cel + gold trim,
+  # exact belt/plate pixels retained where visible
+  belt_fill=np.zeros((H,W,3),np.float32)
+  belt_fill[:]=np.array([24,20,24],np.float32)*(0.8+0.35*np.clip((xx-50)/210,0,1))[:,:,None]
+  fill=np.where((yy<622)[:,:,None],belt_fill,fill)
+  fill[(np.abs(yy-512)<3)|(np.abs(yy-608)<3)]=[150,118,70]
+  sheen=np.exp(-((yy-(545+0.18*(xx-60)))**2)/(2*16**2))*(yy<622)
+  fill+=sheen[:,:,None]*np.array([34,32,36],np.float32)
+  return _finish_clean(mask,exact,fa,fill,
+   ink_lines=[([(58,622),(130,632),(210,630),(250,618)],3)],ink_exclude_below=665)
+ if name=="thigh_near":
+  mask=_poly_mask((H,W),THIGH_OUTLINE)
+  exact=mask&pants&~skin&~white
+  fill=_tiedye_fill(fa,pants&~skin)
+  return _finish_clean(mask,exact,fa,fill,ink_exclude_below=845)
+ if name=="forearm_near":
+  mask=_poly_mask((H,W),FOREARM_OUTLINE,iters=1)
+  exact=mask&(skin|white)
+  fill=_skin_fill(fa,skin)
+  return _finish_clean(mask,exact,fa,fill)
+ if name=="hand_near":
+  mask=_poly_mask((H,W),HAND_OUTLINE,iters=1)
+  exact=mask&skin
+  fill=_skin_fill(fa,skin)
+  return _finish_clean(mask,exact,fa,fill,
+   ink_lines=[([(128,668),(126,712),(132,738)],3),([(158,662),(157,710),(163,740)],3),
+              ([(188,660),(188,706),(194,736)],3),([(104,682),(150,674),(214,682)],3)])
+ raise ValueError(name)
+CLEAN_SIDE={"pelvis","thigh_near","forearm_near","hand_near"}
+
 META={}; BASE={}
 def build():
  for view in VIEWS:
@@ -253,9 +358,20 @@ def build():
   BASE[view]={}
   for i,name in enumerate(names):
    base=(assign==i)&alpha
+   if view=="side" and name in CLEAN_SIDE:
+    padded,origin,stats,mask=clean_side_lower(fig,name)
+    BASE[view][name]=base
+    padded.save(f"{ROOT}/pieces/{view}/{name}.png")
+    piv=Jp[sp[name][4]]
+    META[view]["pieces"][name]={"origin":list(origin),"size":padded.size,
+     "pivot":[round(piv[0]-origin[0]),round(piv[1]-origin[1])],
+     "pivot_canvas":[round(piv[0]),round(piv[1])],"z":sp[name][3],
+     "base_alpha_px":stats["mask_px"],"cap_px":stats["painted_px"],
+     "clean_completion_no_occluder_art":True,"holes_px":stats["holes_px"]}
+    continue
    if view=="side" and name=="torso":
     padded,origin,stats,mask=clean_side_torso(fig)
-    BASE[view][name]=mask
+    BASE[view][name]=base
     padded.save(f"{ROOT}/pieces/{view}/{name}.png")
     piv=Jp[sp[name][4]]
     META[view]["pieces"][name]={"origin":list(origin),"size":padded.size,

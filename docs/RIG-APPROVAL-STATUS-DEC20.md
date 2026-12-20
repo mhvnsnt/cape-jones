@@ -95,3 +95,5 @@ Jerome rig v1/v2 render; dancers rig v3/v4; cold-open upgraded cut
   outfits/cuts/styles later owner-ordered, enough for now. Next scenes
   render direct final-frame with outfit_rigs.render_girl on these
   approved rigs.
+
+- BROTHERMAN angles-clean-v2 side lower-body clean completion (pelvis/pants/thigh/forearm/hand complete clean FLA, gate PASS): NOT APPROVED pending owner verdict Dec 20 2026 16:58 CST. Approved v16 front remains default.
