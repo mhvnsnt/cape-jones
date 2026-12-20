@@ -1,0 +1,43 @@
+{
+ "pose_errors": {
+  "idle": [],
+  "flex": [],
+  "laugh_open": [],
+  "grab_point": [],
+  "walk_right": [],
+  "walk_left": [],
+  "shrug_tilt": [],
+  "head_turn": []
+ },
+ "joint_limits_and_views": true,
+ "bad_pose_rejected": true,
+ "hand_widths": {
+  "fist_R": 86,
+  "fist_L": 86,
+  "open_R": 86,
+  "open_L": 86,
+  "grab_R": 86,
+  "grab_L": 86
+ },
+ "hand_scale_locked": true,
+ "hand_views": {
+  "open": "palm",
+  "fist": "back",
+  "grab": "side",
+  "point": "side",
+  "contour": "back"
+ },
+ "trapezius_sweep_bg": {
+  "arm0": 0,
+  "arm30": 0,
+  "arm60": 0,
+  "arm90": 0,
+  "arm120": 0,
+  "arm150": 0,
+  "shrug": 0,
+  "tilt": 0
+ },
+ "trapezius_zero_gap": true,
+ "face_life": true,
+ "pass": true
+}
