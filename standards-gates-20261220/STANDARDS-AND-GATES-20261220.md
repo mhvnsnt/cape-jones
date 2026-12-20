@@ -348,3 +348,17 @@ Donor art, names, dialogue and logos never ship. Placeholders are labelled do-no
 - How checked: Find the western-heart animation folder locally and count its files. (automation: auto)
 - PASS: Folder found with files counted.
 - FAIL: Folder not found locally.
+
+
+## Locked perfect mouth gate — added 2026-12-20 11:20 CST, Mars approved PERFECT
+
+**Clean Mouth Substitution — inner art only, transparent, never black outline, crop, oval, or skin patch.**
+
+Mars, 2026-12-20 11:20 CST: the mouth is PERFECT now. Save that as the way to do it so agents never regress and never do it wrong. This is the new way to make a perfect rig first time.
+
+- Perfect reference: **Cape Jones Applied Dance v1 v2 clean mouth** (`apply-donor-to-rigs-20261220/cape-jones-applied-donor-systems-test-20261220.mp4` and its contact sheet/frames).
+- Rule: mouth substitution pieces are the **inner mouth art only**, on a **transparent** background, placed at the mouth position at native scale. The head/face art underneath stays whole.
+- NEVER: black outline box/ring around the mouth, square/rectangular/oval crop of the mouth, skin-coloured patch covering the old mouth, erased/inpainted face area, or a mouth piece with baked-in skin/background.
+- Why: earlier versions regressed with outline/crop/oval/skin-patch mouths that read as a pasted sticker; the clean inner-art-only transparent substitution is Mars-approved perfect.
+- How checked: inspect mouth piece PNG alpha (transparent outside inner art, no opaque rectangle/oval), zoomed still of face, and clip frames; any outline/crop/oval/skin patch = FAIL, rebuild from inner art only.
+- PASS: inner art only, transparent, no outline/crop/oval/skin patch, matches Applied Dance v1 v2 clean mouth reference. FAIL: any of those artefacts present.
