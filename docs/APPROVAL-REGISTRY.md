@@ -127,3 +127,5 @@ then and his actual canon usable look is nowhere close to that anymore."
   above, speed 1.12 m/s, campy selectable only; play-test front+side.
   Full instructions: docs/APPROVED-DEFAULT-WALK.md.
 <!-- /APPROVED-DEFAULT-WALK-2026-12-19 -->
+
+- BROTHERMAN full-GP rig v7 (mesh-skinned trapezius + expanded FLA hands/mouths/eyes/heads): NOT APPROVED pending owner verdict, Dec 19 2026 18:42 CST order. Path production/2d-parking-lot/brotherman-fla/full-gp-v7/
