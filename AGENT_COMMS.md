@@ -159,3 +159,6 @@ owner-ordered. Next scenes: side-story direct final-frame via
 outfit_rigs.render_girl on approved rigs, outfit consistent per scene,
 changes on cuts/off camera as trope. Registry + README + approval status
 updated same commit.
+
+## 2026-12-20 16:56 CST - Dancers ARMS-FRONT LAW
+Owner: arms in front of torso stay top layer like Cape Jones, never phase beneath torso; upper arms/biceps/forearms/hands crossing front stay in front; behind only on purpose. Root cause upper_arm z20 under torso 30/40, Sable forearm z19. Fix at rig source all three rigs: upper_arm z48, forearm z47 (behind bicep at elbow, chain front of torso stack max44), hand z50 via arm_zmap(pose); Pose(arms_behind=True/L/R) only behind route hand16/forearm17/upper18. render_character + wardrobe + outfit-rigs all use arm_zmap. Gate dancers-side-stories/arms-front/proof/gate-arms-front.json PASS: crossed overlap 15-16k px front matches arm art MAD<0.6, behind matches torso. Proof contact/zoom/sweep in arms-front/. NOT APPROVED pending owner verdict.

@@ -129,8 +129,10 @@ def render_girl(girl, pose, cut='cold-open', colorway='own',
     outfit outline, under shadow/linework/body. No sprite paste."""
     mod = wd.RIGS[girl]
     W, ang = mod.transforms(pose)
-    zmap = {n: p['z'] for n, p in mod.SPEC['pieces'].items()}
-    zmap.update(hand_L=46, hand_R=46, mouth=65)
+    # ARMS-FRONT LAW owner Dec20 16:56: arm chain top layer over
+    # torso unless Pose arms_behind on purpose (rig arm_zmap)
+    zmap = mod.arm_zmap(pose)
+    zmap.update(mouth=65)
     if 'eye_L' in W: zmap.update(eye_L=63, eye_R=63)
     layers = outfit_layers(girl, cut, colorway)
     kind = mod.SPEC['chowder_outfit']['pattern']

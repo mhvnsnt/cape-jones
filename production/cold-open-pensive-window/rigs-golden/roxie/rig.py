@@ -41,13 +41,13 @@ SPECS = {
   'back_hair': dict(parent='head', joint='hair_back', pivot=[175, 70], z=5, joints={}),
   'front_hair': dict(parent='head', joint='hair_front', pivot=[97, 18], z=70, joints={}),
   'necklace': dict(parent='upper_torso', joint='necklace_top', pivot=[54, 6], z=42, joints={}),
-  'upper_arm_L': dict(parent='upper_torso', joint='shoulder_L', pivot=[44.0, 34.6], z=20,
+  'upper_arm_L': dict(parent='upper_torso', joint='shoulder_L', pivot=[44.0, 34.6], z=48,
       joints={'elbow': [24.1, 202.5]}),
-  'upper_arm_R': dict(parent='upper_torso', joint='shoulder_R', pivot=[36.8, 34.6], z=20,
+  'upper_arm_R': dict(parent='upper_torso', joint='shoulder_R', pivot=[36.8, 34.6], z=48,
       joints={'elbow': [57.1, 202.5]}),
-  'forearm_L': dict(parent='upper_arm_L', joint='elbow', pivot=[35.0, 23.6], z=45,
+  'forearm_L': dict(parent='upper_arm_L', joint='elbow', pivot=[35.0, 23.6], z=47,
       joints={'wrist': [27.0, 203.7]}),
-  'forearm_R': dict(parent='upper_arm_R', joint='elbow', pivot=[28.5, 23.4], z=45,
+  'forearm_R': dict(parent='upper_arm_R', joint='elbow', pivot=[28.5, 23.4], z=47,
       joints={'wrist': [35.9, 203.8]}),
   'thigh_L': dict(parent='lower_torso', joint='hip_L', pivot=[73.9, 42.0], z=25,
       joints={'knee': [62.8, 279.6]}),
@@ -113,13 +113,13 @@ SPECS = {
   'front_hair': dict(parent='head', joint='hair_front', pivot=[113, 30], z=70, joints={}),
   'straps': dict(parent=None, pivot=[99, 16], z=44, joints={},
       anchors={'top': [99, 16], 'ring_L': [20, 138], 'ring_R': [177, 138]}),
-  'upper_arm_L': dict(parent='upper_torso', joint='shoulder_L', pivot=[102.2, 35.4], z=20,
+  'upper_arm_L': dict(parent='upper_torso', joint='shoulder_L', pivot=[102.2, 35.4], z=48,
       joints={'elbow': [37.0, 159.0]}),
-  'upper_arm_R': dict(parent='upper_torso', joint='shoulder_R', pivot=[18.6, 35.7], z=20,
+  'upper_arm_R': dict(parent='upper_torso', joint='shoulder_R', pivot=[18.6, 35.7], z=48,
       joints={'elbow': [82.0, 162.8]}),
-  'forearm_L': dict(parent='upper_arm_L', joint='elbow', pivot=[72.7, 26.2], z=45,
+  'forearm_L': dict(parent='upper_arm_L', joint='elbow', pivot=[72.7, 26.2], z=47,
       joints={'wrist': [16, 138]}),
-  'forearm_R': dict(parent='upper_arm_R', joint='elbow', pivot=[28.0, 25.7], z=45,
+  'forearm_R': dict(parent='upper_arm_R', joint='elbow', pivot=[28.0, 25.7], z=47,
       joints={'wrist': [85, 138]}),
   'thigh_L': dict(parent='lower_torso', joint='hip_L', pivot=[78.8, 41.7], z=25,
       joints={'knee': [57.2, 250.8]}),
@@ -212,6 +212,10 @@ class Pose:
         self.eye_L = kw.get('eye_L'); self.eye_R = kw.get('eye_R')  # None = head's own eyes
         self.ankle_L = kw.get('ankle_L'); self.ankle_R = kw.get('ankle_R')
         self.wrist_L = kw.get('wrist_L'); self.wrist_R = kw.get('wrist_R')
+        # arms front of torso top layer default; behind only on purpose
+        self.arms_behind = kw.get('arms_behind', False)
+        self.arms_behind_L = kw.get('arms_behind_L')
+        self.arms_behind_R = kw.get('arms_behind_R')
 
 def _similarity(src, dst):
     """Least-squares similarity src->dst (uniform scale+rotation+translation,
@@ -484,11 +488,30 @@ def _visible_outfit_mask(base, owner):
     return mask
 
 
+# ARMS-FRONT LAW (owner Dec20 16:56 CST, Cape Jones rule): upper arms/
+# biceps, forearms and hands in front of the torso stay TOP layer, never
+# phase beneath the torso. Forearm behind bicep at elbow (Sable standard)
+# but whole arm chain in front of torso stack (max z44): forearm 47,
+# upper_arm 48, hand 50. Only Pose(arms_behind=True / arms_behind_L/R)
+# puts an arm behind her on purpose: hand 16, forearm 17, upper_arm 18.
+ARM_Z_FRONT = dict(forearm=47, upper_arm=48, hand=50)
+ARM_Z_BEHIND = dict(hand=16, forearm=17, upper_arm=18)
+def arm_zmap(pose, zmap=None):
+    zmap = dict(zmap) if zmap else {n: p['z'] for n, p in SPEC['pieces'].items()}
+    for side in ('L', 'R'):
+        behind = getattr(pose, f'arms_behind_{side}', None)
+        if behind is None: behind = getattr(pose, 'arms_behind', False)
+        z = ARM_Z_BEHIND if behind else ARM_Z_FRONT
+        zmap[f'upper_arm_{side}'] = z['upper_arm']
+        zmap[f'forearm_{side}'] = z['forearm']
+        zmap[f'hand_{side}'] = z['hand']
+    return zmap
+
 def render_character(pose, canvas=None, spots=None, return_mask=False, chowder=None, return_owner=False):
     canvas = canvas or tuple(SPEC['canvas'])
     W, ang = transforms(pose)
-    zmap = {n: p['z'] for n, p in SPEC['pieces'].items()}
-    zmap.update(hand_L=46, hand_R=46, mouth=65)
+    zmap = arm_zmap(pose)
+    zmap.update(mouth=65)
     if 'eye_L' in W: zmap['eye_L'] = 63
     if 'eye_R' in W: zmap['eye_R'] = 63
     order = sorted(zmap, key=lambda n: zmap[n])

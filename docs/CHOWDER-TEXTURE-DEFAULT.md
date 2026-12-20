@@ -34,3 +34,6 @@ different. Test traverse motion itself is NOT an approved walk: a little
 fast, a little stiff, not a good walk. Improve dancer walks going
 forward (natural speed, loose, feminine, floor-planted) before walk
 scenes; pattern approval does not approve that walk.
+
+## ARMS-FRONT LAW (owner Dec 20 16:56 CST)
+Dancer upper arms/biceps, forearms and hands in front of the torso stay on the TOP layer, never phase beneath the torso (Cape Jones rule), any time they cross in front of themselves. Forearm behind bicep at the elbow, whole arm chain in front of torso stack: forearm z47, upper_arm z48, hand z50 via rig arm_zmap(pose). Arms go behind her only on purpose: Pose(arms_behind=True) or arms_behind_L/R (hand16/forearm17/upper18). Every renderer (render_character, wardrobe, outfit-rigs) composites through arm_zmap; Chowder pattern stays inside outfit outlines behind linework/shadows/body, arms over torso never patterned.

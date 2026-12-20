@@ -375,8 +375,10 @@ def render_girl(girl, pose, cut='cold-open', colorway='own', canvas=(1280, 720),
     Pattern sampled in final frame coords: fixed to screen."""
     mod = RIGS[girl]
     W, ang = mod.transforms(pose)
-    zmap = {n: p['z'] for n, p in mod.SPEC['pieces'].items()}
-    zmap.update(hand_L=46, hand_R=46, mouth=65)
+    # ARMS-FRONT LAW owner Dec20 16:56: arm chain top layer over
+    # torso unless Pose arms_behind on purpose (rig arm_zmap)
+    zmap = mod.arm_zmap(pose)
+    zmap.update(mouth=65)
     if 'eye_L' in W: zmap['eye_L'] = 63
     if 'eye_R' in W: zmap['eye_R'] = 63
     pieces = outfit_pieces(girl, cut, colorway)
