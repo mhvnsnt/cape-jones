@@ -50,3 +50,23 @@ which may be the official voice.
 Build: make_v4_deep.py. Report: afrobeatz-voice-pitch-report.json.
 Owner voices AfroBeatz himself; mixing, mastering and vocal change
 build the identity. No generated voice replaces him.
+
+## Selectable voice zones (owner Dec 20, 2026 00:52 CST)
+Owner: draft lead stays the song draft, it sounds cool on the clip.
+Make the Pop Smoke zone and RZA zone so he can hear them and choose
+one as the speaking voice if he asks. Neither zone is official or
+approved until his ear pick. Owner vocal only, vocal-change chain.
+- Draft song voice KEPT: took-all-my-hoes-mix-v3.mp3, lead G#3
+  206.6 Hz octave 3.
+- Pop Smoke zone: target centre 95 Hz F#2 octave 2, lead shift
+  -13.45 semitones, darker drill chain, heavier sub.
+  Song mix: took-all-my-hoes-mix-pop-smoke-zone.mp3
+  Speaking sample (raw vocal, no autotune, no beat):
+  afrobeatz-speaking-pop-smoke-zone.mp3
+- RZA zone: target centre 100 Hz G2 octave 2, lead shift
+  -12.56 semitones, drier mid-forward chain, more slap.
+  Song mix: took-all-my-hoes-mix-rza-zone.mp3
+  Speaking sample: afrobeatz-speaking-rza-zone.mp3
+- Build: make_voice_zones.py. Report:
+  afrobeatz-voice-zones-report.json with SHA-256 per file.
+- Status: SELECTABLE OPTIONS, NOT APPROVED pending owner ear pick.

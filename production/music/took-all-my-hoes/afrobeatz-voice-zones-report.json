@@ -1,0 +1,42 @@
+{
+ "owner_order": "2026-12-20 00:52 CST draft lead stays song draft; make Pop Smoke and RZA zone voice options selectable as speaking voice, hear them",
+ "draft_song_voice": {
+  "file": "took-all-my-hoes-mix-v3.mp3",
+  "status": "DRAFT song voice, kept, owner: sounds cool on clip",
+  "lead_median_f0_hz": 206.6,
+  "note": "G#3",
+  "octave": 3
+ },
+ "zones": {
+  "pop-smoke-zone": {
+   "label": "Pop Smoke zone",
+   "status": "SELECTABLE OPTION, NOT APPROVED pending owner ear pick; speaking voice only if owner chooses",
+   "target_centre_hz": 95.0,
+   "target_note": "F#2",
+   "octave": 2,
+   "lead_shift_semitones": -13.45,
+   "pitch_ratio": 0.4598,
+   "song_mix_mp3": "took-all-my-hoes-mix-pop-smoke-zone.mp3",
+   "song_mix_sha256": "f482b5eebaa2dcb65f6103eedfa322e0520a08119253d66a01c3abc7f64dcb72",
+   "speaking_sample_mp3": "afrobeatz-speaking-pop-smoke-zone.mp3",
+   "speaking_sample_sha256": "256dea4d255682d6186c55e5a4fcf68498761d3fd65bfb325fa67a7f11c290b1",
+   "speaking_sample_seconds": 46.52,
+   "chain": "owner vocal, rubberband formant-shifted to zone centre, presence, detuned doubles (mix), sub octave under, echo/slap; speaking = raw vocal no autotune no beat"
+  },
+  "rza-zone": {
+   "label": "RZA zone",
+   "status": "SELECTABLE OPTION, NOT APPROVED pending owner ear pick; speaking voice only if owner chooses",
+   "target_centre_hz": 100.0,
+   "target_note": "G2",
+   "octave": 2,
+   "lead_shift_semitones": -12.56,
+   "pitch_ratio": 0.484,
+   "song_mix_mp3": "took-all-my-hoes-mix-rza-zone.mp3",
+   "song_mix_sha256": "fe40eb05d24701c2b830bb30675bc417bfb9bc0564eac649c5e030129609e473",
+   "speaking_sample_mp3": "afrobeatz-speaking-rza-zone.mp3",
+   "speaking_sample_sha256": "4a6dd21b07a062348df5d4c0d2f99966b6d91fb3f8fb176e236b941dcb5b1acc",
+   "speaking_sample_seconds": 46.51,
+   "chain": "owner vocal, rubberband formant-shifted to zone centre, presence, detuned doubles (mix), sub octave under, echo/slap; speaking = raw vocal no autotune no beat"
+  }
+ }
+}
