@@ -135,3 +135,5 @@ then and his actual canon usable look is nowhere close to that anymore."
 - BROTHERMAN voice (Kokoro am_onyx promo, original 80s wrestler performance, not a real-person clone claim) + 'this used to be me' photo gag scene: NOT APPROVED pending owner ear pick and verdict, Dec 19 2026 19:07 CST order. Path production/2d-parking-lot/brotherman-fla/photo-gag-this-used-to-be-me/
 
 - AfroBeatz concept turnaround + FLA exploded sheet + 'Took All My Hoes' V2 mix: NOT APPROVED pending owner verdict, Dec 19 2026 19:49 CST order. Paths production/characters/afrobeatz/ and production/music/took-all-my-hoes/. Music levels V1/V2/V3+ in docs/MUSIC-PRODUCTION-LEVELS.md, owner chooses.
+
+- AfroBeatz concept/turnaround/FLA sheet: APPROVED visual identity, owner Dec 19 2026 20:04 CST ('yeah that's him ... looks good for him'); owner voices him mixing/mastering/vocal-change. Katana chain scene continuity: present stays, absent never appears, gate checked. Rig v1 dual GP overlays canonical swaps broadcast gates: NOT APPROVED pending verdict. Path production/characters/afrobeatz/rig-v1/

@@ -1,0 +1,21 @@
+{
+ "border_alpha_max": 0,
+ "pieces": 30,
+ "hand_canonical_w": 118,
+ "mouth_canonical_w": 118,
+ "eyes_canonical_w": 150,
+ "chain_continuity": "scene-level toggle, exactly one state, gate checks gold pixels present iff chain=True",
+ "poses": [
+  "idle",
+  "idle_nochain",
+  "rap_point",
+  "rap_open",
+  "grab_mic",
+  "laugh",
+  "walk_r",
+  "walk_l"
+ ],
+ "gold_px_chain_True": 4544,
+ "gold_px_chain_False": 64,
+ "pass": true
+}
