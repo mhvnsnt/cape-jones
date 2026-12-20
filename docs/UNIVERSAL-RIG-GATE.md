@@ -42,3 +42,6 @@ Every rig, every version, before showing or landing:
   linework present). Lane fixes before verdict; gate FAIL stands until then.
 - Placement registries computed for all six cast members Dec 20
   (placement-registries/), eye/mouth/viseme anchors from alpha bboxes.
+
+## No crop window in scenes (owner Dec 20 00:47-00:48 CST)
+Clean-alpha characters never get a crop/clip window in rig or scene render. Render oversized full-canvas alpha, composite with scene frame as only bounds, gate every distinct layer border alpha = 0 before showing/landing. Never crop a rig or anything unless owner says so. AfroBeatz v4 clean (owner); BROTHERMAN v14 crop window removed in afrobeatz-intro-v3.

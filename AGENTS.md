@@ -423,3 +423,5 @@ Before assembling/correcting a rig, Grease Pencil overlay on concept art/turnaro
 <!-- /APPROVED-DEFAULT-WALK-2026-12-19 -->
 
 - NO SQUARE CROPS / CLEAN ALPHA / SCALE LAW (owner Dec 19 2026 19:09-19:11 CST): FLA/rig pieces shaped clean alpha only, padded border alpha 0, no square crops, no straight partition cuts visible, no hand-tooled skin circle/pivot caps; tapered underlap hidden under overlap. Gate FAILS border-touching pieces before render, every rig, never regress beneath golden standard. Head/part scale canonical locked, scale only uniform perspective whole body documented; hand view pose-authored, hand under forearm/wrist tape.
+
+- NO CROP WINDOW (owner Dec 20 00:47-00:48 CST): never crop/clip a rig or anything unless owner says so. Clean-alpha characters render full-canvas alpha in every scene, border-alpha-0 gate, scene frame only bounds.
