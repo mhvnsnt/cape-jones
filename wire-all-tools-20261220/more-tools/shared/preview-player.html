@@ -1,0 +1,40 @@
+<!doctype html><meta charset="utf-8"><title>Cape Jones skeleton preview</title>
+<body style="background:#1e2230;color:#fff;font-family:sans-serif">
+<h3 id="t">Cape Jones preview player (canvas, reads skeleton JSON + atlas)</h3>
+<canvas id="c" width="720" height="960" style="max-height:90vh"></canvas>
+<script>
+// Usage: preview-player.html?mode=rigby (default) or ?mode=dragonbones ; serve over http
+const mode=new URLSearchParams(location.search).get('mode')||'rigby';
+document.getElementById('t').textContent='Cape Jones '+mode+' skeleton preview (bounce-wave, 12fps)';
+const ctx=document.getElementById('c').getContext('2d');
+async function load(){
+  let bones,rects={},texFile;
+  if(mode==='rigby'){
+    const doc=await(await fetch('../rigby2d/cape-jones-rigby2d-20261220.json')).json();
+    bones=doc.bones.filter(b=>b.name!=='root').map(b=>({name:b.name,x:360+b.x,y:480-b.y}));
+    const atlas=await(await fetch('../rigby2d/cape-jones-rigby2d-20261220.atlas')).text();
+    let cur=null;
+    for(const line of atlas.split('\n')){
+      if(line && !line.startsWith(' ') && !line.includes(':')){cur=line.trim();rects[cur]={};}
+      const m=line.match(/xy: (\d+), (\d+)/); if(m&&cur) rects[cur].xy=[+m[1],+m[2]];
+      const s=line.match(/size: (\d+), (\d+)/); if(s&&cur&&!rects[cur].size) rects[cur].size=[+s[1],+s[2]];
+    }
+    texFile='../rigby2d/cape-jones-rigby2d-20261220.png';
+  } else {
+    const doc=await(await fetch('../dragonbones/cape-jones-dragonbones-20261220_ske.json')).json();
+    bones=doc.armature[0].bone.filter(b=>b.name!=='root').map(b=>({name:b.name,x:360+b.transform.x,y:480+b.transform.y}));
+    const tex=await(await fetch('../dragonbones/cape-jones-dragonbones-20261220_tex.json')).json();
+    for(const st of tex.SubTexture) rects[st.name]={xy:[st.x,st.y],size:[st.width,st.height]};
+    texFile='../dragonbones/cape-jones-dragonbones-20261220_tex.png';
+  }
+  const img=new Image(); img.src=texFile; await img.decode();
+  const rot={arm_front:28,arm_back:-14,cape_back:3,head:4,leg_front:6,leg_back:-6};
+  let f=0; setInterval(()=>{ const ph=2*Math.PI*(f%24)/24, bounce=-18*Math.abs(Math.sin(ph));
+    ctx.fillStyle='#1e2230'; ctx.fillRect(0,0,720,960);
+    for(const b of bones){ const r=rects[b.name]; if(!r||!r.xy) continue;
+      ctx.save(); ctx.translate(b.x,b.y+bounce); ctx.rotate((rot[b.name]||0)*Math.sin(ph)*Math.PI/180);
+      ctx.drawImage(img,r.xy[0],r.xy[1],r.size[0],r.size[1],-r.size[0]/2,-r.size[1]/2,r.size[0],r.size[1]); ctx.restore(); }
+    f++; },1000/12);
+}
+load();
+</script></body>
