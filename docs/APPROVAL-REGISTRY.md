@@ -139,3 +139,5 @@ then and his actual canon usable look is nowhere close to that anymore."
 - AfroBeatz concept/turnaround/FLA sheet: APPROVED visual identity, owner Dec 19 2026 20:04 CST ('yeah that's him ... looks good for him'); owner voices him mixing/mastering/vocal-change. Katana chain scene continuity: present stays, absent never appears, gate checked. Rig v1 dual GP overlays canonical swaps broadcast gates: NOT APPROVED pending verdict. Path production/characters/afrobeatz/rig-v1/
 
 - BROTHERMAN full-GP rig v9 elbow pegs removed hands swapped wrist auto-center trap mesh evaluated: NOT APPROVED pending owner verdict Dec 19 2026 20:02 CST. Path production/2d-parking-lot/brotherman-fla/full-gp-v9/
+
+- BROTHERMAN full-GP rig v10 girdle/pec-deltoid stretch belt black fill chin teal removed elbow stretch: 80-90% close approved direction, NOT APPROVED pending owner verdict Dec 19 2026 20:47 CST. Path production/2d-parking-lot/brotherman-fla/full-gp-v10/
