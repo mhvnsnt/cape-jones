@@ -103,8 +103,8 @@ def _load_sprite(path, h=600):
     a = np.maximum(sarr[..., 3:4] / 255.0, 0.001)
     sarr[..., :3] = np.clip(sarr[..., :3] / a, 0, 255)
     spr = Image.fromarray(sarr.astype(np.uint8))
-    m = mask.resize((w, h), Image.NEAREST)
-    return spr, np.asarray(m) > 110
+    m = mask.resize((w, h), Image.LANCZOS)
+    return spr, np.asarray(m) > 200  # shrink-only: mask never bleeds over body/ink
 
 _SPOTS={}
 def _spots_cache(mod, canvas):
@@ -141,6 +141,16 @@ def apply_pattern(frame_rgb, omask, girl):
     if not omask.any():
         return frame_rgb, spots, np.zeros_like(omask)
     rgb = frame_rgb.astype(float)
+    # VISIBLE-OUTFIT MASK LAW (owner Dec20 15:56 CST): pattern behind/
+    # within clothing only. Sprite mask is visible-outfit only (owner map
+    # in wardrobe.render_girl); erode 1px and exclude dilated ink so the
+    # print never covers body parts or linework at the boundary.
+    omask = ndimage.binary_erosion(omask, iterations=1)
+    ink = (rgb.mean(axis=2) < 45) & ndimage.binary_dilation(omask, iterations=2)
+    if ink.any():
+        omask &= ~ndimage.binary_dilation(ink, iterations=1)
+    if not omask.any():
+        return frame_rgb, _spots_cache(mod, (W, H)), np.zeros_like(omask)
     ys, xs = np.where(omask)
     y0, y1, x0, x1 = ys.min(), ys.max() + 1, xs.min(), xs.max() + 1
     sub = rgb[y0:y1, x0:x1]; msub = omask[y0:y1, x0:x1]
@@ -174,7 +184,7 @@ def compose(bi, frame_in_beat):
     dur, state, sub, title, note = BEATS[bi]
     key = min(5, frame_in_beat * 6 // int(dur * FPS))
     frame = bg()
-    masks = {}
+    masks = {}; pats = {}
     for girl in ORDER:
         spr, m = load_sprite(f'{ROOT}/proof/keys/b{bi}-{girl}-k{key}.png')
         ph = frame_in_beat / FPS * 2 * math.pi * 1.4 + {'sable': 0, 'velvet': 2.1, 'roxie': 4.2}[girl]
@@ -188,9 +198,9 @@ def compose(bi, frame_in_beat):
         x0, y0 = max(x, 0), max(y, 0); x1, y1 = min(x + spr.width, W), min(y + spr.height, H)
         full[y0:y1, x0:x1] = m[y0 - y:y1 - y, x0 - x:x1 - x]
         masks[girl] = full
-    pats = {}
-    for girl in ORDER:
-        frame, spots, pat = apply_pattern(frame, masks[girl], girl)
+        # pattern NOW, before the next girl is pasted over her: a later
+        # girl's body/hair covers this print, never gets stamped by it
+        frame, spots, pat = apply_pattern(frame, full, girl)
         pats[girl] = pat
     im = Image.fromarray(np.clip(frame, 0, 255).astype(np.uint8))
     d = ImageDraw.Draw(im)

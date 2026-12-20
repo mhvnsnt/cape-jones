@@ -335,14 +335,42 @@ def _apply_chowder(base, outfit_mask, canvas, spots):
     rgb[pat] = rgb[pat] * (1 - alpha) + (color[None, None, :] * full[..., None])[pat] * alpha
     return base, spots
 
-def render_character(pose, canvas=None, spots=None, return_mask=False, chowder=None):
+# VISIBLE-OUTFIT MASK LAW (owner Dec20 15:56 CST): pattern/masking lives
+# BEHIND/WITHIN clothing only, never covering rig/body parts. Owner map
+# stamped in z-order as pieces composite: 1 = outfit fill is topmost
+# visible surface, 2 = body/hair/hand/ink/other is topmost. Mask is
+# owner==1 minus dilated ink, so an arm/hand/hair over the outfit is
+# never spotted. Union-of-torso mask + post-composite stamp is banned.
+def _stamp_owner(owner, layer, outfit_sub=None):
+    if layer is None: return owner
+    lay, (x0, y0, x1, y1) = layer
+    vis = lay[..., 3] > 128
+    sub = owner[y0:y1, x0:x1]
+    sub[vis] = 2
+    if outfit_sub is not None:
+        sub[vis & outfit_sub] = 1
+    owner[y0:y1, x0:x1] = sub
+    return owner
+
+def _visible_outfit_mask(base, owner):
+    mask = owner == 1
+    a = base[..., 3] / 255.0
+    rgb = np.where(a[..., None] > 0.05, base[..., :3] / np.maximum(a[..., None], 0.05), 0)
+    ink = (rgb.mean(axis=2) < 70) & (a > 0.5)
+    if ink.any():
+        mask &= ~ndimage.binary_dilation(ink, iterations=1)
+    return mask
+
+
+def render_character(pose, canvas=None, spots=None, return_mask=False, chowder=None, return_owner=False):
     canvas = canvas or tuple(SPEC['canvas'])
     W, ang = transforms(pose)
     zmap = {n: p['z'] for n, p in SPEC['pieces'].items()}
     zmap.update(hand_L=46, hand_R=46, mouth=65)
     order = sorted(zmap, key=lambda n: zmap[n])
     base = np.zeros((canvas[1], canvas[0], 4))
-    outfit_mask = np.zeros((canvas[1], canvas[0]), bool)
+    outfit_mask = np.zeros((canvas[1], canvas[0]), bool)  # union, diagnostics only
+    owner = np.zeros((canvas[1], canvas[0]), np.int8)
     for name in order:
         if name in JOINT_OF_PIECE:
             jn = JOINT_OF_PIECE[name]; uimg, uc = UNDER[jn]
@@ -359,7 +387,9 @@ def render_character(pose, canvas=None, spots=None, return_mask=False, chowder=N
                 jw = apply(W[f'forearm_{side}'], fo['joints']['wrist'])
                 M = mat(jw[0], jw[1]) @ mat(-uc, -uc)
             # undo swap scale for hand underlap size sanity: keep as is (r in rig units pre-scale ok)
-            base = composite(base, warp_layer(uimg, M, canvas))
+            _ul = warp_layer(uimg, M, canvas)
+            owner = _stamp_owner(owner, _ul)
+            base = composite(base, _ul)
         img_name = name if name in SPEC['pieces'] else (
             f"hand_{getattr(pose, name)}" if name.startswith('hand') else f"mouth_{pose.mouth}")
         layer = warp_layer(load(img_name), W[name], canvas)
@@ -369,15 +399,21 @@ def render_character(pose, canvas=None, spots=None, return_mask=False, chowder=N
             rgb = np.where(a[..., None] > 0.05, lay[..., :3] / np.maximum(a[..., None], 0.05), 0)
             yellow = (rgb[..., 0] > 170) & (rgb[..., 1] > 110) & (rgb[..., 2] < 110) & (a > 0.6)
             outfit_mask[y0:y1, x0:x1] |= yellow
+            owner = _stamp_owner(owner, layer, yellow)
+        else:
+            owner = _stamp_owner(owner, layer)
         base = composite(base, layer)
     # Chowder texture attached to model by default (owner Dec20): caller
     # never attaches it; chowder=False is the only opt-out (owner order).
     if chowder is None: chowder = SPEC.get('chowder_outfit', {}).get('default', True)
+    outfit_mask = _visible_outfit_mask(base, owner)
     if chowder:
         base, spots = _apply_chowder(base, outfit_mask, canvas, spots)
     elif spots is None:
         spots = chowder_pattern(canvas)
     if return_mask:
+        if return_owner:
+            return base, outfit_mask, spots, W, ang, owner
         return base, outfit_mask, spots, W, ang
     return base
 

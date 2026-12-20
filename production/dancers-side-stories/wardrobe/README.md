@@ -43,3 +43,20 @@ set for trope beats. Registry wardrobe-registry.json.
 - Scene architecture: girls rendered clean as key poses, composited into
   the final frame, THEN print applied in final-frame coordinates. Baking
   pattern into a moving sprite is the banned regression.
+
+## Masking fix (owner Dec20 15:56 CST)
+Pattern/masking behind/within clothing only, never covering rig/body
+parts. Root cause was mask = union of torso outfit pixels with the print
+stamped after full compositing, so arms/hands/hair/legs over the outfit
+got spotted. Fix at every layer: visible-surface owner map stamped in
+z-order (1 = outfit fill topmost, 2 = body/hair/hand/ink/other topmost);
+mask = owner==1 minus dilated ink linework; detail pixels (zipper,
+buttons, lapels, sash, hem, coat outline) excluded from fill; scene
+compositing applies each girl's print before the next girl is pasted
+over her; sprite mask resize is shrink-only. Same owner-map fix in the
+canonical rigs (rigs-golden velvet/roxie/sable render_character).
+Gate proof/gate-mask.json (forearms crossed over outfit, pattern on/off):
+changed outside visible outfit = 0 px, changed on body/hair/hand/ink =
+0 px all girls wardrobe + rig; old code stamped body (measured).
+Proof proof/mask-before-after.jpg + proof/dancers-chowder-mask-fixed.mp4.
+Status NOT APPROVED pending owner verdict.

@@ -30,8 +30,14 @@ import numpy as np
 from PIL import Image, ImageDraw
 from scipy import ndimage
 
-RIGROOT = os.path.expanduser('~/workspace/cape-dancers-chowder-dec20')
 ROOT = os.path.dirname(os.path.abspath(__file__))
+# canonical rigs: repo layout first, then local mask lane, then old lane
+for _cand in (os.path.join(ROOT, '..', '..', 'cold-open-pensive-window', 'rigs-golden'),
+              os.path.join(ROOT, '..', 'rigs'),
+              os.path.expanduser('~/workspace/cape-dancers-chowder-mask-dec20/rigs'),
+              os.path.expanduser('~/workspace/cape-dancers-chowder-dec20')):
+    if os.path.exists(os.path.join(_cand, 'velvet', 'rig.py')):
+        RIGROOT = os.path.normpath(_cand); break
 GIRLS = ('velvet', 'roxie', 'sable')
 
 def load_rig(name):
@@ -40,6 +46,33 @@ def load_rig(name):
 
 RIGS = {n: load_rig(n) for n in GIRLS}
 INK_LUM = 70
+
+# VISIBLE-OUTFIT MASK LAW (owner Dec20 15:56 CST): pattern/masking lives
+# BEHIND/WITHIN clothing only, never covering rig/body parts. Owner map
+# stamped in z-order as pieces composite: 1 = outfit fill is topmost
+# visible surface, 2 = body/hair/hand/ink/other is topmost. Mask is
+# owner==1 minus dilated ink, so an arm/hand/hair over the outfit is
+# never spotted. Union-of-torso mask + post-composite stamp is banned.
+def _stamp_owner(owner, layer, outfit_sub=None):
+    if layer is None: return owner
+    lay, (x0, y0, x1, y1) = layer
+    vis = lay[..., 3] > 128
+    sub = owner[y0:y1, x0:x1]
+    sub[vis] = 2
+    if outfit_sub is not None:
+        sub[vis & outfit_sub] = 1
+    owner[y0:y1, x0:x1] = sub
+    return owner
+
+def _visible_outfit_mask(base, owner):
+    mask = owner == 1
+    a = base[..., 3] / 255.0
+    rgb = np.where(a[..., None] > 0.05, base[..., :3] / np.maximum(a[..., None], 0.05), 0)
+    ink = (rgb.mean(axis=2) < 70) & (a > 0.5)
+    if ink.any():
+        mask &= ~ndimage.binary_dilation(ink, iterations=1)
+    return mask
+
 
 # cut definitions: kind drives silhouette construction; colors per girl are
 # her own colourway; 'matching' colourway is the similar/matching set used
@@ -147,6 +180,12 @@ def torso_piece(mod, girl, piece, cut, colorway='own'):
     out[..., 3] = src[..., 3]
     outside = ~mask
     out[..., :3][outside] = src[..., :3][outside]
+    # pattern behind linework/details too: zipper/buttons/lapels/sash/hem
+    # pixels drawn over the fill are not pattern fill
+    pre = recolor(src, mask, base)[0]
+    changed = (np.abs(out[..., :3] - pre[..., :3]).max(axis=2) > 12) & mask
+    if changed.any():
+        fill = fill & ~ndimage.binary_dilation(changed, iterations=1)
     return out, fill & (src[..., 3] > 128)
 
 def leg_piece(mod, girl, piece, cut, colorway='own'):
@@ -205,6 +244,7 @@ def overlay_piece(mod, girl, cut, colorway='own'):
     if cfg['pleats']:
         shade *= 1 - 0.16 * (0.5 + 0.5 * np.sin((xx - pad - cx) / max(half_hem, 1) * cfg['pleats'] * math.pi))
     arr[..., :3][fill] = np.clip(base[None, :] * shade[fill][:, None], 0, 255)
+    _pre_detail = arr.copy()
     im = Image.fromarray(np.clip(arr, 0, 255).astype(np.uint8)); d = ImageDraw.Draw(im, 'RGBA')
     ink = (38, 20, 14, 255)
     d.line(pts + [pts[0]], fill=ink, width=5, joint='curve')
@@ -220,9 +260,12 @@ def overlay_piece(mod, girl, cut, colorway='own'):
         d.line([(pad + cx - half_top, top_y + 16), (pad + cx + half_top, top_y + 16)],
                fill=trim + (255,), width=10)
     arr = np.asarray(im).astype(float)
-    # fill mask excludes ink outline/details
+    # fill mask excludes ink outline/details (pattern behind linework)
     lum = arr[..., :3].mean(axis=2)
     fill = (arr[..., 3] > 128) & (lum > 35)  # ink outline lum ~24 excluded, dark gown fill kept
+    changed = (np.abs(arr[..., :3] - _pre_detail[..., :3]).max(axis=2) > 12) & (arr[..., 3] > 128)
+    if changed.any():
+        fill &= ~ndimage.binary_dilation(changed, iterations=1)
     return arr, fill, pad
 
 def upper_overlay_piece(mod, girl, cut, colorway='own'):
@@ -273,6 +316,7 @@ def upper_overlay_piece(mod, girl, cut, colorway='own'):
     u = np.clip((xx - (pad + cx)) / max(half_top, 1), -1.2, 1.2)
     shade = 1.05 - 0.30 * np.abs(u) ** 1.6 - 0.08 * np.clip((yy - top_y) / max(bot_y - top_y, 1), 0, 1)
     arr[..., :3][fill] = np.clip(base[None, :] * shade[fill][:, None], 0, 255)
+    _pre_detail = arr.copy()
     im = Image.fromarray(np.clip(arr, 0, 255).astype(np.uint8)); d = ImageDraw.Draw(im, 'RGBA')
     ink = (38, 20, 14, 255)
     if kind == 'trench':
@@ -292,6 +336,9 @@ def upper_overlay_piece(mod, girl, cut, colorway='own'):
     arr = np.asarray(im).astype(float)
     lum = arr[..., :3].mean(axis=2)
     fill = (arr[..., 3] > 128) & (lum > 35)
+    changed = (np.abs(arr[..., :3] - _pre_detail[..., :3]).max(axis=2) > 12) & (arr[..., 3] > 128)
+    if changed.any():
+        fill &= ~ndimage.binary_dilation(changed, iterations=1)
     return arr, fill, pad
 
 _cache = {}
@@ -313,7 +360,7 @@ def outfit_pieces(girl, cut, colorway='own'):
     return pieces
 
 def render_girl(girl, pose, cut='cold-open', colorway='own', canvas=(1280, 720),
-                pattern=True, return_mask=False):
+                pattern=True, return_mask=False, return_owner=False):
     """Render approved rig in cut, directly in final-frame coords.
     Pattern sampled in final frame coords: fixed to screen."""
     mod = RIGS[girl]
@@ -325,7 +372,8 @@ def render_girl(girl, pose, cut='cold-open', colorway='own', canvas=(1280, 720),
     pieces = outfit_pieces(girl, cut, colorway)
     order = sorted(zmap, key=lambda n: zmap[n])
     base = np.zeros((canvas[1], canvas[0], 4))
-    omask = np.zeros((canvas[1], canvas[0]), bool)
+    omask = np.zeros((canvas[1], canvas[0]), bool)  # union, diagnostics only
+    owner = np.zeros((canvas[1], canvas[0]), np.int8)
     overlay_done = False
     for name in order:
         if not overlay_done and zmap[name] > 44:
@@ -333,11 +381,15 @@ def render_girl(girl, pose, cut='cold-open', colorway='own', canvas=(1280, 720),
                 if key not in pieces: continue
                 art, fill, pad = pieces[key]
                 M = W[slot] @ mod.mat(-pad, 0)
-                base = mod.composite(base, mod.warp_layer(art, M, canvas))
+                _lay = mod.warp_layer(art, M, canvas)
                 mimg = np.zeros((*fill.shape, 4)); mimg[..., 3] = fill * 255
                 ml = mod.warp_layer(mimg, M, canvas)
+                _sub = None
                 if ml:
                     lay, (x0, y0, x1, y1) = ml; omask[y0:y1, x0:x1] |= lay[..., 3] > 110
+                    _sub = lay[..., 3] > 110
+                owner = _stamp_owner(owner, _lay, _sub)
+                base = mod.composite(base, _lay)
             overlay_done = True
         if name in mod.JOINT_OF_PIECE:
             jn = mod.JOINT_OF_PIECE[name]; uimg, uc = mod.UNDER[jn]
@@ -352,7 +404,9 @@ def render_girl(girl, pose, cut='cold-open', colorway='own', canvas=(1280, 720),
                 side = name[-1]; fo = mod.SPEC['pieces'][f'forearm_{side}']
                 jw = mod.apply(W[f'forearm_{side}'], fo['joints']['wrist'])
                 M = mod.mat(jw[0], jw[1]) @ mod.mat(-uc, -uc)
-            base = mod.composite(base, mod.warp_layer(uimg, M, canvas))
+            _ul = mod.warp_layer(uimg, M, canvas)
+            owner = _stamp_owner(owner, _ul)
+            base = mod.composite(base, _ul)
         if name in pieces and not name.startswith('_'):
             art, fill = pieces[name]
             orig = mod.load(name)
@@ -361,29 +415,41 @@ def render_girl(girl, pose, cut='cold-open', colorway='own', canvas=(1280, 720),
             a = padded[..., 3] / 255.0
             padded[..., 3] = np.clip((a - 0.45) / 0.55, 0, 1) * 255.0
             layer = mod.warp_layer(padded, W[name], canvas)
-            base = mod.composite(base, layer)
             fpad = np.pad(fill, ((pad, pad), (pad, pad))) if pad else fill
             mimg = np.zeros((*fpad.shape, 4)); mimg[..., 3] = fpad * 255
             ml = mod.warp_layer(mimg, W[name], canvas)
+            _sub = None
             if ml:
                 lay, (x0, y0, x1, y1) = ml; omask[y0:y1, x0:x1] |= lay[..., 3] > 110
+                _sub = lay[..., 3] > 110
+            owner = _stamp_owner(owner, layer, _sub)
+            base = mod.composite(base, layer)
             continue
         img_name = name if name in mod.SPEC['pieces'] else (
             f"hand_{getattr(pose, name)}" if name.startswith('hand') else
             f"eye_{getattr(pose, name)}" if name.startswith('eye') else f"mouth_{pose.mouth}")
         layer = mod.warp_layer(mod.load(img_name), W[name], canvas)
+        _sub = None
         if cut == 'cold-open' and name in ('upper_torso', 'lower_torso') and layer is not None:
             lay, (x0, y0, x1, y1) = layer
             a = lay[..., 3] / 255.0
             rgb = np.where(a[..., None] > 0.05, lay[..., :3] / np.maximum(a[..., None], 0.05), 0)
-            omask[y0:y1, x0:x1] |= outfit_pixels(mod, np.dstack([rgb, a * 255])) & (a > 0.6)
+            _sub = outfit_pixels(mod, np.dstack([rgb, a * 255])) & (a > 0.6)
+            omask[y0:y1, x0:x1] |= _sub
+        owner = _stamp_owner(owner, layer, _sub)
         base = mod.composite(base, layer)
     if not overlay_done:
         for key, slot in (('_overlay', 'lower_torso'), ('_overlay_upper', 'upper_torso')):
             if key in pieces:
                 art, fill, pad = pieces[key]
                 M = W[slot] @ mod.mat(-pad, 0)
-                base = mod.composite(base, mod.warp_layer(art, M, canvas))
+                _lay = mod.warp_layer(art, M, canvas)
+                mimg = np.zeros((*fill.shape, 4)); mimg[..., 3] = fill * 255
+                ml = mod.warp_layer(mimg, M, canvas)
+                _sub = (ml[0][..., 3] > 110) if ml else None
+                owner = _stamp_owner(owner, _lay, _sub)
+                base = mod.composite(base, _lay)
+    omask = _visible_outfit_mask(base, owner)
     spots = mod.chowder_pattern(canvas) if hasattr(mod, 'chowder_pattern') else mod.chowder_spots(canvas)
     if pattern and omask.any():
         # clean baked print, then identity print in screen coords, shaded
@@ -408,6 +474,8 @@ def render_girl(girl, pose, cut='cold-open', colorway='own', canvas=(1280, 720),
         alpha = 0.9
         rgb[pat] = rgb[pat] * (1 - alpha) + (mark[None, None, :] * shade[..., None])[pat] * alpha
     if return_mask:
+        if return_owner:
+            return base, omask, spots, owner
         return base, omask, spots
     return base
 

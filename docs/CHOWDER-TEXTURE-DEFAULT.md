@@ -14,3 +14,6 @@ identity pattern/colour, unless owner orders it. Pattern/texture/colour
 replacements keep this sizing method by default.
 Rig source: production/cold-open-pensive-window/rigs-golden/{velvet,roxie,sable}/rig.py
 Proof: production/cold-open-pensive-window/scene-sable-chowder-default/
+
+## Masking law (owner Dec20 15:56 CST)
+Pattern/masking behind/within clothing only, never covering rig/body parts. Visible-surface owner map in z-order: mask = outfit fill is topmost visible surface, minus dilated ink linework; detail pixels excluded; scene print applied per character before another character covers her. Union-of-torso mask with post-composite stamp is banned (spots arms/hands/hair over outfit).
