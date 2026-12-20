@@ -1,0 +1,691 @@
+{
+ "frameRate": 12,
+ "name": "CapeJones",
+ "version": "5.5",
+ "compatibleVersion": "5.5",
+ "armature": [
+  {
+   "type": "Armature",
+   "frameRate": 12,
+   "name": "CapeJones",
+   "aabb": {
+    "x": 0,
+    "y": 0,
+    "width": 720,
+    "height": 960
+   },
+   "bone": [
+    {
+     "name": "root",
+     "transform": {
+      "x": 360,
+      "y": 480
+     }
+    },
+    {
+     "name": "cape_back",
+     "parent": "root",
+     "transform": {
+      "x": 0,
+      "y": -10
+     }
+    },
+    {
+     "name": "leg_back",
+     "parent": "root",
+     "transform": {
+      "x": -60,
+      "y": 240
+     }
+    },
+    {
+     "name": "leg_front",
+     "parent": "root",
+     "transform": {
+      "x": 65,
+      "y": 240
+     }
+    },
+    {
+     "name": "arm_back",
+     "parent": "root",
+     "transform": {
+      "x": -145,
+      "y": -10
+     }
+    },
+    {
+     "name": "torso",
+     "parent": "root",
+     "transform": {
+      "x": 0,
+      "y": -80
+     }
+    },
+    {
+     "name": "pelvis",
+     "parent": "root",
+     "transform": {
+      "x": 0,
+      "y": 65
+     }
+    },
+    {
+     "name": "belt",
+     "parent": "root",
+     "transform": {
+      "x": 0,
+      "y": 50
+     }
+    },
+    {
+     "name": "arm_front",
+     "parent": "root",
+     "transform": {
+      "x": 145,
+      "y": -10
+     }
+    },
+    {
+     "name": "neck",
+     "parent": "root",
+     "transform": {
+      "x": 0,
+      "y": -215
+     }
+    },
+    {
+     "name": "head",
+     "parent": "root",
+     "transform": {
+      "x": 0,
+      "y": -305
+     }
+    },
+    {
+     "name": "cape_collar",
+     "parent": "root",
+     "transform": {
+      "x": 0,
+      "y": -195
+     }
+    }
+   ],
+   "slot": [
+    {
+     "name": "cape_back",
+     "parent": "cape_back",
+     "displayIndex": 0
+    },
+    {
+     "name": "leg_back",
+     "parent": "leg_back",
+     "displayIndex": 0
+    },
+    {
+     "name": "leg_front",
+     "parent": "leg_front",
+     "displayIndex": 0
+    },
+    {
+     "name": "arm_back",
+     "parent": "arm_back",
+     "displayIndex": 0
+    },
+    {
+     "name": "torso",
+     "parent": "torso",
+     "displayIndex": 0
+    },
+    {
+     "name": "pelvis",
+     "parent": "pelvis",
+     "displayIndex": 0
+    },
+    {
+     "name": "belt",
+     "parent": "belt",
+     "displayIndex": 0
+    },
+    {
+     "name": "arm_front",
+     "parent": "arm_front",
+     "displayIndex": 0
+    },
+    {
+     "name": "neck",
+     "parent": "neck",
+     "displayIndex": 0
+    },
+    {
+     "name": "head",
+     "parent": "head",
+     "displayIndex": 0
+    },
+    {
+     "name": "cape_collar",
+     "parent": "cape_collar",
+     "displayIndex": 0
+    }
+   ],
+   "skin": [
+    {
+     "name": "",
+     "slot": [
+      {
+       "name": "cape_back",
+       "display": [
+        {
+         "name": "cape_back",
+         "type": "image",
+         "transform": {
+          "x": 0,
+          "y": 0
+         },
+         "pivot": {
+          "x": 0.5,
+          "y": 0.5
+         }
+        }
+       ]
+      },
+      {
+       "name": "leg_back",
+       "display": [
+        {
+         "name": "leg_back",
+         "type": "image",
+         "transform": {
+          "x": 0,
+          "y": 0
+         },
+         "pivot": {
+          "x": 0.5,
+          "y": 0.5
+         }
+        }
+       ]
+      },
+      {
+       "name": "leg_front",
+       "display": [
+        {
+         "name": "leg_front",
+         "type": "image",
+         "transform": {
+          "x": 0,
+          "y": 0
+         },
+         "pivot": {
+          "x": 0.5,
+          "y": 0.5
+         }
+        }
+       ]
+      },
+      {
+       "name": "arm_back",
+       "display": [
+        {
+         "name": "arm_back",
+         "type": "image",
+         "transform": {
+          "x": 0,
+          "y": 0
+         },
+         "pivot": {
+          "x": 0.5,
+          "y": 0.5
+         }
+        }
+       ]
+      },
+      {
+       "name": "torso",
+       "display": [
+        {
+         "name": "torso",
+         "type": "image",
+         "transform": {
+          "x": 0,
+          "y": 0
+         },
+         "pivot": {
+          "x": 0.5,
+          "y": 0.5
+         }
+        }
+       ]
+      },
+      {
+       "name": "pelvis",
+       "display": [
+        {
+         "name": "pelvis",
+         "type": "image",
+         "transform": {
+          "x": 0,
+          "y": 0
+         },
+         "pivot": {
+          "x": 0.5,
+          "y": 0.5
+         }
+        }
+       ]
+      },
+      {
+       "name": "belt",
+       "display": [
+        {
+         "name": "belt",
+         "type": "image",
+         "transform": {
+          "x": 0,
+          "y": 0
+         },
+         "pivot": {
+          "x": 0.5,
+          "y": 0.5
+         }
+        }
+       ]
+      },
+      {
+       "name": "arm_front",
+       "display": [
+        {
+         "name": "arm_front",
+         "type": "image",
+         "transform": {
+          "x": 0,
+          "y": 0
+         },
+         "pivot": {
+          "x": 0.5,
+          "y": 0.5
+         }
+        }
+       ]
+      },
+      {
+       "name": "neck",
+       "display": [
+        {
+         "name": "neck",
+         "type": "image",
+         "transform": {
+          "x": 0,
+          "y": 0
+         },
+         "pivot": {
+          "x": 0.5,
+          "y": 0.5
+         }
+        }
+       ]
+      },
+      {
+       "name": "head",
+       "display": [
+        {
+         "name": "head",
+         "type": "image",
+         "transform": {
+          "x": 0,
+          "y": 0
+         },
+         "pivot": {
+          "x": 0.5,
+          "y": 0.5
+         }
+        }
+       ]
+      },
+      {
+       "name": "cape_collar",
+       "display": [
+        {
+         "name": "cape_collar",
+         "type": "image",
+         "transform": {
+          "x": 0,
+          "y": 0
+         },
+         "pivot": {
+          "x": 0.5,
+          "y": 0.5
+         }
+        }
+       ]
+      }
+     ]
+    }
+   ],
+   "animation": [
+    {
+     "name": "bounce-wave",
+     "playTimes": 0,
+     "duration": 24,
+     "bone": [
+      {
+       "name": "root",
+       "translateFrame": [
+        {
+         "duration": 6,
+         "transform": {
+          "x": 0,
+          "y": -0.0
+         },
+         "tweenEasing": 0
+        },
+        {
+         "duration": 6,
+         "transform": {
+          "x": 0,
+          "y": -18.0
+         },
+         "tweenEasing": 0
+        },
+        {
+         "duration": 6,
+         "transform": {
+          "x": 0,
+          "y": -2.204364238465236e-15
+         },
+         "tweenEasing": 0
+        },
+        {
+         "duration": 6,
+         "transform": {
+          "x": 0,
+          "y": -18.0
+         },
+         "tweenEasing": 0
+        },
+        {
+         "duration": 6,
+         "transform": {
+          "x": 0,
+          "y": -4.408728476930472e-15
+         },
+         "tweenEasing": 0
+        }
+       ]
+      },
+      {
+       "name": "arm_front",
+       "rotateFrame": [
+        {
+         "duration": 6,
+         "transform": {
+          "skX": 0.0,
+          "skY": 0.0
+         },
+         "tweenEasing": 0
+        },
+        {
+         "duration": 6,
+         "transform": {
+          "skX": 28.0,
+          "skY": 28.0
+         },
+         "tweenEasing": 0
+        },
+        {
+         "duration": 6,
+         "transform": {
+          "skX": 3.429011037612589e-15,
+          "skY": 3.429011037612589e-15
+         },
+         "tweenEasing": 0
+        },
+        {
+         "duration": 6,
+         "transform": {
+          "skX": -28.0,
+          "skY": -28.0
+         },
+         "tweenEasing": 0
+        },
+        {
+         "duration": 6,
+         "transform": {
+          "skX": -6.858022075225178e-15,
+          "skY": -6.858022075225178e-15
+         },
+         "tweenEasing": 0
+        }
+       ]
+      },
+      {
+       "name": "arm_back",
+       "rotateFrame": [
+        {
+         "duration": 6,
+         "transform": {
+          "skX": -0.0,
+          "skY": -0.0
+         },
+         "tweenEasing": 0
+        },
+        {
+         "duration": 6,
+         "transform": {
+          "skX": -14.0,
+          "skY": -14.0
+         },
+         "tweenEasing": 0
+        },
+        {
+         "duration": 6,
+         "transform": {
+          "skX": -1.7145055188062944e-15,
+          "skY": -1.7145055188062944e-15
+         },
+         "tweenEasing": 0
+        },
+        {
+         "duration": 6,
+         "transform": {
+          "skX": 14.0,
+          "skY": 14.0
+         },
+         "tweenEasing": 0
+        },
+        {
+         "duration": 6,
+         "transform": {
+          "skX": 3.429011037612589e-15,
+          "skY": 3.429011037612589e-15
+         },
+         "tweenEasing": 0
+        }
+       ]
+      },
+      {
+       "name": "cape_back",
+       "rotateFrame": [
+        {
+         "duration": 6,
+         "transform": {
+          "skX": 0.0,
+          "skY": 0.0
+         },
+         "tweenEasing": 0
+        },
+        {
+         "duration": 6,
+         "transform": {
+          "skX": 3.0,
+          "skY": 3.0
+         },
+         "tweenEasing": 0
+        },
+        {
+         "duration": 6,
+         "transform": {
+          "skX": 3.6739403974420594e-16,
+          "skY": 3.6739403974420594e-16
+         },
+         "tweenEasing": 0
+        },
+        {
+         "duration": 6,
+         "transform": {
+          "skX": -3.0,
+          "skY": -3.0
+         },
+         "tweenEasing": 0
+        },
+        {
+         "duration": 6,
+         "transform": {
+          "skX": -7.347880794884119e-16,
+          "skY": -7.347880794884119e-16
+         },
+         "tweenEasing": 0
+        }
+       ]
+      },
+      {
+       "name": "head",
+       "rotateFrame": [
+        {
+         "duration": 6,
+         "transform": {
+          "skX": 0.0,
+          "skY": 0.0
+         },
+         "tweenEasing": 0
+        },
+        {
+         "duration": 6,
+         "transform": {
+          "skX": 4.0,
+          "skY": 4.0
+         },
+         "tweenEasing": 0
+        },
+        {
+         "duration": 6,
+         "transform": {
+          "skX": 4.898587196589413e-16,
+          "skY": 4.898587196589413e-16
+         },
+         "tweenEasing": 0
+        },
+        {
+         "duration": 6,
+         "transform": {
+          "skX": -4.0,
+          "skY": -4.0
+         },
+         "tweenEasing": 0
+        },
+        {
+         "duration": 6,
+         "transform": {
+          "skX": -9.797174393178826e-16,
+          "skY": -9.797174393178826e-16
+         },
+         "tweenEasing": 0
+        }
+       ]
+      },
+      {
+       "name": "leg_front",
+       "rotateFrame": [
+        {
+         "duration": 6,
+         "transform": {
+          "skX": 0.0,
+          "skY": 0.0
+         },
+         "tweenEasing": 0
+        },
+        {
+         "duration": 6,
+         "transform": {
+          "skX": 6.0,
+          "skY": 6.0
+         },
+         "tweenEasing": 0
+        },
+        {
+         "duration": 6,
+         "transform": {
+          "skX": 7.347880794884119e-16,
+          "skY": 7.347880794884119e-16
+         },
+         "tweenEasing": 0
+        },
+        {
+         "duration": 6,
+         "transform": {
+          "skX": -6.0,
+          "skY": -6.0
+         },
+         "tweenEasing": 0
+        },
+        {
+         "duration": 6,
+         "transform": {
+          "skX": -1.4695761589768238e-15,
+          "skY": -1.4695761589768238e-15
+         },
+         "tweenEasing": 0
+        }
+       ]
+      },
+      {
+       "name": "leg_back",
+       "rotateFrame": [
+        {
+         "duration": 6,
+         "transform": {
+          "skX": -0.0,
+          "skY": -0.0
+         },
+         "tweenEasing": 0
+        },
+        {
+         "duration": 6,
+         "transform": {
+          "skX": -6.0,
+          "skY": -6.0
+         },
+         "tweenEasing": 0
+        },
+        {
+         "duration": 6,
+         "transform": {
+          "skX": -7.347880794884119e-16,
+          "skY": -7.347880794884119e-16
+         },
+         "tweenEasing": 0
+        },
+        {
+         "duration": 6,
+         "transform": {
+          "skX": 6.0,
+          "skY": 6.0
+         },
+         "tweenEasing": 0
+        },
+        {
+         "duration": 6,
+         "transform": {
+          "skX": 1.4695761589768238e-15,
+          "skY": 1.4695761589768238e-15
+         },
+         "tweenEasing": 0
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

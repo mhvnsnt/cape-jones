@@ -51,3 +51,6 @@ Mars order 2026-12-20: pull ALL free Harmony equivalents into the repo, wire the
 ## Rules
 - No proprietary Harmony code, no licence bypass. Originals untouched, approval 0/1, PR-only, verified on main.
 - Sources: https://drawnfilms.com/blog/free-2d-animation-software/ , https://github.com/friction2d/friction , https://github.com/Aodaruma/coa_tools2 , https://docs.godotengine.org/en/4.2/tutorials/animation/2d_skeletons.html , https://opentoonz.readthedocs.io/en/latest/working_in_xsheet.html
+
+## Wired and running 2026-12-20 (Mars: don't just index, pull in and wire)
+See wire-all-tools-20261220/README-WIRE-ALL-TOOLS-20261220.md in repo: Tahoma2D+OpenToonz rendered .tnz dance, Synfig/Krita/Pencil2D MP4s, Glaxnimate/Godot MP4s, Friction GUI, Rigby/DragonBones JSON, GDevelop project, Unreal/Kaggle routes, full-quality rendering preset. Large binaries NOT in repo: restore-tools.sh pinned versions+checksums.

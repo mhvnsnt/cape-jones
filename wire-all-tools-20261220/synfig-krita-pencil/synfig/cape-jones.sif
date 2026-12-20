@@ -1,0 +1,114 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<canvas version="1.2" width="550" height="750" xres="2834.645752" yres="2834.645752" view-box="-275 375 275 -375" antialias="1" fps="12" begin-time="0f" end-time="11f" bgcolor="0.5 0.5 0.5 1">
+  <name>Cape Jones movement test 20261220</name>
+  <layer type="solid_color" active="true" version="0.1" desc="bg">
+    <param name="z_depth"><real value="0.0"/></param>
+    <param name="amount"><real value="1.0"/></param>
+    <param name="blend_method"><integer value="0"/></param>
+    <param name="color"><color><r>0.5</r><g>0.5</g><b>0.5</b><a>1.0</a></color></param>
+    <param name="point1"><vector><x>-275</x><y>375</y></vector></param>
+    <param name="point2"><vector><x>275</x><y>-375</y></vector></param>
+    <param name="expand"><real value="0.0"/></param>
+    <param name="antialias"><bool value="true"/></param>
+    <param name="feather"><real value="0.0"/></param>
+  </layer>
+  <layer type="import" active="true" version="0.1" desc="cape-Cape_Back_Main.png">
+    <param name="z_depth"><real value="0.0"/></param>
+    <param name="amount"><real value="1.0"/></param>
+    <param name="blend_method"><integer value="0"/></param>
+    <param name="tl"><animated type="vector"><waypoint time="0s" before="linear" after="linear"><vector><x>-119.221</x><y>170.000</y></vector></waypoint><waypoint time="0.25s" before="linear" after="linear"><vector><x>-112.176</x><y>174.900</y></vector></waypoint><waypoint time="0.5s" before="linear" after="linear"><vector><x>-112.779</x><y>170.000</y></vector></waypoint><waypoint time="0.75s" before="linear" after="linear"><vector><x>-119.824</x><y>165.100</y></vector></waypoint><waypoint time="1.0s" before="linear" after="linear"><vector><x>-119.221</x><y>170.000</y></vector></waypoint></animated></param>
+    <param name="br"><animated type="vector"><waypoint time="0s" before="linear" after="linear"><vector><x>112.779</x><y>-225.000</y></vector></waypoint><waypoint time="0.25s" before="linear" after="linear"><vector><x>119.824</x><y>-220.100</y></vector></waypoint><waypoint time="0.5s" before="linear" after="linear"><vector><x>119.221</x><y>-225.000</y></vector></waypoint><waypoint time="0.75s" before="linear" after="linear"><vector><x>112.176</x><y>-229.900</y></vector></waypoint><waypoint time="1.0s" before="linear" after="linear"><vector><x>112.779</x><y>-225.000</y></vector></waypoint></animated></param>
+    <param name="c"><integer value="0"/></param>
+    <param name="filename"><string>../../../sliced/Cape_Back_Main.png</string></param>
+  </layer>
+  <layer type="import" active="true" version="0.1" desc="body-Leg_Front.png">
+    <param name="z_depth"><real value="0.0"/></param>
+    <param name="amount"><real value="1.0"/></param>
+    <param name="blend_method"><integer value="0"/></param>
+    <param name="tl"><animated type="vector"><waypoint time="0s" before="linear" after="linear"><vector><x>-81.500</x><y>22.500</y></vector></waypoint><waypoint time="0.25s" before="linear" after="linear"><vector><x>-81.500</x><y>29.500</y></vector></waypoint><waypoint time="0.5s" before="linear" after="linear"><vector><x>-81.500</x><y>22.500</y></vector></waypoint><waypoint time="0.75s" before="linear" after="linear"><vector><x>-81.500</x><y>15.500</y></vector></waypoint><waypoint time="1.0s" before="linear" after="linear"><vector><x>-81.500</x><y>22.500</y></vector></waypoint></animated></param>
+    <param name="br"><animated type="vector"><waypoint time="0s" before="linear" after="linear"><vector><x>-8.500</x><y>-279.500</y></vector></waypoint><waypoint time="0.25s" before="linear" after="linear"><vector><x>-8.500</x><y>-272.500</y></vector></waypoint><waypoint time="0.5s" before="linear" after="linear"><vector><x>-8.500</x><y>-279.500</y></vector></waypoint><waypoint time="0.75s" before="linear" after="linear"><vector><x>-8.500</x><y>-286.500</y></vector></waypoint><waypoint time="1.0s" before="linear" after="linear"><vector><x>-8.500</x><y>-279.500</y></vector></waypoint></animated></param>
+    <param name="c"><integer value="0"/></param>
+    <param name="filename"><string>../../../sliced/Leg_Front.png</string></param>
+  </layer>
+  <layer type="import" active="true" version="0.1" desc="body-Leg_Back_GRAFTED.png">
+    <param name="z_depth"><real value="0.0"/></param>
+    <param name="amount"><real value="1.0"/></param>
+    <param name="blend_method"><integer value="0"/></param>
+    <param name="tl"><animated type="vector"><waypoint time="0s" before="linear" after="linear"><vector><x>-9.000</x><y>22.500</y></vector></waypoint><waypoint time="0.25s" before="linear" after="linear"><vector><x>-9.000</x><y>29.500</y></vector></waypoint><waypoint time="0.5s" before="linear" after="linear"><vector><x>-9.000</x><y>22.500</y></vector></waypoint><waypoint time="0.75s" before="linear" after="linear"><vector><x>-9.000</x><y>15.500</y></vector></waypoint><waypoint time="1.0s" before="linear" after="linear"><vector><x>-9.000</x><y>22.500</y></vector></waypoint></animated></param>
+    <param name="br"><animated type="vector"><waypoint time="0s" before="linear" after="linear"><vector><x>99.000</x><y>-279.500</y></vector></waypoint><waypoint time="0.25s" before="linear" after="linear"><vector><x>99.000</x><y>-272.500</y></vector></waypoint><waypoint time="0.5s" before="linear" after="linear"><vector><x>99.000</x><y>-279.500</y></vector></waypoint><waypoint time="0.75s" before="linear" after="linear"><vector><x>99.000</x><y>-286.500</y></vector></waypoint><waypoint time="1.0s" before="linear" after="linear"><vector><x>99.000</x><y>-279.500</y></vector></waypoint></animated></param>
+    <param name="c"><integer value="0"/></param>
+    <param name="filename"><string>../../../sliced/Leg_Back_GRAFTED.png</string></param>
+  </layer>
+  <layer type="import" active="true" version="0.1" desc="arm_left-Arm_Front.png">
+    <param name="z_depth"><real value="0.0"/></param>
+    <param name="amount"><real value="1.0"/></param>
+    <param name="blend_method"><integer value="0"/></param>
+    <param name="tl"><animated type="vector"><waypoint time="0s" before="linear" after="linear"><vector><x>-246.000</x><y>185.000</y></vector></waypoint><waypoint time="0.25s" before="linear" after="linear"><vector><x>-246.000</x><y>188.000</y></vector></waypoint><waypoint time="0.5s" before="linear" after="linear"><vector><x>-246.000</x><y>185.000</y></vector></waypoint><waypoint time="0.75s" before="linear" after="linear"><vector><x>-246.000</x><y>182.000</y></vector></waypoint><waypoint time="1.0s" before="linear" after="linear"><vector><x>-246.000</x><y>185.000</y></vector></waypoint></animated></param>
+    <param name="br"><animated type="vector"><waypoint time="0s" before="linear" after="linear"><vector><x>-4.000</x><y>113.000</y></vector></waypoint><waypoint time="0.25s" before="linear" after="linear"><vector><x>-4.000</x><y>116.000</y></vector></waypoint><waypoint time="0.5s" before="linear" after="linear"><vector><x>-4.000</x><y>113.000</y></vector></waypoint><waypoint time="0.75s" before="linear" after="linear"><vector><x>-4.000</x><y>110.000</y></vector></waypoint><waypoint time="1.0s" before="linear" after="linear"><vector><x>-4.000</x><y>113.000</y></vector></waypoint></animated></param>
+    <param name="c"><integer value="0"/></param>
+    <param name="filename"><string>assets/arm_left.png</string></param>
+  </layer>
+  <layer type="import" active="true" version="0.1" desc="arm_right-Arm_Front.png">
+    <param name="z_depth"><real value="0.0"/></param>
+    <param name="amount"><real value="1.0"/></param>
+    <param name="blend_method"><integer value="0"/></param>
+    <param name="tl"><animated type="vector"><waypoint time="0s" before="linear" after="linear"><vector><x>4.000</x><y>185.000</y></vector></waypoint><waypoint time="0.25s" before="linear" after="linear"><vector><x>7.000</x><y>199.000</y></vector></waypoint><waypoint time="0.5s" before="linear" after="linear"><vector><x>4.000</x><y>199.000</y></vector></waypoint><waypoint time="0.75s" before="linear" after="linear"><vector><x>1.000</x><y>185.000</y></vector></waypoint><waypoint time="1.0s" before="linear" after="linear"><vector><x>4.000</x><y>185.000</y></vector></waypoint></animated></param>
+    <param name="br"><animated type="vector"><waypoint time="0s" before="linear" after="linear"><vector><x>246.000</x><y>113.000</y></vector></waypoint><waypoint time="0.25s" before="linear" after="linear"><vector><x>249.000</x><y>127.000</y></vector></waypoint><waypoint time="0.5s" before="linear" after="linear"><vector><x>246.000</x><y>127.000</y></vector></waypoint><waypoint time="0.75s" before="linear" after="linear"><vector><x>243.000</x><y>113.000</y></vector></waypoint><waypoint time="1.0s" before="linear" after="linear"><vector><x>246.000</x><y>113.000</y></vector></waypoint></animated></param>
+    <param name="c"><integer value="0"/></param>
+    <param name="filename"><string>assets/arm_right.png</string></param>
+  </layer>
+  <layer type="import" active="true" version="0.1" desc="body-Pelvis.png">
+    <param name="z_depth"><real value="0.0"/></param>
+    <param name="amount"><real value="1.0"/></param>
+    <param name="blend_method"><integer value="0"/></param>
+    <param name="tl"><animated type="vector"><waypoint time="0s" before="linear" after="linear"><vector><x>-54.500</x><y>35.000</y></vector></waypoint><waypoint time="0.25s" before="linear" after="linear"><vector><x>-54.500</x><y>42.000</y></vector></waypoint><waypoint time="0.5s" before="linear" after="linear"><vector><x>-54.500</x><y>35.000</y></vector></waypoint><waypoint time="0.75s" before="linear" after="linear"><vector><x>-54.500</x><y>28.000</y></vector></waypoint><waypoint time="1.0s" before="linear" after="linear"><vector><x>-54.500</x><y>35.000</y></vector></waypoint></animated></param>
+    <param name="br"><animated type="vector"><waypoint time="0s" before="linear" after="linear"><vector><x>54.500</x><y>-26.000</y></vector></waypoint><waypoint time="0.25s" before="linear" after="linear"><vector><x>54.500</x><y>-19.000</y></vector></waypoint><waypoint time="0.5s" before="linear" after="linear"><vector><x>54.500</x><y>-26.000</y></vector></waypoint><waypoint time="0.75s" before="linear" after="linear"><vector><x>54.500</x><y>-33.000</y></vector></waypoint><waypoint time="1.0s" before="linear" after="linear"><vector><x>54.500</x><y>-26.000</y></vector></waypoint></animated></param>
+    <param name="c"><integer value="0"/></param>
+    <param name="filename"><string>../../../sliced/Pelvis.png</string></param>
+  </layer>
+  <layer type="import" active="true" version="0.1" desc="cape-Cape_Collar.png">
+    <param name="z_depth"><real value="0.0"/></param>
+    <param name="amount"><real value="1.0"/></param>
+    <param name="blend_method"><integer value="0"/></param>
+    <param name="tl"><animated type="vector"><waypoint time="0s" before="linear" after="linear"><vector><x>-88.721</x><y>190.000</y></vector></waypoint><waypoint time="0.25s" before="linear" after="linear"><vector><x>-81.676</x><y>194.900</y></vector></waypoint><waypoint time="0.5s" before="linear" after="linear"><vector><x>-82.279</x><y>190.000</y></vector></waypoint><waypoint time="0.75s" before="linear" after="linear"><vector><x>-89.324</x><y>185.100</y></vector></waypoint><waypoint time="1.0s" before="linear" after="linear"><vector><x>-88.721</x><y>190.000</y></vector></waypoint></animated></param>
+    <param name="br"><animated type="vector"><waypoint time="0s" before="linear" after="linear"><vector><x>82.279</x><y>103.000</y></vector></waypoint><waypoint time="0.25s" before="linear" after="linear"><vector><x>89.324</x><y>107.900</y></vector></waypoint><waypoint time="0.5s" before="linear" after="linear"><vector><x>88.721</x><y>103.000</y></vector></waypoint><waypoint time="0.75s" before="linear" after="linear"><vector><x>81.676</x><y>98.100</y></vector></waypoint><waypoint time="1.0s" before="linear" after="linear"><vector><x>82.279</x><y>103.000</y></vector></waypoint></animated></param>
+    <param name="c"><integer value="0"/></param>
+    <param name="filename"><string>../../../sliced/Cape_Collar.png</string></param>
+  </layer>
+  <layer type="import" active="true" version="0.1" desc="body-Torso_Chest.png">
+    <param name="z_depth"><real value="0.0"/></param>
+    <param name="amount"><real value="1.0"/></param>
+    <param name="blend_method"><integer value="0"/></param>
+    <param name="tl"><animated type="vector"><waypoint time="0s" before="linear" after="linear"><vector><x>-74.500</x><y>175.000</y></vector></waypoint><waypoint time="0.25s" before="linear" after="linear"><vector><x>-74.500</x><y>182.000</y></vector></waypoint><waypoint time="0.5s" before="linear" after="linear"><vector><x>-74.500</x><y>175.000</y></vector></waypoint><waypoint time="0.75s" before="linear" after="linear"><vector><x>-74.500</x><y>168.000</y></vector></waypoint><waypoint time="1.0s" before="linear" after="linear"><vector><x>-74.500</x><y>175.000</y></vector></waypoint></animated></param>
+    <param name="br"><animated type="vector"><waypoint time="0s" before="linear" after="linear"><vector><x>74.500</x><y>24.000</y></vector></waypoint><waypoint time="0.25s" before="linear" after="linear"><vector><x>74.500</x><y>31.000</y></vector></waypoint><waypoint time="0.5s" before="linear" after="linear"><vector><x>74.500</x><y>24.000</y></vector></waypoint><waypoint time="0.75s" before="linear" after="linear"><vector><x>74.500</x><y>17.000</y></vector></waypoint><waypoint time="1.0s" before="linear" after="linear"><vector><x>74.500</x><y>24.000</y></vector></waypoint></animated></param>
+    <param name="c"><integer value="0"/></param>
+    <param name="filename"><string>../../../sliced/Torso_Chest.png</string></param>
+  </layer>
+  <layer type="import" active="true" version="0.1" desc="body-Belt_Overlay.png">
+    <param name="z_depth"><real value="0.0"/></param>
+    <param name="amount"><real value="1.0"/></param>
+    <param name="blend_method"><integer value="0"/></param>
+    <param name="tl"><animated type="vector"><waypoint time="0s" before="linear" after="linear"><vector><x>-51.000</x><y>40.000</y></vector></waypoint><waypoint time="0.25s" before="linear" after="linear"><vector><x>-51.000</x><y>47.000</y></vector></waypoint><waypoint time="0.5s" before="linear" after="linear"><vector><x>-51.000</x><y>40.000</y></vector></waypoint><waypoint time="0.75s" before="linear" after="linear"><vector><x>-51.000</x><y>33.000</y></vector></waypoint><waypoint time="1.0s" before="linear" after="linear"><vector><x>-51.000</x><y>40.000</y></vector></waypoint></animated></param>
+    <param name="br"><animated type="vector"><waypoint time="0s" before="linear" after="linear"><vector><x>51.000</x><y>3.000</y></vector></waypoint><waypoint time="0.25s" before="linear" after="linear"><vector><x>51.000</x><y>10.000</y></vector></waypoint><waypoint time="0.5s" before="linear" after="linear"><vector><x>51.000</x><y>3.000</y></vector></waypoint><waypoint time="0.75s" before="linear" after="linear"><vector><x>51.000</x><y>-4.000</y></vector></waypoint><waypoint time="1.0s" before="linear" after="linear"><vector><x>51.000</x><y>3.000</y></vector></waypoint></animated></param>
+    <param name="c"><integer value="0"/></param>
+    <param name="filename"><string>../../../sliced/Belt_Overlay.png</string></param>
+  </layer>
+  <layer type="import" active="true" version="0.1" desc="head-Neck.png">
+    <param name="z_depth"><real value="0.0"/></param>
+    <param name="amount"><real value="1.0"/></param>
+    <param name="blend_method"><integer value="0"/></param>
+    <param name="tl"><animated type="vector"><waypoint time="0s" before="linear" after="linear"><vector><x>-27.000</x><y>195.000</y></vector></waypoint><waypoint time="0.25s" before="linear" after="linear"><vector><x>-25.000</x><y>205.000</y></vector></waypoint><waypoint time="0.5s" before="linear" after="linear"><vector><x>-27.000</x><y>195.000</y></vector></waypoint><waypoint time="0.75s" before="linear" after="linear"><vector><x>-29.000</x><y>185.000</y></vector></waypoint><waypoint time="1.0s" before="linear" after="linear"><vector><x>-27.000</x><y>195.000</y></vector></waypoint></animated></param>
+    <param name="br"><animated type="vector"><waypoint time="0s" before="linear" after="linear"><vector><x>27.000</x><y>152.000</y></vector></waypoint><waypoint time="0.25s" before="linear" after="linear"><vector><x>29.000</x><y>162.000</y></vector></waypoint><waypoint time="0.5s" before="linear" after="linear"><vector><x>27.000</x><y>152.000</y></vector></waypoint><waypoint time="0.75s" before="linear" after="linear"><vector><x>25.000</x><y>142.000</y></vector></waypoint><waypoint time="1.0s" before="linear" after="linear"><vector><x>27.000</x><y>152.000</y></vector></waypoint></animated></param>
+    <param name="c"><integer value="0"/></param>
+    <param name="filename"><string>../../../sliced/Neck.png</string></param>
+  </layer>
+  <layer type="import" active="true" version="0.1" desc="head-Head_Front.png">
+    <param name="z_depth"><real value="0.0"/></param>
+    <param name="amount"><real value="1.0"/></param>
+    <param name="blend_method"><integer value="0"/></param>
+    <param name="tl"><animated type="vector"><waypoint time="0s" before="linear" after="linear"><vector><x>-28.000</x><y>250.000</y></vector></waypoint><waypoint time="0.25s" before="linear" after="linear"><vector><x>-26.000</x><y>260.000</y></vector></waypoint><waypoint time="0.5s" before="linear" after="linear"><vector><x>-28.000</x><y>250.000</y></vector></waypoint><waypoint time="0.75s" before="linear" after="linear"><vector><x>-30.000</x><y>240.000</y></vector></waypoint><waypoint time="1.0s" before="linear" after="linear"><vector><x>-28.000</x><y>250.000</y></vector></waypoint></animated></param>
+    <param name="br"><animated type="vector"><waypoint time="0s" before="linear" after="linear"><vector><x>28.000</x><y>169.000</y></vector></waypoint><waypoint time="0.25s" before="linear" after="linear"><vector><x>30.000</x><y>179.000</y></vector></waypoint><waypoint time="0.5s" before="linear" after="linear"><vector><x>28.000</x><y>169.000</y></vector></waypoint><waypoint time="0.75s" before="linear" after="linear"><vector><x>26.000</x><y>159.000</y></vector></waypoint><waypoint time="1.0s" before="linear" after="linear"><vector><x>28.000</x><y>169.000</y></vector></waypoint></animated></param>
+    <param name="c"><integer value="0"/></param>
+    <param name="filename"><string>../../../sliced/Head_Front.png</string></param>
+  </layer>
+</canvas>
