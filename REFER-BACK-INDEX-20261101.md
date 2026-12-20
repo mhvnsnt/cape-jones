@@ -2,14 +2,18 @@
 
 ## AGENT PING CHECK — every agent, every turn, FIRST (2026-12-20)
 
-Before any build, check `AGENT-PING.md` at the repo root and its ping
+Before any work, check `AGENT-PING.md` at the repo root and its ping
 date. If the ping date is newer than the last time you acted on it:
-message Mars in your own chat first (exact template in AGENT-PING.md),
-run `python3 scripts/agent-storage-check.py`, push all local work into
-the repos PR-only verified, then clean only verified duplicates and
-rebuildables — never sole copies or checkpoints — and report back
-with counts in-repo / needs-Mars-input / still-owed. If storage full
-blocks you, message Mars the exact blocker instead of stopping silently.
+message Mars in your own chat first (exact template at the top of
+AGENT-PING.md — storage status, local work you have, that you are
+pushing everything into the repos and cleaning your computer, any
+blocker; do not clean silently, your own chat is the only way Mars
+hears from your account), run `python3 scripts/agent-storage-check.py`,
+push all local work into the repos PR-only verified on main, then clean
+only verified duplicates and rebuildables — never sole copies or
+checkpoints — and report back with counts in-repo / needs-Mars-input /
+still-owed. If storage full blocks you, message Mars the exact blocker
+instead of stopping silently.
 
 
 Mars, 2026-11-01 16:29 CST: land it, remember it, refer back to the
@@ -172,3 +176,5 @@ Approval of landed content remains 0/1 until Mars says so, EXCEPT:
   trials (back sitting, knee pivot, palm, belt, beat-sync
   option are all UNDECIDED — Mars-only picks, do not decide
   them from this index).
+
+- STUDIO TOOLS (2026-12-20, read first): STUDIO-TOOLS-INDEX-20261220.md + .json at repo root and free-harmony-equivalents-20261220/ — Tahoma2D/OpenToonz, Blender+COA, Synfig, Krita, Friction, Glaxnimate, Wick, Pencil2D, DragonBones, Godot Skeleton2D, Brinimate, Rigby2D, Cape Jones Toon. Tested vs owed labelled per tool.
