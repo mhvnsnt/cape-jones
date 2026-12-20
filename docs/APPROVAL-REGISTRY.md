@@ -131,3 +131,5 @@ then and his actual canon usable look is nowhere close to that anymore."
 - BROTHERMAN full-GP rig v7 (mesh-skinned trapezius + expanded FLA hands/mouths/eyes/heads): NOT APPROVED pending owner verdict, Dec 19 2026 18:42 CST order. Path production/2d-parking-lot/brotherman-fla/full-gp-v7/
 
 - BROTHERMAN full-GP rig v8 (shoulder-girdle mesh stretch torso-arm, head scale locked perspective-only, back-view fist under wrist tape, square-crop heal border-alpha-0 gate): NOT APPROVED pending owner verdict, Dec 19 2026 19:09+19:11 CST orders. Path production/2d-parking-lot/brotherman-fla/full-gp-v8/
+
+- BROTHERMAN voice (Kokoro am_onyx promo, original 80s wrestler performance, not a real-person clone claim) + 'this used to be me' photo gag scene: NOT APPROVED pending owner ear pick and verdict, Dec 19 2026 19:07 CST order. Path production/2d-parking-lot/brotherman-fla/photo-gag-this-used-to-be-me/
