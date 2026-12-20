@@ -8,3 +8,5 @@ AfroBeatz song = draft lead mix v3 kept (Pop Smoke/RZA zones rejected).
 Permanent lock: docs/PERMANENT-LOCK-METHOD.md, docs/rig-lock-registry.json,
 tools/rig/permanent_lock_gate.py, .github/workflows/rig-gate.yml,
 .githooks/pre-commit. NOT APPROVED pending owner verdict.
+
+APPROVED test clip (owner Dec 20 12:06 CST). Hands fixed full flush. Dialogue context flaw noted, voice context law recorded in AGENTS.md. Move to other work.

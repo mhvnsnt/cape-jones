@@ -104,3 +104,6 @@ landmark/fraction anchoring.
 
 ## Permanent lock gate (owner Dec 20 10:15 CST)
 tools/rig/permanent_lock_gate.py + docs/rig-lock-registry.json + CI .github/workflows/rig-gate.yml + .githooks/pre-commit. Fails crop window (border alpha), wrist not flush (junction bg, overlap), hand scale deviation >3% (baby hands). Jerome wrist connection is the standard. Method docs/PERMANENT-LOCK-METHOD.md.
+
+## Voice context gate (owner Dec 20 12:06 CST)
+Before landing any scene: actual song/voice content transcribed and checked; every response line answers something actually said; no random response to unsaid content. Intro v4 approved test clip is the named example.
