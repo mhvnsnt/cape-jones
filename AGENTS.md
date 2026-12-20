@@ -456,3 +456,6 @@ Pantera all6 no-crop clip APPROVED. Never put a window crop / square-crop window
 
 ## NO SQUARE CROP — STRENGTHENED (Mars, 2026-12-20 17:01 CST, all agents, permanent)
 Square crop windows around clean rigs/FLAs cropping hands/arms out to the side: BANNED permanently. Oversized canvas, trim empty alpha only, no fixed character crop box, placement/scale/ghost/camera drift never push limbs past frame edge — shrink whole character instead. Mandatory gate: alpha bbox >=24px inside edges every frame + eye-check hands at widest reach (check_no_crop_gate.py). See NO-CROP-GATE-STRENGTHENED-20261220.md.
+
+## ARMS-FRONT / ANATOMICAL LAYERING LAW (APPROVED owner Dec 20 17:49 CST)
+All rigs, all arm movement: arms in front of torso stay TOP layer, never phase beneath torso. Behind only authored anatomical reason: arms folded/crossed behind back, handcuffed, arm behind back, arm behind head relaxing/lounging, equivalent reason. Always anatomically correct and layered correctly, never wrong by accident. Full law docs/ARMS-FRONT-LAYER-LAW.md; dancers implementation arm_zmap forearm47/upper48/hand50, arms_behind only behind route, gate PASS.

@@ -97,3 +97,7 @@ Jerome rig v1/v2 render; dancers rig v3/v4; cold-open upgraded cut
   approved rigs.
 
 - BROTHERMAN angles-clean-v2 side lower-body clean completion (pelvis/pants/thigh/forearm/hand complete clean FLA, gate PASS): NOT APPROVED pending owner verdict Dec 20 2026 16:58 CST. Approved v16 front remains default.
+
+## Update Dec20 17:49 CST - arms-front APPROVED
+- Dancers arms-front sweep APPROVED; ARMS-FRONT/ANATOMICAL LAYERING LAW all rigs (docs/ARMS-FRONT-LAYER-LAW.md). Behind only authored reason.
+- Ep1 audit docs/story/EP01-APPROVED-CUTS-AUDIT-DEC20.md, next-scene proof pending verdict.

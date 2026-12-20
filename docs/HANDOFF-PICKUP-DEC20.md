@@ -28,3 +28,6 @@ concepts instead of picking up existing work.
 ## Audit Dec 20
 0 open PRs (e942a86013 sweep/merge audit), main current, this lane lands
 Sable elbow + this handoff + AGENT_COMMS ping same session.
+
+## EP01 PICKUP Dec20 17:49 CST
+See docs/story/EP01-APPROVED-CUTS-AUDIT-DEC20.md for most approved parts, disapproved v4, separate episodes, ranked next. Next-scene proof in production/ep01-immortal-qombat/next-scene-proof-dec20/ pending verdict. Arms-front law approved all rigs.
