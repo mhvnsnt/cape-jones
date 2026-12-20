@@ -15,3 +15,6 @@ Never build from guessed placement. We have been working on rigs and this is a f
 - RIG-09 (locked perfect mouth): clean mouth substitution, inner art only, transparent background, never black outline / crop / oval / skin patch around a swapped mouth.
 - RIG-10: donor/tool additions attach on top of approved positioning/pegging/placement, no guessed placement, improving never breaks approved, compare vs approved frame before showing. Blink inside exact eye interiors, two eyes always.
 - Put this in every response, every conversation, every handoff: never guessed placement, Grease Pencil overlays + measurements + supplied + approved only.
+
+## NO WINDOW CROP LAW (Mars, 2026-12-20 15:49 CST, standing forever)
+Pantera all6 no-crop clip APPROVED. Never put a window crop / square-crop window around ANY model ever, in any scene or anything — we already have clean alphas, use the clean alpha, full model in scene, no invisible window cropping body parts. Eye-check edges before showing. See NO-WINDOW-CROP-LAW-20261220.md.
