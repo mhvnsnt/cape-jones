@@ -35,3 +35,8 @@ do not use as episode direction. No new direction built.
 - Held/owed: Pensive v8 video, living_room.blend (disc, 92.3 MB, not in repo),
   full-body 3D action beyond bust, Pantera strike/win/hit clips (gaps in choreography doc).
 - Open PRs in cape-jones at check: 0.
+
+## TRIPPEDD actual material (verified main, PR #332 index)
+- Repo mhvnsnt/TRIPPEDD-Production-studios- production/TRIPPEDD_EP01/breaks/promos/cape-jones-immortal-qombat.json 1660B shot-by-shot: dance V1, hallway parody, cape_tv_portal_transform 3,690,809B, title card, cape_vs_pantera_ingame 3,229,533B, pantera throw, dance.
+- Law: 2D shots from 2D rig; after flies into TV he is 3D captured in engine. Never clay chain proof.
+- portal/cape_portal_2d.mp4 483,606B downloaded verified. Portal transform download quota-blocked incomplete, deleted partial, file verified in repo by size+SHA.
