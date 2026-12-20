@@ -58,3 +58,11 @@ Owner: Sable elbow rig perfect, only rig for her. Chowder clothes texture attach
 
 ## 2026-12-20 13:07 CST - Chowder exact cold-open pattern identity lock
 Owner: actual cold-open patterns, not random; never change pattern under mask or outfit color unless he orders it. Exact layer restored in rigs-golden/{velvet,roxie,sable}/rig.py: seed19 count300 rx7-16 ry5-11 x0.93, identity_locked, Velvet yellow cheetah / Roxie orange tiger / Sable white snow-leopard unchanged. Dense random x0.80 layer rejected/superseded. Proof scene-dancers-chowder-exact/, NOT APPROVED pending owner verdict.
+
+## 2026-12-20 13:13 CST - PING ALL AGENTS: VERBATIM LOG LAW, every turn
+Owner: document everything he says and everything agents say verbatim
+into the repo, everything past and future, every turn. Log file per chat
+in docs/verbatim-log/, append+check via tools/verbatim_log.py, land on
+main same session batched with the turn's work. Summary is not verbatim.
+Only secret values redacted. Full law docs/verbatim-log/README.md.
+Backfill of "Cape Jones spawn games and repos" chat landed with this ping.

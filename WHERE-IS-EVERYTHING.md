@@ -70,3 +70,10 @@ verification `c4cde47d416b` (head moves as lanes land; paths below are stable).
 
 Rule: before saying work is missing, check the exact path above via the
 contents API. A truncated tree listing is not proof of absence.
+
+## Verbatim log (owner law Dec 20 13:13 CST, every turn)
+- `docs/verbatim-log/README.md`: law + mechanism. `tools/verbatim_log.py`:
+  append exact owner/agent turn + check gate (chars/sha256/secret scan).
+- Backfill: `docs/verbatim-log/cape-jones-spawn-games-and-repos-part-*.md`
+  (chat 2026-12-14..20, user+assistant visible text from chat record).
+  New turns append to `docs/verbatim-log/cape-jones-spawn-games-and-repos.md`.
