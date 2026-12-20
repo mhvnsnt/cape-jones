@@ -1,0 +1,70 @@
+{
+ "border_alpha_bad": {},
+ "forearm_R_peg_rows": 0,
+ "forearm_R_min_nonzero_row_width": 24,
+ "forearm_L_peg_rows": 0,
+ "forearm_L_min_nonzero_row_width": 21,
+ "hands_swapped_registry": true,
+ "target_hand_w": 96.0,
+ "swap_hand_sizes": {
+  "fist_R": [
+   96,
+   122
+  ],
+  "fist_L": [
+   96,
+   122
+  ],
+  "open_R": [
+   96,
+   113
+  ],
+  "open_L": [
+   96,
+   116
+  ],
+  "grab_R": [
+   96,
+   148
+  ],
+  "grab_L": [
+   96,
+   136
+  ]
+ },
+ "swap_hand_anchors": {
+  "fist_R": [
+   52,
+   114
+  ],
+  "fist_L": [
+   42,
+   114
+  ],
+  "open_R": [
+   44,
+   105
+  ],
+  "open_L": [
+   52,
+   108
+  ]
+ },
+ "girdle_wedge_bg_samples": 0,
+ "trap_neck_teal_pixels": 9491,
+ "pose_errors": {
+  "idle": [],
+  "flex": [],
+  "laugh_open": [],
+  "grab_point": [],
+  "walk_right": [],
+  "walk_left": [],
+  "shrug_tilt": [],
+  "trap_stress": [],
+  "expr_shout": [],
+  "expr_angry": [],
+  "face_swap": [],
+  "head_turn": []
+ },
+ "PASS": true
+}

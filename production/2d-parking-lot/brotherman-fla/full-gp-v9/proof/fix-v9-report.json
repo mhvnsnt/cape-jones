@@ -1,0 +1,102 @@
+{
+ "forearm_R": {
+  "peg_rows_removed": 32,
+  "cap_radius": 46.5,
+  "cap_center": [
+   98.5,
+   115
+  ]
+ },
+ "forearm_L": {
+  "peg_rows_removed": 32,
+  "cap_radius": 46.0,
+  "cap_center": [
+   94.0,
+   115
+  ]
+ },
+ "narrow_edge_rows": {
+  "head": [
+   237,
+   238
+  ],
+  "neck": [
+   118,
+   119,
+   120,
+   121
+  ],
+  "pelvis": [
+   250,
+   251
+  ],
+  "upper_arm_R": [
+   48,
+   49,
+   325
+  ],
+  "upper_arm_L": [
+   48,
+   49,
+   325
+  ],
+  "hand_R": [
+   163
+  ],
+  "hand_L": [
+   162
+  ],
+  "thigh_R": [
+   18,
+   19,
+   20,
+   21,
+   22,
+   23
+  ],
+  "thigh_L": [
+   18,
+   19,
+   20,
+   21,
+   22,
+   23
+  ],
+  "boot_R": [
+   18,
+   19,
+   20,
+   21,
+   22,
+   23,
+   349
+  ],
+  "boot_L": [
+   18,
+   19,
+   20,
+   21,
+   22,
+   23
+  ]
+ },
+ "contour_hands_swapped": "R<->L mirrored baked",
+ "wrist_autodetect": {
+  "R": {
+   "tape_centroid_x": 81.3,
+   "forearm_pivot_x": 103,
+   "wrist_offset_from_pivot": -21.7,
+   "contour_hand_width": 96,
+   "hand_proximal_centroid_x": 79.1,
+   "hand_pivot_x": 92
+  },
+  "L": {
+   "tape_centroid_x": 112.4,
+   "forearm_pivot_x": 89,
+   "wrist_offset_from_pivot": 23.4,
+   "contour_hand_width": 96,
+   "hand_proximal_centroid_x": 111.6,
+   "hand_pivot_x": 99
+  }
+ }
+}
