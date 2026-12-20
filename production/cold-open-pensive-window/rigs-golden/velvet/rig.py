@@ -15,7 +15,9 @@ SKIN = (166, 96, 62); SKIN_D = (128, 70, 44); INK = (38, 20, 14); HAIR = (62, 34
 # joint_local: where child attaches, in this piece's local coords.
 SPEC = {
  'name': 'velvet-golden', 'source_sha256': META['source_sha256'],
- 'canvas': [1080, 1350], 'scale': 0.82, 'ground_y': 1207, 'fps': 24, 'on_twos': True,
+ 'canvas': [1080, 1350],
+ 'chowder_outfit': dict(default=True, pattern='cheetah', seed=19, strength=0.80),  # owner Dec20: attached to model, always on
+ 'scale': 0.82, 'ground_y': 1207, 'fps': 24, 'on_twos': True,
  'pieces': {
   'lower_torso': dict(parent=None, pivot=[110.5, 205], z=30,
       joints={'waist': [110.5, 28], 'hip_L': [44.4, 205], 'hip_R': [177, 205]}),
@@ -257,7 +259,7 @@ UNDER = {k: underlap_img(v['r'], v['color']) for k, v in SPEC['underlaps'].items
 JOINT_OF_PIECE = {}
 for jn, u in SPEC['underlaps'].items(): JOINT_OF_PIECE[u['piece']] = jn
 
-def render_character(pose, canvas=None, return_mask=False):
+def render_character(pose, canvas=None, spots=None, return_mask=False, chowder=None):
     canvas = canvas or tuple(SPEC['canvas'])
     W, ang = transforms(pose)
     zmap = {n: p['z'] for n, p in SPEC['pieces'].items()}
@@ -292,10 +294,13 @@ def render_character(pose, canvas=None, return_mask=False):
             yellow = (rgb[..., 0] > 170) & (rgb[..., 1] > 110) & (rgb[..., 2] < 110) & (a > 0.6)
             outfit_mask[y0:y1, x0:x1] |= yellow
         base = composite(base, layer)
-    # Unmoving Plaid: screen-space cheetah spots, masked to outfit only
-    spots = SPOTS
-    m = spots & outfit_mask
-    base[..., :3][m] *= 0.93
+    # Chowder texture attached to model by default (owner Dec20): caller
+    # never attaches it; chowder=False is the only opt-out (owner order).
+    if chowder is None: chowder = SPEC.get('chowder_outfit', {}).get('default', True)
+    if spots is None: spots = chowder_spots(canvas)
+    if chowder:
+        m = spots & outfit_mask
+        base[..., :3][m] *= SPEC.get('chowder_outfit', {}).get('strength', 0.80)
     if return_mask:
         return base, outfit_mask, spots, W, ang
     return base
@@ -326,12 +331,19 @@ def club_bg(canvas):
 def _spots(canvas):
     im = Image.new('L', canvas, 0); dr = ImageDraw.Draw(im)
     rng = np.random.default_rng(19)
-    for _ in range(300):
+    for _ in range(int(1100 * canvas[0] * canvas[1] / (1080 * 1350)) + 120):
         cx, cy = rng.uniform(0, canvas[0]), rng.uniform(0, canvas[1])
-        rx, ry = rng.uniform(7, 16), rng.uniform(5, 11)
+        rx, ry = rng.uniform(10, 24), rng.uniform(7, 16)
         dr.ellipse([cx - rx, cy - ry, cx + rx, cy + ry], fill=255)
     return np.asarray(im) > 0
 SPOTS = _spots(tuple(SPEC['canvas']))
+_SPOTS_CACHE = {tuple(SPEC['canvas']): SPOTS}
+def chowder_spots(canvas):
+    # Chowder Unmoving Plaid attached to the model: screen-space pattern
+    # generated for ANY canvas automatically, masked to outfit in render.
+    canvas = tuple(canvas)
+    if canvas not in _SPOTS_CACHE: _SPOTS_CACHE[canvas] = _spots(canvas)
+    return _SPOTS_CACHE[canvas]
 BG = club_bg(tuple(SPEC['canvas']))
 
 def render_scene(pose):

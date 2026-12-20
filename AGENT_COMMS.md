@@ -52,3 +52,6 @@ Intro v5 (f5cae500a6d2) APPROVED; intro v1-v4 SUPERSEDED.
 Sable approved only rig Dec 20 12:44 CST. Registry:
 docs/RIG-APPROVAL-STATUS-DEC20.md. Keep working: new scenes on approved
 rigs only, voice-context law, Jerome/Sunset/title-card verdicts next.
+
+## 2026-12-20 12:44 CST — Sable only rig + Chowder attached
+Owner: Sable elbow rig perfect, only rig for her. Chowder clothes texture attached to model always for Sable/Velvet/Roxie in rig SPEC/render, no per-scene attach. Pickup: rigs-golden/{sable,velvet,roxie}/rig.py.

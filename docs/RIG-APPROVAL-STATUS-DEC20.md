@@ -63,3 +63,7 @@ Jerome rig v1/v2 render; dancers rig v3/v4; cold-open upgraded cut
 4. Sunset Punch verdict, then dialogue/audio or Ep3/4 decision.
 5. Lock holes: BROTHERMAN junction samples to zero in strict gate,
    Jerome numeric gate fields, CI workflow scope.
+
+## Dec 20 12:44 CST update
+- Sable elbow rig APPROVED PERFECT, ONLY Sable rig from now on (rigs-golden/sable/rig.py: sensed elbows, forearm behind bicep, eye fix exact); older Sable rigs SUPERSEDED.
+- Chowder outfit texture ATTACHED TO MODEL default always for Sable/Velvet/Roxie (SPEC chowder_outfit default=True, render_character auto screen-space pattern any canvas, outfit-masked; chowder=False owner-order opt-out only). Never re-attach per scene.
