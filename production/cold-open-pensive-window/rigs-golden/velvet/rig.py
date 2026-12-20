@@ -16,7 +16,7 @@ SKIN = (166, 96, 62); SKIN_D = (128, 70, 44); INK = (38, 20, 14); HAIR = (62, 34
 SPEC = {
  'name': 'velvet-golden', 'source_sha256': META['source_sha256'],
  'canvas': [1080, 1350],
- 'chowder_outfit': dict(default=True, pattern='cheetah', seed=19, strength=0.93, source='cold-open exact pattern layer seed19 count300 rx7-16 ry5-11 x0.93', identity_locked=True),  # owner Dec20: attached to model, always on
+ 'chowder_outfit': dict(default=True, pattern='cheetah', seed=19, mode='unmoving-plaid-print', source='owner Dec20 14:46 CST moving Chowder pattern on clothes, screen-space identity print seed19, baked print removed, shadow/linework kept', identity_locked=True),  # owner Dec20: attached to model, always on
  'scale': 0.82, 'ground_y': 1207, 'fps': 24, 'on_twos': True,
  'pieces': {
   'lower_torso': dict(parent=None, pivot=[110.5, 205], z=30,
@@ -259,6 +259,63 @@ UNDER = {k: underlap_img(v['r'], v['color']) for k, v in SPEC['underlaps'].items
 JOINT_OF_PIECE = {}
 for jn, u in SPEC['underlaps'].items(): JOINT_OF_PIECE[u['piece']] = jn
 
+
+# CHOWDER UNMOVING PLAID PRINT (owner Dec 20 14:46 CST): the pattern ON
+# her clothes is screen-space. Baked print is removed to a clean plate
+# (base colour + cel shadow + linework kept), then her identity print
+# (Velvet yellow cheetah / Roxie orange tiger / Sable white snow-leopard,
+# seed 19) is laid in SCREEN coordinates masked to the outfit, shaded by
+# the clean plate so shadows/linework stay over it. Body moves, pattern
+# does not: clothes move through the pattern. Never randomize/recolor
+# identity unless owner orders it. Scenes compositing a sub-canvas must
+# pass spots=chowder_pattern(final_canvas)[y0:y1, x0:x1] so the pattern
+# stays fixed to the final frame, not to the character.
+_CHOWDER_MARK = {'cheetah': (np.array([62., 34, 12]), 0.92),
+                 'tiger': (np.array([38., 20, 10]), 0.90),
+                 'snow-leopard': (np.array([102., 108, 116]), 0.88)}
+def chowder_pattern(canvas, kind=None):
+    canvas = tuple(canvas); kind = kind or SPEC['chowder_outfit']['pattern']
+    h, w = canvas[1], canvas[0]
+    if kind == 'tiger':
+        yy, xx = np.mgrid[0:h, 0:w].astype(float)
+        phase = yy + 16 * np.sin(xx / 95.0) + 9 * np.sin((xx + yy) / 61.0)
+        return np.mod(phase, 68.0) < 21.0
+    im = Image.new('L', canvas, 0); dr = ImageDraw.Draw(im)
+    rng = np.random.default_rng(19); step = 62
+    for gy in range(-step, h + step, step):
+        for gx in range(-step, w + step, step):
+            cx = gx + rng.uniform(6, step - 6); cy = gy + rng.uniform(6, step - 6)
+            rx, ry = rng.uniform(8, 17), rng.uniform(6, 12)
+            dr.ellipse([cx - rx, cy - ry, cx + rx, cy + ry], fill=255)
+            if rng.uniform() < 0.55:  # satellite spot, cheetah/leopard cluster
+                dr.ellipse([cx + rx, cy - ry * 0.4, cx + rx + rng.uniform(4, 8),
+                            cy + rng.uniform(3, 7)], fill=255)
+    return np.asarray(im) > 0
+def _apply_chowder(base, outfit_mask, canvas, spots):
+    kind = SPEC['chowder_outfit']['pattern']
+    if not outfit_mask.any(): return base, spots
+    rgb = base[..., :3]
+    ys, xs = np.where(outfit_mask)
+    y0, y1, x0, x1 = ys.min(), ys.max() + 1, xs.min(), xs.max() + 1
+    sub = rgb[y0:y1, x0:x1]; msub = outfit_mask[y0:y1, x0:x1]
+    small = np.asarray(Image.fromarray(np.clip(sub, 0, 255).astype(np.uint8)).resize(
+        (max(8, (x1 - x0) // 3), max(8, (y1 - y0) // 3)), Image.BILINEAR)).astype(float)
+    med_s = np.stack([ndimage.median_filter(small[..., c], size=9, mode='nearest')
+                      for c in range(3)], axis=2)
+    med = np.asarray(Image.fromarray(np.clip(med_s, 0, 255).astype(np.uint8)).resize(
+        (x1 - x0, y1 - y0), Image.BILINEAR)).astype(float)
+    baked = ndimage.binary_dilation(
+        msub & (sub.mean(axis=2) < med.mean(axis=2) - 26), iterations=1) & msub
+    clean = sub.copy(); clean[baked] = med[baked]  # clean plate: base+shadow
+    rgb[y0:y1, x0:x1] = clean
+    if spots is None: spots = chowder_pattern(canvas, kind)
+    pat = spots & outfit_mask
+    color, alpha = _CHOWDER_MARK[kind]
+    shade = np.clip(clean.mean(axis=2) / max(np.median(clean[msub].mean(axis=1)), 1), 0.55, 1.05)
+    full = np.ones(canvas[::-1]); full[y0:y1, x0:x1] = shade
+    rgb[pat] = rgb[pat] * (1 - alpha) + (color[None, None, :] * full[..., None])[pat] * alpha
+    return base, spots
+
 def render_character(pose, canvas=None, spots=None, return_mask=False, chowder=None):
     canvas = canvas or tuple(SPEC['canvas'])
     W, ang = transforms(pose)
@@ -297,10 +354,10 @@ def render_character(pose, canvas=None, spots=None, return_mask=False, chowder=N
     # Chowder texture attached to model by default (owner Dec20): caller
     # never attaches it; chowder=False is the only opt-out (owner order).
     if chowder is None: chowder = SPEC.get('chowder_outfit', {}).get('default', True)
-    if spots is None: spots = chowder_spots(canvas)
     if chowder:
-        m = spots & outfit_mask
-        base[..., :3][m] *= SPEC.get('chowder_outfit', {}).get('strength', 0.93)
+        base, spots = _apply_chowder(base, outfit_mask, canvas, spots)
+    elif spots is None:
+        spots = chowder_pattern(canvas)
     if return_mask:
         return base, outfit_mask, spots, W, ang
     return base
@@ -342,11 +399,8 @@ def _spots(canvas):
 SPOTS = _spots(tuple(SPEC['canvas']))
 _SPOTS_CACHE = {tuple(SPEC['canvas']): SPOTS}
 def chowder_spots(canvas):
-    # Chowder Unmoving Plaid attached to the model: screen-space pattern
-    # generated for ANY canvas automatically, masked to outfit in render.
-    canvas = tuple(canvas)
-    if canvas not in _SPOTS_CACHE: _SPOTS_CACHE[canvas] = _spots(canvas)
-    return _SPOTS_CACHE[canvas]
+    # compat: identity Unmoving Plaid print pattern, screen-space.
+    return chowder_pattern(canvas)
 BG = club_bg(tuple(SPEC['canvas']))
 
 def render_scene(pose):

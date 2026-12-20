@@ -100,3 +100,6 @@ Owner: Chowder fixed + rigs perfected, upgrade rigs, more outfits/FLA swaps same
 - Merged PR #502 "Studio tools manifest+fetch: reassemble from in-repo parts" after Cast CI pass; merge commit 127036f6 verified on origin/main, production/tools/fetch-studio-tools.sh present (2462 bytes).
 - western-heart #1929 studio-tools parts merged by its lane during this run; not touched here.
 - All other core repos 0 open PRs; dream-girl #89/#9 held DO NOT MERGE/review. Active-lane dirty clones (xxxsl-assets, m-endorphin, bannon-*) held untouched, nothing deleted.
+
+## 2026-12-20 14:46 CST - Chowder MOVING pattern on clothes
+Owner: moving Chowder pattern on their clothes, shadows/linework kept; previous x0.93 overlay over baked print missed the mark. Fix in rigs-golden/{velvet,roxie,sable}/rig.py: baked print removed to clean plate (base+shadow+linework), identity print (Velvet yellow cheetah / Roxie orange tiger / Sable white snow-leopard, seed19) laid SCREEN-SPACE masked to outfit, shaded by clean plate. Body moves through pattern. Scenes pass spots=chowder_pattern(final_canvas) slice. Gate pattern layer identical while outfit travels 171-202px, outside-outfit 0. Proof scene-dancers-chowder-moving/, NOT APPROVED pending owner verdict.
