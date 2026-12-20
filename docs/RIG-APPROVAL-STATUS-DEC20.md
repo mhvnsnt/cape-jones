@@ -67,3 +67,5 @@ Jerome rig v1/v2 render; dancers rig v3/v4; cold-open upgraded cut
 ## Dec 20 12:44 CST update
 - Sable elbow rig APPROVED PERFECT, ONLY Sable rig from now on (rigs-golden/sable/rig.py: sensed elbows, forearm behind bicep, eye fix exact); older Sable rigs SUPERSEDED.
 - Chowder outfit texture ATTACHED TO MODEL default always for Sable/Velvet/Roxie (SPEC chowder_outfit default=True, render_character auto screen-space pattern any canvas, outfit-masked; chowder=False owner-order opt-out only). Never re-attach per scene.
+
+- BROTHERMAN angles-fighting pack (side/threequarter/back/fighting FLA, canonical 1200px, dual overlays, Hogan moves proof): NOT APPROVED pending owner verdict Dec 20 2026 14:48 CST. Path production/2d-parking-lot/brotherman-fla/angles-fighting/. Approved v16 front remains default.

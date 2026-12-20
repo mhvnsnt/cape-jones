@@ -1,0 +1,100 @@
+{
+ "canon_height": 1200,
+ "views": {
+  "front": {
+   "figure_size": [
+    608,
+    1200
+   ],
+   "height": 1200,
+   "pieces": 15,
+   "rest_iou_vs_turnaround": 0.9958,
+   "piece_border_alpha_max": 0,
+   "head_alpha_px": 46831
+  },
+  "threequarter": {
+   "figure_size": [
+    518,
+    1200
+   ],
+   "height": 1200,
+   "pieces": 15,
+   "rest_iou_vs_turnaround": 0.9965,
+   "piece_border_alpha_max": 0,
+   "head_alpha_px": 43718
+  },
+  "side": {
+   "figure_size": [
+    281,
+    1200
+   ],
+   "height": 1200,
+   "pieces": 12,
+   "rest_iou_vs_turnaround": 0.9892,
+   "piece_border_alpha_max": 0,
+   "head_alpha_px": 42391
+  },
+  "back": {
+   "figure_size": [
+    596,
+    1200
+   ],
+   "height": 1200,
+   "pieces": 15,
+   "rest_iou_vs_turnaround": 0.9967,
+   "piece_border_alpha_max": 0,
+   "head_alpha_px": 54184
+  }
+ },
+ "poses": {
+  "threequarter_ear_cup": {
+   "border_alpha_max": 0,
+   "alpha_px": 379857
+  },
+  "threequarter_grab": {
+   "border_alpha_max": 0,
+   "alpha_px": 342734
+  },
+  "threequarter_punch": {
+   "border_alpha_max": 0,
+   "alpha_px": 339235
+  },
+  "side_punch": {
+   "border_alpha_max": 0,
+   "alpha_px": 267515
+  },
+  "side_big_boot": {
+   "border_alpha_max": 0,
+   "alpha_px": 272286
+  },
+  "side_leg_drop": {
+   "border_alpha_max": 0,
+   "alpha_px": 238062
+  },
+  "side_clothesline": {
+   "border_alpha_max": 0,
+   "alpha_px": 270766
+  },
+  "back_double_bicep": {
+   "border_alpha_max": 0,
+   "alpha_px": 414009
+  },
+  "back_flex_turn": {
+   "border_alpha_max": 0,
+   "alpha_px": 417348
+  },
+  "front_hulk_up": {
+   "border_alpha_max": 0,
+   "alpha_px": 420256
+  },
+  "front_point": {
+   "border_alpha_max": 0,
+   "alpha_px": 423454
+  },
+  "front_body_slam_lift": {
+   "border_alpha_max": 0,
+   "alpha_px": 430777
+  }
+ },
+ "pass": true
+}

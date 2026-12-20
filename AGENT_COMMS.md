@@ -103,3 +103,5 @@ Owner: Chowder fixed + rigs perfected, upgrade rigs, more outfits/FLA swaps same
 
 ## 2026-12-20 14:46 CST - Chowder MOVING pattern on clothes
 Owner: moving Chowder pattern on their clothes, shadows/linework kept; previous x0.93 overlay over baked print missed the mark. Fix in rigs-golden/{velvet,roxie,sable}/rig.py: baked print removed to clean plate (base+shadow+linework), identity print (Velvet yellow cheetah / Roxie orange tiger / Sable white snow-leopard, seed19) laid SCREEN-SPACE masked to outfit, shaded by clean plate. Body moves through pattern. Scenes pass spots=chowder_pattern(final_canvas) slice. Gate pattern layer identical while outfit travels 171-202px, outside-outfit 0. Proof scene-dancers-chowder-moving/, NOT APPROVED pending owner verdict.
+
+- BROTHERMAN angles-fighting Dec20 14:48 CST: side/3-4/back/fighting FLA angle pack + Hogan moveset proof vs Pantera King bank landed production/2d-parking-lot/brotherman-fla/angles-fighting/ NOT APPROVED pending verdict. Approved v16 front unchanged. Source-exact paired 2K26/Endorphin + exact King clips owed, none claimed pulled. Pick up from WHERE-IS-EVERYTHING.md, no new-direction drafts.

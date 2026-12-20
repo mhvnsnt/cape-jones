@@ -79,3 +79,5 @@ contents API. A truncated tree listing is not proof of absence.
   (chat 2026-12-14..20, user+assistant visible text from chat record).
   New turns append to `docs/verbatim-log/cape-jones-spawn-games-and-repos.md`.
 | BROTHERMAN vs Pantera rivalry Ep4/5 canon+proof | `production/scenes/brotherman-vs-pantera-rivalry/` + `docs/story/BROTHERMAN-PANTERA-RIVALRY-CANON.md` | NOT APPROVED pending verdict | Dec20 13:12 CST |
+
+- BROTHERMAN angle/fighting FLA pack (side/3-4/back, Hogan moves proof vs Pantera King): `production/2d-parking-lot/brotherman-fla/angles-fighting/` NOT APPROVED pending verdict Dec 20 2026.
