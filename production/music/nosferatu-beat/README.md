@@ -89,3 +89,26 @@ WAV masters workspace out/titled (same convention as ranked).
 | 2 | SWITCHBLADE TEMPO | fourth, v4 rage tempo-switch 125 to 144 BPM | rank2-switchblade-tempo--fourth-v4-master-125-to-144bpm.mp3 (+vocal-ready, WAV) |
 | 3 | SIREN BLOOD | first, v1 loud master 170 grid | rank3-siren-blood--first-v1-loud-master-170grid.mp3 (+WAV) |
 | 4 | MIDNIGHT STATIC | third, v3 rage 135 BPM | rank4-midnight-static--third-v3-master-135bpm.mp3 (+vocal-ready, WAV) |
+
+## GothBoiClique lanes pulled/wired 2026-12-20 15:17 CST order
+Owner: all Metro Boomin / Southside 808 / 808 Mafia / TM88 and Lil Peep
+GothBoiClique / fish narc / nedarb type packs into repo wired, then more
+beats. Raw samples stay local cache (use-in-songs licenses, no raw
+redistribution); registry + loader + counts/hashes in repo.
+- IN HAND Lil Peep/GothBoiClique: CR8TES Lil Peep Drum Kit free
+  (soundpacks.com/free-sound-packs/lil-peep-drum-kit): 119 files, 115 WAV
+  (808 14, kicks 12, snares 19, hats 4, extras 14, melodic 10, lo-fi
+  legacy 43). CR8TES readme: free, kits for producers only; royalty terms
+  not explicitly stated. Cache cr8tes-lil-peep-drumkit, keys
+  lilpeep/gbc/gothboiclique/fishnarc/nedarb.
+- IN HAND fish narc emo-lofi lane: Clark Faded Tapes Lofi Melodies free
+  royalty-free: 35 WAV guitar/piano/chord loops. Keys faded/fishnarc-guitar.
+- IN HAND nedarb cloud-trap lane: Clark Pulse Trap Melodies free
+  royalty-free: 37 files, 35 WAV + 2 MP3 melody loops. Keys pulse/nedarb-cloud.
+- IN HAND Southside/808 Mafia/Metro 808s extra: Clark SubZero free
+  royalty-free: 26 tuned 808 WAV. Key subzero.
+- Existing verified live: 808mafia/southside 404 WAV, tm88 81 WAV,
+  metro/ghost/clark 83 WAV.
+- Plain: no official free fish narc or nedarb kit exists found; Bandcamp
+  releases are music, premium/leaked copies skipped. Adieu Lil Peep Guitar
+  Loops 17+stems listed free, no direct link exposed, registered not in hand.
