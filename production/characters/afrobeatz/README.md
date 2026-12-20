@@ -35,3 +35,18 @@ SHA-256 e85f8476384d43dee388a2174493fe4396d4fa150c36b5768dfc6200e7d8c605).
 Build script `make_beat_mix.py` in repo folder. See
 `docs/MUSIC-PRODUCTION-LEVELS.md` for flow/BPM analysis, vocal chain,
 beat recipe, and V1/V2/V3+ methods to choose from.
+
+## Mix V3 (owner Dec 19 20:07 CST order)
+Autotune + deeper voice + more layers. Free route (owner owns Terrace
+autotune; this render uses free pitch-detect + Rubber Band, no paid
+plugin): f0 tracked per frame (median 206.6 Hz), each 8th-note chunk
+at 90 BPM snapped 92% to nearest D natural minor note, 103/144 chunks
+corrected. Layers: lead + presence, detuned doubles L/R, echo throws
+(8th + quarter), slap, deep octave stack -12/-24/-36 semitones
+(about three octaves deeper layer, lowpassed, blended under lead so
+words stay clear). Vocal offset 1.37 s over V2 beat, -14.8 LUFS,
+true-peak trimmed. Files: `audio/took-all-my-hoes-mix-v3.mp3`
+(SHA-256 e437163fb878ed3a63842f0fac2f63abff1b56f2b0901e3a33d0806acec10c09),
+`audio/took-all-my-hoes-deep-octave-layer.mp3`,
+`audio/v3-autotune-report.json`, build `make_v3_mix.py`.
+Status NOT APPROVED pending owner ear verdict.
