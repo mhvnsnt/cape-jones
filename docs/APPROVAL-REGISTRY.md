@@ -161,3 +161,5 @@ then and his actual canon usable look is nowhere close to that anymore."
 - BROTHERMAN full-GP rig v14 extra straps removed skin strips removed full-res crf12 video matches stills: NOT APPROVED pending owner verdict Dec 20 2026 00:00 CST. Path production/2d-parking-lot/brotherman-fla/full-gp-v14/
 
 - Jerome rig v1: SUPERSEDED owner Dec 20 00:02 CST (arms clipped, hand-tooled cropping). Rig v2 (16 clean-alpha pieces whole-figure flood mask partitioned at joints, full arms, dual GP overlays, gate PASS border 0 arm clip 0 IoU 0.9792): NOT APPROVED pending verdict. Path production/characters/jerome/rig-v2/
+
+- AfroBeatz rig v3: SUPERSEDED Dec 20 2026 00:01 CST owner (eyes/mouth not covering native brows/eyes/mouth cleanly, arm/wrist alphas not clean). Rig v4 computed face placement over diffusion-inpainted clean face base, GP overlay zoom in/out, arm/wrist alpha cleanup + proximal hand anchors, gate PASS: NOT APPROVED pending verdict, build base replacing v3. Path production/characters/afrobeatz/rig-v4/
