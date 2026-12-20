@@ -27,18 +27,19 @@ verification `c4cde47d416b` (head moves as lanes land; paths below are stable).
 | Immortal Kombat correct-cuts inventory + disapproved v4 label | `production/immortal-kombat-correct-cuts-20261220/` | inventory | `2dbd839db916` |
 | Ep1 2D rough cut v1 + report | `production/ep01-2d/` | rough | — |
 | Sunset Punch improved rigs/cards (90s mp4, CJ-01..30 cards) | `sunset-punch-improved-20261220/` | pending verdict | `d78ab1d2754e` |
-| BROTHERMAN introduces AfroBeatz v4 (mp4, approved test clip) | `production/scenes/afrobeatz-intro-v4/` | APPROVED test clip | `f52fbf6d5980` |
+| BROTHERMAN introduces AfroBeatz v5 (mp4) | `production/scenes/afrobeatz-intro-v5/` | APPROVED Dec 20 12:56 CST | `f5cae500a6d2` |
+| BROTHERMAN introduces AfroBeatz v4 (mp4, test clip) | `production/scenes/afrobeatz-intro-v4/` | SUPERSEDED by v5 | `f52fbf6d5980` |
 | BROTHERMAN "this used to be me" scene + locked voice weights chunks | `production/2d-parking-lot/brotherman-fla/photo-gag-this-used-to-be-me/` | APPROVED scene+voice | `c985eb60d7e7` |
 
 ## Rigs (exact paths on main)
 | Character | Path | Status | Last-touch commit |
 |---|---|---|---|
-| BROTHERMAN v16 (newest) | `production/2d-parking-lot/brotherman-fla/full-gp-v16/` | pending verdict | `bae5cf2aa5c8` |
-| BROTHERMAN v15 | `production/2d-parking-lot/brotherman-fla/full-gp-v15/` | superseded by v16 lane | `d4977f54a1e4` |
-| AfroBeatz v7 (wrist-flush; face v5 form exact) | `production/characters/afrobeatz/rig-v7/` | pending verdict | `1a48af312270` |
+| BROTHERMAN v16 | `production/2d-parking-lot/brotherman-fla/full-gp-v16/` | APPROVED Dec 20 12:56 CST, use only | `bae5cf2aa5c8` |
+| BROTHERMAN v15 | `production/2d-parking-lot/brotherman-fla/full-gp-v15/` | SUPERSEDED by v16 | `d4977f54a1e4` |
+| AfroBeatz v7 (wrist-flush; face v5 form exact) | `production/characters/afrobeatz/rig-v7/` | APPROVED Dec 20 12:56 CST, use only | `1a48af312270` |
 | AfroBeatz v5 (approved clean form, face APPROVED PERFECT) | `production/characters/afrobeatz/rig-v5/` | APPROVED face/form | `4e5bb3c1e39d` |
 | Jerome v3 no-crop (wrist standard) | `production/characters/jerome/rig-v3/` | pending verdict | `9a22561a62ee` |
-| Sable (eye fix + elbow/forearm-behind-bicep at rig source) | `production/cold-open-pensive-window/rigs-golden/sable/rig.py` | pending verdict | `c4cde47d416b` |
+| Sable (eye fix + elbow/forearm-behind-bicep at rig source) | `production/cold-open-pensive-window/rigs-golden/sable/rig.py` | APPROVED only rig Dec 20 12:44 CST | `c4cde47d416b` |
 | Velvet golden | `production/cold-open-pensive-window/rigs-golden/velvet/` | APPROVED PERFECT | `c4072011a6c6` |
 | Roxie golden | `production/cold-open-pensive-window/rigs-golden/roxie/` | APPROVED PERFECT | `ef41a98a03eb` |
 | Jones 2D sitting rig | `production/cold-open-pensive-window/tools/cj_sit_rig.py` | APPROVED rig | — |
@@ -63,8 +64,6 @@ verification `c4cde47d416b` (head moves as lanes land; paths below are stable).
   `scene-upgraded-v6/PROCESS.md` and `scene-upgraded-v8/` docs but NOT in
   repo. Cold-open v6 frames cannot regenerate exact until the builder is
   landed or rebuilt. The v6 video itself IS in repo (chunked, above).
-- Intro scene v5 (BROTHERMAN point-hand fix): rendering in a local lane at
-  verification time, not yet on main. v4 approved test clip is on main.
 - Everything else named by the owner Dec 20 12:43 CST — cold open, Mortal/
   Immortal Kombat episode material, Jerome, BROTHERMAN, AfroBeatz rigs,
   cuts and little scenes — verified present on `main` at the paths above.

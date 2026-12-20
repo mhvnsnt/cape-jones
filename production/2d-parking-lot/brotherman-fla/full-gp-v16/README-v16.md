@@ -14,4 +14,5 @@ type/side area vs fist 0.70-1.40, visible length >=85, swap scale vs
 median 0.82-1.22, wrist junction band bg <=2 every pose both sides incl
 intro_point/point_both, border alpha 0. Baby hand or disconnected wrist
 FAILS before showing, every rig (permanent lock).
-NOT APPROVED pending owner verdict; v15 superseded only on approval.
+APPROVED highest version Dec 20 12:56 CST (intro v5 verdict: point hand
+and hand scaling good, no crop window). v1-v15 SUPERSEDED; use v16 only.

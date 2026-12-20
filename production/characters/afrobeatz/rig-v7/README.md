@@ -1,4 +1,4 @@
-# AfroBeatz rig v7 CANDIDATE (owner Dec 20 2026 10:03 CST)
+# AfroBeatz rig v7 APPROVED (owner Dec 20 2026 12:56 CST)
 
 Everything perfect in v6 except hands/wrist attachment. Face v5 approved
 form exact unchanged; chain+blade unchanged present every frame.
@@ -17,4 +17,5 @@ native hands pivot at sensed centroid.
 Gate PASS proof/gate-v7.json: junction band background 0/119 samples
 every pose both sides, overlap 13.5-14 src px, border alpha 0, white
 fringe 0, nose diff 0, eye/mouth covered 1.0, chain/blade gold gated.
-NOT APPROVED pending owner verdict; v6 supersedes only on approval.
+APPROVED highest version Dec 20 12:56 CST (intro v5 verdict: rigs look
+good, no crop window, hand scaling good). v1-v6 SUPERSEDED; use v7 only.

@@ -41,3 +41,14 @@ inventory) instead of making whole new Episode 1 direction drafts.
 Full pickup map: docs/HANDOFF-PICKUP-DEC20.md. Sable elbow joints now
 sensed distal centroids, forearm z19 behind bicep z20, at rig source
 so every scene/clip inherits it. Verdict pending.
+
+## 2026-12-20 12:56 CST - APPROVED RIGS LOCKED: BROTHERMAN v16, AfroBeatz v7, intro v5
+Owner verdict on intro v5: good, all rigs look good, invisible square
+crop window gone, hand scaling good. Save corrected hand scale/pointing
+hand as the new approved rigs; only approved rigs used, never regress
+to broken ones. BROTHERMAN v16 (bae5cf2aa5c8) and AfroBeatz v7
+(1a48af312270) are APPROVED highest; v1-v15 / v1-v6 SUPERSEDED.
+Intro v5 (f5cae500a6d2) APPROVED; intro v1-v4 SUPERSEDED.
+Sable approved only rig Dec 20 12:44 CST. Registry:
+docs/RIG-APPROVAL-STATUS-DEC20.md. Keep working: new scenes on approved
+rigs only, voice-context law, Jerome/Sunset/title-card verdicts next.
