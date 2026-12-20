@@ -86,3 +86,6 @@ Attaching agent: target
 -25.16 LUFS to about -14, master untouched. Context: single-voice
 Cape Jones day-recap monologue ending wrist-rocket malfunction;
 no response lines to unsaid things (voice context law).
+
+## 2026-12-20 13:10 CST — Dancers outfits + side stories
+Owner: Chowder fixed + rigs perfected, upgrade rigs, more outfits/FLA swaps same scale/placement/pegging, linework/shadows kept, texture swap any outfit always; scenes Totally Spies x Aqua Teen x SuperEgo, dancers acting spies/detectives, side stories/missions, Scooby/Totally/Ed Edd/Chowder identity mix. Landed production/dancers-side-stories/: outfit_system.py (slots swap, silhouette-identical gate), spy/detective/disco outfits all girls pieces/, identity pattern default every outfit, IDENTITIES.md, Tip Jar Case scene 12s. NOT APPROVED pending owner verdict. Pickup there, approved rigs only.
