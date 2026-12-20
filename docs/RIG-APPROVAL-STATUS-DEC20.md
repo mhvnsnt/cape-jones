@@ -82,3 +82,16 @@ Jerome rig v1/v2 render; dancers rig v3/v4; cold-open upgraded cut
 - BROTHERMAN angles-clean-v2 pack (side/threequarter/back/fighting FLA, exclusive anatomical segmentation, socket caps, gate PASS): NOT APPROVED pending owner verdict Dec 20 2026 15:32 CST. Path production/2d-parking-lot/brotherman-fla/angles-clean-v2/. v1 angles-fighting SUPERSEDED (square-crop duplicate arms). Approved v16 front remains default.
 
 - BROTHERMAN side torso clean replacement (angles-clean-v2, arms removed, no second arm down side, gate PASS): NOT APPROVED pending owner verdict Dec 20 2026 16:47 CST.
+
+- Dancer outfit rigs APPROVED Dec 20 2026 16:55 CST: Velvet/Roxie/Sable x
+  cold-open, spy-catsuit, detective-trench, disco-dress, evening-gown,
+  varsity-cheer, fill/mask/shadow-linework pieces pegged to approved rig
+  slots, Chowder moving texture inside outfit outlines behind
+  linework/shadows/body, gate PASS diff outside outfit 0px. Path
+  production/dancers-side-stories/outfit-rigs/ (landed 4cd3e8436ea7).
+  Owner verbatim: "Yep, those are approved and landed and then we can do different textures, different colors and always have them where when they're on screen they have the chowder moving texture effect on them and then we'll make more outfits for them later and more different cuts and styles and things like that but this is enough for now and then for now we'll just swap out different textures and different effects and different things on the little chowder universe like texture moving pattern thing so this is approved so far."
+  Standing: dancers on screen always have the Chowder moving texture
+  effect; for now swap textures/colours/effects on that system; more
+  outfits/cuts/styles later owner-ordered, enough for now. Next scenes
+  render direct final-frame with outfit_rigs.render_girl on these
+  approved rigs.

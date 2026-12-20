@@ -148,3 +148,14 @@ Owner correction: strap thickness/cut was changed, he did not ask to change the 
 v2 sounded British/enunciated, SUPERSEDED. v3: ref = steady melodic rap segment owner vocal 14-26s (jerome-ref-v3.wav, also updated in wizard-gang-voice-pipe refs/), lines in Houston melodic cadence with ad-libs, original lines only, exaggeration 0.80 cfg 0.35 laid-back, chain tempo 0.96 autotune sheen slap throws reverb -14 LUFS. Sample+scene production/characters/jerome/voice/jerome-voice-v3-sample.mp3 / -scene.mp4, NOT APPROVED pending ear verdict. Weights-chunks unchanged in repo, no re-download. Original character voice, no artist clone claim.
 
 - BROTHERMAN side torso clean Dec20 16:47 CST: owner caught second set of arms down his side in side angle. Replaced side torso FLA piece with complete tank torso arms removed (back strap/chest exact, occluded side panel painted own teal, ink armhole, trap above seam), far arm pairs with near in side poses, gate skin-below-armhole 0 / border 0 / rest IoU 0.9903. Landed angles-clean-v2 pieces/side/torso.png + proof/renders side-torso-clean. NOT APPROVED pending verdict. Honest hole: side pelvis cap hole at hip next fix. Approved v16 front unchanged.
+
+## 2026-12-20 16:55 CST - Dancer outfit rigs APPROVED
+Owner verbatim: "Yep, those are approved and landed and then we can do different textures, different colors and always have them where when they're on screen they have the chowder moving texture effect on them and then we'll make more outfits for them later and more different cuts and styles and things like that but this is enough for now and then for now we'll just swap out different textures and different effects and different things on the little chowder universe like texture moving pattern thing so this is approved so far."
+Outfit rigs production/dancers-side-stories/outfit-rigs/ (4cd3e8436ea7)
+APPROVED. Dancers on screen always carry Chowder moving texture inside
+outfit outlines behind linework/shadows/body. For now swap textures,
+colours, effects on that system; more outfits/cuts/styles later
+owner-ordered. Next scenes: side-story direct final-frame via
+outfit_rigs.render_girl on approved rigs, outfit consistent per scene,
+changes on cuts/off camera as trope. Registry + README + approval status
+updated same commit.

@@ -1144,5 +1144,16 @@
     ]
    }
   }
+ },
+ "_approval": {
+  "status": "APPROVED",
+  "approved_at": "2026-12-20T16:55:00-06:00",
+  "owner_words": "Yep, those are approved and landed and then we can do different textures, different colors and always have them where when they're on screen they have the chowder moving texture effect on them and then we'll make more outfits for them later and more different cuts and styles and things like that but this is enough for now and then for now we'll just swap out different textures and different effects and different things on the little chowder universe like texture moving pattern thing so this is approved so far.",
+  "landed_commit": "4cd3e8436ea7",
+  "chowder_moving_texture_always_on_screen": true,
+  "swap_textures_colors_effects_for_now": true,
+  "more_outfits_cuts_styles": "later, owner-ordered; enough for now",
+  "identity_pattern_color_scale": "locked defaults; change only on owner order",
+  "next_scenes": "side-story scene direct final-frame via outfit_rigs.render_girl on approved rigs; outfit consistent per scene, changes on cuts/off camera as trope"
  }
 }

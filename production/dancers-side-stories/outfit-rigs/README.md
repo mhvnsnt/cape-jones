@@ -42,4 +42,36 @@ Never bigger/smaller/different/randomize/recolor unless owner orders.
   girls (arms-over-torso pose), ink core diff <= 4 px AA edge only,
   pattern subset of outfit mask, pattern layer screen-fixed
 
-NOT APPROVED pending owner verdict.
+APPROVED by owner Dec 20 2026 16:55 CST (see Approval below).
+
+## Approval (Dec 20 2026 16:55 CST)
+
+Owner, verbatim: "Yep, those are approved and landed and then we can do different textures, different colors and always have them where when they're on screen they have the chowder moving texture effect on them and then we'll make more outfits for them later and more different cuts and styles and things like that but this is enough for now and then for now we'll just swap out different textures and different effects and different things on the little chowder universe like texture moving pattern thing so this is approved so far."
+
+Locked from this approval:
+
+- These outfit rigs are APPROVED and landed; use them as the dancers'
+  outfit base. Velvet/Roxie/Sable x cold-open, spy-catsuit,
+  detective-trench, disco-dress, evening-gown, varsity-cheer.
+- Whenever the dancers are on screen, their outfits always carry the
+  Chowder moving texture effect: screen-space pattern inside the outfit
+  outline, behind linework/shadows/body, body moves through pattern.
+  Never baked into a moving sprite, never stamped after composite.
+- For now: swap different textures, colours and effects on this same
+  Chowder moving-pattern system. Identity pattern/colour/scale changes
+  only on owner order (default pixel sizing locked Dec 20 15:40 CST;
+  Sable pattern scale/movement approved Dec 20 16:30 CST).
+- More outfits, cuts and styles later, owner-ordered; this set is
+  enough for now. New cuts enter NOT APPROVED until owner verdict and
+  must use the same fill/mask/shadow-linework split, same scale,
+  placement, pegging, pivot, parent and z.
+
+## Next scenes (ranked)
+
+1. Next dancers side-story scene rendered direct final-frame with
+   `outfit_rigs.render_girl` on these approved rigs, texture/colour
+   swaps on the Chowder system, outfit consistent per scene, changes
+   only on cuts/off camera as written trope (one/two/all matching).
+2. Rebuild wardrobe trope scene/contact on fixed mask + approved rigs.
+3. More FLA pieces per cut later (hats, sunglasses, trench collar) in
+   the same fill/mask/shadow-linework split, pending owner verdict.
