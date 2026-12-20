@@ -1,0 +1,114 @@
+{
+ "swaps": {
+  "fist_R": {
+   "size": [
+    86,
+    104
+   ],
+   "scale": 1.2286,
+   "mirror": true,
+   "width_ratio_vs_contour": 1.0
+  },
+  "fist_L": {
+   "size": [
+    86,
+    109
+   ],
+   "scale": 1.303,
+   "mirror": false,
+   "width_ratio_vs_contour": 1.0
+  },
+  "open_R": {
+   "size": [
+    86,
+    101
+   ],
+   "scale": 0.9053,
+   "mirror": false,
+   "width_ratio_vs_contour": 1.0
+  },
+  "open_L": {
+   "size": [
+    86,
+    104
+   ],
+   "scale": 0.9348,
+   "mirror": true,
+   "width_ratio_vs_contour": 1.0
+  },
+  "grab_R": {
+   "size": [
+    86,
+    133
+   ],
+   "scale": 1.3438,
+   "mirror": false,
+   "width_ratio_vs_contour": 1.0
+  },
+  "grab_L": {
+   "size": [
+    86,
+    122
+   ],
+   "scale": 1.2286,
+   "mirror": true,
+   "width_ratio_vs_contour": 1.0
+  },
+  "point_R": {
+   "size": [
+    118,
+    59
+   ],
+   "scale": 0.8194,
+   "mirror": true,
+   "width_ratio_vs_contour": 1.372
+  },
+  "point_L": {
+   "size": [
+    118,
+    59
+   ],
+   "scale": 0.8194,
+   "mirror": false,
+   "width_ratio_vs_contour": 1.372
+  }
+ },
+ "head": {
+  "laugh": {
+   "ink_w": 182,
+   "locked_scale": 1.033,
+   "rendered_w": 188
+  },
+  "closed": {
+   "ink_w": 183,
+   "locked_scale": 1.0273,
+   "rendered_w": 188
+  }
+ },
+ "poses": {
+  "flex": {
+   "armpit_bg_px": [
+    5606,
+    5585
+   ]
+  },
+  "laugh_open": {
+   "armpit_bg_px": [
+    2856,
+    2763
+   ]
+  },
+  "idle": {
+   "armpit_bg_px": [
+    1501,
+    1348
+   ]
+  }
+ },
+ "checks": {
+  "hand_width_locked_86_or_point118": true,
+  "no_handang_overrides": true,
+  "head_width_exact": true
+ },
+ "pass": true
+}

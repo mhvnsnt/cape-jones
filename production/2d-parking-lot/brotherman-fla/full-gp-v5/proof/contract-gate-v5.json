@@ -1,0 +1,25 @@
+{
+ "swap_scale_within_3pct": true,
+ "no_negative_scale_baked_LR": true,
+ "single_axis_euler_2d": true,
+ "wrist_bend_le_90": true,
+ "armpit_sweep_samples": {
+  "0": 0,
+  "15": 0,
+  "30": 0,
+  "45": 0,
+  "60": 0,
+  "75": 0,
+  "90": 0,
+  "105": 0,
+  "120": 0,
+  "135": 0,
+  "150": 0
+ },
+ "armpit_zero_gap_0_150": true,
+ "pose_idle": true,
+ "pose_flex": true,
+ "pose_laugh_open": true,
+ "pose_grab_point": true,
+ "pass": true
+}
