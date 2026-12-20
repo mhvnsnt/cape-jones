@@ -69,3 +69,20 @@ Backfill of "Cape Jones spawn games and repos" chat landed with this ping.
 
 ## 2026-12-20 13:12 CST BROTHERMAN vs Pantera rivalry canon + proof
 Ep4/5 rivalry history/match, 2D vs 3D, source-exact 2K26/GTA/Tekken moves, top-level tools only. Canon docs/story/BROTHERMAN-PANTERA-RIVALRY-CANON.md, proof production/scenes/brotherman-vs-pantera-rivalry/ NOT APPROVED pending verdict. Pick up from there, no new-direction draft.
+
+## 2026-12-20 13:04 CST - PING: Sunset Punch Dialogue landed, attach to video
+Owner supplied Sunset Punch dialogue wav and directed: label it
+**Sunset Punch Dialogue**, land in repo main so the agent with the
+Sunset Punch directives can grab it and attach it to the video at
+the start. Landed exact unmodified file:
+`sunset-punch-improved-20261220/dialogue/Sunset-Punch-Dialogue.wav`
+(18,966,528 B, 107.52s, sha256
+ca0f38567d3f88be87b460fb34dc01eb8d2cd2360527197f181ffcbc44a0540a)
+with README/manifest/ASR transcript in the same dialogue/ folder.
+Attaching agent: target
+`sunset-punch-improved-20261220/sunset-punch-improved-rigs-20261220.mp4`
+(90s, dialogue blank); dialogue is longer (107.52s, speech
+1.84-104.61s), align/trim per directives, normalize mix from
+-25.16 LUFS to about -14, master untouched. Context: single-voice
+Cape Jones day-recap monologue ending wrist-rocket malfunction;
+no response lines to unsaid things (voice context law).

@@ -1,0 +1,29 @@
+{
+  "label": "Sunset Punch Dialogue",
+  "repo_path": "sunset-punch-improved-20261220/dialogue/Sunset-Punch-Dialogue.wav",
+  "original_filename": "sunset_punch_Cape_Jones_dialogue_17_eb7u.wav",
+  "received": "2026-12-20 13:04 CST from owner in chat",
+  "sha256": "ca0f38567d3f88be87b460fb34dc01eb8d2cd2360527197f181ffcbc44a0540a",
+  "bytes": 18966528,
+  "duration_seconds": 107.52,
+  "format": "WAV PCM s16le, 44100 Hz, stereo",
+  "loudness_measured": {
+    "integrated_lufs": -25.16,
+    "true_peak_dbtp": -4.74,
+    "lra_lu": 8.6
+  },
+  "target_video": "sunset-punch-improved-20261220/sunset-punch-improved-rigs-20261220.mp4 (90s, 30 shots, dialogue blank by design)",
+  "attach_notes": [
+    "Owner directive 2026-12-20 13:04 CST: label Sunset Punch Dialogue, land in repo main so the agent with the Sunset Punch directives/file can grab it and attach it to the video at the start.",
+    "Dialogue is 107.52s vs 90s improved cut: attaching agent aligns/trims per its directives; do not assume a start offset, first speech ASR at 1.84s, last speech ends 104.61s, tail silence to 107.52s.",
+    "Exact owner file, unmodified. Normalize in the mix (measured -25.16 LUFS, target about -14 LUFS delivery), keep this master untouched.",
+    "Voice context: single-voice Cape Jones monologue recapping his day (town/dancing/nightclub, flew to sunset, rooftop flex/Tai Chi/meditation levitating, moves, wrist rocket malfunction at end). No other speaker apparent in ASR. Write no response lines to anything not said here (voice context law).",
+    "Transcript is ASR draft (faster-whisper small); verify uncertain phrases by ear before subtitles."
+  ],
+  "transcript_files": [
+    "transcript.txt",
+    "transcript.srt",
+    "transcript.json"
+  ],
+  "status": "LANDED for attach; attach/mix pending the Sunset Punch agent"
+}

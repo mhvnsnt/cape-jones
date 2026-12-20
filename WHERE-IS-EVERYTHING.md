@@ -27,6 +27,7 @@ verification `c4cde47d416b` (head moves as lanes land; paths below are stable).
 | Immortal Kombat correct-cuts inventory + disapproved v4 label | `production/immortal-kombat-correct-cuts-20261220/` | inventory | `2dbd839db916` |
 | Ep1 2D rough cut v1 + report | `production/ep01-2d/` | rough | — |
 | Sunset Punch improved rigs/cards (90s mp4, CJ-01..30 cards) | `sunset-punch-improved-20261220/` | pending verdict | `d78ab1d2754e` |
+| Sunset Punch Dialogue (owner wav 107.52s + manifest/ASR transcript, attach pending) | `sunset-punch-improved-20261220/dialogue/` | landed for attach | see dialogue/manifest.json |
 | BROTHERMAN introduces AfroBeatz v5 (mp4) | `production/scenes/afrobeatz-intro-v5/` | APPROVED Dec 20 12:56 CST | `f5cae500a6d2` |
 | BROTHERMAN introduces AfroBeatz v4 (mp4, test clip) | `production/scenes/afrobeatz-intro-v4/` | SUPERSEDED by v5 | `f52fbf6d5980` |
 | BROTHERMAN "this used to be me" scene + locked voice weights chunks | `production/2d-parking-lot/brotherman-fla/photo-gag-this-used-to-be-me/` | APPROVED scene+voice | `c985eb60d7e7` |
