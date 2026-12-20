@@ -451,3 +451,5 @@ Wrestlers, rivals, Ep4/5 history + match, 2D BROTHERMAN vs 3D Pantera, WWE 2K26/
 
 ## NO WINDOW CROP LAW (Mars, 2026-12-20 15:49 CST, standing forever)
 Pantera all6 no-crop clip APPROVED. Never put a window crop / square-crop window around ANY model ever, in any scene or anything — we already have clean alphas, use the clean alpha, full model in scene, no invisible window cropping body parts. Eye-check edges before showing. See NO-WINDOW-CROP-LAW-20261220.md.
+
+- NO RECTANGLE-BAND PIECES LAW (owner Dec 20 2026 15:32 CST): FLA pieces are never rectangular polygon bands intersected with figure alpha; that puts static cropped limb art inside torso/pelvis and rotating the limb leaves duplicate cropped arms at every angle. Pieces are exclusive anatomical segmentation (every pixel exactly one piece, bone-capsule signed distance from measured joints), shaped cuts along joint bisectors, ball-socket caps filled from own pixels never copied neighbour art, gate asserts base overlap 0 and torso/pelvis contain 0 limb pixels, arms-up no-stubs proof every angle. Industry standard only, no lazy amateur shortcuts, never make owner repeat this.

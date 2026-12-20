@@ -82,3 +82,5 @@ contents API. A truncated tree listing is not proof of absence.
 
 - BROTHERMAN angle/fighting FLA pack (side/3-4/back, Hogan moves proof vs Pantera King): `production/2d-parking-lot/brotherman-fla/angles-fighting/` NOT APPROVED pending verdict Dec 20 2026.
 | Dancers wardrobe cuts/trope | `production/dancers-side-stories/wardrobe/` | NOT APPROVED pending verdict |
+
+- BROTHERMAN angle/fighting FLA pack v2 CLEAN (exclusive segmentation, no duplicate cropped arms, supersedes angles-fighting v1): `production/2d-parking-lot/brotherman-fla/angles-clean-v2/` NOT APPROVED pending verdict Dec 20 2026.

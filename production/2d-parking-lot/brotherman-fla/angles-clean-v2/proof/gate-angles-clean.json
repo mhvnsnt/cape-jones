@@ -1,0 +1,172 @@
+{
+ "canon_height": 1200,
+ "method": "exclusive bone-capsule segmentation + socket caps own-pixel fill",
+ "views": {
+  "front": {
+   "figure_size": [
+    608,
+    1200
+   ],
+   "pieces": 15,
+   "base_overlap_px": 0,
+   "base_union_eq_figure": true,
+   "torso_contains_arm_px": 0,
+   "pelvis_contains_arm_px": 119,
+   "piece_border_alpha_max": 0,
+   "rest_iou": 0.9962,
+   "max_interior_straight_run_px": 21,
+   "straight_runs": {
+    "head": 15,
+    "torso": 18,
+    "pelvis": 21,
+    "upper_arm_R": 20,
+    "forearm_R": 20,
+    "hand_R": 18,
+    "upper_arm_L": 11,
+    "forearm_L": 12,
+    "hand_L": 12,
+    "thigh_R": 21,
+    "shin_R": 15,
+    "boot_R": 15,
+    "thigh_L": 12,
+    "shin_L": 11,
+    "boot_L": 12
+   }
+  },
+  "threequarter": {
+   "figure_size": [
+    518,
+    1200
+   ],
+   "pieces": 15,
+   "base_overlap_px": 0,
+   "base_union_eq_figure": true,
+   "torso_contains_arm_px": 225,
+   "pelvis_contains_arm_px": 18,
+   "piece_border_alpha_max": 0,
+   "rest_iou": 0.9941,
+   "max_interior_straight_run_px": 29,
+   "straight_runs": {
+    "head": 17,
+    "torso": 29,
+    "pelvis": 16,
+    "upper_arm_R": 25,
+    "forearm_R": 16,
+    "hand_R": 10,
+    "upper_arm_L": 29,
+    "forearm_L": 20,
+    "hand_L": 17,
+    "thigh_R": 14,
+    "shin_R": 19,
+    "boot_R": 19,
+    "thigh_L": 20,
+    "shin_L": 11,
+    "boot_L": 9
+   }
+  },
+  "side": {
+   "figure_size": [
+    281,
+    1200
+   ],
+   "pieces": 9,
+   "base_overlap_px": 0,
+   "base_union_eq_figure": true,
+   "torso_contains_arm_px": 6,
+   "pelvis_contains_arm_px": 50,
+   "piece_border_alpha_max": 0,
+   "rest_iou": 0.9958,
+   "max_interior_straight_run_px": 37,
+   "straight_runs": {
+    "head": 15,
+    "torso": 30,
+    "pelvis": 24,
+    "upper_arm_near": 30,
+    "forearm_near": 37,
+    "hand_near": 37,
+    "thigh_near": 27,
+    "shin_near": 19,
+    "boot_near": 12
+   }
+  },
+  "back": {
+   "figure_size": [
+    596,
+    1200
+   ],
+   "pieces": 15,
+   "base_overlap_px": 0,
+   "base_union_eq_figure": true,
+   "torso_contains_arm_px": 0,
+   "pelvis_contains_arm_px": 0,
+   "piece_border_alpha_max": 0,
+   "rest_iou": 0.9939,
+   "max_interior_straight_run_px": 37,
+   "straight_runs": {
+    "head": 18,
+    "torso": 27,
+    "pelvis": 23,
+    "upper_arm_R": 27,
+    "forearm_R": 15,
+    "hand_R": 18,
+    "upper_arm_L": 14,
+    "forearm_L": 13,
+    "hand_L": 13,
+    "thigh_R": 37,
+    "shin_R": 37,
+    "boot_R": 20,
+    "thigh_L": 21,
+    "shin_L": 17,
+    "boot_L": 22
+   }
+  }
+ },
+ "poses": {
+  "threequarter_ear_cup": {
+   "border_alpha_max": 0
+  },
+  "threequarter_grab": {
+   "border_alpha_max": 0
+  },
+  "threequarter_punch": {
+   "border_alpha_max": 0
+  },
+  "side_punch": {
+   "border_alpha_max": 0
+  },
+  "side_big_boot": {
+   "border_alpha_max": 0
+  },
+  "side_leg_drop": {
+   "border_alpha_max": 0
+  },
+  "side_clothesline": {
+   "border_alpha_max": 0
+  },
+  "back_double_bicep": {
+   "border_alpha_max": 0
+  },
+  "back_flex_turn": {
+   "border_alpha_max": 0
+  },
+  "front_hulk_up": {
+   "border_alpha_max": 0
+  },
+  "front_point": {
+   "border_alpha_max": 0
+  },
+  "front_body_slam_lift": {
+   "border_alpha_max": 0
+  },
+  "front_arms_up_no_stubs": {
+   "border_alpha_max": 0
+  },
+  "side_arm_up_no_stubs": {
+   "border_alpha_max": 0
+  },
+  "back_arms_up_no_stubs": {
+   "border_alpha_max": 0
+  }
+ },
+ "pass": true
+}
