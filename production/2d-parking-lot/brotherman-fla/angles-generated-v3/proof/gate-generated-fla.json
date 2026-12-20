@@ -1,0 +1,99 @@
+{
+ "pass": true,
+ "method": "generated FLA sheet pieces, flood-fill clean alpha, measured pivot fit; zero procedural/painted pieces in replaced set",
+ "pose_border_alpha_max": 0,
+ "pieces": {
+  "torso": {
+   "source": "generated_fla_sheet",
+   "scale": 0.1972,
+   "border_alpha_max": 0,
+   "alpha_px": 55985,
+   "sha256": "c3c1f083d623c8e1d0dae640c78583de474202f4e453eee771eaddba1060c4d2"
+  },
+  "pelvis": {
+   "source": "generated_fla_sheet",
+   "scale": 0.6228,
+   "border_alpha_max": 0,
+   "alpha_px": 34606,
+   "sha256": "220e4b1d1d3592bba5ba9ca939de6fdee81476e0e3f907a053df12fc2d36b2d1"
+  },
+  "upper_arm_near": {
+   "source": "generated_fla_sheet",
+   "scale": 0.7985,
+   "border_alpha_max": 0,
+   "alpha_px": 55490,
+   "sha256": "aef36211c2da0fa412d946ffa4b5322571e0caa5eacb10936ddadc415e364c9e"
+  },
+  "forearm_near": {
+   "source": "generated_fla_sheet",
+   "scale": 0.4378,
+   "border_alpha_max": 0,
+   "alpha_px": 12310,
+   "sha256": "42d18e5c076b064387fc657fdf87e121ed2927854a5baa0daec416b415ee454b"
+  },
+  "hand_near": {
+   "source": "generated_fla_sheet",
+   "scale": 0.4232,
+   "border_alpha_max": 0,
+   "alpha_px": 8285,
+   "sha256": "3ceb62a4df0d9c695dff1f36affc471171786bbb6ad9a13972d896a35c495fb5"
+  },
+  "thigh_near": {
+   "source": "generated_fla_sheet",
+   "scale": 0.5866,
+   "border_alpha_max": 0,
+   "alpha_px": 43211,
+   "sha256": "79a809b35c8ac459c1dbd46eda273a5e1e559b54d754b249cbb89a8db0d827a8"
+  },
+  "upper_arm_far": {
+   "source": "generated_fla_sheet_far_shaded_clone",
+   "scale": 0.7985,
+   "border_alpha_max": 0,
+   "alpha_px": 55490,
+   "sha256": "952338e7146567c20531122a2f8e9124f81829599c48bfc827c0edeb0dced427"
+  },
+  "forearm_far": {
+   "source": "generated_fla_sheet_far_shaded_clone",
+   "scale": 0.4378,
+   "border_alpha_max": 0,
+   "alpha_px": 12310,
+   "sha256": "c2fde175dcb0dba1c7a39cfe897447713b44168da8610dd32a4df1f6f9eeebe3"
+  },
+  "hand_far": {
+   "source": "generated_fla_sheet_far_shaded_clone",
+   "scale": 0.4232,
+   "border_alpha_max": 0,
+   "alpha_px": 8285,
+   "sha256": "7e77dad3fec13511a10be8a2b376cbdc6d67660a5efea3dcb03508e0d38cd0b7"
+  },
+  "thigh_far": {
+   "source": "generated_fla_sheet_far_shaded_clone",
+   "scale": 0.5866,
+   "border_alpha_max": 0,
+   "alpha_px": 43211,
+   "sha256": "6dd3b71412a3d7610046a2d87396476aa881f4934c2abc19f2ab101f00491f77"
+  },
+  "head": {
+   "source": "turnaround_source_art_segmented",
+   "sha256": "04138b5d3682176d972e148e70c1bee1bc1c5a79c76f07ca64fac0776f829303"
+  },
+  "shin_near": {
+   "source": "turnaround_source_art_segmented",
+   "sha256": "07e040376f542e34a8637687c1d3051ef4b7b6acea6456180e73632865486d15"
+  },
+  "shin_far": {
+   "source": "turnaround_source_art_segmented",
+   "sha256": "66145aebfefd5d1ebbb9e72c92958b2b52a6651626e005eb31ec4085d87e65f6"
+  },
+  "boot_near": {
+   "source": "turnaround_source_art_segmented",
+   "sha256": "02ac4c577101bfe74e10c28490a4339c85845bb2080ab682a458bac6376f864b"
+  },
+  "boot_far": {
+   "source": "turnaround_source_art_segmented",
+   "sha256": "f5a0ab394a631f7a678f7bb2638a18ffd4caf93dd791044a0d038fb4b12653be"
+  }
+ },
+ "procedural_pieces_remaining_side": [],
+ "note": "head/shin/boot are turnaround source-art segmented (not procedural); far arm/thigh are shaded clones of generated near pieces, labelled derived"
+}

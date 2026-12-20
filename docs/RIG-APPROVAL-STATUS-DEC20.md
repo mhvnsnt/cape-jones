@@ -101,3 +101,5 @@ Jerome rig v1/v2 render; dancers rig v3/v4; cold-open upgraded cut
 ## Update Dec20 17:49 CST - arms-front APPROVED
 - Dancers arms-front sweep APPROVED; ARMS-FRONT/ANATOMICAL LAYERING LAW all rigs (docs/ARMS-FRONT-LAYER-LAW.md). Behind only authored reason.
 - Ep1 audit docs/story/EP01-APPROVED-CUTS-AUDIT-DEC20.md, next-scene proof pending verdict.
+
+- BROTHERMAN angles-generated-v3 side generated FLA pieces (generated exploded sheet torso/pelvis/arm/forearm/fist/thigh, gate PASS, no-shortcuts gate PASS): NOT APPROVED pending owner verdict Dec 20 2026 17:50 CST. Angles-clean-v2 side procedural/painted pieces superseded. Approved v16 front remains default.

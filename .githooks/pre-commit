@@ -5,3 +5,6 @@ python3 tools/rig/permanent_lock_gate.py \
   production/characters/afrobeatz/rig-v7/proof/gate-v7.json \
   production/characters/jerome/rig-v3/proof/gate-v3-nocrop.json \
   production/2d-parking-lot/brotherman-fla/full-gp-v17/proof/gate-v17.json || exit 1
+# No-shortcuts (owner Dec20 17:50): generated FLA only, no procedural/painted pieces.
+python3 tools/rig/no_shortcuts_gate.py \
+  production/2d-parking-lot/brotherman-fla/angles-generated-v3/proof/gate-generated-fla.json || exit 1

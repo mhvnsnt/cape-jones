@@ -87,3 +87,5 @@ contents API. A truncated tree listing is not proof of absence.
 | Dancer outfit rigs Chowder inside | `production/dancers-side-stories/outfit-rigs/` | APPROVED Dec20 16:55 CST |
 
 - BROTHERMAN side lower-body clean FLA (pelvis/pants/thigh/forearm/hand complete, no pants hole when arm moves): `production/2d-parking-lot/brotherman-fla/angles-clean-v2/` proof `renders/brotherman-side-lower-clean-proof.mp4` NOT APPROVED pending verdict Dec 20 2026.
+
+- BROTHERMAN side GENERATED FLA pieces (no procedural pills/painted panels): `production/2d-parking-lot/brotherman-fla/angles-generated-v3/` proof `renders/brotherman-side-generated-fla-proof.mp4` NOT APPROVED pending verdict Dec 20 2026. NO-SHORTCUTS LAW `docs/NO-SHORTCUTS-LAW.md`, gate `tools/rig/no_shortcuts_gate.py`.
