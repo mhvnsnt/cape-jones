@@ -1,0 +1,51 @@
+{
+ "border_alpha_max": 0,
+ "pieces": 24,
+ "white_fringe_dark_pieces": {
+  "chain": 0,
+  "eyes_angry": 0,
+  "eyes_closed": 0,
+  "eyes_half": 0,
+  "eyes_wide": 0,
+  "fist_l": 0,
+  "fist_r": 0,
+  "fore_l": 0,
+  "fore_r": 0,
+  "hand_grab": 0,
+  "hand_native_l": 0,
+  "hand_native_r": 0,
+  "hand_open_back": 0,
+  "hand_open_palm": 0,
+  "hand_point": 0,
+  "headband_tails": 0,
+  "mouth_grin": 0,
+  "mouth_o": 0,
+  "mouth_rest": 0,
+  "mouth_shout": 0,
+  "sleeve_l": 0,
+  "sleeve_r": 0
+ },
+ "white_fringe_total": 0,
+ "nose_roi_max_diff_all_swaps": 1,
+ "arm_gap_samples": 0,
+ "arm_samples": 3072,
+ "gold_px_chain_on": 3951,
+ "gold_px_chain_off": 77,
+ "canonical_ink_w_src_px": {
+  "eyes": 76,
+  "mouth": 46,
+  "hand": 54
+ },
+ "fk": "shoulder->elbow->wrist cumulative Euler",
+ "poses": [
+  "idle",
+  "idle_nochain",
+  "rap_point",
+  "rap_open",
+  "grab_mic",
+  "laugh",
+  "shout",
+  "walk"
+ ],
+ "pass": true
+}
