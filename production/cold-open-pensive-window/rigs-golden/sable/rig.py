@@ -107,7 +107,7 @@ SPECS = {
   'neck': dict(parent='upper_torso', joint='neck_base', pivot=[56, 96], z=35,
       joints={'head_base': [56.6, 14.7]}),
   'head': dict(parent='neck', joint='head_base', pivot=[129, 215], z=60,
-      joints={'mouth': [129, 175], 'eye_L': [93, 125], 'eye_R': [165, 125],
+      joints={'mouth': [129, 175], 'eye_L': [96, 126], 'eye_R': [159, 126],
               'hair_back': [129, 45], 'hair_front': [129, 12]}),
   'back_hair': dict(parent='head', joint='hair_back', pivot=[126, 60], z=5, joints={}),
   'front_hair': dict(parent='head', joint='hair_front', pivot=[113, 30], z=70, joints={}),
@@ -143,8 +143,10 @@ SPECS = {
   'gesture': dict(pivot=[20, 66], dir=[58, -42], scale=0.76)},
  mouth_swaps={k: dict(pivot=[49, 40], scale=0.54)
               for k in ('rest', 'A', 'O', 'E', 'U', 'FV')},
- eye_swaps={k: dict(pivot=[53, 42], scale=0.50)
-            for k in ('open', 'closed', 'wink', 'side')},
+ eye_swaps={'open': dict(pivot=[54, 57], scale=0.54),
+            'closed': dict(pivot=[61, 59], scale=0.54),
+            'wink': dict(pivot=[63, 52], scale=0.54),
+            'side': dict(pivot=[43, 55], scale=0.54)},
  underlaps={
   'waist': dict(piece='upper_torso', r=52, color=[196, 128, 84]),
   'shoulder_L': dict(piece='upper_arm_L', r=22, color=[196, 128, 84]),
