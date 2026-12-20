@@ -37,4 +37,4 @@ not Chowder.
   three panels; blotches sit on the same guides, body moves.
 - `zoom-sable-torso-moving.jpg`
 
-NOT APPROVED pending owner verdict.
+APPROVED owner Dec 20 16:30 CST: pattern scale + movement saved as Sable default (any colour/pattern replacement on her cuts, same as Velvet/Roxie). Traverse motion is test-only, NOT an approved walk: fast/stiff, improve dancer walks going forward.

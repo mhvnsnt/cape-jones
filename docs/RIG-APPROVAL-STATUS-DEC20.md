@@ -69,3 +69,12 @@ Jerome rig v1/v2 render; dancers rig v3/v4; cold-open upgraded cut
 - Chowder outfit texture ATTACHED TO MODEL default always for Sable/Velvet/Roxie (SPEC chowder_outfit default=True, render_character auto screen-space pattern any canvas, outfit-masked; chowder=False owner-order opt-out only). Never re-attach per scene.
 
 - BROTHERMAN angles-fighting pack (side/threequarter/back/fighting FLA, canonical 1200px, dual overlays, Hogan moves proof): NOT APPROVED pending owner verdict Dec 20 2026 14:48 CST. Path production/2d-parking-lot/brotherman-fla/angles-fighting/. Approved v16 front remains default.
+
+## Update Dec 20 16:30 CST - Sable pattern APPROVED, walks to improve
+- Sable Chowder pattern movement APPROVED (scene-sable-chowder-moving-visible,
+  main 4381093dc255): save blotch step46 scale + screen-fixed movement as her
+  default for any colour/pattern replacement on her outfit cuts, same as
+  Velvet/Roxie perfect. Rosette sizing superseded.
+- Traverse test motion NOT approved as a walk (fast, stiff, weird): improve
+  dancer walks next/going forward. Keep working on rest of stuff.
+- Owner Dec 20 16:30 CST: "Yep that pattern movement is good. You can save that as her pattern scale and pattern movement how we can do when we replace the color or pattern for her cut to her outfits just like how we did with Roxy and Velvet and then that movement that motion was a little weird that might have just been a test motion it was still kind of a little weird we would need to make better walks and that it was a little fast and a little stiff not really a good walk but either way it's good for the test for the movement of the texture and the scale and everything. So it did good on what it did but we need to improve the walks going forward and now we can keep working on the rest of the stuff. This is approved"
