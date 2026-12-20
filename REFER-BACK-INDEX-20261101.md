@@ -1,5 +1,21 @@
 # REFER-BACK INDEX — CHECK BEFORE EVERY FUTURE BUILD, 2026-11-01
 
+## AGENT PING CHECK — every agent, every turn, FIRST (2026-12-20)
+
+Before any work, check `AGENT-PING.md` at the repo root and its ping
+date. If the ping date is newer than the last time you acted on it:
+message Mars in your own chat first (exact template at the top of
+AGENT-PING.md — storage status, local work you have, that you are
+pushing everything into the repos and cleaning your computer, any
+blocker; do not clean silently, your own chat is the only way Mars
+hears from your account), run `python3 scripts/agent-storage-check.py`,
+push all local work into the repos PR-only verified on main, then clean
+only verified duplicates and rebuildables — never sole copies or
+checkpoints — and report back with counts in-repo / needs-Mars-input /
+still-owed. If storage full blocks you, message Mars the exact blocker
+instead of stopping silently.
+
+
 ## Read first, before every build: Cape Jones Standards and Gates (2026-12-20)
 
 Mars approved the highest standards on 2026-12-20. Before building anything, every turn, read:
