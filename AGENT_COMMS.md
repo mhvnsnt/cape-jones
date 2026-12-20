@@ -89,3 +89,9 @@ no response lines to unsaid things (voice context law).
 
 ## 2026-12-20 13:10 CST — Dancers outfits + side stories
 Owner: Chowder fixed + rigs perfected, upgrade rigs, more outfits/FLA swaps same scale/placement/pegging, linework/shadows kept, texture swap any outfit always; scenes Totally Spies x Aqua Teen x SuperEgo, dancers acting spies/detectives, side stories/missions, Scooby/Totally/Ed Edd/Chowder identity mix. Landed production/dancers-side-stories/: outfit_system.py (slots swap, silhouette-identical gate), spy/detective/disco outfits all girls pieces/, identity pattern default every outfit, IDENTITIES.md, Tip Jar Case scene 12s. NOT APPROVED pending owner verdict. Pickup there, approved rigs only.
+
+## Dec 20 lock-hole close (121ebe2c)
+- CORRECTION to scene-lane note: BROTHERMAN v16 DID land (bae5cf2a) and is APPROVED Dec20 12:56; local v15-based socket v16 would have regressed approved point hand, NOT landed.
+- v17 candidate landed production/2d-parking-lot/brotherman-fla/full-gp-v17/ NOT APPROVED: approved v16 + wrist socket, junction bg 0 all 28 pose/sides dense 0, border 0, dev max 2.71%, min margin 97, pieces hash-identical v16.
+- Jerome v3 sensed gate fields landed art unchanged (junction 0, overlap 52, dev 0%).
+- CI rig-gate NOT ACTIVE: gh token scopes gist/read:org/repo no workflow; GitHub App connector 403 integration. Blocker docs/CI-RIG-GATE.md. Pre-commit fixed+active (afrobeatz v7/jerome v3/brotherman v17), gate PASS proof, regressed fixture FAIL.

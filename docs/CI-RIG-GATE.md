@@ -11,8 +11,9 @@ The permanent-lock CI workflow is NOT active on GitHub. Do not claim it is.
   Same token via git push is refused for workflow files for the same reason.
 - Lawful routes tried Dec 20: git-data API (established landing route),
   token scope check (`gh auth status` / `X-OAuth-Scopes`), GitHub App
-  connector route. Result recorded in the landing commit message /
-  AGENT_COMMS. If the App route also refuses, activation needs the owner
+  connector route (Dec 20 attempt: 403 Resource not accessible by
+  integration on PUT .github/workflows/rig-gate.yml). Both lawful routes
+  refused; activation needs the owner
   to grant `workflow` scope once (gh auth refresh -s workflow) or paste
   the yml in the GitHub web UI — one-time, then CI runs every push/PR.
 - Until then enforcement that IS active: `.githooks/pre-commit`
