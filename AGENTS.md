@@ -421,3 +421,5 @@ Before assembling/correcting a rig, Grease Pencil overlay on concept art/turnaro
   above, speed 1.12 m/s, campy selectable only; play-test front+side.
   Full instructions: docs/APPROVED-DEFAULT-WALK.md.
 <!-- /APPROVED-DEFAULT-WALK-2026-12-19 -->
+
+- NO SQUARE CROPS / CLEAN ALPHA / SCALE LAW (owner Dec 19 2026 19:09-19:11 CST): FLA/rig pieces shaped clean alpha only, padded border alpha 0, no square crops, no straight partition cuts visible, no hand-tooled skin circle/pivot caps; tapered underlap hidden under overlap. Gate FAILS border-touching pieces before render, every rig, never regress beneath golden standard. Head/part scale canonical locked, scale only uniform perspective whole body documented; hand view pose-authored, hand under forearm/wrist tape.
