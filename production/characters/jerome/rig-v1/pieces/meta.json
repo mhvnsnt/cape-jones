@@ -1,0 +1,347 @@
+{
+ "pieces": {
+  "head": {
+   "size": [
+    300,
+    369
+   ],
+   "origin": [
+    136,
+    6
+   ],
+   "border_alpha": 0
+  },
+  "torso": {
+   "size": [
+    231,
+    354
+   ],
+   "origin": [
+    152,
+    261
+   ],
+   "border_alpha": 0
+  },
+  "pelvis": {
+   "size": [
+    249,
+    177
+   ],
+   "origin": [
+    154,
+    508
+   ],
+   "border_alpha": 0
+  },
+  "sleeve_r": {
+   "size": [
+    127,
+    256
+   ],
+   "origin": [
+    99,
+    294
+   ],
+   "border_alpha": 0
+  },
+  "sleeve_l": {
+   "size": [
+    146,
+    272
+   ],
+   "origin": [
+    315,
+    276
+   ],
+   "border_alpha": 0
+  },
+  "fore_r": {
+   "size": [
+    100,
+    149
+   ],
+   "origin": [
+    99,
+    486
+   ],
+   "border_alpha": 0
+  },
+  "fore_l": {
+   "size": [
+    111,
+    146
+   ],
+   "origin": [
+    348,
+    489
+   ],
+   "border_alpha": 0
+  },
+  "hand_r": {
+   "size": [
+    105,
+    141
+   ],
+   "origin": [
+    90,
+    571
+   ],
+   "border_alpha": 0
+  },
+  "hand_l": {
+   "size": [
+    123,
+    139
+   ],
+   "origin": [
+    338,
+    571
+   ],
+   "border_alpha": 0
+  },
+  "thigh_r": {
+   "size": [
+    138,
+    263
+   ],
+   "origin": [
+    155,
+    581
+   ],
+   "border_alpha": 0
+  },
+  "thigh_l": {
+   "size": [
+    171,
+    262
+   ],
+   "origin": [
+    248,
+    581
+   ],
+   "border_alpha": 0
+  },
+  "shin_r": {
+   "size": [
+    109,
+    220
+   ],
+   "origin": [
+    176,
+    775
+   ],
+   "border_alpha": 0
+  },
+  "shin_l": {
+   "size": [
+    123,
+    225
+   ],
+   "origin": [
+    320,
+    775
+   ],
+   "border_alpha": 0
+  },
+  "shoe_r": {
+   "size": [
+    183,
+    107
+   ],
+   "origin": [
+    107,
+    934
+   ],
+   "border_alpha": 0
+  },
+  "shoe_l": {
+   "size": [
+    127,
+    118
+   ],
+   "origin": [
+    352,
+    943
+   ],
+   "border_alpha": 0
+  },
+  "glasses": {
+   "size": [
+    166,
+    87
+   ],
+   "origin": [
+    181,
+    171
+   ],
+   "border_alpha": 0
+  },
+  "cross": {
+   "size": [
+    109,
+    201
+   ],
+   "origin": [
+    212,
+    252
+   ],
+   "border_alpha": 0
+  },
+  "mouth_rest": {
+   "size": [
+    95,
+    76
+   ],
+   "origin": [
+    217,
+    214
+   ],
+   "border_alpha": 0
+  },
+  "mouth_grill": {
+   "size": [
+    251,
+    146
+   ],
+   "origin": [
+    -5,
+    -10
+   ],
+   "border_alpha": 0
+  },
+  "mouth_talk": {
+   "size": [
+    186,
+    126
+   ],
+   "origin": [
+    30,
+    4
+   ],
+   "border_alpha": 0
+  },
+  "mouth_laugh": {
+   "size": [
+    261,
+    153
+   ],
+   "origin": [
+    -10,
+    -13
+   ],
+   "border_alpha": 0
+  },
+  "fist_r": {
+   "size": [
+    133,
+    121
+   ],
+   "origin": [
+    90,
+    571
+   ],
+   "border_alpha": 0,
+   "derived": "native hand knuckle crop"
+  },
+  "point_r": {
+   "size": [
+    189,
+    161
+   ],
+   "origin": [
+    90,
+    571
+   ],
+   "border_alpha": 0,
+   "derived": "native hand rotated, fingers lead"
+  },
+  "fist_l": {
+   "size": [
+    151,
+    120
+   ],
+   "origin": [
+    338,
+    571
+   ],
+   "border_alpha": 0,
+   "derived": "native hand knuckle crop"
+  },
+  "point_l": {
+   "size": [
+    191,
+    179
+   ],
+   "origin": [
+    338,
+    571
+   ],
+   "border_alpha": 0,
+   "derived": "native hand rotated, fingers lead"
+  }
+ },
+ "pivots": {
+  "head": [
+   262,
+   285
+  ],
+  "shoulder_r": [
+   160,
+   335
+  ],
+  "shoulder_l": [
+   382,
+   325
+  ],
+  "elbow_r": [
+   148,
+   518
+  ],
+  "elbow_l": [
+   405,
+   520
+  ],
+  "wrist_r": [
+   142,
+   602
+  ],
+  "wrist_l": [
+   402,
+   602
+  ],
+  "hip_r": [
+   220,
+   615
+  ],
+  "hip_l": [
+   325,
+   615
+  ],
+  "knee_r": [
+   222,
+   808
+  ],
+  "knee_l": [
+   360,
+   808
+  ],
+  "ankle_r": [
+   225,
+   962
+  ],
+  "ankle_l": [
+   398,
+   968
+  ],
+  "mouth": [
+   263,
+   251
+  ]
+ },
+ "canonical": {
+  "hand_w": 74,
+  "mouth_w": 66,
+  "glasses_w": 122
+ },
+ "status": "NOT APPROVED - concept sheet v3 NOT APPROVED, rig v1 NOT APPROVED, owner verdict pending"
+}

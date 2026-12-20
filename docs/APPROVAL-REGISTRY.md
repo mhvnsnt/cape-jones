@@ -143,3 +143,5 @@ then and his actual canon usable look is nowhere close to that anymore."
 - BROTHERMAN full-GP rig v10 girdle/pec-deltoid stretch belt black fill chin teal removed elbow stretch: 80-90% close approved direction, NOT APPROVED pending owner verdict Dec 19 2026 20:47 CST. Path production/2d-parking-lot/brotherman-fla/full-gp-v10/
 
 - BROTHERMAN full-GP rig v11 shoulder triangle closed mesh behind torso clavicle blue removed: NOT APPROVED pending owner verdict Dec 19 2026 21:40 CST. Path production/2d-parking-lot/brotherman-fla/full-gp-v11/
+
+- Jerome locked sheet v3 concept: NOT APPROVED, owner verdict pending. Rig v1 (25 shaped clean-alpha pieces, dual GP overlays, canonical swaps, idle/talk/laugh/point/walk): NOT APPROVED pending verdict, built Dec 19 22:18 CST owner order. Path production/characters/jerome/rig-v1/
