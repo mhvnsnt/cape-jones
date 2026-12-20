@@ -1,0 +1,21 @@
+{
+ "scene": "cape-jones-dance-20261220.tnz",
+ "frames": 36,
+ "fps": 24,
+ "columns": [
+  "Cape_Back_Main",
+  "Leg_Front",
+  "Leg_Back_GRAFTED",
+  "Arm_Front_L",
+  "Arm_Back_R",
+  "Pelvis",
+  "Cape_Collar",
+  "Torso_Chest",
+  "Belt_Overlay",
+  "Neck",
+  "Head_Front",
+  "Mouth"
+ ],
+ "peg_hierarchy": "Camera1 / Table(root,bob) -> Col1..Col12 (arm/leg/head pivots via center)",
+ "mouth_substitution": "Mouth_Smile f0-11, Mouth_Open f12-23, Mouth_Smile f24-35"
+}
