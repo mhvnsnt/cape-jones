@@ -101,3 +101,6 @@ Gate (FAIL blocks showing/landing):
 Applies to every character rig and model hand swap; no regressing to
 landmark/fraction anchoring.
 5. Hand pivot at its cut-end tip, never palm centroid: centroid pivot pinwheels and swings wrist stub out (owner Dec 20 10:13 CST).
+
+## Permanent lock gate (owner Dec 20 10:15 CST)
+tools/rig/permanent_lock_gate.py + docs/rig-lock-registry.json + CI .github/workflows/rig-gate.yml + .githooks/pre-commit. Fails crop window (border alpha), wrist not flush (junction bg, overlap), hand scale deviation >3% (baby hands). Jerome wrist connection is the standard. Method docs/PERMANENT-LOCK-METHOD.md.

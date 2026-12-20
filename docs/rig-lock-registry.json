@@ -1,0 +1,7 @@
+{"locked_rules":[
+ {"id":"no-crop-window","owner":"2026-12-19 00:49, 2026-12-20 00:47/00:48/10:14 CST","rule":"Never crop/clip window around clean-alpha rig/character/anything unless owner says. Full-canvas alpha, border alpha 0 asserted before render, scene frame only bounds."},
+ {"id":"wrist-flush-jerome-standard","owner":"2026-12-20 10:03/10:13/10:14/10:15 CST","rule":"Wrist pivot at sensed forearm distal centroid (cut end), hand prox centroid on forearm centerline, overlap >=8 src px under forearm, junction background 0 every pose. Jerome wrists = standard (good, flush, cleanest). No pinwheel pivot high on hand."},
+ {"id":"hand-scale-canonical","owner":"2026-12-20 10:10/10:15 CST","rule":"Per-type canonical prox-dist hand length vs native hand, deviation <=3% FAIL. One ink-width canonical for all hand types banned (baby hands)."}],
+ "thresholds":{"hand_scale_deviation_max_pct":3.0,"wrist_overlap_min_src_px":8.0,"junction_bg_max":0,"border_alpha_max":0},
+ "enforcement":["AGENTS.md law","docs/UNIVERSAL-RIG-GATE.md","tools/rig/permanent_lock_gate.py asserted in builds",".github/workflows/rig-gate.yml CI",".githooks/pre-commit"],
+ "method":"docs/PERMANENT-LOCK-METHOD.md"}

@@ -1,0 +1,16 @@
+name: rig-gate
+on: [push, pull_request]
+jobs:
+  permanent-lock:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: {python-version: "3.12"}
+      - run: pip install pillow numpy
+      - name: Permanent lock gate (crop window / wrist flush / hand scale)
+        run: |
+          shopt -s globstar nullglob
+          gates=(production/**/gate*.json)
+          scenes=(production/scenes/**/build_scene.py)
+          python3 tools/rig/permanent_lock_gate.py "${gates[@]}" $(for s in "${scenes[@]}"; do echo --scene "$s"; done)

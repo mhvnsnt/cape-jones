@@ -427,3 +427,5 @@ Before assembling/correcting a rig, Grease Pencil overlay on concept art/turnaro
 - NO CROP WINDOW (owner Dec 20 00:47-00:48 CST): never crop/clip a rig or anything unless owner says so. Clean-alpha characters render full-canvas alpha in every scene, border-alpha-0 gate, scene frame only bounds.
 
 - NO CROP WINDOW LAW (owner Dec 20 10:14 CST, ~100th time): never square/invisible crop window, clip rect or character box around any clean-alpha character/rig ever unless owner says so; oversized full-canvas alpha, border 0 margin>=40 asserted every frame, whole layer fit scene. Gate tools/rig/no_crop_window_gate.py, law docs/NO-CROP-WINDOW-LAW.md. Jerome wrists = flush wrist standard all characters.
+
+- PERMANENT LOCK (owner Dec 20 10:15 CST): never-repeat rules locked same session at law+registry+executable gate+CI+precommit (docs/PERMANENT-LOCK-METHOD.md). Locked: NO CROP WINDOW ever unless owner says; WRIST FLUSH Jerome standard (sensed forearm centroid pivot at cut end, overlap>=8, junction bg 0); HAND SCALE per-type canonical deviation <=3%, baby hands FAIL. Gate tools/rig/permanent_lock_gate.py must pass before showing/landing any rig/scene.

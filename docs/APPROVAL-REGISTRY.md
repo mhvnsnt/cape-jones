@@ -177,3 +177,5 @@ then and his actual canon usable look is nowhere close to that anymore."
 - BROTHERMAN full-GP rig v15 wrist sensed-centroid +5 toward center hands centered/scaled per-type length: NOT APPROVED pending owner verdict Dec 20 2026 10:10 CST. Path production/2d-parking-lot/brotherman-fla/full-gp-v15/
 
 - AfroBeatz rig v7: NOT APPROVED candidate pending verdict Dec 20 2026 10:03 CST (wrist attachment sensed centroid standard universal, junction band bg 0 all poses, face v5 approved exact, chain unchanged). Path production/characters/afrobeatz/rig-v7/
+
+- Scene BROTHERMAN introduces AfroBeatz v4 (Dec 20 2026 10:15 CST): baby hands/wrists not flush fixed, BROTHERMAN v15 wrist-centered + AfroBeatz v7 wrist-flush Jerome standard, no crop window, draft song voice kept, permanent lock gate/CI/precommit landed. Supersedes intro v3. NOT APPROVED pending owner verdict. Path production/scenes/afrobeatz-intro-v4/
