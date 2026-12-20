@@ -59,5 +59,166 @@
   ],
   "rule": "oversized full-canvas alpha, assert border 0 margin>=40 before composite, whole layer fit scene frame, never negative paste, never character box/clip rect"
  },
- "pass": true
+ "pass": true,
+ "border_alpha_max": 0,
+ "hand_standard": {
+  "hand_r": {
+   "len": 116,
+   "canon": 116.0,
+   "deviation_pct": 0.0,
+   "note": "native hand, no swap/rescale in rig; canonical = sensed native length"
+  },
+  "hand_l": {
+   "len": 116,
+   "canon": 116.0,
+   "deviation_pct": 0.0,
+   "note": "native hand, no swap/rescale in rig; canonical = sensed native length"
+  }
+ },
+ "wrist_attachment": {
+  "idle_r": {
+   "junction_bg": 0,
+   "junction_samples": 45,
+   "band_halfwidth_src_px": 12,
+   "overlap_src_px": 52.0
+  },
+  "idle_l": {
+   "junction_bg": 0,
+   "junction_samples": 45,
+   "band_halfwidth_src_px": 13,
+   "overlap_src_px": 52.0
+  },
+  "talk_r": {
+   "junction_bg": 0,
+   "junction_samples": 45,
+   "band_halfwidth_src_px": 12,
+   "overlap_src_px": 52.0
+  },
+  "talk_l": {
+   "junction_bg": 0,
+   "junction_samples": 45,
+   "band_halfwidth_src_px": 13,
+   "overlap_src_px": 52.0
+  },
+  "laugh_r": {
+   "junction_bg": 0,
+   "junction_samples": 45,
+   "band_halfwidth_src_px": 12,
+   "overlap_src_px": 52.0
+  },
+  "laugh_l": {
+   "junction_bg": 0,
+   "junction_samples": 45,
+   "band_halfwidth_src_px": 13,
+   "overlap_src_px": 52.0
+  },
+  "raise_r": {
+   "junction_bg": 0,
+   "junction_samples": 45,
+   "band_halfwidth_src_px": 12,
+   "overlap_src_px": 52.0
+  },
+  "raise_l": {
+   "junction_bg": 0,
+   "junction_samples": 45,
+   "band_halfwidth_src_px": 13,
+   "overlap_src_px": 52.0
+  },
+  "walk_r_r": {
+   "junction_bg": 0,
+   "junction_samples": 45,
+   "band_halfwidth_src_px": 12,
+   "overlap_src_px": 52.0
+  },
+  "walk_r_l": {
+   "junction_bg": 0,
+   "junction_samples": 45,
+   "band_halfwidth_src_px": 13,
+   "overlap_src_px": 52.0
+  },
+  "walk_l_r": {
+   "junction_bg": 0,
+   "junction_samples": 45,
+   "band_halfwidth_src_px": 12,
+   "overlap_src_px": 52.0
+  },
+  "walk_l_l": {
+   "junction_bg": 0,
+   "junction_samples": 45,
+   "band_halfwidth_src_px": 13,
+   "overlap_src_px": 52.0
+  },
+  "arms_up_r": {
+   "junction_bg": 0,
+   "junction_samples": 45,
+   "band_halfwidth_src_px": 12,
+   "overlap_src_px": 52.0
+  },
+  "arms_up_l": {
+   "junction_bg": 0,
+   "junction_samples": 45,
+   "band_halfwidth_src_px": 13,
+   "overlap_src_px": 52.0
+  },
+  "arms_out_r": {
+   "junction_bg": 0,
+   "junction_samples": 45,
+   "band_halfwidth_src_px": 12,
+   "overlap_src_px": 52.0
+  },
+  "arms_out_l": {
+   "junction_bg": 0,
+   "junction_samples": 45,
+   "band_halfwidth_src_px": 13,
+   "overlap_src_px": 52.0
+  }
+ },
+ "wrist_sense": {
+  "r": {
+   "forearm_distal_centroid_front": [
+    141.2,
+    621.5
+   ],
+   "forearm_distal_width": 46,
+   "hand_prox_centroid_front": [
+    143.1,
+    580.5
+   ],
+   "hand_prox_width": 40,
+   "wrist_pivot_front": [
+    142,
+    598
+   ],
+   "pivot_offset_from_forearm_distal": [
+    0.8,
+    -23.5
+   ],
+   "hand_len_native": 116,
+   "hand_ink_w": 57,
+   "overlap_src_px": 52.0
+  },
+  "l": {
+   "forearm_distal_centroid_front": [
+    433.5,
+    621.4
+   ],
+   "forearm_distal_width": 50,
+   "hand_prox_centroid_front": [
+    434.1,
+    580.6
+   ],
+   "hand_prox_width": 61,
+   "wrist_pivot_front": [
+    438,
+    598
+   ],
+   "pivot_offset_from_forearm_distal": [
+    4.5,
+    -23.4
+   ],
+   "hand_len_native": 116,
+   "hand_ink_w": 72,
+   "overlap_src_px": 52.0
+  }
+ }
 }
