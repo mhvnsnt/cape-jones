@@ -246,3 +246,5 @@ angle/cape tucked (regenerate), generated cowl near-black vs approved purple,
 back belt-plate cleanup. Velvet/Roxie/Sable/AfroBeatz front-only approved,
 7 directions missing each; Jerome front pending verdict, 7 missing.
 BROTHERMAN directions are parent lane, untouched here.
+
+- BROTHERMAN universal-8dir Dec20 19:25 CST: owner approved side v8 "perfect perfect", ordered 8 directions one universal rig (front v16 approved, 3Q front R, side R v8 approved, 3Q back R, back, 3Q back L, side L, 3Q front L) Gumball/Foster standard for BROTHERMAN/Cape Jones/all cast. Mirror = VERTICAL axis baked, near/far swap, no runtime negative scale, chest text readable. Generated FLA 3Q/back sheets assembled measured, GP dual overlays, both feet every direction, white tape flush, gate border0 PASS. New dirs NOT APPROVED pending verdict. Path production/2d-parking-lot/brotherman-fla/universal-8dir/

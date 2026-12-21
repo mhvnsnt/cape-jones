@@ -131,3 +131,5 @@ angle/cape tucked (regenerate), generated cowl near-black vs approved purple,
 back belt-plate cleanup. Velvet/Roxie/Sable/AfroBeatz front-only approved,
 7 directions missing each; Jerome front pending verdict, 7 missing.
 BROTHERMAN directions are parent lane, untouched here.
+
+- BROTHERMAN universal-8dir 8-direction rig: front v16 APPROVED, side-right v8 APPROVED perfect Dec20 19:25 CST; 3Q-front-right/3Q-back-right/back generated FLA + baked vertical-axis mirrors (side-left from v8) NOT APPROVED pending owner verdict. Mirror rule vertical axis baked, near/far swap, text readable, no runtime negative scale.

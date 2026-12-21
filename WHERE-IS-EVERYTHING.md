@@ -117,3 +117,5 @@ angle/cape tucked (regenerate), generated cowl near-black vs approved purple,
 back belt-plate cleanup. Velvet/Roxie/Sable/AfroBeatz front-only approved,
 7 directions missing each; Jerome front pending verdict, 7 missing.
 BROTHERMAN directions are parent lane, untouched here.
+
+- BROTHERMAN universal 8-direction rig (front v16 APPROVED, side R v8 APPROVED perfect, 3Q/back generated FLA, left dirs baked vertical-axis mirrors, GP overlays, turntable proof, gate PASS): `production/2d-parking-lot/brotherman-fla/universal-8dir/` proof `renders/brotherman-8dir-turntable-proof.mp4` new dirs NOT APPROVED pending verdict Dec 20 2026.

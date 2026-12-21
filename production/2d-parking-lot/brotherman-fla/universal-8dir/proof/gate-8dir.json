@@ -1,0 +1,149 @@
+{
+ "pass": true,
+ "mirror_rule": "flip across VERTICAL axis, baked pieces, near/far swap, no runtime negative scale",
+ "approved_sources": {
+  "front": "BROTHERMAN v16 APPROVED",
+  "side-right": "BROTHERMAN side v8 APPROVED perfect Dec20 19:25 CST"
+ },
+ "new_directions_status": "3q-front-right,3q-back-right,back generated FLA assembled; left dirs baked mirrors; NOT APPROVED pending owner verdict",
+ "directions": {
+  "01-front": {
+   "border_alpha_max": 0,
+   "bbox": [
+    97,
+    40,
+    801,
+    1459
+   ],
+   "sha256": "8e3144c56d4f494886a8bbab0f5d71892ec49bd3bc62f950a64c7a05c305ab05"
+  },
+  "02-3q-front-right": {
+   "border_alpha_max": 0,
+   "bbox": [
+    252,
+    85,
+    676,
+    1470
+   ],
+   "sha256": "fddce301e3421b46d86ba75403d25d68000ae0e6ffe811dbba1f099adf03c9e4"
+  },
+  "03-side-right": {
+   "border_alpha_max": 0,
+   "bbox": [
+    266,
+    40,
+    633,
+    1459
+   ],
+   "sha256": "9de63d7c2f82f9dc2613a3288299ac76451d723efb59e0d7445b92f27ddfe2c5"
+  },
+  "04-3q-back-right": {
+   "border_alpha_max": 0,
+   "bbox": [
+    200,
+    80,
+    751,
+    1477
+   ],
+   "sha256": "cf4abd63600913cd8afdd0038c1c43dc6181039415b71ffb7c1d30fd441e4297"
+  },
+  "05-back": {
+   "border_alpha_max": 0,
+   "bbox": [
+    220,
+    87,
+    679,
+    1475
+   ],
+   "sha256": "336fe257db55f7c6a2361a5388fceae3acbf201d7af7ccd9010e31e6623cb124"
+  },
+  "06-3q-back-left": {
+   "border_alpha_max": 0,
+   "bbox": [
+    148,
+    80,
+    699,
+    1477
+   ],
+   "sha256": "5a4fd98ac1dd1852050cf2e990afc9c0428eb13c0ff20b34a18eefb2e80ad6c7"
+  },
+  "07-side-left": {
+   "border_alpha_max": 0,
+   "bbox": [
+    266,
+    40,
+    633,
+    1459
+   ],
+   "sha256": "a4ae2ad83e3c7019cf74070f24196c952af14696b8c55303648826af3021ee82"
+  },
+  "08-3q-front-left": {
+   "border_alpha_max": 0,
+   "bbox": [
+    223,
+    85,
+    647,
+    1470
+   ],
+   "sha256": "015d2a29f032c814e2c5e331c46a3a6b04a5807f91c8263cf4437f1d994a4bfa"
+  }
+ },
+ "skeleton": {
+  "neck": [
+   450,
+   300
+  ],
+  "shoulder_n": [
+   560,
+   380
+  ],
+  "shoulder_f": [
+   345,
+   385
+  ],
+  "elbow_n": [
+   600,
+   590
+  ],
+  "elbow_f": [
+   310,
+   595
+  ],
+  "wrist_n": [
+   620,
+   790
+  ],
+  "wrist_f": [
+   295,
+   795
+  ],
+  "waist": [
+   450,
+   700
+  ],
+  "hip_n": [
+   520,
+   810
+  ],
+  "hip_f": [
+   385,
+   810
+  ],
+  "knee_n": [
+   530,
+   1060
+  ],
+  "knee_f": [
+   380,
+   1060
+  ],
+  "ankle_n": [
+   535,
+   1330
+  ],
+  "ankle_f": [
+   375,
+   1330
+  ]
+ }
+}
