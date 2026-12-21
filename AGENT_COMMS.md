@@ -319,3 +319,18 @@ previous cape-jones 8dir pack SUPERSEDED, approved front rig unchanged.
 Owner Cape Jones Ep1 lines, performed to picture, vocal t=0 = title card (end of cold open, says Cape Jones title intro first). Mixed/mastered + raw exact + attach proof landed production/ep01-immortal-qombat/owner-vocal-dec20/ file EP01-Cape-Jones-OWNER-VOCAL-MIXED-MASTERED-starts-at-title-card.wav (chunked, sha in README). Episode agent: reassemble, place t=0 at title-card start of final cut, duck music/SFX, never trim/re-time/synthesize Cape. NOT APPROVED pending owner ear verdict.
 
 - BROTHERMAN belt-restore-dec20 Dec20 23:59 CST: owner caught championship belt front cropped at side. Root cause pelvis belt plate front x850 behind torso front x886 + square-cut belt sliver on torso bottom. Fresh generated FLA torso (clean hem no belt) + pelvis (FULL gold front plate proud of stomach) eye-checked before attach, pre-render gate PASS 5 key poses before render. Other direction side-left baked mirror belt full, back + all 8 angles sheet/turntable. NOT APPROVED pending verdict. Path production/2d-parking-lot/brotherman-fla/belt-restore-dec20/
+
+## EP01 VOCAL + V18 — SAME PAGE PING (Dec 21 02:09 CST)
+Owner vocal DID land: Dec 20 master + raw chunked in
+`production/ep01-immortal-qombat/owner-vocal-dec20/` (a3200608eef7).
+Default Cape Jones voice master (Space Ghost/Batman chain, NOT
+internal monologue, sha256 f5a01669...03cbb, 107.84s) + attach
+script + cue README now in
+`production/ep01-immortal-qombat/owner-vocal-v18-dec21/`.
+Cue: title card fade 27.0s = vocal t=0, no trim/re-time, duck 0.35.
+V17 landed `landing-v17/` (125s, no VO, beats removed).
+V18 landed `landing-v18/` (134.88s, VO attached at 27s using
+Dec 20 master sha 25cee50e, sha256 file 1727162d...e3d3 verified
+read-back + reassembled Dec 21). For V19/V20 swap in the default
+voice master from owner-vocal-v18-dec21. Wrong 69s assembly proof
+superseded. NOT APPROVED pending owner verdict.

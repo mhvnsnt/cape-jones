@@ -37,3 +37,18 @@ Every agent, every account, every turn: check the ping number and date at the to
 Mars, 2026-12-20: separate Muse accounts working in these repos held work and cuts on local storage, storage filled, and work got stuck instead of landing in the repos. This file is the signal that reaches every account through the repos themselves.
 
 Approval: 0/1. This ping does not approve deleting anything beyond verified duplicates and rebuildables as described above.
+
+## EP01 VOCAL + V18 — SAME PAGE PING (Dec 21 02:09 CST)
+Owner vocal DID land: Dec 20 master + raw chunked in
+`production/ep01-immortal-qombat/owner-vocal-dec20/` (a3200608eef7).
+Default Cape Jones voice master (Space Ghost/Batman chain, NOT
+internal monologue, sha256 f5a01669...03cbb, 107.84s) + attach
+script + cue README now in
+`production/ep01-immortal-qombat/owner-vocal-v18-dec21/`.
+Cue: title card fade 27.0s = vocal t=0, no trim/re-time, duck 0.35.
+V17 landed `landing-v17/` (125s, no VO, beats removed).
+V18 landed `landing-v18/` (134.88s, VO attached at 27s using
+Dec 20 master sha 25cee50e, sha256 file 1727162d...e3d3 verified
+read-back + reassembled Dec 21). For V19/V20 swap in the default
+voice master from owner-vocal-v18-dec21. Wrong 69s assembly proof
+superseded. NOT APPROVED pending owner verdict.
