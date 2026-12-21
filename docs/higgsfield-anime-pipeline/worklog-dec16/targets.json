@@ -1,0 +1,97 @@
+[
+ {
+  "repo": "cape-jones",
+  "cls": "both (2D version + 3D version, separate)",
+  "note": "README show repo; root 3d-assets/, blender rigs, donor-fla-rig-pull/, toon-boom-linux/. 2D route for 2D version, 3D previz-only route for 3D version, never merged unless owner says."
+ },
+ {
+  "repo": "dream-girl",
+  "cls": "2D-only",
+  "note": "README: anime show, manga drawings, cutout-puppet exposures; Blender/Tahoma2D/Krita. Generated video = 2D route."
+ },
+ {
+  "repo": "TRIPPEDD-Production-studios-",
+  "cls": "studio-tooling (production hub, 2D-leaning)",
+  "note": "Root production/, tools/, toonboom-re/, docs/. Hub copy of pipeline for all TRIPPEDD shows."
+ },
+ {
+  "repo": "God-Molecule-Show-Studio",
+  "cls": "unknown medium \u2014 verify before generating",
+  "note": "Root src/, index.html, server.ts, ANIMATION-REFERENCE.md; medium not shown in files. Both routes included, neither claimed; owner/agent verify 2D vs 3D from show files first."
+ },
+ {
+  "repo": "God-molecule-production-stage",
+  "cls": "studio-tooling",
+  "note": "Desc: animation and blender tooling; root src/, tools/. Route per show served; generated video 2D-route or 3D-previz only."
+ },
+ {
+  "repo": "TRIPPEDD-Animation-Studio",
+  "cls": "studio-tooling (3D/CGI pipeline)",
+  "note": "README: 3D animation/CGI, mocap retargeting, Blender headless, GLB catalog. Generated video = previz/reference/inserts ONLY here; final real 3D rigs."
+ },
+ {
+  "repo": "wizard-gang-storage",
+  "cls": "studio-tooling (Wizard Gang production assets archive)",
+  "note": "Second-copy archive of Wizard Gang production assets. Pipeline copy kept with production assets; production home elsewhere."
+ },
+ {
+  "repo": "wizard-gang-voice-pipe",
+  "cls": "studio-tooling (voice/TTS for Wizard Gang)",
+  "note": "Chatterbox TTS pipeline. Video pipeline copy for episode assembly timing/dialogue mapping; audio route unchanged."
+ },
+ {
+  "repo": "the-bastard",
+  "cls": "unknown medium \u2014 verify before generating",
+  "note": "README only 'The Bastard \u2014 the show', docs/ only. Both routes included, neither claimed."
+ },
+ {
+  "repo": "Mochiichao-Crystal-Version-2d",
+  "cls": "2D-only",
+  "note": "Root show/, sprite-art/, sprites-bake/, human-characters/. Generated video = 2D route."
+ },
+ {
+  "repo": "Mochiichao-Diamond-Version-2d-fresh-start",
+  "cls": "2D-only (active Mochiichao home)",
+  "note": "Root show/, sprite-art/, sprites-bake/. Generated video = 2D route."
+ },
+ {
+  "repo": "pocket-studio",
+  "cls": "studio-tooling (edit/finishing)",
+  "note": "Mobile timeline editor, ffmpeg final MP4. Assembly end of pipeline: drafts -> picks -> pocket-studio edit."
+ },
+ {
+  "repo": "off-the-top-rope",
+  "cls": "unknown medium \u2014 verify before generating",
+  "note": "README: show built from OTTR books, docs/ only. Both routes included, neither claimed."
+ },
+ {
+  "repo": "mystery-coast-ghosted",
+  "cls": "2D-only",
+  "note": "Hanna-Barbera production template style; docs/, source-material/. Generated video = 2D route."
+ },
+ {
+  "repo": "Grok-Animation-Project",
+  "cls": "studio-tooling (Mochiichao/2D hub)",
+  "note": "Professional animation production hub for Mochiichao and related shows; docs/, pipeline/."
+ },
+ {
+  "repo": "Goodville-Show",
+  "cls": "unknown medium \u2014 verify before generating",
+  "note": "Desc: Goodville animated series, gag family inside TRIPPEDD EP01; root AGENTS/HANDOFF only, medium not shown. Both routes included, neither claimed."
+ },
+ {
+  "repo": "BlairWitch",
+  "cls": "studio-tooling (2D puppet)",
+  "note": "Rig/sheet/puppet creator for 2D puppet animation. Generated frames feed puppet rigs; 2D route."
+ },
+ {
+  "repo": "finish-gate",
+  "cls": "studio-tooling (Mochiichao Ep1 proof gates)",
+  "note": "EP01 finish-gate proof gates/calibration. Pipeline shots must pass these gates; finish-first."
+ },
+ {
+  "repo": "johnny-test-parody",
+  "cls": "unknown medium \u2014 verify before generating",
+  "note": "Parody repo; medium not shown in description, live tree unverified (GitHub 429 during classification). Both routes included, neither claimed."
+ }
+]

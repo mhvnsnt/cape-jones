@@ -1,0 +1,356 @@
+71 ['cape-jones', 'dream-girl', 'TRIPPEDD-Production-studios-', 'God-Molecule-Show-Studio', 'God-molecule-production-stage', 'TRIPPEDD-Animation-Studio', 'wizard-gang-storage', 'wizard-gang-voice-pipe', 'the-bastard', 'SMOKE-MIRROR-S-', 'Mochiichao-Crystal-Version-2d', 'Mochiichao-Diamond-Version-2d-fresh-start', 'Mochiichao-Diamond-Version-2d--mirror', 'Mochiichao-Diamond-Version-2d-public-fork', 'pocket-studio', 'off-the-top-rope', 'mystery-coast-ghosted', 'Grok-Animation-Project', 'Goodville-Show', 'BlairWitch', 'video-fix-tools', 'animation-research-library', 'finish-gate', 'so-real', 'samurai-jack-repo', 'johnny-test-parody', 'toon-mash-studio-archive', 'animation-techniques-archive', 'mochiichao-staging-vault', 'dream-girl-disapproved-art', 'steal-like-artist-archive', 'disney-tva-bbb-pulls', 'teardown-reference-library', 'cn-gigaleak-teen-titans', 'cn-gigaleak-fosters-home', 'cn-gigaleak-kids-next-door', 'cn-gigaleak-mgm-shorts', 'cn-gigaleak-wabbit', 'cn-gigaleak-johnny-test', 'cn-gigaleak-johnny-bravo', 'cn-gigaleak-pink-panther', 'cn-gigaleak-gumball', 'cn-gigaleak-cow-and-chicken', 'cn-gigaleak-powerpuff-girls', 'cn-gigaleak-looney-tunes', 'cn-gigaleak-duck-dodgers', 'cn-gigaleak-robot-chicken', 'cn-gigaleak-space-ghost', 'cn-gigaleak-scooby-doo-mystery-inc', 'cn-gigaleak-dexters-lab', 'cn-gigaleak-ed-edd-n-eddy', 'cn-gigaleak-grim-adventures', 'cn-gigaleak-my-gym-partner', 'cn-gigaleak-juniper-lee', 'cn-gigaleak-jimmy-two-shoes', 'cn-gigaleak-scooby-doo', 'cn-gigaleak-regular-show', 'cn-gigaleak-powerpuff-girls-special', 'cn-gigaleak-documents-archive', 'cn-gigaleak-cow-chicken', 'cn-gigaleak-ok-ko', 'cn-gigaleak-chowder', 'cn-gigaleak-cartoon-vault', 'cn-gigaleak-camp-lazlo', 'cn-gigaleak-bonus-non-cn', 'cn-gigaleak-billy-mandy', 'cn-gigaleak-i-am-weasel', 'cn-gigaleak-bakugan', 'cn-gigaleak-gym-partner', 'cn-gigaleak-adventure-time', 'cn-gigaleak-fosters']
+
+=== cape-jones priv False branch main size 7003416 fork False in196 True
+DESC: Cape Jones show repo (Space Ghost -> CAPE JONES, proprietary rename)
+ROOT: .aider.conf.yml, .aiderignore, .clinerules, .devcontainer/, .editorconfig, .github/, .gitignore, .gitleaks.toml, .mspawn/, .roomodes, .vscode/, 3d-assets/, AGENTS.md, ARM-FRONT-SNAP-RULE.md, AUDIT-FIXES.md, HANDOFF.md, HEAD-TURN-RULE-20261101.md, HONEST-LABELING-RULE-20261101.md, LAWS.md, MARS-MAKING-MONEY-GOOD-EXPERIENCE-RULE-20261101.md, README.md, REFER-BACK-INDEX-20261101.md, TEAM-CONVERSATION.md, WORKING-METHOD.md, anatomy-fix-bundle-20261101/, anims/, arm-front-snap-auto-20261101/, arm-snap-last3-fix-20261101/, back-pack-base-20261101/, batch-a-head-turn-forward-kick-20261101/, batch-b-side-rig-next-20261101/, batch-c-gif-principles-beatsync-20261101/, beatsync-presets-20261101/, blender523-motion-arm-snap-early-20261101/, blender523-motion-snap-lock-study-20261101/, blender523-rig-fixed-20261101/, blender523-rig-refined-20261101/, cape-jones-rig/, characters/, charlie-piece-placement-fix-20261101/, charlie-piece-placement-fix-v3-1-20261101/, dance-flash-fix-20261101/, dance-scene-2videos-20261101/, dance-test-20261101/, docs/, donor-fla-rig-pull-20261101/, duplicate-review-ui-v2-20261031/, episode-cj01-cj30-clean-20261101/, fight/, fla-choose-side-back-20261101/, full-leak-20261101/, game/, high-thinking-gates-20261101/, honest-audit-20261101/, kick-elbow-fix-20261101/, learning-remembering-gate-20261101/, memory-backup/, mocap_retarget.py, monetization-systems-20261101/, movement-dance-presets-20261101/ ...total 91
+README: # CAPE JONES |  | Show repo for the Cape Jones series. |  | - **Character:** Space Ghost → renamed **CAPE JONES** (proprietary name, owner-assigned 2026-10-14). | - **Source materials:** Cartoon Network gigaleak Space Ghost production files (study/production use). | - **Note:** Space Ghost source files were previously assigned to Mystery Coast: Ghosted (2026-10-13); owner redirected the renamed character to its own show repo 2026-10-14. |  | ## Layout |  | - `animation-study/` — model sheets, rigs, style analysis for the Cape Jones look | - `docs/` — show bible, canon notes | - `docs/CANON-MASTER-SHOW.md` — master-show canon (owner 2026-11-05): Cape Jones = master show + test ground for every pipeline | - `production/` — episode production files | 
+
+=== dream-girl priv False branch main size 23624049 fork False in196 True
+DESC: None
+ROOT: .circleci/, .github/, .gitignore, .mspawn/, AGENTS.md, CHECKPOINT.md, HANDOFF.md, LAWS.md, README.md, STUDY.md, cast-refs/, characters/, demo/, designs/, docs/, episodes/, models/, music/, opencode.json, production/, requirements.txt, rig-proof/, rig/, setup_toolchain.sh, show/, skills/, spawn/, toolchain/, tools/, videos/ ...total 30
+README: # DREAM GIRL — the show |  | An anime show built from real people who volunteered to be turned into | characters (owner's Facebook casting call, Nov 2026). |  | **The package:** a diary you watch — pink, ribbons, Sailor Moon x Hello | Kitty energy aimed at a female audience. Intro = the cast as | black-and-white manga drawings over moving pink backgrounds; the | episode pulls into full color. | **The engine:** Dragon Ball Z x Naruto x Sailor Moon x Yu Yu Hakusho — | vibe and cadence, inspiration not imitation. | **The structure:** the side characters ARE the show. The main character | is a mystery who appears sometimes. Her seat is OPEN (owner casts her). |  | ## Cast (living record: `docs/CAST.md`; latest owner ruling wins) | - **Tammy Fudo** (#1, production shorthand only) — the main character and |   the inspiration for the show. Mystery lead; appearances are parasocial |   (diary pages, glimpses). The intro is center
+
+=== TRIPPEDD-Production-studios- priv False branch main size 6919332 fork False in196 True
+DESC: TRIPPEDD Production studios 
+ROOT: .github/, .mspawn/, AGENTS.md, HANDOFF.md, LAWS.md, WORKING-METHOD.md, ai-body-replace/, docs/, production/, tools/, toonboom-re/ ...total 11
+README: NO_README_IN_ROOT
+
+=== God-Molecule-Show-Studio priv False branch main size 482758 fork False in196 True
+DESC: God molecule by TRIPPEDD Production studios 
+ROOT: .env.example, .gitattributes, .github/, .gitignore, .mspawn/, .trippedd_assets/, 2026-09-11-oral-protrusion-gate (1).md, 6b9612a8-1f78-4b39-96a6-175b9fb18fc3.png, AGENTS.md, ANIMATION-REFERENCE.md, HANDOFF.md, WORKING-METHOD.md, ai-body-replace/, artifacts/, build_mars_oral_bridge (1).py, config/, docs/, download_drive.cjs, f4724cea-263e-4b09-9438-0328c8c0749d.png, firebase-applet-config.json, index.html, infra/, metadata.json, ops/, package.json, production_conversations/, server.ts, src/, survey_oral_aperture (1).py, test.py, tools/, tsconfig.json, vite.config.ts ...total 33
+README: NO_README_IN_ROOT
+
+=== God-molecule-production-stage priv False branch main size 24128 fork False in196 True
+DESC: Animation and blender tooling etc
+ROOT: .env.example, .github/, .gitignore, .mspawn/, AGENTS.md, ANIMATION-REFERENCE.md, HANDOFF.md, WORKING-METHOD.md, bun.lock, docs/, index.html, infra/, metadata.json, package.json, server.ts, src/, tools/, tsconfig.json, vite.config.ts ...total 19
+README: NO_README_IN_ROOT
+
+=== TRIPPEDD-Animation-Studio priv False branch main size 7041 fork False in196 True
+DESC: TRIPPEDD 3D animation/CGI pipeline: single source of truth
+ROOT: .github/, .gitignore, .mspawn/, AGENTS.md, AUDIT.md, HANDOFF.md, LICENSES.md, PIPELINE.md, README.md, WORKING-METHOD.md, _reference_only/, ai-body-replace/, catalog/, docs/, fetch_assets.py, find_asset.py, integrations/, manifests/, post/, proofs/, render/, render_shot.py, retarget/, scripts/, shots/, studio_assets.py, tools/ ...total 27
+README: # TRIPPEDD Animation Studio |  | Single source of truth for TRIPPEDD Production Studios 3D animation / CGI: a licensed donor-asset library (fetched, never committed), | a searchable catalog (library + studio box + every consumer repo's own cast), mocap retargeting onto the roster, a YAML shot spec rendered | headless in Blender, an ffmpeg finishing chain, and mandatory media proof. |  | > **Agents: read [`AGENTS.md`](AGENTS.md) and [`docs/playbooks/`](docs/playbooks/README.md) before making videos, kits, or animation. | > The media proof standard is mandatory.** |  | ## Quickstart | ```bash | scripts/setup.sh                    # venv + pyyaml, npm deps for GLB decoding, fetch the core CC0 set (~manifests/core.json) | .venv/bin/python find_asset.py --stats | .venv/bin/python find_asset.py --type hdri --tag night --limit 5 | .venv/bin/python render_shot.py shots/templates/demo_street_fight.yaml --validate     # reso
+
+=== wizard-gang-storage priv False branch main size 209370 fork False in196 True
+DESC: Second-copy archive of Wizard Gang production assets (voice, masters manifests, docs). Large video lives in B2; this repo holds everything under GitHub file limits.
+ROOT: .github/, .mspawn/, AGENTS.md, HANDOFF.md, WORKING-METHOD.md, ai-body-replace/, docs/, drive-archive/, tools/ ...total 9
+README: NO_README_IN_ROOT
+
+=== wizard-gang-voice-pipe priv False branch main size 11260 fork False in196 True
+DESC: Private voice render pipeline for Wizard Gang — GitHub Actions runs Chatterbox TTS on free runners
+ROOT: .github/, .mspawn/, AGENTS.md, HANDOFF.md, README.md, WORKING-METHOD.md, docs/, refs/, render-queue.json, requirements.txt, scripts/, tools/ ...total 12
+README: # Wizard Gang Voice Pipe |  | Private voice render pipeline. Runs Chatterbox TTS on GitHub Actions free runners | (7GB RAM) because the local VM doesn't have enough memory for inference. |  | ## How to render a voice line |  | 1. Go to the repo on GitHub → **Actions** → **Voice Render** → **Run workflow**. | 2. Fill in: |    - **character**: `static`, `cipher`, or `aaron-ruben` |    - **text**: the line to speak (e.g. `STEP UP!!!`) |    - **exaggeration** / **cfg_weight**: blank = character default |    - **label**: short name for this take (e.g. `ep02-l1`) | 3. Wait for the run to finish (~15-30 min on CPU). | 4. Download the **voice-\<character\>-\<label\>** artifact — contains WAV + MP3. |  | ## Character defaults |  | | Character | Voice basis | Exaggeration | CFG weight | | |-----------|-------------|--------------|------------| | | static | Enzo Amore (gruff) | 0.70 | 0.5 | | | cipher | Lio Rush (feral) | 0.85 | 0.5 | | | aa
+
+=== the-bastard priv False branch main size 17 fork False in196 True
+DESC: The Bastard — the show
+ROOT: .mspawn/, AGENTS.md, HANDOFF.md, LAWS.md, README.md, docs/ ...total 6
+README: # the-bastard | The Bastard — the show | 
+
+=== SMOKE-MIRROR-S- priv False branch main size 15123 fork False in196 True
+DESC: Turn on the lights...
+ROOT: .env.example, .gitattributes, .github/, .gitignore, .mspawn/, AGENTS.md, Build/, Config/, Content/, HANDOFF.md, LICENSE, LICENSE-LYRA-README.md, Lyra.uproject, Plugins/, README.md, Source/, WORKING-METHOD.md, app/, data/, docs/, harness.html, index.html, metadata.json, package-lock.json, package.json, postcss.config.js, server.js, src/, tailwind.config.js, tests/, tools/, vite.config.js ...total 32
+README: # SMOKE & MIRRORS |  | A native Unreal Engine 5 game. Mobile-first, Android first, controller and touch | both first-class. |  |     darkness → movement → green switch → discovery |  | That is what Version 1 is. It is a complete, finishable, atmospheric | first-person exploration game, and it is true. |  | It is also not the whole thing. |  | --- |  | ## The one sentence |  | > The player is allowed to misunderstand the universe. | > The universe must never simplify itself merely because the player has | > misunderstood it. |  | ## What the world is made of |  |     LIGHT + COLOR + MATTER + MATERIAL + GEOMETRY |       + PHYSICS + SPACE + PERCEPTION + PERSISTENCE |  | Nine words. Not nine features. Nine ways the player will eventually learn to | describe one universe. |  | The player will believe these are separate playable systems, and they will be | able to play them that way for hours. The freedom is real. **The separation is | the illusion.** | 
+
+=== Mochiichao-Crystal-Version-2d priv True branch main size 1159089 fork False in196 True
+DESC: None
+ROOT: .circleci/, .env.example, .github/, .gitignore, .gitmodules, AGENTS.md, AGENT_WORKFLOW.md, BOARD.md, CANON.md, GAME-BIBLE.md, HANDOFF.md, INDUSTRY_STANDARD.md, LAWS.md, M1-OWNER-DIRECTIVE.md, MUSE_PAUSE.md, PIPELINES.md, README.md, RIGHT_FIRST_TIME.md, SEQUENCE-PLAN.md, TOOLCHAIN.md, WORKING-METHOD.md, WORKLOG.md, WORKSHOP.md, WORK_QUEUE.md, app/, avatar-animations-with-a-background/, divs.txt, docs/, human-characters/, index.html, law/, metadata.json, netlify.toml, package-lock.json, package.json, parseJSX.js, pokebw2, pokefirered-leafgreen, pokeheartgold, public/, show/, sprite-art/, sprites-bake/, src/, tests/, tools/, tsconfig.json, vite.config.ts ...total 48
+README: <div align="center"> | <img width="1200" height="475" alt="GHBanner" src="https://github.com/user-attachments/assets/0aa67016-6eaf-458a-adb2-6e31a0763ed6" /> | </div> |  | # Run and deploy your AI Studio app |  | This contains everything you need to run your app locally. |  | View your app in AI Studio: https://ai.studio/apps/2645a3ca-5bca-4555-9072-16b251d42c40 |  | ## Run Locally |  | **Prerequisites:**  Node.js |  |  | 1. Install dependencies: |    `npm install` | 2. Set the `GEMINI_API_KEY` in [.env.local](.env.local) to your Gemini API key | 3. Run the app: |    `npm run dev` | 
+
+=== Mochiichao-Diamond-Version-2d-fresh-start priv False branch main size 975495 fork False in196 True
+DESC: Cleaned-history copy of Mochiichao-Diamond-Version-2d-fresh-start (dialogue-kit removed) — Stage B build 2026-10-29, pre-swap.
+ROOT: .circleci/, .env.example, .github/, .gitignore, .gitmodules, AGENTS.md, AGENT_WORKFLOW.md, BOARD.md, CANON.md, GAME-BIBLE.md, HANDOFF.md, INDUSTRY_STANDARD.md, LAWS.md, M1-OWNER-DIRECTIVE.md, MUSE_PAUSE.md, PIPELINES.md, README.md, SEQUENCE-PLAN.md, TOOLCHAIN.md, WORKING-METHOD.md, WORKLOG.md, WORKSHOP.md, WORK_QUEUE.md, app/, avatar-animations-with-a-background/, divs.txt, docs/, human-characters/, index.html, metadata.json, netlify.toml, package-lock.json, package.json, parseJSX.js, playwright.config.ts, pokebw2, pokefirered-leafgreen, pokeheartgold, public/, show/, sprite-art/, sprites-bake/, src/, staging/, tests/, tools/, tsconfig.json, vite.config.ts ...total 48
+README: <div align="center"> | <img width="1200" height="475" alt="GHBanner" src="https://github.com/user-attachments/assets/0aa67016-6eaf-458a-adb2-6e31a0763ed6" /> | </div> |  | # Run and deploy your AI Studio app |  | This contains everything you need to run your app locally. |  | View your app in AI Studio: https://ai.studio/apps/2645a3ca-5bca-4555-9072-16b251d42c40 |  | ## Run Locally |  | **Prerequisites:**  Node.js |  |  | 1. Install dependencies: |    `npm install` | 2. Set the `GEMINI_API_KEY` in [.env.local](.env.local) to your Gemini API key | 3. Run the app: |    `npm run dev` | 
+
+=== Mochiichao-Diamond-Version-2d--mirror priv True branch main size 542 fork False in196 True
+DESC: Private mirror of mfluidmusic/Mochiichao-Diamond-Version-2d- (backup)
+ROOT: .env.example, .gitignore, AGENTS.md, HANDOFF.md, M1-OWNER-DIRECTIVE.md, README.md, WORKING-METHOD.md, app/, divs.txt, index.html, metadata.json, package-lock.json, package.json, parseJSX.js, src/, tsconfig.json, vite.config.ts ...total 17
+README: <div align="center"> | <img width="1200" height="475" alt="GHBanner" src="https://github.com/user-attachments/assets/0aa67016-6eaf-458a-adb2-6e31a0763ed6" /> | </div> |  | # Run and deploy your AI Studio app |  | This contains everything you need to run your app locally. |  | View your app in AI Studio: https://ai.studio/apps/2645a3ca-5bca-4555-9072-16b251d42c40 |  | ## Run Locally |  | **Prerequisites:**  Node.js |  |  | 1. Install dependencies: |    `npm install` | 2. Set the `GEMINI_API_KEY` in [.env.local](.env.local) to your Gemini API key | 3. Run the app: |    `npm run dev` | 
+
+=== Mochiichao-Diamond-Version-2d-public-fork priv False branch main size 1068232 fork True in196 True
+DESC: MOVED — work now happens in the private repo mhvnsnt/Mochiichao-Diamond-Version-2d-fresh-start. This public fork is kept for reference only.
+ROOT: .env.example, .github/, .gitignore, .gitmodules, AGENTS.md, HANDOFF.md, M1-OWNER-DIRECTIVE.md, MOVED-TO-PRIVATE-REPO.md, README.md, WORKING-METHOD.md, WORKLOG.md, app/, avatar-animations-with-a-background/, divs.txt, docs/, human-characters/, index.html, metadata.json, package-lock.json, package.json, parseJSX.js, pokebw2, pokefirered-leafgreen, pokeheartgold, public/, show/, sprite-art/, sprites-bake/, src/, tests/, tools/, tsconfig.json, vite.config.ts ...total 33
+README: > # ATTENTION — ALL AGENTS: THIS REPO HAS MOVED (2026-10-28) | > | > This is the old public fork, kept for reference only. **All work now happens in | > the private repo `mhvnsnt/Mochiichao-Diamond-Version-2d-fresh-start`.** | > Do not land new work here — it will diverge and be lost. If you have unmerged | > work here, re-land it there. Full notice: [MOVED-TO-PRIVATE-REPO.md](MOVED-TO-PRIVATE-REPO.md) |  | --- |  | <div align="center"> | <img width="1200" height="475" alt="GHBanner" src="https://github.com/user-attachments/assets/0aa67016-6eaf-458a-adb2-6e31a0763ed6" /> | </div> |  | # Run and deploy your AI Studio app |  | This contains everything you need to run your app locally. |  | View your app in AI Studio: https://ai.studio/apps/2645a3ca-5bca-4555-9072-16b251d42c40 |  | ## Run Locally |  | **Prerequisites:**  Node.js |  |  | 1. Install dependencies: |    `npm install` | 2. Set the `GEMINI_API_KEY` in [.env.local](.env.local) to y
+
+=== pocket-studio priv True branch main size 163342 fork False in196 True
+DESC: Pocket Studio v2 — mobile production hub
+ROOT: .github/, .gitignore, .videos-backup/, AGENTS.md, ANIMATION-REFERENCE.md, EP02-STEMS-INVENTORY.md, HANDOFF.md, HANDTOOL-AUDIT-2026-10-11.md, LIBRARIES.md, README.md, REPORT.md, UI-RESEARCH.md, WORKING-METHOD.md, app.html, app.html.pre-upgrades-bak, asset-index.json, assets/, audio-durations.json, build.py, cover-art/, docs/, extract_recordings.py, game-dev/, layer-editor.html, libs/, project-compact.json, project-embed.json, project-ep02-v8b.json, projects/, proof/, tools-data/, tools/, viral-effects/ ...total 33
+README: # Pocket Studio v2 |  | Mobile timeline editor for Wizard Gang EP02. The owner drags dialogue clips on his phone; the app exports a project JSON; `build.py` renders the final MP4. |  | ## Files |  | - `app.html` — the complete single-file web app (deployed as artifact `pocket-studio-v2`) | - `project-ep02-v8b.json` — full project data with waveform peaks (source of truth) | - `project-embed.json` — compact version embedded in the app | - `project-compact.json` — intermediate | - `audio-durations.json` — durations for all 48 audio files | - `build.py` — ffmpeg builder: project JSON → rendered MP4 |  | ## Project JSON format |  | ```json | { |   "name": "EP02 v8b (edited)", |   "base_video": "trippedd-studio/production/WIZARD_GANG_EP01/wizard-gang-ep02-final-v8b.mp4", |   "duration": 344.81, |   "clips": [ |     { |       "id": "h1", |       "track": "dialogue", |       "file": "voice-delivery/voice-onyx-h1.mp3", |       "original_at": 84
+
+=== off-the-top-rope priv True branch main size 28 fork False in196 True
+DESC: Off The Top Rope — the show built from the OTTR books
+ROOT: AGENTS.md, HANDOFF.md, LAWS.md, README.md, docs/ ...total 5
+README: # off-the-top-rope | Off The Top Rope — the show built from the OTTR books | 
+
+=== mystery-coast-ghosted priv False branch main size 1074083 fork False in196 True
+DESC: Mystery Coast: Ghosted — TRIPPEDD show. Scooby-Doo + Space Ghost Coast to Coast + ATHF. A mystery team too lazy to solve mysteries.
+ROOT: .github/, AGENTS.md, ANIMATION-REFERENCE.md, HANDOFF.md, README.md, SHOW-BIBLE.md, WORKING-METHOD.md, WORKLOG.md, docs/, source-material/ ...total 10
+README: # Mystery Coast: Ghosted |  | **Network:** TRIPPEDD |  | A mystery-solving team too lazy to solve mysteries. Scooby-Doo meets Space Ghost Coast to Coast meets Aqua Teen Hunger Force. |  | ## Template |  | Animation style pulls from the Hanna-Barbera production template: |  | **[mhvnsnt/cn-gigaleak-scooby-doo-mystery-inc](https://github.com/mhvnsnt/cn-gigaleak-scooby-doo-mystery-inc)** |  | This repo starts from that template and diverges as the show develops its own identity. |  | ## Concept |  | They're not heroes. They're lazy idiots who accidentally solve mysteries while bullshitting around like the ATHF crew. The mystery is incidental — they'd rather be doing anything else. |  | See [SHOW-BIBLE.md](SHOW-BIBLE.md) for the full concept. | 
+
+=== Grok-Animation-Project priv True branch main size 13 fork False in196 True
+DESC: Professional animation production hub for Mochiichao and related shows. Synthesizes research from real studios, user repos (TRIPPEDD, gigaleaks, techniques archives, etc.), and enforces proper timing (FPS/DPS), cuts, angles, and transitions. Working copies and pipeline for the show.
+ROOT: AGENTS.md, HANDOFF.md, README.md, docs/, pipeline/ ...total 5
+README: Error: MCP request failed with HTTP 429: too many requests
+
+=== Goodville-Show priv False branch main size 1803 fork False in196 True
+DESC: Goodville animated series - gag family inside TRIPPEDD EP01
+ROOT: AGENTS.md, HANDOFF.md, WORKING-METHOD.md ...total 3
+README: NO_README_IN_ROOT
+
+=== BlairWitch priv True branch main size 6480 fork False in196 True
+DESC: BlairWitch - rig, sheet, and puppet creator for 2D puppet animation production
+ROOT: .gitignore, AGENTS.md, HANDOFF.md, LICENSE, README.md, docs/, editor/, examples/, pyproject.toml, src/, tests/, tools/ ...total 12
+README: Error: MCP request failed with HTTP 429: too many requests
+
+=== video-fix-tools priv False branch main size 24 fork False in196 True
+DESC: Open Source Animation Pipeline — tools for fixing AI-generated video back to 2D cartoon style
+ROOT: AGENTS.md, HANDOFF.md, README.md, WORKING-METHOD.md, ai-body-replace/ ...total 5
+README: Error: MCP request failed with HTTP 429: too many requests
+
+=== animation-research-library priv True branch main size 1374438 fork False in196 True
+DESC: Legal PD/CC animation research library
+ROOT: .github/, AGENTS.md, CATALOG.md, HANDOFF.md, PRODUCTION-FILES.md, README.md, SHA256SUMS, TECHNIQUES.md, TERABOX-LIST.md, WORKFLOW.md, WORKING-METHOD.md, catalog.json, docs/, films/, tools/ ...total 15
+README: Error: MCP request failed with HTTP 429: too many requests
+
+=== finish-gate priv True branch main size 6256 fork False in196 True
+DESC: EP01 (Mochiichao show Episode 1) finish-gate: governed proof gates, calibration, evidence. Staged 2026-10-30 from the local-only original so no work is held on local disk.
+ROOT: ROOT_PARSE_FAIL Expecting value: line 1 column 1 (char 0) ...total 1
+README: NO_README_IN_ROOT
+
+=== so-real priv None branch None size None fork None in196 False
+DESC: None
+ROOT: ROOT_PARSE_FAIL Expecting value: line 1 column 1 (char 0) ...total 1
+README: NO_README_IN_ROOT
+
+=== samurai-jack-repo priv True branch main size 139 fork False in196 True
+DESC: Samurai Jack / Primal study archive - construction kit: wordless-storytelling craft, episode structure + transcripts, Tartakovsky method, EP01 tone reference (private study repo)
+ROOT: ROOT_PARSE_FAIL Expecting value: line 1 column 1 (char 0) ...total 1
+README: NO_README_IN_ROOT
+
+=== johnny-test-parody priv False branch main size 88799 fork False in196 True
+DESC: Johnny Test but the tests are on Johnny himself. A parody repository of dubious scientific experiments.
+ROOT: ROOT_PARSE_FAIL Expecting value: line 1 column 1 (char 0) ...total 1
+README: NO_README_IN_ROOT
+
+=== toon-mash-studio-archive priv True branch main size 8 fork False in196 True
+DESC: Archive: toon mash studio work (backed up 2026-10-15)
+ROOT: ROOT_PARSE_FAIL Expecting value: line 1 column 1 (char 0) ...total 1
+README: NO_README_IN_ROOT
+
+=== animation-techniques-archive priv True branch main size 733969 fork False in196 True
+DESC: Archive: animation techniques research (backed up 2026-10-15)
+ROOT: ROOT_PARSE_FAIL Expecting value: line 1 column 1 (char 0) ...total 1
+README: NO_README_IN_ROOT
+
+=== mochiichao-staging-vault priv True branch main size 7135447 fork False in196 True
+DESC: Private binary staging vault - split-part archives + manifests for Mochiichao production piles cleared off local disk. See STAGING-REGISTRY.md.
+ROOT: ROOT_PARSE_FAIL Expecting value: line 1 column 1 (char 0) ...total 1
+README: NO_README_IN_ROOT
+
+=== dream-girl-disapproved-art priv True branch main size 27438 fork False in196 True
+DESC: Disapproved Dream Girl art — Phase 2 Tammy portraits judged disapproved by the owner 2026-11-14. Record only, not for use as likeness references.
+ROOT: ROOT_PARSE_FAIL Expecting value: line 1 column 1 (char 0) ...total 1
+README: NO_README_IN_ROOT
+
+=== steal-like-artist-archive priv True branch main size 18 fork False in196 True
+DESC: Study archive: game leaks and pull-in materials for reverse-engineering (study only, never redistribute)
+ROOT: ROOT_PARSE_FAIL Expecting value: line 1 column 1 (char 0) ...total 1
+README: NO_README_IN_ROOT
+
+=== disney-tva-bbb-pulls priv True branch docs/release-v1 size 26 fork False in196 True
+DESC: Production-study reference pulls: Disney TVA pitch/show bibles + Big Buck Bunny (CC-BY) production files. Study the craft, never copy the work.
+ROOT: ROOT_PARSE_FAIL Expecting value: line 1 column 1 (char 0) ...total 1
+README: NO_README_IN_ROOT
+
+=== teardown-reference-library priv True branch main size 99448 fork False in196 True
+DESC: Private staging of public modding tools, decompilations and open-source study code for the Mochiichao teardown programme. Study reference only; all-rights-reserved material never redistributed publicly.
+ROOT: ROOT_PARSE_FAIL Expecting value: line 1 column 1 (char 0) ...total 1
+README: NO_README_IN_ROOT
+
+=== cn-gigaleak-teen-titans priv True branch main size 13 fork False in196 True
+DESC: CN Gigaleak archive: teen-titans production materials (study only)
+ROOT: ROOT_PARSE_FAIL Expecting value: line 1 column 1 (char 0) ...total 1
+README: NO_README_IN_ROOT
+
+=== cn-gigaleak-fosters-home priv True branch main size 15 fork False in196 True
+DESC: CN Gigaleak archive: fosters-home production materials (study only)
+ROOT: ROOT_PARSE_FAIL Expecting value: line 1 column 1 (char 0) ...total 1
+README: NO_README_IN_ROOT
+
+=== cn-gigaleak-kids-next-door priv True branch main size 15 fork False in196 True
+DESC: CN Gigaleak archive: kids-next-door production materials (study only)
+ROOT: ROOT_PARSE_FAIL Expecting value: line 1 column 1 (char 0) ...total 1
+README: NO_README_IN_ROOT
+
+=== cn-gigaleak-mgm-shorts priv True branch main size 15 fork False in196 True
+DESC: CN Gigaleak: MGM Shorts production materials
+ROOT: ROOT_PARSE_FAIL Expecting value: line 1 column 1 (char 0) ...total 1
+README: NO_README_IN_ROOT
+
+=== cn-gigaleak-wabbit priv True branch main size 16 fork False in196 True
+DESC: CN Gigaleak archive: wabbit production materials (study only)
+ROOT: ROOT_PARSE_FAIL Expecting value: line 1 column 1 (char 0) ...total 1
+README: NO_README_IN_ROOT
+
+=== cn-gigaleak-johnny-test priv True branch main size 14 fork False in196 True
+DESC: CN Gigaleak archive: johnny-test production materials (study only)
+ROOT: ROOT_PARSE_FAIL Expecting value: line 1 column 1 (char 0) ...total 1
+README: NO_README_IN_ROOT
+
+=== cn-gigaleak-johnny-bravo priv True branch main size 17811 fork False in196 True
+DESC: CN Gigaleak archive: johnny-bravo production materials (study only)
+ROOT: ROOT_PARSE_FAIL Expecting value: line 1 column 1 (char 0) ...total 1
+README: NO_README_IN_ROOT
+
+=== cn-gigaleak-pink-panther priv True branch main size 12833 fork False in196 True
+DESC: CN Gigaleak archive: pink-panther production materials (study only)
+ROOT: ROOT_PARSE_FAIL Expecting value: line 1 column 1 (char 0) ...total 1
+README: NO_README_IN_ROOT
+
+=== cn-gigaleak-gumball priv True branch main size 18373 fork False in196 True
+DESC: CN Gigaleak archive: Amazing World of Gumball production materials (study only)
+ROOT: ROOT_PARSE_FAIL Expecting value: line 1 column 1 (char 0) ...total 1
+README: NO_README_IN_ROOT
+
+=== cn-gigaleak-cow-and-chicken priv True branch main size 16696 fork False in196 True
+DESC: CN Gigaleak archive: cow-and-chicken production materials (study only)
+ROOT: ROOT_PARSE_FAIL Expecting value: line 1 column 1 (char 0) ...total 1
+README: NO_README_IN_ROOT
+
+=== cn-gigaleak-powerpuff-girls priv True branch main size 130919 fork False in196 True
+DESC: CN Gigaleak archive: powerpuff-girls production materials (study only)
+ROOT: ROOT_PARSE_FAIL Expecting value: line 1 column 1 (char 0) ...total 1
+README: NO_README_IN_ROOT
+
+=== cn-gigaleak-looney-tunes priv True branch main size 124400 fork False in196 True
+DESC: CN Gigaleak archive: looney-tunes production materials (study only)
+ROOT: ROOT_PARSE_FAIL Expecting value: line 1 column 1 (char 0) ...total 1
+README: NO_README_IN_ROOT
+
+=== cn-gigaleak-duck-dodgers priv True branch main size 212475 fork False in196 True
+DESC: CN Gigaleak archive: duck-dodgers production materials (study only)
+ROOT: ROOT_PARSE_FAIL Expecting value: line 1 column 1 (char 0) ...total 1
+README: NO_README_IN_ROOT
+
+=== cn-gigaleak-robot-chicken priv True branch main size 167046 fork False in196 True
+DESC: CN Gigaleak archive: robot-chicken production materials (study only)
+ROOT: ROOT_PARSE_FAIL Expecting value: line 1 column 1 (char 0) ...total 1
+README: NO_README_IN_ROOT
+
+=== cn-gigaleak-space-ghost priv True branch main size 321286 fork False in196 True
+DESC: CN Gigaleak archive: space-ghost production materials (study only)
+ROOT: ROOT_PARSE_FAIL Expecting value: line 1 column 1 (char 0) ...total 1
+README: NO_README_IN_ROOT
+
+=== cn-gigaleak-scooby-doo-mystery-inc priv True branch main size 1051402 fork False in196 True
+DESC: CN Gigaleak archive: scooby-doo-mystery-inc production materials (study only)
+ROOT: ROOT_PARSE_FAIL Expecting value: line 1 column 1 (char 0) ...total 1
+README: NO_README_IN_ROOT
+
+=== cn-gigaleak-dexters-lab priv True branch main size 80730 fork False in196 True
+DESC: CN Gigaleak archive: dexters-lab production materials (study only)
+ROOT: ROOT_PARSE_FAIL Expecting value: line 1 column 1 (char 0) ...total 1
+README: NO_README_IN_ROOT
+
+=== cn-gigaleak-ed-edd-n-eddy priv True branch main size 159382 fork False in196 True
+DESC: CN Gigaleak archive: ed-edd-n-eddy production materials (study only)
+ROOT: ROOT_PARSE_FAIL Expecting value: line 1 column 1 (char 0) ...total 1
+README: NO_README_IN_ROOT
+
+=== cn-gigaleak-grim-adventures priv True branch main size 1287928 fork False in196 True
+DESC: CN Gigaleak archive: grim-adventures production materials (study only)
+ROOT: ROOT_PARSE_FAIL Expecting value: line 1 column 1 (char 0) ...total 1
+README: NO_README_IN_ROOT
+
+=== cn-gigaleak-my-gym-partner priv True branch main size 1242811 fork False in196 True
+DESC: CN Gigaleak archive: my-gym-partner production materials (study only)
+ROOT: ROOT_PARSE_FAIL Expecting value: line 1 column 1 (char 0) ...total 1
+README: NO_README_IN_ROOT
+
+=== cn-gigaleak-juniper-lee priv True branch main size 3 fork False in196 True
+DESC: The Life and Times of Juniper Lee — Cartoon Network gigaleak Documents.zip tree (38 files).
+ROOT: ROOT_PARSE_FAIL Expecting value: line 1 column 1 (char 0) ...total 1
+README: NO_README_IN_ROOT
+
+=== cn-gigaleak-jimmy-two-shoes priv True branch main size 2 fork False in196 True
+DESC: Jimmy Two-Shoes (j2s) files from the Cartoon Network gigaleak Documents.zip
+ROOT: ROOT_PARSE_FAIL Expecting value: line 1 column 1 (char 0) ...total 1
+README: NO_README_IN_ROOT
+
+=== cn-gigaleak-scooby-doo priv True branch main size 8 fork False in196 True
+DESC: CN Gigaleak archive: scooby-doo production materials (study only, private)
+ROOT: ROOT_PARSE_FAIL Expecting value: line 1 column 1 (char 0) ...total 1
+README: NO_README_IN_ROOT
+
+=== cn-gigaleak-regular-show priv True branch main size 2851 fork False in196 True
+DESC: CN Gigaleak archive: regular-show production materials (study only, private)
+ROOT: ROOT_PARSE_FAIL Expecting value: line 1 column 1 (char 0) ...total 1
+README: NO_README_IN_ROOT
+
+=== cn-gigaleak-powerpuff-girls-special priv True branch main size 7 fork False in196 True
+DESC: CN gigaleak: Powerpuff Girls Special production archive (cow-chicken IA item)
+ROOT: ROOT_PARSE_FAIL Expecting value: line 1 column 1 (char 0) ...total 1
+README: NO_README_IN_ROOT
+
+=== cn-gigaleak-documents-archive priv True branch main size 6 fork False in196 True
+DESC: Private vault: Documents.zip raw slices (2GB assets) from the TorBox cached torrent, for verified reassembly.
+ROOT: ROOT_PARSE_FAIL Expecting value: line 1 column 1 (char 0) ...total 1
+README: NO_README_IN_ROOT
+
+=== cn-gigaleak-cow-chicken priv True branch main size 8 fork False in196 True
+DESC: CN Gigaleak archive: cow-chicken production materials (study only, private)
+ROOT: ROOT_PARSE_FAIL Expecting value: line 1 column 1 (char 0) ...total 1
+README: NO_README_IN_ROOT
+
+=== cn-gigaleak-ok-ko priv True branch main size 21 fork False in196 True
+DESC: CN Gigaleak: OK KO! Let's Be Heroes production materials
+ROOT: ROOT_PARSE_FAIL Expecting value: line 1 column 1 (char 0) ...total 1
+README: NO_README_IN_ROOT
+
+=== cn-gigaleak-chowder priv True branch main size 10 fork False in196 True
+DESC: Chowder donor repo for the Mochiichao show: production research, background/texture systems, environment + prop kit (construction-kit rule applies: no characters/names/logos carried into productions).
+ROOT: ROOT_PARSE_FAIL Expecting value: line 1 column 1 (char 0) ...total 1
+README: NO_README_IN_ROOT
+
+=== cn-gigaleak-cartoon-vault priv True branch main size 7040 fork False in196 True
+DESC: CN Gigaleak archive: cartoon-vault production materials (study only, private)
+ROOT: ROOT_PARSE_FAIL Expecting value: line 1 column 1 (char 0) ...total 1
+README: NO_README_IN_ROOT
+
+=== cn-gigaleak-camp-lazlo priv True branch main size 55870 fork False in196 True
+DESC: CN Gigaleak archive: camp-lazlo production materials (study only, private)
+ROOT: ROOT_PARSE_FAIL Expecting value: line 1 column 1 (char 0) ...total 1
+README: NO_README_IN_ROOT
+
+=== cn-gigaleak-bonus-non-cn priv False branch main size 8 fork False in196 True
+DESC: CN Gigaleak bonus non-CN material: Nickelodeon, Disney, Club Penguin, Care Bears, Rick & Morty (owner-approved)
+ROOT: ROOT_PARSE_FAIL Expecting value: line 1 column 1 (char 0) ...total 1
+README: NO_README_IN_ROOT
+
+=== cn-gigaleak-billy-mandy priv True branch main size 8 fork False in196 True
+DESC: CN Gigaleak archive: billy-mandy production materials (study only, private)
+ROOT: ROOT_PARSE_FAIL Expecting value: line 1 column 1 (char 0) ...total 1
+README: NO_README_IN_ROOT
+
+=== cn-gigaleak-i-am-weasel priv True branch main size 7 fork False in196 True
+DESC: CN Gigaleak - I Am Weasel production files (TorBox Documents.zip extraction)
+ROOT: ROOT_PARSE_FAIL Expecting value: line 1 column 1 (char 0) ...total 1
+README: NO_README_IN_ROOT
+
+=== cn-gigaleak-bakugan priv True branch main size 9 fork False in196 True
+DESC: CN Gigaleak archive: bakugan production materials (study only, private)
+ROOT: ROOT_PARSE_FAIL Expecting value: line 1 column 1 (char 0) ...total 1
+README: NO_README_IN_ROOT
+
+=== cn-gigaleak-gym-partner priv True branch main size 8 fork False in196 True
+DESC: CN Gigaleak archive: gym-partner production materials (study only, private)
+ROOT: ROOT_PARSE_FAIL Expecting value: line 1 column 1 (char 0) ...total 1
+README: NO_README_IN_ROOT
+
+=== cn-gigaleak-adventure-time priv True branch main size 9 fork False in196 True
+DESC: CN Gigaleak archive: adventure-time production materials (study only, private)
+ROOT: ROOT_PARSE_FAIL Expecting value: line 1 column 1 (char 0) ...total 1
+README: NO_README_IN_ROOT
+
+=== cn-gigaleak-fosters priv True branch main size 8 fork False in196 True
+DESC: CN Gigaleak archive: fosters production materials (study only, private)
+ROOT: ROOT_PARSE_FAIL Expecting value: line 1 column 1 (char 0) ...total 1
+README: NO_README_IN_ROOT
