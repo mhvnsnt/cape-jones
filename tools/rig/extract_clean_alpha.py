@@ -126,8 +126,16 @@ def remove_pupils(piece_rgba, eye_pts=()):
         cnts, _ = cv2.findContours(comp, cv2.RETR_EXTERNAL, cv2.CHAIN_APPROX_NONE)
         hull = np.zeros(al.shape, np.uint8)
         cv2.drawContours(hull, [cv2.convexHull(max(cnts, key=cv2.contourArea))], -1, 1, -1)
-        inner = cv2.erode(hull, np.ones((3, 3), np.uint8)) > 0
-        fill = inner & al & (lum < 120)
+        inner = hull > 0
+        # dark inside eye hull, but keep the ink outline ring: outline
+        # pixels border non-eye colours, pupil pixels border eye-white
+        cand = inner & al & (lum < 195)
+        near_white = cv2.dilate(white.astype(np.uint8),
+                                np.ones((9, 9), np.uint8)) > 0
+        fill = cand & near_white
+        # keep hull boundary ring (ink outline) intact
+        ring = (hull > 0) & ~(cv2.erode(hull, np.ones((3, 3), np.uint8)) > 0)
+        fill &= ~ring
         a[fill] = (245, 248, 255, 255); removed += int(fill.sum())
     if removed: return a, removed
     for i in range(1, n):
@@ -143,14 +151,24 @@ def remove_pupils(piece_rgba, eye_pts=()):
 
 def extract(cell_path, lm, char, cell_name, outdir):
     im = Image.open(cell_path).convert("RGBA"); a = np.array(im)
-    alpha = a[..., 3] > 8
-    rgb = a[..., :3].astype(int); lum = rgb.mean(2)
+    full_alpha = a[..., 3] > 8
+    full_lum = a[..., :3].astype(int).mean(2)
+    full_ink = full_alpha & (full_lum < 80)
+    S = 0.5
+    small = cv2.resize(a, None, fx=S, fy=S, interpolation=cv2.INTER_AREA)
+    alpha = small[..., 3] > 8
+    rgb = small[..., :3].astype(int); lum = rgb.mean(2)
     ink = alpha & (lum < 80)
     dist = cv2.distanceTransform(alpha.astype(np.uint8), cv2.DIST_L2, 5)
-    g = lambda n: np.array(lm[n]["xy"], float)
+    g = lambda n: np.array(lm[n]["xy"], float) * S
     neck = (g("shoulder_L") + g("shoulder_R"))/2
     hips = (g("hip_L") + g("hip_R"))/2
     torso_len = max(40.0, np.linalg.norm(hips-neck))
+    # pitch foreshortening compresses neck-hip distance on low/bottom-up
+    # rows; anatomical radii scale from figure height there, not torso
+    ys_a = np.where(full_alpha.any(1))[0]
+    fig_h = float(ys_a.max()-ys_a.min())*S if len(ys_a) else torso_len*3.4
+    torso_len = max(torso_len, fig_h*0.27)
     shape = alpha.shape
 
     limbs = {}
@@ -164,22 +182,22 @@ def extract(cell_path, lm, char, cell_name, outdir):
             p, q = g(f"{j0}_{side}"), g(f"{j1}_{side}")
             # anatomical radius from torso length; silhouette distance is
             # inflated where limb merges with torso/other limb, so cap it
-            w = min(bone_width(dist, p, q), torso_len*rf)
+            w = torso_len*rf
             # rounded socket underlap past proximal joint
             axis = (q-p)/max(1.0, np.linalg.norm(q-p))
             p_ext = p - axis*w*0.85
-            cap, _, _ = seg_mask(shape, p_ext, q, w*1.18)
+            cap, _, _ = seg_mask(shape, p_ext, q, w*1.38)
             limbs[f"{part}_{side}"] = (cap, p, q, w, z, (p+q)/2)
         # hand: capsule wrist -> beyond, measured width at wrist
         p, q = g(f"wrist_{side}"), g(f"elbow_{side}")
         axis = (p-q)/max(1.0, np.linalg.norm(p-q))
-        w = min(bone_width(dist, q, p), torso_len*0.10)
+        w = torso_len*0.11
         cap, _, _ = seg_mask(shape, p-axis*w*0.7, p+axis*w*2.6, w*1.25)
         limbs[f"hand_{side}"] = (cap, p, p+axis*w*2.2, w, zb+2, p+axis*w*0.9)
         # foot: ankle -> toe
         p = g(f"ankle_{side}"); q = g(f"foot_bigtoe_{side}")
         if np.linalg.norm(q-p) < 12: q = p + np.array([w*1.6, w*0.5])
-        w = min(bone_width(dist, g(f"knee_{side}"), p), torso_len*0.105)
+        w = torso_len*0.115
         shin_axis = (p-g(f"knee_{side}"))/max(1.0, np.linalg.norm(p-g(f"knee_{side}")))
         outward = np.array([1.0 if p[0] >= hips[0] else -1.0, 0.25])
         axis = (q-p)/max(1.0, np.linalg.norm(q-p)) + shin_axis*0.25 + outward*0.55
@@ -196,18 +214,18 @@ def extract(cell_path, lm, char, cell_name, outdir):
     yy, xx = _GRID[shape] if shape in _GRID else np.mgrid[0:shape[0], 0:shape[1]].astype(np.float32)
     along = (xx-neck[0])*axis[0] + (yy-neck[1])*axis[1]
     cap, _, _ = seg_mask(shape, neck-axis*torso_len*0.02,
-                         neck-axis*torso_len*0.85, torso_len*0.42)
-    pieces_def["head"] = ((along < torso_len*0.015) & cap & ~limb_core, neck, 60,
+                         neck-axis*torso_len*0.95, torso_len*0.56)
+    pieces_def["head"] = ((along < torso_len*0.015) & cap, neck, 60,
                           g("nose"))
     # torso: neck->hips capsule, limb cores removed, belt cut at hips
-    tw = min(max(np.linalg.norm(g("shoulder_L")-g("shoulder_R"))*0.60,
-                 torso_len*0.34), torso_len*0.52)
+    tw = min(max(np.linalg.norm(g("shoulder_L")-g("shoulder_R"))*0.72,
+                 torso_len*0.44), torso_len*0.62)
     cap, _, _ = seg_mask(shape, neck, hips-axis*torso_len*0.06, tw)
     pieces_def["torso"] = (cap & (along > torso_len*0.03) &
-                           (along < torso_len*0.84) & ~limb_core,
+                           (along < torso_len*0.84),
                            hips, 40, neck+axis*torso_len*0.45)
     # pelvis: hip band capsule, thigh cores removed below crotch plane
-    pw = max(np.linalg.norm(g("hip_L")-g("hip_R"))*0.72, torso_len*0.30)
+    pw = max(np.linalg.norm(g("hip_L")-g("hip_R"))*0.85, torso_len*0.38)
     cap, _, _ = seg_mask(shape, g("hip_L"), g("hip_R"), pw*0.62)
     pieces_def["pelvis"] = (cap & (along > torso_len*0.80) &
                             (along < torso_len*1.30),
@@ -233,33 +251,72 @@ def extract(cell_path, lm, char, cell_name, outdir):
             pieces_def["cape"] = (cape_mask, neck, 20, None)
             # cape cloth must not ride inside limb/head pieces
             for name in list(pieces_def):
-                if name != "cape":
+                if name not in ("cape", "torso", "pelvis", "head"):
                     m, piv, z, seed = pieces_def[name]
                     pieces_def[name] = (m & ~cape_mask, piv, z, seed)
 
+    # silhouette completion: every figure pixel belongs to a piece.
+    # Unclaimed art (hair mass, dress/skirt flare, wide pants, shoulder
+    # pads at pitch extremes) attaches to the nearest anatomical piece
+    # by distance to that piece's socket region; boundary then goes
+    # through the same ink-snap + spike removal in clean_mask. This is
+    # how an artist's FLA pieces cover the whole drawing with shaped
+    # alphas and socket underlap, not a straight partition: pieces
+    # overlap, edges follow ink/silhouette.
+    names = list(pieces_def)
+    union0 = np.zeros(shape, bool)
+    for n in names: union0 |= pieces_def[n][0] & alpha
+    residual = alpha & ~union0
+    if residual.any():
+        best = np.full(shape, 1e9, np.float32); owner = np.full(shape, -1, np.int32)
+        for i, n in enumerate(names):
+            d = cv2.distanceTransform((~(pieces_def[n][0] & alpha)).astype(np.uint8),
+                                      cv2.DIST_L2, 5)
+            upd = residual & (d < best)
+            best[upd] = d[upd]; owner[upd] = i
+        for i, n in enumerate(names):
+            m, piv, z, seed = pieces_def[n]
+            pieces_def[n] = (m | (owner == i), piv, z, seed)
+
     os.makedirs(outdir, exist_ok=True)
-    out, union = [], np.zeros(shape, bool)
+    out, union = [], np.zeros(full_alpha.shape, bool)
     for name, (mask, pivot, z, seed) in pieces_def.items():
-        m, area = clean_mask(mask, alpha, ink, seed,
-                             open_k=9 if name in ("torso", "pelvis", "head", "cape") else 7,
+        m_small, _ = clean_mask(mask, alpha, ink, seed,
+                             open_k=5 if name in ("torso", "pelvis", "head", "cape") else 4,
                              keep_all=(name == "cape"))
+        m_up = cv2.resize(m_small.astype(np.float32),
+                          (a.shape[1], a.shape[0]),
+                          interpolation=cv2.INTER_LINEAR) > 0.5
+        dil = cv2.dilate(m_up.astype(np.uint8), np.ones((5, 5), np.uint8)) > 0
+        m_up = (m_up | (dil & full_ink)) & full_alpha
+        if name == "cape":
+            n_c, lab_c, stats_c, _ = cv2.connectedComponentsWithStats(
+                m_up.astype(np.uint8), 8)
+            m = np.zeros_like(m_up)
+            for i in range(1, n_c):
+                if stats_c[i, cv2.CC_STAT_AREA] > 300: m |= lab_c == i
+            area = int(m.sum())
+        else:
+            seed_full = None if seed is None else seed / S
+            m, area = largest(m_up, seed_full)
+        pivot = pivot / S
         if area < 60:
             out.append({"part": name, "status": "OWED tiny/occluded", "core_px": int(area)})
             continue
         union |= m
         ys, xs = np.where(m); pad = 14
         x0, y0 = max(0, xs.min()-pad), max(0, ys.min()-pad)
-        x1, y1 = min(shape[1], xs.max()+pad+1), min(shape[0], ys.max()+pad+1)
+        x1, y1 = min(a.shape[1], xs.max()+pad+1), min(a.shape[0], ys.max()+pad+1)
         piece = np.zeros((y1-y0, x1-x0, 4), np.uint8)
         sub = a[y0:y1, x0:x1]; mm = m[y0:y1, x0:x1]
         piece[mm] = sub[mm]
         pupil_px = 0
         if char == "cape-jones" and name == "head":
-            eyes = [(g("eye_L")[0]-x0, g("eye_L")[1]-y0),
-                    (g("eye_R")[0]-x0, g("eye_R")[1]-y0)]
+            eyes = [(g("eye_L")[0]/S-x0, g("eye_L")[1]/S-y0),
+                    (g("eye_R")[0]/S-x0, g("eye_R")[1]/S-y0)]
             piece, pupil_px = remove_pupils(piece, eyes)
         fn = f"{cell_name}__{name}.png"
-        Image.fromarray(piece).save(os.path.join(outdir, fn), optimize=True)
+        Image.fromarray(piece).quantize(colors=255, method=Image.FASTOCTREE).save(os.path.join(outdir, fn), optimize=True)
         border = int(max(piece[0, :, 3].max(), piece[-1, :, 3].max(),
                          piece[:, 0, 3].max(), piece[:, -1, 3].max()))
         ncomp, _, stats, _ = cv2.connectedComponentsWithStats(
@@ -273,7 +330,7 @@ def extract(cell_path, lm, char, cell_name, outdir):
                     "islands": int(ncomp-1),
                     "largest_component_frac": round(float(areas[0]/max(1, sum(areas))), 4),
                     "pupil_px_removed": int(pupil_px)})
-    cover = float((union & alpha).sum()/max(1, alpha.sum()))
+    cover = float((union & full_alpha).sum()/max(1, full_alpha.sum()))
     return {"cell": cell_name, "status": "OK", "silhouette_coverage": round(cover, 4),
             "pieces": out}
 
@@ -344,22 +401,47 @@ def cell_by_nn(char, nn):
     return None
 
 def cells_from_dwpose(char):
-    """Roxie/Sable: compute landmarks on the 40 held cells (measured)."""
-    sys.path.insert(0, OLD)
-    from extract_fla import landmarks
+    """Roxie/Sable landmarks: held gate landmarks first (Roxie), else
+    DWPose lightweight computed on pixels (Sable)."""
+    gate_path = os.path.join(WS, f"cape-roxie-sable-complete-dec20/{char}/proof/gate.json")
+    gate = {}
+    if os.path.exists(gate_path):
+        for c in json.load(open(gate_path)).get("cells", []):
+            if c.get("landmarks"):
+                gate[(c["pitch_deg"], c["yaw"])] = c["landmarks"]
+    det = None
+    NAMES = ["nose","eye_L","eye_R","ear_L","ear_R","shoulder_L","shoulder_R",
+             "elbow_L","elbow_R","wrist_L","wrist_R","hip_L","hip_R","knee_L",
+             "knee_R","ankle_L","ankle_R","foot_bigtoe_L","foot_smalltoe_L",
+             "heel_L","foot_bigtoe_R","foot_smalltoe_R","heel_R"]
     cells = []
     for nn in range(1, 41):
         src = cell_by_nn(char, nn)
         if not src: continue
         row, yaw = divmod(nn-1, 8); pitch, rname = ROWS[row]
-        a = np.array(Image.open(src).convert("RGBA"))
-        lm = landmarks(a)
-        if lm is None: continue
+        lm = gate.get((pitch, YAWS[yaw]))
+        if lm:
+            landmarks = {n: {"xy": [float(v[0]), float(v[1])], "vis": 0.9}
+                         for n, v in lm.items()}
+        else:
+            if det is None:
+                from rtmlib import Wholebody
+                det = Wholebody(to_openpose=False, mode="lightweight",
+                                backend="onnxruntime", device="cpu")
+            a = np.array(Image.open(src).convert("RGBA"))
+            white = np.full(a.shape[:2]+(3,), 255, np.uint8)
+            al = a[..., 3:4].astype(float)/255
+            comp = (a[..., :3]*al + white*(1-al)).astype(np.uint8)
+            k, sc = det(comp[..., ::-1].copy())
+            if not len(k): continue
+            landmarks = {n: {"xy": [round(float(k[0][i][0]), 1),
+                                    round(float(k[0][i][1]), 1)],
+                             "vis": round(float(sc[0][i]), 3)}
+                         for i, n in enumerate(NAMES)}
         cells.append({"nn": nn, "pitch": pitch, "yaw": YAWS[yaw],
                       "cell": f"cell{nn:02d}-{rname}-{LAY[yaw]}",
                       "source": os.path.basename(src),
-                      "landmarks": {n: {"xy": [round(float(p[0]), 1), round(float(p[1]), 1)],
-                                        "vis": round(s, 3)} for n, (p, s) in lm.items()}})
+                      "landmarks": landmarks})
         print(char, nn, "landmarks ok", flush=True)
     return cells
 

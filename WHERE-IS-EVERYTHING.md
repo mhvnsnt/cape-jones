@@ -317,3 +317,5 @@ NOT APPROVED pending owner verdict.
 - Roxie/Sable full-40 default outfit (1/40 each, blocker/spec/gate/charts): `production/universal-rig-8dir/roxie-sable-default40-dec21/`
 
 - Generation model + art style answer: `docs/generation-model-answer-dec21/GENERATION-MODEL-AND-ART-STYLE-ANSWER-DEC21.md`
+
+- Clean-alpha FLA pieces all 8 characters 40 spherical cells + no-shortcuts law/gate: `production/universal-rig-8dir/clean-alpha-fla-dec20/` brotherman 40/40 cells 600 pieces owed 0 coverage min 0.981 mean 0.991; cape-jones 40/40 cells 625 pieces owed 15 coverage min 0.978 mean 0.988; velvet 40/40 cells 593 pieces owed 7 coverage min 0.994 mean 0.996; roxie 40/40 cells 599 pieces owed 1 coverage min 0.992 mean 0.995; sable 40/40 cells 600 pieces owed 0 coverage min 0.984 mean 0.992; afrobeatz 40/40 cells 600 pieces owed 0 coverage min 0.995 mean 0.999; jerome 40/40 cells 600 pieces owed 0 coverage min 0.988 mean 0.998; pantera-2d 40/40 cells 600 pieces owed 0 coverage min 0.954 mean 0.994.
