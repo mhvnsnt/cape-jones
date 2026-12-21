@@ -153,3 +153,5 @@ previous cape-jones 8dir pack SUPERSEDED, approved front rig unchanged.
 - BROTHERMAN turnable rig manifest+proof (where rig is, honest movable state): `production/2d-parking-lot/brotherman-fla/turnable-rig-dec20/`
 
 - Full spherical turnaround rig standard (40-cell grid, registry, pitch sheets+GP color BROTHERMAN/Cape): `production/universal-rig-8dir/spherical-turnaround-dec20/`
+
+- Cast 8-direction rig packs (Sable/Roxie/Velvet/Jerome/AfroBeatz/Pantera-2D): `production/universal-rig-8dir/cast-8dir-dec20/`

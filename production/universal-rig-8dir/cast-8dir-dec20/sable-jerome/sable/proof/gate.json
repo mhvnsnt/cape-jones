@@ -1,0 +1,95 @@
+{
+ "character": "sable",
+ "status": "NOT APPROVED pending verdict",
+ "directions_present": [
+  "01-front"
+ ],
+ "directions_missing": [
+  "02-3q-front-right",
+  "03-side-right",
+  "04-3q-back-right",
+  "05-back",
+  "06-3q-back-left",
+  "07-side-left",
+  "08-3q-front-left"
+ ],
+ "border_alpha_max": 0,
+ "canonical_height_px": 1400,
+ "height_deviation_px": 0,
+ "pose_found": "1/1",
+ "landmarks_in_silhouette": {
+  "01-front": "23/23"
+ },
+ "bone_consistency": {
+  "ankle_L-foot_bigtoe_L": {
+   "median_norm": 0.0893,
+   "max_deviation_pct": 0.0
+  },
+  "ankle_R-foot_bigtoe_R": {
+   "median_norm": 0.0901,
+   "max_deviation_pct": 0.0
+  },
+  "elbow_L-wrist_L": {
+   "median_norm": 0.1099,
+   "max_deviation_pct": 0.0
+  },
+  "elbow_R-wrist_R": {
+   "median_norm": 0.1121,
+   "max_deviation_pct": 0.0
+  },
+  "hip_L-hip_R": {
+   "median_norm": 0.1321,
+   "max_deviation_pct": 0.0
+  },
+  "hip_L-knee_L": {
+   "median_norm": 0.2151,
+   "max_deviation_pct": 0.0
+  },
+  "hip_R-knee_R": {
+   "median_norm": 0.2151,
+   "max_deviation_pct": 0.0
+  },
+  "knee_L-ankle_L": {
+   "median_norm": 0.1635,
+   "max_deviation_pct": 0.0
+  },
+  "knee_R-ankle_R": {
+   "median_norm": 0.1633,
+   "max_deviation_pct": 0.0
+  },
+  "nose-shoulder_L": {
+   "median_norm": 0.1633,
+   "max_deviation_pct": 0.0
+  },
+  "nose-shoulder_R": {
+   "median_norm": 0.1668,
+   "max_deviation_pct": 0.0
+  },
+  "shoulder_L-elbow_L": {
+   "median_norm": 0.127,
+   "max_deviation_pct": 0.0
+  },
+  "shoulder_L-hip_L": {
+   "median_norm": 0.2404,
+   "max_deviation_pct": 0.0
+  },
+  "shoulder_L-shoulder_R": {
+   "median_norm": 0.2229,
+   "max_deviation_pct": 0.0
+  },
+  "shoulder_R-elbow_R": {
+   "median_norm": 0.1251,
+   "max_deviation_pct": 0.0
+  },
+  "shoulder_R-hip_R": {
+   "median_norm": 0.2399,
+   "max_deviation_pct": 0.0
+  }
+ },
+ "notes": [
+  "Front = approved-perfect rig assembly (neutral-on-white), exact thin straps/choker untouched.",
+  "MISSING 7 directions: media generation of missing views was blocked by safety check 2026-12-20 and not retried/rewritten per instruction; no existing side/back Sable material found in workspace; no procedural/flattened substitute made (law).",
+  "Chowder snow-leopard moving texture stays inside outfit behind linework in outfit-rig layer, not baked into direction plate."
+ ],
+ "gate": "FAIL-INCOMPLETE"
+}

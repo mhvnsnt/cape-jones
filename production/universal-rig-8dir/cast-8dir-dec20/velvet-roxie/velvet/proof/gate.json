@@ -1,0 +1,1918 @@
+{
+ "character": "velvet",
+ "status": "NOT APPROVED pending owner verdict",
+ "canonical_height_px": 1400,
+ "directions_present": [
+  "front",
+  "3q-front-right",
+  "side-right",
+  "3q-back-right",
+  "back",
+  "3q-back-left",
+  "side-left",
+  "3q-front-left"
+ ],
+ "directions_missing": [],
+ "border_alpha_all_zero": true,
+ "max_height_deviation_pct": 0.0,
+ "pose_found": {
+  "front": true,
+  "3q-front-right": true,
+  "side-right": true,
+  "3q-back-right": true,
+  "back": true,
+  "3q-back-left": true,
+  "side-left": true,
+  "3q-front-left": true
+ },
+ "valid_landmarks": {
+  "front": 23,
+  "3q-front-right": 23,
+  "side-right": 23,
+  "3q-back-right": 23,
+  "back": 23,
+  "3q-back-left": 23,
+  "side-left": 23,
+  "3q-front-left": 23
+ },
+ "segment_deviation_vs_median": {
+  "ankle_L-foot_bigtoe_L": {
+   "median_norm": 0.0803,
+   "n": 8,
+   "max_deviation_pct": 17.9
+  },
+  "ankle_R-foot_bigtoe_R": {
+   "median_norm": 0.0816,
+   "n": 8,
+   "max_deviation_pct": 21.8
+  },
+  "elbow_L-wrist_L": {
+   "median_norm": 0.1162,
+   "n": 8,
+   "max_deviation_pct": 9.9
+  },
+  "elbow_R-wrist_R": {
+   "median_norm": 0.1147,
+   "n": 8,
+   "max_deviation_pct": 10.9
+  },
+  "hip_L-hip_R": {
+   "median_norm": 0.0907,
+   "n": 8,
+   "max_deviation_pct": 81.2
+  },
+  "hip_L-knee_L": {
+   "median_norm": 0.2346,
+   "n": 8,
+   "max_deviation_pct": 4.6
+  },
+  "hip_R-knee_R": {
+   "median_norm": 0.2323,
+   "n": 8,
+   "max_deviation_pct": 3.6
+  },
+  "knee_L-ankle_L": {
+   "median_norm": 0.1779,
+   "n": 8,
+   "max_deviation_pct": 8.5
+  },
+  "knee_R-ankle_R": {
+   "median_norm": 0.1759,
+   "n": 8,
+   "max_deviation_pct": 8.4
+  },
+  "nose-shoulder_L": {
+   "median_norm": 0.122,
+   "n": 8,
+   "max_deviation_pct": 33.2
+  },
+  "nose-shoulder_R": {
+   "median_norm": 0.1196,
+   "n": 8,
+   "max_deviation_pct": 33.8
+  },
+  "shoulder_L-elbow_L": {
+   "median_norm": 0.1353,
+   "n": 8,
+   "max_deviation_pct": 8.5
+  },
+  "shoulder_L-hip_L": {
+   "median_norm": 0.223,
+   "n": 8,
+   "max_deviation_pct": 3.8
+  },
+  "shoulder_L-shoulder_R": {
+   "median_norm": 0.1053,
+   "n": 8,
+   "max_deviation_pct": 74.5
+  },
+  "shoulder_R-elbow_R": {
+   "median_norm": 0.1401,
+   "n": 8,
+   "max_deviation_pct": 10.2
+  },
+  "shoulder_R-hip_R": {
+   "median_norm": 0.2257,
+   "n": 8,
+   "max_deviation_pct": 5.4
+  }
+ },
+ "worst_segment": {
+  "segment": "hip_L-hip_R",
+  "max_deviation_pct": 81.2
+ },
+ "directions": {
+  "front": {
+   "bbox": [
+    8,
+    8,
+    636,
+    1407
+   ],
+   "figure_height_px": 1400,
+   "height_deviation_pct": 0.0,
+   "baseline_y": 1407,
+   "center_x": 325.1,
+   "border_alpha_max": 0,
+   "pose_found": true,
+   "landmarks": {
+    "nose": {
+     "xy": [
+      326.9,
+      284.6
+     ],
+     "visibility": 0.793,
+     "valid": true
+    },
+    "eye_L": {
+     "xy": [
+      364.3,
+      257.4
+     ],
+     "visibility": 0.766,
+     "valid": true
+    },
+    "eye_R": {
+     "xy": [
+      289.5,
+      254.0
+     ],
+     "visibility": 0.765,
+     "valid": true
+    },
+    "ear_L": {
+     "xy": [
+      405.1,
+      260.8
+     ],
+     "visibility": 0.731,
+     "valid": true
+    },
+    "ear_R": {
+     "xy": [
+      241.9,
+      260.8
+     ],
+     "visibility": 0.743,
+     "valid": true
+    },
+    "shoulder_L": {
+     "xy": [
+      411.9,
+      407.0
+     ],
+     "visibility": 0.869,
+     "valid": true
+    },
+    "shoulder_R": {
+     "xy": [
+      238.5,
+      403.6
+     ],
+     "visibility": 0.871,
+     "valid": true
+    },
+    "elbow_L": {
+     "xy": [
+      520.8,
+      570.3
+     ],
+     "visibility": 0.986,
+     "valid": true
+    },
+    "elbow_R": {
+     "xy": [
+      126.2,
+      570.3
+     ],
+     "visibility": 0.954,
+     "valid": true
+    },
+    "wrist_L": {
+     "xy": [
+      571.8,
+      720.0
+     ],
+     "visibility": 0.926,
+     "valid": true
+    },
+    "wrist_R": {
+     "xy": [
+      75.2,
+      723.4
+     ],
+     "visibility": 0.888,
+     "valid": true
+    },
+    "hip_L": {
+     "xy": [
+      394.9,
+      720.0
+     ],
+     "visibility": 0.782,
+     "valid": true
+    },
+    "hip_R": {
+     "xy": [
+      252.1,
+      720.0
+     ],
+     "visibility": 0.78,
+     "valid": true
+    },
+    "knee_L": {
+     "xy": [
+      428.9,
+      1053.3
+     ],
+     "visibility": 0.923,
+     "valid": true
+    },
+    "knee_R": {
+     "xy": [
+      224.9,
+      1046.5
+     ],
+     "visibility": 0.949,
+     "valid": true
+    },
+    "ankle_L": {
+     "xy": [
+      445.9,
+      1288.0
+     ],
+     "visibility": 0.942,
+     "valid": true
+    },
+    "ankle_R": {
+     "xy": [
+      204.5,
+      1288.0
+     ],
+     "visibility": 0.959,
+     "valid": true
+    },
+    "foot_bigtoe_L": {
+     "xy": [
+      486.8,
+      1390.0
+     ],
+     "visibility": 0.893,
+     "valid": true
+    },
+    "foot_smalltoe_L": {
+     "xy": [
+      510.6,
+      1369.6
+     ],
+     "visibility": 0.893,
+     "valid": true
+    },
+    "heel_L": {
+     "xy": [
+      428.9,
+      1311.8
+     ],
+     "visibility": 0.798,
+     "valid": true
+    },
+    "foot_bigtoe_R": {
+     "xy": [
+      156.8,
+      1390.0
+     ],
+     "visibility": 0.951,
+     "valid": true
+    },
+    "foot_smalltoe_R": {
+     "xy": [
+      133.0,
+      1369.6
+     ],
+     "visibility": 0.907,
+     "valid": true
+    },
+    "heel_R": {
+     "xy": [
+      224.9,
+      1315.2
+     ],
+     "visibility": 0.832,
+     "valid": true
+    }
+   },
+   "segment_lengths_norm": {
+    "shoulder_L-shoulder_R": 0.1239,
+    "shoulder_L-elbow_L": 0.1402,
+    "elbow_L-wrist_L": 0.113,
+    "shoulder_R-elbow_R": 0.1436,
+    "elbow_R-wrist_R": 0.1153,
+    "shoulder_L-hip_L": 0.2239,
+    "shoulder_R-hip_R": 0.2262,
+    "hip_L-hip_R": 0.102,
+    "hip_L-knee_L": 0.2393,
+    "knee_L-ankle_L": 0.1681,
+    "hip_R-knee_R": 0.234,
+    "knee_R-ankle_R": 0.1731,
+    "nose-shoulder_L": 0.1064,
+    "nose-shoulder_R": 0.1059,
+    "ankle_L-foot_bigtoe_L": 0.0785,
+    "ankle_R-foot_bigtoe_R": 0.0804
+   },
+   "source": "approved golden front rig assembly rendered from approved rig+outfit pieces (existing material, unchanged design)",
+   "size": [
+    645,
+    1416
+   ],
+   "sha256": "7f711b84bc733abd"
+  },
+  "3q-front-right": {
+   "bbox": [
+    8,
+    8,
+    513,
+    1407
+   ],
+   "figure_height_px": 1400,
+   "height_deviation_pct": 0.0,
+   "baseline_y": 1407,
+   "center_x": 284.8,
+   "border_alpha_max": 0,
+   "pose_found": true,
+   "landmarks": {
+    "nose": {
+     "xy": [
+      353.1,
+      288.2
+     ],
+     "visibility": 0.9,
+     "valid": true
+    },
+    "eye_L": {
+     "xy": [
+      373.5,
+      261.0
+     ],
+     "visibility": 0.87,
+     "valid": true
+    },
+    "eye_R": {
+     "xy": [
+      312.2,
+      254.2
+     ],
+     "visibility": 0.839,
+     "valid": true
+    },
+    "ear_L": {
+     "xy": [
+      383.7,
+      271.2
+     ],
+     "visibility": 0.719,
+     "valid": true
+    },
+    "ear_R": {
+     "xy": [
+      251.0,
+      257.6
+     ],
+     "visibility": 0.743,
+     "valid": true
+    },
+    "shoulder_L": {
+     "xy": [
+      373.5,
+      400.4
+     ],
+     "visibility": 0.856,
+     "valid": true
+    },
+    "shoulder_R": {
+     "xy": [
+      227.2,
+      403.8
+     ],
+     "visibility": 0.804,
+     "valid": true
+    },
+    "elbow_L": {
+     "xy": [
+      421.1,
+      567.1
+     ],
+     "visibility": 0.911,
+     "valid": true
+    },
+    "elbow_R": {
+     "xy": [
+      125.2,
+      573.9
+     ],
+     "visibility": 0.963,
+     "valid": true
+    },
+    "wrist_L": {
+     "xy": [
+      475.5,
+      703.1
+     ],
+     "visibility": 0.957,
+     "valid": true
+    },
+    "wrist_R": {
+     "xy": [
+      74.2,
+      723.5
+     ],
+     "visibility": 0.961,
+     "valid": true
+    },
+    "hip_L": {
+     "xy": [
+      383.7,
+      709.9
+     ],
+     "visibility": 0.783,
+     "valid": true
+    },
+    "hip_R": {
+     "xy": [
+      268.0,
+      706.5
+     ],
+     "visibility": 0.7,
+     "valid": true
+    },
+    "knee_L": {
+     "xy": [
+      370.1,
+      1033.0
+     ],
+     "visibility": 0.915,
+     "valid": true
+    },
+    "knee_R": {
+     "xy": [
+      237.4,
+      1036.4
+     ],
+     "visibility": 0.88,
+     "valid": true
+    },
+    "ankle_L": {
+     "xy": [
+      366.7,
+      1260.8
+     ],
+     "visibility": 0.92,
+     "valid": true
+    },
+    "ankle_R": {
+     "xy": [
+      213.6,
+      1284.6
+     ],
+     "visibility": 0.882,
+     "valid": true
+    },
+    "foot_bigtoe_L": {
+     "xy": [
+      441.5,
+      1352.7
+     ],
+     "visibility": 0.85,
+     "valid": true
+    },
+    "foot_smalltoe_L": {
+     "xy": [
+      451.7,
+      1339.1
+     ],
+     "visibility": 0.845,
+     "valid": true
+    },
+    "heel_L": {
+     "xy": [
+      342.9,
+      1284.6
+     ],
+     "visibility": 0.815,
+     "valid": true
+    },
+    "foot_bigtoe_R": {
+     "xy": [
+      268.0,
+      1386.7
+     ],
+     "visibility": 0.903,
+     "valid": true
+    },
+    "foot_smalltoe_R": {
+     "xy": [
+      227.2,
+      1383.3
+     ],
+     "visibility": 0.874,
+     "valid": true
+    },
+    "heel_R": {
+     "xy": [
+      200.0,
+      1305.1
+     ],
+     "visibility": 0.77,
+     "valid": true
+    }
+   },
+   "segment_lengths_norm": {
+    "shoulder_L-shoulder_R": 0.1045,
+    "shoulder_L-elbow_L": 0.1238,
+    "elbow_L-wrist_L": 0.1046,
+    "shoulder_R-elbow_R": 0.1417,
+    "elbow_R-wrist_R": 0.1129,
+    "shoulder_L-hip_L": 0.2212,
+    "shoulder_R-hip_R": 0.2182,
+    "hip_L-hip_R": 0.0827,
+    "hip_L-knee_L": 0.231,
+    "knee_L-ankle_L": 0.1627,
+    "hip_R-knee_R": 0.2367,
+    "knee_R-ankle_R": 0.1781,
+    "nose-shoulder_L": 0.0815,
+    "nose-shoulder_R": 0.1221,
+    "ankle_L-foot_bigtoe_L": 0.0846,
+    "ankle_R-foot_bigtoe_R": 0.0826
+   },
+   "source": "generated whole-figure ref identity-locked from approved front, eye-checked standalone (v1 weak-turn rejected, v2 used)",
+   "size": [
+    522,
+    1416
+   ],
+   "sha256": "3800948cbe5f8556"
+  },
+  "side-right": {
+   "bbox": [
+    8,
+    8,
+    443,
+    1407
+   ],
+   "figure_height_px": 1400,
+   "height_deviation_pct": 0.0,
+   "baseline_y": 1407,
+   "center_x": 215.4,
+   "border_alpha_max": 0,
+   "pose_found": true,
+   "landmarks": {
+    "nose": {
+     "xy": [
+      322.1,
+      270.2
+     ],
+     "visibility": 0.881,
+     "valid": true
+    },
+    "eye_L": {
+     "xy": [
+      311.8,
+      239.5
+     ],
+     "visibility": 0.867,
+     "valid": true
+    },
+    "eye_R": {
+     "xy": [
+      291.4,
+      242.9
+     ],
+     "visibility": 0.838,
+     "valid": true
+    },
+    "ear_L": {
+     "xy": [
+      264.1,
+      249.7
+     ],
+     "visibility": 0.72,
+     "valid": true
+    },
+    "ear_R": {
+     "xy": [
+      223.2,
+      259.9
+     ],
+     "visibility": 0.753,
+     "valid": true
+    },
+    "shoulder_L": {
+     "xy": [
+      264.1,
+      396.3
+     ],
+     "visibility": 0.744,
+     "valid": true
+    },
+    "shoulder_R": {
+     "xy": [
+      209.6,
+      389.5
+     ],
+     "visibility": 0.792,
+     "valid": true
+    },
+    "elbow_L": {
+     "xy": [
+      277.7,
+      573.5
+     ],
+     "visibility": 0.584,
+     "valid": true
+    },
+    "elbow_R": {
+     "xy": [
+      267.5,
+      583.8
+     ],
+     "visibility": 0.881,
+     "valid": true
+    },
+    "wrist_L": {
+     "xy": [
+      335.7,
+      716.7
+     ],
+     "visibility": 0.499,
+     "valid": true
+    },
+    "wrist_R": {
+     "xy": [
+      373.2,
+      726.9
+     ],
+     "visibility": 0.918,
+     "valid": true
+    },
+    "hip_L": {
+     "xy": [
+      253.9,
+      713.3
+     ],
+     "visibility": 0.694,
+     "valid": true
+    },
+    "hip_R": {
+     "xy": [
+      219.8,
+      709.9
+     ],
+     "visibility": 0.759,
+     "valid": true
+    },
+    "knee_L": {
+     "xy": [
+      243.7,
+      1040.5
+     ],
+     "visibility": 0.777,
+     "valid": true
+    },
+    "knee_R": {
+     "xy": [
+      226.6,
+      1043.9
+     ],
+     "visibility": 0.857,
+     "valid": true
+    },
+    "ankle_L": {
+     "xy": [
+      209.6,
+      1282.6
+     ],
+     "visibility": 0.878,
+     "valid": true
+    },
+    "ankle_R": {
+     "xy": [
+      213.0,
+      1292.8
+     ],
+     "visibility": 0.868,
+     "valid": true
+    },
+    "foot_bigtoe_L": {
+     "xy": [
+      281.2,
+      1374.6
+     ],
+     "visibility": 0.755,
+     "valid": true
+    },
+    "foot_smalltoe_L": {
+     "xy": [
+      274.3,
+      1357.6
+     ],
+     "visibility": 0.705,
+     "valid": true
+    },
+    "heel_L": {
+     "xy": [
+      178.9,
+      1303.0
+     ],
+     "visibility": 0.813,
+     "valid": true
+    },
+    "foot_bigtoe_R": {
+     "xy": [
+      301.6,
+      1378.0
+     ],
+     "visibility": 0.913,
+     "valid": true
+    },
+    "foot_smalltoe_R": {
+     "xy": [
+      274.3,
+      1381.4
+     ],
+     "visibility": 0.878,
+     "valid": true
+    },
+    "heel_R": {
+     "xy": [
+      192.5,
+      1323.5
+     ],
+     "visibility": 0.81,
+     "valid": true
+    }
+   },
+   "segment_lengths_norm": {
+    "shoulder_L-shoulder_R": 0.0392,
+    "shoulder_L-elbow_L": 0.1269,
+    "elbow_L-wrist_L": 0.1104,
+    "shoulder_R-elbow_R": 0.1448,
+    "elbow_R-wrist_R": 0.1271,
+    "shoulder_L-hip_L": 0.2265,
+    "shoulder_R-hip_R": 0.229,
+    "hip_L-hip_R": 0.0245,
+    "hip_L-knee_L": 0.2338,
+    "knee_L-ankle_L": 0.1746,
+    "hip_R-knee_R": 0.2386,
+    "knee_R-ankle_R": 0.1781,
+    "nose-shoulder_L": 0.0991,
+    "nose-shoulder_R": 0.1171,
+    "ankle_L-foot_bigtoe_L": 0.0833,
+    "ankle_R-foot_bigtoe_R": 0.0878
+   },
+   "source": "generated whole-figure ref identity-locked, eye-checked standalone",
+   "size": [
+    452,
+    1416
+   ],
+   "sha256": "33e48236ac1ef1a6"
+  },
+  "3q-back-right": {
+   "bbox": [
+    8,
+    8,
+    515,
+    1407
+   ],
+   "figure_height_px": 1400,
+   "height_deviation_pct": 0.0,
+   "baseline_y": 1407,
+   "center_x": 270.4,
+   "border_alpha_max": 0,
+   "pose_found": true,
+   "landmarks": {
+    "nose": {
+     "xy": [
+      268.5,
+      233.7
+     ],
+     "visibility": 0.617,
+     "valid": true
+    },
+    "eye_L": {
+     "xy": [
+      206.7,
+      192.5
+     ],
+     "visibility": 0.605,
+     "valid": true
+    },
+    "eye_R": {
+     "xy": [
+      313.1,
+      192.5
+     ],
+     "visibility": 0.58,
+     "valid": true
+    },
+    "ear_L": {
+     "xy": [
+      186.1,
+      240.5
+     ],
+     "visibility": 0.612,
+     "valid": true
+    },
+    "ear_R": {
+     "xy": [
+      354.3,
+      240.5
+     ],
+     "visibility": 0.578,
+     "valid": true
+    },
+    "shoulder_L": {
+     "xy": [
+      203.3,
+      398.4
+     ],
+     "visibility": 0.756,
+     "valid": true
+    },
+    "shoulder_R": {
+     "xy": [
+      347.4,
+      412.1
+     ],
+     "visibility": 0.8,
+     "valid": true
+    },
+    "elbow_L": {
+     "xy": [
+      141.5,
+      576.8
+     ],
+     "visibility": 0.908,
+     "valid": true
+    },
+    "elbow_R": {
+     "xy": [
+      409.2,
+      587.1
+     ],
+     "visibility": 0.895,
+     "valid": true
+    },
+    "wrist_L": {
+     "xy": [
+      72.9,
+      741.5
+     ],
+     "visibility": 0.868,
+     "valid": true
+    },
+    "wrist_R": {
+     "xy": [
+      460.7,
+      738.1
+     ],
+     "visibility": 0.925,
+     "valid": true
+    },
+    "hip_L": {
+     "xy": [
+      203.3,
+      710.6
+     ],
+     "visibility": 0.706,
+     "valid": true
+    },
+    "hip_R": {
+     "xy": [
+      333.7,
+      710.6
+     ],
+     "visibility": 0.672,
+     "valid": true
+    },
+    "knee_L": {
+     "xy": [
+      213.6,
+      1040.0
+     ],
+     "visibility": 0.883,
+     "valid": true
+    },
+    "knee_R": {
+     "xy": [
+      323.4,
+      1033.2
+     ],
+     "visibility": 0.891,
+     "valid": true
+    },
+    "ankle_L": {
+     "xy": [
+      223.9,
+      1297.4
+     ],
+     "visibility": 0.875,
+     "valid": true
+    },
+    "ankle_R": {
+     "xy": [
+      330.3,
+      1273.4
+     ],
+     "visibility": 0.947,
+     "valid": true
+    },
+    "foot_bigtoe_L": {
+     "xy": [
+      158.7,
+      1379.8
+     ],
+     "visibility": 0.934,
+     "valid": true
+    },
+    "foot_smalltoe_L": {
+     "xy": [
+      155.3,
+      1376.3
+     ],
+     "visibility": 0.929,
+     "valid": true
+    },
+    "heel_L": {
+     "xy": [
+      241.1,
+      1331.7
+     ],
+     "visibility": 0.771,
+     "valid": true
+    },
+    "foot_bigtoe_R": {
+     "xy": [
+      296.0,
+      1386.6
+     ],
+     "visibility": 0.898,
+     "valid": true
+    },
+    "foot_smalltoe_R": {
+     "xy": [
+      320.0,
+      1369.5
+     ],
+     "visibility": 0.917,
+     "valid": true
+    },
+    "heel_R": {
+     "xy": [
+      330.3,
+      1304.3
+     ],
+     "visibility": 0.841,
+     "valid": true
+    }
+   },
+   "segment_lengths_norm": {
+    "shoulder_L-shoulder_R": 0.1034,
+    "shoulder_L-elbow_L": 0.1349,
+    "elbow_L-wrist_L": 0.1274,
+    "shoulder_R-elbow_R": 0.1326,
+    "elbow_R-wrist_R": 0.114,
+    "shoulder_L-hip_L": 0.223,
+    "shoulder_R-hip_R": 0.2134,
+    "hip_L-hip_R": 0.0931,
+    "hip_L-knee_L": 0.2354,
+    "knee_L-ankle_L": 0.184,
+    "hip_R-knee_R": 0.2305,
+    "knee_R-ankle_R": 0.1716,
+    "nose-shoulder_L": 0.1265,
+    "nose-shoulder_R": 0.1393,
+    "ankle_L-foot_bigtoe_L": 0.0751,
+    "ankle_R-foot_bigtoe_R": 0.0845
+   },
+   "source": "generated whole-figure ref, true ~45deg back, dorsal hands thumbs inner, eye-checked",
+   "size": [
+    524,
+    1416
+   ],
+   "sha256": "8598002939aff290"
+  },
+  "back": {
+   "bbox": [
+    8,
+    8,
+    590,
+    1407
+   ],
+   "figure_height_px": 1400,
+   "height_deviation_pct": 0.0,
+   "baseline_y": 1407,
+   "center_x": 298.9,
+   "border_alpha_max": 0,
+   "pose_found": true,
+   "landmarks": {
+    "nose": {
+     "xy": [
+      305.5,
+      204.0
+     ],
+     "visibility": 0.673,
+     "valid": true
+    },
+    "eye_L": {
+     "xy": [
+      250.7,
+      159.5
+     ],
+     "visibility": 0.651,
+     "valid": true
+    },
+    "eye_R": {
+     "xy": [
+      350.0,
+      162.9
+     ],
+     "visibility": 0.634,
+     "valid": true
+    },
+    "ear_L": {
+     "xy": [
+      209.6,
+      217.7
+     ],
+     "visibility": 0.613,
+     "valid": true
+    },
+    "ear_R": {
+     "xy": [
+      401.4,
+      228.0
+     ],
+     "visibility": 0.616,
+     "valid": true
+    },
+    "shoulder_L": {
+     "xy": [
+      202.8,
+      406.0
+     ],
+     "visibility": 0.799,
+     "valid": true
+    },
+    "shoulder_R": {
+     "xy": [
+      394.5,
+      409.5
+     ],
+     "visibility": 0.766,
+     "valid": true
+    },
+    "elbow_L": {
+     "xy": [
+      93.2,
+      573.8
+     ],
+     "visibility": 0.902,
+     "valid": true
+    },
+    "elbow_R": {
+     "xy": [
+      504.1,
+      573.8
+     ],
+     "visibility": 0.897,
+     "valid": true
+    },
+    "wrist_L": {
+     "xy": [
+      48.7,
+      734.8
+     ],
+     "visibility": 0.887,
+     "valid": true
+    },
+    "wrist_R": {
+     "xy": [
+      545.2,
+      727.9
+     ],
+     "visibility": 0.933,
+     "valid": true
+    },
+    "hip_L": {
+     "xy": [
+      219.9,
+      724.5
+     ],
+     "visibility": 0.712,
+     "valid": true
+    },
+    "hip_R": {
+     "xy": [
+      374.0,
+      731.3
+     ],
+     "visibility": 0.694,
+     "valid": true
+    },
+    "knee_L": {
+     "xy": [
+      195.9,
+      1039.5
+     ],
+     "visibility": 0.917,
+     "valid": true
+    },
+    "knee_R": {
+     "xy": [
+      401.4,
+      1046.4
+     ],
+     "visibility": 0.926,
+     "valid": true
+    },
+    "ankle_L": {
+     "xy": [
+      182.2,
+      1289.5
+     ],
+     "visibility": 0.978,
+     "valid": true
+    },
+    "ankle_R": {
+     "xy": [
+      411.6,
+      1292.9
+     ],
+     "visibility": 0.955,
+     "valid": true
+    },
+    "foot_bigtoe_L": {
+     "xy": [
+      161.7,
+      1392.2
+     ],
+     "visibility": 0.898,
+     "valid": true
+    },
+    "foot_smalltoe_L": {
+     "xy": [
+      137.7,
+      1381.9
+     ],
+     "visibility": 0.923,
+     "valid": true
+    },
+    "heel_L": {
+     "xy": [
+      189.1,
+      1327.2
+     ],
+     "visibility": 0.848,
+     "valid": true
+    },
+    "foot_bigtoe_R": {
+     "xy": [
+      418.5,
+      1381.9
+     ],
+     "visibility": 0.856,
+     "valid": true
+    },
+    "foot_smalltoe_R": {
+     "xy": [
+      449.3,
+      1378.5
+     ],
+     "visibility": 0.901,
+     "valid": true
+    },
+    "heel_R": {
+     "xy": [
+      415.1,
+      1330.6
+     ],
+     "visibility": 0.858,
+     "valid": true
+    }
+   },
+   "segment_lengths_norm": {
+    "shoulder_L-shoulder_R": 0.137,
+    "shoulder_L-elbow_L": 0.1432,
+    "elbow_L-wrist_L": 0.1193,
+    "shoulder_R-elbow_R": 0.1411,
+    "elbow_R-wrist_R": 0.1139,
+    "shoulder_L-hip_L": 0.2278,
+    "shoulder_R-hip_R": 0.2303,
+    "hip_L-hip_R": 0.1102,
+    "hip_L-knee_L": 0.2257,
+    "knee_L-ankle_L": 0.1788,
+    "hip_R-knee_R": 0.2259,
+    "knee_R-ankle_R": 0.1762,
+    "nose-shoulder_L": 0.1619,
+    "nose-shoulder_R": 0.16,
+    "ankle_L-foot_bigtoe_L": 0.0748,
+    "ankle_R-foot_bigtoe_R": 0.0638
+   },
+   "source": "generated whole-figure ref, dorsal hands thumbs inner/top, eye-checked",
+   "size": [
+    599,
+    1416
+   ],
+   "sha256": "f574c06e66d347ae"
+  },
+  "3q-back-left": {
+   "bbox": [
+    8,
+    8,
+    515,
+    1407
+   ],
+   "figure_height_px": 1400,
+   "height_deviation_pct": 0.0,
+   "baseline_y": 1407,
+   "center_x": 252.6,
+   "border_alpha_max": 0,
+   "pose_found": true,
+   "landmarks": {
+    "nose": {
+     "xy": [
+      243.1,
+      226.6
+     ],
+     "visibility": 0.632,
+     "valid": true
+    },
+    "eye_L": {
+     "xy": [
+      198.3,
+      178.5
+     ],
+     "visibility": 0.603,
+     "valid": true
+    },
+    "eye_R": {
+     "xy": [
+      301.5,
+      185.3
+     ],
+     "visibility": 0.595,
+     "valid": true
+    },
+    "ear_L": {
+     "xy": [
+      167.4,
+      226.6
+     ],
+     "visibility": 0.571,
+     "valid": true
+    },
+    "ear_R": {
+     "xy": [
+      342.8,
+      233.5
+     ],
+     "visibility": 0.595,
+     "valid": true
+    },
+    "shoulder_L": {
+     "xy": [
+      167.4,
+      412.4
+     ],
+     "visibility": 0.801,
+     "valid": true
+    },
+    "shoulder_R": {
+     "xy": [
+      315.3,
+      398.6
+     ],
+     "visibility": 0.732,
+     "valid": true
+    },
+    "elbow_L": {
+     "xy": [
+      112.3,
+      587.8
+     ],
+     "visibility": 0.889,
+     "valid": true
+    },
+    "elbow_R": {
+     "xy": [
+      384.1,
+      580.9
+     ],
+     "visibility": 0.855,
+     "valid": true
+    },
+    "wrist_L": {
+     "xy": [
+      57.3,
+      735.7
+     ],
+     "visibility": 0.857,
+     "valid": true
+    },
+    "wrist_R": {
+     "xy": [
+      446.0,
+      742.6
+     ],
+     "visibility": 0.932,
+     "valid": true
+    },
+    "hip_L": {
+     "xy": [
+      184.6,
+      718.5
+     ],
+     "visibility": 0.714,
+     "valid": true
+    },
+    "hip_R": {
+     "xy": [
+      318.7,
+      728.8
+     ],
+     "visibility": 0.661,
+     "valid": true
+    },
+    "knee_L": {
+     "xy": [
+      198.3,
+      1031.6
+     ],
+     "visibility": 0.895,
+     "valid": true
+    },
+    "knee_R": {
+     "xy": [
+      308.4,
+      1041.9
+     ],
+     "visibility": 0.882,
+     "valid": true
+    },
+    "ankle_L": {
+     "xy": [
+      191.5,
+      1289.5
+     ],
+     "visibility": 0.919,
+     "valid": true
+    },
+    "ankle_R": {
+     "xy": [
+      301.5,
+      1289.5
+     ],
+     "visibility": 0.917,
+     "valid": true
+    },
+    "foot_bigtoe_L": {
+     "xy": [
+      232.7,
+      1372.1
+     ],
+     "visibility": 0.811,
+     "valid": true
+    },
+    "foot_smalltoe_L": {
+     "xy": [
+      194.9,
+      1368.7
+     ],
+     "visibility": 0.802,
+     "valid": true
+    },
+    "heel_L": {
+     "xy": [
+      194.9,
+      1330.8
+     ],
+     "visibility": 0.844,
+     "valid": true
+    },
+    "foot_bigtoe_R": {
+     "xy": [
+      360.0,
+      1382.4
+     ],
+     "visibility": 0.942,
+     "valid": true
+    },
+    "foot_smalltoe_R": {
+     "xy": [
+      366.9,
+      1379.0
+     ],
+     "visibility": 0.973,
+     "valid": true
+    },
+    "heel_R": {
+     "xy": [
+      287.8,
+      1320.5
+     ],
+     "visibility": 0.841,
+     "valid": true
+    }
+   },
+   "segment_lengths_norm": {
+    "shoulder_L-shoulder_R": 0.1061,
+    "shoulder_L-elbow_L": 0.1313,
+    "elbow_L-wrist_L": 0.1127,
+    "shoulder_R-elbow_R": 0.1392,
+    "elbow_R-wrist_R": 0.1237,
+    "shoulder_L-hip_L": 0.219,
+    "shoulder_R-hip_R": 0.2359,
+    "hip_L-hip_R": 0.0961,
+    "hip_L-knee_L": 0.2239,
+    "knee_L-ankle_L": 0.1843,
+    "hip_R-knee_R": 0.2238,
+    "knee_R-ankle_R": 0.1769,
+    "nose-shoulder_L": 0.1433,
+    "nose-shoulder_R": 0.1332,
+    "ankle_L-foot_bigtoe_L": 0.0659,
+    "ankle_R-foot_bigtoe_R": 0.0784
+   },
+   "source": "baked vertical-axis mirror of 3q-back-right",
+   "size": [
+    524,
+    1416
+   ],
+   "sha256": "de4874d174175f4f"
+  },
+  "side-left": {
+   "bbox": [
+    8,
+    8,
+    443,
+    1407
+   ],
+   "figure_height_px": 1400,
+   "height_deviation_pct": 0.0,
+   "baseline_y": 1407,
+   "center_x": 235.6,
+   "border_alpha_max": 0,
+   "pose_found": true,
+   "landmarks": {
+    "nose": {
+     "xy": [
+      128.3,
+      257.5
+     ],
+     "visibility": 0.867,
+     "valid": true
+    },
+    "eye_L": {
+     "xy": [
+      165.6,
+      227.0
+     ],
+     "visibility": 0.817,
+     "valid": true
+    },
+    "eye_R": {
+     "xy": [
+      141.9,
+      220.2
+     ],
+     "visibility": 0.847,
+     "valid": true
+    },
+    "ear_L": {
+     "xy": [
+      233.4,
+      247.3
+     ],
+     "visibility": 0.741,
+     "valid": true
+    },
+    "ear_R": {
+     "xy": [
+      186.0,
+      240.6
+     ],
+     "visibility": 0.696,
+     "valid": true
+    },
+    "shoulder_L": {
+     "xy": [
+      236.8,
+      399.9
+     ],
+     "visibility": 0.806,
+     "valid": true
+    },
+    "shoulder_R": {
+     "xy": [
+      199.5,
+      396.5
+     ],
+     "visibility": 0.764,
+     "valid": true
+    },
+    "elbow_L": {
+     "xy": [
+      179.2,
+      596.6
+     ],
+     "visibility": 0.859,
+     "valid": true
+    },
+    "elbow_R": {
+     "xy": [
+      165.6,
+      569.4
+     ],
+     "visibility": 0.581,
+     "valid": true
+    },
+    "wrist_L": {
+     "xy": [
+      77.5,
+      732.2
+     ],
+     "visibility": 0.944,
+     "valid": true
+    },
+    "wrist_R": {
+     "xy": [
+      87.6,
+      725.4
+     ],
+     "visibility": 0.526,
+     "valid": true
+    },
+    "hip_L": {
+     "xy": [
+      219.9,
+      711.8
+     ],
+     "visibility": 0.754,
+     "valid": true
+    },
+    "hip_R": {
+     "xy": [
+      196.1,
+      711.8
+     ],
+     "visibility": 0.674,
+     "valid": true
+    },
+    "knee_L": {
+     "xy": [
+      223.2,
+      1047.5
+     ],
+     "visibility": 0.893,
+     "valid": true
+    },
+    "knee_R": {
+     "xy": [
+      209.7,
+      1044.1
+     ],
+     "visibility": 0.784,
+     "valid": true
+    },
+    "ankle_L": {
+     "xy": [
+      233.4,
+      1295.0
+     ],
+     "visibility": 0.915,
+     "valid": true
+    },
+    "ankle_R": {
+     "xy": [
+      240.2,
+      1288.2
+     ],
+     "visibility": 0.883,
+     "valid": true
+    },
+    "foot_bigtoe_L": {
+     "xy": [
+      148.7,
+      1376.4
+     ],
+     "visibility": 0.871,
+     "valid": true
+    },
+    "foot_smalltoe_L": {
+     "xy": [
+      175.8,
+      1383.2
+     ],
+     "visibility": 0.862,
+     "valid": true
+    },
+    "heel_L": {
+     "xy": [
+      257.2,
+      1322.1
+     ],
+     "visibility": 0.847,
+     "valid": true
+    },
+    "foot_bigtoe_R": {
+     "xy": [
+      162.2,
+      1369.6
+     ],
+     "visibility": 0.789,
+     "valid": true
+    },
+    "foot_smalltoe_R": {
+     "xy": [
+      165.6,
+      1356.0
+     ],
+     "visibility": 0.743,
+     "valid": true
+    },
+    "heel_R": {
+     "xy": [
+      267.3,
+      1312.0
+     ],
+     "visibility": 0.808,
+     "valid": true
+    }
+   },
+   "segment_lengths_norm": {
+    "shoulder_L-shoulder_R": 0.0268,
+    "shoulder_L-elbow_L": 0.1464,
+    "elbow_L-wrist_L": 0.1211,
+    "shoulder_R-elbow_R": 0.1259,
+    "elbow_R-wrist_R": 0.1246,
+    "shoulder_L-hip_L": 0.2231,
+    "shoulder_R-hip_R": 0.2252,
+    "hip_L-hip_R": 0.017,
+    "hip_L-knee_L": 0.2398,
+    "knee_L-ankle_L": 0.1769,
+    "hip_R-knee_R": 0.2376,
+    "knee_R-ankle_R": 0.1757,
+    "nose-shoulder_L": 0.1279,
+    "nose-shoulder_R": 0.1116,
+    "ankle_L-foot_bigtoe_L": 0.0839,
+    "ankle_R-foot_bigtoe_R": 0.0805
+   },
+   "source": "baked vertical-axis mirror of side-right",
+   "size": [
+    452,
+    1416
+   ],
+   "sha256": "2ae11728a8b70186"
+  },
+  "3q-front-left": {
+   "bbox": [
+    8,
+    8,
+    513,
+    1407
+   ],
+   "figure_height_px": 1400,
+   "height_deviation_pct": 0.0,
+   "baseline_y": 1407,
+   "center_x": 236.2,
+   "border_alpha_max": 0,
+   "pose_found": true,
+   "landmarks": {
+    "nose": {
+     "xy": [
+      174.5,
+      288.8
+     ],
+     "visibility": 0.873,
+     "valid": true
+    },
+    "eye_L": {
+     "xy": [
+      208.7,
+      254.6
+     ],
+     "visibility": 0.822,
+     "valid": true
+    },
+    "eye_R": {
+     "xy": [
+      150.6,
+      268.3
+     ],
+     "visibility": 0.866,
+     "valid": true
+    },
+    "ear_L": {
+     "xy": [
+      270.3,
+      258.0
+     ],
+     "visibility": 0.748,
+     "valid": true
+    },
+    "ear_R": {
+     "xy": [
+      136.9,
+      278.5
+     ],
+     "visibility": 0.744,
+     "valid": true
+    },
+    "shoulder_L": {
+     "xy": [
+      294.2,
+      401.6
+     ],
+     "visibility": 0.798,
+     "valid": true
+    },
+    "shoulder_R": {
+     "xy": [
+      143.7,
+      405.1
+     ],
+     "visibility": 0.805,
+     "valid": true
+    },
+    "elbow_L": {
+     "xy": [
+      389.9,
+      565.8
+     ],
+     "visibility": 0.908,
+     "valid": true
+    },
+    "elbow_R": {
+     "xy": [
+      95.9,
+      576.0
+     ],
+     "visibility": 0.893,
+     "valid": true
+    },
+    "wrist_L": {
+     "xy": [
+      448.1,
+      723.0
+     ],
+     "visibility": 0.949,
+     "valid": true
+    },
+    "wrist_R": {
+     "xy": [
+      41.2,
+      709.4
+     ],
+     "visibility": 0.872,
+     "valid": true
+    },
+    "hip_L": {
+     "xy": [
+      253.2,
+      699.1
+     ],
+     "visibility": 0.709,
+     "valid": true
+    },
+    "hip_R": {
+     "xy": [
+      130.1,
+      709.4
+     ],
+     "visibility": 0.754,
+     "valid": true
+    },
+    "knee_L": {
+     "xy": [
+      283.9,
+      1027.4
+     ],
+     "visibility": 0.869,
+     "valid": true
+    },
+    "knee_R": {
+     "xy": [
+      150.6,
+      1027.4
+     ],
+     "visibility": 0.949,
+     "valid": true
+    },
+    "ankle_L": {
+     "xy": [
+      304.4,
+      1283.8
+     ],
+     "visibility": 0.906,
+     "valid": true
+    },
+    "ankle_R": {
+     "xy": [
+      157.4,
+      1253.0
+     ],
+     "visibility": 0.926,
+     "valid": true
+    },
+    "foot_bigtoe_L": {
+     "xy": [
+      246.3,
+      1383.0
+     ],
+     "visibility": 0.905,
+     "valid": true
+    },
+    "foot_smalltoe_L": {
+     "xy": [
+      290.8,
+      1379.6
+     ],
+     "visibility": 0.893,
+     "valid": true
+    },
+    "heel_L": {
+     "xy": [
+      321.5,
+      1304.3
+     ],
+     "visibility": 0.8,
+     "valid": true
+    },
+    "foot_bigtoe_R": {
+     "xy": [
+      75.4,
+      1355.6
+     ],
+     "visibility": 0.841,
+     "valid": true
+    },
+    "foot_smalltoe_R": {
+     "xy": [
+      71.9,
+      1335.1
+     ],
+     "visibility": 0.839,
+     "valid": true
+    },
+    "heel_R": {
+     "xy": [
+      184.8,
+      1283.8
+     ],
+     "visibility": 0.822,
+     "valid": true
+    }
+   },
+   "segment_lengths_norm": {
+    "shoulder_L-shoulder_R": 0.1075,
+    "shoulder_L-elbow_L": 0.1358,
+    "elbow_L-wrist_L": 0.1197,
+    "shoulder_R-elbow_R": 0.1268,
+    "elbow_R-wrist_R": 0.103,
+    "shoulder_L-hip_L": 0.2145,
+    "shoulder_R-hip_R": 0.2176,
+    "hip_L-hip_R": 0.0882,
+    "hip_L-knee_L": 0.2355,
+    "knee_L-ankle_L": 0.1837,
+    "hip_R-knee_R": 0.2276,
+    "knee_R-ankle_R": 0.1612,
+    "nose-shoulder_L": 0.1175,
+    "nose-shoulder_R": 0.0859,
+    "ankle_L-foot_bigtoe_L": 0.0821,
+    "ankle_R-foot_bigtoe_R": 0.0938
+   },
+   "source": "baked vertical-axis mirror of 3q-front-right (hand anatomy re-checked: thumbs inner)",
+   "size": [
+    522,
+    1416
+   ],
+   "sha256": "f00767c68dcb7346"
+  }
+ }
+}

@@ -1,0 +1,381 @@
+{
+ "character": "pantera-2d",
+ "status": "NOT APPROVED pending owner verdict",
+ "directions": {
+  "01-front": {
+   "dial": 0,
+   "border_alpha_max": 0,
+   "bbox": [
+    180,
+    61,
+    820,
+    1461
+   ],
+   "height_px": 1401,
+   "height_deviation_pct": 0.07,
+   "baseline_px": 1461,
+   "pose_found": true,
+   "landmarks_valid": 23,
+   "landmarks_total": 23,
+   "landmarks_in_silhouette_frac": 1.0,
+   "rejected_landmarks": [],
+   "gold_px": 139646,
+   "purple_px": 72019,
+   "removed_small_components_px": [],
+   "normalize": {
+    "src_bbox": [
+     8,
+     174,
+     473,
+     1191
+    ],
+    "src_height": 1018,
+    "scale": 1.3752,
+    "offset": [
+     169,
+     -178
+    ]
+   },
+   "sha256": "d4f2dd71df621deb9527db8b5415a51feafd34698f1b64a35ac66f86c193637f"
+  },
+  "02-3q-front-right": {
+   "dial": 1,
+   "border_alpha_max": 0,
+   "bbox": [
+    222,
+    61,
+    779,
+    1461
+   ],
+   "height_px": 1401,
+   "height_deviation_pct": 0.07,
+   "baseline_px": 1461,
+   "pose_found": true,
+   "landmarks_valid": 23,
+   "landmarks_total": 23,
+   "landmarks_in_silhouette_frac": 1.0,
+   "rejected_landmarks": [],
+   "gold_px": 102826,
+   "purple_px": 66336,
+   "removed_small_components_px": [],
+   "normalize": {
+    "src_bbox": [
+     8,
+     172,
+     413,
+     1192
+    ],
+    "src_height": 1021,
+    "scale": 1.3712,
+    "offset": [
+     211,
+     -174
+    ]
+   },
+   "sha256": "00a03962126194f26d97a49a1349113df2486ed485aa001489e84becd921bc47"
+  },
+  "03-side-right": {
+   "dial": 2,
+   "border_alpha_max": 0,
+   "bbox": [
+    290,
+    61,
+    709,
+    1461
+   ],
+   "height_px": 1401,
+   "height_deviation_pct": 0.07,
+   "baseline_px": 1461,
+   "pose_found": true,
+   "landmarks_valid": 22,
+   "landmarks_total": 23,
+   "landmarks_in_silhouette_frac": 0.957,
+   "rejected_landmarks": [
+    "foot_smalltoe_L"
+   ],
+   "gold_px": 62541,
+   "purple_px": 29645,
+   "removed_small_components_px": [],
+   "normalize": {
+    "src_bbox": [
+     8,
+     167,
+     313,
+     1184
+    ],
+    "src_height": 1018,
+    "scale": 1.3752,
+    "offset": [
+     279,
+     -168
+    ]
+   },
+   "sha256": "a11a25a9933374d16154944fb94127a560ea935967a382537f2e4961c52bcaa0"
+  },
+  "04-3q-back-right": {
+   "dial": 3,
+   "border_alpha_max": 0,
+   "bbox": [
+    187,
+    61,
+    814,
+    1461
+   ],
+   "height_px": 1401,
+   "height_deviation_pct": 0.07,
+   "baseline_px": 1461,
+   "pose_found": true,
+   "landmarks_valid": 23,
+   "landmarks_total": 23,
+   "landmarks_in_silhouette_frac": 1.0,
+   "rejected_landmarks": [],
+   "gold_px": 79808,
+   "purple_px": 64780,
+   "removed_small_components_px": [],
+   "normalize": {
+    "src_bbox": [
+     8,
+     169,
+     462,
+     1183
+    ],
+    "src_height": 1015,
+    "scale": 1.3793,
+    "offset": [
+     176,
+     -172
+    ]
+   },
+   "sha256": "2a7a98599405846045bf7386dcf9290be33a83326bd2385818074f2247133d5a"
+  },
+  "05-back": {
+   "dial": 4,
+   "border_alpha_max": 0,
+   "bbox": [
+    177,
+    60,
+    823,
+    1461
+   ],
+   "height_px": 1402,
+   "height_deviation_pct": 0.14,
+   "baseline_px": 1461,
+   "pose_found": true,
+   "landmarks_valid": 23,
+   "landmarks_total": 23,
+   "landmarks_in_silhouette_frac": 1.0,
+   "rejected_landmarks": [],
+   "gold_px": 92620,
+   "purple_px": 59743,
+   "removed_small_components_px": [],
+   "normalize": {
+    "src_bbox": [
+     9,
+     174,
+     475,
+     1184
+    ],
+    "src_height": 1011,
+    "scale": 1.3848,
+    "offset": [
+     165,
+     -180
+    ]
+   },
+   "sha256": "d8fcca4b47486ed1695d5ccccd894b8dd411ee1c5267ab15bfd9a107eac2e7c7"
+  },
+  "06-3q-back-left": {
+   "dial": 5,
+   "border_alpha_max": 0,
+   "bbox": [
+    187,
+    61,
+    814,
+    1461
+   ],
+   "height_px": 1401,
+   "height_deviation_pct": 0.07,
+   "baseline_px": 1461,
+   "pose_found": true,
+   "landmarks_valid": 23,
+   "landmarks_total": 23,
+   "landmarks_in_silhouette_frac": 1.0,
+   "rejected_landmarks": [],
+   "gold_px": 79808,
+   "purple_px": 64780,
+   "removed_small_components_px": [],
+   "normalize": {
+    "src_bbox": [
+     8,
+     169,
+     462,
+     1183
+    ],
+    "src_height": 1015,
+    "scale": 1.3793,
+    "offset": [
+     176,
+     -172
+    ]
+   },
+   "sha256": "cd67c59d5a072802c37fba792ec8a5ef23d961cfa9949d46d9238ed8bcceb888"
+  },
+  "07-side-left": {
+   "dial": 6,
+   "border_alpha_max": 0,
+   "bbox": [
+    291,
+    61,
+    710,
+    1461
+   ],
+   "height_px": 1401,
+   "height_deviation_pct": 0.07,
+   "baseline_px": 1461,
+   "pose_found": true,
+   "landmarks_valid": 23,
+   "landmarks_total": 23,
+   "landmarks_in_silhouette_frac": 1.0,
+   "rejected_landmarks": [],
+   "gold_px": 62541,
+   "purple_px": 29645,
+   "removed_small_components_px": [],
+   "normalize": {
+    "src_bbox": [
+     8,
+     167,
+     313,
+     1184
+    ],
+    "src_height": 1018,
+    "scale": 1.3752,
+    "offset": [
+     279,
+     -168
+    ]
+   },
+   "sha256": "58df2c412d70669dddeffdc2fa6c52f4d8e4e7fc9cf48d3d850bcf36aecdbab8"
+  },
+  "08-3q-front-left": {
+   "dial": 7,
+   "border_alpha_max": 0,
+   "bbox": [
+    221,
+    61,
+    778,
+    1461
+   ],
+   "height_px": 1401,
+   "height_deviation_pct": 0.07,
+   "baseline_px": 1461,
+   "pose_found": true,
+   "landmarks_valid": 23,
+   "landmarks_total": 23,
+   "landmarks_in_silhouette_frac": 1.0,
+   "rejected_landmarks": [],
+   "gold_px": 102826,
+   "purple_px": 66336,
+   "removed_small_components_px": [],
+   "normalize": {
+    "src_bbox": [
+     8,
+     172,
+     413,
+     1192
+    ],
+    "src_height": 1021,
+    "scale": 1.3712,
+    "offset": [
+     211,
+     -174
+    ]
+   },
+   "sha256": "40e4fc893206c2f68e959a5ce4a729f9518ce64a40416e2ca3360560a2e81fca"
+  }
+ },
+ "border_alpha_max_all": 0,
+ "height_deviation_pct_max": 0.14,
+ "pose_found_count": 8,
+ "bone_consistency": {
+  "ankle_L-foot_bigtoe_L": {
+   "median_norm": 0.084,
+   "n": 8,
+   "max_deviation_pct": 49.4
+  },
+  "ankle_R-foot_bigtoe_R": {
+   "median_norm": 0.0885,
+   "n": 8,
+   "max_deviation_pct": 77.5
+  },
+  "elbow_L-wrist_L": {
+   "median_norm": 0.1341,
+   "n": 8,
+   "max_deviation_pct": 8.5
+  },
+  "elbow_R-wrist_R": {
+   "median_norm": 0.1355,
+   "n": 8,
+   "max_deviation_pct": 11.0
+  },
+  "hip_L-hip_R": {
+   "median_norm": 0.1019,
+   "n": 8,
+   "max_deviation_pct": 64.1
+  },
+  "hip_L-knee_L": {
+   "median_norm": 0.2456,
+   "n": 8,
+   "max_deviation_pct": 7.4
+  },
+  "hip_R-knee_R": {
+   "median_norm": 0.2401,
+   "n": 8,
+   "max_deviation_pct": 7.6
+  },
+  "knee_L-ankle_L": {
+   "median_norm": 0.2141,
+   "n": 8,
+   "max_deviation_pct": 6.0
+  },
+  "knee_R-ankle_R": {
+   "median_norm": 0.2154,
+   "n": 8,
+   "max_deviation_pct": 5.5
+  },
+  "nose-shoulder_L": {
+   "median_norm": 0.1459,
+   "n": 8,
+   "max_deviation_pct": 55.5
+  },
+  "nose-shoulder_R": {
+   "median_norm": 0.1537,
+   "n": 8,
+   "max_deviation_pct": 43.8
+  },
+  "shoulder_L-elbow_L": {
+   "median_norm": 0.1693,
+   "n": 8,
+   "max_deviation_pct": 12.1
+  },
+  "shoulder_L-hip_L": {
+   "median_norm": 0.2952,
+   "n": 8,
+   "max_deviation_pct": 5.8
+  },
+  "shoulder_L-shoulder_R": {
+   "median_norm": 0.1934,
+   "n": 8,
+   "max_deviation_pct": 74.0
+  },
+  "shoulder_R-elbow_R": {
+   "median_norm": 0.1689,
+   "n": 8,
+   "max_deviation_pct": 9.6
+  },
+  "shoulder_R-hip_R": {
+   "median_norm": 0.2957,
+   "n": 8,
+   "max_deviation_pct": 6.9
+  }
+ }
+}

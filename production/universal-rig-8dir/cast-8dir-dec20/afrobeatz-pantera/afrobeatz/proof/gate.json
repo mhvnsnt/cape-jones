@@ -1,0 +1,484 @@
+{
+ "character": "afrobeatz",
+ "status": "NOT APPROVED pending owner verdict",
+ "directions": {
+  "01-front": {
+   "dial": 0,
+   "border_alpha_max": 0,
+   "bbox": [
+    291,
+    61,
+    710,
+    1460
+   ],
+   "height_px": 1400,
+   "height_deviation_pct": 0.0,
+   "baseline_px": 1460,
+   "pose_found": true,
+   "landmarks_valid": 23,
+   "landmarks_total": 23,
+   "landmarks_in_silhouette_frac": 1.0,
+   "rejected_landmarks": [],
+   "gold_px": 7009,
+   "purple_px": 91,
+   "removed_small_components_px": [
+    4,
+    2,
+    12,
+    1,
+    1,
+    1,
+    2,
+    3,
+    1,
+    1,
+    2,
+    1,
+    2,
+    9,
+    3,
+    1,
+    4,
+    2,
+    4,
+    3,
+    2,
+    3,
+    9,
+    1,
+    2,
+    1,
+    4,
+    1,
+    2,
+    3,
+    2,
+    6,
+    13,
+    3,
+    6,
+    1,
+    5,
+    10,
+    17,
+    12,
+    2,
+    1,
+    2,
+    3,
+    8,
+    3,
+    31,
+    2,
+    3,
+    5,
+    2,
+    2,
+    1,
+    4,
+    5,
+    6,
+    26,
+    2,
+    32,
+    5,
+    1,
+    1,
+    24,
+    5,
+    4,
+    4,
+    31,
+    101,
+    4,
+    4,
+    15,
+    2,
+    1,
+    1,
+    1,
+    2,
+    3,
+    1,
+    2,
+    1,
+    13,
+    2,
+    1,
+    4,
+    4,
+    1,
+    1,
+    4,
+    3,
+    3,
+    1,
+    1,
+    18,
+    1,
+    2,
+    1,
+    1,
+    2,
+    2,
+    14,
+    6,
+    8,
+    6,
+    1
+   ],
+   "normalize": {
+    "src_bbox": [
+     382,
+     28,
+     832,
+     1533
+    ],
+    "src_height": 1506,
+    "scale": 0.9296,
+    "offset": [
+     -64,
+     35
+    ]
+   },
+   "sha256": "6feed24bb58b3d5f929b319c393762208b74379e2b28f1ad87afbe313dbdbd25"
+  },
+  "02-3q-front-right": {
+   "dial": 1,
+   "border_alpha_max": 0,
+   "bbox": [
+    291,
+    60,
+    708,
+    1460
+   ],
+   "height_px": 1401,
+   "height_deviation_pct": 0.07,
+   "baseline_px": 1460,
+   "pose_found": true,
+   "landmarks_valid": 23,
+   "landmarks_total": 23,
+   "landmarks_in_silhouette_frac": 1.0,
+   "rejected_landmarks": [],
+   "gold_px": 6734,
+   "purple_px": 102,
+   "removed_small_components_px": [],
+   "normalize": {
+    "src_bbox": [
+     8,
+     29,
+     366,
+     1230
+    ],
+    "src_height": 1202,
+    "scale": 1.1647,
+    "offset": [
+     282,
+     27
+    ]
+   },
+   "sha256": "768c9288c7388da9eab915ca2ca51c4d7e28f814254f68b48c7cc737640cee91"
+  },
+  "03-side-right": {
+   "dial": 2,
+   "border_alpha_max": 0,
+   "bbox": [
+    317,
+    61,
+    683,
+    1459
+   ],
+   "height_px": 1399,
+   "height_deviation_pct": 0.07,
+   "baseline_px": 1459,
+   "pose_found": true,
+   "landmarks_valid": 23,
+   "landmarks_total": 23,
+   "landmarks_in_silhouette_frac": 1.0,
+   "rejected_landmarks": [],
+   "gold_px": 4919,
+   "purple_px": 0,
+   "removed_small_components_px": [],
+   "normalize": {
+    "src_bbox": [
+     8,
+     29,
+     319,
+     1221
+    ],
+    "src_height": 1193,
+    "scale": 1.1735,
+    "offset": [
+     308,
+     27
+    ]
+   },
+   "sha256": "cb193950fe535e87d0cd7d347d172351a4eaa8c087dee11024a3b591491b9588"
+  },
+  "04-3q-back-right": {
+   "dial": 3,
+   "border_alpha_max": 0,
+   "bbox": [
+    295,
+    61,
+    706,
+    1460
+   ],
+   "height_px": 1400,
+   "height_deviation_pct": 0.0,
+   "baseline_px": 1460,
+   "pose_found": true,
+   "landmarks_valid": 23,
+   "landmarks_total": 23,
+   "landmarks_in_silhouette_frac": 1.0,
+   "rejected_landmarks": [],
+   "gold_px": 4539,
+   "purple_px": 0,
+   "removed_small_components_px": [],
+   "normalize": {
+    "src_bbox": [
+     8,
+     28,
+     357,
+     1219
+    ],
+    "src_height": 1192,
+    "scale": 1.1745,
+    "offset": [
+     286,
+     28
+    ]
+   },
+   "sha256": "3c157de6eb3bbbdcd7cbc25364adc79dbbf2ca099765462767cbf628f9af3a75"
+  },
+  "05-back": {
+   "dial": 4,
+   "border_alpha_max": 0,
+   "bbox": [
+    259,
+    61,
+    741,
+    1460
+   ],
+   "height_px": 1400,
+   "height_deviation_pct": 0.0,
+   "baseline_px": 1460,
+   "pose_found": true,
+   "landmarks_valid": 23,
+   "landmarks_total": 23,
+   "landmarks_in_silhouette_frac": 1.0,
+   "rejected_landmarks": [],
+   "gold_px": 5019,
+   "purple_px": 0,
+   "removed_small_components_px": [],
+   "normalize": {
+    "src_bbox": [
+     9,
+     25,
+     420,
+     1221
+    ],
+    "src_height": 1197,
+    "scale": 1.1696,
+    "offset": [
+     249,
+     32
+    ]
+   },
+   "sha256": "8abc58b89a97cf2976dff8bc1b1130c0490847c2d0084e34451a89f3823e18c2"
+  },
+  "06-3q-back-left": {
+   "dial": 5,
+   "border_alpha_max": 0,
+   "bbox": [
+    295,
+    61,
+    706,
+    1460
+   ],
+   "height_px": 1400,
+   "height_deviation_pct": 0.0,
+   "baseline_px": 1460,
+   "pose_found": true,
+   "landmarks_valid": 23,
+   "landmarks_total": 23,
+   "landmarks_in_silhouette_frac": 1.0,
+   "rejected_landmarks": [],
+   "gold_px": 4539,
+   "purple_px": 0,
+   "removed_small_components_px": [],
+   "normalize": {
+    "src_bbox": [
+     8,
+     28,
+     357,
+     1219
+    ],
+    "src_height": 1192,
+    "scale": 1.1745,
+    "offset": [
+     286,
+     28
+    ]
+   },
+   "sha256": "43db50451d8997fce6f8a28a8d22b18ba7f1727d61aa4b70b255263882b55d59"
+  },
+  "07-side-left": {
+   "dial": 6,
+   "border_alpha_max": 0,
+   "bbox": [
+    317,
+    61,
+    683,
+    1459
+   ],
+   "height_px": 1399,
+   "height_deviation_pct": 0.07,
+   "baseline_px": 1459,
+   "pose_found": true,
+   "landmarks_valid": 23,
+   "landmarks_total": 23,
+   "landmarks_in_silhouette_frac": 1.0,
+   "rejected_landmarks": [],
+   "gold_px": 4919,
+   "purple_px": 0,
+   "removed_small_components_px": [],
+   "normalize": {
+    "src_bbox": [
+     8,
+     29,
+     319,
+     1221
+    ],
+    "src_height": 1193,
+    "scale": 1.1735,
+    "offset": [
+     308,
+     27
+    ]
+   },
+   "sha256": "ee1dd19b0c24de20b90412b358b8181544b7f7e912175d27a6fe2c797db9da3c"
+  },
+  "08-3q-front-left": {
+   "dial": 7,
+   "border_alpha_max": 0,
+   "bbox": [
+    292,
+    60,
+    709,
+    1460
+   ],
+   "height_px": 1401,
+   "height_deviation_pct": 0.07,
+   "baseline_px": 1460,
+   "pose_found": true,
+   "landmarks_valid": 23,
+   "landmarks_total": 23,
+   "landmarks_in_silhouette_frac": 1.0,
+   "rejected_landmarks": [],
+   "gold_px": 6734,
+   "purple_px": 102,
+   "removed_small_components_px": [],
+   "normalize": {
+    "src_bbox": [
+     8,
+     29,
+     366,
+     1230
+    ],
+    "src_height": 1202,
+    "scale": 1.1647,
+    "offset": [
+     282,
+     27
+    ]
+   },
+   "sha256": "acadc9fc51359d1d597506d451ad1acfb1e5d931e45c88cda5c53d538f93bef4"
+  }
+ },
+ "border_alpha_max_all": 0,
+ "height_deviation_pct_max": 0.07,
+ "pose_found_count": 8,
+ "bone_consistency": {
+  "ankle_L-foot_bigtoe_L": {
+   "median_norm": 0.0748,
+   "n": 8,
+   "max_deviation_pct": 60.3
+  },
+  "ankle_R-foot_bigtoe_R": {
+   "median_norm": 0.076,
+   "n": 8,
+   "max_deviation_pct": 62.2
+  },
+  "elbow_L-wrist_L": {
+   "median_norm": 0.1225,
+   "n": 8,
+   "max_deviation_pct": 9.5
+  },
+  "elbow_R-wrist_R": {
+   "median_norm": 0.1252,
+   "n": 8,
+   "max_deviation_pct": 10.5
+  },
+  "hip_L-hip_R": {
+   "median_norm": 0.0878,
+   "n": 8,
+   "max_deviation_pct": 60.0
+  },
+  "hip_L-knee_L": {
+   "median_norm": 0.2008,
+   "n": 8,
+   "max_deviation_pct": 7.2
+  },
+  "hip_R-knee_R": {
+   "median_norm": 0.2009,
+   "n": 8,
+   "max_deviation_pct": 4.8
+  },
+  "knee_L-ankle_L": {
+   "median_norm": 0.1883,
+   "n": 8,
+   "max_deviation_pct": 3.9
+  },
+  "knee_R-ankle_R": {
+   "median_norm": 0.1864,
+   "n": 8,
+   "max_deviation_pct": 7.6
+  },
+  "nose-shoulder_L": {
+   "median_norm": 0.1422,
+   "n": 8,
+   "max_deviation_pct": 32.4
+  },
+  "nose-shoulder_R": {
+   "median_norm": 0.1459,
+   "n": 8,
+   "max_deviation_pct": 33.9
+  },
+  "shoulder_L-elbow_L": {
+   "median_norm": 0.1527,
+   "n": 8,
+   "max_deviation_pct": 13.4
+  },
+  "shoulder_L-hip_L": {
+   "median_norm": 0.2455,
+   "n": 8,
+   "max_deviation_pct": 9.7
+  },
+  "shoulder_L-shoulder_R": {
+   "median_norm": 0.1436,
+   "n": 8,
+   "max_deviation_pct": 65.0
+  },
+  "shoulder_R-elbow_R": {
+   "median_norm": 0.1516,
+   "n": 8,
+   "max_deviation_pct": 10.4
+  },
+  "shoulder_R-hip_R": {
+   "median_norm": 0.246,
+   "n": 8,
+   "max_deviation_pct": 9.1
+  }
+ }
+}

@@ -1,0 +1,833 @@
+{
+ "character": "velvet",
+ "status": "NOT APPROVED pending owner verdict; front approved unchanged",
+ "identity": "deep brown skin, big dark-brunette afro curls covering eyes, yellow cheetah one-piece (Chowder pattern inside outfit), gold hip medallion, pink platform heels",
+ "turn_dial": {
+  "0": "front",
+  "1": "3q-front-right",
+  "2": "side-right",
+  "3": "3q-back-right",
+  "4": "back",
+  "5": "3q-back-left",
+  "6": "side-left",
+  "7": "3q-front-left"
+ },
+ "directions_present": [
+  "front",
+  "3q-front-right",
+  "side-right",
+  "3q-back-right",
+  "back",
+  "3q-back-left",
+  "side-left",
+  "3q-front-left"
+ ],
+ "directions_missing": [],
+ "canonical": {
+  "height_px": 1400,
+  "normalization": "similarity only (uniform scale+translation), baseline at bbox bottom+8 pad"
+ },
+ "mirror_law": "opposite dirs baked vertical-axis flip, never runtime negative scale; hand anatomy/text re-checked after mirror",
+ "layer_law": "arms crossing front of torso = top layer; behind only authored reason; elbow flexion forward only; back-view hands dorsal, thumb inner/top",
+ "gp_palette": {
+  "outline": "#00C8FF",
+  "inner": "#FF2EA6",
+  "shadow": "#3355FF",
+  "highlight": "#FF8C00",
+  "medial": "#00C85A",
+  "bone": "#FF3C3C",
+  "joint": "#FFDC00",
+  "face": "#78FF3C"
+ },
+ "pivots_landmarks_per_direction": {
+  "front": {
+   "nose": [
+    326.9,
+    284.6
+   ],
+   "eye_L": [
+    364.3,
+    257.4
+   ],
+   "eye_R": [
+    289.5,
+    254.0
+   ],
+   "ear_L": [
+    405.1,
+    260.8
+   ],
+   "ear_R": [
+    241.9,
+    260.8
+   ],
+   "shoulder_L": [
+    411.9,
+    407.0
+   ],
+   "shoulder_R": [
+    238.5,
+    403.6
+   ],
+   "elbow_L": [
+    520.8,
+    570.3
+   ],
+   "elbow_R": [
+    126.2,
+    570.3
+   ],
+   "wrist_L": [
+    571.8,
+    720.0
+   ],
+   "wrist_R": [
+    75.2,
+    723.4
+   ],
+   "hip_L": [
+    394.9,
+    720.0
+   ],
+   "hip_R": [
+    252.1,
+    720.0
+   ],
+   "knee_L": [
+    428.9,
+    1053.3
+   ],
+   "knee_R": [
+    224.9,
+    1046.5
+   ],
+   "ankle_L": [
+    445.9,
+    1288.0
+   ],
+   "ankle_R": [
+    204.5,
+    1288.0
+   ],
+   "foot_bigtoe_L": [
+    486.8,
+    1390.0
+   ],
+   "foot_smalltoe_L": [
+    510.6,
+    1369.6
+   ],
+   "heel_L": [
+    428.9,
+    1311.8
+   ],
+   "foot_bigtoe_R": [
+    156.8,
+    1390.0
+   ],
+   "foot_smalltoe_R": [
+    133.0,
+    1369.6
+   ],
+   "heel_R": [
+    224.9,
+    1315.2
+   ]
+  },
+  "3q-front-right": {
+   "nose": [
+    353.1,
+    288.2
+   ],
+   "eye_L": [
+    373.5,
+    261.0
+   ],
+   "eye_R": [
+    312.2,
+    254.2
+   ],
+   "ear_L": [
+    383.7,
+    271.2
+   ],
+   "ear_R": [
+    251.0,
+    257.6
+   ],
+   "shoulder_L": [
+    373.5,
+    400.4
+   ],
+   "shoulder_R": [
+    227.2,
+    403.8
+   ],
+   "elbow_L": [
+    421.1,
+    567.1
+   ],
+   "elbow_R": [
+    125.2,
+    573.9
+   ],
+   "wrist_L": [
+    475.5,
+    703.1
+   ],
+   "wrist_R": [
+    74.2,
+    723.5
+   ],
+   "hip_L": [
+    383.7,
+    709.9
+   ],
+   "hip_R": [
+    268.0,
+    706.5
+   ],
+   "knee_L": [
+    370.1,
+    1033.0
+   ],
+   "knee_R": [
+    237.4,
+    1036.4
+   ],
+   "ankle_L": [
+    366.7,
+    1260.8
+   ],
+   "ankle_R": [
+    213.6,
+    1284.6
+   ],
+   "foot_bigtoe_L": [
+    441.5,
+    1352.7
+   ],
+   "foot_smalltoe_L": [
+    451.7,
+    1339.1
+   ],
+   "heel_L": [
+    342.9,
+    1284.6
+   ],
+   "foot_bigtoe_R": [
+    268.0,
+    1386.7
+   ],
+   "foot_smalltoe_R": [
+    227.2,
+    1383.3
+   ],
+   "heel_R": [
+    200.0,
+    1305.1
+   ]
+  },
+  "side-right": {
+   "nose": [
+    322.1,
+    270.2
+   ],
+   "eye_L": [
+    311.8,
+    239.5
+   ],
+   "eye_R": [
+    291.4,
+    242.9
+   ],
+   "ear_L": [
+    264.1,
+    249.7
+   ],
+   "ear_R": [
+    223.2,
+    259.9
+   ],
+   "shoulder_L": [
+    264.1,
+    396.3
+   ],
+   "shoulder_R": [
+    209.6,
+    389.5
+   ],
+   "elbow_L": [
+    277.7,
+    573.5
+   ],
+   "elbow_R": [
+    267.5,
+    583.8
+   ],
+   "wrist_L": [
+    335.7,
+    716.7
+   ],
+   "wrist_R": [
+    373.2,
+    726.9
+   ],
+   "hip_L": [
+    253.9,
+    713.3
+   ],
+   "hip_R": [
+    219.8,
+    709.9
+   ],
+   "knee_L": [
+    243.7,
+    1040.5
+   ],
+   "knee_R": [
+    226.6,
+    1043.9
+   ],
+   "ankle_L": [
+    209.6,
+    1282.6
+   ],
+   "ankle_R": [
+    213.0,
+    1292.8
+   ],
+   "foot_bigtoe_L": [
+    281.2,
+    1374.6
+   ],
+   "foot_smalltoe_L": [
+    274.3,
+    1357.6
+   ],
+   "heel_L": [
+    178.9,
+    1303.0
+   ],
+   "foot_bigtoe_R": [
+    301.6,
+    1378.0
+   ],
+   "foot_smalltoe_R": [
+    274.3,
+    1381.4
+   ],
+   "heel_R": [
+    192.5,
+    1323.5
+   ]
+  },
+  "3q-back-right": {
+   "nose": [
+    268.5,
+    233.7
+   ],
+   "eye_L": [
+    206.7,
+    192.5
+   ],
+   "eye_R": [
+    313.1,
+    192.5
+   ],
+   "ear_L": [
+    186.1,
+    240.5
+   ],
+   "ear_R": [
+    354.3,
+    240.5
+   ],
+   "shoulder_L": [
+    203.3,
+    398.4
+   ],
+   "shoulder_R": [
+    347.4,
+    412.1
+   ],
+   "elbow_L": [
+    141.5,
+    576.8
+   ],
+   "elbow_R": [
+    409.2,
+    587.1
+   ],
+   "wrist_L": [
+    72.9,
+    741.5
+   ],
+   "wrist_R": [
+    460.7,
+    738.1
+   ],
+   "hip_L": [
+    203.3,
+    710.6
+   ],
+   "hip_R": [
+    333.7,
+    710.6
+   ],
+   "knee_L": [
+    213.6,
+    1040.0
+   ],
+   "knee_R": [
+    323.4,
+    1033.2
+   ],
+   "ankle_L": [
+    223.9,
+    1297.4
+   ],
+   "ankle_R": [
+    330.3,
+    1273.4
+   ],
+   "foot_bigtoe_L": [
+    158.7,
+    1379.8
+   ],
+   "foot_smalltoe_L": [
+    155.3,
+    1376.3
+   ],
+   "heel_L": [
+    241.1,
+    1331.7
+   ],
+   "foot_bigtoe_R": [
+    296.0,
+    1386.6
+   ],
+   "foot_smalltoe_R": [
+    320.0,
+    1369.5
+   ],
+   "heel_R": [
+    330.3,
+    1304.3
+   ]
+  },
+  "back": {
+   "nose": [
+    305.5,
+    204.0
+   ],
+   "eye_L": [
+    250.7,
+    159.5
+   ],
+   "eye_R": [
+    350.0,
+    162.9
+   ],
+   "ear_L": [
+    209.6,
+    217.7
+   ],
+   "ear_R": [
+    401.4,
+    228.0
+   ],
+   "shoulder_L": [
+    202.8,
+    406.0
+   ],
+   "shoulder_R": [
+    394.5,
+    409.5
+   ],
+   "elbow_L": [
+    93.2,
+    573.8
+   ],
+   "elbow_R": [
+    504.1,
+    573.8
+   ],
+   "wrist_L": [
+    48.7,
+    734.8
+   ],
+   "wrist_R": [
+    545.2,
+    727.9
+   ],
+   "hip_L": [
+    219.9,
+    724.5
+   ],
+   "hip_R": [
+    374.0,
+    731.3
+   ],
+   "knee_L": [
+    195.9,
+    1039.5
+   ],
+   "knee_R": [
+    401.4,
+    1046.4
+   ],
+   "ankle_L": [
+    182.2,
+    1289.5
+   ],
+   "ankle_R": [
+    411.6,
+    1292.9
+   ],
+   "foot_bigtoe_L": [
+    161.7,
+    1392.2
+   ],
+   "foot_smalltoe_L": [
+    137.7,
+    1381.9
+   ],
+   "heel_L": [
+    189.1,
+    1327.2
+   ],
+   "foot_bigtoe_R": [
+    418.5,
+    1381.9
+   ],
+   "foot_smalltoe_R": [
+    449.3,
+    1378.5
+   ],
+   "heel_R": [
+    415.1,
+    1330.6
+   ]
+  },
+  "3q-back-left": {
+   "nose": [
+    243.1,
+    226.6
+   ],
+   "eye_L": [
+    198.3,
+    178.5
+   ],
+   "eye_R": [
+    301.5,
+    185.3
+   ],
+   "ear_L": [
+    167.4,
+    226.6
+   ],
+   "ear_R": [
+    342.8,
+    233.5
+   ],
+   "shoulder_L": [
+    167.4,
+    412.4
+   ],
+   "shoulder_R": [
+    315.3,
+    398.6
+   ],
+   "elbow_L": [
+    112.3,
+    587.8
+   ],
+   "elbow_R": [
+    384.1,
+    580.9
+   ],
+   "wrist_L": [
+    57.3,
+    735.7
+   ],
+   "wrist_R": [
+    446.0,
+    742.6
+   ],
+   "hip_L": [
+    184.6,
+    718.5
+   ],
+   "hip_R": [
+    318.7,
+    728.8
+   ],
+   "knee_L": [
+    198.3,
+    1031.6
+   ],
+   "knee_R": [
+    308.4,
+    1041.9
+   ],
+   "ankle_L": [
+    191.5,
+    1289.5
+   ],
+   "ankle_R": [
+    301.5,
+    1289.5
+   ],
+   "foot_bigtoe_L": [
+    232.7,
+    1372.1
+   ],
+   "foot_smalltoe_L": [
+    194.9,
+    1368.7
+   ],
+   "heel_L": [
+    194.9,
+    1330.8
+   ],
+   "foot_bigtoe_R": [
+    360.0,
+    1382.4
+   ],
+   "foot_smalltoe_R": [
+    366.9,
+    1379.0
+   ],
+   "heel_R": [
+    287.8,
+    1320.5
+   ]
+  },
+  "side-left": {
+   "nose": [
+    128.3,
+    257.5
+   ],
+   "eye_L": [
+    165.6,
+    227.0
+   ],
+   "eye_R": [
+    141.9,
+    220.2
+   ],
+   "ear_L": [
+    233.4,
+    247.3
+   ],
+   "ear_R": [
+    186.0,
+    240.6
+   ],
+   "shoulder_L": [
+    236.8,
+    399.9
+   ],
+   "shoulder_R": [
+    199.5,
+    396.5
+   ],
+   "elbow_L": [
+    179.2,
+    596.6
+   ],
+   "elbow_R": [
+    165.6,
+    569.4
+   ],
+   "wrist_L": [
+    77.5,
+    732.2
+   ],
+   "wrist_R": [
+    87.6,
+    725.4
+   ],
+   "hip_L": [
+    219.9,
+    711.8
+   ],
+   "hip_R": [
+    196.1,
+    711.8
+   ],
+   "knee_L": [
+    223.2,
+    1047.5
+   ],
+   "knee_R": [
+    209.7,
+    1044.1
+   ],
+   "ankle_L": [
+    233.4,
+    1295.0
+   ],
+   "ankle_R": [
+    240.2,
+    1288.2
+   ],
+   "foot_bigtoe_L": [
+    148.7,
+    1376.4
+   ],
+   "foot_smalltoe_L": [
+    175.8,
+    1383.2
+   ],
+   "heel_L": [
+    257.2,
+    1322.1
+   ],
+   "foot_bigtoe_R": [
+    162.2,
+    1369.6
+   ],
+   "foot_smalltoe_R": [
+    165.6,
+    1356.0
+   ],
+   "heel_R": [
+    267.3,
+    1312.0
+   ]
+  },
+  "3q-front-left": {
+   "nose": [
+    174.5,
+    288.8
+   ],
+   "eye_L": [
+    208.7,
+    254.6
+   ],
+   "eye_R": [
+    150.6,
+    268.3
+   ],
+   "ear_L": [
+    270.3,
+    258.0
+   ],
+   "ear_R": [
+    136.9,
+    278.5
+   ],
+   "shoulder_L": [
+    294.2,
+    401.6
+   ],
+   "shoulder_R": [
+    143.7,
+    405.1
+   ],
+   "elbow_L": [
+    389.9,
+    565.8
+   ],
+   "elbow_R": [
+    95.9,
+    576.0
+   ],
+   "wrist_L": [
+    448.1,
+    723.0
+   ],
+   "wrist_R": [
+    41.2,
+    709.4
+   ],
+   "hip_L": [
+    253.2,
+    699.1
+   ],
+   "hip_R": [
+    130.1,
+    709.4
+   ],
+   "knee_L": [
+    283.9,
+    1027.4
+   ],
+   "knee_R": [
+    150.6,
+    1027.4
+   ],
+   "ankle_L": [
+    304.4,
+    1283.8
+   ],
+   "ankle_R": [
+    157.4,
+    1253.0
+   ],
+   "foot_bigtoe_L": [
+    246.3,
+    1383.0
+   ],
+   "foot_smalltoe_L": [
+    290.8,
+    1379.6
+   ],
+   "heel_L": [
+    321.5,
+    1304.3
+   ],
+   "foot_bigtoe_R": [
+    75.4,
+    1355.6
+   ],
+   "foot_smalltoe_R": [
+    71.9,
+    1335.1
+   ],
+   "heel_R": [
+    184.8,
+    1283.8
+   ]
+  }
+ },
+ "substitution_swaps": {
+  "mouth": [
+   "rest",
+   "A/AH",
+   "E",
+   "O",
+   "U/OO",
+   "F/V"
+  ],
+  "hands": [
+   "relaxed",
+   "open",
+   "fist",
+   "point",
+   "grip",
+   "gesture"
+  ],
+  "outfits": [
+   "cold-open cheetah",
+   "spy-catsuit",
+   "detective-trench",
+   "disco-dress",
+   "evening-gown",
+   "varsity-cheer (approved outfit rigs Dec20 16:55)"
+  ],
+  "chowder": "yellow cheetah screen-space pattern inside outfit fill, behind linework (seed19 step30 rx3.5-7 locked)"
+ },
+ "files": {
+  "front": "directions/velvet-front.png",
+  "3q-front-right": "directions/velvet-3q-front-right.png",
+  "side-right": "directions/velvet-side-right.png",
+  "3q-back-right": "directions/velvet-3q-back-right.png",
+  "back": "directions/velvet-back.png",
+  "3q-back-left": "directions/velvet-3q-back-left.png",
+  "side-left": "directions/velvet-side-left.png",
+  "3q-front-left": "directions/velvet-3q-front-left.png"
+ }
+}

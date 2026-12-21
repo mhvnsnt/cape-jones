@@ -1,0 +1,256 @@
+{
+ "character": "roxie",
+ "status": "NOT APPROVED pending owner verdict",
+ "canonical_height_px": 1400,
+ "directions_present": [
+  "front"
+ ],
+ "directions_missing": [
+  "3q-front-right",
+  "side-right",
+  "3q-back-right",
+  "back",
+  "3q-back-left",
+  "side-left",
+  "3q-front-left"
+ ],
+ "border_alpha_all_zero": true,
+ "max_height_deviation_pct": 0.0,
+ "pose_found": {
+  "front": true
+ },
+ "valid_landmarks": {
+  "front": 23
+ },
+ "segment_deviation_vs_median": {},
+ "worst_segment": {
+  "segment": null,
+  "max_deviation_pct": null
+ },
+ "directions": {
+  "front": {
+   "bbox": [
+    8,
+    8,
+    613,
+    1407
+   ],
+   "figure_height_px": 1400,
+   "height_deviation_pct": 0.0,
+   "baseline_y": 1407,
+   "center_x": 310.7,
+   "border_alpha_max": 0,
+   "pose_found": true,
+   "landmarks": {
+    "nose": {
+     "xy": [
+      306.1,
+      190.6
+     ],
+     "visibility": 0.963,
+     "valid": true
+    },
+    "eye_L": {
+     "xy": [
+      343.9,
+      152.8
+     ],
+     "visibility": 0.931,
+     "valid": true
+    },
+    "eye_R": {
+     "xy": [
+      264.9,
+      152.8
+     ],
+     "visibility": 0.953,
+     "valid": true
+    },
+    "ear_L": {
+     "xy": [
+      395.5,
+      170.0
+     ],
+     "visibility": 0.882,
+     "valid": true
+    },
+    "ear_R": {
+     "xy": [
+      230.5,
+      173.4
+     ],
+     "visibility": 0.857,
+     "valid": true
+    },
+    "shoulder_L": {
+     "xy": [
+      422.9,
+      379.6
+     ],
+     "visibility": 0.814,
+     "valid": true
+    },
+    "shoulder_R": {
+     "xy": [
+      196.1,
+      379.6
+     ],
+     "visibility": 0.826,
+     "valid": true
+    },
+    "elbow_L": {
+     "xy": [
+      529.5,
+      558.3
+     ],
+     "visibility": 0.994,
+     "valid": true
+    },
+    "elbow_R": {
+     "xy": [
+      93.0,
+      558.3
+     ],
+     "visibility": 0.964,
+     "valid": true
+    },
+    "wrist_L": {
+     "xy": [
+      567.3,
+      716.4
+     ],
+     "visibility": 0.916,
+     "valid": true
+    },
+    "wrist_R": {
+     "xy": [
+      51.8,
+      723.3
+     ],
+     "visibility": 0.911,
+     "valid": true
+    },
+    "hip_L": {
+     "xy": [
+      395.5,
+      747.3
+     ],
+     "visibility": 0.799,
+     "valid": true
+    },
+    "hip_R": {
+     "xy": [
+      227.1,
+      747.3
+     ],
+     "visibility": 0.806,
+     "valid": true
+    },
+    "knee_L": {
+     "xy": [
+      436.7,
+      1039.4
+     ],
+     "visibility": 0.917,
+     "valid": true
+    },
+    "knee_R": {
+     "xy": [
+      189.3,
+      1039.4
+     ],
+     "visibility": 0.944,
+     "valid": true
+    },
+    "ankle_L": {
+     "xy": [
+      450.4,
+      1283.4
+     ],
+     "visibility": 0.904,
+     "valid": true
+    },
+    "ankle_R": {
+     "xy": [
+      175.5,
+      1283.4
+     ],
+     "visibility": 0.924,
+     "valid": true
+    },
+    "foot_bigtoe_L": {
+     "xy": [
+      498.6,
+      1393.4
+     ],
+     "visibility": 0.894,
+     "valid": true
+    },
+    "foot_smalltoe_L": {
+     "xy": [
+      526.0,
+      1372.8
+     ],
+     "visibility": 0.893,
+     "valid": true
+    },
+    "heel_L": {
+     "xy": [
+      436.7,
+      1307.5
+     ],
+     "visibility": 0.79,
+     "valid": true
+    },
+    "foot_bigtoe_R": {
+     "xy": [
+      127.4,
+      1389.9
+     ],
+     "visibility": 0.917,
+     "valid": true
+    },
+    "foot_smalltoe_R": {
+     "xy": [
+      99.9,
+      1372.8
+     ],
+     "visibility": 0.914,
+     "valid": true
+    },
+    "heel_R": {
+     "xy": [
+      192.7,
+      1310.9
+     ],
+     "visibility": 0.816,
+     "valid": true
+    }
+   },
+   "segment_lengths_norm": {
+    "shoulder_L-shoulder_R": 0.162,
+    "shoulder_L-elbow_L": 0.1486,
+    "elbow_L-wrist_L": 0.1161,
+    "shoulder_R-elbow_R": 0.1474,
+    "elbow_R-wrist_R": 0.1215,
+    "shoulder_L-hip_L": 0.2634,
+    "shoulder_R-hip_R": 0.2636,
+    "hip_L-hip_R": 0.1203,
+    "hip_L-knee_L": 0.2107,
+    "knee_L-ankle_L": 0.1746,
+    "hip_R-knee_R": 0.2104,
+    "knee_R-ankle_R": 0.1746,
+    "nose-shoulder_L": 0.1587,
+    "nose-shoulder_R": 0.1562,
+    "ankle_L-foot_bigtoe_L": 0.0858,
+    "ankle_R-foot_bigtoe_R": 0.0835
+   },
+   "source": "approved golden front rig assembly rendered from approved rig+outfit pieces (existing material, unchanged design)",
+   "size": [
+    622,
+    1416
+   ],
+   "sha256": "31cd637a2e5c4b0d"
+  }
+ }
+}

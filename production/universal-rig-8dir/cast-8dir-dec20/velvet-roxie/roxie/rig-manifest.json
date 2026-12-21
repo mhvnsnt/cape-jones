@@ -1,0 +1,169 @@
+{
+ "character": "roxie",
+ "status": "NOT APPROVED pending owner verdict; front approved unchanged",
+ "identity": "fair skin, long red hair blunt bangs covering eyes (eyes never shown), orange tiger two-piece (Chowder pattern inside outfit), gold pendant necklace, pink platform heels, tallest",
+ "turn_dial": {
+  "0": "front",
+  "1": "3q-front-right",
+  "2": "side-right",
+  "3": "3q-back-right",
+  "4": "back",
+  "5": "3q-back-left",
+  "6": "side-left",
+  "7": "3q-front-left"
+ },
+ "directions_present": [
+  "front"
+ ],
+ "directions_missing": [
+  "3q-front-right",
+  "side-right",
+  "3q-back-right",
+  "back",
+  "3q-back-left",
+  "side-left",
+  "3q-front-left"
+ ],
+ "canonical": {
+  "height_px": 1400,
+  "normalization": "similarity only (uniform scale+translation), baseline at bbox bottom+8 pad"
+ },
+ "mirror_law": "opposite dirs baked vertical-axis flip, never runtime negative scale; hand anatomy/text re-checked after mirror",
+ "layer_law": "arms crossing front of torso = top layer; behind only authored reason; elbow flexion forward only; back-view hands dorsal, thumb inner/top",
+ "gp_palette": {
+  "outline": "#00C8FF",
+  "inner": "#FF2EA6",
+  "shadow": "#3355FF",
+  "highlight": "#FF8C00",
+  "medial": "#00C85A",
+  "bone": "#FF3C3C",
+  "joint": "#FFDC00",
+  "face": "#78FF3C"
+ },
+ "pivots_landmarks_per_direction": {
+  "front": {
+   "nose": [
+    306.1,
+    190.6
+   ],
+   "eye_L": [
+    343.9,
+    152.8
+   ],
+   "eye_R": [
+    264.9,
+    152.8
+   ],
+   "ear_L": [
+    395.5,
+    170.0
+   ],
+   "ear_R": [
+    230.5,
+    173.4
+   ],
+   "shoulder_L": [
+    422.9,
+    379.6
+   ],
+   "shoulder_R": [
+    196.1,
+    379.6
+   ],
+   "elbow_L": [
+    529.5,
+    558.3
+   ],
+   "elbow_R": [
+    93.0,
+    558.3
+   ],
+   "wrist_L": [
+    567.3,
+    716.4
+   ],
+   "wrist_R": [
+    51.8,
+    723.3
+   ],
+   "hip_L": [
+    395.5,
+    747.3
+   ],
+   "hip_R": [
+    227.1,
+    747.3
+   ],
+   "knee_L": [
+    436.7,
+    1039.4
+   ],
+   "knee_R": [
+    189.3,
+    1039.4
+   ],
+   "ankle_L": [
+    450.4,
+    1283.4
+   ],
+   "ankle_R": [
+    175.5,
+    1283.4
+   ],
+   "foot_bigtoe_L": [
+    498.6,
+    1393.4
+   ],
+   "foot_smalltoe_L": [
+    526.0,
+    1372.8
+   ],
+   "heel_L": [
+    436.7,
+    1307.5
+   ],
+   "foot_bigtoe_R": [
+    127.4,
+    1389.9
+   ],
+   "foot_smalltoe_R": [
+    99.9,
+    1372.8
+   ],
+   "heel_R": [
+    192.7,
+    1310.9
+   ]
+  }
+ },
+ "substitution_swaps": {
+  "mouth": [
+   "neutral/rest",
+   "smile",
+   "AH",
+   "OH",
+   "EE",
+   "M-P-B"
+  ],
+  "hands": [
+   "relaxed",
+   "fist",
+   "pointing",
+   "grasp",
+   "open palm",
+   "gesture"
+  ],
+  "outfits": [
+   "cold-open tiger",
+   "spy-catsuit",
+   "detective-trench",
+   "disco-dress",
+   "evening-gown",
+   "varsity-cheer (approved outfit rigs Dec20 16:55)"
+  ],
+  "chowder": "orange tiger screen-space pattern inside outfit fill, behind linework (period34 width9 seed19 locked)"
+ },
+ "files": {
+  "front": "directions/roxie-front.png"
+ }
+}

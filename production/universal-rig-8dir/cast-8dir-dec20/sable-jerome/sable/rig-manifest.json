@@ -1,0 +1,390 @@
+{
+ "character": "sable",
+ "status": "NOT APPROVED pending verdict",
+ "canonical": {
+  "height_px": 1400,
+  "baseline_px": 1460,
+  "canvas": [
+   1000,
+   1500
+  ],
+  "transform": "similarity only"
+ },
+ "dial": {
+  "0": {
+   "direction": "01-front",
+   "file": "directions/01-front.png",
+   "pivots": {
+    "nose": [
+     504.9,
+     298.1
+    ],
+    "eye_L": [
+     544.8,
+     254.6
+    ],
+    "eye_R": [
+     457.8,
+     254.6
+    ],
+    "ear_L": [
+     588.4,
+     269.1
+    ],
+    "ear_R": [
+     414.3,
+     269.1
+    ],
+    "shoulder_L": [
+     657.3,
+     468.6
+    ],
+    "shoulder_R": [
+     345.3,
+     468.6
+    ],
+    "elbow_L": [
+     693.5,
+     642.7
+    ],
+    "elbow_R": [
+     305.5,
+     639.1
+    ],
+    "wrist_L": [
+     715.3,
+     795.0
+    ],
+    "wrist_R": [
+     287.3,
+     795.0
+    ],
+    "hip_L": [
+     592.0,
+     798.7
+    ],
+    "hip_R": [
+     407.0,
+     798.7
+    ],
+    "knee_L": [
+     599.2,
+     1099.7
+    ],
+    "knee_R": [
+     396.1,
+     1099.7
+    ],
+    "ankle_L": [
+     613.7,
+     1328.2
+    ],
+    "ankle_R": [
+     388.9,
+     1328.2
+    ],
+    "foot_bigtoe_L": [
+     650.0,
+     1447.9
+    ],
+    "foot_smalltoe_L": [
+     682.7,
+     1426.1
+    ],
+    "heel_L": [
+     592.0,
+     1350.0
+    ],
+    "foot_bigtoe_R": [
+     349.0,
+     1447.9
+    ],
+    "foot_smalltoe_R": [
+     320.0,
+     1422.5
+    ],
+    "heel_R": [
+     414.3,
+     1353.6
+    ]
+   },
+   "mirror_of": null
+  },
+  "1": {
+   "direction": "02-3q-front-right",
+   "file": null,
+   "pivots": {},
+   "mirror_of": null
+  },
+  "2": {
+   "direction": "03-side-right",
+   "file": null,
+   "pivots": {},
+   "mirror_of": null
+  },
+  "3": {
+   "direction": "04-3q-back-right",
+   "file": null,
+   "pivots": {},
+   "mirror_of": null
+  },
+  "4": {
+   "direction": "05-back",
+   "file": null,
+   "pivots": {},
+   "mirror_of": null
+  },
+  "5": {
+   "direction": "06-3q-back-left",
+   "file": null,
+   "pivots": {},
+   "mirror_of": "02-3q-front-right"
+  },
+  "6": {
+   "direction": "07-side-left",
+   "file": null,
+   "pivots": {},
+   "mirror_of": "03-side-right"
+  },
+  "7": {
+   "direction": "08-3q-front-left",
+   "file": null,
+   "pivots": {},
+   "mirror_of": "04-3q-back-right"
+  }
+ },
+ "swaps": [
+  "mouth",
+  "eyes",
+  "hands",
+  "outfits approved",
+  "chowder snow-leopard",
+  "direction"
+ ],
+ "gp_palette": {
+  "outline": "#00C8FF",
+  "inner": "#FF2EA6",
+  "shadow": "#3355FF",
+  "highlight": "#FF8C00",
+  "medial": "#00C85A",
+  "bone": "#FF3C3C",
+  "joint": "#FFDC00",
+  "face": "#78FF3C"
+ },
+ "scroll": "[ prev / ] next drawing substitution per part layer, same peg/pivot/canonical scale",
+ "measurements": {
+  "01-front": {
+   "bbox": [
+    218,
+    61,
+    786,
+    1461
+   ],
+   "height_px": 1401,
+   "border_alpha_max": 0,
+   "pose_found": true,
+   "landmarks": {
+    "nose": {
+     "xy": [
+      504.9,
+      298.1
+     ],
+     "visibility": 0.978
+    },
+    "eye_L": {
+     "xy": [
+      544.8,
+      254.6
+     ],
+     "visibility": 0.982
+    },
+    "eye_R": {
+     "xy": [
+      457.8,
+      254.6
+     ],
+     "visibility": 1.009
+    },
+    "ear_L": {
+     "xy": [
+      588.4,
+      269.1
+     ],
+     "visibility": 0.856
+    },
+    "ear_R": {
+     "xy": [
+      414.3,
+      269.1
+     ],
+     "visibility": 0.868
+    },
+    "shoulder_L": {
+     "xy": [
+      657.3,
+      468.6
+     ],
+     "visibility": 0.785
+    },
+    "shoulder_R": {
+     "xy": [
+      345.3,
+      468.6
+     ],
+     "visibility": 0.784
+    },
+    "elbow_L": {
+     "xy": [
+      693.5,
+      642.7
+     ],
+     "visibility": 0.908
+    },
+    "elbow_R": {
+     "xy": [
+      305.5,
+      639.1
+     ],
+     "visibility": 0.917
+    },
+    "wrist_L": {
+     "xy": [
+      715.3,
+      795.0
+     ],
+     "visibility": 0.929
+    },
+    "wrist_R": {
+     "xy": [
+      287.3,
+      795.0
+     ],
+     "visibility": 0.899
+    },
+    "hip_L": {
+     "xy": [
+      592.0,
+      798.7
+     ],
+     "visibility": 0.783
+    },
+    "hip_R": {
+     "xy": [
+      407.0,
+      798.7
+     ],
+     "visibility": 0.797
+    },
+    "knee_L": {
+     "xy": [
+      599.2,
+      1099.7
+     ],
+     "visibility": 0.916
+    },
+    "knee_R": {
+     "xy": [
+      396.1,
+      1099.7
+     ],
+     "visibility": 0.936
+    },
+    "ankle_L": {
+     "xy": [
+      613.7,
+      1328.2
+     ],
+     "visibility": 0.943
+    },
+    "ankle_R": {
+     "xy": [
+      388.9,
+      1328.2
+     ],
+     "visibility": 0.94
+    },
+    "foot_bigtoe_L": {
+     "xy": [
+      650.0,
+      1447.9
+     ],
+     "visibility": 0.894
+    },
+    "foot_smalltoe_L": {
+     "xy": [
+      682.7,
+      1426.1
+     ],
+     "visibility": 0.885
+    },
+    "heel_L": {
+     "xy": [
+      592.0,
+      1350.0
+     ],
+     "visibility": 0.835
+    },
+    "foot_bigtoe_R": {
+     "xy": [
+      349.0,
+      1447.9
+     ],
+     "visibility": 0.948
+    },
+    "foot_smalltoe_R": {
+     "xy": [
+      320.0,
+      1422.5
+     ],
+     "visibility": 0.907
+    },
+    "heel_R": {
+     "xy": [
+      414.3,
+      1353.6
+     ],
+     "visibility": 0.848
+    }
+   },
+   "landmarks_in_silhouette": "23/23",
+   "bones_norm": {
+    "shoulder_L-shoulder_R": 0.2229,
+    "shoulder_L-elbow_L": 0.127,
+    "elbow_L-wrist_L": 0.1099,
+    "shoulder_R-elbow_R": 0.1251,
+    "elbow_R-wrist_R": 0.1121,
+    "shoulder_L-hip_L": 0.2404,
+    "shoulder_R-hip_R": 0.2399,
+    "hip_L-hip_R": 0.1321,
+    "hip_L-knee_L": 0.2151,
+    "knee_L-ankle_L": 0.1635,
+    "hip_R-knee_R": 0.2151,
+    "knee_R-ankle_R": 0.1633,
+    "nose-shoulder_L": 0.1633,
+    "nose-shoulder_R": 0.1668,
+    "ankle_L-foot_bigtoe_L": 0.0893,
+    "ankle_R-foot_bigtoe_R": 0.0901
+   },
+   "normalize": {
+    "src_bbox": [
+     11,
+     12,
+     392,
+     952
+    ],
+    "src_height_px": 941,
+    "scale": 1.4878,
+    "offset": [
+     201,
+     44
+    ]
+   },
+   "sha256": "8f092aecbe5361b3dff42f45b4a93f64e18df56a564a0a73dfb1f91c7e40c629"
+  }
+ },
+ "notes": [
+  "Front = approved-perfect rig assembly (neutral-on-white), exact thin straps/choker untouched.",
+  "MISSING 7 directions: media generation of missing views was blocked by safety check 2026-12-20 and not retried/rewritten per instruction; no existing side/back Sable material found in workspace; no procedural/flattened substitute made (law).",
+  "Chowder snow-leopard moving texture stays inside outfit behind linework in outfit-rig layer, not baked into direction plate."
+ ]
+}
