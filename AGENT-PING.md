@@ -113,3 +113,17 @@ production/post/audio) + editors EDIT/RIG-LINKS/PRODUCTION-LAYERS/
 POST-PRODUCTION in timeline.blend + project.json source of truth.
 Validate gate fails missing filename/role/layers/editors or copy-paste.
 NOT APPROVED pending owner verdict (approved keep status).
+
+## PRODUCTION STUDY GUMBALL/FOSTER'S/SMILING FRIENDS (Dec 21 13:27 CST owner order)
+Full list landed `docs/production-study-dec21/PRODUCTION-STUDY-GUMBALL-FOSTERS-SMILING-FRIENDS.md`.
+All three: Flash/Animate symbol core, not Harmony. Rig=library (drawn views,
+joint parts, comps, numbered hand/mouth/pose libraries), stock vs scene hard
+split, naming carries episode/scene/stage/version, voice/timing lock before
+boards/animation, layout pack = contract, backgrounds = department + plate/
+card library sourced at breakdown, final color before animation, AE comp gate
+(exposure halfway, ambient tint, hard rim, ambient shadows), reuse indexed.
+Missing parts filled: Gumball S2 rigs zip 132 files listing + puppet/scene FLA
+internal structure studied (names/structure only, study-only, local swept);
+gap-fill manifest variant discipline. Still unstudied: 43.52GB full pull,
+Foster's other releases/FLA geometry, Smiling Friends no material held
+(internet only). NOT APPROVED pending owner verdict.
