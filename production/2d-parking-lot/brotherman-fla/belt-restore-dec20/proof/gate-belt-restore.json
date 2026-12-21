@@ -1,0 +1,80 @@
+{
+ "gate_pass_key_poses": {
+  "rest": {
+   "pass": true,
+   "fails": [],
+   "warns": [],
+   "character": "brotherman",
+   "pieces": 15
+  },
+  "guard": {
+   "pass": true,
+   "fails": [],
+   "warns": [],
+   "character": "brotherman",
+   "pieces": 15
+  },
+  "jab": {
+   "pass": true,
+   "fails": [],
+   "warns": [],
+   "character": "brotherman",
+   "pieces": 15
+  },
+  "guard2": {
+   "pass": true,
+   "fails": [],
+   "warns": [],
+   "character": "brotherman",
+   "pieces": 15
+  },
+  "flex": {
+   "pass": true,
+   "fails": [],
+   "warns": [],
+   "character": "brotherman",
+   "pieces": 15
+  }
+ },
+ "negative_controls_must_fail": {
+  "no_manifest": {
+   "pass": false,
+   "fails": [
+    {
+     "rule": "manifest",
+     "fail": "build-manifest.json missing (fail-closed: no declaration, no render)"
+    }
+   ],
+   "warns": []
+  },
+  "bad_source": {
+   "pass": false,
+   "fails": [
+    {
+     "rule": "no-procedural-pieces",
+     "fail": "piece torso: banned source 'placeholder'"
+    }
+   ],
+   "warns": [],
+   "character": "brotherman",
+   "pieces": 15
+  }
+ },
+ "measurements": {
+  "hand_scale_deviation_pct": 0.0,
+  "wrist_overlap_px": 3847,
+  "junction_background_px": 0,
+  "elbow_flexion_deg": [
+   -130,
+   0
+  ],
+  "wrist_bend_deg": [
+   -10,
+   5
+  ],
+  "head_seated": true,
+  "canonical_height_deviation_pct": 0.0,
+  "facing_dot_velocity": 1.0,
+  "_notes": "wrist_overlap_px = min hand/forearm alpha overlap area across key poses; junction_background_px = max background px in r12 disc at near wrist; hand deviation = similarity-fit length vs wrist-fist_end segment; height deviation 0.0 = approved v8 base unchanged; facing +x jab toward +x"
+ }
+}

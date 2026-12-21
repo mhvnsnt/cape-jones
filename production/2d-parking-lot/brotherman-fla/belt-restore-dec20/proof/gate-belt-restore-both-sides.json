@@ -1,0 +1,142 @@
+{
+ "only_change_vs_gated_clean_build": "pelvis z 28 -> 32 (belt layer over tank hem); every piece file exact gated v8, legs/hips/butt/below-belt unchanged",
+ "below_belt_pieces_hash_identical": {
+  "pelvis": "220e4b1d1d3592bba5ba9ca939de6fdee81476e0e3f907a053df12fc2d36b2d1",
+  "thigh_near": "6490b99a97e0ba7dc4bb6ecc77d8c311c8bcbf5ad35274140cd079d84d1b975f",
+  "shin_near": "2b04fb7a45c0c4e4ac29a472bd521933e0caf8d93ac658494fd4be14c473eea6",
+  "boot_near": "bd286e1f0c58ff0c9842f81db40307d234954db726587105abae0a138b51c96b"
+ },
+ "all_pieces": {
+  "boot_near": {
+   "v8_piece_sha256": "bd286e1f0c58ff0c9842f81db40307d234954db726587105abae0a138b51c96b",
+   "unchanged": true
+  },
+  "forearm_near": {
+   "v8_piece_sha256": "763e10dc32eae7db562c3f76c660ac690649acbcb5945c0cedcaa0eeb8497356",
+   "unchanged": true
+  },
+  "hand_far": {
+   "v8_piece_sha256": "7e77dad3fec13511a10be8a2b376cbdc6d67660a5efea3dcb03508e0d38cd0b7",
+   "unchanged": true
+  },
+  "hand_near": {
+   "v8_piece_sha256": "05369e3fcdd6a8ae1f442df9c77a55c6a44638a234948e6fe0f3af9cfed3b613",
+   "unchanged": true
+  },
+  "head": {
+   "v8_piece_sha256": "07ab957ea4ab955906309d798ee7316525f3a98ad27c1d5fcb6a109796f32426",
+   "unchanged": true
+  },
+  "pelvis": {
+   "v8_piece_sha256": "220e4b1d1d3592bba5ba9ca939de6fdee81476e0e3f907a053df12fc2d36b2d1",
+   "unchanged": true
+  },
+  "shin_near": {
+   "v8_piece_sha256": "2b04fb7a45c0c4e4ac29a472bd521933e0caf8d93ac658494fd4be14c473eea6",
+   "unchanged": true
+  },
+  "thigh_near": {
+   "v8_piece_sha256": "6490b99a97e0ba7dc4bb6ecc77d8c311c8bcbf5ad35274140cd079d84d1b975f",
+   "unchanged": true
+  },
+  "torso": {
+   "v8_piece_sha256": "085e51c1724f3dafb9a174fbb305161ef940351305cd8a896cd72bb59444c14b",
+   "unchanged": true
+  },
+  "upper_arm_near": {
+   "v8_piece_sha256": "811b7eee25753a67505f547e3f548d5ec246a3406dddfaab56bd4c9a449c1ca9",
+   "unchanged": true
+  }
+ },
+ "gate_side_right": {
+  "rest": {
+   "pass": true,
+   "fails": [],
+   "warns": [],
+   "character": "brotherman",
+   "pieces": 15
+  },
+  "guard": {
+   "pass": true,
+   "fails": [],
+   "warns": [],
+   "character": "brotherman",
+   "pieces": 15
+  },
+  "jab": {
+   "pass": true,
+   "fails": [],
+   "warns": [],
+   "character": "brotherman",
+   "pieces": 15
+  },
+  "guard2": {
+   "pass": true,
+   "fails": [],
+   "warns": [],
+   "character": "brotherman",
+   "pieces": 15
+  },
+  "flex": {
+   "pass": true,
+   "fails": [],
+   "warns": [],
+   "character": "brotherman",
+   "pieces": 15
+  }
+ },
+ "gate_side_left": {
+  "rest": {
+   "pass": true,
+   "fails": [],
+   "warns": [],
+   "character": "brotherman",
+   "pieces": 15
+  },
+  "guard": {
+   "pass": true,
+   "fails": [],
+   "warns": [],
+   "character": "brotherman",
+   "pieces": 15
+  },
+  "jab": {
+   "pass": true,
+   "fails": [],
+   "warns": [],
+   "character": "brotherman",
+   "pieces": 15
+  },
+  "guard2": {
+   "pass": true,
+   "fails": [],
+   "warns": [],
+   "character": "brotherman",
+   "pieces": 15
+  },
+  "flex": {
+   "pass": true,
+   "fails": [],
+   "warns": [],
+   "character": "brotherman",
+   "pieces": 15
+  }
+ },
+ "measurements": {
+  "hand_scale_deviation_pct": 0.0,
+  "wrist_overlap_px": 3847,
+  "junction_background_px": 0,
+  "elbow_flexion_deg": [
+   -130,
+   0
+  ],
+  "wrist_bend_deg": [
+   -10,
+   5
+  ],
+  "head_seated": true,
+  "canonical_height_deviation_pct": 0.0,
+  "facing_dot_velocity": 1.0,
+  "_notes": "wrist_overlap_px = min hand/forearm alpha overlap area across key poses; junction_background_px = max background px in r12 disc at near wrist; hand deviation = similarity-fit length vs wrist-fist_end segment; height deviation 0.0 = approved v8 base unchanged; facing +x jab toward +x"
+ }
+}

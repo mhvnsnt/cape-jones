@@ -1,0 +1,283 @@
+{
+ "character": "brotherman",
+ "direction": "side-left",
+ "base": {
+  "version": "v8-back-fist",
+  "status": "APPROVED"
+ },
+ "standard": "v16-method",
+ "scope": {
+  "named_defect_only": "belt restore side-left key pose rest baked mirror exact gated v8, pelvis layer over tank hem only",
+  "dimension": "2D"
+ },
+ "identity": {
+  "tank_top": "strap-armhole-bare-shoulder",
+  "wrist_tape": "white-full-width",
+  "bandana": "pink"
+ },
+ "pieces": [
+  {
+   "role": "torso",
+   "path": "pieces/torso.png",
+   "source": "generated_fla_sheet_tank_strap_armhole_baked_vertical_mirror_side_left",
+   "z": 30,
+   "place": [
+    555,
+    449
+   ]
+  },
+  {
+   "role": "pelvis",
+   "path": "pieces/pelvis.png",
+   "source": "generated_fla_sheet_exact_v8_pelvis_belt_layer_over_tank_hem_baked_vertical_mirror_side_left",
+   "z": 32,
+   "place": [
+    589,
+    810
+   ]
+  },
+  {
+   "role": "head",
+   "path": "pieces/head.png",
+   "source": "generated_fla_sheet_same_torso_baked_vertical_mirror_side_left",
+   "z": 60,
+   "place": [
+    594,
+    240
+   ]
+  },
+  {
+   "role": "upper_arm_near",
+   "path": "pieces/upper_arm_near.png",
+   "source": "generated_fla_sheet_baked_vertical_mirror_side_left",
+   "z": 64,
+   "place": [
+    685,
+    527
+   ]
+  },
+  {
+   "role": "forearm_near",
+   "path": "pieces/forearm_near.png",
+   "source": "generated_fla_sheet_white_tape_baked_vertical_mirror_side_left",
+   "z": 66,
+   "place": [
+    698,
+    790
+   ]
+  },
+  {
+   "role": "hand_near",
+   "path": "pieces/hand_near.png",
+   "source": "generated_fla_RIGHT_hand_DORSAL_BACK_fist_thumb_hidden_pinky_bottom_eye_checked_before_attach_baked_vertical_mirror_side_left",
+   "z": 65,
+   "place": [
+    687,
+    1004
+   ],
+   "hand": {
+    "side": "left",
+    "surface": "dorsal-back",
+    "thumb": "hidden",
+    "pose": "fist"
+   }
+  },
+  {
+   "role": "thigh_near",
+   "path": "pieces/thigh_near.png",
+   "source": "generated_fla_sheet_knee_connected_baked_vertical_mirror_side_left",
+   "z": 24,
+   "place": [
+    614,
+    984
+   ]
+  },
+  {
+   "role": "shin_near",
+   "path": "pieces/shin_near.png",
+   "source": "generated_fla_sheet_shin_connected_overlap_baked_vertical_mirror_side_left",
+   "z": 19,
+   "place": [
+    663,
+    1254
+   ]
+  },
+  {
+   "role": "boot_near",
+   "path": "pieces/boot_near.png",
+   "source": "generated_fla_sheet_baked_vertical_mirror_side_left",
+   "z": 26,
+   "place": [
+    635,
+    1449
+   ]
+  },
+  {
+   "role": "upper_arm_far",
+   "path": "pieces/upper_arm_far.png",
+   "source": "generated_fla_sheet_far_shaded_clone_baked_vertical_mirror_side_left",
+   "z": 14,
+   "place": [
+    655,
+    531
+   ]
+  },
+  {
+   "role": "forearm_far",
+   "path": "pieces/forearm_far.png",
+   "source": "generated_fla_sheet_far_shaded_clone_baked_vertical_mirror_side_left",
+   "z": 16,
+   "place": [
+    668,
+    794
+   ]
+  },
+  {
+   "role": "hand_far",
+   "path": "pieces/hand_far.png",
+   "source": "generated_fla_left_hand_far_distinct_baked_vertical_mirror_side_left",
+   "z": 13,
+   "place": [
+    667,
+    1013
+   ],
+   "hand": {
+    "side": "right",
+    "surface": "dorsal-back",
+    "thumb": "top",
+    "pose": "fist"
+   }
+  },
+  {
+   "role": "thigh_far",
+   "path": "pieces/thigh_far.png",
+   "source": "generated_fla_sheet_far_shaded_clone_baked_vertical_mirror_side_left",
+   "z": -26,
+   "place": [
+    584,
+    988
+   ]
+  },
+  {
+   "role": "shin_far",
+   "path": "pieces/shin_far.png",
+   "source": "generated_fla_sheet_far_shaded_clone_baked_vertical_mirror_side_left",
+   "z": -31,
+   "place": [
+    633,
+    1258
+   ]
+  },
+  {
+   "role": "boot_far",
+   "path": "pieces/boot_far.png",
+   "source": "generated_fla_sheet_far_shaded_clone_baked_vertical_mirror_side_left",
+   "z": -24,
+   "place": [
+    605,
+    1453
+   ]
+  }
+ ],
+ "joints": [
+  {
+   "name": "neck",
+   "a": "head",
+   "b": "torso"
+  },
+  {
+   "name": "waist",
+   "a": "torso",
+   "b": "pelvis"
+  },
+  {
+   "name": "shoulder_near",
+   "a": "torso",
+   "b": "upper_arm_near"
+  },
+  {
+   "name": "elbow_near",
+   "a": "upper_arm_near",
+   "b": "forearm_near"
+  },
+  {
+   "name": "wrist_near",
+   "a": "forearm_near",
+   "b": "hand_near"
+  },
+  {
+   "name": "hip_near",
+   "a": "pelvis",
+   "b": "thigh_near"
+  },
+  {
+   "name": "knee_near",
+   "a": "thigh_near",
+   "b": "shin_near"
+  },
+  {
+   "name": "boot_near",
+   "a": "shin_near",
+   "b": "boot_near"
+  },
+  {
+   "name": "shoulder_far",
+   "a": "torso",
+   "b": "upper_arm_far"
+  },
+  {
+   "name": "elbow_far",
+   "a": "upper_arm_far",
+   "b": "forearm_far"
+  },
+  {
+   "name": "wrist_far",
+   "a": "forearm_far",
+   "b": "hand_far"
+  },
+  {
+   "name": "hip_far",
+   "a": "pelvis",
+   "b": "thigh_far"
+  },
+  {
+   "name": "knee_far",
+   "a": "thigh_far",
+   "b": "shin_far"
+  },
+  {
+   "name": "boot_far",
+   "a": "shin_far",
+   "b": "boot_far"
+  }
+ ],
+ "measurements": {
+  "hand_scale_deviation_pct": 0.0,
+  "wrist_overlap_px": 3847,
+  "junction_background_px": 0,
+  "elbow_flexion_deg": [
+   -130,
+   0
+  ],
+  "wrist_bend_deg": [
+   -10,
+   5
+  ],
+  "head_seated": true,
+  "canonical_height_deviation_pct": 0.0,
+  "facing_dot_velocity": 1.0,
+  "_notes": "wrist_overlap_px = min hand/forearm alpha overlap area across key poses; junction_background_px = max background px in r12 disc at near wrist; hand deviation = similarity-fit length vs wrist-fist_end segment; height deviation 0.0 = approved v8 base unchanged; facing +x jab toward +x"
+ },
+ "grease_pencil": {
+  "skeleton": "gp/skeleton.jpg",
+  "full": "gp/full.jpg",
+  "combined": "gp/combined.jpg",
+  "skeleton_inside_body": true
+ },
+ "proof": {
+  "eye_check_sheet": "proof/eye-check.jpg",
+  "zoom_joints": "proof/zoom-joints.jpg",
+  "contact_sheet": "proof/contact-sheet.jpg"
+ },
+ "pose_deg": {}
+}

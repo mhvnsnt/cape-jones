@@ -167,3 +167,5 @@ previous cape-jones 8dir pack SUPERSEDED, approved front rig unchanged.
 - Pantera exact pants design + classic-purple fixed 8-dir: APPROVED PERFECT Dec20 22:51 CST owner "Perfect." (production/universal-rig-8dir/pantera-attires-dec20/). Locked, never splotch/regress.
 
 - BROTHERMAN belt-angles-dec20 belt front fix side rig + side-left other direction + back + 8 angles (generated FLA full belt front plate, clean hem, pre-render gate PASS): NOT APPROVED pending owner verdict Dec 20 2026 23:41 CST. Approved v16 front / v8 side base unchanged.
+
+- BROTHERMAN belt-restore-dec20 belt front fix side rig + side-left other direction + back + 8 angles (generated FLA full belt front plate, clean hem, pre-render gate PASS): NOT APPROVED pending owner verdict Dec 20 2026 23:41 CST. Approved v16 front / v8 side base unchanged.

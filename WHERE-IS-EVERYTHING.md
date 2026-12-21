@@ -183,3 +183,5 @@ previous cape-jones 8dir pack SUPERSEDED, approved front rig unchanged.
 - Roxie/Sable default-attire route audit (1/40 each, blocker/gate/charts): `production/universal-rig-8dir/roxie-sable-default-route-dec20/`
 
 - BROTHERMAN belt front fix + other direction + back + all angles (full championship belt front plate side both directions, clean tank hem, gate PASS): `production/2d-parking-lot/brotherman-fla/belt-angles-dec20/` proof `renders/brotherman-all-angles-turntable.mp4` NOT APPROVED pending verdict Dec 20 2026.
+
+- BROTHERMAN belt front fix + other direction + back + all angles (full championship belt front plate side both directions, clean tank hem, gate PASS): `production/2d-parking-lot/brotherman-fla/belt-restore-dec20/` proof `renders/brotherman-all-angles-turntable.mp4` NOT APPROVED pending verdict Dec 20 2026.
