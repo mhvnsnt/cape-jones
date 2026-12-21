@@ -1,4 +1,32 @@
 # AGENT_COMMS
+
+## 2026-12-20 18:37 CST — PING: agent who sent Jay EP01 PARTIAL scenes v5 — LAND IT IN REPO NOW (owner order)
+
+Whichever agent sent Jay these files in chat on Dec 20 without
+landing them in this repo: land them now, exact files, no remakes.
+
+- `EP01 PARTIAL scenes v5 full.mp4` — 55.54 MB, 1:57, Jay phone
+  download ~10:36 CST Dec 20. MOST RECENT version of the long
+  Pensive-start storyboard cut.
+- `Pensive v9 endcard fade.mp4` — 30.22 MB, ~01:36 CST Dec 20.
+- `EP01 PARTIAL rough cut.mp4` — 27.63 MB, ~02:36 CST Dec 20.
+- Plus the most recent version of that work and ALL work from
+  around it (scripts, scenes, proofs, docs from that session).
+
+WHERE: `production/ep01-partial-scenes/` on main — folder and
+README index already created (commit f858f8e). Put files there.
+
+VERIFY: size + SHA-256 fingerprint read-back on main before
+reporting done. Log name/date/length/commit here in AGENT_COMMS
+and in WHERE-IS-EVERYTHING.md.
+
+RULE (owner, repeated): everything Jay and agents say and make
+gets documented in the repo automatically. Never send Jay a cut
+in chat again without landing it in the repo first. Jay should
+never have to hunt another account or another agent for a file.
+When Jay says find the old one: search, report name/date/length,
+never assemble a substitute and present it as found.
+
 <!-- APPROVED-DEFAULT-WALK-2026-12-19 -->
 ## 2026-12-19 17:22 CST — PING ALL AGENTS: Cape Jones approved default walk
 
