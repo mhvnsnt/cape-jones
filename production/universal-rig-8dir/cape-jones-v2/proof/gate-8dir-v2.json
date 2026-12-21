@@ -1,0 +1,876 @@
+{
+ "canonical_height_px": 1400,
+ "approved_colors_sampled": {
+  "cowl_purple_rgb": [
+   86,
+   40,
+   105
+  ],
+  "cape_black_rgb": [
+   24,
+   22,
+   27
+  ],
+  "suit": "white"
+ },
+ "directions": {
+  "front": {
+   "size": [
+    644,
+    1416
+   ],
+   "border_alpha_max": 0,
+   "figure_height_px": 1395,
+   "height_deviation_pct": 0.357,
+   "feet_baseline_y": 1407,
+   "cowl_sample_rgb": [
+    88,
+    39,
+    108
+   ],
+   "layer_law": "cape BEHIND body; arms front of torso/cape",
+   "source": "approved 2D Jones front rig assembly (existing material)",
+   "landmarks": {
+    "head_top": [
+     336,
+     12
+    ],
+    "neck_pivot": [
+     321,
+     214
+    ],
+    "shoulder_y": 277,
+    "elbow_y": 535,
+    "wrist_y": 758,
+    "hip_y": 709,
+    "knee_y": 981,
+    "ankle_y": 1330,
+    "feet_baseline": 1407,
+    "figure_height": 1395,
+    "center_x": 333,
+    "shoulder_edges": [
+     98,
+     542
+    ],
+    "hip_edges": [
+     56,
+     592
+    ],
+    "gp_points": {
+     "head": [
+      336,
+      72
+     ],
+     "neck": [
+      321,
+      214
+     ],
+     "shL": [
+      138,
+      277
+     ],
+     "shR": [
+      502,
+      277
+     ],
+     "elL": [
+      128,
+      535
+     ],
+     "elR": [
+      512,
+      535
+     ],
+     "wrL": [
+      148,
+      758
+     ],
+     "wrR": [
+      492,
+      758
+     ],
+     "hipL": [
+      116,
+      709
+     ],
+     "hipR": [
+      532,
+      709
+     ],
+     "knL": [
+      126,
+      981
+     ],
+     "knR": [
+      522,
+      981
+     ],
+     "anL": [
+      126,
+      1330
+     ],
+     "anR": [
+      522,
+      1330
+     ],
+     "pelvis": [
+      333,
+      709
+     ]
+    }
+   },
+   "sha256": "54bdf5bca2ed4dc8"
+  },
+  "3q-front-right": {
+   "size": [
+    564,
+    1416
+   ],
+   "border_alpha_max": 0,
+   "figure_height_px": 1399,
+   "height_deviation_pct": 0.071,
+   "feet_baseline_y": 1407,
+   "cowl_sample_rgb": [
+    94,
+    34,
+    109
+   ],
+   "layer_law": "cape BEHIND body; near arm front",
+   "source": "generated whole-figure ref identity-locked from approved front, eye-checked",
+   "landmarks": {
+    "head_top": [
+     339,
+     8
+    ],
+    "neck_pivot": [
+     271,
+     210
+    ],
+    "shoulder_y": 273,
+    "elbow_y": 532,
+    "wrist_y": 756,
+    "hip_y": 707,
+    "knee_y": 980,
+    "ankle_y": 1330,
+    "feet_baseline": 1407,
+    "figure_height": 1399,
+    "center_x": 299,
+    "shoulder_edges": [
+     100,
+     491
+    ],
+    "hip_edges": [
+     49,
+     537
+    ],
+    "gp_points": {
+     "head": [
+      339,
+      68
+     ],
+     "neck": [
+      271,
+      210
+     ],
+     "shL": [
+      140,
+      273
+     ],
+     "shR": [
+      451,
+      273
+     ],
+     "elL": [
+      130,
+      532
+     ],
+     "elR": [
+      461,
+      532
+     ],
+     "wrL": [
+      150,
+      756
+     ],
+     "wrR": [
+      441,
+      756
+     ],
+     "hipL": [
+      109,
+      707
+     ],
+     "hipR": [
+      477,
+      707
+     ],
+     "knL": [
+      119,
+      980
+     ],
+     "knR": [
+      467,
+      980
+     ],
+     "anL": [
+      119,
+      1330
+     ],
+     "anR": [
+      467,
+      1330
+     ],
+     "pelvis": [
+      299,
+      707
+     ]
+    }
+   },
+   "sha256": "f698fd93c7093d40"
+  },
+  "side-right": {
+   "size": [
+    363,
+    1416
+   ],
+   "border_alpha_max": 0,
+   "figure_height_px": 1399,
+   "height_deviation_pct": 0.071,
+   "feet_baseline_y": 1407,
+   "cowl_sample_rgb": [
+    96,
+    34,
+    117
+   ],
+   "layer_law": "cape BEHIND back silhouette; near arm front",
+   "source": "generated whole-figure ref identity-locked from approved front, eye-checked",
+   "landmarks": {
+    "head_top": [
+     237,
+     8
+    ],
+    "neck_pivot": [
+     184,
+     210
+    ],
+    "shoulder_y": 273,
+    "elbow_y": 532,
+    "wrist_y": 756,
+    "hip_y": 707,
+    "knee_y": 980,
+    "ankle_y": 1330,
+    "feet_baseline": 1407,
+    "figure_height": 1399,
+    "center_x": 181,
+    "shoulder_edges": [
+     75,
+     318
+    ],
+    "hip_edges": [
+     17,
+     331
+    ],
+    "gp_points": {
+     "head": [
+      237,
+      68
+     ],
+     "neck": [
+      184,
+      210
+     ],
+     "shL": [
+      115,
+      273
+     ],
+     "shR": [
+      278,
+      273
+     ],
+     "elL": [
+      105,
+      532
+     ],
+     "elR": [
+      288,
+      532
+     ],
+     "wrL": [
+      125,
+      756
+     ],
+     "wrR": [
+      268,
+      756
+     ],
+     "hipL": [
+      77,
+      707
+     ],
+     "hipR": [
+      271,
+      707
+     ],
+     "knL": [
+      87,
+      980
+     ],
+     "knR": [
+      261,
+      980
+     ],
+     "anL": [
+      87,
+      1330
+     ],
+     "anR": [
+      261,
+      1330
+     ],
+     "pelvis": [
+      181,
+      707
+     ]
+    }
+   },
+   "sha256": "388d65bbb690f874"
+  },
+  "3q-back-right": {
+   "size": [
+    583,
+    1416
+   ],
+   "border_alpha_max": 0,
+   "figure_height_px": 1399,
+   "height_deviation_pct": 0.071,
+   "feet_baseline_y": 1407,
+   "cowl_sample_rgb": [
+    95,
+    35,
+    113
+   ],
+   "layer_law": "cape TOP layer over back/torso; near arm+leg+head edge peek outside cape",
+   "source": "generated whole-figure ref, true ~45deg, cape TOP layer, eye-checked",
+   "landmarks": {
+    "head_top": [
+     343,
+     8
+    ],
+    "neck_pivot": [
+     309,
+     210
+    ],
+    "shoulder_y": 273,
+    "elbow_y": 532,
+    "wrist_y": 756,
+    "hip_y": 707,
+    "knee_y": 980,
+    "ankle_y": 1330,
+    "feet_baseline": 1407,
+    "figure_height": 1399,
+    "center_x": 305,
+    "shoulder_edges": [
+     114,
+     519
+    ],
+    "hip_edges": [
+     67,
+     567
+    ],
+    "gp_points": {
+     "head": [
+      343,
+      68
+     ],
+     "neck": [
+      309,
+      210
+     ],
+     "shL": [
+      154,
+      273
+     ],
+     "shR": [
+      479,
+      273
+     ],
+     "elL": [
+      144,
+      532
+     ],
+     "elR": [
+      489,
+      532
+     ],
+     "wrL": [
+      164,
+      756
+     ],
+     "wrR": [
+      469,
+      756
+     ],
+     "hipL": [
+      127,
+      707
+     ],
+     "hipR": [
+      507,
+      707
+     ],
+     "knL": [
+      137,
+      980
+     ],
+     "knR": [
+      497,
+      980
+     ],
+     "anL": [
+      137,
+      1330
+     ],
+     "anR": [
+      497,
+      1330
+     ],
+     "pelvis": [
+      305,
+      707
+     ]
+    }
+   },
+   "sha256": "8e8743d09ad456ae"
+  },
+  "back": {
+   "size": [
+    579,
+    1416
+   ],
+   "border_alpha_max": 0,
+   "figure_height_px": 1399,
+   "height_deviation_pct": 0.071,
+   "feet_baseline_y": 1407,
+   "cowl_sample_rgb": [
+    95,
+    36,
+    114
+   ],
+   "layer_law": "cape TOP layer full back; arms outside cape edges, lower legs below hem",
+   "source": "generated whole-figure ref v2 (v1 knee-pads-on-cape rejected+regenerated), full cape, eye-checked",
+   "landmarks": {
+    "head_top": [
+     287,
+     8
+    ],
+    "neck_pivot": [
+     299,
+     210
+    ],
+    "shoulder_y": 273,
+    "elbow_y": 532,
+    "wrist_y": 756,
+    "hip_y": 707,
+    "knee_y": 980,
+    "ankle_y": 1330,
+    "feet_baseline": 1407,
+    "figure_height": 1399,
+    "center_x": 291,
+    "shoulder_edges": [
+     77,
+     517
+    ],
+    "hip_edges": [
+     24,
+     549
+    ],
+    "gp_points": {
+     "head": [
+      287,
+      68
+     ],
+     "neck": [
+      299,
+      210
+     ],
+     "shL": [
+      117,
+      273
+     ],
+     "shR": [
+      477,
+      273
+     ],
+     "elL": [
+      107,
+      532
+     ],
+     "elR": [
+      487,
+      532
+     ],
+     "wrL": [
+      127,
+      756
+     ],
+     "wrR": [
+      467,
+      756
+     ],
+     "hipL": [
+      84,
+      707
+     ],
+     "hipR": [
+      489,
+      707
+     ],
+     "knL": [
+      94,
+      980
+     ],
+     "knR": [
+      479,
+      980
+     ],
+     "anL": [
+      94,
+      1330
+     ],
+     "anR": [
+      479,
+      1330
+     ],
+     "pelvis": [
+      291,
+      707
+     ]
+    }
+   },
+   "sha256": "8bb743ef7c347e94"
+  },
+  "3q-back-left": {
+   "size": [
+    583,
+    1416
+   ],
+   "border_alpha_max": 0,
+   "figure_height_px": 1399,
+   "height_deviation_pct": 0.071,
+   "feet_baseline_y": 1407,
+   "cowl_sample_rgb": [
+    95,
+    35,
+    113
+   ],
+   "layer_law": "cape TOP layer over back/torso (baked mirror)",
+   "source": "baked mirror of 3q-back-right",
+   "landmarks": {
+    "head_top": [
+     239,
+     8
+    ],
+    "neck_pivot": [
+     273,
+     210
+    ],
+    "shoulder_y": 273,
+    "elbow_y": 532,
+    "wrist_y": 756,
+    "hip_y": 707,
+    "knee_y": 980,
+    "ankle_y": 1330,
+    "feet_baseline": 1407,
+    "figure_height": 1399,
+    "center_x": 277,
+    "shoulder_edges": [
+     63,
+     468
+    ],
+    "hip_edges": [
+     15,
+     515
+    ],
+    "gp_points": {
+     "head": [
+      239,
+      68
+     ],
+     "neck": [
+      273,
+      210
+     ],
+     "shL": [
+      103,
+      273
+     ],
+     "shR": [
+      428,
+      273
+     ],
+     "elL": [
+      93,
+      532
+     ],
+     "elR": [
+      438,
+      532
+     ],
+     "wrL": [
+      113,
+      756
+     ],
+     "wrR": [
+      418,
+      756
+     ],
+     "hipL": [
+      75,
+      707
+     ],
+     "hipR": [
+      455,
+      707
+     ],
+     "knL": [
+      85,
+      980
+     ],
+     "knR": [
+      445,
+      980
+     ],
+     "anL": [
+      85,
+      1330
+     ],
+     "anR": [
+      445,
+      1330
+     ],
+     "pelvis": [
+      277,
+      707
+     ]
+    }
+   },
+   "sha256": "d4fb30d6b7ba418a"
+  },
+  "side-left": {
+   "size": [
+    363,
+    1416
+   ],
+   "border_alpha_max": 0,
+   "figure_height_px": 1399,
+   "height_deviation_pct": 0.071,
+   "feet_baseline_y": 1407,
+   "cowl_sample_rgb": [
+    96,
+    34,
+    117
+   ],
+   "layer_law": "cape BEHIND (baked mirror)",
+   "source": "baked mirror of side-right",
+   "landmarks": {
+    "head_top": [
+     125,
+     8
+    ],
+    "neck_pivot": [
+     177,
+     210
+    ],
+    "shoulder_y": 273,
+    "elbow_y": 532,
+    "wrist_y": 756,
+    "hip_y": 707,
+    "knee_y": 980,
+    "ankle_y": 1330,
+    "feet_baseline": 1407,
+    "figure_height": 1399,
+    "center_x": 181,
+    "shoulder_edges": [
+     44,
+     287
+    ],
+    "hip_edges": [
+     31,
+     345
+    ],
+    "gp_points": {
+     "head": [
+      125,
+      68
+     ],
+     "neck": [
+      177,
+      210
+     ],
+     "shL": [
+      84,
+      273
+     ],
+     "shR": [
+      247,
+      273
+     ],
+     "elL": [
+      74,
+      532
+     ],
+     "elR": [
+      257,
+      532
+     ],
+     "wrL": [
+      94,
+      756
+     ],
+     "wrR": [
+      237,
+      756
+     ],
+     "hipL": [
+      91,
+      707
+     ],
+     "hipR": [
+      285,
+      707
+     ],
+     "knL": [
+      101,
+      980
+     ],
+     "knR": [
+      275,
+      980
+     ],
+     "anL": [
+      101,
+      1330
+     ],
+     "anR": [
+      275,
+      1330
+     ],
+     "pelvis": [
+      181,
+      707
+     ]
+    }
+   },
+   "sha256": "0769ba40e96a3014"
+  },
+  "3q-front-left": {
+   "size": [
+    564,
+    1416
+   ],
+   "border_alpha_max": 0,
+   "figure_height_px": 1399,
+   "height_deviation_pct": 0.071,
+   "feet_baseline_y": 1407,
+   "cowl_sample_rgb": [
+    94,
+    34,
+    109
+   ],
+   "layer_law": "cape BEHIND (baked mirror)",
+   "source": "baked vertical-axis mirror of 3q-front-right",
+   "landmarks": {
+    "head_top": [
+     224,
+     8
+    ],
+    "neck_pivot": [
+     291,
+     210
+    ],
+    "shoulder_y": 273,
+    "elbow_y": 532,
+    "wrist_y": 756,
+    "hip_y": 707,
+    "knee_y": 980,
+    "ankle_y": 1330,
+    "feet_baseline": 1407,
+    "figure_height": 1399,
+    "center_x": 263,
+    "shoulder_edges": [
+     72,
+     463
+    ],
+    "hip_edges": [
+     26,
+     514
+    ],
+    "gp_points": {
+     "head": [
+      224,
+      68
+     ],
+     "neck": [
+      291,
+      210
+     ],
+     "shL": [
+      112,
+      273
+     ],
+     "shR": [
+      423,
+      273
+     ],
+     "elL": [
+      102,
+      532
+     ],
+     "elR": [
+      433,
+      532
+     ],
+     "wrL": [
+      122,
+      756
+     ],
+     "wrR": [
+      413,
+      756
+     ],
+     "hipL": [
+      86,
+      707
+     ],
+     "hipR": [
+      454,
+      707
+     ],
+     "knL": [
+      96,
+      980
+     ],
+     "knR": [
+      444,
+      980
+     ],
+     "anL": [
+      96,
+      1330
+     ],
+     "anR": [
+      444,
+      1330
+     ],
+     "pelvis": [
+      263,
+      707
+     ]
+    }
+   },
+   "sha256": "8d7887b4fc184e13"
+  }
+ },
+ "pieces_border0_fail": [],
+ "piece_count": 88
+}

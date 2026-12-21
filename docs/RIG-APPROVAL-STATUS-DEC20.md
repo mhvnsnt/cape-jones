@@ -133,3 +133,27 @@ back belt-plate cleanup. Velvet/Roxie/Sable/AfroBeatz front-only approved,
 BROTHERMAN directions are parent lane, untouched here.
 
 - BROTHERMAN universal-8dir 8-direction rig: front v16 APPROVED, side-right v8 APPROVED perfect Dec20 19:25 CST; 3Q-front-right/3Q-back-right/back generated FLA + baked vertical-axis mirrors (side-left from v8) NOT APPROVED pending owner verdict. Mirror rule vertical axis baked, near/far swap, text readable, no runtime negative scale.
+
+## Dec 20 2026 19:41 CST — Cape Jones 8-direction rig v2 (previous SUPERSEDED)
+Owner direction (relayed verbatim intent): rebuild Cape Jones 8-direction rig
+CORRECTLY v16-level; previous rejected as slop/guessing (cowl/cape near-black
+instead of approved purple cowl, design drift, 3Q-back straight back ~15deg
+not 45, cape tucked, back fists grey, proportions/style drift). Use exact
+approved reference colors/design, whole-figure identity-locked references per
+missing angle eye-checked before cutting, dual GP overlays, exploded FLA
+pieces clean alpha border 0, canonical height/baseline within 1%, arms-front
+law, cape behind front/side, full cape back. Additional: 3Q-back cape on TOP
+layer (covers back/body, only arms/legs/head edges peek, never tucked);
+head 360 TURNABLE separate unit (front/3Q/side/3Q-back/back on neck pivot);
+Gumball/Foster's method from repo files (turnaround sheet, head turn chart,
+layered symbols, peg/pivot hierarchy); proof 3Q-back cape-top zoom + head
+360 strip/video. No actual Gumball/Foster production files held (searched;
+only repo standard docs naming the method) — documented method applied,
+not claimed as held files.
+Landed: production/universal-rig-8dir/cape-jones-v2/ (8 directions canonical
+1400px <0.4% dev border alpha 0, cowl purple sampled ~(95,35,113) vs approved
+(86,40,105), cape black per approved ref, 88 FLA pieces border 0, head-360
+units+pivots, 24 GP GUIDE overlays, contact/zoom/GP/head-strip proof,
+turntable+head-turn video, gate JSON). Back v1 knee-pads-on-cape rejected
+and regenerated before landing. Status NOT APPROVED pending owner verdict;
+previous cape-jones 8dir pack SUPERSEDED, approved front rig unchanged.
