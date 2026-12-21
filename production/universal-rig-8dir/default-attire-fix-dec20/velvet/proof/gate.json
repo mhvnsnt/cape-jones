@@ -1,0 +1,4998 @@
+{
+ "character": "velvet",
+ "status": "NOT APPROVED pending owner verdict",
+ "identity": "deep brown skin, huge dark afro curls covering eyes (eyes never visible), purple lips, yellow cheetah one-piece, gold hip medallion, pink platform heels",
+ "cells_total": 40,
+ "cells_present": 40,
+ "cells_missing": 0,
+ "count_explicit": "40/40 present, 0/40 missing",
+ "per_pitch_present": {
+  "+60-top-down": 8,
+  "+30-high": 8,
+  "0-level": 8,
+  "-30-low": 8,
+  "-60-bottom-up": 8
+ },
+ "per_yaw_present": {
+  "front": 5,
+  "3q-front-right": 5,
+  "side-right": 5,
+  "3q-back-right": 5,
+  "back": 5,
+  "3q-back-left": 5,
+  "side-left": 5,
+  "3q-front-left": 5
+ },
+ "border_alpha_all_zero": true,
+ "pose_found_count": 40,
+ "cells": [
+  {
+   "cell": "pitch+60_front",
+   "yaw": "front",
+   "yaw_index": 0,
+   "pitch_deg": 60,
+   "present": true,
+   "source": "generated pitch sheet identity-locked from approved front, eye-checked standalone sheet; pitch at every yaw incl 3Q/side; re-cut by whole-sheet connected component (no neighbor bleed)",
+   "file": "cells/pitch+60_front.png",
+   "gp": [
+    "gp/gp-pitch+60_front-skeleton.jpg",
+    "gp/gp-pitch+60_front-full-linework.jpg",
+    "gp/gp-pitch+60_front-combined.jpg"
+   ],
+   "sha256": "ce18ad865a017191",
+   "size": [
+    1025,
+    1416
+   ],
+   "figure_height_px": 1400,
+   "border_alpha_max": 0,
+   "enclosed_transparent_holes_px": [],
+   "pose_found": true,
+   "valid_landmarks": 23,
+   "bbox": [
+    8,
+    8,
+    1017,
+    1408
+   ],
+   "landmarks": {
+    "nose": [
+     1131.5,
+     1133.4
+    ],
+    "eye_L": [
+     1316.5,
+     1002.5
+    ],
+    "eye_R": [
+     969.8,
+     986.9
+    ],
+    "ear_L": [
+     1462.6,
+     1041.0
+    ],
+    "ear_R": [
+     815.9,
+     1010.0
+    ],
+    "shoulder_L": [
+     1508.9,
+     1387.4
+    ],
+    "shoulder_R": [
+     754.3,
+     1372.1
+    ],
+    "elbow_L": [
+     1817.0,
+     1780.1
+    ],
+    "elbow_R": [
+     369.1,
+     1834.2
+    ],
+    "wrist_L": [
+     1886.4,
+     1980.3
+    ],
+    "wrist_R": [
+     99.5,
+     2196.1
+    ],
+    "hip_L": [
+     1378.0,
+     2242.1
+    ],
+    "hip_R": [
+     877.4,
+     2257.6
+    ],
+    "knee_L": [
+     1462.6,
+     2881.3
+    ],
+    "knee_R": [
+     761.8,
+     2881.3
+    ],
+    "ankle_L": [
+     1493.4,
+     3243.3
+    ],
+    "ankle_R": [
+     731.0,
+     3258.8
+    ],
+    "foot_bigtoe_L": [
+     1601.3,
+     3574.4
+    ],
+    "foot_smalltoe_L": [
+     1678.4,
+     3512.8
+    ],
+    "heel_L": [
+     1447.3,
+     3258.8
+    ],
+    "foot_bigtoe_R": [
+     623.4,
+     3574.4
+    ],
+    "foot_smalltoe_R": [
+     561.6,
+     3505.1
+    ],
+    "heel_R": [
+     785.1,
+     3281.8
+    ]
+   }
+  },
+  {
+   "cell": "pitch+60_3q-front-right",
+   "yaw": "3q-front-right",
+   "yaw_index": 1,
+   "pitch_deg": 60,
+   "present": true,
+   "source": "generated pitch sheet identity-locked from approved front, eye-checked standalone sheet; pitch at every yaw incl 3Q/side; re-cut by whole-sheet connected component (no neighbor bleed)",
+   "file": "cells/pitch+60_3q-front-right.png",
+   "gp": [
+    "gp/gp-pitch+60_3q-front-right-skeleton.jpg",
+    "gp/gp-pitch+60_3q-front-right-full-linework.jpg",
+    "gp/gp-pitch+60_3q-front-right-combined.jpg"
+   ],
+   "sha256": "ba58df6b5cf3eec8",
+   "size": [
+    775,
+    1416
+   ],
+   "figure_height_px": 1400,
+   "border_alpha_max": 0,
+   "enclosed_transparent_holes_px": [],
+   "pose_found": true,
+   "valid_landmarks": 23,
+   "bbox": [
+    8,
+    8,
+    767,
+    1408
+   ],
+   "landmarks": {
+    "nose": [
+     1771.2,
+     942.9
+    ],
+    "eye_L": [
+     1803.0,
+     831.8
+    ],
+    "eye_R": [
+     1628.3,
+     863.6
+    ],
+    "ear_L": [
+     1803.0,
+     831.8
+    ],
+    "ear_R": [
+     1358.2,
+     879.5
+    ],
+    "shoulder_L": [
+     1818.9,
+     1062.0
+    ],
+    "shoulder_R": [
+     1278.9,
+     1276.3
+    ],
+    "elbow_L": [
+     2072.8,
+     1324.1
+    ],
+    "elbow_R": [
+     969.2,
+     1800.6
+    ],
+    "wrist_L": [
+     2271.5,
+     1538.6
+    ],
+    "wrist_R": [
+     778.7,
+     2253.2
+    ],
+    "hip_L": [
+     1834.8,
+     1919.5
+    ],
+    "hip_R": [
+     1429.6,
+     1983.1
+    ],
+    "knee_L": [
+     1826.7,
+     2483.4
+    ],
+    "knee_R": [
+     1286.8,
+     2697.7
+    ],
+    "ankle_L": [
+     1834.8,
+     2769.2
+    ],
+    "ankle_R": [
+     1239.1,
+     3126.6
+    ],
+    "foot_bigtoe_L": [
+     2001.4,
+     2991.5
+    ],
+    "foot_smalltoe_L": [
+     2033.2,
+     2912.0
+    ],
+    "heel_L": [
+     1787.1,
+     2793.1
+    ],
+    "foot_bigtoe_R": [
+     1270.9,
+     3475.9
+    ],
+    "foot_smalltoe_R": [
+     1175.7,
+     3428.2
+    ],
+    "heel_R": [
+     1247.1,
+     3142.5
+    ]
+   }
+  },
+  {
+   "cell": "pitch+60_side-right",
+   "yaw": "side-right",
+   "yaw_index": 2,
+   "pitch_deg": 60,
+   "present": true,
+   "source": "generated pitch sheet identity-locked from approved front, eye-checked standalone sheet; pitch at every yaw incl 3Q/side; re-cut by whole-sheet connected component (no neighbor bleed)",
+   "file": "cells/pitch+60_side-right.png",
+   "gp": [
+    "gp/gp-pitch+60_side-right-skeleton.jpg",
+    "gp/gp-pitch+60_side-right-full-linework.jpg",
+    "gp/gp-pitch+60_side-right-combined.jpg"
+   ],
+   "sha256": "189e9c04148353fd",
+   "size": [
+    422,
+    1416
+   ],
+   "figure_height_px": 1400,
+   "border_alpha_max": 0,
+   "enclosed_transparent_holes_px": [],
+   "pose_found": true,
+   "valid_landmarks": 23,
+   "bbox": [
+    8,
+    8,
+    414,
+    1408
+   ],
+   "landmarks": {
+    "nose": [
+     767.9,
+     729.4
+    ],
+    "eye_L": [
+     725.8,
+     637.2
+    ],
+    "eye_R": [
+     700.8,
+     645.5
+    ],
+    "ear_L": [
+     600.0,
+     679.1
+    ],
+    "ear_R": [
+     499.3,
+     687.6
+    ],
+    "shoulder_L": [
+     625.1,
+     1107.1
+    ],
+    "shoulder_R": [
+     465.7,
+     1165.7
+    ],
+    "elbow_L": [
+     549.7,
+     1644.1
+    ],
+    "elbow_R": [
+     381.8,
+     1744.8
+    ],
+    "wrist_L": [
+     541.4,
+     2130.7
+    ],
+    "wrist_R": [
+     339.9,
+     2290.1
+    ],
+    "hip_L": [
+     616.8,
+     1887.4
+    ],
+    "hip_R": [
+     499.3,
+     1878.9
+    ],
+    "knee_L": [
+     558.2,
+     2466.3
+    ],
+    "knee_R": [
+     415.3,
+     2625.6
+    ],
+    "ankle_L": [
+     423.9,
+     2776.7
+    ],
+    "ankle_R": [
+     390.3,
+     3196.2
+    ],
+    "foot_bigtoe_L": [
+     600.0,
+     2810.3
+    ],
+    "foot_smalltoe_L": [
+     575.0,
+     2793.5
+    ],
+    "heel_L": [
+     348.2,
+     2852.2
+    ],
+    "foot_bigtoe_R": [
+     625.1,
+     3389.2
+    ],
+    "foot_smalltoe_R": [
+     549.7,
+     3422.8
+    ],
+    "heel_R": [
+     314.9,
+     3255.1
+    ]
+   }
+  },
+  {
+   "cell": "pitch+60_3q-back-right",
+   "yaw": "3q-back-right",
+   "yaw_index": 3,
+   "pitch_deg": 60,
+   "present": true,
+   "source": "generated pitch sheet identity-locked from approved front, eye-checked standalone sheet; pitch at every yaw incl 3Q/side; re-cut by whole-sheet connected component (no neighbor bleed)",
+   "file": "cells/pitch+60_3q-back-right.png",
+   "gp": [
+    "gp/gp-pitch+60_3q-back-right-skeleton.jpg",
+    "gp/gp-pitch+60_3q-back-right-full-linework.jpg",
+    "gp/gp-pitch+60_3q-back-right-combined.jpg"
+   ],
+   "sha256": "6c7e9285a80db1bb",
+   "size": [
+    670,
+    1416
+   ],
+   "figure_height_px": 1400,
+   "border_alpha_max": 0,
+   "enclosed_transparent_holes_px": [],
+   "pose_found": true,
+   "valid_landmarks": 23,
+   "bbox": [
+    8,
+    8,
+    662,
+    1408
+   ],
+   "landmarks": {
+    "nose": [
+     828.4,
+     597.0
+    ],
+    "eye_L": [
+     680.4,
+     458.3
+    ],
+    "eye_R": [
+     1069.0,
+     458.3
+    ],
+    "ear_L": [
+     532.6,
+     680.4
+    ],
+    "ear_R": [
+     1170.6,
+     634.0
+    ],
+    "shoulder_L": [
+     504.7,
+     1105.7
+    ],
+    "shoulder_R": [
+     1041.4,
+     1244.7
+    ],
+    "elbow_L": [
+     273.5,
+     1346.3
+    ],
+    "elbow_R": [
+     1309.6,
+     1781.1
+    ],
+    "wrist_L": [
+     162.5,
+     1559.0
+    ],
+    "wrist_R": [
+     1550.1,
+     2215.8
+    ],
+    "hip_L": [
+     532.6,
+     1855.1
+    ],
+    "hip_R": [
+     921.0,
+     1929.1
+    ],
+    "knee_L": [
+     569.6,
+     2465.8
+    ],
+    "knee_R": [
+     1041.4,
+     2761.6
+    ],
+    "ankle_L": [
+     523.2,
+     2928.2
+    ],
+    "ankle_R": [
+     1050.5,
+     3325.9
+    ],
+    "foot_bigtoe_L": [
+     708.3,
+     2882.0
+    ],
+    "foot_smalltoe_L": [
+     606.6,
+     2891.1
+    ],
+    "heel_L": [
+     532.6,
+     3011.6
+    ],
+    "foot_bigtoe_R": [
+     1291.1,
+     3409.3
+    ],
+    "foot_smalltoe_R": [
+     1272.6,
+     3455.4
+    ],
+    "heel_R": [
+     995.0,
+     3418.4
+    ]
+   }
+  },
+  {
+   "cell": "pitch+60_back",
+   "yaw": "back",
+   "yaw_index": 4,
+   "pitch_deg": 60,
+   "present": true,
+   "source": "generated pitch sheet identity-locked from approved front, eye-checked standalone sheet; pitch at every yaw incl 3Q/side; re-cut by whole-sheet connected component (no neighbor bleed)",
+   "file": "cells/pitch+60_back.png",
+   "gp": [
+    "gp/gp-pitch+60_back-skeleton.jpg",
+    "gp/gp-pitch+60_back-full-linework.jpg",
+    "gp/gp-pitch+60_back-combined.jpg"
+   ],
+   "sha256": "1646c9daa2d8995e",
+   "size": [
+    809,
+    1416
+   ],
+   "figure_height_px": 1400,
+   "border_alpha_max": 0,
+   "enclosed_transparent_holes_px": [],
+   "pose_found": true,
+   "valid_landmarks": 23,
+   "bbox": [
+    8,
+    8,
+    801,
+    1408
+   ],
+   "landmarks": {
+    "nose": [
+     783.2,
+     567.7
+    ],
+    "eye_L": [
+     614.2,
+     434.5
+    ],
+    "eye_R": [
+     952.4,
+     416.6
+    ],
+    "ear_L": [
+     436.3,
+     594.6
+    ],
+    "ear_R": [
+     1121.5,
+     630.3
+    ],
+    "shoulder_L": [
+     462.9,
+     1155.1
+    ],
+    "shoulder_R": [
+     1121.5,
+     1164.2
+    ],
+    "elbow_L": [
+     222.6,
+     1502.3
+    ],
+    "elbow_R": [
+     1388.4,
+     1537.9
+    ],
+    "wrist_L": [
+     160.4,
+     1698.1
+    ],
+    "wrist_R": [
+     1637.6,
+     1849.4
+    ],
+    "hip_L": [
+     569.8,
+     1911.7
+    ],
+    "hip_R": [
+     1005.8,
+     1902.6
+    ],
+    "knee_L": [
+     498.5,
+     2650.2
+    ],
+    "knee_R": [
+     1094.7,
+     2641.4
+    ],
+    "ankle_L": [
+     445.0,
+     3193.1
+    ],
+    "ankle_R": [
+     1139.1,
+     3193.1
+    ],
+    "foot_bigtoe_L": [
+     418.4,
+     3255.4
+    ],
+    "foot_smalltoe_L": [
+     338.4,
+     3273.2
+    ],
+    "heel_L": [
+     445.0,
+     3326.7
+    ],
+    "foot_bigtoe_R": [
+     1174.8,
+     3237.6
+    ],
+    "foot_smalltoe_R": [
+     1246.0,
+     3264.2
+    ],
+    "heel_R": [
+     1130.3,
+     3317.6
+    ]
+   }
+  },
+  {
+   "cell": "pitch+60_3q-back-left",
+   "yaw": "3q-back-left",
+   "yaw_index": 5,
+   "pitch_deg": 60,
+   "present": true,
+   "source": "baked vertical-axis mirror of 3q-back-right pitch +60-top-down, never runtime negative scale",
+   "file": "cells/pitch+60_3q-back-left.png",
+   "gp": [
+    "gp/gp-pitch+60_3q-back-left-skeleton.jpg",
+    "gp/gp-pitch+60_3q-back-left-full-linework.jpg",
+    "gp/gp-pitch+60_3q-back-left-combined.jpg"
+   ],
+   "sha256": "80a57d7b0ea2050c",
+   "size": [
+    670,
+    1416
+   ],
+   "figure_height_px": 1400,
+   "border_alpha_max": 0,
+   "enclosed_transparent_holes_px": [],
+   "pose_found": true,
+   "valid_landmarks": 23,
+   "bbox": [
+    8,
+    8,
+    662,
+    1408
+   ],
+   "landmarks": {
+    "nose": [
+     -158.4,
+     597.0
+    ],
+    "eye_L": [
+     -10.4,
+     458.3
+    ],
+    "eye_R": [
+     -399.0,
+     458.3
+    ],
+    "ear_L": [
+     137.4,
+     680.4
+    ],
+    "ear_R": [
+     -500.6,
+     634.0
+    ],
+    "shoulder_L": [
+     165.3,
+     1105.7
+    ],
+    "shoulder_R": [
+     -371.4,
+     1244.7
+    ],
+    "elbow_L": [
+     396.5,
+     1346.3
+    ],
+    "elbow_R": [
+     -639.6,
+     1781.1
+    ],
+    "wrist_L": [
+     507.5,
+     1559.0
+    ],
+    "wrist_R": [
+     -880.1,
+     2215.8
+    ],
+    "hip_L": [
+     137.4,
+     1855.1
+    ],
+    "hip_R": [
+     -251.0,
+     1929.1
+    ],
+    "knee_L": [
+     100.4,
+     2465.8
+    ],
+    "knee_R": [
+     -371.4,
+     2761.6
+    ],
+    "ankle_L": [
+     146.8,
+     2928.2
+    ],
+    "ankle_R": [
+     -380.5,
+     3325.9
+    ],
+    "foot_bigtoe_L": [
+     -38.3,
+     2882.0
+    ],
+    "foot_smalltoe_L": [
+     63.4,
+     2891.1
+    ],
+    "heel_L": [
+     137.4,
+     3011.6
+    ],
+    "foot_bigtoe_R": [
+     -621.1,
+     3409.3
+    ],
+    "foot_smalltoe_R": [
+     -602.6,
+     3455.4
+    ],
+    "heel_R": [
+     -325.0,
+     3418.4
+    ]
+   }
+  },
+  {
+   "cell": "pitch+60_side-left",
+   "yaw": "side-left",
+   "yaw_index": 6,
+   "pitch_deg": 60,
+   "present": true,
+   "source": "baked vertical-axis mirror of side-right pitch +60-top-down, never runtime negative scale",
+   "file": "cells/pitch+60_side-left.png",
+   "gp": [
+    "gp/gp-pitch+60_side-left-skeleton.jpg",
+    "gp/gp-pitch+60_side-left-full-linework.jpg",
+    "gp/gp-pitch+60_side-left-combined.jpg"
+   ],
+   "sha256": "3e51b535c5672d51",
+   "size": [
+    422,
+    1416
+   ],
+   "figure_height_px": 1400,
+   "border_alpha_max": 0,
+   "enclosed_transparent_holes_px": [],
+   "pose_found": true,
+   "valid_landmarks": 23,
+   "bbox": [
+    8,
+    8,
+    414,
+    1408
+   ],
+   "landmarks": {
+    "nose": [
+     -345.9,
+     729.4
+    ],
+    "eye_L": [
+     -303.8,
+     637.2
+    ],
+    "eye_R": [
+     -278.8,
+     645.5
+    ],
+    "ear_L": [
+     -178.0,
+     679.1
+    ],
+    "ear_R": [
+     -77.3,
+     687.6
+    ],
+    "shoulder_L": [
+     -203.1,
+     1107.1
+    ],
+    "shoulder_R": [
+     -43.7,
+     1165.7
+    ],
+    "elbow_L": [
+     -127.7,
+     1644.1
+    ],
+    "elbow_R": [
+     40.2,
+     1744.8
+    ],
+    "wrist_L": [
+     -119.4,
+     2130.7
+    ],
+    "wrist_R": [
+     82.1,
+     2290.1
+    ],
+    "hip_L": [
+     -194.8,
+     1887.4
+    ],
+    "hip_R": [
+     -77.3,
+     1878.9
+    ],
+    "knee_L": [
+     -136.2,
+     2466.3
+    ],
+    "knee_R": [
+     6.7,
+     2625.6
+    ],
+    "ankle_L": [
+     -1.9,
+     2776.7
+    ],
+    "ankle_R": [
+     31.7,
+     3196.2
+    ],
+    "foot_bigtoe_L": [
+     -178.0,
+     2810.3
+    ],
+    "foot_smalltoe_L": [
+     -153.0,
+     2793.5
+    ],
+    "heel_L": [
+     73.8,
+     2852.2
+    ],
+    "foot_bigtoe_R": [
+     -203.1,
+     3389.2
+    ],
+    "foot_smalltoe_R": [
+     -127.7,
+     3422.8
+    ],
+    "heel_R": [
+     107.1,
+     3255.1
+    ]
+   }
+  },
+  {
+   "cell": "pitch+60_3q-front-left",
+   "yaw": "3q-front-left",
+   "yaw_index": 7,
+   "pitch_deg": 60,
+   "present": true,
+   "source": "baked vertical-axis mirror of 3q-front-right pitch +60-top-down, never runtime negative scale",
+   "file": "cells/pitch+60_3q-front-left.png",
+   "gp": [
+    "gp/gp-pitch+60_3q-front-left-skeleton.jpg",
+    "gp/gp-pitch+60_3q-front-left-full-linework.jpg",
+    "gp/gp-pitch+60_3q-front-left-combined.jpg"
+   ],
+   "sha256": "fbae9c47d567d811",
+   "size": [
+    775,
+    1416
+   ],
+   "figure_height_px": 1400,
+   "border_alpha_max": 0,
+   "enclosed_transparent_holes_px": [],
+   "pose_found": true,
+   "valid_landmarks": 23,
+   "bbox": [
+    8,
+    8,
+    767,
+    1408
+   ],
+   "landmarks": {
+    "nose": [
+     -996.2,
+     942.9
+    ],
+    "eye_L": [
+     -1028.0,
+     831.8
+    ],
+    "eye_R": [
+     -853.3,
+     863.6
+    ],
+    "ear_L": [
+     -1028.0,
+     831.8
+    ],
+    "ear_R": [
+     -583.2,
+     879.5
+    ],
+    "shoulder_L": [
+     -1043.9,
+     1062.0
+    ],
+    "shoulder_R": [
+     -503.9,
+     1276.3
+    ],
+    "elbow_L": [
+     -1297.8,
+     1324.1
+    ],
+    "elbow_R": [
+     -194.2,
+     1800.6
+    ],
+    "wrist_L": [
+     -1496.5,
+     1538.6
+    ],
+    "wrist_R": [
+     -3.7,
+     2253.2
+    ],
+    "hip_L": [
+     -1059.8,
+     1919.5
+    ],
+    "hip_R": [
+     -654.6,
+     1983.1
+    ],
+    "knee_L": [
+     -1051.7,
+     2483.4
+    ],
+    "knee_R": [
+     -511.8,
+     2697.7
+    ],
+    "ankle_L": [
+     -1059.8,
+     2769.2
+    ],
+    "ankle_R": [
+     -464.1,
+     3126.6
+    ],
+    "foot_bigtoe_L": [
+     -1226.4,
+     2991.5
+    ],
+    "foot_smalltoe_L": [
+     -1258.2,
+     2912.0
+    ],
+    "heel_L": [
+     -1012.1,
+     2793.1
+    ],
+    "foot_bigtoe_R": [
+     -495.9,
+     3475.9
+    ],
+    "foot_smalltoe_R": [
+     -400.7,
+     3428.2
+    ],
+    "heel_R": [
+     -472.1,
+     3142.5
+    ]
+   }
+  },
+  {
+   "cell": "pitch+30_front",
+   "yaw": "front",
+   "yaw_index": 0,
+   "pitch_deg": 30,
+   "present": true,
+   "source": "generated pitch sheet identity-locked from approved front, eye-checked standalone sheet; pitch at every yaw incl 3Q/side; re-cut by whole-sheet connected component (no neighbor bleed)",
+   "file": "cells/pitch+30_front.png",
+   "gp": [
+    "gp/gp-pitch+30_front-skeleton.jpg",
+    "gp/gp-pitch+30_front-full-linework.jpg",
+    "gp/gp-pitch+30_front-combined.jpg"
+   ],
+   "sha256": "09a6c74942f64da2",
+   "size": [
+    875,
+    1416
+   ],
+   "figure_height_px": 1400,
+   "border_alpha_max": 0,
+   "enclosed_transparent_holes_px": [],
+   "pose_found": true,
+   "valid_landmarks": 22,
+   "bbox": [
+    8,
+    8,
+    867,
+    1408
+   ],
+   "landmarks": {
+    "nose": [
+     842.6,
+     727.2
+    ],
+    "eye_L": [
+     944.9,
+     642.1
+    ],
+    "eye_R": [
+     740.3,
+     633.4
+    ],
+    "ear_L": [
+     1047.5,
+     676.2
+    ],
+    "ear_R": [
+     620.8,
+     676.2
+    ],
+    "shoulder_L": [
+     1081.6,
+     1060.1
+    ],
+    "shoulder_R": [
+     561.1,
+     1060.1
+    ],
+    "elbow_L": [
+     1397.2,
+     1512.1
+    ],
+    "elbow_R": [
+     262.6,
+     1486.7
+    ],
+    "wrist_R": [
+     32.1,
+     1896.2
+    ],
+    "hip_L": [
+     1021.8,
+     1870.6
+    ],
+    "hip_R": [
+     620.8,
+     1879.0
+    ],
+    "knee_L": [
+     1132.6,
+     2655.4
+    ],
+    "knee_R": [
+     518.5,
+     2655.4
+    ],
+    "ankle_L": [
+     1166.7,
+     3184.4
+    ],
+    "ankle_R": [
+     475.7,
+     3158.8
+    ],
+    "foot_bigtoe_L": [
+     1294.9,
+     3474.4
+    ],
+    "foot_smalltoe_L": [
+     1354.4,
+     3423.1
+    ],
+    "heel_L": [
+     1107.2,
+     3227.0
+    ],
+    "foot_bigtoe_R": [
+     356.5,
+     3465.9
+    ],
+    "foot_smalltoe_R": [
+     296.7,
+     3414.7
+    ],
+    "heel_R": [
+     535.4,
+     3218.5
+    ]
+   }
+  },
+  {
+   "cell": "pitch+30_3q-front-right",
+   "yaw": "3q-front-right",
+   "yaw_index": 1,
+   "pitch_deg": 30,
+   "present": true,
+   "source": "generated pitch sheet identity-locked from approved front, eye-checked standalone sheet; pitch at every yaw incl 3Q/side; re-cut by whole-sheet connected component (no neighbor bleed)",
+   "file": "cells/pitch+30_3q-front-right.png",
+   "gp": [
+    "gp/gp-pitch+30_3q-front-right-skeleton.jpg",
+    "gp/gp-pitch+30_3q-front-right-full-linework.jpg",
+    "gp/gp-pitch+30_3q-front-right-combined.jpg"
+   ],
+   "sha256": "4977c10d4f41ae28",
+   "size": [
+    710,
+    1416
+   ],
+   "figure_height_px": 1400,
+   "border_alpha_max": 0,
+   "enclosed_transparent_holes_px": [],
+   "pose_found": true,
+   "valid_landmarks": 23,
+   "bbox": [
+    8,
+    8,
+    702,
+    1408
+   ],
+   "landmarks": {
+    "nose": [
+     761.9,
+     779.1
+    ],
+    "eye_L": [
+     803.5,
+     687.2
+    ],
+    "eye_R": [
+     636.3,
+     695.5
+    ],
+    "ear_L": [
+     828.7,
+     729.1
+    ],
+    "ear_R": [
+     418.6,
+     729.1
+    ],
+    "shoulder_L": [
+     820.3,
+     1030.2
+    ],
+    "shoulder_R": [
+     335.0,
+     1147.3
+    ],
+    "elbow_L": [
+     1037.8,
+     1323.1
+    ],
+    "elbow_R": [
+     75.6,
+     1632.6
+    ],
+    "wrist_L": [
+     1247.2,
+     1599.1
+    ],
+    "wrist_R": [
+     -83.2,
+     2067.6
+    ],
+    "hip_L": [
+     837.1,
+     1833.3
+    ],
+    "hip_R": [
+     452.1,
+     1866.9
+    ],
+    "knee_L": [
+     837.1,
+     2469.3
+    ],
+    "knee_R": [
+     343.4,
+     2628.4
+    ],
+    "ankle_L": [
+     837.1,
+     2845.9
+    ],
+    "ankle_R": [
+     276.6,
+     3113.7
+    ],
+    "foot_bigtoe_L": [
+     996.1,
+     3071.7
+    ],
+    "foot_smalltoe_L": [
+     1037.8,
+     3004.9
+    ],
+    "heel_L": [
+     795.2,
+     2862.6
+    ],
+    "foot_bigtoe_R": [
+     301.5,
+     3448.3
+    ],
+    "foot_smalltoe_R": [
+     217.9,
+     3414.8
+    ],
+    "heel_R": [
+     285.0,
+     3130.4
+    ]
+   }
+  },
+  {
+   "cell": "pitch+30_side-right",
+   "yaw": "side-right",
+   "yaw_index": 2,
+   "pitch_deg": 30,
+   "present": true,
+   "source": "generated pitch sheet identity-locked from approved front, eye-checked standalone sheet; pitch at every yaw incl 3Q/side; re-cut by whole-sheet connected component (no neighbor bleed)",
+   "file": "cells/pitch+30_side-right.png",
+   "gp": [
+    "gp/gp-pitch+30_side-right-skeleton.jpg",
+    "gp/gp-pitch+30_side-right-full-linework.jpg",
+    "gp/gp-pitch+30_side-right-combined.jpg"
+   ],
+   "sha256": "5538467ed1f125af",
+   "size": [
+    388,
+    1416
+   ],
+   "figure_height_px": 1400,
+   "border_alpha_max": 0,
+   "enclosed_transparent_holes_px": [],
+   "pose_found": true,
+   "valid_landmarks": 23,
+   "bbox": [
+    8,
+    8,
+    380,
+    1408
+   ],
+   "landmarks": {
+    "nose": [
+     662.2,
+     658.6
+    ],
+    "eye_L": [
+     611.0,
+     581.7
+    ],
+    "eye_R": [
+     593.8,
+     581.7
+    ],
+    "ear_L": [
+     483.2,
+     624.5
+    ],
+    "ear_R": [
+     432.1,
+     624.5
+    ],
+    "shoulder_L": [
+     491.5,
+     1008.0
+    ],
+    "shoulder_R": [
+     363.7,
+     1025.2
+    ],
+    "elbow_L": [
+     440.4,
+     1494.1
+    ],
+    "elbow_R": [
+     270.0,
+     1502.4
+    ],
+    "wrist_L": [
+     440.4,
+     1928.8
+    ],
+    "wrist_R": [
+     252.8,
+     1979.9
+    ],
+    "hip_L": [
+     500.2,
+     1826.5
+    ],
+    "hip_R": [
+     380.9,
+     1817.9
+    ],
+    "knee_L": [
+     389.3,
+     2534.1
+    ],
+    "knee_R": [
+     321.2,
+     2576.6
+    ],
+    "ankle_L": [
+     329.8,
+     2840.9
+    ],
+    "ankle_R": [
+     295.6,
+     3156.4
+    ],
+    "foot_bigtoe_L": [
+     542.7,
+     2883.7
+    ],
+    "foot_smalltoe_L": [
+     500.2,
+     2849.5
+    ],
+    "heel_L": [
+     270.0,
+     2926.2
+    ],
+    "foot_bigtoe_R": [
+     542.7,
+     3378.1
+    ],
+    "foot_smalltoe_R": [
+     449.0,
+     3403.7
+    ],
+    "heel_R": [
+     235.8,
+     3224.7
+    ]
+   }
+  },
+  {
+   "cell": "pitch+30_3q-back-right",
+   "yaw": "3q-back-right",
+   "yaw_index": 3,
+   "pitch_deg": 30,
+   "present": true,
+   "source": "generated pitch sheet identity-locked from approved front, eye-checked standalone sheet; pitch at every yaw incl 3Q/side; re-cut by whole-sheet connected component (no neighbor bleed)",
+   "file": "cells/pitch+30_3q-back-right.png",
+   "gp": [
+    "gp/gp-pitch+30_3q-back-right-skeleton.jpg",
+    "gp/gp-pitch+30_3q-back-right-full-linework.jpg",
+    "gp/gp-pitch+30_3q-back-right-combined.jpg"
+   ],
+   "sha256": "3ff20d637d270849",
+   "size": [
+    595,
+    1416
+   ],
+   "figure_height_px": 1400,
+   "border_alpha_max": 0,
+   "enclosed_transparent_holes_px": [],
+   "pose_found": true,
+   "valid_landmarks": 23,
+   "bbox": [
+    8,
+    8,
+    587,
+    1408
+   ],
+   "landmarks": {
+    "nose": [
+     610.9,
+     577.3
+    ],
+    "eye_L": [
+     442.2,
+     453.1
+    ],
+    "eye_R": [
+     814.9,
+     470.6
+    ],
+    "ear_L": [
+     335.5,
+     595.1
+    ],
+    "ear_R": [
+     912.6,
+     595.1
+    ],
+    "shoulder_L": [
+     388.7,
+     1083.3
+    ],
+    "shoulder_R": [
+     832.8,
+     1127.7
+    ],
+    "elbow_L": [
+     246.7,
+     1358.4
+    ],
+    "elbow_R": [
+     1054.6,
+     1615.9
+    ],
+    "wrist_L": [
+     158.1,
+     1607.2
+    ],
+    "wrist_R": [
+     1285.6,
+     2006.7
+    ],
+    "hip_L": [
+     424.4,
+     1802.4
+    ],
+    "hip_R": [
+     770.5,
+     1820.3
+    ],
+    "knee_L": [
+     459.8,
+     2450.5
+    ],
+    "knee_R": [
+     877.2,
+     2645.8
+    ],
+    "ankle_L": [
+     433.2,
+     2965.6
+    ],
+    "ankle_R": [
+     912.6,
+     3267.3
+    ],
+    "foot_bigtoe_L": [
+     593.1,
+     3001.0
+    ],
+    "foot_smalltoe_L": [
+     495.4,
+     2992.2
+    ],
+    "heel_L": [
+     433.2,
+     3063.2
+    ],
+    "foot_bigtoe_R": [
+     1134.7,
+     3364.9
+    ],
+    "foot_smalltoe_R": [
+     1116.9,
+     3409.3
+    ],
+    "heel_R": [
+     859.4,
+     3347.3
+    ]
+   }
+  },
+  {
+   "cell": "pitch+30_back",
+   "yaw": "back",
+   "yaw_index": 4,
+   "pitch_deg": 30,
+   "present": true,
+   "source": "generated pitch sheet identity-locked from approved front, eye-checked standalone sheet; pitch at every yaw incl 3Q/side; re-cut by whole-sheet connected component (no neighbor bleed)",
+   "file": "cells/pitch+30_back.png",
+   "gp": [
+    "gp/gp-pitch+30_back-skeleton.jpg",
+    "gp/gp-pitch+30_back-full-linework.jpg",
+    "gp/gp-pitch+30_back-combined.jpg"
+   ],
+   "sha256": "8da9887947ea48bd",
+   "size": [
+    739,
+    1416
+   ],
+   "figure_height_px": 1400,
+   "border_alpha_max": 0,
+   "enclosed_transparent_holes_px": [],
+   "pose_found": true,
+   "valid_landmarks": 22,
+   "bbox": [
+    8,
+    8,
+    731,
+    1408
+   ],
+   "landmarks": {
+    "nose": [
+     711.0,
+     523.5
+    ],
+    "eye_L": [
+     607.9,
+     403.5
+    ],
+    "eye_R": [
+     857.1,
+     412.1
+    ],
+    "ear_L": [
+     487.9,
+     540.7
+    ],
+    "ear_R": [
+     1003.2,
+     575.1
+    ],
+    "shoulder_L": [
+     470.7,
+     1021.6
+    ],
+    "shoulder_R": [
+     1003.2,
+     1047.4
+    ],
+    "elbow_L": [
+     212.9,
+     1434.0
+    ],
+    "elbow_R": [
+     1260.7,
+     1451.2
+    ],
+    "wrist_R": [
+     1475.5,
+     1794.6
+    ],
+    "hip_L": [
+     513.7,
+     1768.9
+    ],
+    "hip_R": [
+     917.2,
+     1777.5
+    ],
+    "knee_L": [
+     453.5,
+     2576.0
+    ],
+    "knee_R": [
+     1020.3,
+     2576.0
+    ],
+    "ankle_L": [
+     393.4,
+     3134.2
+    ],
+    "ankle_R": [
+     1080.2,
+     3142.8
+    ],
+    "foot_bigtoe_L": [
+     376.2,
+     3400.3
+    ],
+    "foot_smalltoe_L": [
+     298.9,
+     3391.8
+    ],
+    "heel_L": [
+     402.0,
+     3228.8
+    ],
+    "foot_bigtoe_R": [
+     1080.2,
+     3408.9
+    ],
+    "foot_smalltoe_R": [
+     1140.4,
+     3400.3
+    ],
+    "heel_R": [
+     1071.6,
+     3220.2
+    ]
+   }
+  },
+  {
+   "cell": "pitch+30_3q-back-left",
+   "yaw": "3q-back-left",
+   "yaw_index": 5,
+   "pitch_deg": 30,
+   "present": true,
+   "source": "baked vertical-axis mirror of 3q-back-right pitch +30-high, never runtime negative scale",
+   "file": "cells/pitch+30_3q-back-left.png",
+   "gp": [
+    "gp/gp-pitch+30_3q-back-left-skeleton.jpg",
+    "gp/gp-pitch+30_3q-back-left-full-linework.jpg",
+    "gp/gp-pitch+30_3q-back-left-combined.jpg"
+   ],
+   "sha256": "8f20ecb617eb65e9",
+   "size": [
+    595,
+    1416
+   ],
+   "figure_height_px": 1400,
+   "border_alpha_max": 0,
+   "enclosed_transparent_holes_px": [],
+   "pose_found": true,
+   "valid_landmarks": 23,
+   "bbox": [
+    8,
+    8,
+    587,
+    1408
+   ],
+   "landmarks": {
+    "nose": [
+     -15.9,
+     577.3
+    ],
+    "eye_L": [
+     152.8,
+     453.1
+    ],
+    "eye_R": [
+     -219.9,
+     470.6
+    ],
+    "ear_L": [
+     259.5,
+     595.1
+    ],
+    "ear_R": [
+     -317.6,
+     595.1
+    ],
+    "shoulder_L": [
+     206.3,
+     1083.3
+    ],
+    "shoulder_R": [
+     -237.8,
+     1127.7
+    ],
+    "elbow_L": [
+     348.3,
+     1358.4
+    ],
+    "elbow_R": [
+     -459.6,
+     1615.9
+    ],
+    "wrist_L": [
+     436.9,
+     1607.2
+    ],
+    "wrist_R": [
+     -690.6,
+     2006.7
+    ],
+    "hip_L": [
+     170.6,
+     1802.4
+    ],
+    "hip_R": [
+     -175.5,
+     1820.3
+    ],
+    "knee_L": [
+     135.2,
+     2450.5
+    ],
+    "knee_R": [
+     -282.2,
+     2645.8
+    ],
+    "ankle_L": [
+     161.8,
+     2965.6
+    ],
+    "ankle_R": [
+     -317.6,
+     3267.3
+    ],
+    "foot_bigtoe_L": [
+     1.9,
+     3001.0
+    ],
+    "foot_smalltoe_L": [
+     99.6,
+     2992.2
+    ],
+    "heel_L": [
+     161.8,
+     3063.2
+    ],
+    "foot_bigtoe_R": [
+     -539.7,
+     3364.9
+    ],
+    "foot_smalltoe_R": [
+     -521.9,
+     3409.3
+    ],
+    "heel_R": [
+     -264.4,
+     3347.3
+    ]
+   }
+  },
+  {
+   "cell": "pitch+30_side-left",
+   "yaw": "side-left",
+   "yaw_index": 6,
+   "pitch_deg": 30,
+   "present": true,
+   "source": "baked vertical-axis mirror of side-right pitch +30-high, never runtime negative scale",
+   "file": "cells/pitch+30_side-left.png",
+   "gp": [
+    "gp/gp-pitch+30_side-left-skeleton.jpg",
+    "gp/gp-pitch+30_side-left-full-linework.jpg",
+    "gp/gp-pitch+30_side-left-combined.jpg"
+   ],
+   "sha256": "cb05e4d89812d580",
+   "size": [
+    388,
+    1416
+   ],
+   "figure_height_px": 1400,
+   "border_alpha_max": 0,
+   "enclosed_transparent_holes_px": [],
+   "pose_found": true,
+   "valid_landmarks": 23,
+   "bbox": [
+    8,
+    8,
+    380,
+    1408
+   ],
+   "landmarks": {
+    "nose": [
+     -274.2,
+     658.6
+    ],
+    "eye_L": [
+     -223.0,
+     581.7
+    ],
+    "eye_R": [
+     -205.8,
+     581.7
+    ],
+    "ear_L": [
+     -95.2,
+     624.5
+    ],
+    "ear_R": [
+     -44.1,
+     624.5
+    ],
+    "shoulder_L": [
+     -103.5,
+     1008.0
+    ],
+    "shoulder_R": [
+     24.3,
+     1025.2
+    ],
+    "elbow_L": [
+     -52.4,
+     1494.1
+    ],
+    "elbow_R": [
+     118.0,
+     1502.4
+    ],
+    "wrist_L": [
+     -52.4,
+     1928.8
+    ],
+    "wrist_R": [
+     135.2,
+     1979.9
+    ],
+    "hip_L": [
+     -112.2,
+     1826.5
+    ],
+    "hip_R": [
+     7.1,
+     1817.9
+    ],
+    "knee_L": [
+     -1.3,
+     2534.1
+    ],
+    "knee_R": [
+     66.8,
+     2576.6
+    ],
+    "ankle_L": [
+     58.2,
+     2840.9
+    ],
+    "ankle_R": [
+     92.4,
+     3156.4
+    ],
+    "foot_bigtoe_L": [
+     -154.7,
+     2883.7
+    ],
+    "foot_smalltoe_L": [
+     -112.2,
+     2849.5
+    ],
+    "heel_L": [
+     118.0,
+     2926.2
+    ],
+    "foot_bigtoe_R": [
+     -154.7,
+     3378.1
+    ],
+    "foot_smalltoe_R": [
+     -61.0,
+     3403.7
+    ],
+    "heel_R": [
+     152.2,
+     3224.7
+    ]
+   }
+  },
+  {
+   "cell": "pitch+30_3q-front-left",
+   "yaw": "3q-front-left",
+   "yaw_index": 7,
+   "pitch_deg": 30,
+   "present": true,
+   "source": "baked vertical-axis mirror of 3q-front-right pitch +30-high, never runtime negative scale",
+   "file": "cells/pitch+30_3q-front-left.png",
+   "gp": [
+    "gp/gp-pitch+30_3q-front-left-skeleton.jpg",
+    "gp/gp-pitch+30_3q-front-left-full-linework.jpg",
+    "gp/gp-pitch+30_3q-front-left-combined.jpg"
+   ],
+   "sha256": "3c344bb9b347baf1",
+   "size": [
+    710,
+    1416
+   ],
+   "figure_height_px": 1400,
+   "border_alpha_max": 0,
+   "enclosed_transparent_holes_px": [],
+   "pose_found": true,
+   "valid_landmarks": 23,
+   "bbox": [
+    8,
+    8,
+    702,
+    1408
+   ],
+   "landmarks": {
+    "nose": [
+     -51.9,
+     779.1
+    ],
+    "eye_L": [
+     -93.5,
+     687.2
+    ],
+    "eye_R": [
+     73.7,
+     695.5
+    ],
+    "ear_L": [
+     -118.7,
+     729.1
+    ],
+    "ear_R": [
+     291.4,
+     729.1
+    ],
+    "shoulder_L": [
+     -110.3,
+     1030.2
+    ],
+    "shoulder_R": [
+     375.0,
+     1147.3
+    ],
+    "elbow_L": [
+     -327.8,
+     1323.1
+    ],
+    "elbow_R": [
+     634.4,
+     1632.6
+    ],
+    "wrist_L": [
+     -537.2,
+     1599.1
+    ],
+    "wrist_R": [
+     793.2,
+     2067.6
+    ],
+    "hip_L": [
+     -127.1,
+     1833.3
+    ],
+    "hip_R": [
+     257.9,
+     1866.9
+    ],
+    "knee_L": [
+     -127.1,
+     2469.3
+    ],
+    "knee_R": [
+     366.6,
+     2628.4
+    ],
+    "ankle_L": [
+     -127.1,
+     2845.9
+    ],
+    "ankle_R": [
+     433.4,
+     3113.7
+    ],
+    "foot_bigtoe_L": [
+     -286.1,
+     3071.7
+    ],
+    "foot_smalltoe_L": [
+     -327.8,
+     3004.9
+    ],
+    "heel_L": [
+     -85.2,
+     2862.6
+    ],
+    "foot_bigtoe_R": [
+     408.5,
+     3448.3
+    ],
+    "foot_smalltoe_R": [
+     492.1,
+     3414.8
+    ],
+    "heel_R": [
+     425.0,
+     3130.4
+    ]
+   }
+  },
+  {
+   "cell": "pitch+0_front",
+   "yaw": "front",
+   "yaw_index": 0,
+   "pitch_deg": 0,
+   "present": true,
+   "source": "existing level row cast-8dir (front approved golden; 3Q/side/back generated eye-checked; left baked mirrors)",
+   "file": "cells/pitch+0_front.png",
+   "gp": [
+    "gp/gp-pitch+0_front-skeleton.jpg",
+    "gp/gp-pitch+0_front-full-linework.jpg",
+    "gp/gp-pitch+0_front-combined.jpg"
+   ],
+   "sha256": "7f711b84bc733abd",
+   "size": [
+    645,
+    1416
+   ],
+   "figure_height_px": 1400,
+   "border_alpha_max": 0,
+   "enclosed_transparent_holes_px": [
+    8,
+    5,
+    5,
+    4,
+    3,
+    3,
+    3,
+    2
+   ],
+   "pose_found": true,
+   "valid_landmarks": 23,
+   "bbox": [
+    8,
+    8,
+    636,
+    1407
+   ],
+   "landmarks": {
+    "nose": [
+     326.9,
+     284.6
+    ],
+    "eye_L": [
+     364.3,
+     257.4
+    ],
+    "eye_R": [
+     289.5,
+     254.0
+    ],
+    "ear_L": [
+     405.1,
+     260.8
+    ],
+    "ear_R": [
+     241.9,
+     260.8
+    ],
+    "shoulder_L": [
+     411.9,
+     407.0
+    ],
+    "shoulder_R": [
+     238.5,
+     403.6
+    ],
+    "elbow_L": [
+     520.8,
+     570.3
+    ],
+    "elbow_R": [
+     126.2,
+     570.3
+    ],
+    "wrist_L": [
+     571.8,
+     720.0
+    ],
+    "wrist_R": [
+     75.2,
+     723.4
+    ],
+    "hip_L": [
+     394.9,
+     720.0
+    ],
+    "hip_R": [
+     252.1,
+     720.0
+    ],
+    "knee_L": [
+     428.9,
+     1053.3
+    ],
+    "knee_R": [
+     224.9,
+     1046.5
+    ],
+    "ankle_L": [
+     445.9,
+     1288.0
+    ],
+    "ankle_R": [
+     204.5,
+     1288.0
+    ],
+    "foot_bigtoe_L": [
+     486.8,
+     1390.0
+    ],
+    "foot_smalltoe_L": [
+     510.6,
+     1369.6
+    ],
+    "heel_L": [
+     428.9,
+     1311.8
+    ],
+    "foot_bigtoe_R": [
+     156.8,
+     1390.0
+    ],
+    "foot_smalltoe_R": [
+     133.0,
+     1369.6
+    ],
+    "heel_R": [
+     224.9,
+     1315.2
+    ]
+   }
+  },
+  {
+   "cell": "pitch+0_3q-front-right",
+   "yaw": "3q-front-right",
+   "yaw_index": 1,
+   "pitch_deg": 0,
+   "present": true,
+   "source": "existing level row cast-8dir (front approved golden; 3Q/side/back generated eye-checked; left baked mirrors)",
+   "file": "cells/pitch+0_3q-front-right.png",
+   "gp": [
+    "gp/gp-pitch+0_3q-front-right-skeleton.jpg",
+    "gp/gp-pitch+0_3q-front-right-full-linework.jpg",
+    "gp/gp-pitch+0_3q-front-right-combined.jpg"
+   ],
+   "sha256": "3800948cbe5f8556",
+   "size": [
+    522,
+    1416
+   ],
+   "figure_height_px": 1400,
+   "border_alpha_max": 0,
+   "enclosed_transparent_holes_px": [],
+   "pose_found": true,
+   "valid_landmarks": 23,
+   "bbox": [
+    8,
+    8,
+    513,
+    1407
+   ],
+   "landmarks": {
+    "nose": [
+     353.1,
+     288.2
+    ],
+    "eye_L": [
+     373.5,
+     261.0
+    ],
+    "eye_R": [
+     312.2,
+     254.2
+    ],
+    "ear_L": [
+     383.7,
+     271.2
+    ],
+    "ear_R": [
+     251.0,
+     257.6
+    ],
+    "shoulder_L": [
+     373.5,
+     400.4
+    ],
+    "shoulder_R": [
+     227.2,
+     403.8
+    ],
+    "elbow_L": [
+     421.1,
+     567.1
+    ],
+    "elbow_R": [
+     125.2,
+     573.9
+    ],
+    "wrist_L": [
+     475.5,
+     703.1
+    ],
+    "wrist_R": [
+     74.2,
+     723.5
+    ],
+    "hip_L": [
+     383.7,
+     709.9
+    ],
+    "hip_R": [
+     268.0,
+     706.5
+    ],
+    "knee_L": [
+     370.1,
+     1033.0
+    ],
+    "knee_R": [
+     237.4,
+     1036.4
+    ],
+    "ankle_L": [
+     366.7,
+     1260.8
+    ],
+    "ankle_R": [
+     213.6,
+     1284.6
+    ],
+    "foot_bigtoe_L": [
+     441.5,
+     1352.7
+    ],
+    "foot_smalltoe_L": [
+     451.7,
+     1339.1
+    ],
+    "heel_L": [
+     342.9,
+     1284.6
+    ],
+    "foot_bigtoe_R": [
+     268.0,
+     1386.7
+    ],
+    "foot_smalltoe_R": [
+     227.2,
+     1383.3
+    ],
+    "heel_R": [
+     200.0,
+     1305.1
+    ]
+   }
+  },
+  {
+   "cell": "pitch+0_side-right",
+   "yaw": "side-right",
+   "yaw_index": 2,
+   "pitch_deg": 0,
+   "present": true,
+   "source": "existing level row cast-8dir (front approved golden; 3Q/side/back generated eye-checked; left baked mirrors)",
+   "file": "cells/pitch+0_side-right.png",
+   "gp": [
+    "gp/gp-pitch+0_side-right-skeleton.jpg",
+    "gp/gp-pitch+0_side-right-full-linework.jpg",
+    "gp/gp-pitch+0_side-right-combined.jpg"
+   ],
+   "sha256": "33e48236ac1ef1a6",
+   "size": [
+    452,
+    1416
+   ],
+   "figure_height_px": 1400,
+   "border_alpha_max": 0,
+   "enclosed_transparent_holes_px": [],
+   "pose_found": true,
+   "valid_landmarks": 23,
+   "bbox": [
+    8,
+    8,
+    443,
+    1407
+   ],
+   "landmarks": {
+    "nose": [
+     322.1,
+     270.2
+    ],
+    "eye_L": [
+     311.8,
+     239.5
+    ],
+    "eye_R": [
+     291.4,
+     242.9
+    ],
+    "ear_L": [
+     264.1,
+     249.7
+    ],
+    "ear_R": [
+     223.2,
+     259.9
+    ],
+    "shoulder_L": [
+     264.1,
+     396.3
+    ],
+    "shoulder_R": [
+     209.6,
+     389.5
+    ],
+    "elbow_L": [
+     277.7,
+     573.5
+    ],
+    "elbow_R": [
+     267.5,
+     583.8
+    ],
+    "wrist_L": [
+     335.7,
+     716.7
+    ],
+    "wrist_R": [
+     373.2,
+     726.9
+    ],
+    "hip_L": [
+     253.9,
+     713.3
+    ],
+    "hip_R": [
+     219.8,
+     709.9
+    ],
+    "knee_L": [
+     243.7,
+     1040.5
+    ],
+    "knee_R": [
+     226.6,
+     1043.9
+    ],
+    "ankle_L": [
+     209.6,
+     1282.6
+    ],
+    "ankle_R": [
+     213.0,
+     1292.8
+    ],
+    "foot_bigtoe_L": [
+     281.2,
+     1374.6
+    ],
+    "foot_smalltoe_L": [
+     274.3,
+     1357.6
+    ],
+    "heel_L": [
+     178.9,
+     1303.0
+    ],
+    "foot_bigtoe_R": [
+     301.6,
+     1378.0
+    ],
+    "foot_smalltoe_R": [
+     274.3,
+     1381.4
+    ],
+    "heel_R": [
+     192.5,
+     1323.5
+    ]
+   }
+  },
+  {
+   "cell": "pitch+0_3q-back-right",
+   "yaw": "3q-back-right",
+   "yaw_index": 3,
+   "pitch_deg": 0,
+   "present": true,
+   "source": "existing level row cast-8dir (front approved golden; 3Q/side/back generated eye-checked; left baked mirrors)",
+   "file": "cells/pitch+0_3q-back-right.png",
+   "gp": [
+    "gp/gp-pitch+0_3q-back-right-skeleton.jpg",
+    "gp/gp-pitch+0_3q-back-right-full-linework.jpg",
+    "gp/gp-pitch+0_3q-back-right-combined.jpg"
+   ],
+   "sha256": "8598002939aff290",
+   "size": [
+    524,
+    1416
+   ],
+   "figure_height_px": 1400,
+   "border_alpha_max": 0,
+   "enclosed_transparent_holes_px": [],
+   "pose_found": true,
+   "valid_landmarks": 23,
+   "bbox": [
+    8,
+    8,
+    515,
+    1407
+   ],
+   "landmarks": {
+    "nose": [
+     268.5,
+     233.7
+    ],
+    "eye_L": [
+     206.7,
+     192.5
+    ],
+    "eye_R": [
+     313.1,
+     192.5
+    ],
+    "ear_L": [
+     186.1,
+     240.5
+    ],
+    "ear_R": [
+     354.3,
+     240.5
+    ],
+    "shoulder_L": [
+     203.3,
+     398.4
+    ],
+    "shoulder_R": [
+     347.4,
+     412.1
+    ],
+    "elbow_L": [
+     141.5,
+     576.8
+    ],
+    "elbow_R": [
+     409.2,
+     587.1
+    ],
+    "wrist_L": [
+     72.9,
+     741.5
+    ],
+    "wrist_R": [
+     460.7,
+     738.1
+    ],
+    "hip_L": [
+     203.3,
+     710.6
+    ],
+    "hip_R": [
+     333.7,
+     710.6
+    ],
+    "knee_L": [
+     213.6,
+     1040.0
+    ],
+    "knee_R": [
+     323.4,
+     1033.2
+    ],
+    "ankle_L": [
+     223.9,
+     1297.4
+    ],
+    "ankle_R": [
+     330.3,
+     1273.4
+    ],
+    "foot_bigtoe_L": [
+     158.7,
+     1379.8
+    ],
+    "foot_smalltoe_L": [
+     155.3,
+     1376.3
+    ],
+    "heel_L": [
+     241.1,
+     1331.7
+    ],
+    "foot_bigtoe_R": [
+     296.0,
+     1386.6
+    ],
+    "foot_smalltoe_R": [
+     320.0,
+     1369.5
+    ],
+    "heel_R": [
+     330.3,
+     1304.3
+    ]
+   }
+  },
+  {
+   "cell": "pitch+0_back",
+   "yaw": "back",
+   "yaw_index": 4,
+   "pitch_deg": 0,
+   "present": true,
+   "source": "existing level row cast-8dir (front approved golden; 3Q/side/back generated eye-checked; left baked mirrors)",
+   "file": "cells/pitch+0_back.png",
+   "gp": [
+    "gp/gp-pitch+0_back-skeleton.jpg",
+    "gp/gp-pitch+0_back-full-linework.jpg",
+    "gp/gp-pitch+0_back-combined.jpg"
+   ],
+   "sha256": "f574c06e66d347ae",
+   "size": [
+    599,
+    1416
+   ],
+   "figure_height_px": 1400,
+   "border_alpha_max": 0,
+   "enclosed_transparent_holes_px": [
+    1
+   ],
+   "pose_found": true,
+   "valid_landmarks": 23,
+   "bbox": [
+    8,
+    8,
+    590,
+    1407
+   ],
+   "landmarks": {
+    "nose": [
+     305.5,
+     204.0
+    ],
+    "eye_L": [
+     250.7,
+     159.5
+    ],
+    "eye_R": [
+     350.0,
+     162.9
+    ],
+    "ear_L": [
+     209.6,
+     217.7
+    ],
+    "ear_R": [
+     401.4,
+     228.0
+    ],
+    "shoulder_L": [
+     202.8,
+     406.0
+    ],
+    "shoulder_R": [
+     394.5,
+     409.5
+    ],
+    "elbow_L": [
+     93.2,
+     573.8
+    ],
+    "elbow_R": [
+     504.1,
+     573.8
+    ],
+    "wrist_L": [
+     48.7,
+     734.8
+    ],
+    "wrist_R": [
+     545.2,
+     727.9
+    ],
+    "hip_L": [
+     219.9,
+     724.5
+    ],
+    "hip_R": [
+     374.0,
+     731.3
+    ],
+    "knee_L": [
+     195.9,
+     1039.5
+    ],
+    "knee_R": [
+     401.4,
+     1046.4
+    ],
+    "ankle_L": [
+     182.2,
+     1289.5
+    ],
+    "ankle_R": [
+     411.6,
+     1292.9
+    ],
+    "foot_bigtoe_L": [
+     161.7,
+     1392.2
+    ],
+    "foot_smalltoe_L": [
+     137.7,
+     1381.9
+    ],
+    "heel_L": [
+     189.1,
+     1327.2
+    ],
+    "foot_bigtoe_R": [
+     418.5,
+     1381.9
+    ],
+    "foot_smalltoe_R": [
+     449.3,
+     1378.5
+    ],
+    "heel_R": [
+     415.1,
+     1330.6
+    ]
+   }
+  },
+  {
+   "cell": "pitch+0_3q-back-left",
+   "yaw": "3q-back-left",
+   "yaw_index": 5,
+   "pitch_deg": 0,
+   "present": true,
+   "source": "existing level row cast-8dir (front approved golden; 3Q/side/back generated eye-checked; left baked mirrors)",
+   "file": "cells/pitch+0_3q-back-left.png",
+   "gp": [
+    "gp/gp-pitch+0_3q-back-left-skeleton.jpg",
+    "gp/gp-pitch+0_3q-back-left-full-linework.jpg",
+    "gp/gp-pitch+0_3q-back-left-combined.jpg"
+   ],
+   "sha256": "de4874d174175f4f",
+   "size": [
+    524,
+    1416
+   ],
+   "figure_height_px": 1400,
+   "border_alpha_max": 0,
+   "enclosed_transparent_holes_px": [],
+   "pose_found": true,
+   "valid_landmarks": 23,
+   "bbox": [
+    8,
+    8,
+    515,
+    1407
+   ],
+   "landmarks": {
+    "nose": [
+     243.1,
+     226.6
+    ],
+    "eye_L": [
+     198.3,
+     178.5
+    ],
+    "eye_R": [
+     301.5,
+     185.3
+    ],
+    "ear_L": [
+     167.4,
+     226.6
+    ],
+    "ear_R": [
+     342.8,
+     233.5
+    ],
+    "shoulder_L": [
+     167.4,
+     412.4
+    ],
+    "shoulder_R": [
+     315.3,
+     398.6
+    ],
+    "elbow_L": [
+     112.3,
+     587.8
+    ],
+    "elbow_R": [
+     384.1,
+     580.9
+    ],
+    "wrist_L": [
+     57.3,
+     735.7
+    ],
+    "wrist_R": [
+     446.0,
+     742.6
+    ],
+    "hip_L": [
+     184.6,
+     718.5
+    ],
+    "hip_R": [
+     318.7,
+     728.8
+    ],
+    "knee_L": [
+     198.3,
+     1031.6
+    ],
+    "knee_R": [
+     308.4,
+     1041.9
+    ],
+    "ankle_L": [
+     191.5,
+     1289.5
+    ],
+    "ankle_R": [
+     301.5,
+     1289.5
+    ],
+    "foot_bigtoe_L": [
+     232.7,
+     1372.1
+    ],
+    "foot_smalltoe_L": [
+     194.9,
+     1368.7
+    ],
+    "heel_L": [
+     194.9,
+     1330.8
+    ],
+    "foot_bigtoe_R": [
+     360.0,
+     1382.4
+    ],
+    "foot_smalltoe_R": [
+     366.9,
+     1379.0
+    ],
+    "heel_R": [
+     287.8,
+     1320.5
+    ]
+   }
+  },
+  {
+   "cell": "pitch+0_side-left",
+   "yaw": "side-left",
+   "yaw_index": 6,
+   "pitch_deg": 0,
+   "present": true,
+   "source": "existing level row cast-8dir (front approved golden; 3Q/side/back generated eye-checked; left baked mirrors)",
+   "file": "cells/pitch+0_side-left.png",
+   "gp": [
+    "gp/gp-pitch+0_side-left-skeleton.jpg",
+    "gp/gp-pitch+0_side-left-full-linework.jpg",
+    "gp/gp-pitch+0_side-left-combined.jpg"
+   ],
+   "sha256": "2ae11728a8b70186",
+   "size": [
+    452,
+    1416
+   ],
+   "figure_height_px": 1400,
+   "border_alpha_max": 0,
+   "enclosed_transparent_holes_px": [],
+   "pose_found": true,
+   "valid_landmarks": 23,
+   "bbox": [
+    8,
+    8,
+    443,
+    1407
+   ],
+   "landmarks": {
+    "nose": [
+     128.3,
+     257.5
+    ],
+    "eye_L": [
+     165.6,
+     227.0
+    ],
+    "eye_R": [
+     141.9,
+     220.2
+    ],
+    "ear_L": [
+     233.4,
+     247.3
+    ],
+    "ear_R": [
+     186.0,
+     240.6
+    ],
+    "shoulder_L": [
+     236.8,
+     399.9
+    ],
+    "shoulder_R": [
+     199.5,
+     396.5
+    ],
+    "elbow_L": [
+     179.2,
+     596.6
+    ],
+    "elbow_R": [
+     165.6,
+     569.4
+    ],
+    "wrist_L": [
+     77.5,
+     732.2
+    ],
+    "wrist_R": [
+     87.6,
+     725.4
+    ],
+    "hip_L": [
+     219.9,
+     711.8
+    ],
+    "hip_R": [
+     196.1,
+     711.8
+    ],
+    "knee_L": [
+     223.2,
+     1047.5
+    ],
+    "knee_R": [
+     209.7,
+     1044.1
+    ],
+    "ankle_L": [
+     233.4,
+     1295.0
+    ],
+    "ankle_R": [
+     240.2,
+     1288.2
+    ],
+    "foot_bigtoe_L": [
+     148.7,
+     1376.4
+    ],
+    "foot_smalltoe_L": [
+     175.8,
+     1383.2
+    ],
+    "heel_L": [
+     257.2,
+     1322.1
+    ],
+    "foot_bigtoe_R": [
+     162.2,
+     1369.6
+    ],
+    "foot_smalltoe_R": [
+     165.6,
+     1356.0
+    ],
+    "heel_R": [
+     267.3,
+     1312.0
+    ]
+   }
+  },
+  {
+   "cell": "pitch+0_3q-front-left",
+   "yaw": "3q-front-left",
+   "yaw_index": 7,
+   "pitch_deg": 0,
+   "present": true,
+   "source": "existing level row cast-8dir (front approved golden; 3Q/side/back generated eye-checked; left baked mirrors)",
+   "file": "cells/pitch+0_3q-front-left.png",
+   "gp": [
+    "gp/gp-pitch+0_3q-front-left-skeleton.jpg",
+    "gp/gp-pitch+0_3q-front-left-full-linework.jpg",
+    "gp/gp-pitch+0_3q-front-left-combined.jpg"
+   ],
+   "sha256": "f00767c68dcb7346",
+   "size": [
+    522,
+    1416
+   ],
+   "figure_height_px": 1400,
+   "border_alpha_max": 0,
+   "enclosed_transparent_holes_px": [],
+   "pose_found": true,
+   "valid_landmarks": 23,
+   "bbox": [
+    8,
+    8,
+    513,
+    1407
+   ],
+   "landmarks": {
+    "nose": [
+     174.5,
+     288.8
+    ],
+    "eye_L": [
+     208.7,
+     254.6
+    ],
+    "eye_R": [
+     150.6,
+     268.3
+    ],
+    "ear_L": [
+     270.3,
+     258.0
+    ],
+    "ear_R": [
+     136.9,
+     278.5
+    ],
+    "shoulder_L": [
+     294.2,
+     401.6
+    ],
+    "shoulder_R": [
+     143.7,
+     405.1
+    ],
+    "elbow_L": [
+     389.9,
+     565.8
+    ],
+    "elbow_R": [
+     95.9,
+     576.0
+    ],
+    "wrist_L": [
+     448.1,
+     723.0
+    ],
+    "wrist_R": [
+     41.2,
+     709.4
+    ],
+    "hip_L": [
+     253.2,
+     699.1
+    ],
+    "hip_R": [
+     130.1,
+     709.4
+    ],
+    "knee_L": [
+     283.9,
+     1027.4
+    ],
+    "knee_R": [
+     150.6,
+     1027.4
+    ],
+    "ankle_L": [
+     304.4,
+     1283.8
+    ],
+    "ankle_R": [
+     157.4,
+     1253.0
+    ],
+    "foot_bigtoe_L": [
+     246.3,
+     1383.0
+    ],
+    "foot_smalltoe_L": [
+     290.8,
+     1379.6
+    ],
+    "heel_L": [
+     321.5,
+     1304.3
+    ],
+    "foot_bigtoe_R": [
+     75.4,
+     1355.6
+    ],
+    "foot_smalltoe_R": [
+     71.9,
+     1335.1
+    ],
+    "heel_R": [
+     184.8,
+     1283.8
+    ]
+   }
+  },
+  {
+   "cell": "pitch-30_front",
+   "yaw": "front",
+   "yaw_index": 0,
+   "pitch_deg": -30,
+   "present": true,
+   "source": "generated pitch sheet identity-locked from approved front, eye-checked standalone sheet; pitch at every yaw incl 3Q/side; re-cut by whole-sheet connected component (no neighbor bleed)",
+   "file": "cells/pitch-30_front.png",
+   "gp": [
+    "gp/gp-pitch-30_front-skeleton.jpg",
+    "gp/gp-pitch-30_front-full-linework.jpg",
+    "gp/gp-pitch-30_front-combined.jpg"
+   ],
+   "sha256": "115ec63dc5c96d48",
+   "size": [
+    895,
+    1416
+   ],
+   "figure_height_px": 1400,
+   "border_alpha_max": 0,
+   "enclosed_transparent_holes_px": [],
+   "pose_found": true,
+   "valid_landmarks": 23,
+   "bbox": [
+    8,
+    8,
+    887,
+    1408
+   ],
+   "landmarks": {
+    "nose": [
+     838.9,
+     295.8
+    ],
+    "eye_L": [
+     919.3,
+     251.2
+    ],
+    "eye_R": [
+     758.6,
+     251.2
+    ],
+    "ear_L": [
+     1062.4,
+     367.3
+    ],
+    "ear_R": [
+     669.1,
+     340.6
+    ],
+    "shoulder_L": [
+     1133.7,
+     724.9
+    ],
+    "shoulder_R": [
+     606.6,
+     724.9
+    ],
+    "elbow_L": [
+     1437.6,
+     1046.3
+    ],
+    "elbow_R": [
+     284.9,
+     1037.5
+    ],
+    "wrist_L": [
+     1607.4,
+     1305.6
+    ],
+    "wrist_R": [
+     25.9,
+     1368.1
+    ],
+    "hip_L": [
+     1080.3,
+     1261.0
+    ],
+    "hip_R": [
+     651.2,
+     1278.9
+    ],
+    "knee_L": [
+     1249.9,
+     2216.9
+    ],
+    "knee_R": [
+     481.4,
+     2226.0
+    ],
+    "ankle_L": [
+     1375.1,
+     3083.6
+    ],
+    "ankle_R": [
+     356.4,
+     3101.5
+    ],
+    "foot_bigtoe_L": [
+     1535.8,
+     3512.7
+    ],
+    "foot_smalltoe_L": [
+     1589.5,
+     3449.9
+    ],
+    "heel_L": [
+     1303.5,
+     3164.2
+    ],
+    "foot_bigtoe_R": [
+     124.1,
+     3476.9
+    ],
+    "foot_smalltoe_R": [
+     43.8,
+     3432.0
+    ],
+    "heel_R": [
+     436.8,
+     3208.8
+    ]
+   }
+  },
+  {
+   "cell": "pitch-30_3q-front-right",
+   "yaw": "3q-front-right",
+   "yaw_index": 1,
+   "pitch_deg": -30,
+   "present": true,
+   "source": "generated pitch sheet identity-locked from approved front, eye-checked standalone sheet; pitch at every yaw incl 3Q/side; re-cut by whole-sheet connected component (no neighbor bleed)",
+   "file": "cells/pitch-30_3q-front-right.png",
+   "gp": [
+    "gp/gp-pitch-30_3q-front-right-skeleton.jpg",
+    "gp/gp-pitch-30_3q-front-right-full-linework.jpg",
+    "gp/gp-pitch-30_3q-front-right-combined.jpg"
+   ],
+   "sha256": "ddf5295f244a158f",
+   "size": [
+    727,
+    1416
+   ],
+   "figure_height_px": 1400,
+   "border_alpha_max": 0,
+   "enclosed_transparent_holes_px": [],
+   "pose_found": true,
+   "valid_landmarks": 23,
+   "bbox": [
+    8,
+    8,
+    719,
+    1408
+   ],
+   "landmarks": {
+    "nose": [
+     773.0,
+     430.8
+    ],
+    "eye_L": [
+     825.8,
+     369.3
+    ],
+    "eye_R": [
+     649.9,
+     369.3
+    ],
+    "ear_L": [
+     887.5,
+     395.6
+    ],
+    "ear_R": [
+     526.7,
+     378.0
+    ],
+    "shoulder_L": [
+     896.2,
+     791.4
+    ],
+    "shoulder_R": [
+     500.4,
+     642.0
+    ],
+    "elbow_L": [
+     1063.2,
+     1257.5
+    ],
+    "elbow_R": [
+     183.7,
+     870.7
+    ],
+    "wrist_L": [
+     1248.1,
+     1653.6
+    ],
+    "wrist_R": [
+     -71.3,
+     1134.4
+    ],
+    "hip_L": [
+     949.0,
+     1415.9
+    ],
+    "hip_R": [
+     588.4,
+     1284.1
+    ],
+    "knee_L": [
+     940.3,
+     2348.5
+    ],
+    "knee_R": [
+     350.7,
+     2190.1
+    ],
+    "ankle_L": [
+     922.7,
+     3122.4
+    ],
+    "ankle_R": [
+     139.8,
+     3034.4
+    ],
+    "foot_bigtoe_L": [
+     1177.7,
+     3447.8
+    ],
+    "foot_smalltoe_L": [
+     1221.6,
+     3412.6
+    ],
+    "heel_L": [
+     843.4,
+     3210.4
+    ],
+    "foot_bigtoe_R": [
+     130.9,
+     3412.6
+    ],
+    "foot_smalltoe_R": [
+     -0.9,
+     3377.4
+    ],
+    "heel_R": [
+     130.9,
+     3131.1
+    ]
+   }
+  },
+  {
+   "cell": "pitch-30_side-right",
+   "yaw": "side-right",
+   "yaw_index": 2,
+   "pitch_deg": -30,
+   "present": true,
+   "source": "generated pitch sheet identity-locked from approved front, eye-checked standalone sheet; pitch at every yaw incl 3Q/side; re-cut by whole-sheet connected component (no neighbor bleed)",
+   "file": "cells/pitch-30_side-right.png",
+   "gp": [
+    "gp/gp-pitch-30_side-right-skeleton.jpg",
+    "gp/gp-pitch-30_side-right-full-linework.jpg",
+    "gp/gp-pitch-30_side-right-combined.jpg"
+   ],
+   "sha256": "df9cd1b5d2d4be55",
+   "size": [
+    376,
+    1416
+   ],
+   "figure_height_px": 1400,
+   "border_alpha_max": 0,
+   "enclosed_transparent_holes_px": [],
+   "pose_found": true,
+   "valid_landmarks": 23,
+   "bbox": [
+    8,
+    8,
+    368,
+    1408
+   ],
+   "landmarks": {
+    "nose": [
+     569.0,
+     406.7
+    ],
+    "eye_L": [
+     507.1,
+     327.3
+    ],
+    "eye_R": [
+     471.9,
+     353.8
+    ],
+    "ear_L": [
+     401.5,
+     389.2
+    ],
+    "ear_R": [
+     313.2,
+     424.4
+    ],
+    "shoulder_L": [
+     471.9,
+     741.7
+    ],
+    "shoulder_R": [
+     304.4,
+     697.7
+    ],
+    "elbow_L": [
+     348.6,
+     1138.5
+    ],
+    "elbow_R": [
+     189.9,
+     1129.8
+    ],
+    "wrist_L": [
+     348.6,
+     1350.2
+    ],
+    "wrist_R": [
+     286.7,
+     750.6
+    ],
+    "hip_L": [
+     454.2,
+     1367.7
+    ],
+    "hip_R": [
+     339.6,
+     1350.2
+    ],
+    "knee_L": [
+     348.6,
+     2240.6
+    ],
+    "knee_R": [
+     278.0,
+     2222.8
+    ],
+    "ankle_L": [
+     189.9,
+     3069.2
+    ],
+    "ankle_R": [
+     242.8,
+     3087.0
+    ],
+    "foot_bigtoe_L": [
+     189.9,
+     3492.6
+    ],
+    "foot_smalltoe_L": [
+     128.2,
+     3430.7
+    ],
+    "heel_L": [
+     101.8,
+     3113.4
+    ],
+    "foot_bigtoe_R": [
+     577.8,
+     3421.9
+    ],
+    "foot_smalltoe_R": [
+     516.1,
+     3430.7
+    ],
+    "heel_R": [
+     181.1,
+     3219.3
+    ]
+   }
+  },
+  {
+   "cell": "pitch-30_3q-back-right",
+   "yaw": "3q-back-right",
+   "yaw_index": 3,
+   "pitch_deg": -30,
+   "present": true,
+   "source": "generated pitch sheet identity-locked from approved front, eye-checked standalone sheet; pitch at every yaw incl 3Q/side; re-cut by whole-sheet connected component (no neighbor bleed)",
+   "file": "cells/pitch-30_3q-back-right.png",
+   "gp": [
+    "gp/gp-pitch-30_3q-back-right-skeleton.jpg",
+    "gp/gp-pitch-30_3q-back-right-full-linework.jpg",
+    "gp/gp-pitch-30_3q-back-right-combined.jpg"
+   ],
+   "sha256": "7d8faa98bd26ef36",
+   "size": [
+    674,
+    1416
+   ],
+   "figure_height_px": 1400,
+   "border_alpha_max": 0,
+   "enclosed_transparent_holes_px": [],
+   "pose_found": true,
+   "valid_landmarks": 23,
+   "bbox": [
+    8,
+    8,
+    666,
+    1408
+   ],
+   "landmarks": {
+    "nose": [
+     615.0,
+     420.4
+    ],
+    "eye_L": [
+     501.4,
+     333.2
+    ],
+    "eye_R": [
+     746.1,
+     333.2
+    ],
+    "ear_L": [
+     431.8,
+     464.1
+    ],
+    "ear_R": [
+     824.6,
+     446.5
+    ],
+    "shoulder_L": [
+     431.8,
+     874.4
+    ],
+    "shoulder_R": [
+     850.8,
+     734.7
+    ],
+    "elbow_L": [
+     265.9,
+     1319.8
+    ],
+    "elbow_R": [
+     1138.9,
+     961.8
+    ],
+    "wrist_L": [
+     117.5,
+     1677.6
+    ],
+    "wrist_R": [
+     1427.1,
+     1250.0
+    ],
+    "hip_L": [
+     475.3,
+     1424.5
+    ],
+    "hip_R": [
+     859.4,
+     1354.6
+    ],
+    "knee_L": [
+     405.4,
+     2332.6
+    ],
+    "knee_R": [
+     1007.8,
+     2236.6
+    ],
+    "ankle_L": [
+     309.3,
+     3057.3
+    ],
+    "ankle_R": [
+     1086.6,
+     2987.4
+    ],
+    "foot_bigtoe_L": [
+     344.4,
+     3502.4
+    ],
+    "foot_smalltoe_L": [
+     230.8,
+     3476.2
+    ],
+    "heel_L": [
+     283.2,
+     3135.8
+    ],
+    "foot_bigtoe_R": [
+     1322.1,
+     3450.1
+    ],
+    "foot_smalltoe_R": [
+     1331.0,
+     3432.5
+    ],
+    "heel_R": [
+     1025.4,
+     3065.9
+    ]
+   }
+  },
+  {
+   "cell": "pitch-30_back",
+   "yaw": "back",
+   "yaw_index": 4,
+   "pitch_deg": -30,
+   "present": true,
+   "source": "generated pitch sheet identity-locked from approved front, eye-checked standalone sheet; pitch at every yaw incl 3Q/side; re-cut by whole-sheet connected component (no neighbor bleed)",
+   "file": "cells/pitch-30_back.png",
+   "gp": [
+    "gp/gp-pitch-30_back-skeleton.jpg",
+    "gp/gp-pitch-30_back-full-linework.jpg",
+    "gp/gp-pitch-30_back-combined.jpg"
+   ],
+   "sha256": "88adb4dfb30083e2",
+   "size": [
+    781,
+    1416
+   ],
+   "figure_height_px": 1400,
+   "border_alpha_max": 0,
+   "enclosed_transparent_holes_px": [],
+   "pose_found": true,
+   "valid_landmarks": 23,
+   "bbox": [
+    8,
+    8,
+    773,
+    1408
+   ],
+   "landmarks": {
+    "nose": [
+     778.1,
+     394.0
+    ],
+    "eye_L": [
+     655.9,
+     306.8
+    ],
+    "eye_R": [
+     909.0,
+     324.1
+    ],
+    "ear_L": [
+     559.9,
+     437.7
+    ],
+    "ear_R": [
+     1013.7,
+     446.3
+    ],
+    "shoulder_L": [
+     551.2,
+     821.6
+    ],
+    "shoulder_R": [
+     1013.7,
+     830.5
+    ],
+    "elbow_L": [
+     254.5,
+     1188.2
+    ],
+    "elbow_R": [
+     1319.3,
+     1170.7
+    ],
+    "wrist_L": [
+     106.1,
+     1485.0
+    ],
+    "wrist_R": [
+     1572.4,
+     1519.8
+    ],
+    "hip_L": [
+     568.8,
+     1362.8
+    ],
+    "hip_R": [
+     987.5,
+     1362.8
+    ],
+    "knee_L": [
+     455.2,
+     2287.9
+    ],
+    "knee_R": [
+     1153.4,
+     2287.9
+    ],
+    "ankle_L": [
+     341.9,
+     3020.9
+    ],
+    "ankle_R": [
+     1284.3,
+     3029.6
+    ],
+    "foot_bigtoe_L": [
+     254.5,
+     3509.5
+    ],
+    "foot_smalltoe_L": [
+     167.3,
+     3465.8
+    ],
+    "heel_L": [
+     341.9,
+     3099.4
+    ],
+    "foot_bigtoe_R": [
+     1354.1,
+     3518.4
+    ],
+    "foot_smalltoe_R": [
+     1432.6,
+     3492.2
+    ],
+    "heel_R": [
+     1258.1,
+     3117.0
+    ]
+   }
+  },
+  {
+   "cell": "pitch-30_3q-back-left",
+   "yaw": "3q-back-left",
+   "yaw_index": 5,
+   "pitch_deg": -30,
+   "present": true,
+   "source": "baked vertical-axis mirror of 3q-back-right pitch -30-low, never runtime negative scale",
+   "file": "cells/pitch-30_3q-back-left.png",
+   "gp": [
+    "gp/gp-pitch-30_3q-back-left-skeleton.jpg",
+    "gp/gp-pitch-30_3q-back-left-full-linework.jpg",
+    "gp/gp-pitch-30_3q-back-left-combined.jpg"
+   ],
+   "sha256": "92bea65fc8b16626",
+   "size": [
+    674,
+    1416
+   ],
+   "figure_height_px": 1400,
+   "border_alpha_max": 0,
+   "enclosed_transparent_holes_px": [],
+   "pose_found": true,
+   "valid_landmarks": 23,
+   "bbox": [
+    8,
+    8,
+    666,
+    1408
+   ],
+   "landmarks": {
+    "nose": [
+     59.0,
+     420.4
+    ],
+    "eye_L": [
+     172.6,
+     333.2
+    ],
+    "eye_R": [
+     -72.1,
+     333.2
+    ],
+    "ear_L": [
+     242.2,
+     464.1
+    ],
+    "ear_R": [
+     -150.6,
+     446.5
+    ],
+    "shoulder_L": [
+     242.2,
+     874.4
+    ],
+    "shoulder_R": [
+     -176.8,
+     734.7
+    ],
+    "elbow_L": [
+     408.1,
+     1319.8
+    ],
+    "elbow_R": [
+     -464.9,
+     961.8
+    ],
+    "wrist_L": [
+     556.5,
+     1677.6
+    ],
+    "wrist_R": [
+     -753.1,
+     1250.0
+    ],
+    "hip_L": [
+     198.7,
+     1424.5
+    ],
+    "hip_R": [
+     -185.4,
+     1354.6
+    ],
+    "knee_L": [
+     268.6,
+     2332.6
+    ],
+    "knee_R": [
+     -333.8,
+     2236.6
+    ],
+    "ankle_L": [
+     364.7,
+     3057.3
+    ],
+    "ankle_R": [
+     -412.6,
+     2987.4
+    ],
+    "foot_bigtoe_L": [
+     329.6,
+     3502.4
+    ],
+    "foot_smalltoe_L": [
+     443.2,
+     3476.2
+    ],
+    "heel_L": [
+     390.8,
+     3135.8
+    ],
+    "foot_bigtoe_R": [
+     -648.1,
+     3450.1
+    ],
+    "foot_smalltoe_R": [
+     -657.0,
+     3432.5
+    ],
+    "heel_R": [
+     -351.4,
+     3065.9
+    ]
+   }
+  },
+  {
+   "cell": "pitch-30_side-left",
+   "yaw": "side-left",
+   "yaw_index": 6,
+   "pitch_deg": -30,
+   "present": true,
+   "source": "baked vertical-axis mirror of side-right pitch -30-low, never runtime negative scale",
+   "file": "cells/pitch-30_side-left.png",
+   "gp": [
+    "gp/gp-pitch-30_side-left-skeleton.jpg",
+    "gp/gp-pitch-30_side-left-full-linework.jpg",
+    "gp/gp-pitch-30_side-left-combined.jpg"
+   ],
+   "sha256": "1ac028f26e22a32f",
+   "size": [
+    376,
+    1416
+   ],
+   "figure_height_px": 1400,
+   "border_alpha_max": 0,
+   "enclosed_transparent_holes_px": [],
+   "pose_found": true,
+   "valid_landmarks": 23,
+   "bbox": [
+    8,
+    8,
+    368,
+    1408
+   ],
+   "landmarks": {
+    "nose": [
+     -193.0,
+     406.7
+    ],
+    "eye_L": [
+     -131.1,
+     327.3
+    ],
+    "eye_R": [
+     -95.9,
+     353.8
+    ],
+    "ear_L": [
+     -25.5,
+     389.2
+    ],
+    "ear_R": [
+     62.8,
+     424.4
+    ],
+    "shoulder_L": [
+     -95.9,
+     741.7
+    ],
+    "shoulder_R": [
+     71.6,
+     697.7
+    ],
+    "elbow_L": [
+     27.4,
+     1138.5
+    ],
+    "elbow_R": [
+     186.1,
+     1129.8
+    ],
+    "wrist_L": [
+     27.4,
+     1350.2
+    ],
+    "wrist_R": [
+     89.3,
+     750.6
+    ],
+    "hip_L": [
+     -78.2,
+     1367.7
+    ],
+    "hip_R": [
+     36.4,
+     1350.2
+    ],
+    "knee_L": [
+     27.4,
+     2240.6
+    ],
+    "knee_R": [
+     98.0,
+     2222.8
+    ],
+    "ankle_L": [
+     186.1,
+     3069.2
+    ],
+    "ankle_R": [
+     133.2,
+     3087.0
+    ],
+    "foot_bigtoe_L": [
+     186.1,
+     3492.6
+    ],
+    "foot_smalltoe_L": [
+     247.8,
+     3430.7
+    ],
+    "heel_L": [
+     274.2,
+     3113.4
+    ],
+    "foot_bigtoe_R": [
+     -201.8,
+     3421.9
+    ],
+    "foot_smalltoe_R": [
+     -140.1,
+     3430.7
+    ],
+    "heel_R": [
+     194.9,
+     3219.3
+    ]
+   }
+  },
+  {
+   "cell": "pitch-30_3q-front-left",
+   "yaw": "3q-front-left",
+   "yaw_index": 7,
+   "pitch_deg": -30,
+   "present": true,
+   "source": "baked vertical-axis mirror of 3q-front-right pitch -30-low, never runtime negative scale",
+   "file": "cells/pitch-30_3q-front-left.png",
+   "gp": [
+    "gp/gp-pitch-30_3q-front-left-skeleton.jpg",
+    "gp/gp-pitch-30_3q-front-left-full-linework.jpg",
+    "gp/gp-pitch-30_3q-front-left-combined.jpg"
+   ],
+   "sha256": "ded7ac1953e1d695",
+   "size": [
+    727,
+    1416
+   ],
+   "figure_height_px": 1400,
+   "border_alpha_max": 0,
+   "enclosed_transparent_holes_px": [],
+   "pose_found": true,
+   "valid_landmarks": 23,
+   "bbox": [
+    8,
+    8,
+    719,
+    1408
+   ],
+   "landmarks": {
+    "nose": [
+     -46.0,
+     430.8
+    ],
+    "eye_L": [
+     -98.8,
+     369.3
+    ],
+    "eye_R": [
+     77.1,
+     369.3
+    ],
+    "ear_L": [
+     -160.5,
+     395.6
+    ],
+    "ear_R": [
+     200.3,
+     378.0
+    ],
+    "shoulder_L": [
+     -169.2,
+     791.4
+    ],
+    "shoulder_R": [
+     226.6,
+     642.0
+    ],
+    "elbow_L": [
+     -336.2,
+     1257.5
+    ],
+    "elbow_R": [
+     543.3,
+     870.7
+    ],
+    "wrist_L": [
+     -521.1,
+     1653.6
+    ],
+    "wrist_R": [
+     798.3,
+     1134.4
+    ],
+    "hip_L": [
+     -222.0,
+     1415.9
+    ],
+    "hip_R": [
+     138.6,
+     1284.1
+    ],
+    "knee_L": [
+     -213.3,
+     2348.5
+    ],
+    "knee_R": [
+     376.3,
+     2190.1
+    ],
+    "ankle_L": [
+     -195.7,
+     3122.4
+    ],
+    "ankle_R": [
+     587.2,
+     3034.4
+    ],
+    "foot_bigtoe_L": [
+     -450.7,
+     3447.8
+    ],
+    "foot_smalltoe_L": [
+     -494.6,
+     3412.6
+    ],
+    "heel_L": [
+     -116.4,
+     3210.4
+    ],
+    "foot_bigtoe_R": [
+     596.1,
+     3412.6
+    ],
+    "foot_smalltoe_R": [
+     727.9,
+     3377.4
+    ],
+    "heel_R": [
+     596.1,
+     3131.1
+    ]
+   }
+  },
+  {
+   "cell": "pitch-60_front",
+   "yaw": "front",
+   "yaw_index": 0,
+   "pitch_deg": -60,
+   "present": true,
+   "source": "generated pitch sheet identity-locked from approved front, eye-checked standalone sheet; pitch at every yaw incl 3Q/side; re-cut by whole-sheet connected component (no neighbor bleed)",
+   "file": "cells/pitch-60_front.png",
+   "gp": [
+    "gp/gp-pitch-60_front-skeleton.jpg",
+    "gp/gp-pitch-60_front-full-linework.jpg",
+    "gp/gp-pitch-60_front-combined.jpg"
+   ],
+   "sha256": "79dd42fe8562d5c5",
+   "size": [
+    1067,
+    1416
+   ],
+   "figure_height_px": 1400,
+   "border_alpha_max": 0,
+   "enclosed_transparent_holes_px": [],
+   "pose_found": true,
+   "valid_landmarks": 23,
+   "bbox": [
+    8,
+    8,
+    1059,
+    1408
+   ],
+   "landmarks": {
+    "nose": [
+     1281.4,
+     314.3
+    ],
+    "eye_L": [
+     1355.2,
+     295.8
+    ],
+    "eye_R": [
+     1188.9,
+     305.2
+    ],
+    "ear_L": [
+     1466.2,
+     378.9
+    ],
+    "ear_R": [
+     1068.7,
+     378.9
+    ],
+    "shoulder_L": [
+     1558.7,
+     656.2
+    ],
+    "shoulder_R": [
+     985.6,
+     637.7
+    ],
+    "elbow_L": [
+     1918.9,
+     942.7
+    ],
+    "elbow_R": [
+     597.5,
+     961.2
+    ],
+    "wrist_L": [
+     2067.0,
+     1155.4
+    ],
+    "wrist_R": [
+     264.7,
+     1229.1
+    ],
+    "hip_L": [
+     1521.7,
+     1025.8
+    ],
+    "hip_R": [
+     1013.5,
+     1007.3
+    ],
+    "knee_L": [
+     1771.1,
+     1950.0
+    ],
+    "knee_R": [
+     708.3,
+     1950.0
+    ],
+    "ankle_L": [
+     1983.8,
+     2966.8
+    ],
+    "ankle_R": [
+     458.8,
+     2929.8
+    ],
+    "foot_bigtoe_L": [
+     2002.1,
+     3678.3
+    ],
+    "foot_smalltoe_L": [
+     2048.5,
+     3585.8
+    ],
+    "heel_L": [
+     1891.3,
+     3123.7
+    ],
+    "foot_bigtoe_R": [
+     -77.3,
+     3539.6
+    ],
+    "foot_smalltoe_R": [
+     -77.3,
+     3530.3
+    ],
+    "heel_R": [
+     625.1,
+     3086.9
+    ]
+   }
+  },
+  {
+   "cell": "pitch-60_3q-front-right",
+   "yaw": "3q-front-right",
+   "yaw_index": 1,
+   "pitch_deg": -60,
+   "present": true,
+   "source": "generated pitch sheet identity-locked from approved front, eye-checked standalone sheet; pitch at every yaw incl 3Q/side; re-cut by whole-sheet connected component (no neighbor bleed)",
+   "file": "cells/pitch-60_3q-front-right.png",
+   "gp": [
+    "gp/gp-pitch-60_3q-front-right-skeleton.jpg",
+    "gp/gp-pitch-60_3q-front-right-full-linework.jpg",
+    "gp/gp-pitch-60_3q-front-right-combined.jpg"
+   ],
+   "sha256": "111c1bc9858344ea",
+   "size": [
+    787,
+    1416
+   ],
+   "figure_height_px": 1400,
+   "border_alpha_max": 0,
+   "enclosed_transparent_holes_px": [],
+   "pose_found": true,
+   "valid_landmarks": 23,
+   "bbox": [
+    8,
+    8,
+    779,
+    1408
+   ],
+   "landmarks": {
+    "nose": [
+     1768.8,
+     342.8
+    ],
+    "eye_L": [
+     1822.5,
+     342.8
+    ],
+    "eye_R": [
+     1679.2,
+     297.9
+    ],
+    "ear_L": [
+     1876.3,
+     423.3
+    ],
+    "ear_R": [
+     1535.8,
+     342.8
+    ],
+    "shoulder_L": [
+     1858.4,
+     745.7
+    ],
+    "shoulder_R": [
+     1473.2,
+     548.8
+    ],
+    "elbow_L": [
+     2019.7,
+     1193.7
+    ],
+    "elbow_R": [
+     1115.0,
+     718.9
+    ],
+    "wrist_L": [
+     2225.7,
+     1578.9
+    ],
+    "wrist_R": [
+     801.5,
+     916.1
+    ],
+    "hip_L": [
+     1849.3,
+     1247.5
+    ],
+    "hip_R": [
+     1509.0,
+     1095.0
+    ],
+    "knee_L": [
+     1840.5,
+     2214.8
+    ],
+    "knee_R": [
+     1168.5,
+     1964.1
+    ],
+    "ankle_L": [
+     1795.8,
+     3083.8
+    ],
+    "ankle_R": [
+     756.6,
+     2904.6
+    ],
+    "foot_bigtoe_L": [
+     2127.2,
+     3469.0
+    ],
+    "foot_smalltoe_L": [
+     2127.2,
+     3451.1
+    ],
+    "heel_L": [
+     1670.3,
+     3209.0
+    ],
+    "foot_bigtoe_R": [
+     729.8,
+     3325.7
+    ],
+    "foot_smalltoe_R": [
+     541.5,
+     3271.9
+    ],
+    "heel_R": [
+     729.8,
+     3021.0
+    ]
+   }
+  },
+  {
+   "cell": "pitch-60_side-right",
+   "yaw": "side-right",
+   "yaw_index": 2,
+   "pitch_deg": -60,
+   "present": true,
+   "source": "generated pitch sheet identity-locked from approved front, eye-checked standalone sheet; pitch at every yaw incl 3Q/side; re-cut by whole-sheet connected component (no neighbor bleed)",
+   "file": "cells/pitch-60_side-right.png",
+   "gp": [
+    "gp/gp-pitch-60_side-right-skeleton.jpg",
+    "gp/gp-pitch-60_side-right-full-linework.jpg",
+    "gp/gp-pitch-60_side-right-combined.jpg"
+   ],
+   "sha256": "11df74919ac98d38",
+   "size": [
+    384,
+    1416
+   ],
+   "figure_height_px": 1400,
+   "border_alpha_max": 0,
+   "enclosed_transparent_holes_px": [],
+   "pose_found": true,
+   "valid_landmarks": 23,
+   "bbox": [
+    8,
+    8,
+    376,
+    1408
+   ],
+   "landmarks": {
+    "nose": [
+     517.1,
+     413.1
+    ],
+    "eye_L": [
+     436.1,
+     323.3
+    ],
+    "eye_R": [
+     436.1,
+     323.3
+    ],
+    "ear_L": [
+     310.5,
+     368.2
+    ],
+    "ear_R": [
+     301.3,
+     368.2
+    ],
+    "shoulder_L": [
+     121.9,
+     682.7
+    ],
+    "shoulder_R": [
+     292.4,
+     610.8
+    ],
+    "elbow_L": [
+     166.8,
+     691.5
+    ],
+    "elbow_R": [
+     202.6,
+     512.1
+    ],
+    "wrist_L": [
+     166.8,
+     817.4
+    ],
+    "wrist_R": [
+     166.8,
+     655.8
+    ],
+    "hip_L": [
+     193.7,
+     1221.8
+    ],
+    "hip_R": [
+     274.4,
+     1194.6
+    ],
+    "knee_L": [
+     310.5,
+     2110.9
+    ],
+    "knee_R": [
+     220.6,
+     2084.0
+    ],
+    "ankle_L": [
+     130.8,
+     3018.3
+    ],
+    "ankle_R": [
+     184.6,
+     3072.1
+    ],
+    "foot_bigtoe_L": [
+     490.2,
+     3476.4
+    ],
+    "foot_smalltoe_L": [
+     427.2,
+     3386.5
+    ],
+    "heel_L": [
+     -4.0,
+     3108.1
+    ],
+    "foot_bigtoe_R": [
+     615.8,
+     3440.4
+    ],
+    "foot_smalltoe_R": [
+     525.9,
+     3494.2
+    ],
+    "heel_R": [
+     94.7,
+     3323.6
+    ]
+   }
+  },
+  {
+   "cell": "pitch-60_3q-back-right",
+   "yaw": "3q-back-right",
+   "yaw_index": 3,
+   "pitch_deg": -60,
+   "present": true,
+   "source": "generated pitch sheet identity-locked from approved front, eye-checked standalone sheet; pitch at every yaw incl 3Q/side; re-cut by whole-sheet connected component (no neighbor bleed)",
+   "file": "cells/pitch-60_3q-back-right.png",
+   "gp": [
+    "gp/gp-pitch-60_3q-back-right-skeleton.jpg",
+    "gp/gp-pitch-60_3q-back-right-full-linework.jpg",
+    "gp/gp-pitch-60_3q-back-right-combined.jpg"
+   ],
+   "sha256": "a581334ecf2c1259",
+   "size": [
+    738,
+    1416
+   ],
+   "figure_height_px": 1400,
+   "border_alpha_max": 0,
+   "enclosed_transparent_holes_px": [],
+   "pose_found": true,
+   "valid_landmarks": 23,
+   "bbox": [
+    8,
+    8,
+    730,
+    1408
+   ],
+   "landmarks": {
+    "nose": [
+     728.6,
+     371.7
+    ],
+    "eye_L": [
+     540.4,
+     317.7
+    ],
+    "eye_R": [
+     836.3,
+     300.0
+    ],
+    "ear_L": [
+     522.4,
+     416.5
+    ],
+    "ear_R": [
+     872.0,
+     353.7
+    ],
+    "shoulder_L": [
+     540.4,
+     748.1
+    ],
+    "shoulder_R": [
+     926.0,
+     559.9
+    ],
+    "elbow_L": [
+     325.3,
+     1178.6
+    ],
+    "elbow_R": [
+     1266.4,
+     694.4
+    ],
+    "wrist_L": [
+     163.9,
+     1573.0
+    ],
+    "wrist_R": [
+     1598.3,
+     900.7
+    ],
+    "hip_L": [
+     513.5,
+     1151.5
+    ],
+    "hip_R": [
+     926.0,
+     1052.9
+    ],
+    "knee_L": [
+     459.8,
+     2092.9
+    ],
+    "knee_R": [
+     1159.0,
+     1815.0
+    ],
+    "ankle_L": [
+     298.4,
+     2926.6
+    ],
+    "ankle_R": [
+     1365.2,
+     2630.7
+    ],
+    "foot_bigtoe_L": [
+     307.3,
+     3536.2
+    ],
+    "foot_smalltoe_L": [
+     199.6,
+     3482.5
+    ],
+    "heel_L": [
+     271.6,
+     3016.3
+    ],
+    "foot_bigtoe_R": [
+     1705.7,
+     3339.1
+    ],
+    "foot_smalltoe_R": [
+     1732.8,
+     3303.1
+    ],
+    "heel_R": [
+     1302.4,
+     2765.2
+    ]
+   }
+  },
+  {
+   "cell": "pitch-60_back",
+   "yaw": "back",
+   "yaw_index": 4,
+   "pitch_deg": -60,
+   "present": true,
+   "source": "generated pitch sheet identity-locked from approved front, eye-checked standalone sheet; pitch at every yaw incl 3Q/side; re-cut by whole-sheet connected component (no neighbor bleed)",
+   "file": "cells/pitch-60_back.png",
+   "gp": [
+    "gp/gp-pitch-60_back-skeleton.jpg",
+    "gp/gp-pitch-60_back-full-linework.jpg",
+    "gp/gp-pitch-60_back-combined.jpg"
+   ],
+   "sha256": "f8d1d02cbfb8e57d",
+   "size": [
+    916,
+    1416
+   ],
+   "figure_height_px": 1400,
+   "border_alpha_max": 0,
+   "enclosed_transparent_holes_px": [],
+   "pose_found": true,
+   "valid_landmarks": 23,
+   "bbox": [
+    8,
+    8,
+    908,
+    1408
+   ],
+   "landmarks": {
+    "nose": [
+     942.5,
+     305.6
+    ],
+    "eye_L": [
+     815.6,
+     260.4
+    ],
+    "eye_R": [
+     1060.1,
+     260.4
+    ],
+    "ear_L": [
+     725.1,
+     323.8
+    ],
+    "ear_R": [
+     1141.7,
+     323.8
+    ],
+    "shoulder_L": [
+     706.9,
+     577.2
+    ],
+    "shoulder_R": [
+     1186.9,
+     604.6
+    ],
+    "elbow_L": [
+     399.3,
+     876.2
+    ],
+    "elbow_R": [
+     1530.9,
+     876.2
+    ],
+    "wrist_L": [
+     145.9,
+     1165.9
+    ],
+    "wrist_R": [
+     1865.9,
+     1183.8
+    ],
+    "hip_L": [
+     716.2,
+     957.5
+    ],
+    "hip_R": [
+     1195.9,
+     957.5
+    ],
+    "knee_L": [
+     544.1,
+     1844.8
+    ],
+    "knee_R": [
+     1449.3,
+     1871.9
+    ],
+    "ankle_L": [
+     335.9,
+     2768.3
+    ],
+    "ankle_R": [
+     1730.1,
+     2786.4
+    ],
+    "foot_bigtoe_L": [
+     290.6,
+     3591.9
+    ],
+    "foot_smalltoe_L": [
+     154.8,
+     3510.6
+    ],
+    "heel_L": [
+     354.1,
+     2922.2
+    ],
+    "foot_bigtoe_R": [
+     1820.6,
+     3591.9
+    ],
+    "foot_smalltoe_R": [
+     1965.4,
+     3537.7
+    ],
+    "heel_R": [
+     1711.9,
+     2922.2
+    ]
+   }
+  },
+  {
+   "cell": "pitch-60_3q-back-left",
+   "yaw": "3q-back-left",
+   "yaw_index": 5,
+   "pitch_deg": -60,
+   "present": true,
+   "source": "baked vertical-axis mirror of 3q-back-right pitch -60-bottom-up, never runtime negative scale",
+   "file": "cells/pitch-60_3q-back-left.png",
+   "gp": [
+    "gp/gp-pitch-60_3q-back-left-skeleton.jpg",
+    "gp/gp-pitch-60_3q-back-left-full-linework.jpg",
+    "gp/gp-pitch-60_3q-back-left-combined.jpg"
+   ],
+   "sha256": "0e16791da2d763a5",
+   "size": [
+    738,
+    1416
+   ],
+   "figure_height_px": 1400,
+   "border_alpha_max": 0,
+   "enclosed_transparent_holes_px": [],
+   "pose_found": true,
+   "valid_landmarks": 23,
+   "bbox": [
+    8,
+    8,
+    730,
+    1408
+   ],
+   "landmarks": {
+    "nose": [
+     9.4,
+     371.7
+    ],
+    "eye_L": [
+     197.6,
+     317.7
+    ],
+    "eye_R": [
+     -98.3,
+     300.0
+    ],
+    "ear_L": [
+     215.6,
+     416.5
+    ],
+    "ear_R": [
+     -134.0,
+     353.7
+    ],
+    "shoulder_L": [
+     197.6,
+     748.1
+    ],
+    "shoulder_R": [
+     -188.0,
+     559.9
+    ],
+    "elbow_L": [
+     412.7,
+     1178.6
+    ],
+    "elbow_R": [
+     -528.4,
+     694.4
+    ],
+    "wrist_L": [
+     574.1,
+     1573.0
+    ],
+    "wrist_R": [
+     -860.3,
+     900.7
+    ],
+    "hip_L": [
+     224.5,
+     1151.5
+    ],
+    "hip_R": [
+     -188.0,
+     1052.9
+    ],
+    "knee_L": [
+     278.2,
+     2092.9
+    ],
+    "knee_R": [
+     -421.0,
+     1815.0
+    ],
+    "ankle_L": [
+     439.6,
+     2926.6
+    ],
+    "ankle_R": [
+     -627.2,
+     2630.7
+    ],
+    "foot_bigtoe_L": [
+     430.7,
+     3536.2
+    ],
+    "foot_smalltoe_L": [
+     538.4,
+     3482.5
+    ],
+    "heel_L": [
+     466.4,
+     3016.3
+    ],
+    "foot_bigtoe_R": [
+     -967.7,
+     3339.1
+    ],
+    "foot_smalltoe_R": [
+     -994.8,
+     3303.1
+    ],
+    "heel_R": [
+     -564.4,
+     2765.2
+    ]
+   }
+  },
+  {
+   "cell": "pitch-60_side-left",
+   "yaw": "side-left",
+   "yaw_index": 6,
+   "pitch_deg": -60,
+   "present": true,
+   "source": "baked vertical-axis mirror of side-right pitch -60-bottom-up, never runtime negative scale",
+   "file": "cells/pitch-60_side-left.png",
+   "gp": [
+    "gp/gp-pitch-60_side-left-skeleton.jpg",
+    "gp/gp-pitch-60_side-left-full-linework.jpg",
+    "gp/gp-pitch-60_side-left-combined.jpg"
+   ],
+   "sha256": "0fd3908e23b24433",
+   "size": [
+    384,
+    1416
+   ],
+   "figure_height_px": 1400,
+   "border_alpha_max": 0,
+   "enclosed_transparent_holes_px": [],
+   "pose_found": true,
+   "valid_landmarks": 23,
+   "bbox": [
+    8,
+    8,
+    376,
+    1408
+   ],
+   "landmarks": {
+    "nose": [
+     -133.1,
+     413.1
+    ],
+    "eye_L": [
+     -52.1,
+     323.3
+    ],
+    "eye_R": [
+     -52.1,
+     323.3
+    ],
+    "ear_L": [
+     73.5,
+     368.2
+    ],
+    "ear_R": [
+     82.7,
+     368.2
+    ],
+    "shoulder_L": [
+     262.1,
+     682.7
+    ],
+    "shoulder_R": [
+     91.6,
+     610.8
+    ],
+    "elbow_L": [
+     217.2,
+     691.5
+    ],
+    "elbow_R": [
+     181.4,
+     512.1
+    ],
+    "wrist_L": [
+     217.2,
+     817.4
+    ],
+    "wrist_R": [
+     217.2,
+     655.8
+    ],
+    "hip_L": [
+     190.3,
+     1221.8
+    ],
+    "hip_R": [
+     109.6,
+     1194.6
+    ],
+    "knee_L": [
+     73.5,
+     2110.9
+    ],
+    "knee_R": [
+     163.4,
+     2084.0
+    ],
+    "ankle_L": [
+     253.2,
+     3018.3
+    ],
+    "ankle_R": [
+     199.4,
+     3072.1
+    ],
+    "foot_bigtoe_L": [
+     -106.2,
+     3476.4
+    ],
+    "foot_smalltoe_L": [
+     -43.2,
+     3386.5
+    ],
+    "heel_L": [
+     388.0,
+     3108.1
+    ],
+    "foot_bigtoe_R": [
+     -231.8,
+     3440.4
+    ],
+    "foot_smalltoe_R": [
+     -141.9,
+     3494.2
+    ],
+    "heel_R": [
+     289.3,
+     3323.6
+    ]
+   }
+  },
+  {
+   "cell": "pitch-60_3q-front-left",
+   "yaw": "3q-front-left",
+   "yaw_index": 7,
+   "pitch_deg": -60,
+   "present": true,
+   "source": "baked vertical-axis mirror of 3q-front-right pitch -60-bottom-up, never runtime negative scale",
+   "file": "cells/pitch-60_3q-front-left.png",
+   "gp": [
+    "gp/gp-pitch-60_3q-front-left-skeleton.jpg",
+    "gp/gp-pitch-60_3q-front-left-full-linework.jpg",
+    "gp/gp-pitch-60_3q-front-left-combined.jpg"
+   ],
+   "sha256": "5df39dc8d60971af",
+   "size": [
+    787,
+    1416
+   ],
+   "figure_height_px": 1400,
+   "border_alpha_max": 0,
+   "enclosed_transparent_holes_px": [],
+   "pose_found": true,
+   "valid_landmarks": 23,
+   "bbox": [
+    8,
+    8,
+    779,
+    1408
+   ],
+   "landmarks": {
+    "nose": [
+     -981.8,
+     342.8
+    ],
+    "eye_L": [
+     -1035.5,
+     342.8
+    ],
+    "eye_R": [
+     -892.2,
+     297.9
+    ],
+    "ear_L": [
+     -1089.3,
+     423.3
+    ],
+    "ear_R": [
+     -748.8,
+     342.8
+    ],
+    "shoulder_L": [
+     -1071.4,
+     745.7
+    ],
+    "shoulder_R": [
+     -686.2,
+     548.8
+    ],
+    "elbow_L": [
+     -1232.7,
+     1193.7
+    ],
+    "elbow_R": [
+     -328.0,
+     718.9
+    ],
+    "wrist_L": [
+     -1438.7,
+     1578.9
+    ],
+    "wrist_R": [
+     -14.5,
+     916.1
+    ],
+    "hip_L": [
+     -1062.3,
+     1247.5
+    ],
+    "hip_R": [
+     -722.0,
+     1095.0
+    ],
+    "knee_L": [
+     -1053.5,
+     2214.8
+    ],
+    "knee_R": [
+     -381.5,
+     1964.1
+    ],
+    "ankle_L": [
+     -1008.8,
+     3083.8
+    ],
+    "ankle_R": [
+     30.4,
+     2904.6
+    ],
+    "foot_bigtoe_L": [
+     -1340.2,
+     3469.0
+    ],
+    "foot_smalltoe_L": [
+     -1340.2,
+     3451.1
+    ],
+    "heel_L": [
+     -883.3,
+     3209.0
+    ],
+    "foot_bigtoe_R": [
+     57.2,
+     3325.7
+    ],
+    "foot_smalltoe_R": [
+     245.5,
+     3271.9
+    ],
+    "heel_R": [
+     57.2,
+     3021.0
+    ]
+   }
+  }
+ ],
+ "defects": [
+  "pitch sheet gold hip medallion mostly lost",
+  "stepping leg pose in 3Q/back pitch cells (not neutral both-feet)",
+  "neighbor-bleed fragments in first grid cut FIXED by connected-component re-cut, eye-check chart"
+ ]
+}

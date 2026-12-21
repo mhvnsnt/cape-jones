@@ -175,3 +175,5 @@ previous cape-jones 8dir pack SUPERSEDED, approved front rig unchanged.
 - PRE-RENDER GATE (every repeated rule blocks builder before render): law `docs/PRE-RENDER-GATE-LAW.md`, registry `docs/repeated-rules-registry.json`, gate `tools/rig/pre_render_gate.py`, fixtures/proof `production/universal-rig-8dir/pre-render-gate-dec20/` Dec 20 2026.
 
 - No-shortcuts/clean-alpha law + gate: `docs/NO-SHORTCUTS-LAW.md`, `tools/rig/clean_alpha_gate.py`, extractor `tools/rig/extract_clean_alpha.py`.
+
+- Default attire fix + Cape white eyes (charts/gates/cells): `production/universal-rig-8dir/default-attire-fix-dec20/`; law `docs/DEFAULT-ATTIRE-WHITE-EYES-LAW.md`
