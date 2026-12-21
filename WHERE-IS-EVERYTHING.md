@@ -234,3 +234,20 @@ Openable Blender Video Sequencer timeline for Episode 1 is in the repo:
 - Still owed: v18/v19/v20 builder scripts and the saved .blend of the
   3D arena fight scene itself. This timeline is the edit, not the scene.
 NOT APPROVED pending owner verdict.
+
+## TIMELINE PROJECTS LANDED (Dec 21 11:11 CST owner order)
+Multiple saved timeline projects, CapCut/FL style, now live at repo root:
+`timeline-projects/` — read `timeline-projects/projects.json` first.
+- 4 saved projects: `ep01-immortal-qombat` (both-3D episode, working),
+  `ep01-v19-working` (save-as copy, draft), `cold-open-pensive-window`
+  (approved base), `brotherman-introduces-afrobeatz` (approved).
+- Each project: `project.json` (source of truth: name/strips/markers/
+  rig references) + `timeline.blend` (EDIT scene VSE timeline +
+  RIG-LINKS scene) + README.
+- `tools/timeline_projects.py`: list / info / new / save-as / validate /
+  build. Validate gate fails channel overlaps and any strip/rig without
+  a repo_path reference — media and rigs are referenced, never
+  copy-pasted or hand-tooled into a project.
+- Any agent: pick the named project, edit project.json, validate, build,
+  land. Do not mix projects; save-as for a new version.
+NOT APPROVED pending owner verdict (approved projects keep their status).
