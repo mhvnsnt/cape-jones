@@ -423,3 +423,14 @@ Built `studio/` at repo root: library/ stock index 28 entries (17 APPROVED),
 episodes/ep01-immortal-qombat/ layout pack v018 for official V18 both-3D cut,
 tools/studio_naming_gate.py PASS studio / FAIL fixture, STUDIO-PIPELINE.md.
 Study-only, references only, no media copied. NOT APPROVED pending owner verdict.
+
+## SOURCE RIGS + SETTINGS FROM PICTURES (Dec 21 13:56 CST owner order)
+Report `docs/source-rig-room-dec21/REPORT-SOURCE-RIGS-SETTINGS-DEC21.md`: what opens
+FLA/XFL/SWF/AI/PSD/AEP/BLEND/TNZ assembled (Animate+FFDec free, Blender GP,
+Tahoma2D levels/Xsheet), 360 turn = drawing substitution dial, swap banks
+eyes/mouth/hands/outfit/headcomp, room from pictures = plate stack + camera
+projection + shadow catcher + comp lighting recipe. Built `studio/rig-room/`:
+rig-360-manifest.json, build_blender_rig_room.py, cape-rig-room-dec21.blend
+(RIG_360/SWAP_BANKS/ROOM_PLATES/LIGHTING, reopen-verified), proof sheet.
+Sweep inventory `docs/source-rig-room-dec21/SWEEP-INVENTORY-DEC21.md`.
+NOT APPROVED pending owner verdict.
