@@ -1,0 +1,78 @@
+{
+  "plate": "canonical-main-room-10-angles-20261101/angles/angle-01-tv-facing-front-20261101.webp",
+  "plate_size": [
+    2096,
+    1184
+  ],
+  "alt_plate_measured": {
+    "file": "canonical-room-20261101.jpg",
+    "size": [
+      2048,
+      1152
+    ],
+    "quad_TL_TR_BR_BL": [
+      [
+        342,
+        662
+      ],
+      [
+        486,
+        640
+      ],
+      [
+        488,
+        738
+      ],
+      [
+        348,
+        768
+      ]
+    ]
+  },
+  "screen_quad_plate_px_TL_TR_BR_BL": [
+    [
+      332,
+      674
+    ],
+    [
+      486,
+      654
+    ],
+    [
+      490,
+      756
+    ],
+    [
+      340,
+      786
+    ]
+  ],
+  "output_size": [
+    1920,
+    1080
+  ],
+  "screen_quad_output_px": [
+    [
+      304.12,
+      614.8
+    ],
+    [
+      445.19,
+      596.55
+    ],
+    [
+      448.85,
+      689.59
+    ],
+    [
+      311.45,
+      716.96
+    ]
+  ],
+  "screen_centre_output_px": [
+    377.4,
+    654.48
+  ],
+  "mask_file": "tv-screen-mask-alpha-20261220.png",
+  "method": "grid overlay + scanline glass-edge measurement, 2px inset, 0.8px feather"
+}
