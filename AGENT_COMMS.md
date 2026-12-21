@@ -336,3 +336,6 @@ voice master from owner-vocal-v18-dec21. Wrong 69s assembly proof
 superseded. NOT APPROVED pending owner verdict.
 
 - Dec 21 02:58 CST Xbox/Steam inventory + Cape Tekken 7 shared/held extracted-decrypted material landed: docs/XBOX-STEAM-TEKKEN7-INVENTORY-DEC21.md + production/tekken7-xbox-steam-dec21/ (manifest + proof). Saved Steam + live.com sign-ins verified metadata-only; live signed-in enumeration is parent/main browser route, agent-clicked. Tekken 7 owned on Steam vil3m app 389730; held banks kin/common/dnc verified on main; GRE 58 rotsm banks + decrypted pakchunk0/1 verified; DepotDownloader selective pak pull pending Steam Mobile approval. Nothing held hostage.
+
+## Dec 21 09:49 CST — EP01 cut correction + timeline audit
+Owner: BEFORE cut (both 3D arena health bars) IS Ep1; AFTER 2D Jones vs Pantera is NOT Ep1, move reference only. Timeline = Blender headless 3D renders + Python 2D builders + ffmpeg assembly; no .blend/NLE timeline in repo. v18/v19/v20 landing folders hold chunked mp4 only — builders must land. Audit: production/ep01-immortal-qombat/timeline-audit-dec21/README.md

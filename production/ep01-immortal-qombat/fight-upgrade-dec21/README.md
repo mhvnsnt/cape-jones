@@ -1,3 +1,8 @@
+> CORRECTION Dec 21 09:49 CST (owner): the BEFORE cut (both 3D, arena,
+> health bars) IS Episode 1. The AFTER cut (2D Jones vs Pantera, fight-v2)
+> is NOT part of Episode 1 — move reference only, never episode base.
+> See ../timeline-audit-dec21/README.md.
+
 # Fight upgrade Dec 21 — Pantera/Cape temple fight, moves, echo vocal audit
 
 Owner Dec 21 03:11 CST: decoded/decrypted/extracted modding-community material, no
