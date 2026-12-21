@@ -1,0 +1,61 @@
+{
+  "template": "CJ layout pack v1",
+  "instructions": "Fill one per scene. Fill every field; MEASURE-AT-LAYOUT is a named gap to measure from plate/board, never a guess. Library calls are stock ids from library/library-index.json - scenes instance stock, never copy it.",
+  "scene_id": "CJ-EP##-SC###",
+  "episode": "ep##-<slug>",
+  "stage": "board|layout|key|clean|final",
+  "version": "vNNN",
+  "status": "NOT APPROVED|APPROVED|SUPERSEDED",
+  "board": {
+    "panel_ref": "boards/<panel>",
+    "script_ref": "docs/story/<script>",
+    "beat": "one-line beat"
+  },
+  "background_card": {
+    "stock_id": "stock-...-vNNN",
+    "repo_path": "library/backgrounds/<location>/",
+    "angle": "fv|34|sv|...",
+    "time_of_day": "day|night|..."
+  },
+  "scale": {
+    "frame": [
+      1280,
+      720
+    ],
+    "fps": 24,
+    "character_scale": "MEASURE-AT-LAYOUT: character height as fraction of frame height, per character",
+    "positions": "MEASURE-AT-LAYOUT: x/y ground contacts per character"
+  },
+  "camera": {
+    "shot": "wide|medium|close|...",
+    "move": "locked|push|pan|...",
+    "lens_note": "as plate; no flat-angle 3D passed as 2D"
+  },
+  "library_calls": [
+    {
+      "stock_id": "stock-...-vNNN",
+      "role": "fighter|dancer|prop|effect|cycle",
+      "view": "fv|34|sv|34bv|bv|3D",
+      "notes": "swap comps called (mouth/hands/outfit/pattern)"
+    }
+  ],
+  "timing_lock": {
+    "scene_start_s": 0.0,
+    "scene_end_s": 0.0,
+    "vocal": "locked recording reference + offset",
+    "markers": []
+  },
+  "comp": {
+    "exposure_to_plate": 0.5,
+    "ambient_tint": "from BG card",
+    "rim_light": "only with real source",
+    "contact_shadow": "ambient-colored",
+    "fog": true,
+    "health_bars": false
+  },
+  "proof": {
+    "render_name": "CJ-EP##-SC###-<stage>-vNNN",
+    "gate": "tools/studio_naming_gate.py + pre-render gate"
+  },
+  "verdict": "NOT APPROVED pending owner verdict"
+}

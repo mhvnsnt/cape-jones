@@ -1,0 +1,348 @@
+{
+  "pack": "CJ-EP01 layout pack, filled for official V18 cut",
+  "version": "v018",
+  "status": "NOT APPROVED pending owner verdict",
+  "official_cut": {
+    "actual_filename": "EP01-PARTIAL-scenes-V18-full.mp4",
+    "repo_path": "production/ep01-immortal-qombat/landing-v18/",
+    "duration_s": 134.88,
+    "frame": [
+      1280,
+      720
+    ],
+    "fps": 24,
+    "role": "OFFICIAL WORKING CUT Episode 1 - both Cape Jones and Pantera 3D, 3D temple arena, health bars",
+    "reference_only": "2D-rig Cape vs Pantera cut (cape-jones-vs-pantera-fight-v2-tekken2d.mp4) is move reference ONLY, not Episode 1",
+    "edit_project": "timeline-projects/projects/ep01-immortal-qombat/ (landed main b32c371e016c)"
+  },
+  "timing_lock": {
+    "vocal_in_s": 27.0,
+    "vocal_note": "vocal t=0 at 27.0s title-card fade; dry to 2:02",
+    "echo_in_s": 122.0,
+    "echo_note": "echo 2:02 to end (134.88s)",
+    "fight_in_s": 81.04,
+    "title_card_s": 130.04,
+    "vocal_ref": "production/ep01-immortal-qombat/owner-vocal-echo-dec21/EP01-Cape-Jones-ECHO-VOICE-MIXED-MASTERED-echo-from-2m02s-starts-at-title-card.mp3"
+  },
+  "scenes": [
+    {
+      "scene_id": "CJ-EP01-SC001",
+      "name": "cold open house exterior",
+      "stage": "layout",
+      "version": "v018",
+      "status": "NOT APPROVED",
+      "board": {
+        "panel_ref": "boards/CJ-EP01-SC001-board (draw to locked vocal; V18 plate is reference until board lands)",
+        "script_ref": "docs/story/EP01-IMMORTAL-QOMBAT-SHOOTING-SCRIPT.md",
+        "beat": "Cold open: house exterior, Pensive Window world established."
+      },
+      "background_card": {
+        "stock_id": "stock-cold-open-pensive-window-v006",
+        "repo_path": "library/backgrounds/",
+        "angle": "as V18 plate",
+        "time_of_day": "as V18 plate"
+      },
+      "scale": {
+        "frame": [
+          1280,
+          720
+        ],
+        "fps": 24,
+        "character_scale": "MEASURE-AT-LAYOUT from V18 plate before V19/V20 rebuild - do not eyeball",
+        "positions": "MEASURE-AT-LAYOUT ground contacts from V18 plate"
+      },
+      "camera": {
+        "shot": "as V18 plate",
+        "move": "as V18 plate",
+        "lens_note": "2D scenes real 2D, fight real 3D; never flat-angle 3D as 2D"
+      },
+      "library_calls": [
+        {
+          "stock_id": "stock-cold-open-pensive-window-v006",
+          "role": "background",
+          "view": "house exterior"
+        }
+      ],
+      "timing_lock": {
+        "scene_start_s": 0.0,
+        "scene_end_s": 17.04,
+        "duration_s": 17.04
+      },
+      "comp": {
+        "exposure_to_plate": 0.5,
+        "ambient_tint": "from BG card",
+        "rim_light": "only with real source",
+        "contact_shadow": "ambient-colored",
+        "fog": true,
+        "health_bars": false
+      },
+      "proof": {
+        "render_name": "CJ-EP01-SC001-layout-v018",
+        "gate": "tools/studio_naming_gate.py + pre-render gate"
+      },
+      "verdict": "NOT APPROVED pending owner verdict"
+    },
+    {
+      "scene_id": "CJ-EP01-SC002",
+      "name": "mask close-up",
+      "stage": "layout",
+      "version": "v018",
+      "status": "NOT APPROVED",
+      "board": {
+        "panel_ref": "boards/CJ-EP01-SC002-board (draw to locked vocal; V18 plate is reference until board lands)",
+        "script_ref": "docs/story/EP01-IMMORTAL-QOMBAT-SHOOTING-SCRIPT.md",
+        "beat": "Mask close-up beat."
+      },
+      "background_card": {
+        "stock_id": "stock-cold-open-pensive-window-v006",
+        "repo_path": "library/backgrounds/",
+        "angle": "as V18 plate",
+        "time_of_day": "as V18 plate"
+      },
+      "scale": {
+        "frame": [
+          1280,
+          720
+        ],
+        "fps": 24,
+        "character_scale": "MEASURE-AT-LAYOUT from V18 plate before V19/V20 rebuild - do not eyeball",
+        "positions": "MEASURE-AT-LAYOUT ground contacts from V18 plate"
+      },
+      "camera": {
+        "shot": "as V18 plate",
+        "move": "as V18 plate",
+        "lens_note": "2D scenes real 2D, fight real 3D; never flat-angle 3D as 2D"
+      },
+      "library_calls": [
+        {
+          "stock_id": "stock-cape-jones-2d-white-eyes-v001",
+          "role": "close-up (white-eyes default, no pupils)",
+          "view": "fv"
+        }
+      ],
+      "timing_lock": {
+        "scene_start_s": 17.04,
+        "scene_end_s": 19.04,
+        "duration_s": 2.0
+      },
+      "comp": {
+        "exposure_to_plate": 0.5,
+        "ambient_tint": "from BG card",
+        "rim_light": "only with real source",
+        "contact_shadow": "ambient-colored",
+        "fog": true,
+        "health_bars": false
+      },
+      "proof": {
+        "render_name": "CJ-EP01-SC002-layout-v018",
+        "gate": "tools/studio_naming_gate.py + pre-render gate"
+      },
+      "verdict": "NOT APPROVED pending owner verdict"
+    },
+    {
+      "scene_id": "CJ-EP01-SC003",
+      "name": "purple room dancers and Jones",
+      "stage": "layout",
+      "version": "v018",
+      "status": "NOT APPROVED",
+      "board": {
+        "panel_ref": "boards/CJ-EP01-SC003-board (draw to locked vocal; V18 plate is reference until board lands)",
+        "script_ref": "docs/story/EP01-IMMORTAL-QOMBAT-SHOOTING-SCRIPT.md",
+        "beat": "Purple room: dancers + Jones. Vocal in at 27.0s over title-card fade, dry."
+      },
+      "background_card": {
+        "stock_id": "stock-environments-registry-v001",
+        "repo_path": "library/backgrounds/",
+        "angle": "as V18 plate",
+        "time_of_day": "as V18 plate"
+      },
+      "scale": {
+        "frame": [
+          1280,
+          720
+        ],
+        "fps": 24,
+        "character_scale": "MEASURE-AT-LAYOUT from V18 plate before V19/V20 rebuild - do not eyeball",
+        "positions": "MEASURE-AT-LAYOUT ground contacts from V18 plate"
+      },
+      "camera": {
+        "shot": "as V18 plate",
+        "move": "as V18 plate",
+        "lens_note": "2D scenes real 2D, fight real 3D; never flat-angle 3D as 2D"
+      },
+      "library_calls": [
+        {
+          "stock_id": "stock-velvet-golden-rig-v001",
+          "role": "dancer",
+          "view": "34"
+        },
+        {
+          "stock_id": "stock-roxie-golden-rig-v001",
+          "role": "dancer",
+          "view": "34"
+        },
+        {
+          "stock_id": "stock-sable-only-rig-v001",
+          "role": "dancer (only rig)",
+          "view": "34"
+        },
+        {
+          "stock_id": "stock-dancers-outfit-rigs-v001",
+          "role": "outfit swaps + Chowder pattern",
+          "view": "34"
+        },
+        {
+          "stock_id": "stock-dance-cycles-dancers-v001",
+          "role": "dance cycles",
+          "view": "34"
+        }
+      ],
+      "timing_lock": {
+        "scene_start_s": 19.04,
+        "scene_end_s": 81.04,
+        "duration_s": 62.0
+      },
+      "comp": {
+        "exposure_to_plate": 0.5,
+        "ambient_tint": "from BG card",
+        "rim_light": "only with real source",
+        "contact_shadow": "ambient-colored",
+        "fog": true,
+        "health_bars": false
+      },
+      "proof": {
+        "render_name": "CJ-EP01-SC003-layout-v018",
+        "gate": "tools/studio_naming_gate.py + pre-render gate"
+      },
+      "verdict": "NOT APPROVED pending owner verdict"
+    },
+    {
+      "scene_id": "CJ-EP01-SC004",
+      "name": "EPISODE FIGHT both 3D temple arena health bars",
+      "stage": "layout",
+      "version": "v018",
+      "status": "NOT APPROVED",
+      "board": {
+        "panel_ref": "boards/CJ-EP01-SC004-board (draw to locked vocal; V18 plate is reference until board lands)",
+        "script_ref": "docs/story/EP01-IMMORTAL-QOMBAT-SHOOTING-SCRIPT.md",
+        "beat": "THE fight: both 3D, temple arena, health bars. Echo in at 2:02 (122.0s) inside this scene, echo to end."
+      },
+      "background_card": {
+        "stock_id": "stock-temple-arena-3d-v001",
+        "repo_path": "library/backgrounds/",
+        "angle": "as V18 plate",
+        "time_of_day": "as V18 plate"
+      },
+      "scale": {
+        "frame": [
+          1280,
+          720
+        ],
+        "fps": 24,
+        "character_scale": "MEASURE-AT-LAYOUT from V18 plate before V19/V20 rebuild - do not eyeball",
+        "positions": "MEASURE-AT-LAYOUT ground contacts from V18 plate"
+      },
+      "camera": {
+        "shot": "as V18 plate",
+        "move": "as V18 plate",
+        "lens_note": "2D scenes real 2D, fight real 3D; never flat-angle 3D as 2D"
+      },
+      "library_calls": [
+        {
+          "stock_id": "stock-cape-jones-3d-walk-v001",
+          "role": "fighter (3D)",
+          "view": "3D"
+        },
+        {
+          "stock_id": "stock-pantera-3d-show-rig-v001",
+          "role": "fighter (3D)",
+          "view": "3D"
+        },
+        {
+          "stock_id": "stock-pantera-design-v001",
+          "role": "design master",
+          "view": "3D"
+        },
+        {
+          "stock_id": "stock-cape-cloth-effect-v001",
+          "role": "cape cloth",
+          "view": "3D"
+        }
+      ],
+      "timing_lock": {
+        "scene_start_s": 81.04,
+        "scene_end_s": 130.04,
+        "duration_s": 49.0
+      },
+      "comp": {
+        "exposure_to_plate": 0.5,
+        "ambient_tint": "from BG card",
+        "rim_light": "only with real source",
+        "contact_shadow": "ambient-colored",
+        "fog": true,
+        "health_bars": true
+      },
+      "proof": {
+        "render_name": "CJ-EP01-SC004-layout-v018",
+        "gate": "tools/studio_naming_gate.py + pre-render gate"
+      },
+      "verdict": "NOT APPROVED pending owner verdict"
+    },
+    {
+      "scene_id": "CJ-EP01-SC005",
+      "name": "IMMORTAL QOMBAT title card",
+      "stage": "layout",
+      "version": "v018",
+      "status": "NOT APPROVED",
+      "board": {
+        "panel_ref": "boards/CJ-EP01-SC005-board (draw to locked vocal; V18 plate is reference until board lands)",
+        "script_ref": "docs/story/EP01-IMMORTAL-QOMBAT-SHOOTING-SCRIPT.md",
+        "beat": "Title card. Title only, exact text."
+      },
+      "background_card": {
+        "stock_id": "stock-environments-registry-v001",
+        "repo_path": "library/backgrounds/",
+        "angle": "as V18 plate",
+        "time_of_day": "as V18 plate"
+      },
+      "scale": {
+        "frame": [
+          1280,
+          720
+        ],
+        "fps": 24,
+        "character_scale": "MEASURE-AT-LAYOUT from V18 plate before V19/V20 rebuild - do not eyeball",
+        "positions": "MEASURE-AT-LAYOUT ground contacts from V18 plate"
+      },
+      "camera": {
+        "shot": "as V18 plate",
+        "move": "as V18 plate",
+        "lens_note": "2D scenes real 2D, fight real 3D; never flat-angle 3D as 2D"
+      },
+      "library_calls": [],
+      "timing_lock": {
+        "scene_start_s": 130.04,
+        "scene_end_s": 134.88,
+        "duration_s": 4.84
+      },
+      "comp": {
+        "exposure_to_plate": 0.5,
+        "ambient_tint": "from BG card",
+        "rim_light": "only with real source",
+        "contact_shadow": "ambient-colored",
+        "fog": true,
+        "health_bars": false
+      },
+      "proof": {
+        "render_name": "CJ-EP01-SC005-layout-v018",
+        "gate": "tools/studio_naming_gate.py + pre-render gate"
+      },
+      "verdict": "NOT APPROVED pending owner verdict"
+    }
+  ],
+  "gaps_named": [
+    "Arena .blend + V18 builder still owed (before-cut lane); V18 plate is reference, no procedural stand-in.",
+    "Character scale/positions MEASURE-AT-LAYOUT from V18 plate for V19/V20.",
+    "Board panels per scene to land in boards/ drawn to locked vocal."
+  ]
+}

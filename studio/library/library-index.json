@@ -1,0 +1,478 @@
+{
+  "registry": "Cape Jones studio library index",
+  "date": "2026-12-21",
+  "status": "NOT APPROVED pending owner verdict",
+  "law": "STOCK is locked, versioned, never scene-edited. Scenes instance/call library entries by id; scene fixes never overwrite stock. Approved pieces lock in and compound (snowball). Nothing unapproved/superseded is base/canon. References only - no media copied into this registry.",
+  "naming": "stock-<char-or-thing>-<view-or-kind>-<part>-<side>-vNNN (views fv/34/sv/34bv/bv + spherical pitch rows where built). Gate: tools/studio_naming_gate.py",
+  "approval_registry_source": "docs/RIG-APPROVAL-STATUS-DEC20.md (repo) + owner verdicts Dec20-21 recorded in STUDIO-PIPELINE.md",
+  "counts": {
+    "entries": 28,
+    "approved": 17,
+    "not_approved": 10,
+    "superseded": 1,
+    "clean_alpha_pieces": 4817,
+    "clean_fla_pieces": 5108
+  },
+  "entries": [
+    {
+      "id": "stock-brotherman-rig-v016",
+      "category": "characters",
+      "character": "BROTHERMAN",
+      "kind": "2D rig (Grease Pencil / FLA pieces)",
+      "version": "v16",
+      "status": "APPROVED",
+      "repo_path": "production/2d-parking-lot/brotherman-fla/full-gp-v16/",
+      "views": [
+        "fv",
+        "34",
+        "sv",
+        "34bv",
+        "bv",
+        "spherical-40"
+      ],
+      "view_note": "40 spherical cells (pitch rows x yaw) where built; see clean-alpha / clean-FLA registries",
+      "notes": "Approved base Dec20 registry. Funny generated BROTHERMAN voice locked separately; scene movement baseline is the approved photo-gag scene. Never redraw lower-quality; craft on top only."
+    },
+    {
+      "id": "stock-brotherman-side-rig-v008",
+      "category": "characters",
+      "character": "BROTHERMAN",
+      "kind": "2D side rig",
+      "version": "v8 (side)",
+      "status": "APPROVED",
+      "repo_path": "production/2d-parking-lot/brotherman-fla/ (side rig v8; verify exact subpath in docs/RIG-APPROVAL-STATUS-DEC20.md before scene build)",
+      "views": [
+        "sv"
+      ],
+      "view_note": "Side view is its own drawn part set; never flip front pieces and call it side.",
+      "notes": "Owner: 'perfect perfect'. Belt-restore variant (Dec21) is NOT APPROVED pending verdict and must stay exactly gated v8 below the belt; it does not replace this entry until approved."
+    },
+    {
+      "id": "stock-brotherman-belt-restore-v001",
+      "category": "characters",
+      "character": "BROTHERMAN",
+      "kind": "2D side rig variant",
+      "version": "belt-restore Dec21",
+      "status": "NOT APPROVED",
+      "repo_path": "production/2d-parking-lot/brotherman-fla/ (belt-restore lane Dec21)",
+      "views": [
+        "sv"
+      ],
+      "view_note": "Variant of side v8.",
+      "notes": "Pending owner verdict. Do not use as base/canon."
+    },
+    {
+      "id": "stock-afrobeatz-rig-v007",
+      "category": "characters",
+      "character": "AfroBeatz",
+      "kind": "2D rig",
+      "version": "v7",
+      "status": "APPROVED",
+      "repo_path": "production/characters/afrobeatz/rig-v7/",
+      "views": [
+        "fv",
+        "34",
+        "sv",
+        "34bv",
+        "bv",
+        "spherical-40"
+      ],
+      "view_note": "40 spherical cells (pitch rows x yaw) where built; see clean-alpha / clean-FLA registries",
+      "notes": "Face form is v5 exact (APPROVED PERFECT Dec20: eyes lowered, mouth widened); v7 is wrist-flush hands/chain on that face. Intro v5 approved (see episodes/scenes registry)."
+    },
+    {
+      "id": "stock-afrobeatz-face-v005",
+      "category": "characters",
+      "character": "AfroBeatz",
+      "kind": "face form master",
+      "version": "v5",
+      "status": "APPROVED",
+      "repo_path": "production/characters/afrobeatz/rig-v5/",
+      "views": [
+        "fv",
+        "34",
+        "sv"
+      ],
+      "view_note": "Face master; later rigs must keep this form exact.",
+      "notes": "APPROVED PERFECT Dec20 01:25 CST."
+    },
+    {
+      "id": "stock-velvet-golden-rig-v001",
+      "category": "characters",
+      "character": "Velvet",
+      "kind": "2D dancer rig",
+      "version": "golden",
+      "status": "APPROVED",
+      "repo_path": "production/cold-open-pensive-window/rigs-golden/velvet/",
+      "views": [
+        "fv",
+        "34",
+        "sv",
+        "34bv",
+        "bv",
+        "spherical-40"
+      ],
+      "view_note": "40 spherical cells (pitch rows x yaw) where built; see clean-alpha / clean-FLA registries",
+      "notes": "APPROVED PERFECT (golden). Cheetah Chowder pattern identity-locked: pattern moves with the body like a moving matte, never static fill."
+    },
+    {
+      "id": "stock-roxie-golden-rig-v001",
+      "category": "characters",
+      "character": "Roxie",
+      "kind": "2D dancer rig",
+      "version": "golden",
+      "status": "APPROVED",
+      "repo_path": "production/cold-open-pensive-window/rigs-golden/roxie/",
+      "views": [
+        "fv",
+        "34",
+        "sv",
+        "34bv",
+        "bv",
+        "spherical-40"
+      ],
+      "view_note": "40 spherical cells (pitch rows x yaw) where built; see clean-alpha / clean-FLA registries",
+      "notes": "APPROVED PERFECT (golden). Bangs over eyes. Default rerun owed Dec21 does not unapprove the golden rig."
+    },
+    {
+      "id": "stock-sable-only-rig-v001",
+      "category": "characters",
+      "character": "Sable",
+      "kind": "2D dancer rig",
+      "version": "only rig",
+      "status": "APPROVED",
+      "repo_path": "production/cold-open-pensive-window/rigs-golden/sable/",
+      "views": [
+        "fv",
+        "34",
+        "sv",
+        "34bv",
+        "bv",
+        "spherical-40"
+      ],
+      "view_note": "40 spherical cells (pitch rows x yaw) where built; see clean-alpha / clean-FLA registries",
+      "notes": "The ONLY Sable rig. Snow-leopard Chowder pattern identity-locked. Do not build a second/alternate Sable rig; upgrades happen on this rig, piece by piece, replacement in hand before removal. Default rerun owed Dec21."
+    },
+    {
+      "id": "stock-dancers-outfit-rigs-v001",
+      "category": "characters",
+      "character": "Velvet/Roxie/Sable",
+      "kind": "outfit rigs (swappable)",
+      "version": "approved outfit rigs Dec20",
+      "status": "APPROVED",
+      "repo_path": "production/cold-open-pensive-window/rigs-golden/ (outfit rigs; see docs/RIG-APPROVAL-STATUS-DEC20.md)",
+      "views": [
+        "fv",
+        "34",
+        "sv",
+        "34bv",
+        "bv"
+      ],
+      "view_note": "Outfits are swap comps on the golden/only rigs, per view.",
+      "notes": "Outfits + Sable Chowder pattern identity-locked. Source outfits first; pieces combinable/swappable; pattern moves Chowder-style."
+    },
+    {
+      "id": "stock-cape-jones-2d-white-eyes-v001",
+      "category": "characters",
+      "character": "Cape Jones 2D",
+      "kind": "2D rig, DEFAULT eyes",
+      "version": "white-eyes default",
+      "status": "APPROVED",
+      "repo_path": "production/cold-open-pensive-window/tools/cj_sit_rig.py + clean-alpha cape-jones pieces (production/universal-rig-8dir/clean-alpha-dec20/)",
+      "views": [
+        "fv",
+        "34",
+        "sv",
+        "34bv",
+        "bv",
+        "spherical-40",
+        "360-turn"
+      ],
+      "view_note": "40 spherical cells (pitch rows x yaw) where built; see clean-alpha / clean-FLA registries; 360 turn is show material.",
+      "notes": "DEFAULT: eyes all-white (90% law), NO pupils. Cape is top layer. Clean-alpha extraction removed pupil pixels (11,124 px) to enforce this. 2D rig is show material for 2D scenes; it is NOT Episode 1 (Ep1 is both-3D)."
+    },
+    {
+      "id": "stock-cape-jones-2d-pupils-expression-v001",
+      "category": "characters",
+      "character": "Cape Jones 2D",
+      "kind": "expression variant ONLY",
+      "version": "pupils variant",
+      "status": "NOT APPROVED",
+      "repo_path": "production/universal-rig-8dir/ (pupils-approved variant pieces)",
+      "views": [
+        "fv",
+        "34"
+      ],
+      "view_note": "Expression swap comp only.",
+      "notes": "Pupils are an expression variant, NEVER the default. Status NOT APPROVED as default/base; may only be called by a layout pack that explicitly names the expression beat."
+    },
+    {
+      "id": "stock-cape-jones-3d-walk-v001",
+      "category": "characters",
+      "character": "Cape Jones 3D",
+      "kind": "3D rig/walk",
+      "version": "masculine walk default",
+      "status": "APPROVED",
+      "repo_path": "spawn/quality/walkmasc-capecloth-frontfix/",
+      "views": [
+        "3D turntable"
+      ],
+      "view_note": "Real 3D rig; 2D-is-2D/3D-is-3D, never flat-angle 3D as 2D.",
+      "notes": "Masculine walk APPROVED PERFECT, new default 3D. Cape colliders. Episode 1 fighter."
+    },
+    {
+      "id": "stock-pantera-design-v001",
+      "category": "characters",
+      "character": "Pantera",
+      "kind": "character design",
+      "version": "design approved",
+      "status": "APPROVED",
+      "repo_path": "characters/pantera/",
+      "views": [
+        "fv",
+        "34",
+        "sv",
+        "34bv",
+        "bv"
+      ],
+      "view_note": "Design master for both 3D show rig and any 2D reference.",
+      "notes": "Pantera design APPROVED. Exact pants approved on 3D show rig."
+    },
+    {
+      "id": "stock-pantera-3d-show-rig-v001",
+      "category": "characters",
+      "character": "Pantera 3D",
+      "kind": "3D show rig",
+      "version": "show rig (round8 line)",
+      "status": "APPROVED",
+      "repo_path": "characters/pantera/show-rig/",
+      "views": [
+        "3D turntable"
+      ],
+      "view_note": "Real 3D rig. Episode 1 fighter.",
+      "notes": "Show default. Facing/throws standard: Pantera throws approved perfect in Western Heart context; keep model clean through every animation."
+    },
+    {
+      "id": "stock-pantera-2d-pieces-v001",
+      "category": "characters",
+      "character": "Pantera 2D",
+      "kind": "2D clean-alpha pieces",
+      "version": "clean-alpha Dec20",
+      "status": "NOT APPROVED",
+      "repo_path": "production/universal-rig-8dir/clean-alpha-dec20/ (pantera-2d, 600 pieces)",
+      "views": [
+        "spherical-40"
+      ],
+      "view_note": "40 spherical cells (pitch rows x yaw) where built; see clean-alpha / clean-FLA registries",
+      "notes": "Reference/move material only. The 2D-rig Cape vs Pantera cut is NOT Episode 1 and must never be built/presented as the episode."
+    },
+    {
+      "id": "stock-jerome-rig-v003",
+      "category": "characters",
+      "character": "Jerome",
+      "kind": "2D rig",
+      "version": "v3",
+      "status": "NOT APPROVED",
+      "repo_path": "production/characters/jerome/rig-v3/",
+      "views": [
+        "fv",
+        "34",
+        "sv",
+        "34bv",
+        "bv",
+        "spherical-40"
+      ],
+      "view_note": "40 spherical cells (pitch rows x yaw) where built; see clean-alpha / clean-FLA registries",
+      "notes": "Pending owner verdict (no-crop, wrist standard). v1 SUPERSEDED."
+    },
+    {
+      "id": "stock-cold-open-pensive-window-v006",
+      "category": "backgrounds",
+      "character": null,
+      "kind": "cold-open scene/BG base",
+      "version": "v6",
+      "status": "APPROVED",
+      "repo_path": "production/cold-open-pensive-window/scene-upgraded-v6/",
+      "views": [
+        "house exterior",
+        "purple room / pensive window"
+      ],
+      "view_note": "BG cards by location/angle/time; see backgrounds README.",
+      "notes": "Pensive Window v6 APPROVED base. Title-card fade cut is a separate NOT APPROVED entry. Builder script gap noted in repo index: video is in repo (chunked), exact regeneration needs builder landed/rebuilt."
+    },
+    {
+      "id": "stock-cold-open-titlecard-fade-v001",
+      "category": "backgrounds",
+      "character": null,
+      "kind": "cold-open variant cut",
+      "version": "title-card fade",
+      "status": "NOT APPROVED",
+      "repo_path": "production/cold-open-pensive-window/scene-titlecard-fade/",
+      "views": [
+        "house exterior"
+      ],
+      "view_note": "Variant of v6.",
+      "notes": "Pending verdict; v6 remains the approved base."
+    },
+    {
+      "id": "stock-environments-registry-v001",
+      "category": "backgrounds",
+      "character": null,
+      "kind": "environments registry",
+      "version": "Dec21 studio registry",
+      "status": "NOT APPROVED",
+      "repo_path": "library/backgrounds/ (this studio system; cards referenced, not copied)",
+      "views": [
+        "house exterior",
+        "purple room",
+        "temple arena 3D",
+        "2D parking lot"
+      ],
+      "view_note": "One card per location/angle/time-of-day; sourcing decided at breakdown.",
+      "notes": "Registry itself pending owner verdict. Locations: cold-open house exterior + purple room (v6), Ep1 3D temple arena (both-3D fight, health bars), 2D parking lot (BROTHERMAN). Arena .blend + V18 builder still owed by before-cut lane - named gap, not a reason to substitute procedural shapes."
+    },
+    {
+      "id": "stock-temple-arena-3d-v001",
+      "category": "backgrounds",
+      "character": null,
+      "kind": "3D arena environment",
+      "version": "Ep1 V18 arena",
+      "status": "NOT APPROVED",
+      "repo_path": "production/ep01-immortal-qombat/landing-v18/ (arena .blend owed)",
+      "views": [
+        "3D arena, fight camera"
+      ],
+      "view_note": "Real 3D environment for real 3D fighters; never a flat card passed as 3D.",
+      "notes": "In official V18 cut from 81.04s. Arena .blend still owed; until it lands, V18 plate is the reference and no procedural stand-in replaces it."
+    },
+    {
+      "id": "stock-clean-alpha-pieces-v001",
+      "category": "props",
+      "character": null,
+      "kind": "clean-alpha anatomical pieces (all cast)",
+      "version": "Dec20 gate-pass",
+      "status": "NOT APPROVED",
+      "repo_path": "production/universal-rig-8dir/clean-alpha-dec20/",
+      "views": [
+        "spherical-40 per character"
+      ],
+      "view_note": "8 characters x 40 cells; 4,817 pieces total.",
+      "notes": "Gate-pass extraction (coverage min 0.954-0.994 by character, mean 0.988-0.999; owed pieces: cape-jones 15, velvet 7, roxie 1, others 0). Pending owner verdict as a set; individual approved rigs above remain the canon bases. Supersedes triangle-partition spherical pieces."
+    },
+    {
+      "id": "stock-clean-fla-pieces-v001",
+      "category": "props",
+      "character": null,
+      "kind": "clean FLA-style socket pieces (all cast)",
+      "version": "Dec20",
+      "status": "NOT APPROVED",
+      "repo_path": "production/universal-rig-8dir/clean-fla-giga-dec20/",
+      "views": [
+        "spherical-40 per character"
+      ],
+      "view_note": "40 cells x 15 anatomical socket pieces + cloth/hair remainder; 5,108 pieces.",
+      "notes": "Method: measured landmarks, rounded capsule socket pieces extended past joints, underlap hidden by z-order, border alpha 0. NO voronoi/triangle/band/square/procedural cuts - banned shortcuts, gate-enforced."
+    },
+    {
+      "id": "stock-spherical-triangle-pieces-v001",
+      "category": "props",
+      "character": null,
+      "kind": "triangle-partition pieces",
+      "version": "Dec20 early",
+      "status": "SUPERSEDED",
+      "repo_path": "production/universal-rig-8dir/spherical-fla-pieces-dec20/",
+      "views": [
+        "spherical-40"
+      ],
+      "view_note": "Superseded by clean-alpha.",
+      "notes": "SUPERSEDED. Never use as base; segmentation-partition triangle cuts are a banned shortcut."
+    },
+    {
+      "id": "stock-cape-cloth-effect-v001",
+      "category": "effects",
+      "character": "Cape Jones",
+      "kind": "cape cloth / top-layer cape",
+      "version": "cape top layer",
+      "status": "APPROVED",
+      "repo_path": "spawn/quality/walkmasc-capecloth-frontfix/ (3D cape colliders) + 2D cape top-layer pieces in clean-alpha cape-jones set",
+      "views": [
+        "fv",
+        "34",
+        "sv",
+        "34bv",
+        "bv",
+        "3D"
+      ],
+      "view_note": "Cape renders as top layer in 2D; cloth collision in 3D.",
+      "notes": "Cape top layer law. No body/leg clipping through cape."
+    },
+    {
+      "id": "stock-chowder-pattern-effect-v001",
+      "category": "effects",
+      "character": "Velvet/Roxie/Sable",
+      "kind": "locked pattern fill (moving matte)",
+      "version": "identity-locked",
+      "status": "APPROVED",
+      "repo_path": "production/cold-open-pensive-window/rigs-golden/ (velvet/roxie/sable pattern comps)",
+      "views": [
+        "fv",
+        "34",
+        "sv",
+        "34bv",
+        "bv"
+      ],
+      "view_note": "Pattern is a swap/matte comp per view.",
+      "notes": "Outfit pattern moves like Chowder: character as moving matte, pattern locked to screen/identity, never static texture glued to cloth."
+    },
+    {
+      "id": "stock-walk-cycle-cape-3d-v001",
+      "category": "cycles",
+      "character": "Cape Jones 3D",
+      "kind": "walk cycle",
+      "version": "masculine walk",
+      "status": "APPROVED",
+      "repo_path": "spawn/quality/walkmasc-capecloth-frontfix/",
+      "views": [
+        "3D"
+      ],
+      "view_note": "Facing == velocity direction, gate-asserted per frame.",
+      "notes": "APPROVED PERFECT default. Walk facing/camera standard applies to every model/scene."
+    },
+    {
+      "id": "stock-dance-cycles-dancers-v001",
+      "category": "cycles",
+      "character": "Velvet/Roxie/Sable",
+      "kind": "dance cycles",
+      "version": "golden dance",
+      "status": "APPROVED",
+      "repo_path": "production/cold-open-pensive-window/rigs-golden/ + timeline-projects/projects/all-three-dance/",
+      "views": [
+        "fv",
+        "34",
+        "sv",
+        "34bv",
+        "bv"
+      ],
+      "view_note": "Cycles are library assets, reused and tweaked (head direction, lip-sync), never raw-dropped.",
+      "notes": "Dance approved; the all-three-dance CUT is NOT APPROVED pending verdict (cut status lives in timeline-projects, cycle status here)."
+    },
+    {
+      "id": "stock-blink-mouth-hand-libraries-v001",
+      "category": "cycles",
+      "character": "all cast",
+      "kind": "numbered hand/mouth/pose/blink libraries",
+      "version": "studio standard Dec21",
+      "status": "NOT APPROVED",
+      "repo_path": "library/characters/<char>/ (per-character swap libraries; build from approved rigs)",
+      "views": [
+        "fv",
+        "34",
+        "sv",
+        "34bv",
+        "bv"
+      ],
+      "view_note": "Expression is a swap library, not redraws. Numbered, named, never Symbol N.",
+      "notes": "System entry pending verdict: every character folder must carry hand/mouth/eyes/pose swap sets per view as material lands. Special poses designed once, added to library, reused forever."
+    }
+  ]
+}

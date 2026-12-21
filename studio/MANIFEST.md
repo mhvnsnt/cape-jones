@@ -1,0 +1,49 @@
+# Manifest - cape-studio-system-dec21
+
+- `README.md`
+- `STUDIO-PIPELINE.md`
+- `episodes/ep01-immortal-qombat/README.md`
+- `episodes/ep01-immortal-qombat/boards/README.md`
+- `episodes/ep01-immortal-qombat/comp/README.md`
+- `episodes/ep01-immortal-qombat/layout/CJ-EP01-layout-pack-v018.json`
+- `episodes/ep01-immortal-qombat/layout/CJ-EP01-layout-pack-v018.md`
+- `episodes/ep01-immortal-qombat/layout/README.md`
+- `episodes/ep01-immortal-qombat/layout/layout-pack-template.json`
+- `episodes/ep01-immortal-qombat/layout/layout-pack-template.md`
+- `episodes/ep01-immortal-qombat/renders/README.md`
+- `episodes/ep01-immortal-qombat/scenes/README.md`
+- `episodes/ep01-immortal-qombat/script/README.md`
+- `library/backgrounds/README.md`
+- `library/backgrounds/parking-lot-2d/README.md`
+- `library/backgrounds/pensive-window-house/README.md`
+- `library/backgrounds/purple-room/README.md`
+- `library/backgrounds/temple-arena-3d/README.md`
+- `library/characters/README.md`
+- `library/characters/afrobeatz/README.md`
+- `library/characters/brotherman/README.md`
+- `library/characters/cape-jones-2d/README.md`
+- `library/characters/cape-jones-3d/README.md`
+- `library/characters/jerome/README.md`
+- `library/characters/pantera/README.md`
+- `library/characters/roxie/README.md`
+- `library/characters/sable/README.md`
+- `library/characters/velvet/README.md`
+- `library/cycles/README.md`
+- `library/effects/README.md`
+- `library/library-index.json`
+- `library/props/README.md`
+- `proof/gate-results.md`
+- `proof/studio-system-proof.jpg`
+- `tools/README.md`
+- `tools/fixtures/fail/CJ-EP01-SC004-layout-v018 (8).txt`
+- `tools/fixtures/fail/Layer 1.txt`
+- `tools/fixtures/fail/README.md`
+- `tools/fixtures/fail/Symbol 12.txt`
+- `tools/fixtures/fail/scene-final.txt`
+- `tools/fixtures/fail/stock-roxie-fv-head-c-v001.txt`
+- `tools/fixtures/fail/stock-sable-head.txt`
+- `tools/fixtures/fail/stock-velvet-fv-head-c-v001 copy.txt`
+- `tools/fixtures/pass/CJ-EP01-SC004-layout-v018.txt`
+- `tools/fixtures/pass/README.md`
+- `tools/fixtures/pass/stock-brotherman-fv-head-c-v016.txt`
+- `tools/studio_naming_gate.py`

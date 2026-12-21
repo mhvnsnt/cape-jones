@@ -411,3 +411,15 @@ internal structure studied (names/structure only, study-only, local swept);
 gap-fill manifest variant discipline. Still unstudied: 43.52GB full pull,
 Foster's other releases/FLA geometry, Smiling Friends no material held
 (internet only). NOT APPROVED pending owner verdict.
+
+## STUDIO SYSTEM + ACTUAL GIGA INTERNALS (Dec 21 13:43 CST owner order)
+Actual rigs/backgrounds parsed: Gumball stock puppet + 2 scene FLAs + Foster's
+OLE rig, measured numbers in `docs/studio-dec21/GIGA-ACTUAL-RIG-BG-INTERNALS-DEC21.md`
+(almost no tweens, 100% graphic pose banks, 15-layer sandwich puppet, joint-origin
+pivots, scene rack, single-plate BG, label-indexed banks). Internet gaps filled
+`docs/studio-dec21/RESEARCH-ADDITIONS.md`. Combined list
+`docs/studio-dec21/STUDIO-LIST-AND-BUILD-DEC21.md`.
+Built `studio/` at repo root: library/ stock index 28 entries (17 APPROVED),
+episodes/ep01-immortal-qombat/ layout pack v018 for official V18 both-3D cut,
+tools/studio_naming_gate.py PASS studio / FAIL fixture, STUDIO-PIPELINE.md.
+Study-only, references only, no media copied. NOT APPROVED pending owner verdict.
