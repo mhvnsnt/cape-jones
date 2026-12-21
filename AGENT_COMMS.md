@@ -272,3 +272,5 @@ units+pivots, 24 GP GUIDE overlays, contact/zoom/GP/head-strip proof,
 turntable+head-turn video, gate JSON). Back v1 knee-pads-on-cape rejected
 and regenerated before landing. Status NOT APPROVED pending owner verdict;
 previous cape-jones 8dir pack SUPERSEDED, approved front rig unchanged.
+
+- BROTHERMAN universal-8dir-v2 CORRECTED Dec20 19:41 CST: owner rejected v1 as slop/guessing (3Q-front sliced/pointy tank, detached arm notch, near-profile head, proportion drift; 3Q-back giant near arm; back crown ring; mirrors inherited). v1 SUPERSEDED. v2 whole-figure method: clean existing 3Q-front + back whole figures eye-checked standalone and used; missing 3Q-back generated ONE whole figure identity-locked from approved front/side, eye-checked before cutting; front v16 + side-right v8 APPROVED unchanged; left dirs baked vertical-axis mirrors, 3Q-front-left text readable; anatomical segmentation pieces, dual GP overlays GUIDE, canonical height/baseline all 8 deviation 0%, junction coverage 100%, border0 gate PASS. New dirs NOT APPROVED pending verdict. Path production/2d-parking-lot/brotherman-fla/universal-8dir-v2/

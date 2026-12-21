@@ -157,3 +157,5 @@ units+pivots, 24 GP GUIDE overlays, contact/zoom/GP/head-strip proof,
 turntable+head-turn video, gate JSON). Back v1 knee-pads-on-cape rejected
 and regenerated before landing. Status NOT APPROVED pending owner verdict;
 previous cape-jones 8dir pack SUPERSEDED, approved front rig unchanged.
+
+- BROTHERMAN universal-8dir-v2 8-direction rig (Dec20 19:41 CST): v1 REJECTED by owner as slop, SUPERSEDED. Front v16 APPROVED, side-right v8 APPROVED perfect, both unchanged; 3Q-front-right/back clean existing whole figures, 3Q-back-right generated whole-figure reference, left dirs baked vertical-axis mirrors (text readable) — all new dirs NOT APPROVED pending owner verdict.
