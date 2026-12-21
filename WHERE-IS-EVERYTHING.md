@@ -315,3 +315,5 @@ per-piece offset registry owed, clean-FLA pack landing rate windows.
 NOT APPROVED pending owner verdict.
 
 - Roxie/Sable full-40 default outfit (1/40 each, blocker/spec/gate/charts): `production/universal-rig-8dir/roxie-sable-default40-dec21/`
+
+- Generation model + art style answer: `docs/generation-model-answer-dec21/GENERATION-MODEL-AND-ART-STYLE-ANSWER-DEC21.md`

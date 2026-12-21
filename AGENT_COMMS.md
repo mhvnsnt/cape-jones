@@ -449,3 +449,5 @@ per-piece offset registry owed, clean-FLA pack landing rate windows.
 NOT APPROVED pending owner verdict.
 
 - Roxie/Sable full-40 default outfit Dec21 15:11 CST: default 1/40 each, 39 missing each, one Roxie sheet generation blocked integrity_check_failed, no retry/reword/other-generator route in lane, catsuit separate swap only, spec/gate/charts prepared. Path production/universal-rig-8dir/roxie-sable-default40-dec21/ NOT APPROVED.
+
+- Generation model/art-style answer Dec21 15:23 CST: built-in Muse image tool, weights undisclosed, no same-weights service; style restated every call; ranked routes (ComfyUI FLUX klein on Kaggle / owner sheets / GP hand-author). Docs docs/generation-model-answer-dec21/ NOT APPROVED pending verdict.
