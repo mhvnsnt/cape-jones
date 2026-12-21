@@ -179,3 +179,5 @@ previous cape-jones 8dir pack SUPERSEDED, approved front rig unchanged.
 - Default attire fix + Cape white eyes (charts/gates/cells): `production/universal-rig-8dir/default-attire-fix-dec20/`; law `docs/DEFAULT-ATTIRE-WHITE-EYES-LAW.md`
 
 - BROTHERMAN V8 GATED FIGHT (first build gated before render, guard/jab/flex): `production/universal-rig-8dir/brotherman-v8-gated-fight-dec20/` builder build_gated_fight.py, builds/<key>/ manifests+pieces, renders/brotherman-v8-gated-fight-proof.mp4 Dec 20 2026.
+
+- Roxie/Sable default-attire route audit (1/40 each, blocker/gate/charts): `production/universal-rig-8dir/roxie-sable-default-route-dec20/`
