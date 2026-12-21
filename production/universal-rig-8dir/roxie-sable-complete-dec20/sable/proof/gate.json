@@ -1,0 +1,937 @@
+{
+ "character": "sable",
+ "status": "NOT APPROVED pending owner verdict",
+ "identity": "tan skin, brown wavy shoulder hair, brown eyes, wider hips, shortest, pink platform heels",
+ "outfit_note": "Generated cells wear approved full-coverage spy catsuit (white snow-leopard full bodysuit, outfit swap approved Dec20 16:55) because cold-open-outfit generation was blocked twice; pitch0/front cell is the APPROVED cold-open front exact content, similarity-scaled only to canonical height (thin straps+choker not edited); catsuit level-front alt saved refs/pitch+0_front-catsuit-alt.png. Outfit discontinuity at level-front cell is honest, not hidden.",
+ "cells_total": 40,
+ "cells_present": 40,
+ "cells_missing": 0,
+ "count_explicit": "40/40 present, 0/40 missing",
+ "per_pitch_present": {
+  "+60": 8,
+  "+30": 8,
+  "+0": 8,
+  "-30": 8,
+  "-60": 8
+ },
+ "per_yaw_present": {
+  "front": 5,
+  "3q-front-right": 5,
+  "side-right": 5,
+  "3q-back-right": 5,
+  "back": 5,
+  "3q-back-left": 5,
+  "side-left": 5,
+  "3q-front-left": 5
+ },
+ "border_alpha_all_zero": true,
+ "gp_note": "GP color overlays per cell (outline/inner/shadow/highlight/medial); pose-landmark skeleton not run (rtmlib unavailable in this env), medial axis shown instead",
+ "defects_eye_check": [
+  "sheet1 -60 row rejected (yaw collapsed to front, backs showed face) and replaced by sheet2 -60 row",
+  "+60 side-right reads slightly 3q (face turned toward camera)",
+  "+30 3q-back-right close to full back",
+  "catsuit legs end above ankle on -60 sheet (skin ankles above heels)",
+  "generated identity close but not identical face/hair to approved front; owner verdict needed"
+ ],
+ "cells": [
+  {
+   "cell": "pitch+60_front",
+   "yaw": "front",
+   "yaw_index": 0,
+   "pitch_deg": 60,
+   "present": true,
+   "source": "generated catsuit sheet1 row pitch+60 col front, identity-locked from approved front, eye-checked standalone",
+   "outfit": "spy catsuit full-coverage (approved outfit swap Dec20 16:55)",
+   "file": "cells/pitch+60_front.png",
+   "gp": [
+    "gp/gp-pitch+60_front-full-linework.jpg",
+    "gp/gp-pitch+60_front-combined.jpg"
+   ],
+   "sha256": "6fa8ff6cbff0d338",
+   "size": [
+    762,
+    1016
+   ],
+   "figure_height_px": 1000,
+   "border_alpha_max": 0,
+   "enclosed_transparent_holes_px": []
+  },
+  {
+   "cell": "pitch+60_3q-front-right",
+   "yaw": "3q-front-right",
+   "yaw_index": 1,
+   "pitch_deg": 60,
+   "present": true,
+   "source": "generated catsuit sheet1 row pitch+60 col 3q-front-right, identity-locked from approved front, eye-checked standalone",
+   "outfit": "spy catsuit full-coverage (approved outfit swap Dec20 16:55)",
+   "file": "cells/pitch+60_3q-front-right.png",
+   "gp": [
+    "gp/gp-pitch+60_3q-front-right-full-linework.jpg",
+    "gp/gp-pitch+60_3q-front-right-combined.jpg"
+   ],
+   "sha256": "2a267acfb6ab30a1",
+   "size": [
+    653,
+    1016
+   ],
+   "figure_height_px": 1000,
+   "border_alpha_max": 0,
+   "enclosed_transparent_holes_px": []
+  },
+  {
+   "cell": "pitch+60_side-right",
+   "yaw": "side-right",
+   "yaw_index": 2,
+   "pitch_deg": 60,
+   "present": true,
+   "source": "generated catsuit sheet1 row pitch+60 col side-right, identity-locked from approved front, eye-checked standalone",
+   "outfit": "spy catsuit full-coverage (approved outfit swap Dec20 16:55)",
+   "file": "cells/pitch+60_side-right.png",
+   "gp": [
+    "gp/gp-pitch+60_side-right-full-linework.jpg",
+    "gp/gp-pitch+60_side-right-combined.jpg"
+   ],
+   "sha256": "be4a6b40dd40899c",
+   "size": [
+    515,
+    1016
+   ],
+   "figure_height_px": 1000,
+   "border_alpha_max": 0,
+   "enclosed_transparent_holes_px": []
+  },
+  {
+   "cell": "pitch+60_3q-back-right",
+   "yaw": "3q-back-right",
+   "yaw_index": 3,
+   "pitch_deg": 60,
+   "present": true,
+   "source": "generated catsuit sheet1 row pitch+60 col 3q-back-right, identity-locked from approved front, eye-checked standalone",
+   "outfit": "spy catsuit full-coverage (approved outfit swap Dec20 16:55)",
+   "file": "cells/pitch+60_3q-back-right.png",
+   "gp": [
+    "gp/gp-pitch+60_3q-back-right-full-linework.jpg",
+    "gp/gp-pitch+60_3q-back-right-combined.jpg"
+   ],
+   "sha256": "64e4e07c6be3bd68",
+   "size": [
+    505,
+    1016
+   ],
+   "figure_height_px": 1000,
+   "border_alpha_max": 0,
+   "enclosed_transparent_holes_px": []
+  },
+  {
+   "cell": "pitch+60_back",
+   "yaw": "back",
+   "yaw_index": 4,
+   "pitch_deg": 60,
+   "present": true,
+   "source": "generated catsuit sheet1 row pitch+60 col back, identity-locked from approved front, eye-checked standalone",
+   "outfit": "spy catsuit full-coverage (approved outfit swap Dec20 16:55)",
+   "file": "cells/pitch+60_back.png",
+   "gp": [
+    "gp/gp-pitch+60_back-full-linework.jpg",
+    "gp/gp-pitch+60_back-combined.jpg"
+   ],
+   "sha256": "3ec1a411f4120754",
+   "size": [
+    486,
+    1016
+   ],
+   "figure_height_px": 1000,
+   "border_alpha_max": 0,
+   "enclosed_transparent_holes_px": []
+  },
+  {
+   "cell": "pitch+60_3q-back-left",
+   "yaw": "3q-back-left",
+   "yaw_index": 5,
+   "pitch_deg": 60,
+   "present": true,
+   "source": "baked vertical-axis mirror of 3q-back-right pitch+60, never runtime negative scale",
+   "outfit": "spy catsuit full-coverage (approved outfit swap Dec20 16:55)",
+   "file": "cells/pitch+60_3q-back-left.png",
+   "gp": [
+    "gp/gp-pitch+60_3q-back-left-full-linework.jpg",
+    "gp/gp-pitch+60_3q-back-left-combined.jpg"
+   ],
+   "sha256": "3da1a6c6848be746",
+   "size": [
+    505,
+    1016
+   ],
+   "figure_height_px": 1000,
+   "border_alpha_max": 0,
+   "enclosed_transparent_holes_px": []
+  },
+  {
+   "cell": "pitch+60_side-left",
+   "yaw": "side-left",
+   "yaw_index": 6,
+   "pitch_deg": 60,
+   "present": true,
+   "source": "baked vertical-axis mirror of side-right pitch+60, never runtime negative scale",
+   "outfit": "spy catsuit full-coverage (approved outfit swap Dec20 16:55)",
+   "file": "cells/pitch+60_side-left.png",
+   "gp": [
+    "gp/gp-pitch+60_side-left-full-linework.jpg",
+    "gp/gp-pitch+60_side-left-combined.jpg"
+   ],
+   "sha256": "fd104317d70b6a4e",
+   "size": [
+    515,
+    1016
+   ],
+   "figure_height_px": 1000,
+   "border_alpha_max": 0,
+   "enclosed_transparent_holes_px": []
+  },
+  {
+   "cell": "pitch+60_3q-front-left",
+   "yaw": "3q-front-left",
+   "yaw_index": 7,
+   "pitch_deg": 60,
+   "present": true,
+   "source": "baked vertical-axis mirror of 3q-front-right pitch+60, never runtime negative scale",
+   "outfit": "spy catsuit full-coverage (approved outfit swap Dec20 16:55)",
+   "file": "cells/pitch+60_3q-front-left.png",
+   "gp": [
+    "gp/gp-pitch+60_3q-front-left-full-linework.jpg",
+    "gp/gp-pitch+60_3q-front-left-combined.jpg"
+   ],
+   "sha256": "2772bc98ee168c53",
+   "size": [
+    653,
+    1016
+   ],
+   "figure_height_px": 1000,
+   "border_alpha_max": 0,
+   "enclosed_transparent_holes_px": []
+  },
+  {
+   "cell": "pitch+30_front",
+   "yaw": "front",
+   "yaw_index": 0,
+   "pitch_deg": 30,
+   "present": true,
+   "source": "generated catsuit sheet1 row pitch+30 col front, identity-locked from approved front, eye-checked standalone",
+   "outfit": "spy catsuit full-coverage (approved outfit swap Dec20 16:55)",
+   "file": "cells/pitch+30_front.png",
+   "gp": [
+    "gp/gp-pitch+30_front-full-linework.jpg",
+    "gp/gp-pitch+30_front-combined.jpg"
+   ],
+   "sha256": "462c438bf335f707",
+   "size": [
+    487,
+    1016
+   ],
+   "figure_height_px": 1000,
+   "border_alpha_max": 0,
+   "enclosed_transparent_holes_px": []
+  },
+  {
+   "cell": "pitch+30_3q-front-right",
+   "yaw": "3q-front-right",
+   "yaw_index": 1,
+   "pitch_deg": 30,
+   "present": true,
+   "source": "generated catsuit sheet1 row pitch+30 col 3q-front-right, identity-locked from approved front, eye-checked standalone",
+   "outfit": "spy catsuit full-coverage (approved outfit swap Dec20 16:55)",
+   "file": "cells/pitch+30_3q-front-right.png",
+   "gp": [
+    "gp/gp-pitch+30_3q-front-right-full-linework.jpg",
+    "gp/gp-pitch+30_3q-front-right-combined.jpg"
+   ],
+   "sha256": "1bc7611ef44120fa",
+   "size": [
+    395,
+    1016
+   ],
+   "figure_height_px": 1000,
+   "border_alpha_max": 0,
+   "enclosed_transparent_holes_px": []
+  },
+  {
+   "cell": "pitch+30_side-right",
+   "yaw": "side-right",
+   "yaw_index": 2,
+   "pitch_deg": 30,
+   "present": true,
+   "source": "generated catsuit sheet1 row pitch+30 col side-right, identity-locked from approved front, eye-checked standalone",
+   "outfit": "spy catsuit full-coverage (approved outfit swap Dec20 16:55)",
+   "file": "cells/pitch+30_side-right.png",
+   "gp": [
+    "gp/gp-pitch+30_side-right-full-linework.jpg",
+    "gp/gp-pitch+30_side-right-combined.jpg"
+   ],
+   "sha256": "83e463819eb364f8",
+   "size": [
+    247,
+    1016
+   ],
+   "figure_height_px": 1000,
+   "border_alpha_max": 0,
+   "enclosed_transparent_holes_px": []
+  },
+  {
+   "cell": "pitch+30_3q-back-right",
+   "yaw": "3q-back-right",
+   "yaw_index": 3,
+   "pitch_deg": 30,
+   "present": true,
+   "source": "generated catsuit sheet1 row pitch+30 col 3q-back-right, identity-locked from approved front, eye-checked standalone",
+   "outfit": "spy catsuit full-coverage (approved outfit swap Dec20 16:55)",
+   "file": "cells/pitch+30_3q-back-right.png",
+   "gp": [
+    "gp/gp-pitch+30_3q-back-right-full-linework.jpg",
+    "gp/gp-pitch+30_3q-back-right-combined.jpg"
+   ],
+   "sha256": "b2b53ae6bedb6fc5",
+   "size": [
+    356,
+    1016
+   ],
+   "figure_height_px": 1000,
+   "border_alpha_max": 0,
+   "enclosed_transparent_holes_px": []
+  },
+  {
+   "cell": "pitch+30_back",
+   "yaw": "back",
+   "yaw_index": 4,
+   "pitch_deg": 30,
+   "present": true,
+   "source": "generated catsuit sheet1 row pitch+30 col back, identity-locked from approved front, eye-checked standalone",
+   "outfit": "spy catsuit full-coverage (approved outfit swap Dec20 16:55)",
+   "file": "cells/pitch+30_back.png",
+   "gp": [
+    "gp/gp-pitch+30_back-full-linework.jpg",
+    "gp/gp-pitch+30_back-combined.jpg"
+   ],
+   "sha256": "c1479e2cc5c1c93b",
+   "size": [
+    403,
+    1016
+   ],
+   "figure_height_px": 1000,
+   "border_alpha_max": 0,
+   "enclosed_transparent_holes_px": []
+  },
+  {
+   "cell": "pitch+30_3q-back-left",
+   "yaw": "3q-back-left",
+   "yaw_index": 5,
+   "pitch_deg": 30,
+   "present": true,
+   "source": "baked vertical-axis mirror of 3q-back-right pitch+30, never runtime negative scale",
+   "outfit": "spy catsuit full-coverage (approved outfit swap Dec20 16:55)",
+   "file": "cells/pitch+30_3q-back-left.png",
+   "gp": [
+    "gp/gp-pitch+30_3q-back-left-full-linework.jpg",
+    "gp/gp-pitch+30_3q-back-left-combined.jpg"
+   ],
+   "sha256": "539a0950f881826f",
+   "size": [
+    356,
+    1016
+   ],
+   "figure_height_px": 1000,
+   "border_alpha_max": 0,
+   "enclosed_transparent_holes_px": []
+  },
+  {
+   "cell": "pitch+30_side-left",
+   "yaw": "side-left",
+   "yaw_index": 6,
+   "pitch_deg": 30,
+   "present": true,
+   "source": "baked vertical-axis mirror of side-right pitch+30, never runtime negative scale",
+   "outfit": "spy catsuit full-coverage (approved outfit swap Dec20 16:55)",
+   "file": "cells/pitch+30_side-left.png",
+   "gp": [
+    "gp/gp-pitch+30_side-left-full-linework.jpg",
+    "gp/gp-pitch+30_side-left-combined.jpg"
+   ],
+   "sha256": "b8d1698ddecce1a6",
+   "size": [
+    247,
+    1016
+   ],
+   "figure_height_px": 1000,
+   "border_alpha_max": 0,
+   "enclosed_transparent_holes_px": []
+  },
+  {
+   "cell": "pitch+30_3q-front-left",
+   "yaw": "3q-front-left",
+   "yaw_index": 7,
+   "pitch_deg": 30,
+   "present": true,
+   "source": "baked vertical-axis mirror of 3q-front-right pitch+30, never runtime negative scale",
+   "outfit": "spy catsuit full-coverage (approved outfit swap Dec20 16:55)",
+   "file": "cells/pitch+30_3q-front-left.png",
+   "gp": [
+    "gp/gp-pitch+30_3q-front-left-full-linework.jpg",
+    "gp/gp-pitch+30_3q-front-left-combined.jpg"
+   ],
+   "sha256": "212e4dbb01adbb32",
+   "size": [
+    395,
+    1016
+   ],
+   "figure_height_px": 1000,
+   "border_alpha_max": 0,
+   "enclosed_transparent_holes_px": []
+  },
+  {
+   "cell": "pitch+0_front",
+   "yaw": "front",
+   "yaw_index": 0,
+   "pitch_deg": 0,
+   "present": true,
+   "source": "APPROVED cold-open front exact content, similarity-scaled only to canonical height (cold-open outfit, thin straps+choker); catsuit level-front alt in refs/pitch+0_front-catsuit-alt.png",
+   "outfit": "cold-open approved exact",
+   "file": "cells/pitch+0_front.png",
+   "gp": [
+    "gp/gp-pitch+0_front-full-linework.jpg",
+    "gp/gp-pitch+0_front-combined.jpg"
+   ],
+   "sha256": "22a6e98d1aac2ec0",
+   "size": [
+    422,
+    1016
+   ],
+   "figure_height_px": 1000,
+   "border_alpha_max": 0,
+   "enclosed_transparent_holes_px": [
+    23,
+    15,
+    8,
+    8,
+    6,
+    4,
+    4,
+    3
+   ]
+  },
+  {
+   "cell": "pitch+0_3q-front-right",
+   "yaw": "3q-front-right",
+   "yaw_index": 1,
+   "pitch_deg": 0,
+   "present": true,
+   "source": "generated catsuit sheet1 row pitch+0 col 3q-front-right, identity-locked from approved front, eye-checked standalone",
+   "outfit": "spy catsuit full-coverage (approved outfit swap Dec20 16:55)",
+   "file": "cells/pitch+0_3q-front-right.png",
+   "gp": [
+    "gp/gp-pitch+0_3q-front-right-full-linework.jpg",
+    "gp/gp-pitch+0_3q-front-right-combined.jpg"
+   ],
+   "sha256": "7a5418b7f96a843a",
+   "size": [
+    396,
+    1016
+   ],
+   "figure_height_px": 1000,
+   "border_alpha_max": 0,
+   "enclosed_transparent_holes_px": []
+  },
+  {
+   "cell": "pitch+0_side-right",
+   "yaw": "side-right",
+   "yaw_index": 2,
+   "pitch_deg": 0,
+   "present": true,
+   "source": "generated catsuit sheet1 row pitch+0 col side-right, identity-locked from approved front, eye-checked standalone",
+   "outfit": "spy catsuit full-coverage (approved outfit swap Dec20 16:55)",
+   "file": "cells/pitch+0_side-right.png",
+   "gp": [
+    "gp/gp-pitch+0_side-right-full-linework.jpg",
+    "gp/gp-pitch+0_side-right-combined.jpg"
+   ],
+   "sha256": "c58d127ebe172389",
+   "size": [
+    234,
+    1016
+   ],
+   "figure_height_px": 1000,
+   "border_alpha_max": 0,
+   "enclosed_transparent_holes_px": []
+  },
+  {
+   "cell": "pitch+0_3q-back-right",
+   "yaw": "3q-back-right",
+   "yaw_index": 3,
+   "pitch_deg": 0,
+   "present": true,
+   "source": "generated catsuit sheet1 row pitch+0 col 3q-back-right, identity-locked from approved front, eye-checked standalone",
+   "outfit": "spy catsuit full-coverage (approved outfit swap Dec20 16:55)",
+   "file": "cells/pitch+0_3q-back-right.png",
+   "gp": [
+    "gp/gp-pitch+0_3q-back-right-full-linework.jpg",
+    "gp/gp-pitch+0_3q-back-right-combined.jpg"
+   ],
+   "sha256": "637e75ca99352a4b",
+   "size": [
+    400,
+    1016
+   ],
+   "figure_height_px": 1000,
+   "border_alpha_max": 0,
+   "enclosed_transparent_holes_px": []
+  },
+  {
+   "cell": "pitch+0_back",
+   "yaw": "back",
+   "yaw_index": 4,
+   "pitch_deg": 0,
+   "present": true,
+   "source": "generated catsuit sheet1 row pitch+0 col back, identity-locked from approved front, eye-checked standalone",
+   "outfit": "spy catsuit full-coverage (approved outfit swap Dec20 16:55)",
+   "file": "cells/pitch+0_back.png",
+   "gp": [
+    "gp/gp-pitch+0_back-full-linework.jpg",
+    "gp/gp-pitch+0_back-combined.jpg"
+   ],
+   "sha256": "a4796b24d325c38b",
+   "size": [
+    403,
+    1016
+   ],
+   "figure_height_px": 1000,
+   "border_alpha_max": 0,
+   "enclosed_transparent_holes_px": []
+  },
+  {
+   "cell": "pitch+0_3q-back-left",
+   "yaw": "3q-back-left",
+   "yaw_index": 5,
+   "pitch_deg": 0,
+   "present": true,
+   "source": "baked vertical-axis mirror of 3q-back-right pitch+0, never runtime negative scale",
+   "outfit": "spy catsuit full-coverage (approved outfit swap Dec20 16:55)",
+   "file": "cells/pitch+0_3q-back-left.png",
+   "gp": [
+    "gp/gp-pitch+0_3q-back-left-full-linework.jpg",
+    "gp/gp-pitch+0_3q-back-left-combined.jpg"
+   ],
+   "sha256": "538f906542b5ae6e",
+   "size": [
+    400,
+    1016
+   ],
+   "figure_height_px": 1000,
+   "border_alpha_max": 0,
+   "enclosed_transparent_holes_px": []
+  },
+  {
+   "cell": "pitch+0_side-left",
+   "yaw": "side-left",
+   "yaw_index": 6,
+   "pitch_deg": 0,
+   "present": true,
+   "source": "baked vertical-axis mirror of side-right pitch+0, never runtime negative scale",
+   "outfit": "spy catsuit full-coverage (approved outfit swap Dec20 16:55)",
+   "file": "cells/pitch+0_side-left.png",
+   "gp": [
+    "gp/gp-pitch+0_side-left-full-linework.jpg",
+    "gp/gp-pitch+0_side-left-combined.jpg"
+   ],
+   "sha256": "bc9320c712bf73d1",
+   "size": [
+    234,
+    1016
+   ],
+   "figure_height_px": 1000,
+   "border_alpha_max": 0,
+   "enclosed_transparent_holes_px": []
+  },
+  {
+   "cell": "pitch+0_3q-front-left",
+   "yaw": "3q-front-left",
+   "yaw_index": 7,
+   "pitch_deg": 0,
+   "present": true,
+   "source": "baked vertical-axis mirror of 3q-front-right pitch+0, never runtime negative scale",
+   "outfit": "spy catsuit full-coverage (approved outfit swap Dec20 16:55)",
+   "file": "cells/pitch+0_3q-front-left.png",
+   "gp": [
+    "gp/gp-pitch+0_3q-front-left-full-linework.jpg",
+    "gp/gp-pitch+0_3q-front-left-combined.jpg"
+   ],
+   "sha256": "a9b5029d5334e174",
+   "size": [
+    396,
+    1016
+   ],
+   "figure_height_px": 1000,
+   "border_alpha_max": 0,
+   "enclosed_transparent_holes_px": []
+  },
+  {
+   "cell": "pitch-30_front",
+   "yaw": "front",
+   "yaw_index": 0,
+   "pitch_deg": -30,
+   "present": true,
+   "source": "generated catsuit sheet1 row pitch-30 col front, identity-locked from approved front, eye-checked standalone",
+   "outfit": "spy catsuit full-coverage (approved outfit swap Dec20 16:55)",
+   "file": "cells/pitch-30_front.png",
+   "gp": [
+    "gp/gp-pitch-30_front-full-linework.jpg",
+    "gp/gp-pitch-30_front-combined.jpg"
+   ],
+   "sha256": "695a4dce5c3ed017",
+   "size": [
+    438,
+    1016
+   ],
+   "figure_height_px": 1000,
+   "border_alpha_max": 0,
+   "enclosed_transparent_holes_px": []
+  },
+  {
+   "cell": "pitch-30_3q-front-right",
+   "yaw": "3q-front-right",
+   "yaw_index": 1,
+   "pitch_deg": -30,
+   "present": true,
+   "source": "generated catsuit sheet1 row pitch-30 col 3q-front-right, identity-locked from approved front, eye-checked standalone",
+   "outfit": "spy catsuit full-coverage (approved outfit swap Dec20 16:55)",
+   "file": "cells/pitch-30_3q-front-right.png",
+   "gp": [
+    "gp/gp-pitch-30_3q-front-right-full-linework.jpg",
+    "gp/gp-pitch-30_3q-front-right-combined.jpg"
+   ],
+   "sha256": "83e392278fbd982c",
+   "size": [
+    412,
+    1016
+   ],
+   "figure_height_px": 1000,
+   "border_alpha_max": 0,
+   "enclosed_transparent_holes_px": []
+  },
+  {
+   "cell": "pitch-30_side-right",
+   "yaw": "side-right",
+   "yaw_index": 2,
+   "pitch_deg": -30,
+   "present": true,
+   "source": "generated catsuit sheet1 row pitch-30 col side-right, identity-locked from approved front, eye-checked standalone",
+   "outfit": "spy catsuit full-coverage (approved outfit swap Dec20 16:55)",
+   "file": "cells/pitch-30_side-right.png",
+   "gp": [
+    "gp/gp-pitch-30_side-right-full-linework.jpg",
+    "gp/gp-pitch-30_side-right-combined.jpg"
+   ],
+   "sha256": "eeec9e8374dcd02b",
+   "size": [
+    306,
+    1016
+   ],
+   "figure_height_px": 1000,
+   "border_alpha_max": 0,
+   "enclosed_transparent_holes_px": []
+  },
+  {
+   "cell": "pitch-30_3q-back-right",
+   "yaw": "3q-back-right",
+   "yaw_index": 3,
+   "pitch_deg": -30,
+   "present": true,
+   "source": "generated catsuit sheet1 row pitch-30 col 3q-back-right, identity-locked from approved front, eye-checked standalone",
+   "outfit": "spy catsuit full-coverage (approved outfit swap Dec20 16:55)",
+   "file": "cells/pitch-30_3q-back-right.png",
+   "gp": [
+    "gp/gp-pitch-30_3q-back-right-full-linework.jpg",
+    "gp/gp-pitch-30_3q-back-right-combined.jpg"
+   ],
+   "sha256": "12d01fb984980aa0",
+   "size": [
+    393,
+    1016
+   ],
+   "figure_height_px": 1000,
+   "border_alpha_max": 0,
+   "enclosed_transparent_holes_px": []
+  },
+  {
+   "cell": "pitch-30_back",
+   "yaw": "back",
+   "yaw_index": 4,
+   "pitch_deg": -30,
+   "present": true,
+   "source": "generated catsuit sheet1 row pitch-30 col back, identity-locked from approved front, eye-checked standalone",
+   "outfit": "spy catsuit full-coverage (approved outfit swap Dec20 16:55)",
+   "file": "cells/pitch-30_back.png",
+   "gp": [
+    "gp/gp-pitch-30_back-full-linework.jpg",
+    "gp/gp-pitch-30_back-combined.jpg"
+   ],
+   "sha256": "bb593a0098475f6b",
+   "size": [
+    403,
+    1016
+   ],
+   "figure_height_px": 1000,
+   "border_alpha_max": 0,
+   "enclosed_transparent_holes_px": []
+  },
+  {
+   "cell": "pitch-30_3q-back-left",
+   "yaw": "3q-back-left",
+   "yaw_index": 5,
+   "pitch_deg": -30,
+   "present": true,
+   "source": "baked vertical-axis mirror of 3q-back-right pitch-30, never runtime negative scale",
+   "outfit": "spy catsuit full-coverage (approved outfit swap Dec20 16:55)",
+   "file": "cells/pitch-30_3q-back-left.png",
+   "gp": [
+    "gp/gp-pitch-30_3q-back-left-full-linework.jpg",
+    "gp/gp-pitch-30_3q-back-left-combined.jpg"
+   ],
+   "sha256": "3708ffa2473263df",
+   "size": [
+    393,
+    1016
+   ],
+   "figure_height_px": 1000,
+   "border_alpha_max": 0,
+   "enclosed_transparent_holes_px": []
+  },
+  {
+   "cell": "pitch-30_side-left",
+   "yaw": "side-left",
+   "yaw_index": 6,
+   "pitch_deg": -30,
+   "present": true,
+   "source": "baked vertical-axis mirror of side-right pitch-30, never runtime negative scale",
+   "outfit": "spy catsuit full-coverage (approved outfit swap Dec20 16:55)",
+   "file": "cells/pitch-30_side-left.png",
+   "gp": [
+    "gp/gp-pitch-30_side-left-full-linework.jpg",
+    "gp/gp-pitch-30_side-left-combined.jpg"
+   ],
+   "sha256": "149e4fca7ef622f1",
+   "size": [
+    306,
+    1016
+   ],
+   "figure_height_px": 1000,
+   "border_alpha_max": 0,
+   "enclosed_transparent_holes_px": []
+  },
+  {
+   "cell": "pitch-30_3q-front-left",
+   "yaw": "3q-front-left",
+   "yaw_index": 7,
+   "pitch_deg": -30,
+   "present": true,
+   "source": "baked vertical-axis mirror of 3q-front-right pitch-30, never runtime negative scale",
+   "outfit": "spy catsuit full-coverage (approved outfit swap Dec20 16:55)",
+   "file": "cells/pitch-30_3q-front-left.png",
+   "gp": [
+    "gp/gp-pitch-30_3q-front-left-full-linework.jpg",
+    "gp/gp-pitch-30_3q-front-left-combined.jpg"
+   ],
+   "sha256": "e58e795269165ebf",
+   "size": [
+    412,
+    1016
+   ],
+   "figure_height_px": 1000,
+   "border_alpha_max": 0,
+   "enclosed_transparent_holes_px": []
+  },
+  {
+   "cell": "pitch-60_front",
+   "yaw": "front",
+   "yaw_index": 0,
+   "pitch_deg": -60,
+   "present": true,
+   "source": "generated catsuit sheet2 pitch-60 row col front (sheet1 -60 row rejected, yaw collapsed), eye-checked standalone",
+   "outfit": "spy catsuit full-coverage (approved outfit swap Dec20 16:55)",
+   "file": "cells/pitch-60_front.png",
+   "gp": [
+    "gp/gp-pitch-60_front-full-linework.jpg",
+    "gp/gp-pitch-60_front-combined.jpg"
+   ],
+   "sha256": "33da287f023685c4",
+   "size": [
+    432,
+    1016
+   ],
+   "figure_height_px": 1000,
+   "border_alpha_max": 0,
+   "enclosed_transparent_holes_px": []
+  },
+  {
+   "cell": "pitch-60_3q-front-right",
+   "yaw": "3q-front-right",
+   "yaw_index": 1,
+   "pitch_deg": -60,
+   "present": true,
+   "source": "generated catsuit sheet2 pitch-60 row col 3q-front-right (sheet1 -60 row rejected, yaw collapsed), eye-checked standalone",
+   "outfit": "spy catsuit full-coverage (approved outfit swap Dec20 16:55)",
+   "file": "cells/pitch-60_3q-front-right.png",
+   "gp": [
+    "gp/gp-pitch-60_3q-front-right-full-linework.jpg",
+    "gp/gp-pitch-60_3q-front-right-combined.jpg"
+   ],
+   "sha256": "2df6ea03bf58484b",
+   "size": [
+    358,
+    1016
+   ],
+   "figure_height_px": 1000,
+   "border_alpha_max": 0,
+   "enclosed_transparent_holes_px": [
+    1,
+    1
+   ]
+  },
+  {
+   "cell": "pitch-60_side-right",
+   "yaw": "side-right",
+   "yaw_index": 2,
+   "pitch_deg": -60,
+   "present": true,
+   "source": "generated catsuit sheet2 pitch-60 row col side-right (sheet1 -60 row rejected, yaw collapsed), eye-checked standalone",
+   "outfit": "spy catsuit full-coverage (approved outfit swap Dec20 16:55)",
+   "file": "cells/pitch-60_side-right.png",
+   "gp": [
+    "gp/gp-pitch-60_side-right-full-linework.jpg",
+    "gp/gp-pitch-60_side-right-combined.jpg"
+   ],
+   "sha256": "7e32226441ebe3ea",
+   "size": [
+    211,
+    1016
+   ],
+   "figure_height_px": 1000,
+   "border_alpha_max": 0,
+   "enclosed_transparent_holes_px": []
+  },
+  {
+   "cell": "pitch-60_3q-back-right",
+   "yaw": "3q-back-right",
+   "yaw_index": 3,
+   "pitch_deg": -60,
+   "present": true,
+   "source": "generated catsuit sheet2 pitch-60 row col 3q-back-right (sheet1 -60 row rejected, yaw collapsed), eye-checked standalone",
+   "outfit": "spy catsuit full-coverage (approved outfit swap Dec20 16:55)",
+   "file": "cells/pitch-60_3q-back-right.png",
+   "gp": [
+    "gp/gp-pitch-60_3q-back-right-full-linework.jpg",
+    "gp/gp-pitch-60_3q-back-right-combined.jpg"
+   ],
+   "sha256": "0ffa0e6302bea437",
+   "size": [
+    337,
+    1016
+   ],
+   "figure_height_px": 1000,
+   "border_alpha_max": 0,
+   "enclosed_transparent_holes_px": [
+    1
+   ]
+  },
+  {
+   "cell": "pitch-60_back",
+   "yaw": "back",
+   "yaw_index": 4,
+   "pitch_deg": -60,
+   "present": true,
+   "source": "generated catsuit sheet2 pitch-60 row col back (sheet1 -60 row rejected, yaw collapsed), eye-checked standalone",
+   "outfit": "spy catsuit full-coverage (approved outfit swap Dec20 16:55)",
+   "file": "cells/pitch-60_back.png",
+   "gp": [
+    "gp/gp-pitch-60_back-full-linework.jpg",
+    "gp/gp-pitch-60_back-combined.jpg"
+   ],
+   "sha256": "cd84338ab0c93668",
+   "size": [
+    374,
+    1016
+   ],
+   "figure_height_px": 1000,
+   "border_alpha_max": 0,
+   "enclosed_transparent_holes_px": []
+  },
+  {
+   "cell": "pitch-60_3q-back-left",
+   "yaw": "3q-back-left",
+   "yaw_index": 5,
+   "pitch_deg": -60,
+   "present": true,
+   "source": "baked vertical-axis mirror of 3q-back-right pitch-60, never runtime negative scale",
+   "outfit": "spy catsuit full-coverage (approved outfit swap Dec20 16:55)",
+   "file": "cells/pitch-60_3q-back-left.png",
+   "gp": [
+    "gp/gp-pitch-60_3q-back-left-full-linework.jpg",
+    "gp/gp-pitch-60_3q-back-left-combined.jpg"
+   ],
+   "sha256": "22e80effca92be71",
+   "size": [
+    337,
+    1016
+   ],
+   "figure_height_px": 1000,
+   "border_alpha_max": 0,
+   "enclosed_transparent_holes_px": [
+    1
+   ]
+  },
+  {
+   "cell": "pitch-60_side-left",
+   "yaw": "side-left",
+   "yaw_index": 6,
+   "pitch_deg": -60,
+   "present": true,
+   "source": "baked vertical-axis mirror of side-right pitch-60, never runtime negative scale",
+   "outfit": "spy catsuit full-coverage (approved outfit swap Dec20 16:55)",
+   "file": "cells/pitch-60_side-left.png",
+   "gp": [
+    "gp/gp-pitch-60_side-left-full-linework.jpg",
+    "gp/gp-pitch-60_side-left-combined.jpg"
+   ],
+   "sha256": "8bf55d5be16ce289",
+   "size": [
+    211,
+    1016
+   ],
+   "figure_height_px": 1000,
+   "border_alpha_max": 0,
+   "enclosed_transparent_holes_px": []
+  },
+  {
+   "cell": "pitch-60_3q-front-left",
+   "yaw": "3q-front-left",
+   "yaw_index": 7,
+   "pitch_deg": -60,
+   "present": true,
+   "source": "baked vertical-axis mirror of 3q-front-right pitch-60, never runtime negative scale",
+   "outfit": "spy catsuit full-coverage (approved outfit swap Dec20 16:55)",
+   "file": "cells/pitch-60_3q-front-left.png",
+   "gp": [
+    "gp/gp-pitch-60_3q-front-left-full-linework.jpg",
+    "gp/gp-pitch-60_3q-front-left-combined.jpg"
+   ],
+   "sha256": "c9ffa4d0aebacbc4",
+   "size": [
+    358,
+    1016
+   ],
+   "figure_height_px": 1000,
+   "border_alpha_max": 0,
+   "enclosed_transparent_holes_px": [
+    1,
+    1
+   ]
+  }
+ ]
+}

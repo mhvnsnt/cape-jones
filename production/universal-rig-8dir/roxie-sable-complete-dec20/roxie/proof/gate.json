@@ -1,0 +1,5043 @@
+{
+ "character": "roxie",
+ "status": "NOT APPROVED pending owner verdict",
+ "identity": "fair skin, long red hair blunt bangs covering eyes (eyes NEVER shown under bangs), red lips, gold pendant, pink platform heels, tallest",
+ "outfit_variant": "ALL 40 cells wear approved full-coverage spy catsuit (orange tiger, long sleeves, full-length legs; outfit swap approved Dec20 16:55). Cold-open orange tiger two-piece generation was media-safety-blocked twice; two-piece exists only as approved golden front ref (refs/approved-front-ref.jpg) and prior 1/40 pack. Catsuit pack is internally consistent across all 40 cells.",
+ "sheets": [
+  "sheets/media-generation-animation-production-character-0-bde65a8f-16ab-44c3-b070-1e1534589110.webp",
+  "sheets/media-generation-animation-production-character-0-337a0ed1-f165-4462-9c3d-42353f8c23c1.webp"
+ ],
+ "cells_total": 40,
+ "cells_present": 40,
+ "cells_missing": 0,
+ "count_explicit": "40/40 present, 0/40 missing",
+ "per_pitch_present": {
+  "+60-top-down": 8,
+  "+30-high": 8,
+  "0-level": 8,
+  "-30-low": 8,
+  "-60-bottom-up": 8
+ },
+ "per_yaw_present": {
+  "front": 5,
+  "3q-front-right": 5,
+  "side-right": 5,
+  "3q-back-right": 5,
+  "back": 5,
+  "3q-back-left": 5,
+  "side-left": 5,
+  "3q-front-left": 5
+ },
+ "border_alpha_all_zero": true,
+ "pose_found_count": 40,
+ "gp_files": 120,
+ "defects_eye_checked": [
+  "+30 row reads mild high angle (pitch separation from level is subtle)",
+  "-30 row reads near-level mild low angle (pitch separation from level is subtle)",
+  "-60 row pink platform heels oversized in foreground (bottom-up foreshortening exaggerated)",
+  "+60 side/back and +30 3q/back feet in slight stepping offset, not perfectly symmetrical neutral stance",
+  "proportions slightly fuller than approved front ref; hair/face/pendant/heels identity held, eyes covered in all front-facing cells"
+ ],
+ "cells": [
+  {
+   "cell": "pitch+60_front",
+   "yaw": "front",
+   "yaw_index": 0,
+   "pitch_deg": 60,
+   "pitch_label": "+60-top-down",
+   "present": true,
+   "source": "generated sheet media-generation-animation-production-character-0-bde65a8f-16ab-44c3-b070-1e1534589110.webp identity-locked from approved golden front, spy-catsuit variant, eye-checked standalone sheet; silhouette-component cut, clean alpha",
+   "file": "cells/pitch+60_front.png",
+   "gp": [
+    "gp/gp-pitch+60_front-skeleton.jpg",
+    "gp/gp-pitch+60_front-full-linework.jpg",
+    "gp/gp-pitch+60_front-combined.jpg"
+   ],
+   "sha256": "2d05e22a5252681f",
+   "size": [
+    961,
+    1416
+   ],
+   "figure_height_px": 1400,
+   "border_alpha_max": 0,
+   "enclosed_transparent_holes_px": [],
+   "pose_found": true,
+   "valid_landmarks": 23,
+   "bbox": [
+    8,
+    8,
+    952,
+    1407
+   ],
+   "landmarks": {
+    "nose": [
+     474.2,
+     513.5
+    ],
+    "eye_L": [
+     541.8,
+     462.8
+    ],
+    "eye_R": [
+     409.9,
+     456.1
+    ],
+    "ear_L": [
+     626.3,
+     408.7
+    ],
+    "ear_R": [
+     325.4,
+     422.3
+    ],
+    "shoulder_L": [
+     707.4,
+     510.2
+    ],
+    "shoulder_R": [
+     261.2,
+     510.2
+    ],
+    "elbow_L": [
+     825.8,
+     726.5
+    ],
+    "elbow_R": [
+     142.9,
+     713.0
+    ],
+    "wrist_L": [
+     890.0,
+     902.3
+    ],
+    "wrist_R": [
+     68.5,
+     902.3
+    ],
+    "hip_L": [
+     602.6,
+     912.5
+    ],
+    "hip_R": [
+     352.5,
+     912.5
+    ],
+    "knee_L": [
+     616.2,
+     1115.3
+    ],
+    "knee_R": [
+     342.3,
+     1125.4
+    ],
+    "ankle_L": [
+     609.4,
+     1257.3
+    ],
+    "ankle_R": [
+     345.7,
+     1257.3
+    ],
+    "foot_bigtoe_L": [
+     622.9,
+     1385.8
+    ],
+    "foot_smalltoe_L": [
+     660.1,
+     1368.9
+    ],
+    "heel_L": [
+     602.6,
+     1270.8
+    ],
+    "foot_bigtoe_R": [
+     328.8,
+     1395.9
+    ],
+    "foot_smalltoe_R": [
+     295.0,
+     1368.9
+    ],
+    "heel_R": [
+     355.8,
+     1267.4
+    ]
+   }
+  },
+  {
+   "cell": "pitch+60_3q-front-right",
+   "yaw": "3q-front-right",
+   "yaw_index": 1,
+   "pitch_deg": 60,
+   "pitch_label": "+60-top-down",
+   "present": true,
+   "source": "generated sheet media-generation-animation-production-character-0-bde65a8f-16ab-44c3-b070-1e1534589110.webp identity-locked from approved golden front, spy-catsuit variant, eye-checked standalone sheet; silhouette-component cut, clean alpha",
+   "file": "cells/pitch+60_3q-front-right.png",
+   "gp": [
+    "gp/gp-pitch+60_3q-front-right-skeleton.jpg",
+    "gp/gp-pitch+60_3q-front-right-full-linework.jpg",
+    "gp/gp-pitch+60_3q-front-right-combined.jpg"
+   ],
+   "sha256": "e3bc747d15a3aa41",
+   "size": [
+    772,
+    1416
+   ],
+   "figure_height_px": 1400,
+   "border_alpha_max": 0,
+   "enclosed_transparent_holes_px": [],
+   "pose_found": true,
+   "valid_landmarks": 23,
+   "bbox": [
+    8,
+    8,
+    763,
+    1407
+   ],
+   "landmarks": {
+    "nose": [
+     469.1,
+     425.0
+    ],
+    "eye_L": [
+     513.2,
+     374.2
+    ],
+    "eye_R": [
+     404.6,
+     370.8
+    ],
+    "ear_L": [
+     536.9,
+     364.0
+    ],
+    "ear_R": [
+     296.1,
+     336.9
+    ],
+    "shoulder_L": [
+     564.0,
+     404.7
+    ],
+    "shoulder_R": [
+     207.9,
+     550.5
+    ],
+    "elbow_L": [
+     642.0,
+     550.5
+    ],
+    "elbow_R": [
+     116.4,
+     774.3
+    ],
+    "wrist_L": [
+     706.5,
+     676.0
+    ],
+    "wrist_R": [
+     65.5,
+     981.2
+    ],
+    "hip_L": [
+     509.8,
+     842.1
+    ],
+    "hip_R": [
+     330.0,
+     859.1
+    ],
+    "knee_L": [
+     492.8,
+     1015.1
+    ],
+    "knee_R": [
+     302.9,
+     1096.5
+    ],
+    "ankle_L": [
+     472.5,
+     1133.8
+    ],
+    "ankle_R": [
+     282.6,
+     1249.1
+    ],
+    "foot_bigtoe_L": [
+     526.7,
+     1235.5
+    ],
+    "foot_smalltoe_L": [
+     547.1,
+     1208.4
+    ],
+    "heel_L": [
+     452.1,
+     1140.6
+    ],
+    "foot_bigtoe_R": [
+     319.9,
+     1381.3
+    ],
+    "foot_smalltoe_R": [
+     279.2,
+     1374.6
+    ],
+    "heel_R": [
+     275.8,
+     1255.9
+    ]
+   }
+  },
+  {
+   "cell": "pitch+60_side-right",
+   "yaw": "side-right",
+   "yaw_index": 2,
+   "pitch_deg": 60,
+   "pitch_label": "+60-top-down",
+   "present": true,
+   "source": "generated sheet media-generation-animation-production-character-0-bde65a8f-16ab-44c3-b070-1e1534589110.webp identity-locked from approved golden front, spy-catsuit variant, eye-checked standalone sheet; silhouette-component cut, clean alpha",
+   "file": "cells/pitch+60_side-right.png",
+   "gp": [
+    "gp/gp-pitch+60_side-right-skeleton.jpg",
+    "gp/gp-pitch+60_side-right-full-linework.jpg",
+    "gp/gp-pitch+60_side-right-combined.jpg"
+   ],
+   "sha256": "e787aa61e18945be",
+   "size": [
+    408,
+    1416
+   ],
+   "figure_height_px": 1400,
+   "border_alpha_max": 0,
+   "enclosed_transparent_holes_px": [],
+   "pose_found": true,
+   "valid_landmarks": 23,
+   "bbox": [
+    8,
+    8,
+    399,
+    1407
+   ],
+   "landmarks": {
+    "nose": [
+     343.2,
+     264.0
+    ],
+    "eye_L": [
+     326.1,
+     226.4
+    ],
+    "eye_R": [
+     319.2,
+     233.3
+    ],
+    "ear_L": [
+     257.7,
+     240.1
+    ],
+    "ear_R": [
+     230.3,
+     243.5
+    ],
+    "shoulder_L": [
+     291.9,
+     404.3
+    ],
+    "shoulder_R": [
+     182.4,
+     441.9
+    ],
+    "elbow_L": [
+     326.1,
+     623.2
+    ],
+    "elbow_R": [
+     175.6,
+     725.8
+    ],
+    "wrist_L": [
+     332.9,
+     479.5
+    ],
+    "wrist_R": [
+     223.4,
+     968.7
+    ],
+    "hip_L": [
+     278.2,
+     811.3
+    ],
+    "hip_R": [
+     199.5,
+     825.0
+    ],
+    "knee_L": [
+     250.8,
+     1009.7
+    ],
+    "knee_R": [
+     202.9,
+     1088.4
+    ],
+    "ankle_L": [
+     230.3,
+     1139.7
+    ],
+    "ankle_R": [
+     196.1,
+     1290.2
+    ],
+    "foot_bigtoe_L": [
+     312.4,
+     1146.6
+    ],
+    "foot_smalltoe_L": [
+     298.7,
+     1136.3
+    ],
+    "heel_L": [
+     196.1,
+     1160.3
+    ],
+    "foot_bigtoe_R": [
+     302.1,
+     1368.9
+    ],
+    "foot_smalltoe_R": [
+     264.5,
+     1379.2
+    ],
+    "heel_R": [
+     172.1,
+     1310.8
+    ]
+   }
+  },
+  {
+   "cell": "pitch+60_3q-back-right",
+   "yaw": "3q-back-right",
+   "yaw_index": 3,
+   "pitch_deg": 60,
+   "pitch_label": "+60-top-down",
+   "present": true,
+   "source": "generated sheet media-generation-animation-production-character-0-bde65a8f-16ab-44c3-b070-1e1534589110.webp identity-locked from approved golden front, spy-catsuit variant, eye-checked standalone sheet; silhouette-component cut, clean alpha",
+   "file": "cells/pitch+60_3q-back-right.png",
+   "gp": [
+    "gp/gp-pitch+60_3q-back-right-skeleton.jpg",
+    "gp/gp-pitch+60_3q-back-right-full-linework.jpg",
+    "gp/gp-pitch+60_3q-back-right-combined.jpg"
+   ],
+   "sha256": "b0e6202a3115b4ea",
+   "size": [
+    692,
+    1416
+   ],
+   "figure_height_px": 1400,
+   "border_alpha_max": 0,
+   "enclosed_transparent_holes_px": [],
+   "pose_found": true,
+   "valid_landmarks": 23,
+   "bbox": [
+    8,
+    8,
+    683,
+    1407
+   ],
+   "landmarks": {
+    "nose": [
+     297.2,
+     230.8
+    ],
+    "eye_L": [
+     259.3,
+     186.0
+    ],
+    "eye_R": [
+     400.5,
+     186.0
+    ],
+    "ear_L": [
+     183.6,
+     220.5
+    ],
+    "ear_R": [
+     414.2,
+     241.1
+    ],
+    "shoulder_L": [
+     138.9,
+     382.2
+    ],
+    "shoulder_R": [
+     441.8,
+     485.5
+    ],
+    "elbow_L": [
+     56.3,
+     547.5
+    ],
+    "elbow_R": [
+     527.8,
+     726.5
+    ],
+    "wrist_L": [
+     45.9,
+     643.9
+    ],
+    "wrist_R": [
+     624.2,
+     908.9
+    ],
+    "hip_L": [
+     197.4,
+     812.5
+    ],
+    "hip_R": [
+     369.5,
+     850.4
+    ],
+    "knee_L": [
+     197.4,
+     1008.7
+    ],
+    "knee_R": [
+     390.1,
+     1094.8
+    ],
+    "ankle_L": [
+     187.1,
+     1174.0
+    ],
+    "ankle_R": [
+     386.7,
+     1297.9
+    ],
+    "foot_bigtoe_L": [
+     262.8,
+     1160.2
+    ],
+    "foot_smalltoe_L": [
+     228.4,
+     1160.2
+    ],
+    "heel_L": [
+     187.1,
+     1204.9
+    ],
+    "foot_bigtoe_R": [
+     486.5,
+     1301.3
+    ],
+    "foot_smalltoe_R": [
+     476.2,
+     1318.5
+    ],
+    "heel_R": [
+     383.3,
+     1328.9
+    ]
+   }
+  },
+  {
+   "cell": "pitch+60_back",
+   "yaw": "back",
+   "yaw_index": 4,
+   "pitch_deg": 60,
+   "pitch_label": "+60-top-down",
+   "present": true,
+   "source": "generated sheet media-generation-animation-production-character-0-bde65a8f-16ab-44c3-b070-1e1534589110.webp identity-locked from approved golden front, spy-catsuit variant, eye-checked standalone sheet; silhouette-component cut, clean alpha",
+   "file": "cells/pitch+60_back.png",
+   "gp": [
+    "gp/gp-pitch+60_back-skeleton.jpg",
+    "gp/gp-pitch+60_back-full-linework.jpg",
+    "gp/gp-pitch+60_back-combined.jpg"
+   ],
+   "sha256": "04c80c9b8ccc69d5",
+   "size": [
+    785,
+    1416
+   ],
+   "figure_height_px": 1400,
+   "border_alpha_max": 0,
+   "enclosed_transparent_holes_px": [],
+   "pose_found": true,
+   "valid_landmarks": 23,
+   "bbox": [
+    8,
+    8,
+    776,
+    1407
+   ],
+   "landmarks": {
+    "nose": [
+     385.8,
+     203.0
+    ],
+    "eye_L": [
+     340.9,
+     154.7
+    ],
+    "eye_R": [
+     454.8,
+     154.7
+    ],
+    "ear_L": [
+     278.8,
+     189.2
+    ],
+    "ear_R": [
+     503.1,
+     192.7
+    ],
+    "shoulder_L": [
+     220.1,
+     399.7
+    ],
+    "shoulder_R": [
+     565.2,
+     406.6
+    ],
+    "elbow_L": [
+     127.0,
+     603.3
+    ],
+    "elbow_R": [
+     658.4,
+     620.6
+    ],
+    "wrist_L": [
+     54.5,
+     765.5
+    ],
+    "wrist_R": [
+     727.4,
+     768.9
+    ],
+    "hip_L": [
+     289.1,
+     772.4
+    ],
+    "hip_R": [
+     482.4,
+     789.6
+    ],
+    "knee_L": [
+     275.3,
+     1062.2
+    ],
+    "knee_R": [
+     510.0,
+     1055.3
+    ],
+    "ankle_L": [
+     251.2,
+     1258.9
+    ],
+    "ankle_R": [
+     534.1,
+     1262.4
+    ],
+    "foot_bigtoe_L": [
+     251.2,
+     1352.1
+    ],
+    "foot_smalltoe_L": [
+     230.5,
+     1331.4
+    ],
+    "heel_L": [
+     247.7,
+     1300.4
+    ],
+    "foot_bigtoe_R": [
+     523.8,
+     1359.0
+    ],
+    "foot_smalltoe_R": [
+     551.4,
+     1348.7
+    ],
+    "heel_R": [
+     534.1,
+     1293.4
+    ]
+   }
+  },
+  {
+   "cell": "pitch+60_3q-back-left",
+   "yaw": "3q-back-left",
+   "yaw_index": 5,
+   "pitch_deg": 60,
+   "pitch_label": "+60-top-down",
+   "present": true,
+   "source": "baked vertical-axis mirror of 3q-back-right pitch +60, never runtime negative scale",
+   "file": "cells/pitch+60_3q-back-left.png",
+   "gp": [
+    "gp/gp-pitch+60_3q-back-left-skeleton.jpg",
+    "gp/gp-pitch+60_3q-back-left-full-linework.jpg",
+    "gp/gp-pitch+60_3q-back-left-combined.jpg"
+   ],
+   "sha256": "f23dec92fcf8d47e",
+   "size": [
+    692,
+    1416
+   ],
+   "figure_height_px": 1400,
+   "border_alpha_max": 0,
+   "enclosed_transparent_holes_px": [],
+   "pose_found": true,
+   "valid_landmarks": 23,
+   "bbox": [
+    8,
+    8,
+    683,
+    1407
+   ],
+   "landmarks": {
+    "nose": [
+     369.7,
+     226.1
+    ],
+    "eye_L": [
+     277.0,
+     188.3
+    ],
+    "eye_R": [
+     411.0,
+     167.7
+    ],
+    "ear_L": [
+     266.7,
+     229.6
+    ],
+    "ear_R": [
+     503.8,
+     208.9
+    ],
+    "shoulder_L": [
+     239.2,
+     483.8
+    ],
+    "shoulder_R": [
+     551.9,
+     373.9
+    ],
+    "elbow_L": [
+     167.0,
+     717.5
+    ],
+    "elbow_R": [
+     630.9,
+     545.7
+    ],
+    "wrist_L": [
+     64.0,
+     903.0
+    ],
+    "wrist_R": [
+     641.2,
+     641.9
+    ],
+    "hip_L": [
+     304.5,
+     837.7
+    ],
+    "hip_R": [
+     490.0,
+     820.5
+    ],
+    "knee_L": [
+     297.6,
+     1095.4
+    ],
+    "knee_R": [
+     486.6,
+     1006.1
+    ],
+    "ankle_L": [
+     297.6,
+     1301.6
+    ],
+    "ankle_R": [
+     486.6,
+     1171.0
+    ],
+    "foot_bigtoe_L": [
+     208.3,
+     1291.3
+    ],
+    "foot_smalltoe_L": [
+     208.3,
+     1318.7
+    ],
+    "heel_L": [
+     311.3,
+     1335.9
+    ],
+    "foot_bigtoe_R": [
+     421.3,
+     1171.0
+    ],
+    "foot_smalltoe_R": [
+     462.5,
+     1160.7
+    ],
+    "heel_R": [
+     479.7,
+     1201.9
+    ]
+   }
+  },
+  {
+   "cell": "pitch+60_side-left",
+   "yaw": "side-left",
+   "yaw_index": 6,
+   "pitch_deg": 60,
+   "pitch_label": "+60-top-down",
+   "present": true,
+   "source": "baked vertical-axis mirror of side-right pitch +60, never runtime negative scale",
+   "file": "cells/pitch+60_side-left.png",
+   "gp": [
+    "gp/gp-pitch+60_side-left-skeleton.jpg",
+    "gp/gp-pitch+60_side-left-full-linework.jpg",
+    "gp/gp-pitch+60_side-left-combined.jpg"
+   ],
+   "sha256": "96c86a053813f72c",
+   "size": [
+    408,
+    1416
+   ],
+   "figure_height_px": 1400,
+   "border_alpha_max": 0,
+   "enclosed_transparent_holes_px": [],
+   "pose_found": true,
+   "valid_landmarks": 23,
+   "bbox": [
+    8,
+    8,
+    399,
+    1407
+   ],
+   "landmarks": {
+    "nose": [
+     71.7,
+     266.8
+    ],
+    "eye_L": [
+     102.4,
+     239.6
+    ],
+    "eye_R": [
+     75.1,
+     229.3
+    ],
+    "ear_L": [
+     187.5,
+     246.4
+    ],
+    "ear_R": [
+     136.4,
+     239.6
+    ],
+    "shoulder_L": [
+     224.9,
+     430.2
+    ],
+    "shoulder_R": [
+     112.6,
+     402.9
+    ],
+    "elbow_L": [
+     238.5,
+     624.2
+    ],
+    "elbow_R": [
+     47.9,
+     566.3
+    ],
+    "wrist_L": [
+     122.8,
+     423.4
+    ],
+    "wrist_R": [
+     81.9,
+     477.8
+    ],
+    "hip_L": [
+     194.3,
+     814.8
+    ],
+    "hip_R": [
+     133.0,
+     808.0
+    ],
+    "knee_L": [
+     190.9,
+     1076.9
+    ],
+    "knee_R": [
+     180.7,
+     998.6
+    ],
+    "ankle_L": [
+     207.9,
+     1294.8
+    ],
+    "ankle_R": [
+     194.3,
+     1131.4
+    ],
+    "foot_bigtoe_L": [
+     102.4,
+     1362.9
+    ],
+    "foot_smalltoe_L": [
+     129.6,
+     1379.9
+    ],
+    "heel_L": [
+     235.1,
+     1315.2
+    ],
+    "foot_bigtoe_R": [
+     95.6,
+     1162.0
+    ],
+    "foot_smalltoe_R": [
+     112.6,
+     1145.0
+    ],
+    "heel_R": [
+     228.3,
+     1155.2
+    ]
+   }
+  },
+  {
+   "cell": "pitch+60_3q-front-left",
+   "yaw": "3q-front-left",
+   "yaw_index": 7,
+   "pitch_deg": 60,
+   "pitch_label": "+60-top-down",
+   "present": true,
+   "source": "baked vertical-axis mirror of 3q-front-right pitch +60, never runtime negative scale",
+   "file": "cells/pitch+60_3q-front-left.png",
+   "gp": [
+    "gp/gp-pitch+60_3q-front-left-skeleton.jpg",
+    "gp/gp-pitch+60_3q-front-left-full-linework.jpg",
+    "gp/gp-pitch+60_3q-front-left-combined.jpg"
+   ],
+   "sha256": "8d0c919c1d4c7f93",
+   "size": [
+    772,
+    1416
+   ],
+   "figure_height_px": 1400,
+   "border_alpha_max": 0,
+   "enclosed_transparent_holes_px": [],
+   "pose_found": true,
+   "valid_landmarks": 23,
+   "bbox": [
+    8,
+    8,
+    763,
+    1407
+   ],
+   "landmarks": {
+    "nose": [
+     275.7,
+     419.5
+    ],
+    "eye_L": [
+     335.0,
+     376.7
+    ],
+    "eye_R": [
+     252.7,
+     366.8
+    ],
+    "ear_L": [
+     460.2,
+     353.6
+    ],
+    "ear_R": [
+     232.9,
+     360.2
+    ],
+    "shoulder_L": [
+     555.7,
+     554.5
+    ],
+    "shoulder_R": [
+     206.6,
+     409.6
+    ],
+    "elbow_L": [
+     654.5,
+     785.1
+    ],
+    "elbow_R": [
+     130.8,
+     544.7
+    ],
+    "wrist_L": [
+     703.9,
+     986.0
+    ],
+    "wrist_R": [
+     65.0,
+     673.1
+    ],
+    "hip_L": [
+     437.1,
+     857.5
+    ],
+    "hip_R": [
+     259.3,
+     824.6
+    ],
+    "knee_L": [
+     470.1,
+     1101.3
+    ],
+    "knee_R": [
+     272.5,
+     1009.1
+    ],
+    "ankle_L": [
+     483.2,
+     1256.1
+    ],
+    "ankle_R": [
+     292.2,
+     1130.9
+    ],
+    "foot_bigtoe_L": [
+     450.3,
+     1387.8
+    ],
+    "foot_smalltoe_L": [
+     489.8,
+     1374.6
+    ],
+    "heel_L": [
+     486.5,
+     1259.4
+    ],
+    "foot_bigtoe_R": [
+     239.5,
+     1233.0
+    ],
+    "foot_smalltoe_R": [
+     223.0,
+     1206.7
+    ],
+    "heel_R": [
+     312.0,
+     1140.8
+    ]
+   }
+  },
+  {
+   "cell": "pitch+30_front",
+   "yaw": "front",
+   "yaw_index": 0,
+   "pitch_deg": 30,
+   "pitch_label": "+30-high",
+   "present": true,
+   "source": "generated sheet media-generation-animation-production-character-0-bde65a8f-16ab-44c3-b070-1e1534589110.webp identity-locked from approved golden front, spy-catsuit variant, eye-checked standalone sheet; silhouette-component cut, clean alpha",
+   "file": "cells/pitch+30_front.png",
+   "gp": [
+    "gp/gp-pitch+30_front-skeleton.jpg",
+    "gp/gp-pitch+30_front-full-linework.jpg",
+    "gp/gp-pitch+30_front-combined.jpg"
+   ],
+   "sha256": "c6bcd0b694584c21",
+   "size": [
+    754,
+    1416
+   ],
+   "figure_height_px": 1400,
+   "border_alpha_max": 0,
+   "enclosed_transparent_holes_px": [],
+   "pose_found": true,
+   "valid_landmarks": 23,
+   "bbox": [
+    8,
+    8,
+    745,
+    1407
+   ],
+   "landmarks": {
+    "nose": [
+     383.2,
+     253.2
+    ],
+    "eye_L": [
+     421.2,
+     208.3
+    ],
+    "eye_R": [
+     345.3,
+     208.3
+    ],
+    "ear_L": [
+     459.2,
+     208.3
+    ],
+    "ear_R": [
+     296.9,
+     208.3
+    ],
+    "shoulder_L": [
+     514.4,
+     363.7
+    ],
+    "shoulder_R": [
+     241.7,
+     367.1
+    ],
+    "elbow_L": [
+     607.6,
+     553.5
+    ],
+    "elbow_R": [
+     141.6,
+     560.4
+    ],
+    "wrist_L": [
+     683.6,
+     736.5
+    ],
+    "wrist_R": [
+     69.1,
+     736.5
+    ],
+    "hip_L": [
+     459.2,
+     750.3
+    ],
+    "hip_R": [
+     293.5,
+     753.7
+    ],
+    "knee_L": [
+     493.7,
+     1043.7
+    ],
+    "knee_R": [
+     255.5,
+     1047.2
+    ],
+    "ankle_L": [
+     514.4,
+     1264.6
+    ],
+    "ankle_R": [
+     238.3,
+     1264.6
+    ],
+    "foot_bigtoe_L": [
+     538.6,
+     1385.4
+    ],
+    "foot_smalltoe_L": [
+     573.1,
+     1364.7
+    ],
+    "heel_L": [
+     500.6,
+     1285.3
+    ],
+    "foot_bigtoe_R": [
+     214.1,
+     1382.0
+    ],
+    "foot_smalltoe_R": [
+     176.1,
+     1357.8
+    ],
+    "heel_R": [
+     245.2,
+     1285.3
+    ]
+   }
+  },
+  {
+   "cell": "pitch+30_3q-front-right",
+   "yaw": "3q-front-right",
+   "yaw_index": 1,
+   "pitch_deg": 30,
+   "pitch_label": "+30-high",
+   "present": true,
+   "source": "generated sheet media-generation-animation-production-character-0-bde65a8f-16ab-44c3-b070-1e1534589110.webp identity-locked from approved golden front, spy-catsuit variant, eye-checked standalone sheet; silhouette-component cut, clean alpha",
+   "file": "cells/pitch+30_3q-front-right.png",
+   "gp": [
+    "gp/gp-pitch+30_3q-front-right-skeleton.jpg",
+    "gp/gp-pitch+30_3q-front-right-full-linework.jpg",
+    "gp/gp-pitch+30_3q-front-right-combined.jpg"
+   ],
+   "sha256": "6266a381c944a36b",
+   "size": [
+    639,
+    1416
+   ],
+   "figure_height_px": 1400,
+   "border_alpha_max": 0,
+   "enclosed_transparent_holes_px": [],
+   "pose_found": true,
+   "valid_landmarks": 23,
+   "bbox": [
+    8,
+    8,
+    630,
+    1407
+   ],
+   "landmarks": {
+    "nose": [
+     385.6,
+     247.5
+    ],
+    "eye_L": [
+     395.9,
+     206.1
+    ],
+    "eye_R": [
+     344.1,
+     213.0
+    ],
+    "ear_L": [
+     395.9,
+     213.0
+    ],
+    "ear_R": [
+     257.6,
+     209.5
+    ],
+    "shoulder_L": [
+     430.5,
+     330.5
+    ],
+    "shoulder_R": [
+     171.2,
+     392.7
+    ],
+    "elbow_L": [
+     496.2,
+     489.5
+    ],
+    "elbow_R": [
+     105.5,
+     600.2
+    ],
+    "wrist_L": [
+     568.8,
+     631.3
+    ],
+    "wrist_R": [
+     60.6,
+     786.8
+    ],
+    "hip_L": [
+     413.2,
+     721.1
+    ],
+    "hip_R": [
+     264.6,
+     731.5
+    ],
+    "knee_L": [
+     409.8,
+     980.4
+    ],
+    "knee_R": [
+     233.4,
+     1032.3
+    ],
+    "ankle_L": [
+     406.3,
+     1170.6
+    ],
+    "ankle_R": [
+     209.2,
+     1260.4
+    ],
+    "foot_bigtoe_L": [
+     461.6,
+     1281.2
+    ],
+    "foot_smalltoe_L": [
+     482.3,
+     1253.5
+    ],
+    "heel_L": [
+     378.6,
+     1191.3
+    ],
+    "foot_bigtoe_R": [
+     243.8,
+     1378.0
+    ],
+    "foot_smalltoe_R": [
+     198.9,
+     1371.1
+    ],
+    "heel_R": [
+     202.3,
+     1277.7
+    ]
+   }
+  },
+  {
+   "cell": "pitch+30_side-right",
+   "yaw": "side-right",
+   "yaw_index": 2,
+   "pitch_deg": 30,
+   "pitch_label": "+30-high",
+   "present": true,
+   "source": "generated sheet media-generation-animation-production-character-0-bde65a8f-16ab-44c3-b070-1e1534589110.webp identity-locked from approved golden front, spy-catsuit variant, eye-checked standalone sheet; silhouette-component cut, clean alpha",
+   "file": "cells/pitch+30_side-right.png",
+   "gp": [
+    "gp/gp-pitch+30_side-right-skeleton.jpg",
+    "gp/gp-pitch+30_side-right-full-linework.jpg",
+    "gp/gp-pitch+30_side-right-combined.jpg"
+   ],
+   "sha256": "cc92cd53321d7c16",
+   "size": [
+    353,
+    1416
+   ],
+   "figure_height_px": 1400,
+   "border_alpha_max": 0,
+   "enclosed_transparent_holes_px": [],
+   "pose_found": true,
+   "valid_landmarks": 23,
+   "bbox": [
+    8,
+    8,
+    344,
+    1407
+   ],
+   "landmarks": {
+    "nose": [
+     293.2,
+     205.6
+    ],
+    "eye_L": [
+     286.3,
+     164.1
+    ],
+    "eye_R": [
+     272.4,
+     164.1
+    ],
+    "ear_L": [
+     213.6,
+     164.1
+    ],
+    "ear_R": [
+     189.4,
+     157.2
+    ],
+    "shoulder_L": [
+     199.7,
+     319.9
+    ],
+    "shoulder_R": [
+     161.7,
+     330.2
+    ],
+    "elbow_L": [
+     220.5,
+     548.3
+    ],
+    "elbow_R": [
+     144.4,
+     555.2
+    ],
+    "wrist_L": [
+     220.5,
+     728.3
+    ],
+    "wrist_R": [
+     168.6,
+     735.2
+    ],
+    "hip_L": [
+     234.4,
+     711.0
+    ],
+    "hip_R": [
+     196.3,
+     714.4
+    ],
+    "knee_L": [
+     206.7,
+     998.2
+    ],
+    "knee_R": [
+     185.9,
+     1001.7
+    ],
+    "ankle_L": [
+     185.9,
+     1244.0
+    ],
+    "ankle_R": [
+     168.6,
+     1275.1
+    ],
+    "foot_bigtoe_L": [
+     286.3,
+     1320.1
+    ],
+    "foot_smalltoe_L": [
+     275.9,
+     1302.8
+    ],
+    "heel_L": [
+     158.2,
+     1285.5
+    ],
+    "foot_bigtoe_R": [
+     269.0,
+     1368.6
+    ],
+    "foot_smalltoe_R": [
+     234.4,
+     1375.5
+    ],
+    "heel_R": [
+     140.9,
+     1316.7
+    ]
+   }
+  },
+  {
+   "cell": "pitch+30_3q-back-right",
+   "yaw": "3q-back-right",
+   "yaw_index": 3,
+   "pitch_deg": 30,
+   "pitch_label": "+30-high",
+   "present": true,
+   "source": "generated sheet media-generation-animation-production-character-0-bde65a8f-16ab-44c3-b070-1e1534589110.webp identity-locked from approved golden front, spy-catsuit variant, eye-checked standalone sheet; silhouette-component cut, clean alpha",
+   "file": "cells/pitch+30_3q-back-right.png",
+   "gp": [
+    "gp/gp-pitch+30_3q-back-right-skeleton.jpg",
+    "gp/gp-pitch+30_3q-back-right-full-linework.jpg",
+    "gp/gp-pitch+30_3q-back-right-combined.jpg"
+   ],
+   "sha256": "b2cff0af75ff4d30",
+   "size": [
+    580,
+    1416
+   ],
+   "figure_height_px": 1400,
+   "border_alpha_max": 0,
+   "enclosed_transparent_holes_px": [],
+   "pose_found": true,
+   "valid_landmarks": 23,
+   "bbox": [
+    8,
+    8,
+    571,
+    1407
+   ],
+   "landmarks": {
+    "nose": [
+     352.6,
+     185.4
+    ],
+    "eye_L": [
+     335.6,
+     147.9
+    ],
+    "eye_R": [
+     345.8,
+     151.3
+    ],
+    "ear_L": [
+     199.3,
+     161.5
+    ],
+    "ear_R": [
+     318.6,
+     168.3
+    ],
+    "shoulder_L": [
+     131.2,
+     335.2
+    ],
+    "shoulder_R": [
+     362.9,
+     335.2
+    ],
+    "elbow_L": [
+     86.9,
+     529.4
+    ],
+    "elbow_R": [
+     434.4,
+     546.5
+    ],
+    "wrist_L": [
+     46.0,
+     689.5
+    ],
+    "wrist_R": [
+     516.2,
+     713.4
+    ],
+    "hip_L": [
+     185.7,
+     693.0
+    ],
+    "hip_R": [
+     328.8,
+     699.8
+    ],
+    "knee_L": [
+     182.3,
+     1009.8
+    ],
+    "knee_R": [
+     339.0,
+     1013.2
+    ],
+    "ankle_L": [
+     161.9,
+     1268.7
+    ],
+    "ankle_R": [
+     345.8,
+     1295.9
+    ],
+    "foot_bigtoe_L": [
+     209.6,
+     1360.7
+    ],
+    "foot_smalltoe_L": [
+     178.9,
+     1350.5
+    ],
+    "heel_L": [
+     155.0,
+     1313.0
+    ],
+    "foot_bigtoe_R": [
+     434.4,
+     1370.9
+    ],
+    "foot_smalltoe_R": [
+     431.0,
+     1370.9
+    ],
+    "heel_R": [
+     325.4,
+     1340.2
+    ]
+   }
+  },
+  {
+   "cell": "pitch+30_back",
+   "yaw": "back",
+   "yaw_index": 4,
+   "pitch_deg": 30,
+   "pitch_label": "+30-high",
+   "present": true,
+   "source": "generated sheet media-generation-animation-production-character-0-bde65a8f-16ab-44c3-b070-1e1534589110.webp identity-locked from approved golden front, spy-catsuit variant, eye-checked standalone sheet; silhouette-component cut, clean alpha",
+   "file": "cells/pitch+30_back.png",
+   "gp": [
+    "gp/gp-pitch+30_back-skeleton.jpg",
+    "gp/gp-pitch+30_back-full-linework.jpg",
+    "gp/gp-pitch+30_back-combined.jpg"
+   ],
+   "sha256": "f187385e90c5a112",
+   "size": [
+    675,
+    1416
+   ],
+   "figure_height_px": 1400,
+   "border_alpha_max": 0,
+   "enclosed_transparent_holes_px": [],
+   "pose_found": true,
+   "valid_landmarks": 23,
+   "bbox": [
+    8,
+    8,
+    666,
+    1407
+   ],
+   "landmarks": {
+    "nose": [
+     330.6,
+     166.0
+    ],
+    "eye_L": [
+     289.6,
+     131.7
+    ],
+    "eye_R": [
+     385.4,
+     131.7
+    ],
+    "ear_L": [
+     258.8,
+     162.5
+    ],
+    "ear_R": [
+     416.1,
+     159.1
+    ],
+    "shoulder_L": [
+     197.2,
+     350.7
+    ],
+    "shoulder_R": [
+     470.9,
+     350.7
+    ],
+    "elbow_L": [
+     115.1,
+     538.8
+    ],
+    "elbow_R": [
+     556.4,
+     549.1
+    ],
+    "wrist_L": [
+     60.4,
+     703.0
+    ],
+    "wrist_R": [
+     614.6,
+     706.4
+    ],
+    "hip_L": [
+     258.8,
+     692.8
+    ],
+    "hip_R": [
+     409.3,
+     692.8
+    ],
+    "knee_L": [
+     228.0,
+     1014.3
+    ],
+    "knee_R": [
+     440.1,
+     1010.9
+    ],
+    "ankle_L": [
+     207.5,
+     1277.7
+    ],
+    "ankle_R": [
+     464.0,
+     1274.3
+    ],
+    "foot_bigtoe_L": [
+     204.1,
+     1387.2
+    ],
+    "foot_smalltoe_L": [
+     180.1,
+     1376.9
+    ],
+    "heel_L": [
+     207.5,
+     1322.2
+    ],
+    "foot_bigtoe_R": [
+     474.3,
+     1373.5
+    ],
+    "foot_smalltoe_R": [
+     498.2,
+     1370.1
+    ],
+    "heel_R": [
+     464.0,
+     1322.2
+    ]
+   }
+  },
+  {
+   "cell": "pitch+30_3q-back-left",
+   "yaw": "3q-back-left",
+   "yaw_index": 5,
+   "pitch_deg": 30,
+   "pitch_label": "+30-high",
+   "present": true,
+   "source": "baked vertical-axis mirror of 3q-back-right pitch +30, never runtime negative scale",
+   "file": "cells/pitch+30_3q-back-left.png",
+   "gp": [
+    "gp/gp-pitch+30_3q-back-left-skeleton.jpg",
+    "gp/gp-pitch+30_3q-back-left-full-linework.jpg",
+    "gp/gp-pitch+30_3q-back-left-combined.jpg"
+   ],
+   "sha256": "dbb3a92b90b34094",
+   "size": [
+    580,
+    1416
+   ],
+   "figure_height_px": 1400,
+   "border_alpha_max": 0,
+   "enclosed_transparent_holes_px": [],
+   "pose_found": true,
+   "valid_landmarks": 23,
+   "bbox": [
+    8,
+    8,
+    571,
+    1407
+   ],
+   "landmarks": {
+    "nose": [
+     223.2,
+     189.0
+    ],
+    "eye_L": [
+     230.0,
+     154.8
+    ],
+    "eye_R": [
+     236.8,
+     148.0
+    ],
+    "ear_L": [
+     257.3,
+     168.5
+    ],
+    "ear_R": [
+     387.1,
+     161.6
+    ],
+    "shoulder_L": [
+     223.2,
+     335.9
+    ],
+    "shoulder_R": [
+     448.6,
+     342.7
+    ],
+    "elbow_L": [
+     144.6,
+     537.4
+    ],
+    "elbow_R": [
+     496.5,
+     540.9
+    ],
+    "wrist_L": [
+     62.6,
+     711.7
+    ],
+    "wrist_R": [
+     534.0,
+     698.0
+    ],
+    "hip_L": [
+     247.1,
+     691.2
+    ],
+    "hip_R": [
+     387.1,
+     687.8
+    ],
+    "knee_L": [
+     233.4,
+     1015.7
+    ],
+    "knee_R": [
+     394.0,
+     998.6
+    ],
+    "ankle_L": [
+     233.4,
+     1282.2
+    ],
+    "ankle_R": [
+     417.9,
+     1271.9
+    ],
+    "foot_bigtoe_L": [
+     154.8,
+     1367.6
+    ],
+    "foot_smalltoe_L": [
+     158.3,
+     1371.0
+    ],
+    "heel_L": [
+     257.3,
+     1323.2
+    ],
+    "foot_bigtoe_R": [
+     370.1,
+     1367.6
+    ],
+    "foot_smalltoe_R": [
+     397.4,
+     1357.3
+    ],
+    "heel_R": [
+     424.7,
+     1309.5
+    ]
+   }
+  },
+  {
+   "cell": "pitch+30_side-left",
+   "yaw": "side-left",
+   "yaw_index": 6,
+   "pitch_deg": 30,
+   "pitch_label": "+30-high",
+   "present": true,
+   "source": "baked vertical-axis mirror of side-right pitch +30, never runtime negative scale",
+   "file": "cells/pitch+30_side-left.png",
+   "gp": [
+    "gp/gp-pitch+30_side-left-skeleton.jpg",
+    "gp/gp-pitch+30_side-left-full-linework.jpg",
+    "gp/gp-pitch+30_side-left-combined.jpg"
+   ],
+   "sha256": "e614ded903716799",
+   "size": [
+    353,
+    1416
+   ],
+   "figure_height_px": 1400,
+   "border_alpha_max": 0,
+   "enclosed_transparent_holes_px": [],
+   "pose_found": true,
+   "valid_landmarks": 23,
+   "bbox": [
+    8,
+    8,
+    344,
+    1407
+   ],
+   "landmarks": {
+    "nose": [
+     50.6,
+     196.8
+    ],
+    "eye_L": [
+     74.3,
+     159.4
+    ],
+    "eye_R": [
+     60.8,
+     159.4
+    ],
+    "ear_L": [
+     152.5,
+     159.4
+    ],
+    "ear_R": [
+     132.1,
+     159.4
+    ],
+    "shoulder_L": [
+     183.1,
+     322.5
+    ],
+    "shoulder_R": [
+     155.9,
+     315.7
+    ],
+    "elbow_L": [
+     213.6,
+     556.9
+    ],
+    "elbow_R": [
+     193.2,
+     550.1
+    ],
+    "wrist_L": [
+     183.1,
+     736.9
+    ],
+    "wrist_R": [
+     159.3,
+     733.5
+    ],
+    "hip_L": [
+     149.1,
+     706.3
+    ],
+    "hip_R": [
+     155.9,
+     706.3
+    ],
+    "knee_L": [
+     159.3,
+     1001.9
+    ],
+    "knee_R": [
+     159.3,
+     995.1
+    ],
+    "ankle_L": [
+     186.5,
+     1283.8
+    ],
+    "ankle_R": [
+     166.1,
+     1249.9
+    ],
+    "foot_bigtoe_L": [
+     81.1,
+     1375.6
+    ],
+    "foot_smalltoe_L": [
+     111.7,
+     1379.0
+    ],
+    "heel_L": [
+     213.6,
+     1328.0
+    ],
+    "foot_bigtoe_R": [
+     64.2,
+     1317.8
+    ],
+    "foot_smalltoe_R": [
+     74.3,
+     1300.8
+    ],
+    "heel_R": [
+     196.6,
+     1280.4
+    ]
+   }
+  },
+  {
+   "cell": "pitch+30_3q-front-left",
+   "yaw": "3q-front-left",
+   "yaw_index": 7,
+   "pitch_deg": 30,
+   "pitch_label": "+30-high",
+   "present": true,
+   "source": "baked vertical-axis mirror of 3q-front-right pitch +30, never runtime negative scale",
+   "file": "cells/pitch+30_3q-front-left.png",
+   "gp": [
+    "gp/gp-pitch+30_3q-front-left-skeleton.jpg",
+    "gp/gp-pitch+30_3q-front-left-full-linework.jpg",
+    "gp/gp-pitch+30_3q-front-left-combined.jpg"
+   ],
+   "sha256": "ee0a21539a8c38d6",
+   "size": [
+    639,
+    1416
+   ],
+   "figure_height_px": 1400,
+   "border_alpha_max": 0,
+   "enclosed_transparent_holes_px": [],
+   "pose_found": true,
+   "valid_landmarks": 23,
+   "bbox": [
+    8,
+    8,
+    630,
+    1407
+   ],
+   "landmarks": {
+    "nose": [
+     262.1,
+     245.6
+    ],
+    "eye_L": [
+     310.3,
+     207.8
+    ],
+    "eye_R": [
+     244.9,
+     204.3
+    ],
+    "ear_L": [
+     385.9,
+     207.8
+    ],
+    "ear_R": [
+     238.0,
+     207.8
+    ],
+    "shoulder_L": [
+     468.5,
+     396.9
+    ],
+    "shoulder_R": [
+     207.1,
+     338.5
+    ],
+    "elbow_L": [
+     530.4,
+     599.8
+    ],
+    "elbow_R": [
+     138.3,
+     493.2
+    ],
+    "wrist_L": [
+     578.5,
+     789.0
+    ],
+    "wrist_R": [
+     69.5,
+     627.4
+    ],
+    "hip_L": [
+     368.7,
+     734.0
+    ],
+    "hip_R": [
+     224.3,
+     716.8
+    ],
+    "knee_L": [
+     403.1,
+     1022.9
+    ],
+    "knee_R": [
+     227.7,
+     995.3
+    ],
+    "ankle_L": [
+     427.2,
+     1243.0
+    ],
+    "ankle_R": [
+     231.2,
+     1174.2
+    ],
+    "foot_bigtoe_L": [
+     385.9,
+     1377.1
+    ],
+    "foot_smalltoe_L": [
+     434.1,
+     1366.8
+    ],
+    "heel_L": [
+     430.6,
+     1263.6
+    ],
+    "foot_bigtoe_R": [
+     179.6,
+     1280.8
+    ],
+    "foot_smalltoe_R": [
+     155.5,
+     1253.3
+    ],
+    "heel_R": [
+     255.2,
+     1187.9
+    ]
+   }
+  },
+  {
+   "cell": "pitch+0_front",
+   "yaw": "front",
+   "yaw_index": 0,
+   "pitch_deg": 0,
+   "pitch_label": "0-level",
+   "present": true,
+   "source": "generated sheet media-generation-animation-production-character-0-bde65a8f-16ab-44c3-b070-1e1534589110.webp identity-locked from approved golden front, spy-catsuit variant, eye-checked standalone sheet; silhouette-component cut, clean alpha",
+   "file": "cells/pitch+0_front.png",
+   "gp": [
+    "gp/gp-pitch+0_front-skeleton.jpg",
+    "gp/gp-pitch+0_front-full-linework.jpg",
+    "gp/gp-pitch+0_front-combined.jpg"
+   ],
+   "sha256": "09968200a36a69f6",
+   "size": [
+    681,
+    1416
+   ],
+   "figure_height_px": 1400,
+   "border_alpha_max": 0,
+   "enclosed_transparent_holes_px": [],
+   "pose_found": true,
+   "valid_landmarks": 23,
+   "bbox": [
+    8,
+    8,
+    672,
+    1407
+   ],
+   "landmarks": {
+    "nose": [
+     345.5,
+     187.2
+    ],
+    "eye_L": [
+     379.7,
+     152.9
+    ],
+    "eye_R": [
+     311.2,
+     149.5
+    ],
+    "ear_L": [
+     414.0,
+     170.0
+    ],
+    "ear_R": [
+     263.3,
+     170.0
+    ],
+    "shoulder_L": [
+     468.7,
+     348.1
+    ],
+    "shoulder_R": [
+     215.4,
+     348.1
+    ],
+    "elbow_L": [
+     547.5,
+     526.1
+    ],
+    "elbow_R": [
+     129.8,
+     526.1
+    ],
+    "wrist_L": [
+     612.6,
+     687.1
+    ],
+    "wrist_R": [
+     61.3,
+     697.3
+    ],
+    "hip_L": [
+     420.8,
+     707.6
+    ],
+    "hip_R": [
+     263.3,
+     707.6
+    ],
+    "knee_L": [
+     455.1,
+     1026.0
+    ],
+    "knee_R": [
+     222.2,
+     1029.5
+    ],
+    "ankle_L": [
+     475.6,
+     1286.3
+    ],
+    "ankle_R": [
+     198.3,
+     1286.3
+    ],
+    "foot_bigtoe_L": [
+     516.7,
+     1389.0
+    ],
+    "foot_smalltoe_L": [
+     547.5,
+     1371.9
+    ],
+    "heel_L": [
+     461.9,
+     1313.7
+    ],
+    "foot_bigtoe_R": [
+     160.6,
+     1389.0
+    ],
+    "foot_smalltoe_R": [
+     129.8,
+     1368.4
+    ],
+    "heel_R": [
+     215.4,
+     1317.1
+    ]
+   }
+  },
+  {
+   "cell": "pitch+0_3q-front-right",
+   "yaw": "3q-front-right",
+   "yaw_index": 1,
+   "pitch_deg": 0,
+   "pitch_label": "0-level",
+   "present": true,
+   "source": "generated sheet media-generation-animation-production-character-0-bde65a8f-16ab-44c3-b070-1e1534589110.webp identity-locked from approved golden front, spy-catsuit variant, eye-checked standalone sheet; silhouette-component cut, clean alpha",
+   "file": "cells/pitch+0_3q-front-right.png",
+   "gp": [
+    "gp/gp-pitch+0_3q-front-right-skeleton.jpg",
+    "gp/gp-pitch+0_3q-front-right-full-linework.jpg",
+    "gp/gp-pitch+0_3q-front-right-combined.jpg"
+   ],
+   "sha256": "2e952fd9526adb2c",
+   "size": [
+    660,
+    1416
+   ],
+   "figure_height_px": 1400,
+   "border_alpha_max": 0,
+   "enclosed_transparent_holes_px": [],
+   "pose_found": true,
+   "valid_landmarks": 23,
+   "bbox": [
+    8,
+    8,
+    651,
+    1407
+   ],
+   "landmarks": {
+    "nose": [
+     369.5,
+     192.4
+    ],
+    "eye_L": [
+     393.4,
+     158.2
+    ],
+    "eye_R": [
+     331.8,
+     154.8
+    ],
+    "ear_L": [
+     410.5,
+     175.3
+    ],
+    "ear_R": [
+     266.9,
+     168.4
+    ],
+    "shoulder_L": [
+     444.7,
+     349.7
+    ],
+    "shoulder_R": [
+     208.7,
+     346.3
+    ],
+    "elbow_L": [
+     519.9,
+     534.4
+    ],
+    "elbow_R": [
+     126.6,
+     520.7
+    ],
+    "wrist_L": [
+     588.3,
+     695.1
+    ],
+    "wrist_R": [
+     68.5,
+     691.7
+    ],
+    "hip_L": [
+     417.3,
+     708.8
+    ],
+    "hip_R": [
+     266.9,
+     712.2
+    ],
+    "knee_L": [
+     427.6,
+     1002.9
+    ],
+    "knee_R": [
+     225.8,
+     1023.5
+    ],
+    "ankle_L": [
+     437.9,
+     1276.5
+    ],
+    "ankle_R": [
+     198.5,
+     1280.0
+    ],
+    "foot_bigtoe_L": [
+     499.4,
+     1375.7
+    ],
+    "foot_smalltoe_L": [
+     523.4,
+     1358.6
+    ],
+    "heel_L": [
+     413.9,
+     1303.9
+    ],
+    "foot_bigtoe_R": [
+     212.1,
+     1386.0
+    ],
+    "foot_smalltoe_R": [
+     164.3,
+     1368.9
+    ],
+    "heel_R": [
+     201.9,
+     1297.1
+    ]
+   }
+  },
+  {
+   "cell": "pitch+0_side-right",
+   "yaw": "side-right",
+   "yaw_index": 2,
+   "pitch_deg": 0,
+   "pitch_label": "0-level",
+   "present": true,
+   "source": "generated sheet media-generation-animation-production-character-0-bde65a8f-16ab-44c3-b070-1e1534589110.webp identity-locked from approved golden front, spy-catsuit variant, eye-checked standalone sheet; silhouette-component cut, clean alpha",
+   "file": "cells/pitch+0_side-right.png",
+   "gp": [
+    "gp/gp-pitch+0_side-right-skeleton.jpg",
+    "gp/gp-pitch+0_side-right-full-linework.jpg",
+    "gp/gp-pitch+0_side-right-combined.jpg"
+   ],
+   "sha256": "e7166e229868a58c",
+   "size": [
+    344,
+    1416
+   ],
+   "figure_height_px": 1400,
+   "border_alpha_max": 0,
+   "enclosed_transparent_holes_px": [],
+   "pose_found": true,
+   "valid_landmarks": 23,
+   "bbox": [
+    8,
+    8,
+    335,
+    1407
+   ],
+   "landmarks": {
+    "nose": [
+     295.1,
+     197.4
+    ],
+    "eye_L": [
+     284.8,
+     156.0
+    ],
+    "eye_R": [
+     271.0,
+     156.0
+    ],
+    "ear_L": [
+     212.4,
+     159.5
+    ],
+    "ear_R": [
+     184.8,
+     156.0
+    ],
+    "shoulder_L": [
+     177.9,
+     314.6
+    ],
+    "shoulder_R": [
+     164.1,
+     328.4
+    ],
+    "elbow_L": [
+     215.8,
+     528.4
+    ],
+    "elbow_R": [
+     136.5,
+     528.4
+    ],
+    "wrist_L": [
+     160.6,
+     690.5
+    ],
+    "wrist_R": [
+     140.0,
+     690.5
+    ],
+    "hip_L": [
+     236.5,
+     707.7
+    ],
+    "hip_R": [
+     205.5,
+     707.7
+    ],
+    "knee_L": [
+     205.5,
+     1007.7
+    ],
+    "knee_R": [
+     188.2,
+     1011.2
+    ],
+    "ankle_L": [
+     181.3,
+     1266.3
+    ],
+    "ankle_R": [
+     174.4,
+     1283.6
+    ],
+    "foot_bigtoe_L": [
+     291.7,
+     1352.5
+    ],
+    "foot_smalltoe_L": [
+     281.3,
+     1335.3
+    ],
+    "heel_L": [
+     143.4,
+     1307.7
+    ],
+    "foot_bigtoe_R": [
+     288.2,
+     1362.9
+    ],
+    "foot_smalltoe_R": [
+     253.7,
+     1366.3
+    ],
+    "heel_R": [
+     146.9,
+     1324.9
+    ]
+   }
+  },
+  {
+   "cell": "pitch+0_3q-back-right",
+   "yaw": "3q-back-right",
+   "yaw_index": 3,
+   "pitch_deg": 0,
+   "pitch_label": "0-level",
+   "present": true,
+   "source": "generated sheet media-generation-animation-production-character-0-bde65a8f-16ab-44c3-b070-1e1534589110.webp identity-locked from approved golden front, spy-catsuit variant, eye-checked standalone sheet; silhouette-component cut, clean alpha",
+   "file": "cells/pitch+0_3q-back-right.png",
+   "gp": [
+    "gp/gp-pitch+0_3q-back-right-skeleton.jpg",
+    "gp/gp-pitch+0_3q-back-right-full-linework.jpg",
+    "gp/gp-pitch+0_3q-back-right-combined.jpg"
+   ],
+   "sha256": "804307e4ff4c5cee",
+   "size": [
+    592,
+    1416
+   ],
+   "figure_height_px": 1400,
+   "border_alpha_max": 0,
+   "enclosed_transparent_holes_px": [],
+   "pose_found": true,
+   "valid_landmarks": 23,
+   "bbox": [
+    8,
+    8,
+    583,
+    1407
+   ],
+   "landmarks": {
+    "nose": [
+     246.1,
+     182.2
+    ],
+    "eye_L": [
+     246.1,
+     144.6
+    ],
+    "eye_R": [
+     259.8,
+     144.6
+    ],
+    "ear_L": [
+     263.2,
+     165.1
+    ],
+    "ear_R": [
+     393.0,
+     158.3
+    ],
+    "shoulder_L": [
+     222.2,
+     335.9
+    ],
+    "shoulder_R": [
+     461.3,
+     339.3
+    ],
+    "elbow_L": [
+     140.3,
+     516.8
+    ],
+    "elbow_R": [
+     512.5,
+     544.2
+    ],
+    "wrist_L": [
+     65.2,
+     687.6
+    ],
+    "wrist_R": [
+     543.2,
+     704.6
+    ],
+    "hip_L": [
+     263.2,
+     684.2
+    ],
+    "hip_R": [
+     399.8,
+     687.6
+    ],
+    "knee_L": [
+     239.3,
+     1022.2
+    ],
+    "knee_R": [
+     410.0,
+     1008.6
+    ],
+    "ankle_L": [
+     242.7,
+     1288.6
+    ],
+    "ankle_R": [
+     433.9,
+     1288.6
+    ],
+    "foot_bigtoe_L": [
+     147.1,
+     1373.9
+    ],
+    "foot_smalltoe_L": [
+     157.4,
+     1373.9
+    ],
+    "heel_L": [
+     263.2,
+     1343.2
+    ],
+    "foot_bigtoe_R": [
+     379.3,
+     1384.2
+    ],
+    "foot_smalltoe_R": [
+     399.8,
+     1377.3
+    ],
+    "heel_R": [
+     440.8,
+     1329.5
+    ]
+   }
+  },
+  {
+   "cell": "pitch+0_back",
+   "yaw": "back",
+   "yaw_index": 4,
+   "pitch_deg": 0,
+   "pitch_label": "0-level",
+   "present": true,
+   "source": "generated sheet media-generation-animation-production-character-0-bde65a8f-16ab-44c3-b070-1e1534589110.webp identity-locked from approved golden front, spy-catsuit variant, eye-checked standalone sheet; silhouette-component cut, clean alpha",
+   "file": "cells/pitch+0_back.png",
+   "gp": [
+    "gp/gp-pitch+0_back-skeleton.jpg",
+    "gp/gp-pitch+0_back-full-linework.jpg",
+    "gp/gp-pitch+0_back-combined.jpg"
+   ],
+   "sha256": "2fd04a5b4224985c",
+   "size": [
+    661,
+    1416
+   ],
+   "figure_height_px": 1400,
+   "border_alpha_max": 0,
+   "enclosed_transparent_holes_px": [],
+   "pose_found": true,
+   "valid_landmarks": 23,
+   "bbox": [
+    8,
+    8,
+    652,
+    1407
+   ],
+   "landmarks": {
+    "nose": [
+     321.5,
+     165.0
+    ],
+    "eye_L": [
+     280.4,
+     130.8
+    ],
+    "eye_R": [
+     376.2,
+     134.3
+    ],
+    "ear_L": [
+     253.0,
+     161.6
+    ],
+    "ear_R": [
+     407.0,
+     161.6
+    ],
+    "shoulder_L": [
+     194.9,
+     346.3
+    ],
+    "shoulder_R": [
+     465.1,
+     342.9
+    ],
+    "elbow_L": [
+     109.4,
+     531.0
+    ],
+    "elbow_R": [
+     540.4,
+     544.7
+    ],
+    "wrist_L": [
+     54.6,
+     695.2
+    ],
+    "wrist_R": [
+     601.9,
+     702.1
+    ],
+    "hip_L": [
+     253.0,
+     695.2
+    ],
+    "hip_R": [
+     400.1,
+     691.8
+    ],
+    "knee_L": [
+     218.8,
+     1016.8
+    ],
+    "knee_R": [
+     430.9,
+     1013.3
+    ],
+    "ankle_L": [
+     198.3,
+     1280.2
+    ],
+    "ankle_R": [
+     454.9,
+     1287.0
+    ],
+    "foot_bigtoe_L": [
+     194.9,
+     1372.5
+    ],
+    "foot_smalltoe_L": [
+     170.9,
+     1369.1
+    ],
+    "heel_L": [
+     198.3,
+     1331.5
+    ],
+    "foot_bigtoe_R": [
+     458.3,
+     1372.5
+    ],
+    "foot_smalltoe_R": [
+     485.6,
+     1372.5
+    ],
+    "heel_R": [
+     458.3,
+     1338.3
+    ]
+   }
+  },
+  {
+   "cell": "pitch+0_3q-back-left",
+   "yaw": "3q-back-left",
+   "yaw_index": 5,
+   "pitch_deg": 0,
+   "pitch_label": "0-level",
+   "present": true,
+   "source": "baked vertical-axis mirror of 3q-back-right pitch +0, never runtime negative scale",
+   "file": "cells/pitch+0_3q-back-left.png",
+   "gp": [
+    "gp/gp-pitch+0_3q-back-left-skeleton.jpg",
+    "gp/gp-pitch+0_3q-back-left-full-linework.jpg",
+    "gp/gp-pitch+0_3q-back-left-combined.jpg"
+   ],
+   "sha256": "166b3fcdb6633419",
+   "size": [
+    592,
+    1416
+   ],
+   "figure_height_px": 1400,
+   "border_alpha_max": 0,
+   "enclosed_transparent_holes_px": [],
+   "pose_found": true,
+   "valid_landmarks": 23,
+   "bbox": [
+    8,
+    8,
+    583,
+    1407
+   ],
+   "landmarks": {
+    "nose": [
+     355.0,
+     174.2
+    ],
+    "eye_L": [
+     313.8,
+     136.4
+    ],
+    "eye_R": [
+     351.5,
+     139.8
+    ],
+    "ear_L": [
+     203.8,
+     157.0
+    ],
+    "ear_R": [
+     334.4,
+     163.9
+    ],
+    "shoulder_L": [
+     124.9,
+     345.9
+    ],
+    "shoulder_R": [
+     365.3,
+     332.2
+    ],
+    "elbow_L": [
+     80.2,
+     548.6
+    ],
+    "elbow_R": [
+     451.1,
+     517.6
+    ],
+    "wrist_L": [
+     42.4,
+     703.1
+    ],
+    "wrist_R": [
+     523.3,
+     689.4
+    ],
+    "hip_L": [
+     193.5,
+     692.8
+    ],
+    "hip_R": [
+     334.4,
+     685.9
+    ],
+    "knee_L": [
+     176.4,
+     1029.4
+    ],
+    "knee_R": [
+     344.7,
+     1022.5
+    ],
+    "ankle_L": [
+     162.6,
+     1290.4
+    ],
+    "ankle_R": [
+     351.5,
+     1290.4
+    ],
+    "foot_bigtoe_L": [
+     214.2,
+     1379.7
+    ],
+    "foot_smalltoe_L": [
+     179.8,
+     1372.9
+    ],
+    "heel_L": [
+     152.3,
+     1338.5
+    ],
+    "foot_bigtoe_R": [
+     440.8,
+     1376.3
+    ],
+    "foot_smalltoe_R": [
+     434.0,
+     1376.3
+    ],
+    "heel_R": [
+     334.4,
+     1335.1
+    ]
+   }
+  },
+  {
+   "cell": "pitch+0_side-left",
+   "yaw": "side-left",
+   "yaw_index": 6,
+   "pitch_deg": 0,
+   "pitch_label": "0-level",
+   "present": true,
+   "source": "baked vertical-axis mirror of side-right pitch +0, never runtime negative scale",
+   "file": "cells/pitch+0_side-left.png",
+   "gp": [
+    "gp/gp-pitch+0_side-left-skeleton.jpg",
+    "gp/gp-pitch+0_side-left-full-linework.jpg",
+    "gp/gp-pitch+0_side-left-combined.jpg"
+   ],
+   "sha256": "f893677161536006",
+   "size": [
+    344,
+    1416
+   ],
+   "figure_height_px": 1400,
+   "border_alpha_max": 0,
+   "enclosed_transparent_holes_px": [],
+   "pose_found": true,
+   "valid_landmarks": 23,
+   "bbox": [
+    8,
+    8,
+    335,
+    1407
+   ],
+   "landmarks": {
+    "nose": [
+     48.4,
+     183.8
+    ],
+    "eye_L": [
+     75.8,
+     153.0
+    ],
+    "eye_R": [
+     58.6,
+     153.0
+    ],
+    "ear_L": [
+     154.5,
+     159.8
+    ],
+    "ear_R": [
+     130.5,
+     159.8
+    ],
+    "shoulder_L": [
+     185.3,
+     331.0
+    ],
+    "shoulder_R": [
+     137.4,
+     317.3
+    ],
+    "elbow_L": [
+     216.1,
+     522.7
+    ],
+    "elbow_R": [
+     192.1,
+     529.5
+    ],
+    "wrist_L": [
+     202.4,
+     700.6
+    ],
+    "wrist_R": [
+     151.1,
+     700.6
+    ],
+    "hip_L": [
+     144.2,
+     700.6
+    ],
+    "hip_R": [
+     130.5,
+     697.2
+    ],
+    "knee_L": [
+     151.1,
+     1008.7
+    ],
+    "knee_R": [
+     147.6,
+     1001.9
+    ],
+    "ankle_L": [
+     168.2,
+     1286.0
+    ],
+    "ankle_R": [
+     161.3,
+     1275.7
+    ],
+    "foot_bigtoe_L": [
+     62.1,
+     1371.5
+    ],
+    "foot_smalltoe_L": [
+     92.9,
+     1371.5
+    ],
+    "heel_L": [
+     199.0,
+     1327.0
+    ],
+    "foot_bigtoe_R": [
+     62.1,
+     1351.0
+    ],
+    "foot_smalltoe_R": [
+     68.9,
+     1330.5
+    ],
+    "heel_R": [
+     199.0,
+     1303.1
+    ]
+   }
+  },
+  {
+   "cell": "pitch+0_3q-front-left",
+   "yaw": "3q-front-left",
+   "yaw_index": 7,
+   "pitch_deg": 0,
+   "pitch_label": "0-level",
+   "present": true,
+   "source": "baked vertical-axis mirror of 3q-front-right pitch +0, never runtime negative scale",
+   "file": "cells/pitch+0_3q-front-left.png",
+   "gp": [
+    "gp/gp-pitch+0_3q-front-left-skeleton.jpg",
+    "gp/gp-pitch+0_3q-front-left-full-linework.jpg",
+    "gp/gp-pitch+0_3q-front-left-combined.jpg"
+   ],
+   "sha256": "a74c58db235c2b68",
+   "size": [
+    660,
+    1416
+   ],
+   "figure_height_px": 1400,
+   "border_alpha_max": 0,
+   "enclosed_transparent_holes_px": [],
+   "pose_found": true,
+   "valid_landmarks": 23,
+   "bbox": [
+    8,
+    8,
+    651,
+    1407
+   ],
+   "landmarks": {
+    "nose": [
+     283.9,
+     187.1
+    ],
+    "eye_L": [
+     324.9,
+     152.9
+    ],
+    "eye_R": [
+     259.9,
+     152.9
+    ],
+    "ear_L": [
+     389.9,
+     166.6
+    ],
+    "ear_R": [
+     242.8,
+     170.0
+    ],
+    "shoulder_L": [
+     448.1,
+     351.4
+    ],
+    "shoulder_R": [
+     218.8,
+     351.4
+    ],
+    "elbow_L": [
+     530.2,
+     525.9
+    ],
+    "elbow_R": [
+     136.7,
+     525.9
+    ],
+    "wrist_L": [
+     591.8,
+     686.7
+    ],
+    "wrist_R": [
+     64.9,
+     693.5
+    ],
+    "hip_L": [
+     389.9,
+     707.2
+    ],
+    "hip_R": [
+     242.8,
+     710.7
+    ],
+    "knee_L": [
+     427.6,
+     1022.0
+    ],
+    "knee_R": [
+     222.3,
+     1001.5
+    ],
+    "ankle_L": [
+     458.4,
+     1285.5
+    ],
+    "ankle_R": [
+     218.8,
+     1278.7
+    ],
+    "foot_bigtoe_L": [
+     455.0,
+     1395.0
+    ],
+    "foot_smalltoe_L": [
+     499.4,
+     1381.3
+    ],
+    "heel_L": [
+     461.8,
+     1312.9
+    ],
+    "foot_bigtoe_R": [
+     150.4,
+     1377.9
+    ],
+    "foot_smalltoe_R": [
+     136.7,
+     1357.4
+    ],
+    "heel_R": [
+     246.2,
+     1312.9
+    ]
+   }
+  },
+  {
+   "cell": "pitch-30_front",
+   "yaw": "front",
+   "yaw_index": 0,
+   "pitch_deg": -30,
+   "pitch_label": "-30-low",
+   "present": true,
+   "source": "generated sheet media-generation-animation-production-character-0-337a0ed1-f165-4462-9c3d-42353f8c23c1.webp identity-locked from approved golden front, spy-catsuit variant, eye-checked standalone sheet; silhouette-component cut, clean alpha",
+   "file": "cells/pitch-30_front.png",
+   "gp": [
+    "gp/gp-pitch-30_front-skeleton.jpg",
+    "gp/gp-pitch-30_front-full-linework.jpg",
+    "gp/gp-pitch-30_front-combined.jpg"
+   ],
+   "sha256": "1e0490ad6e25b1f8",
+   "size": [
+    737,
+    1416
+   ],
+   "figure_height_px": 1400,
+   "border_alpha_max": 0,
+   "enclosed_transparent_holes_px": [],
+   "pose_found": true,
+   "valid_landmarks": 23,
+   "bbox": [
+    8,
+    8,
+    728,
+    1407
+   ],
+   "landmarks": {
+    "nose": [
+     370.1,
+     208.5
+    ],
+    "eye_L": [
+     401.0,
+     170.7
+    ],
+    "eye_R": [
+     335.8,
+     170.7
+    ],
+    "ear_L": [
+     442.3,
+     181.0
+    ],
+    "ear_R": [
+     294.6,
+     181.0
+    ],
+    "shoulder_L": [
+     507.5,
+     352.8
+    ],
+    "shoulder_R": [
+     232.7,
+     356.2
+    ],
+    "elbow_L": [
+     593.4,
+     541.7
+    ],
+    "elbow_R": [
+     136.5,
+     541.7
+    ],
+    "wrist_L": [
+     669.0,
+     716.9
+    ],
+    "wrist_R": [
+     67.8,
+     716.9
+    ],
+    "hip_L": [
+     449.1,
+     727.2
+    ],
+    "hip_R": [
+     287.7,
+     734.1
+    ],
+    "knee_L": [
+     480.1,
+     1029.5
+    ],
+    "knee_R": [
+     246.5,
+     1043.2
+    ],
+    "ankle_L": [
+     507.5,
+     1270.0
+    ],
+    "ankle_R": [
+     229.3,
+     1270.0
+    ],
+    "foot_bigtoe_L": [
+     524.7,
+     1386.8
+    ],
+    "foot_smalltoe_L": [
+     565.9,
+     1366.2
+    ],
+    "heel_L": [
+     493.8,
+     1290.6
+    ],
+    "foot_bigtoe_R": [
+     205.2,
+     1386.8
+    ],
+    "foot_smalltoe_R": [
+     170.9,
+     1362.7
+    ],
+    "heel_R": [
+     239.6,
+     1290.6
+    ]
+   }
+  },
+  {
+   "cell": "pitch-30_3q-front-right",
+   "yaw": "3q-front-right",
+   "yaw_index": 1,
+   "pitch_deg": -30,
+   "pitch_label": "-30-low",
+   "present": true,
+   "source": "generated sheet media-generation-animation-production-character-0-337a0ed1-f165-4462-9c3d-42353f8c23c1.webp identity-locked from approved golden front, spy-catsuit variant, eye-checked standalone sheet; silhouette-component cut, clean alpha",
+   "file": "cells/pitch-30_3q-front-right.png",
+   "gp": [
+    "gp/gp-pitch-30_3q-front-right-skeleton.jpg",
+    "gp/gp-pitch-30_3q-front-right-full-linework.jpg",
+    "gp/gp-pitch-30_3q-front-right-combined.jpg"
+   ],
+   "sha256": "477120010c84bca5",
+   "size": [
+    620,
+    1416
+   ],
+   "figure_height_px": 1400,
+   "border_alpha_max": 0,
+   "enclosed_transparent_holes_px": [],
+   "pose_found": true,
+   "valid_landmarks": 23,
+   "bbox": [
+    8,
+    8,
+    611,
+    1407
+   ],
+   "landmarks": {
+    "nose": [
+     398.5,
+     203.3
+    ],
+    "eye_L": [
+     401.9,
+     168.9
+    ],
+    "eye_R": [
+     367.6,
+     162.1
+    ],
+    "ear_L": [
+     371.0,
+     172.4
+    ],
+    "ear_R": [
+     274.8,
+     158.6
+    ],
+    "shoulder_L": [
+     405.4,
+     326.9
+    ],
+    "shoulder_R": [
+     185.5,
+     347.5
+    ],
+    "elbow_L": [
+     477.5,
+     515.9
+    ],
+    "elbow_R": [
+     113.4,
+     539.9
+    ],
+    "wrist_L": [
+     553.1,
+     673.9
+    ],
+    "wrist_R": [
+     61.9,
+     728.8
+    ],
+    "hip_L": [
+     408.8,
+     701.3
+    ],
+    "hip_R": [
+     261.1,
+     711.6
+    ],
+    "knee_L": [
+     401.9,
+     979.6
+    ],
+    "knee_R": [
+     226.8,
+     1027.7
+    ],
+    "ankle_L": [
+     388.2,
+     1185.7
+    ],
+    "ankle_R": [
+     199.3,
+     1261.2
+    ],
+    "foot_bigtoe_L": [
+     450.0,
+     1295.6
+    ],
+    "foot_smalltoe_L": [
+     467.2,
+     1275.0
+    ],
+    "heel_L": [
+     360.7,
+     1206.3
+    ],
+    "foot_bigtoe_R": [
+     237.1,
+     1384.9
+    ],
+    "foot_smalltoe_R": [
+     195.8,
+     1378.0
+    ],
+    "heel_R": [
+     192.4,
+     1285.3
+    ]
+   }
+  },
+  {
+   "cell": "pitch-30_side-right",
+   "yaw": "side-right",
+   "yaw_index": 2,
+   "pitch_deg": -30,
+   "pitch_label": "-30-low",
+   "present": true,
+   "source": "generated sheet media-generation-animation-production-character-0-337a0ed1-f165-4462-9c3d-42353f8c23c1.webp identity-locked from approved golden front, spy-catsuit variant, eye-checked standalone sheet; silhouette-component cut, clean alpha",
+   "file": "cells/pitch-30_side-right.png",
+   "gp": [
+    "gp/gp-pitch-30_side-right-skeleton.jpg",
+    "gp/gp-pitch-30_side-right-full-linework.jpg",
+    "gp/gp-pitch-30_side-right-combined.jpg"
+   ],
+   "sha256": "7240f0bc1cd53fac",
+   "size": [
+    350,
+    1416
+   ],
+   "figure_height_px": 1400,
+   "border_alpha_max": 0,
+   "enclosed_transparent_holes_px": [],
+   "pose_found": true,
+   "valid_landmarks": 23,
+   "bbox": [
+    8,
+    8,
+    341,
+    1407
+   ],
+   "landmarks": {
+    "nose": [
+     295.7,
+     201.9
+    ],
+    "eye_L": [
+     285.3,
+     160.5
+    ],
+    "eye_R": [
+     275.0,
+     160.5
+    ],
+    "ear_L": [
+     219.8,
+     157.0
+    ],
+    "ear_R": [
+     192.2,
+     150.1
+    ],
+    "shoulder_L": [
+     195.6,
+     319.2
+    ],
+    "shoulder_R": [
+     157.7,
+     322.6
+    ],
+    "elbow_L": [
+     212.9,
+     553.8
+    ],
+    "elbow_R": [
+     140.4,
+     553.8
+    ],
+    "wrist_L": [
+     216.3,
+     733.2
+    ],
+    "wrist_R": [
+     161.1,
+     733.2
+    ],
+    "hip_L": [
+     233.6,
+     705.6
+    ],
+    "hip_R": [
+     188.7,
+     712.5
+    ],
+    "knee_L": [
+     206.0,
+     995.4
+    ],
+    "knee_R": [
+     178.4,
+     1002.3
+    ],
+    "ankle_L": [
+     178.4,
+     1250.7
+    ],
+    "ankle_R": [
+     168.0,
+     1278.3
+    ],
+    "foot_bigtoe_L": [
+     281.9,
+     1326.6
+    ],
+    "foot_smalltoe_L": [
+     275.0,
+     1309.4
+    ],
+    "heel_L": [
+     147.3,
+     1292.1
+    ],
+    "foot_bigtoe_R": [
+     275.0,
+     1357.7
+    ],
+    "foot_smalltoe_R": [
+     237.0,
+     1368.0
+    ],
+    "heel_R": [
+     143.9,
+     1323.2
+    ]
+   }
+  },
+  {
+   "cell": "pitch-30_3q-back-right",
+   "yaw": "3q-back-right",
+   "yaw_index": 3,
+   "pitch_deg": -30,
+   "pitch_label": "-30-low",
+   "present": true,
+   "source": "generated sheet media-generation-animation-production-character-0-337a0ed1-f165-4462-9c3d-42353f8c23c1.webp identity-locked from approved golden front, spy-catsuit variant, eye-checked standalone sheet; silhouette-component cut, clean alpha",
+   "file": "cells/pitch-30_3q-back-right.png",
+   "gp": [
+    "gp/gp-pitch-30_3q-back-right-skeleton.jpg",
+    "gp/gp-pitch-30_3q-back-right-full-linework.jpg",
+    "gp/gp-pitch-30_3q-back-right-combined.jpg"
+   ],
+   "sha256": "e003dddbfba6579b",
+   "size": [
+    576,
+    1416
+   ],
+   "figure_height_px": 1400,
+   "border_alpha_max": 0,
+   "enclosed_transparent_holes_px": [],
+   "pose_found": true,
+   "valid_landmarks": 23,
+   "bbox": [
+    8,
+    8,
+    567,
+    1407
+   ],
+   "landmarks": {
+    "nose": [
+     359.4,
+     185.3
+    ],
+    "eye_L": [
+     345.8,
+     147.9
+    ],
+    "eye_R": [
+     349.2,
+     151.3
+    ],
+    "ear_L": [
+     199.3,
+     161.5
+    ],
+    "ear_R": [
+     318.6,
+     164.9
+    ],
+    "shoulder_L": [
+     131.2,
+     335.2
+    ],
+    "shoulder_R": [
+     356.0,
+     335.2
+    ],
+    "elbow_L": [
+     86.9,
+     532.8
+    ],
+    "elbow_R": [
+     434.4,
+     549.8
+    ],
+    "wrist_L": [
+     46.1,
+     692.9
+    ],
+    "wrist_R": [
+     512.7,
+     713.3
+    ],
+    "hip_L": [
+     189.1,
+     692.9
+    ],
+    "hip_R": [
+     325.4,
+     692.9
+    ],
+    "knee_L": [
+     178.9,
+     1006.3
+    ],
+    "knee_R": [
+     339.0,
+     1013.1
+    ],
+    "ankle_L": [
+     161.9,
+     1268.5
+    ],
+    "ankle_R": [
+     345.8,
+     1295.8
+    ],
+    "foot_bigtoe_L": [
+     209.6,
+     1360.5
+    ],
+    "foot_smalltoe_L": [
+     185.7,
+     1350.3
+    ],
+    "heel_L": [
+     155.1,
+     1309.4
+    ],
+    "foot_bigtoe_R": [
+     427.6,
+     1367.3
+    ],
+    "foot_smalltoe_R": [
+     424.2,
+     1370.7
+    ],
+    "heel_R": [
+     322.0,
+     1340.1
+    ]
+   }
+  },
+  {
+   "cell": "pitch-30_back",
+   "yaw": "back",
+   "yaw_index": 4,
+   "pitch_deg": -30,
+   "pitch_label": "-30-low",
+   "present": true,
+   "source": "generated sheet media-generation-animation-production-character-0-337a0ed1-f165-4462-9c3d-42353f8c23c1.webp identity-locked from approved golden front, spy-catsuit variant, eye-checked standalone sheet; silhouette-component cut, clean alpha",
+   "file": "cells/pitch-30_back.png",
+   "gp": [
+    "gp/gp-pitch-30_back-skeleton.jpg",
+    "gp/gp-pitch-30_back-full-linework.jpg",
+    "gp/gp-pitch-30_back-combined.jpg"
+   ],
+   "sha256": "14c8e389df92a794",
+   "size": [
+    670,
+    1416
+   ],
+   "figure_height_px": 1400,
+   "border_alpha_max": 0,
+   "enclosed_transparent_holes_px": [],
+   "pose_found": true,
+   "valid_landmarks": 23,
+   "bbox": [
+    8,
+    8,
+    661,
+    1407
+   ],
+   "landmarks": {
+    "nose": [
+     329.0,
+     166.6
+    ],
+    "eye_L": [
+     284.5,
+     132.3
+    ],
+    "eye_R": [
+     376.9,
+     132.3
+    ],
+    "ear_L": [
+     257.1,
+     163.2
+    ],
+    "ear_R": [
+     411.2,
+     159.7
+    ],
+    "shoulder_L": [
+     198.8,
+     355.0
+    ],
+    "shoulder_R": [
+     466.0,
+     351.5
+    ],
+    "elbow_L": [
+     113.2,
+     543.4
+    ],
+    "elbow_R": [
+     548.2,
+     553.6
+    ],
+    "wrist_L": [
+     55.0,
+     711.2
+    ],
+    "wrist_R": [
+     609.9,
+     718.1
+    ],
+    "hip_L": [
+     253.6,
+     700.9
+    ],
+    "hip_R": [
+     404.3,
+     694.1
+    ],
+    "knee_L": [
+     222.8,
+     1029.8
+    ],
+    "knee_R": [
+     438.6,
+     1022.9
+    ],
+    "ankle_L": [
+     205.7,
+     1286.7
+    ],
+    "ankle_R": [
+     462.6,
+     1286.7
+    ],
+    "foot_bigtoe_L": [
+     198.8,
+     1379.2
+    ],
+    "foot_smalltoe_L": [
+     178.3,
+     1372.3
+    ],
+    "heel_L": [
+     202.2,
+     1338.1
+    ],
+    "foot_bigtoe_R": [
+     472.9,
+     1375.7
+    ],
+    "foot_smalltoe_R": [
+     493.4,
+     1375.7
+    ],
+    "heel_R": [
+     462.6,
+     1331.2
+    ]
+   }
+  },
+  {
+   "cell": "pitch-30_3q-back-left",
+   "yaw": "3q-back-left",
+   "yaw_index": 5,
+   "pitch_deg": -30,
+   "pitch_label": "-30-low",
+   "present": true,
+   "source": "baked vertical-axis mirror of 3q-back-right pitch -30, never runtime negative scale",
+   "file": "cells/pitch-30_3q-back-left.png",
+   "gp": [
+    "gp/gp-pitch-30_3q-back-left-skeleton.jpg",
+    "gp/gp-pitch-30_3q-back-left-full-linework.jpg",
+    "gp/gp-pitch-30_3q-back-left-combined.jpg"
+   ],
+   "sha256": "cd420c2204fe0831",
+   "size": [
+    576,
+    1416
+   ],
+   "figure_height_px": 1400,
+   "border_alpha_max": 0,
+   "enclosed_transparent_holes_px": [],
+   "pose_found": true,
+   "valid_landmarks": 23,
+   "bbox": [
+    8,
+    8,
+    567,
+    1407
+   ],
+   "landmarks": {
+    "nose": [
+     237.0,
+     182.2
+    ],
+    "eye_L": [
+     233.6,
+     148.0
+    ],
+    "eye_R": [
+     250.7,
+     144.6
+    ],
+    "ear_L": [
+     254.1,
+     165.1
+    ],
+    "ear_R": [
+     387.5,
+     158.2
+    ],
+    "shoulder_L": [
+     219.9,
+     336.1
+    ],
+    "shoulder_R": [
+     445.7,
+     342.9
+    ],
+    "elbow_L": [
+     144.7,
+     537.9
+    ],
+    "elbow_R": [
+     493.5,
+     544.7
+    ],
+    "wrist_L": [
+     62.6,
+     712.3
+    ],
+    "wrist_R": [
+     527.7,
+     702.1
+    ],
+    "hip_L": [
+     240.4,
+     695.2
+    ],
+    "hip_R": [
+     384.1,
+     695.2
+    ],
+    "knee_L": [
+     233.6,
+     1016.7
+    ],
+    "knee_R": [
+     390.9,
+     996.2
+    ],
+    "ankle_L": [
+     233.6,
+     1290.3
+    ],
+    "ankle_R": [
+     414.9,
+     1273.2
+    ],
+    "foot_bigtoe_L": [
+     158.4,
+     1362.1
+    ],
+    "foot_smalltoe_L": [
+     158.4,
+     1369.0
+    ],
+    "heel_L": [
+     254.1,
+     1341.6
+    ],
+    "foot_bigtoe_R": [
+     370.4,
+     1365.6
+    ],
+    "foot_smalltoe_R": [
+     394.4,
+     1358.7
+    ],
+    "heel_R": [
+     421.7,
+     1307.4
+    ]
+   }
+  },
+  {
+   "cell": "pitch-30_side-left",
+   "yaw": "side-left",
+   "yaw_index": 6,
+   "pitch_deg": -30,
+   "pitch_label": "-30-low",
+   "present": true,
+   "source": "baked vertical-axis mirror of side-right pitch -30, never runtime negative scale",
+   "file": "cells/pitch-30_side-left.png",
+   "gp": [
+    "gp/gp-pitch-30_side-left-skeleton.jpg",
+    "gp/gp-pitch-30_side-left-full-linework.jpg",
+    "gp/gp-pitch-30_side-left-combined.jpg"
+   ],
+   "sha256": "203891c3df5ae25b",
+   "size": [
+    350,
+    1416
+   ],
+   "figure_height_px": 1400,
+   "border_alpha_max": 0,
+   "enclosed_transparent_holes_px": [],
+   "pose_found": true,
+   "valid_landmarks": 23,
+   "bbox": [
+    8,
+    8,
+    341,
+    1407
+   ],
+   "landmarks": {
+    "nose": [
+     55.7,
+     194.8
+    ],
+    "eye_L": [
+     76.2,
+     157.2
+    ],
+    "eye_R": [
+     62.5,
+     157.2
+    ],
+    "ear_L": [
+     151.3,
+     157.2
+    ],
+    "ear_R": [
+     134.2,
+     160.6
+    ],
+    "shoulder_L": [
+     185.5,
+     324.6
+    ],
+    "shoulder_R": [
+     151.3,
+     317.7
+    ],
+    "elbow_L": [
+     216.2,
+     556.8
+    ],
+    "elbow_R": [
+     212.8,
+     553.4
+    ],
+    "wrist_L": [
+     185.5,
+     737.9
+    ],
+    "wrist_R": [
+     168.4,
+     727.6
+    ],
+    "hip_L": [
+     154.7,
+     700.3
+    ],
+    "hip_R": [
+     154.7,
+     696.9
+    ],
+    "knee_L": [
+     158.1,
+     1000.9
+    ],
+    "knee_R": [
+     161.5,
+     997.5
+    ],
+    "ankle_L": [
+     182.0,
+     1277.6
+    ],
+    "ankle_R": [
+     168.4,
+     1253.7
+    ],
+    "foot_bigtoe_L": [
+     79.6,
+     1373.2
+    ],
+    "foot_smalltoe_L": [
+     110.3,
+     1376.6
+    ],
+    "heel_L": [
+     209.4,
+     1322.0
+    ],
+    "foot_bigtoe_R": [
+     69.3,
+     1325.4
+    ],
+    "foot_smalltoe_R": [
+     79.6,
+     1311.7
+    ],
+    "heel_R": [
+     195.7,
+     1281.0
+    ]
+   }
+  },
+  {
+   "cell": "pitch-30_3q-front-left",
+   "yaw": "3q-front-left",
+   "yaw_index": 7,
+   "pitch_deg": -30,
+   "pitch_label": "-30-low",
+   "present": true,
+   "source": "baked vertical-axis mirror of 3q-front-right pitch -30, never runtime negative scale",
+   "file": "cells/pitch-30_3q-front-left.png",
+   "gp": [
+    "gp/gp-pitch-30_3q-front-left-skeleton.jpg",
+    "gp/gp-pitch-30_3q-front-left-full-linework.jpg",
+    "gp/gp-pitch-30_3q-front-left-combined.jpg"
+   ],
+   "sha256": "e4484863459a6432",
+   "size": [
+    620,
+    1416
+   ],
+   "figure_height_px": 1400,
+   "border_alpha_max": 0,
+   "enclosed_transparent_holes_px": [],
+   "pose_found": true,
+   "valid_landmarks": 23,
+   "bbox": [
+    8,
+    8,
+    611,
+    1407
+   ],
+   "landmarks": {
+    "nose": [
+     229.0,
+     191.9
+    ],
+    "eye_L": [
+     266.6,
+     150.9
+    ],
+    "eye_R": [
+     222.2,
+     161.1
+    ],
+    "ear_L": [
+     348.5,
+     157.7
+    ],
+    "ear_R": [
+     229.0,
+     174.8
+    ],
+    "shoulder_L": [
+     430.5,
+     342.1
+    ],
+    "shoulder_R": [
+     208.5,
+     331.9
+    ],
+    "elbow_L": [
+     505.6,
+     547.0
+    ],
+    "elbow_R": [
+     136.8,
+     516.3
+    ],
+    "wrist_L": [
+     560.3,
+     731.4
+    ],
+    "wrist_R": [
+     65.1,
+     676.8
+    ],
+    "hip_L": [
+     351.9,
+     700.7
+    ],
+    "hip_R": [
+     208.5,
+     693.9
+    ],
+    "knee_L": [
+     389.5,
+     1014.9
+    ],
+    "knee_R": [
+     215.4,
+     980.7
+    ],
+    "ankle_L": [
+     413.4,
+     1257.3
+    ],
+    "ankle_R": [
+     225.6,
+     1185.6
+    ],
+    "foot_bigtoe_L": [
+     379.3,
+     1383.7
+    ],
+    "foot_smalltoe_L": [
+     423.7,
+     1373.4
+    ],
+    "heel_L": [
+     416.8,
+     1277.8
+    ],
+    "foot_bigtoe_R": [
+     174.4,
+     1298.3
+    ],
+    "foot_smalltoe_R": [
+     150.5,
+     1274.4
+    ],
+    "heel_R": [
+     249.5,
+     1202.7
+    ]
+   }
+  },
+  {
+   "cell": "pitch-60_front",
+   "yaw": "front",
+   "yaw_index": 0,
+   "pitch_deg": -60,
+   "pitch_label": "-60-bottom-up",
+   "present": true,
+   "source": "generated sheet media-generation-animation-production-character-0-337a0ed1-f165-4462-9c3d-42353f8c23c1.webp identity-locked from approved golden front, spy-catsuit variant, eye-checked standalone sheet; silhouette-component cut, clean alpha",
+   "file": "cells/pitch-60_front.png",
+   "gp": [
+    "gp/gp-pitch-60_front-skeleton.jpg",
+    "gp/gp-pitch-60_front-full-linework.jpg",
+    "gp/gp-pitch-60_front-combined.jpg"
+   ],
+   "sha256": "b9bfcdeb8a79d7cd",
+   "size": [
+    908,
+    1416
+   ],
+   "figure_height_px": 1400,
+   "border_alpha_max": 0,
+   "enclosed_transparent_holes_px": [],
+   "pose_found": true,
+   "valid_landmarks": 23,
+   "bbox": [
+    8,
+    8,
+    899,
+    1407
+   ],
+   "landmarks": {
+    "nose": [
+     481.9,
+     84.7
+    ],
+    "eye_L": [
+     509.5,
+     81.2
+    ],
+    "eye_R": [
+     457.7,
+     81.2
+    ],
+    "ear_L": [
+     554.4,
+     119.2
+    ],
+    "ear_R": [
+     430.1,
+     129.6
+    ],
+    "shoulder_L": [
+     609.7,
+     247.0
+    ],
+    "shoulder_R": [
+     374.8,
+     240.1
+    ],
+    "elbow_L": [
+     692.6,
+     374.8
+    ],
+    "elbow_R": [
+     267.8,
+     361.0
+    ],
+    "wrist_L": [
+     778.9,
+     488.8
+    ],
+    "wrist_R": [
+     171.1,
+     475.0
+    ],
+    "hip_L": [
+     564.8,
+     492.2
+    ],
+    "hip_R": [
+     388.6,
+     485.3
+    ],
+    "knee_L": [
+     613.1,
+     806.5
+    ],
+    "knee_R": [
+     312.7,
+     813.4
+    ],
+    "ankle_L": [
+     682.2,
+     1172.6
+    ],
+    "ankle_R": [
+     229.8,
+     1172.6
+    ],
+    "foot_bigtoe_L": [
+     841.1,
+     1331.5
+    ],
+    "foot_smalltoe_L": [
+     865.3,
+     1307.3
+    ],
+    "heel_L": [
+     651.1,
+     1262.4
+    ],
+    "foot_bigtoe_R": [
+     119.2,
+     1317.7
+    ],
+    "foot_smalltoe_R": [
+     67.4,
+     1300.4
+    ],
+    "heel_R": [
+     260.9,
+     1252.1
+    ]
+   }
+  },
+  {
+   "cell": "pitch-60_3q-front-right",
+   "yaw": "3q-front-right",
+   "yaw_index": 1,
+   "pitch_deg": -60,
+   "pitch_label": "-60-bottom-up",
+   "present": true,
+   "source": "generated sheet media-generation-animation-production-character-0-337a0ed1-f165-4462-9c3d-42353f8c23c1.webp identity-locked from approved golden front, spy-catsuit variant, eye-checked standalone sheet; silhouette-component cut, clean alpha",
+   "file": "cells/pitch-60_3q-front-right.png",
+   "gp": [
+    "gp/gp-pitch-60_3q-front-right-skeleton.jpg",
+    "gp/gp-pitch-60_3q-front-right-full-linework.jpg",
+    "gp/gp-pitch-60_3q-front-right-combined.jpg"
+   ],
+   "sha256": "ef172431b0c21789",
+   "size": [
+    748,
+    1416
+   ],
+   "figure_height_px": 1400,
+   "border_alpha_max": 0,
+   "enclosed_transparent_holes_px": [],
+   "pose_found": true,
+   "valid_landmarks": 23,
+   "bbox": [
+    8,
+    8,
+    739,
+    1407
+   ],
+   "landmarks": {
+    "nose": [
+     432.0,
+     93.9
+    ],
+    "eye_L": [
+     445.8,
+     90.4
+    ],
+    "eye_R": [
+     394.1,
+     76.6
+    ],
+    "ear_L": [
+     452.7,
+     124.9
+    ],
+    "ear_R": [
+     328.7,
+     107.6
+    ],
+    "shoulder_L": [
+     490.6,
+     273.0
+    ],
+    "shoulder_R": [
+     273.5,
+     214.4
+    ],
+    "elbow_L": [
+     562.9,
+     445.2
+    ],
+    "elbow_R": [
+     177.1,
+     310.9
+    ],
+    "wrist_L": [
+     659.3,
+     589.9
+    ],
+    "wrist_R": [
+     94.4,
+     410.8
+    ],
+    "hip_L": [
+     480.2,
+     517.6
+    ],
+    "hip_R": [
+     318.3,
+     486.6
+    ],
+    "knee_L": [
+     511.2,
+     831.0
+    ],
+    "knee_R": [
+     242.5,
+     810.3
+    ],
+    "ankle_L": [
+     528.4,
+     1209.9
+    ],
+    "ankle_R": [
+     166.8,
+     1178.9
+    ],
+    "foot_bigtoe_L": [
+     683.5,
+     1347.7
+    ],
+    "foot_smalltoe_L": [
+     686.9,
+     1323.6
+    ],
+    "heel_L": [
+     494.0,
+     1265.0
+    ],
+    "foot_bigtoe_R": [
+     190.9,
+     1351.2
+    ],
+    "foot_smalltoe_R": [
+     104.8,
+     1330.5
+    ],
+    "heel_R": [
+     159.9,
+     1227.1
+    ]
+   }
+  },
+  {
+   "cell": "pitch-60_side-right",
+   "yaw": "side-right",
+   "yaw_index": 2,
+   "pitch_deg": -60,
+   "pitch_label": "-60-bottom-up",
+   "present": true,
+   "source": "generated sheet media-generation-animation-production-character-0-337a0ed1-f165-4462-9c3d-42353f8c23c1.webp identity-locked from approved golden front, spy-catsuit variant, eye-checked standalone sheet; silhouette-component cut, clean alpha",
+   "file": "cells/pitch-60_side-right.png",
+   "gp": [
+    "gp/gp-pitch-60_side-right-skeleton.jpg",
+    "gp/gp-pitch-60_side-right-full-linework.jpg",
+    "gp/gp-pitch-60_side-right-combined.jpg"
+   ],
+   "sha256": "b4760a714dc8bf66",
+   "size": [
+    392,
+    1416
+   ],
+   "figure_height_px": 1400,
+   "border_alpha_max": 0,
+   "enclosed_transparent_holes_px": [],
+   "pose_found": true,
+   "valid_landmarks": 23,
+   "bbox": [
+    8,
+    8,
+    383,
+    1407
+   ],
+   "landmarks": {
+    "nose": [
+     285.6,
+     126.4
+    ],
+    "eye_L": [
+     285.6,
+     105.8
+    ],
+    "eye_R": [
+     261.6,
+     98.9
+    ],
+    "ear_L": [
+     268.4,
+     112.7
+    ],
+    "ear_R": [
+     210.0,
+     102.4
+    ],
+    "shoulder_L": [
+     278.8,
+     226.2
+    ],
+    "shoulder_R": [
+     179.0,
+     153.9
+    ],
+    "elbow_L": [
+     261.6,
+     356.8
+    ],
+    "elbow_R": [
+     141.2,
+     260.6
+    ],
+    "wrist_L": [
+     296.0,
+     374.0
+    ],
+    "wrist_R": [
+     141.2,
+     405.0
+    ],
+    "hip_L": [
+     275.3,
+     491.0
+    ],
+    "hip_R": [
+     213.4,
+     484.1
+    ],
+    "knee_L": [
+     251.2,
+     817.7
+    ],
+    "knee_R": [
+     185.9,
+     783.3
+    ],
+    "ankle_L": [
+     185.9,
+     1137.5
+    ],
+    "ankle_R": [
+     151.5,
+     1127.2
+    ],
+    "foot_bigtoe_L": [
+     347.5,
+     1309.5
+    ],
+    "foot_smalltoe_L": [
+     309.7,
+     1295.7
+    ],
+    "heel_L": [
+     113.7,
+     1192.5
+    ],
+    "foot_bigtoe_R": [
+     357.9,
+     1316.3
+    ],
+    "foot_smalltoe_R": [
+     309.7,
+     1330.1
+    ],
+    "heel_R": [
+     99.9,
+     1165.0
+    ]
+   }
+  },
+  {
+   "cell": "pitch-60_3q-back-right",
+   "yaw": "3q-back-right",
+   "yaw_index": 3,
+   "pitch_deg": -60,
+   "pitch_label": "-60-bottom-up",
+   "present": true,
+   "source": "generated sheet media-generation-animation-production-character-0-337a0ed1-f165-4462-9c3d-42353f8c23c1.webp identity-locked from approved golden front, spy-catsuit variant, eye-checked standalone sheet; silhouette-component cut, clean alpha",
+   "file": "cells/pitch-60_3q-back-right.png",
+   "gp": [
+    "gp/gp-pitch-60_3q-back-right-skeleton.jpg",
+    "gp/gp-pitch-60_3q-back-right-full-linework.jpg",
+    "gp/gp-pitch-60_3q-back-right-combined.jpg"
+   ],
+   "sha256": "18c05102caaeb6e9",
+   "size": [
+    676,
+    1416
+   ],
+   "figure_height_px": 1400,
+   "border_alpha_max": 0,
+   "enclosed_transparent_holes_px": [],
+   "pose_found": true,
+   "valid_landmarks": 23,
+   "bbox": [
+    8,
+    8,
+    667,
+    1407
+   ],
+   "landmarks": {
+    "nose": [
+     309.0,
+     126.0
+    ],
+    "eye_L": [
+     298.8,
+     102.1
+    ],
+    "eye_R": [
+     401.4,
+     102.1
+    ],
+    "ear_L": [
+     312.4,
+     119.2
+    ],
+    "ear_R": [
+     435.5,
+     119.2
+    ],
+    "shoulder_L": [
+     281.7,
+     194.4
+    ],
+    "shoulder_R": [
+     514.2,
+     256.0
+    ],
+    "elbow_L": [
+     199.6,
+     290.2
+    ],
+    "elbow_R": [
+     572.3,
+     444.0
+    ],
+    "wrist_L": [
+     93.6,
+     413.3
+    ],
+    "wrist_R": [
+     613.4,
+     611.6
+    ],
+    "hip_L": [
+     298.8,
+     509.0
+    ],
+    "hip_R": [
+     473.2,
+     539.8
+    ],
+    "knee_L": [
+     285.1,
+     844.1
+    ],
+    "knee_R": [
+     497.1,
+     871.5
+    ],
+    "ankle_L": [
+     268.0,
+     1107.4
+    ],
+    "ankle_R": [
+     545.0,
+     1165.5
+    ],
+    "foot_bigtoe_L": [
+     117.5,
+     1343.4
+    ],
+    "foot_smalltoe_L": [
+     127.8,
+     1333.1
+    ],
+    "heel_L": [
+     295.3,
+     1162.1
+    ],
+    "foot_bigtoe_R": [
+     500.5,
+     1391.2
+    ],
+    "foot_smalltoe_R": [
+     575.7,
+     1381.0
+    ],
+    "heel_R": [
+     565.5,
+     1210.0
+    ]
+   }
+  },
+  {
+   "cell": "pitch-60_back",
+   "yaw": "back",
+   "yaw_index": 4,
+   "pitch_deg": -60,
+   "pitch_label": "-60-bottom-up",
+   "present": true,
+   "source": "generated sheet media-generation-animation-production-character-0-337a0ed1-f165-4462-9c3d-42353f8c23c1.webp identity-locked from approved golden front, spy-catsuit variant, eye-checked standalone sheet; silhouette-component cut, clean alpha",
+   "file": "cells/pitch-60_back.png",
+   "gp": [
+    "gp/gp-pitch-60_back-skeleton.jpg",
+    "gp/gp-pitch-60_back-full-linework.jpg",
+    "gp/gp-pitch-60_back-combined.jpg"
+   ],
+   "sha256": "b91180c292ea98be",
+   "size": [
+    780,
+    1416
+   ],
+   "figure_height_px": 1400,
+   "border_alpha_max": 0,
+   "enclosed_transparent_holes_px": [],
+   "pose_found": true,
+   "valid_landmarks": 23,
+   "bbox": [
+    8,
+    8,
+    771,
+    1407
+   ],
+   "landmarks": {
+    "nose": [
+     356.3,
+     115.5
+    ],
+    "eye_L": [
+     322.0,
+     101.7
+    ],
+    "eye_R": [
+     394.2,
+     98.3
+    ],
+    "ear_L": [
+     297.9,
+     125.8
+    ],
+    "ear_R": [
+     421.7,
+     118.9
+    ],
+    "shoulder_L": [
+     242.9,
+     242.7
+    ],
+    "shoulder_R": [
+     473.2,
+     225.5
+    ],
+    "elbow_L": [
+     143.2,
+     383.6
+    ],
+    "elbow_R": [
+     597.0,
+     373.3
+    ],
+    "wrist_L": [
+     74.5,
+     534.9
+    ],
+    "wrist_R": [
+     700.1,
+     538.3
+    ],
+    "hip_L": [
+     291.0,
+     500.5
+    ],
+    "hip_R": [
+     466.3,
+     483.3
+    ],
+    "knee_L": [
+     253.2,
+     864.9
+    ],
+    "knee_R": [
+     555.7,
+     840.8
+    ],
+    "ankle_L": [
+     212.0,
+     1160.5
+    ],
+    "ankle_R": [
+     638.2,
+     1129.6
+    ],
+    "foot_bigtoe_L": [
+     194.8,
+     1370.2
+    ],
+    "foot_smalltoe_L": [
+     139.8,
+     1370.2
+    ],
+    "heel_L": [
+     218.8,
+     1219.0
+    ],
+    "foot_bigtoe_R": [
+     624.5,
+     1370.2
+    ],
+    "foot_smalltoe_R": [
+     703.5,
+     1363.3
+    ],
+    "heel_R": [
+     645.1,
+     1201.8
+    ]
+   }
+  },
+  {
+   "cell": "pitch-60_3q-back-left",
+   "yaw": "3q-back-left",
+   "yaw_index": 5,
+   "pitch_deg": -60,
+   "pitch_label": "-60-bottom-up",
+   "present": true,
+   "source": "baked vertical-axis mirror of 3q-back-right pitch -60, never runtime negative scale",
+   "file": "cells/pitch-60_3q-back-left.png",
+   "gp": [
+    "gp/gp-pitch-60_3q-back-left-skeleton.jpg",
+    "gp/gp-pitch-60_3q-back-left-full-linework.jpg",
+    "gp/gp-pitch-60_3q-back-left-combined.jpg"
+   ],
+   "sha256": "bd580aed3d352190",
+   "size": [
+    676,
+    1416
+   ],
+   "figure_height_px": 1400,
+   "border_alpha_max": 0,
+   "enclosed_transparent_holes_px": [],
+   "pose_found": true,
+   "valid_landmarks": 23,
+   "bbox": [
+    8,
+    8,
+    667,
+    1407
+   ],
+   "landmarks": {
+    "nose": [
+     305.7,
+     126.0
+    ],
+    "eye_L": [
+     271.3,
+     101.9
+    ],
+    "eye_R": [
+     364.1,
+     105.3
+    ],
+    "ear_L": [
+     243.8,
+     119.1
+    ],
+    "ear_R": [
+     367.6,
+     126.0
+    ],
+    "shoulder_L": [
+     154.4,
+     263.5
+    ],
+    "shoulder_R": [
+     402.0,
+     218.8
+    ],
+    "elbow_L": [
+     102.8,
+     442.3
+    ],
+    "elbow_R": [
+     491.3,
+     308.2
+    ],
+    "wrist_L": [
+     58.1,
+     610.8
+    ],
+    "wrist_R": [
+     591.1,
+     425.1
+    ],
+    "hip_L": [
+     206.0,
+     535.1
+    ],
+    "hip_R": [
+     367.6,
+     504.2
+    ],
+    "knee_L": [
+     171.6,
+     872.1
+    ],
+    "knee_R": [
+     388.2,
+     861.7
+    ],
+    "ankle_L": [
+     130.3,
+     1164.3
+    ],
+    "ankle_R": [
+     408.8,
+     1119.6
+    ],
+    "foot_bigtoe_L": [
+     195.7,
+     1377.5
+    ],
+    "foot_smalltoe_L": [
+     126.9,
+     1374.0
+    ],
+    "heel_L": [
+     116.6,
+     1222.8
+    ],
+    "foot_bigtoe_R": [
+     573.9,
+     1343.1
+    ],
+    "foot_smalltoe_R": [
+     567.0,
+     1336.2
+    ],
+    "heel_R": [
+     391.6,
+     1181.5
+    ]
+   }
+  },
+  {
+   "cell": "pitch-60_side-left",
+   "yaw": "side-left",
+   "yaw_index": 6,
+   "pitch_deg": -60,
+   "pitch_label": "-60-bottom-up",
+   "present": true,
+   "source": "baked vertical-axis mirror of side-right pitch -60, never runtime negative scale",
+   "file": "cells/pitch-60_side-left.png",
+   "gp": [
+    "gp/gp-pitch-60_side-left-skeleton.jpg",
+    "gp/gp-pitch-60_side-left-full-linework.jpg",
+    "gp/gp-pitch-60_side-left-combined.jpg"
+   ],
+   "sha256": "98d285a11d5e052a",
+   "size": [
+    392,
+    1416
+   ],
+   "figure_height_px": 1400,
+   "border_alpha_max": 0,
+   "enclosed_transparent_holes_px": [],
+   "pose_found": true,
+   "valid_landmarks": 23,
+   "bbox": [
+    8,
+    8,
+    383,
+    1407
+   ],
+   "landmarks": {
+    "nose": [
+     92.3,
+     122.2
+    ],
+    "eye_L": [
+     116.4,
+     94.7
+    ],
+    "eye_R": [
+     102.6,
+     98.1
+    ],
+    "ear_L": [
+     181.7,
+     98.1
+    ],
+    "ear_R": [
+     140.5,
+     108.5
+    ],
+    "shoulder_L": [
+     205.8,
+     166.9
+    ],
+    "shoulder_R": [
+     140.5,
+     225.4
+    ],
+    "elbow_L": [
+     250.5,
+     263.2
+    ],
+    "elbow_R": [
+     288.3,
+     325.1
+    ],
+    "wrist_L": [
+     247.1,
+     411.1
+    ],
+    "wrist_R": [
+     216.1,
+     421.4
+    ],
+    "hip_L": [
+     168.0,
+     476.5
+    ],
+    "hip_R": [
+     161.1,
+     486.8
+    ],
+    "knee_L": [
+     198.9,
+     799.7
+    ],
+    "knee_R": [
+     150.8,
+     810.1
+    ],
+    "ankle_L": [
+     226.4,
+     1126.5
+    ],
+    "ankle_R": [
+     240.2,
+     1126.5
+    ],
+    "foot_bigtoe_L": [
+     20.1,
+     1329.4
+    ],
+    "foot_smalltoe_L": [
+     61.4,
+     1336.3
+    ],
+    "heel_L": [
+     274.6,
+     1150.5
+    ],
+    "foot_bigtoe_R": [
+     37.3,
+     1336.3
+    ],
+    "foot_smalltoe_R": [
+     64.8,
+     1319.1
+    ],
+    "heel_R": [
+     302.1,
+     1157.4
+    ]
+   }
+  },
+  {
+   "cell": "pitch-60_3q-front-left",
+   "yaw": "3q-front-left",
+   "yaw_index": 7,
+   "pitch_deg": -60,
+   "pitch_label": "-60-bottom-up",
+   "present": true,
+   "source": "baked vertical-axis mirror of 3q-front-right pitch -60, never runtime negative scale",
+   "file": "cells/pitch-60_3q-front-left.png",
+   "gp": [
+    "gp/gp-pitch-60_3q-front-left-skeleton.jpg",
+    "gp/gp-pitch-60_3q-front-left-full-linework.jpg",
+    "gp/gp-pitch-60_3q-front-left-combined.jpg"
+   ],
+   "sha256": "76b20024ea2662f1",
+   "size": [
+    748,
+    1416
+   ],
+   "figure_height_px": 1400,
+   "border_alpha_max": 0,
+   "enclosed_transparent_holes_px": [],
+   "pose_found": true,
+   "valid_landmarks": 23,
+   "bbox": [
+    8,
+    8,
+    739,
+    1407
+   ],
+   "landmarks": {
+    "nose": [
+     338.1,
+     106.9
+    ],
+    "eye_L": [
+     368.9,
+     86.4
+    ],
+    "eye_R": [
+     314.2,
+     96.7
+    ],
+    "ear_L": [
+     413.3,
+     110.3
+    ],
+    "ear_R": [
+     286.9,
+     130.8
+    ],
+    "shoulder_L": [
+     467.9,
+     205.9
+    ],
+    "shoulder_R": [
+     252.8,
+     277.7
+    ],
+    "elbow_L": [
+     567.0,
+     305.0
+    ],
+    "elbow_R": [
+     181.0,
+     445.0
+    ],
+    "wrist_L": [
+     652.3,
+     407.4
+    ],
+    "wrist_R": [
+     88.8,
+     588.5
+    ],
+    "hip_L": [
+     426.9,
+     492.8
+    ],
+    "hip_R": [
+     266.4,
+     520.1
+    ],
+    "knee_L": [
+     498.6,
+     800.2
+    ],
+    "knee_R": [
+     232.3,
+     848.0
+    ],
+    "ankle_L": [
+     573.8,
+     1152.0
+    ],
+    "ankle_R": [
+     211.8,
+     1199.8
+    ],
+    "foot_bigtoe_L": [
+     563.5,
+     1329.5
+    ],
+    "foot_smalltoe_L": [
+     645.5,
+     1312.5
+    ],
+    "heel_L": [
+     580.6,
+     1261.2
+    ],
+    "foot_bigtoe_R": [
+     71.7,
+     1346.6
+    ],
+    "foot_smalltoe_R": [
+     64.9,
+     1333.0
+    ],
+    "heel_R": [
+     242.5,
+     1257.8
+    ]
+   }
+  }
+ ]
+}

@@ -169,3 +169,5 @@ previous cape-jones 8dir pack SUPERSEDED, approved front rig unchanged.
 - Pantera exact pants design + all Western Heart attire 8-angle sheets: `production/universal-rig-8dir/pantera-attires-dec20/`
 
 - Spherical FLA pieces all characters 40 cells x15 parts clean alpha: `production/universal-rig-8dir/spherical-fla-pieces-dec20/` BROTHERMAN/Cape/Velvet/AfroBeatz/Jerome 40/40 cells 600 pieces each diff0 border0; Pantera-2D 40/40 599 (1 owed shin); Roxie/Sable 1/40 15 each, 39 cells owed generation. Defects: cape piece split, BROTHERMAN bandana level row, Pantera pants design, Chowder baked, side far-limb slivers.
+
+- Roxie+Sable 40/40 spherical complete: `production/universal-rig-8dir/roxie-sable-complete-dec20/`

@@ -300,3 +300,5 @@ previous cape-jones 8dir pack SUPERSEDED, approved front rig unchanged.
 - Spherical FLA pieces Dec20 20:50 CST: BROTHERMAN/Cape/Velvet/AfroBeatz/Jerome 40/40 cells 600 pieces each diff0 border0; Pantera-2D 40/40 599 (1 owed shin); Roxie/Sable 1/40 15 each, 39 cells owed generation. Defects: cape piece split, BROTHERMAN bandana level row, Pantera pants design, Chowder baked, side far-limb slivers. Path production/universal-rig-8dir/spherical-fla-pieces-dec20/ NOT APPROVED.
 
 - Pantera design APPROVED PERFECT Dec20 22:51 CST: owner "Perfect." Exact panther thigh design + classic-purple fixed 8-dir locked; other attire sheets prior status. production/universal-rig-8dir/pantera-attires-dec20/
+
+- Roxie+Sable spherical COMPLETE Dec20 22:50 CST owner re-order: both 40/40 0 missing via approved spy catsuit exact patterns, charts/gates/videos/cells production/universal-rig-8dir/roxie-sable-complete-dec20/ ALL 8 characters now 320/320. NOT APPROVED pending verdict.
