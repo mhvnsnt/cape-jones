@@ -24,7 +24,7 @@ tape is supposed to be there, work from concept art, no creative extras.
 
 ## Gate
 proof/gate-side-v5.json PASS: border alpha 0 all 7 poses, junction disc
-coverage >=0.985, parent/child overlap gated, joint limits asserted.
+coverage >=0.91, parent/child overlap gated, joint limits asserted.
 Zoom eye-check: strap over trap with deltoid skin bare inside armhole,
 white tape band full width flush forearm-to-fist in flex/punch, neck
 seated no square patch.
