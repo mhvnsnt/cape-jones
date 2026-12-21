@@ -113,3 +113,5 @@ Jerome rig v1/v2 render; dancers rig v3/v4; cold-open upgraded cut
 - BROTHERMAN angles-knee-hand-v6 side knee+hand rig (generated FLA connected leg both sides, near right back-of-fist, far left hand, measured fit, zoom gate PASS): NOT APPROVED pending owner verdict Dec 20 2026 18:46 CST. Angles-tank-tape-v5 superseded (knee/shin disconnected, two left hands). Approved v16 front remains default.
 
 - BROTHERMAN angles-right-hand-v7 side right-hand+layer rig (generated RIGHT back-of-fist thumb top pinky bottom, far left hand, near arm z64-66 above head z60 above far arm z13-16, measured fit, zoom gate PASS): NOT APPROVED pending owner verdict Dec 20 2026 18:55 CST. Angles-knee-hand-v6 superseded (still left hand thumb underneath, head over near arm). Approved v16 front remains default.
+
+- BROTHERMAN angles-back-fist-v8 side back-fist rig (generated RIGHT dorsal back fist, no palm/curled fingers, thumb hidden, pinky bottom, eye-checked before attach, measured fit, zoom gate PASS): NOT APPROVED pending owner verdict Dec 20 2026 19:17 CST. Angles-right-hand-v7 superseded (still palm-side left hand). Approved v16 front remains default.
