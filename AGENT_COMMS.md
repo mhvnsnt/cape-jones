@@ -13,6 +13,17 @@ landing them in this repo: land them now, exact files, no remakes.
 - Plus the most recent version of that work and ALL work from
   around it (scripts, scenes, proofs, docs from that session).
 
+TARGETING (added Dec 20 18:38 CST): this ping is for the agent
+doing the cold-open / EP01 episode work the morning of Dec 20.
+Repo commits around it (CST): 10:32 BROTHERMAN v15 (d4977f5),
+10:33 Cold open correct cut v6 title card fade (860dda3),
+10:36 AfroBeatz rig v7 (1a48af3) — same minute Jay downloaded
+EP01 PARTIAL scenes v5 full.mp4. Pensive v9 endcard (~01:36)
+and EP01 PARTIAL rough cut (~02:36) fall in a no-commit gap
+(last before: AfroBeatz rig v6 02:05; next: Nosferatu 09:30).
+All commits show only mhvnsnt, no agent name — if that morning
+work was yours, this ping is yours. Land/index only, no new cut.
+
 WHERE: `production/ep01-partial-scenes/` on main — folder and
 README index already created (commit f858f8e). Put files there.
 
