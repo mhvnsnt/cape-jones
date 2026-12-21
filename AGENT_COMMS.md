@@ -434,3 +434,5 @@ rig-360-manifest.json, build_blender_rig_room.py, cape-rig-room-dec21.blend
 (RIG_360/SWAP_BANKS/ROOM_PLATES/LIGHTING, reopen-verified), proof sheet.
 Sweep inventory `docs/source-rig-room-dec21/SWEEP-INVENTORY-DEC21.md`.
 NOT APPROVED pending owner verdict.
+
+- REPO-AUDIT-DEC21-1359: owner Dec21 13:59 nothing held hostage. Clean-alpha Velvet/Sable/AfroBeatz/Jerome landed this audit; Pantera-2D + docs resume after API reset: `cd ~/workspace/cape-clean-alpha-dec20 && python3 land.py pantera-2d docs`. Clean-FLA-Giga 5520 files local NOT landed, resume `python3 ~/workspace/cape-clean-fla-giga-dec20/land.py` after reset, do not sweep. Source-rig-room lane lands its own pack. Audit docs/REPO-AUDIT-DEC21-1359.md

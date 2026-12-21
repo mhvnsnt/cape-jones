@@ -150,3 +150,5 @@ rig-360-manifest.json, build_blender_rig_room.py, cape-rig-room-dec21.blend
 (RIG_360/SWAP_BANKS/ROOM_PLATES/LIGHTING, reopen-verified), proof sheet.
 Sweep inventory `docs/source-rig-room-dec21/SWEEP-INVENTORY-DEC21.md`.
 NOT APPROVED pending owner verdict.
+
+- REPO-AUDIT-DEC21-1359: see docs/REPO-AUDIT-DEC21-1359.md; resume clean-alpha pantera-2d+docs and clean-fla-giga land.py after API reset; nothing swept unverified.

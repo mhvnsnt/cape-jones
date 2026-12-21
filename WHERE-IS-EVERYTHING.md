@@ -300,3 +300,5 @@ rig-360-manifest.json, build_blender_rig_room.py, cape-rig-room-dec21.blend
 (RIG_360/SWAP_BANKS/ROOM_PLATES/LIGHTING, reopen-verified), proof sheet.
 Sweep inventory `docs/source-rig-room-dec21/SWEEP-INVENTORY-DEC21.md`.
 NOT APPROVED pending owner verdict.
+
+- Repo audit Dec21 13:59 nothing hostage: `docs/REPO-AUDIT-DEC21-1359.md` (clean-alpha landing state, clean-fla-giga resume command, verbatim docs/verbatim-log/cape-jones-repo-audit-dec21-1359.md)
