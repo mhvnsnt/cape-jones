@@ -1,0 +1,76 @@
+{
+ "brotherman": {
+  "01-front": {
+   "rejected_landmarks": [],
+   "valid_count": 23
+  },
+  "02-3q-front-right": {
+   "rejected_landmarks": [],
+   "valid_count": 23
+  },
+  "03-side-right": {
+   "rejected_landmarks": [],
+   "valid_count": 23
+  },
+  "04-3q-back-right": {
+   "rejected_landmarks": [],
+   "valid_count": 23
+  },
+  "05-back": {
+   "rejected_landmarks": [],
+   "valid_count": 23
+  },
+  "06-3q-back-left": {
+   "rejected_landmarks": [],
+   "valid_count": 23
+  },
+  "07-side-left": {
+   "rejected_landmarks": [],
+   "valid_count": 23
+  },
+  "08-3q-front-left": {
+   "rejected_landmarks": [],
+   "valid_count": 23
+  }
+ },
+ "cape-jones": {
+  "cape-jones-3q-back-left": {
+   "rejected_landmarks": [],
+   "valid_count": 23
+  },
+  "cape-jones-3q-back-right": {
+   "rejected_landmarks": [],
+   "valid_count": 23
+  },
+  "cape-jones-3q-front-left": {
+   "rejected_landmarks": [
+    "foot_bigtoe_L",
+    "foot_smalltoe_L"
+   ],
+   "valid_count": 21
+  },
+  "cape-jones-3q-front-right": {
+   "rejected_landmarks": [
+    "foot_bigtoe_L",
+    "foot_bigtoe_R"
+   ],
+   "valid_count": 21
+  },
+  "cape-jones-back": {
+   "rejected_landmarks": [],
+   "valid_count": 23
+  },
+  "cape-jones-front": {
+   "rejected_landmarks": [],
+   "valid_count": 23
+  },
+  "cape-jones-side-left": {
+   "rejected_landmarks": [],
+   "valid_count": 23
+  },
+  "cape-jones-side-right": {
+   "rejected_landmarks": [],
+   "valid_count": 23
+  }
+ }
+}

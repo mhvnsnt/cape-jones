@@ -145,3 +145,5 @@ and regenerated before landing. Status NOT APPROVED pending owner verdict;
 previous cape-jones 8dir pack SUPERSEDED, approved front rig unchanged.
 
 - BROTHERMAN 8-direction rig v2 CORRECTED (whole-figure refs, v1 superseded, front v16 + side R v8 APPROVED unchanged, new dirs NOT APPROVED pending verdict Dec20 19:41): `production/2d-parking-lot/brotherman-fla/universal-8dir-v2/` proof `proof/brotherman-8dir-v2-sheet.jpg` + `renders/brotherman-8dir-v2-turntable.mp4`.
+
+- Industry measured rig pipeline (DWPose landmarks, computed GP overlays, corrected normalized 8-dir BROTHERMAN+Cape, gate, Cape white-eyes law): `production/universal-rig-8dir/measured-pipeline-dec20/`

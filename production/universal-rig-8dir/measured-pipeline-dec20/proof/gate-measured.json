@@ -1,0 +1,88 @@
+{
+ "brotherman": {
+  "limb_segment_max_deviation_pct": {
+   "shoulder_L-elbow_L": 8.2,
+   "elbow_L-wrist_L": 20.2,
+   "shoulder_R-elbow_R": 12.6,
+   "elbow_R-wrist_R": 18.8,
+   "hip_L-knee_L": 9.7,
+   "knee_L-ankle_L": 7.6,
+   "hip_R-knee_R": 7.9,
+   "knee_R-ankle_R": 11.2,
+   "shoulder_L-hip_L": 3.5,
+   "shoulder_R-hip_R": 5.8
+  },
+  "limb_median_norm": {
+   "shoulder_L-elbow_L": 0.1664,
+   "elbow_L-wrist_L": 0.1384,
+   "shoulder_R-elbow_R": 0.167,
+   "elbow_R-wrist_R": 0.1394,
+   "hip_L-knee_L": 0.2205,
+   "knee_L-ankle_L": 0.1948,
+   "hip_R-knee_R": 0.2229,
+   "knee_R-ankle_R": 0.1971,
+   "shoulder_L-hip_L": 0.2881,
+   "shoulder_R-hip_R": 0.2865
+  },
+  "width_bones_foreshorten_in_side_expected": {
+   "ankle_L-foot_bigtoe_L": 47.4,
+   "ankle_L-heel_L": 37.5,
+   "ankle_R-foot_bigtoe_R": 45.3,
+   "ankle_R-heel_R": 24.5,
+   "hip_L-hip_R": 62.1,
+   "nose-shoulder_L": 43.0,
+   "nose-shoulder_R": 47.6,
+   "shoulder_L-shoulder_R": 64.0
+  },
+  "directions_measured": 8,
+  "pose_found_all": true,
+  "canonical_height_px": 1400,
+  "canonical_baseline_px": 1460,
+  "method": "DWPose RTMW-x-l 133pt + ink/shadow/medial-axis GP overlays + similarity-only normalization",
+  "worst_limb_deviation_pct": 20.2,
+  "pass_measured": true
+ },
+ "cape-jones": {
+  "limb_segment_max_deviation_pct": {
+   "shoulder_L-elbow_L": 19.5,
+   "elbow_L-wrist_L": 13.2,
+   "shoulder_R-elbow_R": 12.8,
+   "elbow_R-wrist_R": 5.7,
+   "hip_L-knee_L": 9.6,
+   "knee_L-ankle_L": 9.7,
+   "hip_R-knee_R": 14.1,
+   "knee_R-ankle_R": 8.7,
+   "shoulder_L-hip_L": 18.8,
+   "shoulder_R-hip_R": 15.3
+  },
+  "limb_median_norm": {
+   "shoulder_L-elbow_L": 0.18,
+   "elbow_L-wrist_L": 0.1527,
+   "shoulder_R-elbow_R": 0.1888,
+   "elbow_R-wrist_R": 0.1498,
+   "hip_L-knee_L": 0.2286,
+   "knee_L-ankle_L": 0.2261,
+   "hip_R-knee_R": 0.2215,
+   "knee_R-ankle_R": 0.2255,
+   "shoulder_L-hip_L": 0.2943,
+   "shoulder_R-hip_R": 0.3001
+  },
+  "width_bones_foreshorten_in_side_expected": {
+   "ankle_L-foot_bigtoe_L": 572.4,
+   "ankle_L-heel_L": 217.7,
+   "ankle_R-foot_bigtoe_R": 806.9,
+   "ankle_R-heel_R": 59.3,
+   "hip_L-hip_R": 71.8,
+   "nose-shoulder_L": 28.8,
+   "nose-shoulder_R": 28.1,
+   "shoulder_L-shoulder_R": 63.7
+  },
+  "directions_measured": 8,
+  "pose_found_all": true,
+  "canonical_height_px": 1400,
+  "canonical_baseline_px": 1460,
+  "method": "DWPose RTMW-x-l 133pt + ink/shadow/medial-axis GP overlays + similarity-only normalization",
+  "worst_limb_deviation_pct": 19.5,
+  "pass_measured": true
+ }
+}
