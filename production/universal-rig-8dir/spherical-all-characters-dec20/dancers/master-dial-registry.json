@@ -1,0 +1,153 @@
+{
+ "standard": "8 yaw x 5 pitch = 40 cells/character; master dial (yaw,pitch) swaps whole body+head+shoulders together; pitch rows at EVERY yaw incl three-quarter/side; opposite yaw baked mirror; arms-front layer law; Chowder screen-space separate layer inside outfit fill behind linework, never baked; clean shaped alpha border0; generated FLA pieces only, no procedural/square crop",
+ "status": "NOT APPROVED pending owner verdict",
+ "characters": {
+  "velvet": {
+   "chowder": "yellow cheetah seed19 exact cold-open screen-space inside outfit fill behind linework",
+   "eyes": "eyes covered by afro",
+   "cells_present": 40,
+   "cells_missing": 0,
+   "count_explicit": "40/40 present, 0/40 missing",
+   "per_pitch_present": {
+    "+60-top-down": 8,
+    "+30-high": 8,
+    "0-level": 8,
+    "-30-low": 8,
+    "-60-bottom-up": 8
+   },
+   "per_yaw_present": {
+    "front": 5,
+    "3q-front-right": 5,
+    "side-right": 5,
+    "3q-back-right": 5,
+    "back": 5,
+    "3q-back-left": 5,
+    "side-left": 5,
+    "3q-front-left": 5
+   },
+   "yaw_dial": {
+    "0": "front",
+    "1": "3q-front-right",
+    "2": "side-right",
+    "3": "3q-back-right",
+    "4": "back",
+    "5": "3q-back-left",
+    "6": "side-left",
+    "7": "3q-front-left"
+   },
+   "pitch_dial": {
+    "0": "+60",
+    "1": "+30",
+    "2": "+0",
+    "3": "-30",
+    "4": "-60"
+   },
+   "gate": "velvet/proof/gate.json",
+   "chart": "velvet/proof/velvet-spherical-40cell-chart.jpg",
+   "gp_chart": "velvet/proof/velvet-spherical-40cell-gp-chart.jpg",
+   "fla": "fla/ existing golden generated pieces + rig-spec.json; pitch-cell piece cutting owed (whole-cell symbols in cells/, no procedural cut)",
+   "expressions": "expressions/ front mouth/eye swaps; per-angle head swaps owed",
+   "hands": "hands/ existing hand_* + baked opposite mirrors; dorsal/palm/side both-hand views owed",
+   "outfits": "outfits/ approved Dec20 16:55 rig pieces + outfit-swap-registry.json same pivot/scale/z, Chowder layer separate",
+   "poses": "poses/ dance reference + registry; isolated per-char pose/dance library owed"
+  },
+  "roxie": {
+   "chowder": "orange tiger seed19 exact cold-open screen-space inside outfit fill behind linework",
+   "eyes": "eyes NEVER shown under bangs",
+   "cells_present": 1,
+   "cells_missing": 39,
+   "count_explicit": "1/40 present, 39/40 missing",
+   "per_pitch_present": {
+    "+60-top-down": 0,
+    "+30-high": 0,
+    "0-level": 1,
+    "-30-low": 0,
+    "-60-bottom-up": 0
+   },
+   "per_yaw_present": {
+    "front": 1,
+    "3q-front-right": 0,
+    "side-right": 0,
+    "3q-back-right": 0,
+    "back": 0,
+    "3q-back-left": 0,
+    "side-left": 0,
+    "3q-front-left": 0
+   },
+   "yaw_dial": {
+    "0": "front",
+    "1": "3q-front-right",
+    "2": "side-right",
+    "3": "3q-back-right",
+    "4": "back",
+    "5": "3q-back-left",
+    "6": "side-left",
+    "7": "3q-front-left"
+   },
+   "pitch_dial": {
+    "0": "+60",
+    "1": "+30",
+    "2": "+0",
+    "3": "-30",
+    "4": "-60"
+   },
+   "gate": "roxie/proof/gate.json",
+   "chart": "roxie/proof/roxie-spherical-40cell-chart.jpg",
+   "gp_chart": "roxie/proof/roxie-spherical-40cell-gp-chart.jpg",
+   "fla": "fla/ existing golden generated pieces + rig-spec.json; pitch-cell piece cutting owed (whole-cell symbols in cells/, no procedural cut)",
+   "expressions": "expressions/ front mouth/eye swaps; per-angle head swaps owed",
+   "hands": "hands/ existing hand_* + baked opposite mirrors; dorsal/palm/side both-hand views owed",
+   "outfits": "outfits/ approved Dec20 16:55 rig pieces + outfit-swap-registry.json same pivot/scale/z, Chowder layer separate",
+   "poses": "poses/ dance reference + registry; isolated per-char pose/dance library owed"
+  },
+  "sable": {
+   "chowder": "white snow-leopard seed19 exact cold-open screen-space inside outfit fill behind linework",
+   "eyes": "brown eyes; only front rig approved",
+   "cells_present": 1,
+   "cells_missing": 39,
+   "count_explicit": "1/40 present, 39/40 missing",
+   "per_pitch_present": {
+    "+60-top-down": 0,
+    "+30-high": 0,
+    "0-level": 1,
+    "-30-low": 0,
+    "-60-bottom-up": 0
+   },
+   "per_yaw_present": {
+    "front": 1,
+    "3q-front-right": 0,
+    "side-right": 0,
+    "3q-back-right": 0,
+    "back": 0,
+    "3q-back-left": 0,
+    "side-left": 0,
+    "3q-front-left": 0
+   },
+   "yaw_dial": {
+    "0": "front",
+    "1": "3q-front-right",
+    "2": "side-right",
+    "3": "3q-back-right",
+    "4": "back",
+    "5": "3q-back-left",
+    "6": "side-left",
+    "7": "3q-front-left"
+   },
+   "pitch_dial": {
+    "0": "+60",
+    "1": "+30",
+    "2": "+0",
+    "3": "-30",
+    "4": "-60"
+   },
+   "gate": "sable/proof/gate.json",
+   "chart": "sable/proof/sable-spherical-40cell-chart.jpg",
+   "gp_chart": "sable/proof/sable-spherical-40cell-gp-chart.jpg",
+   "fla": "fla/ existing golden generated pieces + rig-spec.json; pitch-cell piece cutting owed (whole-cell symbols in cells/, no procedural cut)",
+   "expressions": "expressions/ front mouth/eye swaps; per-angle head swaps owed",
+   "hands": "hands/ existing hand_* + baked opposite mirrors; dorsal/palm/side both-hand views owed",
+   "outfits": "outfits/ approved Dec20 16:55 rig pieces + outfit-swap-registry.json same pivot/scale/z, Chowder layer separate",
+   "poses": "poses/ dance reference + registry; isolated per-char pose/dance library owed"
+  }
+ }
+}

@@ -1,0 +1,475 @@
+{
+ "character": "roxie",
+ "status": "NOT APPROVED pending owner verdict",
+ "identity": "fair skin, long red hair blunt bangs covering eyes (eyes NEVER shown under bangs), red lips, orange tiger two-piece, gold pendant, pink platform heels, tallest",
+ "cells_total": 40,
+ "cells_present": 1,
+ "cells_missing": 39,
+ "count_explicit": "1/40 present, 39/40 missing",
+ "per_pitch_present": {
+  "+60-top-down": 0,
+  "+30-high": 0,
+  "0-level": 1,
+  "-30-low": 0,
+  "-60-bottom-up": 0
+ },
+ "per_yaw_present": {
+  "front": 1,
+  "3q-front-right": 0,
+  "side-right": 0,
+  "3q-back-right": 0,
+  "back": 0,
+  "3q-back-left": 0,
+  "side-left": 0,
+  "3q-front-left": 0
+ },
+ "border_alpha_all_zero": true,
+ "pose_found_count": 1,
+ "cells": [
+  {
+   "cell": "pitch+60_front",
+   "yaw": "front",
+   "yaw_index": 0,
+   "pitch_deg": 60,
+   "present": false,
+   "missing_reason": "media generation blocked by safety check Dec20 (this lane + prior cast lane); not retried/rewritten per tool instruction; no procedural/mirror-of-front fake made"
+  },
+  {
+   "cell": "pitch+60_3q-front-right",
+   "yaw": "3q-front-right",
+   "yaw_index": 1,
+   "pitch_deg": 60,
+   "present": false,
+   "missing_reason": "media generation blocked by safety check Dec20 (this lane + prior cast lane); not retried/rewritten per tool instruction; no procedural/mirror-of-front fake made"
+  },
+  {
+   "cell": "pitch+60_side-right",
+   "yaw": "side-right",
+   "yaw_index": 2,
+   "pitch_deg": 60,
+   "present": false,
+   "missing_reason": "media generation blocked by safety check Dec20 (this lane + prior cast lane); not retried/rewritten per tool instruction; no procedural/mirror-of-front fake made"
+  },
+  {
+   "cell": "pitch+60_3q-back-right",
+   "yaw": "3q-back-right",
+   "yaw_index": 3,
+   "pitch_deg": 60,
+   "present": false,
+   "missing_reason": "media generation blocked by safety check Dec20 (this lane + prior cast lane); not retried/rewritten per tool instruction; no procedural/mirror-of-front fake made"
+  },
+  {
+   "cell": "pitch+60_back",
+   "yaw": "back",
+   "yaw_index": 4,
+   "pitch_deg": 60,
+   "present": false,
+   "missing_reason": "media generation blocked by safety check Dec20 (this lane + prior cast lane); not retried/rewritten per tool instruction; no procedural/mirror-of-front fake made"
+  },
+  {
+   "cell": "pitch+60_3q-back-left",
+   "yaw": "3q-back-left",
+   "yaw_index": 5,
+   "pitch_deg": 60,
+   "present": false,
+   "missing_reason": "media generation blocked by safety check Dec20 (this lane + prior cast lane); not retried/rewritten per tool instruction; no procedural/mirror-of-front fake made"
+  },
+  {
+   "cell": "pitch+60_side-left",
+   "yaw": "side-left",
+   "yaw_index": 6,
+   "pitch_deg": 60,
+   "present": false,
+   "missing_reason": "media generation blocked by safety check Dec20 (this lane + prior cast lane); not retried/rewritten per tool instruction; no procedural/mirror-of-front fake made"
+  },
+  {
+   "cell": "pitch+60_3q-front-left",
+   "yaw": "3q-front-left",
+   "yaw_index": 7,
+   "pitch_deg": 60,
+   "present": false,
+   "missing_reason": "media generation blocked by safety check Dec20 (this lane + prior cast lane); not retried/rewritten per tool instruction; no procedural/mirror-of-front fake made"
+  },
+  {
+   "cell": "pitch+30_front",
+   "yaw": "front",
+   "yaw_index": 0,
+   "pitch_deg": 30,
+   "present": false,
+   "missing_reason": "media generation blocked by safety check Dec20 (this lane + prior cast lane); not retried/rewritten per tool instruction; no procedural/mirror-of-front fake made"
+  },
+  {
+   "cell": "pitch+30_3q-front-right",
+   "yaw": "3q-front-right",
+   "yaw_index": 1,
+   "pitch_deg": 30,
+   "present": false,
+   "missing_reason": "media generation blocked by safety check Dec20 (this lane + prior cast lane); not retried/rewritten per tool instruction; no procedural/mirror-of-front fake made"
+  },
+  {
+   "cell": "pitch+30_side-right",
+   "yaw": "side-right",
+   "yaw_index": 2,
+   "pitch_deg": 30,
+   "present": false,
+   "missing_reason": "media generation blocked by safety check Dec20 (this lane + prior cast lane); not retried/rewritten per tool instruction; no procedural/mirror-of-front fake made"
+  },
+  {
+   "cell": "pitch+30_3q-back-right",
+   "yaw": "3q-back-right",
+   "yaw_index": 3,
+   "pitch_deg": 30,
+   "present": false,
+   "missing_reason": "media generation blocked by safety check Dec20 (this lane + prior cast lane); not retried/rewritten per tool instruction; no procedural/mirror-of-front fake made"
+  },
+  {
+   "cell": "pitch+30_back",
+   "yaw": "back",
+   "yaw_index": 4,
+   "pitch_deg": 30,
+   "present": false,
+   "missing_reason": "media generation blocked by safety check Dec20 (this lane + prior cast lane); not retried/rewritten per tool instruction; no procedural/mirror-of-front fake made"
+  },
+  {
+   "cell": "pitch+30_3q-back-left",
+   "yaw": "3q-back-left",
+   "yaw_index": 5,
+   "pitch_deg": 30,
+   "present": false,
+   "missing_reason": "media generation blocked by safety check Dec20 (this lane + prior cast lane); not retried/rewritten per tool instruction; no procedural/mirror-of-front fake made"
+  },
+  {
+   "cell": "pitch+30_side-left",
+   "yaw": "side-left",
+   "yaw_index": 6,
+   "pitch_deg": 30,
+   "present": false,
+   "missing_reason": "media generation blocked by safety check Dec20 (this lane + prior cast lane); not retried/rewritten per tool instruction; no procedural/mirror-of-front fake made"
+  },
+  {
+   "cell": "pitch+30_3q-front-left",
+   "yaw": "3q-front-left",
+   "yaw_index": 7,
+   "pitch_deg": 30,
+   "present": false,
+   "missing_reason": "media generation blocked by safety check Dec20 (this lane + prior cast lane); not retried/rewritten per tool instruction; no procedural/mirror-of-front fake made"
+  },
+  {
+   "cell": "pitch+0_front",
+   "yaw": "front",
+   "yaw_index": 0,
+   "pitch_deg": 0,
+   "present": true,
+   "source": "approved golden front, unchanged",
+   "file": "cells/pitch+0_front.png",
+   "gp": [
+    "gp/gp-pitch+0_front-skeleton.jpg",
+    "gp/gp-pitch+0_front-full-linework.jpg",
+    "gp/gp-pitch+0_front-combined.jpg"
+   ],
+   "sha256": "31cd637a2e5c4b0d",
+   "size": [
+    622,
+    1416
+   ],
+   "figure_height_px": 1400,
+   "border_alpha_max": 0,
+   "enclosed_transparent_holes_px": [
+    430,
+    397,
+    55,
+    37,
+    6,
+    4,
+    3,
+    3
+   ],
+   "pose_found": true,
+   "valid_landmarks": 23,
+   "bbox": [
+    8,
+    8,
+    613,
+    1407
+   ],
+   "landmarks": {
+    "nose": [
+     306.1,
+     190.6
+    ],
+    "eye_L": [
+     343.9,
+     152.8
+    ],
+    "eye_R": [
+     264.9,
+     152.8
+    ],
+    "ear_L": [
+     395.5,
+     170.0
+    ],
+    "ear_R": [
+     230.5,
+     173.4
+    ],
+    "shoulder_L": [
+     422.9,
+     379.6
+    ],
+    "shoulder_R": [
+     196.1,
+     379.6
+    ],
+    "elbow_L": [
+     529.5,
+     558.3
+    ],
+    "elbow_R": [
+     93.0,
+     558.3
+    ],
+    "wrist_L": [
+     567.3,
+     716.4
+    ],
+    "wrist_R": [
+     51.8,
+     723.3
+    ],
+    "hip_L": [
+     395.5,
+     747.3
+    ],
+    "hip_R": [
+     227.1,
+     747.3
+    ],
+    "knee_L": [
+     436.7,
+     1039.4
+    ],
+    "knee_R": [
+     189.3,
+     1039.4
+    ],
+    "ankle_L": [
+     450.4,
+     1283.4
+    ],
+    "ankle_R": [
+     175.5,
+     1283.4
+    ],
+    "foot_bigtoe_L": [
+     498.6,
+     1393.4
+    ],
+    "foot_smalltoe_L": [
+     526.0,
+     1372.8
+    ],
+    "heel_L": [
+     436.7,
+     1307.5
+    ],
+    "foot_bigtoe_R": [
+     127.4,
+     1389.9
+    ],
+    "foot_smalltoe_R": [
+     99.9,
+     1372.8
+    ],
+    "heel_R": [
+     192.7,
+     1310.9
+    ]
+   }
+  },
+  {
+   "cell": "pitch+0_3q-front-right",
+   "yaw": "3q-front-right",
+   "yaw_index": 1,
+   "pitch_deg": 0,
+   "present": false,
+   "missing_reason": "media generation blocked by safety check Dec20 (this lane + prior cast lane); not retried/rewritten per tool instruction; no procedural/mirror-of-front fake made"
+  },
+  {
+   "cell": "pitch+0_side-right",
+   "yaw": "side-right",
+   "yaw_index": 2,
+   "pitch_deg": 0,
+   "present": false,
+   "missing_reason": "media generation blocked by safety check Dec20 (this lane + prior cast lane); not retried/rewritten per tool instruction; no procedural/mirror-of-front fake made"
+  },
+  {
+   "cell": "pitch+0_3q-back-right",
+   "yaw": "3q-back-right",
+   "yaw_index": 3,
+   "pitch_deg": 0,
+   "present": false,
+   "missing_reason": "media generation blocked by safety check Dec20 (this lane + prior cast lane); not retried/rewritten per tool instruction; no procedural/mirror-of-front fake made"
+  },
+  {
+   "cell": "pitch+0_back",
+   "yaw": "back",
+   "yaw_index": 4,
+   "pitch_deg": 0,
+   "present": false,
+   "missing_reason": "media generation blocked by safety check Dec20 (this lane + prior cast lane); not retried/rewritten per tool instruction; no procedural/mirror-of-front fake made"
+  },
+  {
+   "cell": "pitch+0_3q-back-left",
+   "yaw": "3q-back-left",
+   "yaw_index": 5,
+   "pitch_deg": 0,
+   "present": false,
+   "missing_reason": "media generation blocked by safety check Dec20 (this lane + prior cast lane); not retried/rewritten per tool instruction; no procedural/mirror-of-front fake made"
+  },
+  {
+   "cell": "pitch+0_side-left",
+   "yaw": "side-left",
+   "yaw_index": 6,
+   "pitch_deg": 0,
+   "present": false,
+   "missing_reason": "media generation blocked by safety check Dec20 (this lane + prior cast lane); not retried/rewritten per tool instruction; no procedural/mirror-of-front fake made"
+  },
+  {
+   "cell": "pitch+0_3q-front-left",
+   "yaw": "3q-front-left",
+   "yaw_index": 7,
+   "pitch_deg": 0,
+   "present": false,
+   "missing_reason": "media generation blocked by safety check Dec20 (this lane + prior cast lane); not retried/rewritten per tool instruction; no procedural/mirror-of-front fake made"
+  },
+  {
+   "cell": "pitch-30_front",
+   "yaw": "front",
+   "yaw_index": 0,
+   "pitch_deg": -30,
+   "present": false,
+   "missing_reason": "media generation blocked by safety check Dec20 (this lane + prior cast lane); not retried/rewritten per tool instruction; no procedural/mirror-of-front fake made"
+  },
+  {
+   "cell": "pitch-30_3q-front-right",
+   "yaw": "3q-front-right",
+   "yaw_index": 1,
+   "pitch_deg": -30,
+   "present": false,
+   "missing_reason": "media generation blocked by safety check Dec20 (this lane + prior cast lane); not retried/rewritten per tool instruction; no procedural/mirror-of-front fake made"
+  },
+  {
+   "cell": "pitch-30_side-right",
+   "yaw": "side-right",
+   "yaw_index": 2,
+   "pitch_deg": -30,
+   "present": false,
+   "missing_reason": "media generation blocked by safety check Dec20 (this lane + prior cast lane); not retried/rewritten per tool instruction; no procedural/mirror-of-front fake made"
+  },
+  {
+   "cell": "pitch-30_3q-back-right",
+   "yaw": "3q-back-right",
+   "yaw_index": 3,
+   "pitch_deg": -30,
+   "present": false,
+   "missing_reason": "media generation blocked by safety check Dec20 (this lane + prior cast lane); not retried/rewritten per tool instruction; no procedural/mirror-of-front fake made"
+  },
+  {
+   "cell": "pitch-30_back",
+   "yaw": "back",
+   "yaw_index": 4,
+   "pitch_deg": -30,
+   "present": false,
+   "missing_reason": "media generation blocked by safety check Dec20 (this lane + prior cast lane); not retried/rewritten per tool instruction; no procedural/mirror-of-front fake made"
+  },
+  {
+   "cell": "pitch-30_3q-back-left",
+   "yaw": "3q-back-left",
+   "yaw_index": 5,
+   "pitch_deg": -30,
+   "present": false,
+   "missing_reason": "media generation blocked by safety check Dec20 (this lane + prior cast lane); not retried/rewritten per tool instruction; no procedural/mirror-of-front fake made"
+  },
+  {
+   "cell": "pitch-30_side-left",
+   "yaw": "side-left",
+   "yaw_index": 6,
+   "pitch_deg": -30,
+   "present": false,
+   "missing_reason": "media generation blocked by safety check Dec20 (this lane + prior cast lane); not retried/rewritten per tool instruction; no procedural/mirror-of-front fake made"
+  },
+  {
+   "cell": "pitch-30_3q-front-left",
+   "yaw": "3q-front-left",
+   "yaw_index": 7,
+   "pitch_deg": -30,
+   "present": false,
+   "missing_reason": "media generation blocked by safety check Dec20 (this lane + prior cast lane); not retried/rewritten per tool instruction; no procedural/mirror-of-front fake made"
+  },
+  {
+   "cell": "pitch-60_front",
+   "yaw": "front",
+   "yaw_index": 0,
+   "pitch_deg": -60,
+   "present": false,
+   "missing_reason": "media generation blocked by safety check Dec20 (this lane + prior cast lane); not retried/rewritten per tool instruction; no procedural/mirror-of-front fake made"
+  },
+  {
+   "cell": "pitch-60_3q-front-right",
+   "yaw": "3q-front-right",
+   "yaw_index": 1,
+   "pitch_deg": -60,
+   "present": false,
+   "missing_reason": "media generation blocked by safety check Dec20 (this lane + prior cast lane); not retried/rewritten per tool instruction; no procedural/mirror-of-front fake made"
+  },
+  {
+   "cell": "pitch-60_side-right",
+   "yaw": "side-right",
+   "yaw_index": 2,
+   "pitch_deg": -60,
+   "present": false,
+   "missing_reason": "media generation blocked by safety check Dec20 (this lane + prior cast lane); not retried/rewritten per tool instruction; no procedural/mirror-of-front fake made"
+  },
+  {
+   "cell": "pitch-60_3q-back-right",
+   "yaw": "3q-back-right",
+   "yaw_index": 3,
+   "pitch_deg": -60,
+   "present": false,
+   "missing_reason": "media generation blocked by safety check Dec20 (this lane + prior cast lane); not retried/rewritten per tool instruction; no procedural/mirror-of-front fake made"
+  },
+  {
+   "cell": "pitch-60_back",
+   "yaw": "back",
+   "yaw_index": 4,
+   "pitch_deg": -60,
+   "present": false,
+   "missing_reason": "media generation blocked by safety check Dec20 (this lane + prior cast lane); not retried/rewritten per tool instruction; no procedural/mirror-of-front fake made"
+  },
+  {
+   "cell": "pitch-60_3q-back-left",
+   "yaw": "3q-back-left",
+   "yaw_index": 5,
+   "pitch_deg": -60,
+   "present": false,
+   "missing_reason": "media generation blocked by safety check Dec20 (this lane + prior cast lane); not retried/rewritten per tool instruction; no procedural/mirror-of-front fake made"
+  },
+  {
+   "cell": "pitch-60_side-left",
+   "yaw": "side-left",
+   "yaw_index": 6,
+   "pitch_deg": -60,
+   "present": false,
+   "missing_reason": "media generation blocked by safety check Dec20 (this lane + prior cast lane); not retried/rewritten per tool instruction; no procedural/mirror-of-front fake made"
+  },
+  {
+   "cell": "pitch-60_3q-front-left",
+   "yaw": "3q-front-left",
+   "yaw_index": 7,
+   "pitch_deg": -60,
+   "present": false,
+   "missing_reason": "media generation blocked by safety check Dec20 (this lane + prior cast lane); not retried/rewritten per tool instruction; no procedural/mirror-of-front fake made"
+  }
+ ]
+}

@@ -1,0 +1,35 @@
+{
+ "character": "afrobeatz",
+ "status": "NOT APPROVED pending owner verdict",
+ "cells_expected": 40,
+ "cells_present": 40,
+ "yaw_count": 8,
+ "pitch_count": 5,
+ "pitch_at_every_yaw": true,
+ "per_pitch": {
+  "60": 8,
+  "30": 8,
+  "0": 8,
+  "-30": 8,
+  "-60": 8
+ },
+ "per_yaw": {
+  "01-front": 5,
+  "02-3q-front-right": 5,
+  "03-side-right": 5,
+  "04-3q-back-right": 5,
+  "05-back": 5,
+  "06-3q-back-left": 5,
+  "07-side-left": 5,
+  "08-3q-front-left": 5
+ },
+ "pieces_present": 120,
+ "gp_present": 40,
+ "max_green_residue_px": 10158,
+ "video_frames": 40,
+ "video": "proof/afrobeatz-spherical-sweep.mp4",
+ "chart": "proof/afrobeatz-40cell-chart.jpg",
+ "gp_chart": "proof/afrobeatz-40cell-gp-chart.jpg",
+ "chain_on_gold_px_min_cell": 2124,
+ "chain_on_all_cells": true
+}

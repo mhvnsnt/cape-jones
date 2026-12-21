@@ -163,3 +163,5 @@ previous cape-jones 8dir pack SUPERSEDED, approved front rig unchanged.
 - Cape Jones 3D attires made 2D FLA 40 cells (Attire1 Tripo 40/40, Attire2 staged 0/40): `production/universal-rig-8dir/cape-jones-attires-2d-dec20/`
 
 - Spherical 40-cell cast packs (8 yaw x 5 pitch, 242/320): `production/universal-rig-8dir/spherical-40-dec20/`
+
+- Full spherical all characters (40-cell counts/gates/charts/videos/registries): `production/universal-rig-8dir/spherical-all-characters-dec20/`
