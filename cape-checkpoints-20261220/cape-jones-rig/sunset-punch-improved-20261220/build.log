@@ -1,0 +1,41 @@
+CJ-03 done unique_frames 72
+CJ-05 done unique_frames 72
+CJ-07 done unique_frames 72
+CJ-01 done unique_frames 72
+CJ-04 done unique_frames 72
+CJ-06 done unique_frames 72
+CJ-08 done unique_frames 72
+CJ-02 done unique_frames 72
+CJ-09 done unique_frames 72
+CJ-11 done unique_frames 72
+CJ-15 done unique_frames 72
+CJ-13 done unique_frames 72
+CJ-10 done unique_frames 72
+multiprocessing.pool.RemoteTraceback: 
+"""
+Traceback (most recent call last):
+  File "/usr/lib/python3.12/multiprocessing/pool.py", line 125, in worker
+    result = (True, func(*args, **kwds))
+                    ^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/multiprocessing/pool.py", line 48, in mapstar
+    return list(map(*args))
+           ^^^^^^^^^^^^^^^^
+  File "/home/hatch/workspace/cape-jones-rig/sunset-punch-improved-20261220/build_improved.py", line 220, in render_shot
+    ff.stdin.write(frame.convert("RGB").tobytes())
+BrokenPipeError: [Errno 32] Broken pipe
+"""
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "/home/hatch/workspace/cape-jones-rig/sunset-punch-improved-20261220/build_improved.py", line 272, in <module>
+    main()
+  File "/home/hatch/workspace/cape-jones-rig/sunset-punch-improved-20261220/build_improved.py", line 248, in main
+    rows = pool.map(render_shot, [(i, s["shot_id"]) for i, s in enumerate(hd.SHOTS)])
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/multiprocessing/pool.py", line 367, in map
+    return self._map_async(func, iterable, mapstar, chunksize).get()
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/multiprocessing/pool.py", line 774, in get
+    raise self._value
+BrokenPipeError: [Errno 32] Broken pipe

@@ -1,0 +1,48 @@
+western-heart pull-request title~cut: total=3 #1860 closed 2026-11-26 05:45 AM CST Canon sync: Cuts / Realist correction owner ruling 2026-11-22 (overnight pipeline Step 4) | #1062 closed 2026-10-24 11:01 PM CDT feat(music): 25 GPU-cut Nosferatu MP3s + loop points (follow-up to #1030) | #869 closed 2026-10-23 05:06 PM CDT Asset pipeline (meshopt/WebP, no-cut gate) + 60x faster gh-pages deploy builder
+western-heart pull-request title~episode: total=1 #340 closed 2026-10-19 08:27 PM CDT Stream 4: modes & menus — pause, options, VS screen, records, The Heart and Mind Inside, Character Episodes
+western-heart pull-request title~assembly: total=5 #678 closed 2026-10-25 02:39 AM CDT Moveset Library System: central 9,420-move library + per-fighter assembly (worker 47) | #430 closed 2026-10-23 02:47 PM CDT DOA4 phase 5: blend-index source (ObjInfo palette) + batch assembly + TX2D | #402 closed 2026-10-23 02:39 PM CDT DOA4 Phase 3: MdlGeo/ObjGeo/Hie assembly graph RE + parser (pool blocker documented) | #574 closed 2026-10-23 02:37 PM CDT DOA4 phase 14: ISO assembly close + ANM semantic decode + provenance | #217 closed 2026-10-16 08:48 PM CDT WMXIX: solved wrestler assembly (batch→bone transform cracked)
+western-heart pull-request title~render: total=48 #1914 closed 2026-12-18 11:57 AM CST Fix: 26 fighters loading no moves, guard snapping, Mixamo bone mapping (PARTIAL, renders pending) | #1567 closed 2026-11-04 07:17 PM CST SmutBase 6 fidelity gap report + Blender reference renders (2026-11-04) | #1474 closed 2026-11-01 03:25 PM CST Creation-suite local-only tools/data: Zui stance builder, face/morph tools, flagship render passes, frontend s | #722 closed 2026-10-29 04:31 PM CDT Worker 75: SmutBase intake repair — all 6 files open + T-pose renders (MERGE FREEZE, do NOT merge) | #636 closed 2026-10-25 04:16 AM CDT T-pose urgent batch: Mirko render | #717 closed 2026-10-24 10:15 PM CDT archive(sweep): tpose-delivery proof renders + sweep record + archive-then-clean pipeline law (worker 70)
+western-heart issue title~cut: total=0 
+western-heart issue title~episode: total=0 
+western-heart issue title~assembly: total=0 
+western-heart issue title~render: total=0 
+cape-jones pull-request title~cut: total=10 #474 closed 2026-12-18 11:27 AM CST Purple Lot round 4: v4 cut, standalone + TRIPPEDD deliverables, proof | #469 closed 2026-12-14 01:19 PM CST Purple Lot: 2D test cut on the clean-sliced rig | #453 closed 2026-11-23 07:01 PM CST Docs: the combined correct way, rewritten to the V3 build — socket-cut joins, invisible swap, no caps (item 9) | #448 closed 2026-11-23 01:02 PM CST V3 swap system (Rig Jones 2 / Clean-Up Jones 1) — socket-cut joins, invisible swap, measured pivots | #447 closed 2026-11-23 12:48 PM CST PURPLE LOT V2 rig + mixed-cut reports and V2 cut collision note (docs only) | #430 closed 2026-11-22 02:34 PM CST PURPLE LOT V2 cut (480f, silent) + V2 pipeline
+cape-jones pull-request title~episode: total=3 #354 closed 2026-11-01 06:05 PM CST Finish5 F1: clean episode CJ-01 to CJ-30 (MP4 + chat MP4 + audio + dialogue blanks + report) | #245 closed 2026-10-24 09:19 AM CDT Track B: Episode 1 "Immortal Qombat" show fight animation | #234 closed 2026-10-24 05:41 AM CDT Episode 1 'Immortal Qombat' shooting script DRAFT for owner approval
+cape-jones pull-request title~assembly: total=0 
+cape-jones pull-request title~render: total=24 #477 closed 2026-12-19 01:22 PM CST Purple Lot 3D round 1: build, render, grade, floor gate (render in progress) | #461 closed 2026-11-26 12:33 PM CST Canon sync: Purple Lot V2 owner rejection + Colab render sign-in block (2026-11-26) | #396 closed 2026-11-09 10:09 PM CST docs(canon): Cape Jones owner decisions 2026-11-09 — sitting rig read-only, V6 idle-gate void + render stopped | #338 closed 2026-11-01 02:26 PM CST Batch D1: side rig auto + wrist fix + FLA choose side/back + v4 cape fix + top5 fixed Blender render (2026-11- | #264 closed 2026-10-29 01:55 PM CDT Show option lists: lighting render looks + cowl colors | #258 closed 2026-10-29 11:59 AM CDT Studio speed stack: GPU render + auto-camera + RIFE interpolation
+cape-jones issue title~cut: total=0 
+cape-jones issue title~episode: total=0 
+cape-jones issue title~assembly: total=0 
+cape-jones issue title~render: total=0 
+
+-- code search western-heart --
+repo:mhvnsnt/western-heart extension:mp4 total 0
+repo:mhvnsnt/western-heart filename:cut total 0
+repo:mhvnsnt/western-heart filename:episode total 0
+repo:mhvnsnt/western-heart filename:assembly total 0
+repo:mhvnsnt/cape-jones filename:western total 0
+
+-- western-heart top level --
+[('dir', '.claude'), ('dir', '.github'), ('file', '.gitignore'), ('file', '.gitleaks.toml'), ('file', 'AGENTS.md'), ('file', 'AGENT_WORKFLOW.md'), ('file', 'ASSET-PIPELINE.md'), ('file', 'BANNED.md'), ('file', 'BOARD.md'), ('file', 'BUILD-LOG.md'), ('file', 'CANON.md'), ('file', 'CHIMERA-ARCHITECTURE.md'), ('file', 'CHIMERA-BUILD.md'), ('file', 'CLAUDE.md'), ('file', 'DESIGN.md'), ('file', 'GAME-DEV-BRIEFING.md'), ('file', 'HANDOFF.md'), ('file', 'INDUSTRY_STANDARD.md'), ('file', 'MISSION.md'), ('file', 'PIPELINES.md'), ('file', 'POSE-BLOCKERS.json'), ('file', 'RENAME-MAP.md'), ('file', 'RIGHT_FIRST_TIME.md'), ('file', 'ROSTER.md'), ('file', 'TERABOX-MANIFEST.md'), ('file', 'TOOLCHAIN.md'), ('file', 'WORKING-METHOD.md'), ('file', 'WORKLOG.md'), ('file', 'WORKSHOP.md'), ('file', 'WORK_QUEUE.md'), ('dir', 'anims'), ('dir', 'arenas'), ('dir', 'assets'), ('dir', 'customization'), ('dir', 'docs'), ('dir', 'game'), ('dir', 'lab'), ('dir', 'law'), ('dir', 'moveset-library'), ('dir', 'packages'), ('file', 'portraits-manifest.json'), ('dir', 'promo'), ('dir', 'proof'), ('dir', 'prototype'), ('dir', 'raw'), ('file', 'roster-integrate-MAP.json'), ('dir', 'roster'), ('dir', 'shared'), ('dir', 'stages'), ('dir', 'teardown'), ('dir', 'test'), ('dir', 'tools')]
+docs/proof [('dir', '2026-10-22'), ('dir', '2026-10-23-fight-polish'), ('dir', '2026-10-23-heat-rage'), ('dir', '2026-10-23-material-gate-repairs'), ('dir', '2026-10-23'), ('dir', '2026-10-31'), ('dir', '2026-11-01'), ('dir', '2026-11-02'), ('dir', '2026-11-03'), ('dir', '2026-11-04'), ('dir', '2026-11-05'), ('dir', '2026-11-06'), ('dir', '2026-11-07'), ('dir', '2026-11-08'), ('dir', '2026-11-09'), ('dir', '2026-11-10'), ('dir', '2026-11-11'), ('dir', '2026-11-15'), ('dir', '2026-11-18'), ('dir', '2026-11-19'), ('dir', '2026-11-20'), ('dir', '2026-11-27'), ('dir', '2026-12-04'), ('dir', '2026-12-06'), ('dir', '2026-12-09'), ('dir', '2026-12-14'), ('dir', '2026-12-18'), ('dir', 'alisa-intake-20261105'), ('dir', 'bannon-bf-bannon-2026-11-22'), ('dir', 'buffalo-bill-theory-2026-10-22'), ('dir', 'burger-rig-954'), ('dir', 'camera-review-20261023'), ('dir', 'canon-sizing'), ('dir', 'cape-alisa'), ('dir', 'cape-jones-fight-2026-10-23'), ('dir', 'claude-2026-10-20'), ('dir', 'claude-2026-10-21'), ('dir', 'claude-2026-10-22'), ('dir', 'claude-2026-10-23'), ('dir', 'combat-20261028')]
+ERR /repos/mhvnsnt/western-heart/contents/production:  {"error": 404, "body": "{\"message\":\"Not Found\",\"documentation_url\":\"https://docs.github.com/rest/repos/contents#get-repository-content\",\"status\":\"404\"}"}
+
+production -> None
+ERR /repos/mhvnsnt/western-heart/contents/episode:  {"error": 404, "body": "{\"message\":\"Not Found\",\"documentation_url\":\"https://docs.github.com/rest/repos/contents#get-repository-content\",\"status\":\"404\"}"}
+
+episode -> None
+ERR /repos/mhvnsnt/western-heart/contents/cut:  {"error": 404, "body": "{\"message\":\"Not Found\",\"documentation_url\":\"https://docs.github.com/rest/repos/contents#get-repository-content\",\"status\":\"404\"}"}
+
+cut -> None
+ERR /repos/mhvnsnt/western-heart/contents/renders:  {"error": 404, "body": "{\"message\":\"Not Found\",\"documentation_url\":\"https://docs.github.com/rest/repos/contents#get-repository-content\",\"status\":\"404\"}"}
+
+renders -> None
+ERR /repos/mhvnsnt/western-heart/contents/render:  {"error": 404, "body": "{\"message\":\"Not Found\",\"documentation_url\":\"https://docs.github.com/rest/repos/contents#get-repository-content\",\"status\":\"404\"}"}
+
+render -> None
+
+-- cape-jones recent branches (pushed?) --
+branches in first100: 100 ['2d-parking-lot-boards-20261122', '2d-parking-lot-poses-20261122', '2d-parking-lot-step1-20261122', '2d-parking-lot-video-v1-20261122', 'agent-ping-storage-cleanup-20261220', 'animlab-smoke-verdict-20261122', 'apply-donor-to-rigs-20261220', 'brotheman-rig-20261123', 'brotheman-rig-jones-2-20261123', 'brotherman-likeness-20261123', 'brotherman-reference-images', 'canon-purple-lot-v2-20261126', 'canon-sync-20261122', 'canon-sync-20261123-0644-cj', 'canon-sync-superego-blueprint-20261122', 'cape-jones-hallway-parody-20261102', 'chore/alisa-asa-source-intake-20261105', 'claude/project-thread-4m6vkp', 'claude/project-thread-biz7mm', 'claude/project-thread-i51o23']
+western branches in first100: 100 ['3d-pipeline-doc', '3d-pipeline-research-pullin', '3d-pull-sf3d', '3d-pull-triposr', 'accel/stage1-cue4parse-fix', 'accel/stage1-extract', 'accel/stage2-retarget', 'accel/stage3-rig', 'accel/stage4-cleanup', 'accel/stage5-webopt', 'accessory-pull-3', 'accessory-pull-4', 'accessory-pull-5', 'add/awa-pop-attire-1', 'add-working-method', 'anim/targeting-fix-mocap-20261019', 'anti-clobber-laws', 'anticlobber/immune-system', 'archive/anim-bank-work-untracked-20261021', 'archive/buffalo-bill-theory-20261022']
+cape-jones commits since Dec18 00Z (first100): 100 oldest in page: 2026-12-18 10:48 PM CST
+western-heart commits since Dec18 00Z (first100): 18 oldest in page: 2026-12-18 10:05 AM CST
