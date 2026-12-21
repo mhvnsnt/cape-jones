@@ -1,0 +1,700 @@
+{
+ "pass": true,
+ "method": "similarity-fit generated FLA pieces sensed prox/distal landmarks -> measured skeleton; elbow flexion forward negative gated; head pivot neck base seated; dual GP overlays; zoom joint gate",
+ "skeleton_joints": {
+  "neck": [
+   690,
+   520
+  ],
+  "shoulder": [
+   620,
+   620
+  ],
+  "elbow": [
+   630,
+   850
+  ],
+  "wrist": [
+   660,
+   1050
+  ],
+  "fist_end": [
+   690,
+   1200
+  ],
+  "waist": [
+   690,
+   910
+  ],
+  "hip": [
+   680,
+   1060
+  ],
+  "knee": [
+   685,
+   1330
+  ],
+  "boottop": [
+   685,
+   1510
+  ],
+  "ankle": [
+   680,
+   1660
+  ]
+ },
+ "limits_deg": {
+  "upper_arm_near": [
+   -180,
+   180
+  ],
+  "forearm_near": [
+   -145,
+   10
+  ],
+  "hand_near": [
+   -35,
+   35
+  ],
+  "head": [
+   -20,
+   20
+  ],
+  "thigh_near": [
+   -120,
+   30
+  ],
+  "shin_near": [
+   0,
+   130
+  ],
+  "boot_near": [
+   -40,
+   40
+  ],
+  "torso": [
+   -15,
+   15
+  ],
+  "pelvis": [
+   -10,
+   10
+  ],
+  "upper_arm_far": [
+   -180,
+   180
+  ],
+  "forearm_far": [
+   -145,
+   10
+  ],
+  "hand_far": [
+   -35,
+   35
+  ],
+  "thigh_far": [
+   -120,
+   30
+  ],
+  "shin_far": [
+   0,
+   130
+  ],
+  "boot_far": [
+   -40,
+   40
+  ]
+ },
+ "pieces": {
+  "torso": {
+   "source": "generated_fla_sheet_tank_strap_armhole",
+   "scale": 0.844,
+   "prox_landmark": [
+    237,
+    517
+   ],
+   "distal_landmark": [
+    282,
+    57
+   ],
+   "sha256": "8c5727540eeeb561e6e65aeaa91bfecc4bfbece1b77bdc82a50281097bea93a6"
+  },
+  "pelvis": {
+   "source": "generated_fla_sheet",
+   "scale": 1.2517,
+   "prox_landmark": [
+    145,
+    70
+   ],
+   "distal_landmark": [
+    140,
+    190
+   ],
+   "sha256": "796ac11f0f17f905d602f8700209dc66d7791691ce79c316116665a31951ed55"
+  },
+  "head": {
+   "source": "generated_fla_sheet_same_torso",
+   "scale": 0.844,
+   "prox_landmark": [
+    282,
+    322
+   ],
+   "distal_landmark": [
+    312,
+    72
+   ],
+   "sha256": "3fe68fdfb311abe0745d6ff341dcda7e7e8f05f6ec1e858c2dbd8760fe2256e2"
+  },
+  "upper_arm_near": {
+   "source": "generated_fla_sheet",
+   "scale": 0.5751,
+   "prox_landmark": [
+    202,
+    132
+   ],
+   "distal_landmark": [
+    187,
+    532
+   ],
+   "sha256": "92d177f920df703695d0fb0c066496fcd1a4216e20648f14b07e258b328286d1"
+  },
+  "forearm_near": {
+   "source": "generated_fla_sheet_white_tape",
+   "scale": 0.5056,
+   "prox_landmark": [
+    82,
+    152
+   ],
+   "distal_landmark": [
+    482,
+    152
+   ],
+   "sha256": "f19d197f7e295647d1f6ca45e243e81a3d069be0bcdb290abebb8997a0072a72"
+  },
+  "hand_near": {
+   "source": "generated_fla_right_hand_back_fist_thumb_under",
+   "scale": 0.1936,
+   "prox_landmark": [
+    110,
+    340
+   ],
+   "distal_landmark": [
+    900,
+    340
+   ],
+   "sha256": "4c6af7eff6bc03b8d19e8a59ef1e214ef8fb68b0e51e5b5b364fa626cd38557d"
+  },
+  "thigh_near": {
+   "source": "generated_fla_sheet_knee_connected",
+   "scale": 0.8438,
+   "prox_landmark": [
+    150,
+    75
+   ],
+   "distal_landmark": [
+    145,
+    395
+   ],
+   "sha256": "fb49f33d6119e613c214e49fbf66d137e4394cbfabb0e40fde772e5dff12f30e"
+  },
+  "shin_near": {
+   "source": "generated_fla_sheet_shin_connected_overlap",
+   "scale": 0.8372,
+   "prox_landmark": [
+    100,
+    80
+   ],
+   "distal_landmark": [
+    98,
+    295
+   ],
+   "sha256": "04710d3543107384745ea836ba5846bd4938eba6d513c0f0961864d410dd53f4"
+  },
+  "boot_near": {
+   "source": "generated_fla_sheet",
+   "scale": 0.4791,
+   "prox_landmark": [
+    150,
+    85
+   ],
+   "distal_landmark": [
+    195,
+    395
+   ],
+   "sha256": "c48c13fbcc06cef66767d0433a55806a0e5464f36fe8692140e497a074e70529"
+  },
+  "upper_arm_far": {
+   "source": "generated_fla_sheet_far_shaded_clone",
+   "scale": 0.5751,
+   "prox_landmark": [
+    202,
+    132
+   ],
+   "distal_landmark": [
+    187,
+    532
+   ],
+   "sha256": "7dd1924d948f3a045949148b9161a169a37ca291cec2eddea6ac0c2e25d5a71f"
+  },
+  "forearm_far": {
+   "source": "generated_fla_sheet_far_shaded_clone",
+   "scale": 0.5056,
+   "prox_landmark": [
+    82,
+    152
+   ],
+   "distal_landmark": [
+    482,
+    152
+   ],
+   "sha256": "84350a2228805809958dc92b315004dbce9b8ec18dd528d0ebbc3f3e9a034f29"
+  },
+  "hand_far": {
+   "source": "generated_fla_left_hand_far_distinct",
+   "scale": 0.7647,
+   "prox_landmark": [
+    110,
+    340
+   ],
+   "distal_landmark": [
+    900,
+    340
+   ],
+   "sha256": "8bf72492e960ff6523d9399508f534c84887f5aeb3aa329fde7e1cd00884f225"
+  },
+  "thigh_far": {
+   "source": "generated_fla_sheet_far_shaded_clone",
+   "scale": 0.8438,
+   "prox_landmark": [
+    150,
+    75
+   ],
+   "distal_landmark": [
+    145,
+    395
+   ],
+   "sha256": "2dc9bf33511d3d0010fc6b0c2c56a54e195f164c12f554892c6b74c111ba99a2"
+  },
+  "shin_far": {
+   "source": "generated_fla_sheet_far_shaded_clone",
+   "scale": 0.8372,
+   "prox_landmark": [
+    100,
+    80
+   ],
+   "distal_landmark": [
+    98,
+    295
+   ],
+   "sha256": "27ae3c9bbfbc1e17e791e4e05e71217e330e221904c17abf61fe74444de3bd5d"
+  },
+  "boot_far": {
+   "source": "generated_fla_sheet_far_shaded_clone",
+   "scale": 0.4791,
+   "prox_landmark": [
+    150,
+    85
+   ],
+   "distal_landmark": [
+    195,
+    395
+   ],
+   "sha256": "caf2e553fba7a70e6d038c94add9ac10bfb5ed6beba4f0922daa20d1ba26b2db"
+  }
+ },
+ "poses": {
+  "rest": {
+   "border_alpha_max": 0,
+   "joints": {
+    "forearm_near": {
+     "junction_disc_coverage": 1.0,
+     "overlap_px_with_parent": 2764
+    },
+    "hand_near": {
+     "junction_disc_coverage": 1.0,
+     "overlap_px_with_parent": 2766
+    },
+    "upper_arm_near": {
+     "junction_disc_coverage": 1.0,
+     "overlap_px_with_parent": 46352
+    },
+    "head": {
+     "junction_disc_coverage": 0.91,
+     "overlap_px_with_parent": 796
+    },
+    "thigh_near": {
+     "junction_disc_coverage": 1.0,
+     "overlap_px_with_parent": 17777
+    },
+    "shin_near": {
+     "junction_disc_coverage": 1.0,
+     "overlap_px_with_parent": 8418
+    },
+    "boot_near": {
+     "junction_disc_coverage": 1.0,
+     "overlap_px_with_parent": 3247
+    },
+    "shin_far": {
+     "junction_disc_coverage": 1.0,
+     "overlap_px_with_parent": 8418
+    },
+    "boot_far": {
+     "junction_disc_coverage": 1.0,
+     "overlap_px_with_parent": 3247
+    },
+    "hand_far": {
+     "junction_disc_coverage": 1.0,
+     "overlap_px_with_parent": 2851
+    }
+   },
+   "cum_deg": {
+    "torso": 0,
+    "pelvis": 0,
+    "head": 0,
+    "upper_arm_near": 0,
+    "forearm_near": 0,
+    "hand_near": 0,
+    "thigh_near": 0,
+    "shin_near": 0,
+    "boot_near": 0
+   }
+  },
+  "flex": {
+   "border_alpha_max": 0,
+   "joints": {
+    "forearm_near": {
+     "junction_disc_coverage": 1.0,
+     "overlap_px_with_parent": 10535
+    },
+    "hand_near": {
+     "junction_disc_coverage": 1.0,
+     "overlap_px_with_parent": 2686
+    },
+    "upper_arm_near": {
+     "junction_disc_coverage": 1.0,
+     "overlap_px_with_parent": 41071
+    },
+    "head": {
+     "junction_disc_coverage": 0.91,
+     "overlap_px_with_parent": 796
+    },
+    "thigh_near": {
+     "junction_disc_coverage": 1.0,
+     "overlap_px_with_parent": 17777
+    },
+    "shin_near": {
+     "junction_disc_coverage": 1.0,
+     "overlap_px_with_parent": 8418
+    },
+    "boot_near": {
+     "junction_disc_coverage": 1.0,
+     "overlap_px_with_parent": 3247
+    },
+    "shin_far": {
+     "junction_disc_coverage": 1.0,
+     "overlap_px_with_parent": 8418
+    },
+    "boot_far": {
+     "junction_disc_coverage": 1.0,
+     "overlap_px_with_parent": 3247
+    },
+    "hand_far": {
+     "junction_disc_coverage": 1.0,
+     "overlap_px_with_parent": 2671
+    }
+   },
+   "cum_deg": {
+    "torso": 0,
+    "pelvis": 0,
+    "head": 0,
+    "upper_arm_near": 25,
+    "forearm_near": -105,
+    "hand_near": -115,
+    "thigh_near": 0,
+    "shin_near": 0,
+    "boot_near": 0
+   }
+  },
+  "punch": {
+   "border_alpha_max": 0,
+   "joints": {
+    "forearm_near": {
+     "junction_disc_coverage": 1.0,
+     "overlap_px_with_parent": 2737
+    },
+    "hand_near": {
+     "junction_disc_coverage": 1.0,
+     "overlap_px_with_parent": 2809
+    },
+    "upper_arm_near": {
+     "junction_disc_coverage": 1.0,
+     "overlap_px_with_parent": 35746
+    },
+    "head": {
+     "junction_disc_coverage": 0.999,
+     "overlap_px_with_parent": 852
+    },
+    "thigh_near": {
+     "junction_disc_coverage": 1.0,
+     "overlap_px_with_parent": 17658
+    },
+    "shin_near": {
+     "junction_disc_coverage": 1.0,
+     "overlap_px_with_parent": 8327
+    },
+    "boot_near": {
+     "junction_disc_coverage": 1.0,
+     "overlap_px_with_parent": 3310
+    },
+    "shin_far": {
+     "junction_disc_coverage": 1.0,
+     "overlap_px_with_parent": 8005
+    },
+    "boot_far": {
+     "junction_disc_coverage": 1.0,
+     "overlap_px_with_parent": 3258
+    },
+    "hand_far": {
+     "junction_disc_coverage": 1.0,
+     "overlap_px_with_parent": 2823
+    }
+   },
+   "cum_deg": {
+    "torso": 7,
+    "pelvis": 7,
+    "head": 7,
+    "upper_arm_near": -81,
+    "forearm_near": -86,
+    "hand_near": -86,
+    "thigh_near": -7,
+    "shin_near": -7,
+    "boot_near": -7
+   }
+  },
+  "clothesline": {
+   "border_alpha_max": 0,
+   "joints": {
+    "forearm_near": {
+     "junction_disc_coverage": 1.0,
+     "overlap_px_with_parent": 2684
+    },
+    "hand_near": {
+     "junction_disc_coverage": 1.0,
+     "overlap_px_with_parent": 2815
+    },
+    "upper_arm_near": {
+     "junction_disc_coverage": 1.0,
+     "overlap_px_with_parent": 35027
+    },
+    "head": {
+     "junction_disc_coverage": 1.0,
+     "overlap_px_with_parent": 861
+    },
+    "thigh_near": {
+     "junction_disc_coverage": 1.0,
+     "overlap_px_with_parent": 17819
+    },
+    "shin_near": {
+     "junction_disc_coverage": 1.0,
+     "overlap_px_with_parent": 7639
+    },
+    "boot_near": {
+     "junction_disc_coverage": 1.0,
+     "overlap_px_with_parent": 3247
+    },
+    "shin_far": {
+     "junction_disc_coverage": 1.0,
+     "overlap_px_with_parent": 7685
+    },
+    "boot_far": {
+     "junction_disc_coverage": 1.0,
+     "overlap_px_with_parent": 3240
+    },
+    "hand_far": {
+     "junction_disc_coverage": 1.0,
+     "overlap_px_with_parent": 2866
+    }
+   },
+   "cum_deg": {
+    "torso": 10,
+    "pelvis": 10,
+    "head": 10,
+    "upper_arm_near": -80,
+    "forearm_near": -80,
+    "hand_near": -80,
+    "thigh_near": -12,
+    "shin_near": 6,
+    "boot_near": 6
+   }
+  },
+  "arm_up": {
+   "border_alpha_max": 0,
+   "joints": {
+    "forearm_near": {
+     "junction_disc_coverage": 1.0,
+     "overlap_px_with_parent": 2778
+    },
+    "hand_near": {
+     "junction_disc_coverage": 1.0,
+     "overlap_px_with_parent": 2764
+    },
+    "upper_arm_near": {
+     "junction_disc_coverage": 1.0,
+     "overlap_px_with_parent": 24391
+    },
+    "head": {
+     "junction_disc_coverage": 1.0,
+     "overlap_px_with_parent": 796
+    },
+    "thigh_near": {
+     "junction_disc_coverage": 1.0,
+     "overlap_px_with_parent": 17777
+    },
+    "shin_near": {
+     "junction_disc_coverage": 1.0,
+     "overlap_px_with_parent": 8418
+    },
+    "boot_near": {
+     "junction_disc_coverage": 1.0,
+     "overlap_px_with_parent": 3247
+    },
+    "shin_far": {
+     "junction_disc_coverage": 1.0,
+     "overlap_px_with_parent": 8418
+    },
+    "boot_far": {
+     "junction_disc_coverage": 1.0,
+     "overlap_px_with_parent": 3247
+    },
+    "hand_far": {
+     "junction_disc_coverage": 1.0,
+     "overlap_px_with_parent": 2784
+    }
+   },
+   "cum_deg": {
+    "torso": 0,
+    "pelvis": 0,
+    "head": 0,
+    "upper_arm_near": -162,
+    "forearm_near": -172,
+    "hand_near": -172,
+    "thigh_near": 0,
+    "shin_near": 0,
+    "boot_near": 0
+   }
+  },
+  "big_boot": {
+   "border_alpha_max": 0,
+   "joints": {
+    "forearm_near": {
+     "junction_disc_coverage": 1.0,
+     "overlap_px_with_parent": 3207
+    },
+    "hand_near": {
+     "junction_disc_coverage": 1.0,
+     "overlap_px_with_parent": 2766
+    },
+    "upper_arm_near": {
+     "junction_disc_coverage": 1.0,
+     "overlap_px_with_parent": 36987
+    },
+    "head": {
+     "junction_disc_coverage": 0.912,
+     "overlap_px_with_parent": 855
+    },
+    "thigh_near": {
+     "junction_disc_coverage": 1.0,
+     "overlap_px_with_parent": 21409
+    },
+    "shin_near": {
+     "junction_disc_coverage": 1.0,
+     "overlap_px_with_parent": 7932
+    },
+    "boot_near": {
+     "junction_disc_coverage": 1.0,
+     "overlap_px_with_parent": 3247
+    },
+    "shin_far": {
+     "junction_disc_coverage": 1.0,
+     "overlap_px_with_parent": 7932
+    },
+    "boot_far": {
+     "junction_disc_coverage": 1.0,
+     "overlap_px_with_parent": 3247
+    },
+    "hand_far": {
+     "junction_disc_coverage": 1.0,
+     "overlap_px_with_parent": 2826
+    }
+   },
+   "cum_deg": {
+    "torso": -8,
+    "pelvis": -8,
+    "head": -8,
+    "upper_arm_near": 30,
+    "forearm_near": -10,
+    "hand_near": -10,
+    "thigh_near": -86,
+    "shin_near": -74,
+    "boot_near": -92
+   }
+  },
+  "ear_cup": {
+   "border_alpha_max": 0,
+   "joints": {
+    "forearm_near": {
+     "junction_disc_coverage": 1.0,
+     "overlap_px_with_parent": 9352
+    },
+    "hand_near": {
+     "junction_disc_coverage": 1.0,
+     "overlap_px_with_parent": 2970
+    },
+    "upper_arm_near": {
+     "junction_disc_coverage": 1.0,
+     "overlap_px_with_parent": 46287
+    },
+    "head": {
+     "junction_disc_coverage": 0.91,
+     "overlap_px_with_parent": 796
+    },
+    "thigh_near": {
+     "junction_disc_coverage": 1.0,
+     "overlap_px_with_parent": 17777
+    },
+    "shin_near": {
+     "junction_disc_coverage": 1.0,
+     "overlap_px_with_parent": 8418
+    },
+    "boot_near": {
+     "junction_disc_coverage": 1.0,
+     "overlap_px_with_parent": 3247
+    },
+    "shin_far": {
+     "junction_disc_coverage": 1.0,
+     "overlap_px_with_parent": 8418
+    },
+    "boot_far": {
+     "junction_disc_coverage": 1.0,
+     "overlap_px_with_parent": 3247
+    },
+    "hand_far": {
+     "junction_disc_coverage": 1.0,
+     "overlap_px_with_parent": 2922
+    }
+   },
+   "cum_deg": {
+    "torso": 0,
+    "pelvis": 0,
+    "head": 0,
+    "upper_arm_near": -55,
+    "forearm_near": -180,
+    "hand_near": -165,
+    "thigh_near": 0,
+    "shin_near": 0,
+    "boot_near": 0
+   }
+  }
+ },
+ "elbow_sign": "flexion NEGATIVE (forward, character faces +x); positive hyperextension capped +10; v3 flex +125 backwards superseded"
+}

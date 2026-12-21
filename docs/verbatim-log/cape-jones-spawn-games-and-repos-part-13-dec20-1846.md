@@ -1,0 +1,4 @@
+# Verbatim log part Dec 20 2026 18:46 CST (BROTHERMAN knees + right hand)
+
+Owner (2026-12-20 18:46:08 CST, replying to BROTHERMAN side v5 tank tape proof):
+"Okay now his knees need to be more attached cleanly to his knee and his shin. Um on both legs and um on the hand that's closest to us okay the hand that's furthest away from us right which would be his left hand. Because you know his right hand is the one that's near us. His right hand we need to see the back of his fist. So you need to understand that from perspective and from anatomy is that if he was standing on the side like this we would see the back of his fist. We need to see the back of his hand a closed I mean of his closed hand or the back of his open hand from this side angle not pretty much you're showing you you gave him two left hands. He needs a right hand you need to give him his right hand. And then it'll be fixed when you fix the legs and the hand."

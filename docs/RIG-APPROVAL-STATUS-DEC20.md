@@ -109,3 +109,5 @@ Jerome rig v1/v2 render; dancers rig v3/v4; cold-open upgraded cut
 - BROTHERMAN angles-measured-v4 side measured rig (similarity-fit generated FLA, elbow forward gated, head seated, GP dual overlays, zoom gate PASS): NOT APPROVED pending owner verdict Dec 20 2026 18:10 CST. Angles-generated-v3 superseded (elbow backwards). Approved v16 front remains default.
 
 - BROTHERMAN angles-tank-tape-v5 side tank+tape rig (generated FLA strap/armhole, white tape flush, measured landmarks, zoom gate PASS): NOT APPROVED pending owner verdict Dec 20 2026 18:27 CST. Angles-measured-v4 superseded (tank covered shoulder, wrist tape broken). Approved v16 front remains default.
+
+- BROTHERMAN angles-knee-hand-v6 side knee+hand rig (generated FLA connected leg both sides, near right back-of-fist, far left hand, measured fit, zoom gate PASS): NOT APPROVED pending owner verdict Dec 20 2026 18:46 CST. Angles-tank-tape-v5 superseded (knee/shin disconnected, two left hands). Approved v16 front remains default.

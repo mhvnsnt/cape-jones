@@ -224,3 +224,5 @@ Far-foot-flipped arena arrival is approved fight/limb pose standard; pre-flip an
 
 ## 2026-12-20 18:45 CST - EP01 APPROVED-MIX ASSEMBLY + PICKUP
 Cold-open v4 video NOT in repo/machine and DISAPPROVED, never build on it. Long v5 cut + scenes v8 videos still owed landing. Approved-mix 69s assembly (cold open titlecard-fade, title card, portal fly-in, fight-v2 placeholder, approved arena arrival) + mix-and-match pickup landed production/ep01-immortal-qombat/approved-mix-assembly-dec20/ NOT APPROVED, not finished episode. Pick up from its README, no new-direction drafts.
+
+- BROTHERMAN side angles-knee-hand-v6 Dec20 18:46 CST: owner caught v5 knees/shins not attached (disconnected shin fragment) and near hand left/palm fist = two left hands. V6 generated FLA complete leg thigh-knee-shin-cuff + boot, knee overlap both legs, generated RIGHT hand back-of-fist thumb underneath near only, far distinct LEFT hand, tank/tape kept, measured fit, zoom gate PASS knee/shin/boot/wrist coverage 1.0. NOT APPROVED pending verdict, v5 superseded, approved v16 front unchanged. Path production/2d-parking-lot/brotherman-fla/angles-knee-hand-v6/
