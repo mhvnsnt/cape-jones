@@ -181,3 +181,5 @@ previous cape-jones 8dir pack SUPERSEDED, approved front rig unchanged.
 - BROTHERMAN V8 GATED FIGHT (first build gated before render, guard/jab/flex): `production/universal-rig-8dir/brotherman-v8-gated-fight-dec20/` builder build_gated_fight.py, builds/<key>/ manifests+pieces, renders/brotherman-v8-gated-fight-proof.mp4 Dec 20 2026.
 
 - Roxie/Sable default-attire route audit (1/40 each, blocker/gate/charts): `production/universal-rig-8dir/roxie-sable-default-route-dec20/`
+
+- BROTHERMAN belt front fix + other direction + back + all angles (full championship belt front plate side both directions, clean tank hem, gate PASS): `production/2d-parking-lot/brotherman-fla/belt-angles-dec20/` proof `renders/brotherman-all-angles-turntable.mp4` NOT APPROVED pending verdict Dec 20 2026.
