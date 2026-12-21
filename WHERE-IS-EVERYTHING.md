@@ -313,3 +313,5 @@ equivalents, FFDec SWF only; sourced/inferred labeled), giga-reverse-engineering
 characters level row eye-checked. Defects named: Roxie/Sable default 39/40 owed,
 per-piece offset registry owed, clean-FLA pack landing rate windows.
 NOT APPROVED pending owner verdict.
+
+- Roxie/Sable full-40 default outfit (1/40 each, blocker/spec/gate/charts): `production/universal-rig-8dir/roxie-sable-default40-dec21/`

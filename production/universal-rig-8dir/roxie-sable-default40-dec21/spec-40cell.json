@@ -1,0 +1,30 @@
+{
+ "grid": {
+  "yaw": [
+   "front",
+   "3q-front-right",
+   "side-right",
+   "3q-back-right",
+   "back",
+   "3q-back-left",
+   "side-left",
+   "3q-front-left"
+  ],
+  "pitch": [
+   60,
+   30,
+   0,
+   -30,
+   -60
+  ],
+  "cells_per_character": 40
+ },
+ "sheet_plan": [
+  "sheet A: 5 yaw (front..back) x 3 pitch (+60,+30,0)",
+  "sheet B: 5 yaw x 2 pitch (-30,-60)",
+  "left yaws baked vertical-axis mirrors, chest details restored, hand anatomy re-eye-checked"
+ ],
+ "roxie_identity": "fair skin, long red hair, blunt bangs covering eyes always, red lips, orange tiger two-piece center ring side ties, gold pendant, pink platform heels",
+ "sable_identity": "tan skin, brown wavy hair, white snow-leopard top/bottoms, exact thin black straps with silver rings, crossed midriff straps as approved front, pink platform heels",
+ "style": "retro TV-cartoon thin ink flat color, canonical height 1400 similarity only, clean alpha border 0, no square crop"
+}

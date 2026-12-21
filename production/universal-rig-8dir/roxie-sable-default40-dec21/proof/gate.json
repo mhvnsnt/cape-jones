@@ -1,0 +1,602 @@
+{
+ "date": "2026-12-21",
+ "owner_order_cst": "15:11",
+ "status": "NOT APPROVED - INCOMPLETE",
+ "characters": {
+  "roxie": {
+   "present": 1,
+   "missing": 39,
+   "total": 40,
+   "present_cell": "pitch+0_front.png",
+   "sha256": "6543a918bdb1ea5cc9040c130eb9037c1b576f1dc52d2ca22f5a989e5ff6dd4a",
+   "cells": [
+    {
+     "cell": 1,
+     "pitch": 60,
+     "yaw": "front",
+     "file": "pitch+60_front.png",
+     "status": "missing-generation-blocked"
+    },
+    {
+     "cell": 2,
+     "pitch": 60,
+     "yaw": "3q-front-right",
+     "file": "pitch+60_3q-front-right.png",
+     "status": "missing-generation-blocked"
+    },
+    {
+     "cell": 3,
+     "pitch": 60,
+     "yaw": "side-right",
+     "file": "pitch+60_side-right.png",
+     "status": "missing-generation-blocked"
+    },
+    {
+     "cell": 4,
+     "pitch": 60,
+     "yaw": "3q-back-right",
+     "file": "pitch+60_3q-back-right.png",
+     "status": "missing-generation-blocked"
+    },
+    {
+     "cell": 5,
+     "pitch": 60,
+     "yaw": "back",
+     "file": "pitch+60_back.png",
+     "status": "missing-generation-blocked"
+    },
+    {
+     "cell": 6,
+     "pitch": 60,
+     "yaw": "3q-back-left",
+     "file": "pitch+60_3q-back-left.png",
+     "status": "missing-generation-blocked"
+    },
+    {
+     "cell": 7,
+     "pitch": 60,
+     "yaw": "side-left",
+     "file": "pitch+60_side-left.png",
+     "status": "missing-generation-blocked"
+    },
+    {
+     "cell": 8,
+     "pitch": 60,
+     "yaw": "3q-front-left",
+     "file": "pitch+60_3q-front-left.png",
+     "status": "missing-generation-blocked"
+    },
+    {
+     "cell": 9,
+     "pitch": 30,
+     "yaw": "front",
+     "file": "pitch+30_front.png",
+     "status": "missing-generation-blocked"
+    },
+    {
+     "cell": 10,
+     "pitch": 30,
+     "yaw": "3q-front-right",
+     "file": "pitch+30_3q-front-right.png",
+     "status": "missing-generation-blocked"
+    },
+    {
+     "cell": 11,
+     "pitch": 30,
+     "yaw": "side-right",
+     "file": "pitch+30_side-right.png",
+     "status": "missing-generation-blocked"
+    },
+    {
+     "cell": 12,
+     "pitch": 30,
+     "yaw": "3q-back-right",
+     "file": "pitch+30_3q-back-right.png",
+     "status": "missing-generation-blocked"
+    },
+    {
+     "cell": 13,
+     "pitch": 30,
+     "yaw": "back",
+     "file": "pitch+30_back.png",
+     "status": "missing-generation-blocked"
+    },
+    {
+     "cell": 14,
+     "pitch": 30,
+     "yaw": "3q-back-left",
+     "file": "pitch+30_3q-back-left.png",
+     "status": "missing-generation-blocked"
+    },
+    {
+     "cell": 15,
+     "pitch": 30,
+     "yaw": "side-left",
+     "file": "pitch+30_side-left.png",
+     "status": "missing-generation-blocked"
+    },
+    {
+     "cell": 16,
+     "pitch": 30,
+     "yaw": "3q-front-left",
+     "file": "pitch+30_3q-front-left.png",
+     "status": "missing-generation-blocked"
+    },
+    {
+     "cell": 17,
+     "pitch": 0,
+     "yaw": "front",
+     "file": "pitch+0_front.png",
+     "status": "present-approved-front"
+    },
+    {
+     "cell": 18,
+     "pitch": 0,
+     "yaw": "3q-front-right",
+     "file": "pitch+0_3q-front-right.png",
+     "status": "missing-generation-blocked"
+    },
+    {
+     "cell": 19,
+     "pitch": 0,
+     "yaw": "side-right",
+     "file": "pitch+0_side-right.png",
+     "status": "missing-generation-blocked"
+    },
+    {
+     "cell": 20,
+     "pitch": 0,
+     "yaw": "3q-back-right",
+     "file": "pitch+0_3q-back-right.png",
+     "status": "missing-generation-blocked"
+    },
+    {
+     "cell": 21,
+     "pitch": 0,
+     "yaw": "back",
+     "file": "pitch+0_back.png",
+     "status": "missing-generation-blocked"
+    },
+    {
+     "cell": 22,
+     "pitch": 0,
+     "yaw": "3q-back-left",
+     "file": "pitch+0_3q-back-left.png",
+     "status": "missing-generation-blocked"
+    },
+    {
+     "cell": 23,
+     "pitch": 0,
+     "yaw": "side-left",
+     "file": "pitch+0_side-left.png",
+     "status": "missing-generation-blocked"
+    },
+    {
+     "cell": 24,
+     "pitch": 0,
+     "yaw": "3q-front-left",
+     "file": "pitch+0_3q-front-left.png",
+     "status": "missing-generation-blocked"
+    },
+    {
+     "cell": 25,
+     "pitch": -30,
+     "yaw": "front",
+     "file": "pitch-30_front.png",
+     "status": "missing-generation-blocked"
+    },
+    {
+     "cell": 26,
+     "pitch": -30,
+     "yaw": "3q-front-right",
+     "file": "pitch-30_3q-front-right.png",
+     "status": "missing-generation-blocked"
+    },
+    {
+     "cell": 27,
+     "pitch": -30,
+     "yaw": "side-right",
+     "file": "pitch-30_side-right.png",
+     "status": "missing-generation-blocked"
+    },
+    {
+     "cell": 28,
+     "pitch": -30,
+     "yaw": "3q-back-right",
+     "file": "pitch-30_3q-back-right.png",
+     "status": "missing-generation-blocked"
+    },
+    {
+     "cell": 29,
+     "pitch": -30,
+     "yaw": "back",
+     "file": "pitch-30_back.png",
+     "status": "missing-generation-blocked"
+    },
+    {
+     "cell": 30,
+     "pitch": -30,
+     "yaw": "3q-back-left",
+     "file": "pitch-30_3q-back-left.png",
+     "status": "missing-generation-blocked"
+    },
+    {
+     "cell": 31,
+     "pitch": -30,
+     "yaw": "side-left",
+     "file": "pitch-30_side-left.png",
+     "status": "missing-generation-blocked"
+    },
+    {
+     "cell": 32,
+     "pitch": -30,
+     "yaw": "3q-front-left",
+     "file": "pitch-30_3q-front-left.png",
+     "status": "missing-generation-blocked"
+    },
+    {
+     "cell": 33,
+     "pitch": -60,
+     "yaw": "front",
+     "file": "pitch-60_front.png",
+     "status": "missing-generation-blocked"
+    },
+    {
+     "cell": 34,
+     "pitch": -60,
+     "yaw": "3q-front-right",
+     "file": "pitch-60_3q-front-right.png",
+     "status": "missing-generation-blocked"
+    },
+    {
+     "cell": 35,
+     "pitch": -60,
+     "yaw": "side-right",
+     "file": "pitch-60_side-right.png",
+     "status": "missing-generation-blocked"
+    },
+    {
+     "cell": 36,
+     "pitch": -60,
+     "yaw": "3q-back-right",
+     "file": "pitch-60_3q-back-right.png",
+     "status": "missing-generation-blocked"
+    },
+    {
+     "cell": 37,
+     "pitch": -60,
+     "yaw": "back",
+     "file": "pitch-60_back.png",
+     "status": "missing-generation-blocked"
+    },
+    {
+     "cell": 38,
+     "pitch": -60,
+     "yaw": "3q-back-left",
+     "file": "pitch-60_3q-back-left.png",
+     "status": "missing-generation-blocked"
+    },
+    {
+     "cell": 39,
+     "pitch": -60,
+     "yaw": "side-left",
+     "file": "pitch-60_side-left.png",
+     "status": "missing-generation-blocked"
+    },
+    {
+     "cell": 40,
+     "pitch": -60,
+     "yaw": "3q-front-left",
+     "file": "pitch-60_3q-front-left.png",
+     "status": "missing-generation-blocked"
+    }
+   ]
+  },
+  "sable": {
+   "present": 1,
+   "missing": 39,
+   "total": 40,
+   "present_cell": "pitch+0_front.png",
+   "sha256": "22a6e98d1aac2ec001ccc2deca3fd02146e360a97adb762b40f561829a4585c3",
+   "cells": [
+    {
+     "cell": 1,
+     "pitch": 60,
+     "yaw": "front",
+     "file": "pitch+60_front.png",
+     "status": "missing-generation-blocked"
+    },
+    {
+     "cell": 2,
+     "pitch": 60,
+     "yaw": "3q-front-right",
+     "file": "pitch+60_3q-front-right.png",
+     "status": "missing-generation-blocked"
+    },
+    {
+     "cell": 3,
+     "pitch": 60,
+     "yaw": "side-right",
+     "file": "pitch+60_side-right.png",
+     "status": "missing-generation-blocked"
+    },
+    {
+     "cell": 4,
+     "pitch": 60,
+     "yaw": "3q-back-right",
+     "file": "pitch+60_3q-back-right.png",
+     "status": "missing-generation-blocked"
+    },
+    {
+     "cell": 5,
+     "pitch": 60,
+     "yaw": "back",
+     "file": "pitch+60_back.png",
+     "status": "missing-generation-blocked"
+    },
+    {
+     "cell": 6,
+     "pitch": 60,
+     "yaw": "3q-back-left",
+     "file": "pitch+60_3q-back-left.png",
+     "status": "missing-generation-blocked"
+    },
+    {
+     "cell": 7,
+     "pitch": 60,
+     "yaw": "side-left",
+     "file": "pitch+60_side-left.png",
+     "status": "missing-generation-blocked"
+    },
+    {
+     "cell": 8,
+     "pitch": 60,
+     "yaw": "3q-front-left",
+     "file": "pitch+60_3q-front-left.png",
+     "status": "missing-generation-blocked"
+    },
+    {
+     "cell": 9,
+     "pitch": 30,
+     "yaw": "front",
+     "file": "pitch+30_front.png",
+     "status": "missing-generation-blocked"
+    },
+    {
+     "cell": 10,
+     "pitch": 30,
+     "yaw": "3q-front-right",
+     "file": "pitch+30_3q-front-right.png",
+     "status": "missing-generation-blocked"
+    },
+    {
+     "cell": 11,
+     "pitch": 30,
+     "yaw": "side-right",
+     "file": "pitch+30_side-right.png",
+     "status": "missing-generation-blocked"
+    },
+    {
+     "cell": 12,
+     "pitch": 30,
+     "yaw": "3q-back-right",
+     "file": "pitch+30_3q-back-right.png",
+     "status": "missing-generation-blocked"
+    },
+    {
+     "cell": 13,
+     "pitch": 30,
+     "yaw": "back",
+     "file": "pitch+30_back.png",
+     "status": "missing-generation-blocked"
+    },
+    {
+     "cell": 14,
+     "pitch": 30,
+     "yaw": "3q-back-left",
+     "file": "pitch+30_3q-back-left.png",
+     "status": "missing-generation-blocked"
+    },
+    {
+     "cell": 15,
+     "pitch": 30,
+     "yaw": "side-left",
+     "file": "pitch+30_side-left.png",
+     "status": "missing-generation-blocked"
+    },
+    {
+     "cell": 16,
+     "pitch": 30,
+     "yaw": "3q-front-left",
+     "file": "pitch+30_3q-front-left.png",
+     "status": "missing-generation-blocked"
+    },
+    {
+     "cell": 17,
+     "pitch": 0,
+     "yaw": "front",
+     "file": "pitch+0_front.png",
+     "status": "present-approved-front"
+    },
+    {
+     "cell": 18,
+     "pitch": 0,
+     "yaw": "3q-front-right",
+     "file": "pitch+0_3q-front-right.png",
+     "status": "missing-generation-blocked"
+    },
+    {
+     "cell": 19,
+     "pitch": 0,
+     "yaw": "side-right",
+     "file": "pitch+0_side-right.png",
+     "status": "missing-generation-blocked"
+    },
+    {
+     "cell": 20,
+     "pitch": 0,
+     "yaw": "3q-back-right",
+     "file": "pitch+0_3q-back-right.png",
+     "status": "missing-generation-blocked"
+    },
+    {
+     "cell": 21,
+     "pitch": 0,
+     "yaw": "back",
+     "file": "pitch+0_back.png",
+     "status": "missing-generation-blocked"
+    },
+    {
+     "cell": 22,
+     "pitch": 0,
+     "yaw": "3q-back-left",
+     "file": "pitch+0_3q-back-left.png",
+     "status": "missing-generation-blocked"
+    },
+    {
+     "cell": 23,
+     "pitch": 0,
+     "yaw": "side-left",
+     "file": "pitch+0_side-left.png",
+     "status": "missing-generation-blocked"
+    },
+    {
+     "cell": 24,
+     "pitch": 0,
+     "yaw": "3q-front-left",
+     "file": "pitch+0_3q-front-left.png",
+     "status": "missing-generation-blocked"
+    },
+    {
+     "cell": 25,
+     "pitch": -30,
+     "yaw": "front",
+     "file": "pitch-30_front.png",
+     "status": "missing-generation-blocked"
+    },
+    {
+     "cell": 26,
+     "pitch": -30,
+     "yaw": "3q-front-right",
+     "file": "pitch-30_3q-front-right.png",
+     "status": "missing-generation-blocked"
+    },
+    {
+     "cell": 27,
+     "pitch": -30,
+     "yaw": "side-right",
+     "file": "pitch-30_side-right.png",
+     "status": "missing-generation-blocked"
+    },
+    {
+     "cell": 28,
+     "pitch": -30,
+     "yaw": "3q-back-right",
+     "file": "pitch-30_3q-back-right.png",
+     "status": "missing-generation-blocked"
+    },
+    {
+     "cell": 29,
+     "pitch": -30,
+     "yaw": "back",
+     "file": "pitch-30_back.png",
+     "status": "missing-generation-blocked"
+    },
+    {
+     "cell": 30,
+     "pitch": -30,
+     "yaw": "3q-back-left",
+     "file": "pitch-30_3q-back-left.png",
+     "status": "missing-generation-blocked"
+    },
+    {
+     "cell": 31,
+     "pitch": -30,
+     "yaw": "side-left",
+     "file": "pitch-30_side-left.png",
+     "status": "missing-generation-blocked"
+    },
+    {
+     "cell": 32,
+     "pitch": -30,
+     "yaw": "3q-front-left",
+     "file": "pitch-30_3q-front-left.png",
+     "status": "missing-generation-blocked"
+    },
+    {
+     "cell": 33,
+     "pitch": -60,
+     "yaw": "front",
+     "file": "pitch-60_front.png",
+     "status": "missing-generation-blocked"
+    },
+    {
+     "cell": 34,
+     "pitch": -60,
+     "yaw": "3q-front-right",
+     "file": "pitch-60_3q-front-right.png",
+     "status": "missing-generation-blocked"
+    },
+    {
+     "cell": 35,
+     "pitch": -60,
+     "yaw": "side-right",
+     "file": "pitch-60_side-right.png",
+     "status": "missing-generation-blocked"
+    },
+    {
+     "cell": 36,
+     "pitch": -60,
+     "yaw": "3q-back-right",
+     "file": "pitch-60_3q-back-right.png",
+     "status": "missing-generation-blocked"
+    },
+    {
+     "cell": 37,
+     "pitch": -60,
+     "yaw": "back",
+     "file": "pitch-60_back.png",
+     "status": "missing-generation-blocked"
+    },
+    {
+     "cell": 38,
+     "pitch": -60,
+     "yaw": "3q-back-left",
+     "file": "pitch-60_3q-back-left.png",
+     "status": "missing-generation-blocked"
+    },
+    {
+     "cell": 39,
+     "pitch": -60,
+     "yaw": "side-left",
+     "file": "pitch-60_side-left.png",
+     "status": "missing-generation-blocked"
+    },
+    {
+     "cell": 40,
+     "pitch": -60,
+     "yaw": "3q-front-left",
+     "file": "pitch-60_3q-front-left.png",
+     "status": "missing-generation-blocked"
+    }
+   ]
+  }
+ },
+ "attempt": {
+  "tool": "media.image_gen",
+  "character": "roxie",
+  "sheet": "15 figures, 5 yaw x 3 pitch (+60/+30/0), identity-locked to approved default front, catsuit chart layout reference only",
+  "result": "integrity_check_failed - blocked by safety check",
+  "retried": false,
+  "reworded": false,
+  "routed_around": false,
+  "sable_attempted_after_block": false
+ },
+ "catsuit_substituted": false,
+ "cells_faked": 0,
+ "next_lawful_routes": [
+  "owner-supplied default-attire turnaround sheets",
+  "a new or changed owner generation request in a later turn for the tool to decide",
+  "hand-authored Grease Pencil turnaround art from approved fronts"
+ ]
+}
