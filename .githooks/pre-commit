@@ -10,3 +10,5 @@ python3 tools/rig/no_shortcuts_gate.py \
   production/2d-parking-lot/brotherman-fla/angles-generated-v3/proof/gate-generated-fla.json || exit 1
 # Pre-render gate (owner Dec20 23:15): every repeated rule blocks builder before render.
 python3 tools/rig/precommit_gate.py || exit 1
+# clean-alpha gate (owner Dec20 23:12 CST)
+if [ -f tools/rig/clean_alpha_gate.py ]; then python3 tools/rig/clean_alpha_gate.py tools/rig || exit 1; fi

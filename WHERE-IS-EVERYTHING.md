@@ -173,3 +173,5 @@ previous cape-jones 8dir pack SUPERSEDED, approved front rig unchanged.
 - Roxie+Sable 40/40 spherical complete: `production/universal-rig-8dir/roxie-sable-complete-dec20/`
 
 - PRE-RENDER GATE (every repeated rule blocks builder before render): law `docs/PRE-RENDER-GATE-LAW.md`, registry `docs/repeated-rules-registry.json`, gate `tools/rig/pre_render_gate.py`, fixtures/proof `production/universal-rig-8dir/pre-render-gate-dec20/` Dec 20 2026.
+
+- No-shortcuts/clean-alpha law + gate: `docs/NO-SHORTCUTS-LAW.md`, `tools/rig/clean_alpha_gate.py`, extractor `tools/rig/extract_clean_alpha.py`.

@@ -304,3 +304,5 @@ previous cape-jones 8dir pack SUPERSEDED, approved front rig unchanged.
 - Roxie+Sable spherical COMPLETE Dec20 22:50 CST owner re-order: both 40/40 0 missing via approved spy catsuit exact patterns, charts/gates/videos/cells production/universal-rig-8dir/roxie-sable-complete-dec20/ ALL 8 characters now 320/320. NOT APPROVED pending verdict.
 
 - PRE-RENDER GATE LAW Dec20 23:15 CST: registry docs/repeated-rules-registry.json (33 repeated rules) + gate tools/rig/pre_render_gate.py assert_gate() before render, fail-closed manifest, pre-commit tools/rig/precommit_gate.py. Proven PASS approved BROTHERMAN v8 fixture, FAIL spherical-FLA segmentation (25 named failures)/no-pupils pupil-fill/no-manifest. Landed production/universal-rig-8dir/pre-render-gate-dec20/ NOT APPROVED pending verdict. Every builder starts with assert_gate; FAIL never shown.
+
+- NO SHORTCUTS / CLEAN ALPHA LAW Dec20 23:12 CST: shortcuts banned unless owner says "shortcut" verbatim; clean alphas only, gate tools/rig/clean_alpha_gate.py PASS before showing/landing; triangle segmentation pieces superseded, clean-alpha rebuild all characters running.
