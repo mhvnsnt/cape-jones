@@ -1,0 +1,108 @@
+{
+ "pass": false,
+ "fails": [
+  {
+   "rule": "no-shortcuts/no-segmentation-partition",
+   "fail": "extract_fla.py: banned builder method: segmentation partition cut (bone-distance/voronoi)"
+  },
+  {
+   "rule": "no-shortcuts/no-segmentation-partition",
+   "fail": "extract_fla.py: banned builder method: band/triangle/rectangle partition cut"
+  },
+  {
+   "rule": "no-shortcuts/no-segmentation-partition",
+   "fail": "extract_fla.py: banned builder method: procedural piece/prototype"
+  },
+  {
+   "rule": "approval-gate",
+   "fail": "base status 'SUPERSEDED' not APPROVED (unapproved/superseded never base)"
+  },
+  {
+   "rule": "cape-eyes-white-default",
+   "fail": "Cape Jones pupils must be false (default white eyes) or 'expression-only' variant"
+  },
+  {
+   "rule": "no-procedural-pieces",
+   "fail": "piece torso: banned source 'segmentation-partition'"
+  },
+  {
+   "rule": "no-procedural-pieces",
+   "fail": "piece torso: banned source 'segmentation-partition'"
+  },
+  {
+   "rule": "hand-anatomy-surface",
+   "fail": "hand hand_near: thumb bottom impossible (top/inside/hidden only)"
+  },
+  {
+   "rule": "hand-anatomy-surface",
+   "fail": "hand hand_near: palm/curled fronts facing camera = left hand, dorsal back required"
+  },
+  {
+   "rule": "no-duplicate-parts",
+   "fail": "role torso declared 2x (duplicate part)"
+  },
+  {
+   "rule": "no-segmentation-partition",
+   "fail": "joint wrist: socket overlap 0px < 150 (partition/band cut, no underlap)"
+  },
+  {
+   "rule": "hand-scale-canonical",
+   "fail": "hand deviation 12.0% > 3% (baby hands)"
+  },
+  {
+   "rule": "wrist-flush-jerome-standard",
+   "fail": "measurement 'wrist_overlap_px' missing (fail-closed, measured not guessed)"
+  },
+  {
+   "rule": "wrist-flush-jerome-standard",
+   "fail": "measurement 'junction_background_px' missing (fail-closed, measured not guessed)"
+  },
+  {
+   "rule": "elbow-forward",
+   "fail": "measurement 'elbow_flexion_deg' missing (fail-closed, measured not guessed)"
+  },
+  {
+   "rule": "elbow-forward",
+   "fail": "measurement 'wrist_bend_deg' missing (fail-closed, measured not guessed)"
+  },
+  {
+   "rule": "head-seated",
+   "fail": "measurement 'head_seated' missing (fail-closed, measured not guessed)"
+  },
+  {
+   "rule": "measured-not-guessed",
+   "fail": "measurement 'canonical_height_deviation_pct' missing (fail-closed, measured not guessed)"
+  },
+  {
+   "rule": "grease-pencil-dual-overlay",
+   "fail": "GP skeleton overlay missing"
+  },
+  {
+   "rule": "grease-pencil-dual-overlay",
+   "fail": "GP full overlay missing"
+  },
+  {
+   "rule": "grease-pencil-dual-overlay",
+   "fail": "GP combined overlay missing"
+  },
+  {
+   "rule": "grease-pencil-dual-overlay",
+   "fail": "skeleton_inside_body not asserted true (skeleton shifted outside body)"
+  },
+  {
+   "rule": "proof-assembled-performing",
+   "fail": "proof eye_check_sheet missing (eye-check before showing)"
+  },
+  {
+   "rule": "proof-assembled-performing",
+   "fail": "proof zoom_joints missing (eye-check before showing)"
+  },
+  {
+   "rule": "proof-assembled-performing",
+   "fail": "proof contact_sheet missing (eye-check before showing)"
+  }
+ ],
+ "warns": [],
+ "character": "cape-jones",
+ "pieces": 3
+}

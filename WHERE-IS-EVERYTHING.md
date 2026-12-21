@@ -171,3 +171,5 @@ previous cape-jones 8dir pack SUPERSEDED, approved front rig unchanged.
 - Spherical FLA pieces all characters 40 cells x15 parts clean alpha: `production/universal-rig-8dir/spherical-fla-pieces-dec20/` BROTHERMAN/Cape/Velvet/AfroBeatz/Jerome 40/40 cells 600 pieces each diff0 border0; Pantera-2D 40/40 599 (1 owed shin); Roxie/Sable 1/40 15 each, 39 cells owed generation. Defects: cape piece split, BROTHERMAN bandana level row, Pantera pants design, Chowder baked, side far-limb slivers.
 
 - Roxie+Sable 40/40 spherical complete: `production/universal-rig-8dir/roxie-sable-complete-dec20/`
+
+- PRE-RENDER GATE (every repeated rule blocks builder before render): law `docs/PRE-RENDER-GATE-LAW.md`, registry `docs/repeated-rules-registry.json`, gate `tools/rig/pre_render_gate.py`, fixtures/proof `production/universal-rig-8dir/pre-render-gate-dec20/` Dec 20 2026.

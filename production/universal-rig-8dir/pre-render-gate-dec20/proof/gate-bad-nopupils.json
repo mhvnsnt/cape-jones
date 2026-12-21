@@ -1,0 +1,14 @@
+{
+ "pass": false,
+ "fails": [
+  {
+   "rule": "no-shortcuts/no-segmentation-partition",
+   "fail": "build_rig.py: banned builder method: pupil-fill hand-tooling (place no-pupil head/eyes cleanly)"
+  },
+  {
+   "rule": "manifest",
+   "fail": "build-manifest.json missing (fail-closed: no declaration, no render)"
+  }
+ ],
+ "warns": []
+}

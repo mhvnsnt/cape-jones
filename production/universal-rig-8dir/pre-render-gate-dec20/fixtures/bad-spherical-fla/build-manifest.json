@@ -1,0 +1,61 @@
+{
+ "character": "cape-jones",
+ "direction": "level-front",
+ "base": {
+  "version": "spherical-fla",
+  "status": "SUPERSEDED"
+ },
+ "identity": {
+  "pupils": true
+ },
+ "pieces": [
+  {
+   "role": "torso",
+   "path": "../good-brotherman-v8/pieces/torso.png",
+   "source": "segmentation-partition",
+   "z": 40,
+   "place": [
+    0,
+    0
+   ]
+  },
+  {
+   "role": "torso",
+   "path": "../good-brotherman-v8/pieces/torso.png",
+   "source": "segmentation-partition",
+   "z": 41,
+   "place": [
+    0,
+    600
+   ]
+  },
+  {
+   "role": "hand_near",
+   "path": "../good-brotherman-v8/pieces/hand_far.png",
+   "source": "generated",
+   "z": 65,
+   "place": [
+    2000,
+    0
+   ],
+   "hand": {
+    "side": "right",
+    "surface": "palm",
+    "thumb": "bottom",
+    "pose": "fist"
+   }
+  }
+ ],
+ "joints": [
+  {
+   "name": "wrist",
+   "a": "torso",
+   "b": "hand_near"
+  }
+ ],
+ "measurements": {
+  "hand_scale_deviation_pct": 12.0
+ },
+ "grease_pencil": {},
+ "proof": {}
+}
