@@ -53,13 +53,15 @@ read-back + reassembled Dec 21). For V19/V20 swap in the default
 voice master from owner-vocal-v18-dec21. Wrong 69s assembly proof
 superseded. NOT APPROVED pending owner verdict.
 
-## PING Dec 21 09:50 CST — EP01 ECHO VOCAL, BEFORE-CUT AGENT LAND IT
-Owner: echo vocal/mixing/mastering must land; it came from the agent on
-the BEFORE cut (3D episode, health bars). AFTER 2D cut is NOT Episode 1.
-Checked main: landing-v19/v20 manifests claim echo at 2:02 baked in, but
-no separate echo vocal, no build_v19_scream_echo.py, no scenes-v19/v20
-README, no waveform/excerpt proof on main. Before-cut agent: land the
-echo vocal separate + builder with exact chain numbers + promised
-READMEs/proof, ping back here with commit/paths/sha256. Full ping:
-production/ep01-immortal-qombat/owner-vocal-echo-ping-dec21/PING-ECHO-VOCAL-BEFORE-CUT-AGENT.md
-NOT APPROVED pending owner verdict.
+## EP01 ECHO VOCAL LANDED (Dec 21 09:50 CST owner order)
+Echo vocal + mixing/mastering IS in the repo now:
+`production/ep01-immortal-qombat/owner-vocal-echo-dec21/`
+Single-file mp3 `EP01-Cape-Jones-ECHO-VOICE-MIXED-MASTERED-echo-from-2m02s-starts-at-title-card.mp3`
+sha256 415f27ff...e6b830, wav chunked .part-00..02 sha256
+84ef5165...b1836, 110.84s (107.84s speech + 3s echo tail).
+Dry default voice until episode 2:02 = vocal t=95.0s, echo send
+ramps in there and runs to the end. Vocal t=0 = title card fade
+27.0s, no trim/re-time. Attach: `attach_echo_vocal.py` in the
+pack, pre-VO picture/audio only, duck 0.35. For V19/V20 this
+replaces the dry default master in owner-vocal-v18-dec21.
+NOT APPROVED pending owner ear verdict.

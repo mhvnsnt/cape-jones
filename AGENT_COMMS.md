@@ -337,16 +337,15 @@ superseded. NOT APPROVED pending owner verdict.
 
 - Dec 21 02:58 CST Xbox/Steam inventory + Cape Tekken 7 shared/held extracted-decrypted material landed: docs/XBOX-STEAM-TEKKEN7-INVENTORY-DEC21.md + production/tekken7-xbox-steam-dec21/ (manifest + proof). Saved Steam + live.com sign-ins verified metadata-only; live signed-in enumeration is parent/main browser route, agent-clicked. Tekken 7 owned on Steam vil3m app 389730; held banks kin/common/dnc verified on main; GRE 58 rotsm banks + decrypted pakchunk0/1 verified; DepotDownloader selective pak pull pending Steam Mobile approval. Nothing held hostage.
 
-## Dec 21 09:49 CST — EP01 cut correction + timeline audit
-Owner: BEFORE cut (both 3D arena health bars) IS Ep1; AFTER 2D Jones vs Pantera is NOT Ep1, move reference only. Timeline = Blender headless 3D renders + Python 2D builders + ffmpeg assembly; no .blend/NLE timeline in repo. v18/v19/v20 landing folders hold chunked mp4 only — builders must land. Audit: production/ep01-immortal-qombat/timeline-audit-dec21/README.md
-
-## PING Dec 21 09:50 CST — EP01 ECHO VOCAL, BEFORE-CUT AGENT LAND IT
-Owner: echo vocal/mixing/mastering must land; it came from the agent on
-the BEFORE cut (3D episode, health bars). AFTER 2D cut is NOT Episode 1.
-Checked main: landing-v19/v20 manifests claim echo at 2:02 baked in, but
-no separate echo vocal, no build_v19_scream_echo.py, no scenes-v19/v20
-README, no waveform/excerpt proof on main. Before-cut agent: land the
-echo vocal separate + builder with exact chain numbers + promised
-READMEs/proof, ping back here with commit/paths/sha256. Full ping:
-production/ep01-immortal-qombat/owner-vocal-echo-ping-dec21/PING-ECHO-VOCAL-BEFORE-CUT-AGENT.md
-NOT APPROVED pending owner verdict.
+## EP01 ECHO VOCAL LANDED (Dec 21 09:50 CST owner order)
+Echo vocal + mixing/mastering IS in the repo now:
+`production/ep01-immortal-qombat/owner-vocal-echo-dec21/`
+Single-file mp3 `EP01-Cape-Jones-ECHO-VOICE-MIXED-MASTERED-echo-from-2m02s-starts-at-title-card.mp3`
+sha256 415f27ff...e6b830, wav chunked .part-00..02 sha256
+84ef5165...b1836, 110.84s (107.84s speech + 3s echo tail).
+Dry default voice until episode 2:02 = vocal t=95.0s, echo send
+ramps in there and runs to the end. Vocal t=0 = title card fade
+27.0s, no trim/re-time. Attach: `attach_echo_vocal.py` in the
+pack, pre-VO picture/audio only, duck 0.35. For V19/V20 this
+replaces the dry default master in owner-vocal-v18-dec21.
+NOT APPROVED pending owner ear verdict.
