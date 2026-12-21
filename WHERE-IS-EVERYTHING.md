@@ -325,3 +325,5 @@ NOT APPROVED pending owner verdict.
 - Roxie/Sable Flow default40 batch+slice/gate: `production/universal-rig-8dir/roxie-sable-flow-dec21/README.md`
 
 - Roxie/Sable Flow downloaded sheets sliced+gate FAIL+report+v2 prompts: `production/universal-rig-8dir/roxie-sable-flow-dec21/downloaded-sliced-dec21/`
+
+- Roxie/Sable Flow/Gemini v2 sheets sliced+eye gate FAIL+report: `production/universal-rig-8dir/roxie-sable-flow-dec21/v2-eye-gate-dec21/`
