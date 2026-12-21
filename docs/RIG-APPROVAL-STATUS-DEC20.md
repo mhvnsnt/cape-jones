@@ -103,3 +103,5 @@ Jerome rig v1/v2 render; dancers rig v3/v4; cold-open upgraded cut
 - Ep1 audit docs/story/EP01-APPROVED-CUTS-AUDIT-DEC20.md, next-scene proof pending verdict.
 
 - BROTHERMAN angles-generated-v3 side generated FLA pieces (generated exploded sheet torso/pelvis/arm/forearm/fist/thigh, gate PASS, no-shortcuts gate PASS): NOT APPROVED pending owner verdict Dec 20 2026 17:50 CST. Angles-clean-v2 side procedural/painted pieces superseded. Approved v16 front remains default.
+
+- Ep01 fight pose APPROVED PERFECT Dec20 18:11 CST (far-foot flip 396449573599 + near-foot clean 810c044fc8e5 going forward); pre-flip/cropped-toe NOT APPROVED. Detail: production/ep01-immortal-qombat/next-scene-proof-dec20/APPROVED-FIGHT-POSE.md

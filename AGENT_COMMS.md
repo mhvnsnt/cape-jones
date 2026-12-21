@@ -175,3 +175,6 @@ Owner caught square crop cutting near toe (foot closest to Pantera). Root cause 
 
 ## 2026-12-20 17:53 CST - EP01 FAR FOOT FLIPPED ON AXIS
 Owner: flip only foot furthest from Pantera, shin/hip/upper leg exact, every frame, nothing else moves. Done rig-piece leg_L foot mirrored around ankle axis, shin identical gate, same 8s proof re-rendered production/ep01-immortal-qombat/next-scene-proof-dec20/far-foot-flip/ NOT APPROVED pending verdict.
+
+## 2026-12-20 18:11 CST - EP01 FIGHT POSE APPROVED PERFECT
+Far-foot-flipped arena arrival is approved fight/limb pose standard; pre-flip and cropped-toe renders NOT APPROVED/superseded. Why/defects/fixes: production/ep01-immortal-qombat/next-scene-proof-dec20/APPROVED-FIGHT-POSE.md. Near-foot clean piece applies going forward. No regression.

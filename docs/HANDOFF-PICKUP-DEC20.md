@@ -31,3 +31,6 @@ Sable elbow + this handoff + AGENT_COMMS ping same session.
 
 ## EP01 PICKUP Dec20 17:49 CST
 See docs/story/EP01-APPROVED-CUTS-AUDIT-DEC20.md for most approved parts, disapproved v4, separate episodes, ranked next. Next-scene proof in production/ep01-immortal-qombat/next-scene-proof-dec20/ pending verdict. Arms-front law approved all rigs.
+
+## Ep01 approved fight pose (Dec20 18:11 CST)
+Use far-foot-flip proof + nearfoot-clean-fix piece only; see production/ep01-immortal-qombat/next-scene-proof-dec20/APPROVED-FIGHT-POSE.md for why/defects/fixes. Pre-flip/cropped-toe = NOT APPROVED.
