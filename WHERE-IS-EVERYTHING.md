@@ -202,3 +202,14 @@ voice master from owner-vocal-v18-dec21. Wrong 69s assembly proof
 superseded. NOT APPROVED pending owner verdict.
 
 - Xbox/Steam inventory + Tekken 7 held material Dec 21: `docs/XBOX-STEAM-TEKKEN7-INVENTORY-DEC21.md`, pack `production/tekken7-xbox-steam-dec21/` (manifest.json, proof stills + dnc-on-Pantera video). Banks: `production/animation/banks/` kinrotsm.arc/common.arc/dncrotsm.arc.
+
+## PING Dec 21 09:50 CST — EP01 ECHO VOCAL, BEFORE-CUT AGENT LAND IT
+Owner: echo vocal/mixing/mastering must land; it came from the agent on
+the BEFORE cut (3D episode, health bars). AFTER 2D cut is NOT Episode 1.
+Checked main: landing-v19/v20 manifests claim echo at 2:02 baked in, but
+no separate echo vocal, no build_v19_scream_echo.py, no scenes-v19/v20
+README, no waveform/excerpt proof on main. Before-cut agent: land the
+echo vocal separate + builder with exact chain numbers + promised
+READMEs/proof, ping back here with commit/paths/sha256. Full ping:
+production/ep01-immortal-qombat/owner-vocal-echo-ping-dec21/PING-ECHO-VOCAL-BEFORE-CUT-AGENT.md
+NOT APPROVED pending owner verdict.

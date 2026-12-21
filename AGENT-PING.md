@@ -52,3 +52,14 @@ Dec 20 master sha 25cee50e, sha256 file 1727162d...e3d3 verified
 read-back + reassembled Dec 21). For V19/V20 swap in the default
 voice master from owner-vocal-v18-dec21. Wrong 69s assembly proof
 superseded. NOT APPROVED pending owner verdict.
+
+## PING Dec 21 09:50 CST — EP01 ECHO VOCAL, BEFORE-CUT AGENT LAND IT
+Owner: echo vocal/mixing/mastering must land; it came from the agent on
+the BEFORE cut (3D episode, health bars). AFTER 2D cut is NOT Episode 1.
+Checked main: landing-v19/v20 manifests claim echo at 2:02 baked in, but
+no separate echo vocal, no build_v19_scream_echo.py, no scenes-v19/v20
+README, no waveform/excerpt proof on main. Before-cut agent: land the
+echo vocal separate + builder with exact chain numbers + promised
+READMEs/proof, ping back here with commit/paths/sha256. Full ping:
+production/ep01-immortal-qombat/owner-vocal-echo-ping-dec21/PING-ECHO-VOCAL-BEFORE-CUT-AGENT.md
+NOT APPROVED pending owner verdict.

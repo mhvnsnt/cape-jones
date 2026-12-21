@@ -339,3 +339,14 @@ superseded. NOT APPROVED pending owner verdict.
 
 ## Dec 21 09:49 CST — EP01 cut correction + timeline audit
 Owner: BEFORE cut (both 3D arena health bars) IS Ep1; AFTER 2D Jones vs Pantera is NOT Ep1, move reference only. Timeline = Blender headless 3D renders + Python 2D builders + ffmpeg assembly; no .blend/NLE timeline in repo. v18/v19/v20 landing folders hold chunked mp4 only — builders must land. Audit: production/ep01-immortal-qombat/timeline-audit-dec21/README.md
+
+## PING Dec 21 09:50 CST — EP01 ECHO VOCAL, BEFORE-CUT AGENT LAND IT
+Owner: echo vocal/mixing/mastering must land; it came from the agent on
+the BEFORE cut (3D episode, health bars). AFTER 2D cut is NOT Episode 1.
+Checked main: landing-v19/v20 manifests claim echo at 2:02 baked in, but
+no separate echo vocal, no build_v19_scream_echo.py, no scenes-v19/v20
+README, no waveform/excerpt proof on main. Before-cut agent: land the
+echo vocal separate + builder with exact chain numbers + promised
+READMEs/proof, ping back here with commit/paths/sha256. Full ping:
+production/ep01-immortal-qombat/owner-vocal-echo-ping-dec21/PING-ECHO-VOCAL-BEFORE-CUT-AGENT.md
+NOT APPROVED pending owner verdict.
