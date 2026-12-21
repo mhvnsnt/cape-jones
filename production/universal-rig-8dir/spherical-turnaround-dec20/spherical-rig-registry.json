@@ -1,0 +1,94 @@
+{
+ "standard": "full-spherical-turnaround-v1",
+ "owner_order": "2026-12-20 20:35 CST",
+ "grid": {
+  "yaw_deg": [
+   0,
+   45,
+   90,
+   135,
+   180,
+   225,
+   270,
+   315
+  ],
+  "yaw_names": [
+   "front",
+   "3Q-front-R",
+   "side-R",
+   "3Q-back-R",
+   "back",
+   "3Q-back-L",
+   "side-L",
+   "3Q-front-L"
+  ],
+  "pitch_deg": [
+   60,
+   30,
+   0,
+   -30,
+   -60
+  ],
+  "cells_per_character": 40,
+  "master_dial": "(yaw,pitch) drawing substitution swaps whole body+head+shoulders+cape together; head-only on static front body FAILS gate",
+  "interpolation": "deformer/peg blend between adjacent cells only; never runtime negative scale; opposite yaw = baked vertical-axis mirror with anatomy re-eye-check + text restored"
+ },
+ "per_cell": [
+  "whole-figure generated/existing reference eye-checked standalone",
+  "DWPose 133pt landmarks computed",
+  "GP color overlay skeleton+full+combined (cyan outline,magenta inner,blue shadow,orange highlight,green medial,red bones,yellow joints,lime face)",
+  "similarity-only normalization height1400 baseline1460",
+  "clean shaped alpha border0 no square crop/window",
+  "arms-front layer law; cape top layer back-facing; back-of-fist dorsal surface"
+ ],
+ "swap_libraries": {
+  "head_chart": "8 yaw x 5 pitch head units on neck pivot, look up/down/level",
+  "expressions": "brows/eyes/mouth A-G/X per yaw-pitch family",
+  "hands": "back/palm/side per hand, thumb top/inside",
+  "outfits": "same pivot/scale/z, Chowder texture dancers",
+  "cape_jones_eyes": "90% white default, pupils expression swap only"
+ },
+ "characters": {
+  "cape-jones": {
+   "level_row": "measured 8dir held, pupils version perfect owner 20:23, no-pupils lane",
+   "pitch_rows": "generated sheet dec20 proof, NOT APPROVED"
+  },
+  "brotherman": {
+   "level_row": "front v16 + side-right v8 APPROVED perfect, measured 8dir held",
+   "pitch_rows": "generated sheet dec20 proof, NOT APPROVED, defect: pink bandana missing in pitch sheet, regenerate identity-locked before cutting"
+  },
+  "velvet": {
+   "level_row": "golden front APPROVED PERFECT, cast 8dir lane in progress",
+   "pitch_rows": "owed"
+  },
+  "roxie": {
+   "level_row": "golden front APPROVED PERFECT, cast 8dir lane in progress",
+   "pitch_rows": "owed"
+  },
+  "sable": {
+   "level_row": "only rig APPROVED PERFECT, cast 8dir lane in progress",
+   "pitch_rows": "owed"
+  },
+  "afrobeatz": {
+   "level_row": "v7 front APPROVED, cast 8dir lane in progress",
+   "pitch_rows": "owed"
+  },
+  "jerome": {
+   "level_row": "v3 front NOT APPROVED, cast 8dir lane in progress",
+   "pitch_rows": "owed after front verdict"
+  },
+  "pantera": {
+   "level_row": "3D show default; 2D fun rig attires cast lane in progress",
+   "pitch_rows": "owed 2D only, 3D stays 3D"
+  }
+ },
+ "gate": [
+  "border alpha 0 every cell",
+  "landmarks inside silhouette visibility>=0.3 or rejected",
+  "limb segment normalized length deviation target <=5% (forearm rebuild owed ~20%)",
+  "white alpha holes arm/shirt palm/fingers = FAIL clean full alpha",
+  "skeleton inside body, shifted skeleton FAILS",
+  "no procedural/pill/painted pieces, generated FLA only"
+ ],
+ "status": "NOT APPROVED pending owner verdict"
+}
