@@ -165,3 +165,5 @@ previous cape-jones 8dir pack SUPERSEDED, approved front rig unchanged.
 - Spherical 40-cell cast packs (8 yaw x 5 pitch, 242/320): `production/universal-rig-8dir/spherical-40-dec20/`
 
 - Full spherical all characters (40-cell counts/gates/charts/videos/registries): `production/universal-rig-8dir/spherical-all-characters-dec20/`
+
+- Pantera exact pants design + all Western Heart attire 8-angle sheets: `production/universal-rig-8dir/pantera-attires-dec20/`

@@ -161,3 +161,5 @@ previous cape-jones 8dir pack SUPERSEDED, approved front rig unchanged.
 - BROTHERMAN universal-8dir-v2 8-direction rig (Dec20 19:41 CST): v1 REJECTED by owner as slop, SUPERSEDED. Front v16 APPROVED, side-right v8 APPROVED perfect, both unchanged; 3Q-front-right/back clean existing whole figures, 3Q-back-right generated whole-figure reference, left dirs baked vertical-axis mirrors (text readable) — all new dirs NOT APPROVED pending owner verdict.
 
 - Cape Jones measured turntable WITH PUPILS: APPROVED PERFECT owner Dec20 20:23 CST (expression variant). No-pupils articulated 8-dir rig: NOT APPROVED pending verdict. Path production/universal-rig-8dir/cape-jones-nopupils-rig-dec20/
+
+- Pantera classic fixed (exact panther thigh design) + 6 Western Heart attire 8-angle sheets Dec20 20:49: NOT APPROVED pending verdict (production/universal-rig-8dir/pantera-attires-dec20/). Other cast 8-dir packs APPROVED Dec20 20:49 CST.
