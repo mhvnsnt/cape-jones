@@ -149,3 +149,5 @@ previous cape-jones 8dir pack SUPERSEDED, approved front rig unchanged.
 - Industry measured rig pipeline (DWPose landmarks, computed GP overlays, corrected normalized 8-dir BROTHERMAN+Cape, gate, Cape white-eyes law): `production/universal-rig-8dir/measured-pipeline-dec20/`
 
 - GP color standard + Gumball/Foster swap registry: `production/universal-rig-8dir/gp-color-standard-dec20/`
+
+- BROTHERMAN turnable rig manifest+proof (where rig is, honest movable state): `production/2d-parking-lot/brotherman-fla/turnable-rig-dec20/`
