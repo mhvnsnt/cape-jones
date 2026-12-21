@@ -177,3 +177,5 @@ previous cape-jones 8dir pack SUPERSEDED, approved front rig unchanged.
 - No-shortcuts/clean-alpha law + gate: `docs/NO-SHORTCUTS-LAW.md`, `tools/rig/clean_alpha_gate.py`, extractor `tools/rig/extract_clean_alpha.py`.
 
 - Default attire fix + Cape white eyes (charts/gates/cells): `production/universal-rig-8dir/default-attire-fix-dec20/`; law `docs/DEFAULT-ATTIRE-WHITE-EYES-LAW.md`
+
+- BROTHERMAN V8 GATED FIGHT (first build gated before render, guard/jab/flex): `production/universal-rig-8dir/brotherman-v8-gated-fight-dec20/` builder build_gated_fight.py, builds/<key>/ manifests+pieces, renders/brotherman-v8-gated-fight-proof.mp4 Dec 20 2026.
