@@ -1,0 +1,277 @@
+{
+ "system": "universal-8-direction-rig",
+ "version": "2026-12-20",
+ "status": "NOT APPROVED pending owner verdict",
+ "directions_order": [
+  "front",
+  "3q-front-right",
+  "side-right",
+  "3q-back-right",
+  "back",
+  "3q-back-left",
+  "side-left",
+  "3q-front-left"
+ ],
+ "mirror_rule": "bake mirrored pieces across vertical axis; near/far swap; hand anatomy re-eye-check; never runtime negative scale",
+ "characters": {
+  "cape-jones": {
+   "directions": {
+    "front": {
+     "status": "approved-source",
+     "source": "approved front rig assembly (duet sliced pieces)",
+     "size": [
+      490,
+      1073
+     ],
+     "border_alpha_max": 0,
+     "sha256_16": "4c1a1ad089185e1c"
+    },
+    "3q-front-right": {
+     "status": "filled-not-approved",
+     "source": "baked mirror of 3q-front-left",
+     "size": [
+      448,
+      1073
+     ],
+     "border_alpha_max": 0,
+     "sha256_16": "d4f293c7fa3c49f4"
+    },
+    "side-right": {
+     "status": "filled-not-approved",
+     "source": "generated FLA sheet from approved front reference, magenta-key clean alpha",
+     "size": [
+      264,
+      1073
+     ],
+     "border_alpha_max": 0,
+     "sha256_16": "d658728fc98ad2e4"
+    },
+    "3q-back-right": {
+     "status": "filled-not-approved",
+     "source": "generated FLA sheet from approved front reference, magenta-key clean alpha",
+     "size": [
+      488,
+      1073
+     ],
+     "border_alpha_max": 0,
+     "sha256_16": "2531c957939c7515"
+    },
+    "back": {
+     "status": "filled-not-approved",
+     "source": "generated FLA sheet from approved front reference, magenta-key clean alpha",
+     "size": [
+      493,
+      1073
+     ],
+     "border_alpha_max": 0,
+     "sha256_16": "fba5b3558bf88d8e"
+    },
+    "3q-back-left": {
+     "status": "filled-not-approved",
+     "source": "baked mirror of 3q-back-right",
+     "size": [
+      488,
+      1073
+     ],
+     "border_alpha_max": 0,
+     "sha256_16": "62be039b5ae6591d"
+    },
+    "side-left": {
+     "status": "filled-not-approved",
+     "source": "baked mirror of side-right",
+     "size": [
+      264,
+      1073
+     ],
+     "border_alpha_max": 0,
+     "sha256_16": "1e76bc106fc92dfc"
+    },
+    "3q-front-left": {
+     "status": "filled-not-approved",
+     "source": "generated FLA sheet from approved front reference, magenta-key clean alpha",
+     "size": [
+      448,
+      1073
+     ],
+     "border_alpha_max": 0,
+     "sha256_16": "dc78731d4a844af5"
+    }
+   },
+   "note": "8 slots filled Dec20 pack production/universal-rig-8dir/cape-jones/, NOT APPROVED. Defects: 3q-back angle ~15deg + cape tucked (regenerate), generated cowl near-black vs approved purple, back belt-plate cleanup + grey fists."
+  },
+  "brotherman": {
+   "directions": {
+    "front": {
+     "status": "approved v16"
+    },
+    "3q-front-right": {
+     "status": "missing"
+    },
+    "side-right": {
+     "status": "approved-perfect v8 (side; facing per parent lane)"
+    },
+    "3q-back-right": {
+     "status": "missing"
+    },
+    "back": {
+     "status": "missing"
+    },
+    "3q-back-left": {
+     "status": "missing"
+    },
+    "side-left": {
+     "status": "missing"
+    },
+    "3q-front-left": {
+     "status": "missing"
+    }
+   },
+   "note": "front v16 APPROVED; side v8 APPROVED PERFECT owner Dec20 19:25 CST; other directions parent lane (cape-universal-8dir-dec20), not in this pack."
+  },
+  "velvet": {
+   "directions": {
+    "front": {
+     "status": "approved-perfect golden front"
+    },
+    "3q-front-right": {
+     "status": "missing"
+    },
+    "side-right": {
+     "status": "missing"
+    },
+    "3q-back-right": {
+     "status": "missing"
+    },
+    "back": {
+     "status": "missing"
+    },
+    "3q-back-left": {
+     "status": "missing"
+    },
+    "side-left": {
+     "status": "missing"
+    },
+    "3q-front-left": {
+     "status": "missing"
+    }
+   },
+   "note": "7 directions missing: generate side/3q/back FLA from golden front, bake mirrors. Chowder moving texture + arms-front law apply."
+  },
+  "roxie": {
+   "directions": {
+    "front": {
+     "status": "approved-perfect golden front"
+    },
+    "3q-front-right": {
+     "status": "missing"
+    },
+    "side-right": {
+     "status": "missing"
+    },
+    "3q-back-right": {
+     "status": "missing"
+    },
+    "back": {
+     "status": "missing"
+    },
+    "3q-back-left": {
+     "status": "missing"
+    },
+    "side-left": {
+     "status": "missing"
+    },
+    "3q-front-left": {
+     "status": "missing"
+    }
+   },
+   "note": "7 directions missing: generate side/3q/back FLA from golden front, bake mirrors. Chowder moving texture + arms-front law apply."
+  },
+  "sable": {
+   "directions": {
+    "front": {
+     "status": "approved golden front (only rig)"
+    },
+    "3q-front-right": {
+     "status": "missing"
+    },
+    "side-right": {
+     "status": "missing"
+    },
+    "3q-back-right": {
+     "status": "missing"
+    },
+    "back": {
+     "status": "missing"
+    },
+    "3q-back-left": {
+     "status": "missing"
+    },
+    "side-left": {
+     "status": "missing"
+    },
+    "3q-front-left": {
+     "status": "missing"
+    }
+   },
+   "note": "7 directions missing: generate side/3q/back FLA from golden front, bake mirrors. Chowder pattern scale/movement default applies."
+  },
+  "afrobeatz": {
+   "directions": {
+    "front": {
+     "status": "approved v7 front"
+    },
+    "3q-front-right": {
+     "status": "missing"
+    },
+    "side-right": {
+     "status": "missing"
+    },
+    "3q-back-right": {
+     "status": "missing"
+    },
+    "back": {
+     "status": "missing"
+    },
+    "3q-back-left": {
+     "status": "missing"
+    },
+    "side-left": {
+     "status": "missing"
+    },
+    "3q-front-left": {
+     "status": "missing"
+    }
+   },
+   "note": "7 directions missing: generate from v7 front; chain+blade every direction; wrist standard applies."
+  },
+  "jerome": {
+   "directions": {
+    "front": {
+     "status": "front v3 NOT APPROVED pending verdict"
+    },
+    "3q-front-right": {
+     "status": "missing"
+    },
+    "side-right": {
+     "status": "missing"
+    },
+    "3q-back-right": {
+     "status": "missing"
+    },
+    "back": {
+     "status": "missing"
+    },
+    "3q-back-left": {
+     "status": "missing"
+    },
+    "side-left": {
+     "status": "missing"
+    },
+    "3q-front-left": {
+     "status": "missing"
+    }
+   },
+   "note": "7 directions missing; generate after front verdict. No-crop-window law + wrist standard apply."
+  }
+ }
+}

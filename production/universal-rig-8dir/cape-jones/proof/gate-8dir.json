@@ -1,0 +1,523 @@
+{
+ "front": {
+  "size": [
+   490,
+   1073
+  ],
+  "border_alpha_max": 0,
+  "opaque_px": 342241,
+  "sha256": "4c1a1ad089185e1c",
+  "source": "approved front rig assembly (duet sliced pieces)",
+  "landmarks": {
+   "head": [
+    245,
+    82
+   ],
+   "neck": [
+    245,
+    177
+   ],
+   "shL": [
+    59,
+    219
+   ],
+   "shR": [
+    431,
+    219
+   ],
+   "elL": [
+    29,
+    410
+   ],
+   "elR": [
+    461,
+    410
+   ],
+   "wrL": [
+    41,
+    589
+   ],
+   "wrR": [
+    449,
+    589
+   ],
+   "hipL": [
+    143,
+    536
+   ],
+   "hipR": [
+    347,
+    536
+   ],
+   "knL": [
+    131,
+    769
+   ],
+   "knR": [
+    359,
+    769
+   ],
+   "anL": [
+    125,
+    1012
+   ],
+   "anR": [
+    365,
+    1012
+   ],
+   "pelvis": [
+    245,
+    536
+   ]
+  }
+ },
+ "3q-front-right": {
+  "size": [
+   448,
+   1073
+  ],
+  "border_alpha_max": 0,
+  "opaque_px": 292229,
+  "sha256": "d4f293c7fa3c49f4",
+  "source": "baked mirror of 3q-front-left",
+  "landmarks": {
+   "head": [
+    224,
+    82
+   ],
+   "neck": [
+    224,
+    177
+   ],
+   "shL": [
+    38,
+    219
+   ],
+   "shR": [
+    410,
+    219
+   ],
+   "elL": [
+    8,
+    410
+   ],
+   "elR": [
+    440,
+    410
+   ],
+   "wrL": [
+    20,
+    589
+   ],
+   "wrR": [
+    428,
+    589
+   ],
+   "hipL": [
+    122,
+    536
+   ],
+   "hipR": [
+    326,
+    536
+   ],
+   "knL": [
+    110,
+    769
+   ],
+   "knR": [
+    338,
+    769
+   ],
+   "anL": [
+    104,
+    1012
+   ],
+   "anR": [
+    344,
+    1012
+   ],
+   "pelvis": [
+    224,
+    536
+   ]
+  }
+ },
+ "side-right": {
+  "size": [
+   264,
+   1073
+  ],
+  "border_alpha_max": 0,
+  "opaque_px": 181632,
+  "sha256": "d658728fc98ad2e4",
+  "source": "generated FLA sheet from approved front reference, magenta-key clean alpha",
+  "landmarks": {
+   "head": [
+    162,
+    82
+   ],
+   "neck": [
+    138,
+    177
+   ],
+   "shoulder": [
+    132,
+    219
+   ],
+   "elbow": [
+    126,
+    410
+   ],
+   "wrist": [
+    138,
+    589
+   ],
+   "hip": [
+    126,
+    536
+   ],
+   "knee": [
+    147,
+    769
+   ],
+   "ankle": [
+    138,
+    1012
+   ]
+  }
+ },
+ "3q-back-right": {
+  "size": [
+   488,
+   1073
+  ],
+  "border_alpha_max": 0,
+  "opaque_px": 263774,
+  "sha256": "2531c957939c7515",
+  "source": "generated FLA sheet from approved front reference, magenta-key clean alpha",
+  "landmarks": {
+   "head": [
+    244,
+    82
+   ],
+   "neck": [
+    244,
+    177
+   ],
+   "shL": [
+    58,
+    219
+   ],
+   "shR": [
+    430,
+    219
+   ],
+   "elL": [
+    28,
+    410
+   ],
+   "elR": [
+    460,
+    410
+   ],
+   "wrL": [
+    40,
+    589
+   ],
+   "wrR": [
+    448,
+    589
+   ],
+   "hipL": [
+    142,
+    536
+   ],
+   "hipR": [
+    346,
+    536
+   ],
+   "knL": [
+    130,
+    769
+   ],
+   "knR": [
+    358,
+    769
+   ],
+   "anL": [
+    124,
+    1012
+   ],
+   "anR": [
+    364,
+    1012
+   ],
+   "pelvis": [
+    244,
+    536
+   ]
+  }
+ },
+ "back": {
+  "size": [
+   493,
+   1073
+  ],
+  "border_alpha_max": 0,
+  "opaque_px": 340114,
+  "sha256": "fba5b3558bf88d8e",
+  "source": "generated FLA sheet from approved front reference, magenta-key clean alpha",
+  "landmarks": {
+   "head": [
+    246,
+    82
+   ],
+   "neck": [
+    246,
+    177
+   ],
+   "shL": [
+    60,
+    219
+   ],
+   "shR": [
+    432,
+    219
+   ],
+   "elL": [
+    30,
+    410
+   ],
+   "elR": [
+    462,
+    410
+   ],
+   "wrL": [
+    42,
+    589
+   ],
+   "wrR": [
+    450,
+    589
+   ],
+   "hipL": [
+    144,
+    536
+   ],
+   "hipR": [
+    348,
+    536
+   ],
+   "knL": [
+    132,
+    769
+   ],
+   "knR": [
+    360,
+    769
+   ],
+   "anL": [
+    126,
+    1012
+   ],
+   "anR": [
+    366,
+    1012
+   ],
+   "pelvis": [
+    246,
+    536
+   ]
+  }
+ },
+ "3q-back-left": {
+  "size": [
+   488,
+   1073
+  ],
+  "border_alpha_max": 0,
+  "opaque_px": 263774,
+  "sha256": "62be039b5ae6591d",
+  "source": "baked mirror of 3q-back-right",
+  "landmarks": {
+   "head": [
+    244,
+    82
+   ],
+   "neck": [
+    244,
+    177
+   ],
+   "shL": [
+    58,
+    219
+   ],
+   "shR": [
+    430,
+    219
+   ],
+   "elL": [
+    28,
+    410
+   ],
+   "elR": [
+    460,
+    410
+   ],
+   "wrL": [
+    40,
+    589
+   ],
+   "wrR": [
+    448,
+    589
+   ],
+   "hipL": [
+    142,
+    536
+   ],
+   "hipR": [
+    346,
+    536
+   ],
+   "knL": [
+    130,
+    769
+   ],
+   "knR": [
+    358,
+    769
+   ],
+   "anL": [
+    124,
+    1012
+   ],
+   "anR": [
+    364,
+    1012
+   ],
+   "pelvis": [
+    244,
+    536
+   ]
+  }
+ },
+ "side-left": {
+  "size": [
+   264,
+   1073
+  ],
+  "border_alpha_max": 0,
+  "opaque_px": 181632,
+  "sha256": "1e76bc106fc92dfc",
+  "source": "baked mirror of side-right",
+  "landmarks": {
+   "head": [
+    102,
+    82
+   ],
+   "neck": [
+    126,
+    177
+   ],
+   "shoulder": [
+    132,
+    219
+   ],
+   "elbow": [
+    138,
+    410
+   ],
+   "wrist": [
+    126,
+    589
+   ],
+   "hip": [
+    138,
+    536
+   ],
+   "knee": [
+    117,
+    769
+   ],
+   "ankle": [
+    126,
+    1012
+   ]
+  }
+ },
+ "3q-front-left": {
+  "size": [
+   448,
+   1073
+  ],
+  "border_alpha_max": 0,
+  "opaque_px": 292229,
+  "sha256": "dc78731d4a844af5",
+  "source": "generated FLA sheet from approved front reference, magenta-key clean alpha",
+  "landmarks": {
+   "head": [
+    224,
+    82
+   ],
+   "neck": [
+    224,
+    177
+   ],
+   "shL": [
+    38,
+    219
+   ],
+   "shR": [
+    410,
+    219
+   ],
+   "elL": [
+    8,
+    410
+   ],
+   "elR": [
+    440,
+    410
+   ],
+   "wrL": [
+    20,
+    589
+   ],
+   "wrR": [
+    428,
+    589
+   ],
+   "hipL": [
+    122,
+    536
+   ],
+   "hipR": [
+    326,
+    536
+   ],
+   "knL": [
+    110,
+    769
+   ],
+   "knR": [
+    338,
+    769
+   ],
+   "anL": [
+    104,
+    1012
+   ],
+   "anR": [
+    344,
+    1012
+   ],
+   "pelvis": [
+    224,
+    536
+   ]
+  }
+ },
+ "back_belt_plate_cleanup_px": 29232
+}

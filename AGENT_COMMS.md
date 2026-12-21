@@ -230,3 +230,19 @@ Cold-open v4 video NOT in repo/machine and DISAPPROVED, never build on it. Long 
 - BROTHERMAN side angles-right-hand-v7 Dec20 18:55 CST: owner caught v6 near hand STILL left (thumb underneath/bottom) and head layer above near arm in arm_up. V7 fresh generated RIGHT back-of-fist thumb along TOP, pinky side BOTTOM, no thumb below; layer gated far LEFT arm z13-16 beneath head z60 beneath near RIGHT arm z64-66, hand under tape. Knees/tank/tape kept, gate PASS. NOT APPROVED pending verdict, v6 superseded, approved v16 front unchanged. Path production/2d-parking-lot/brotherman-fla/angles-right-hand-v7/
 
 - BROTHERMAN side angles-back-fist-v8 Dec20 19:17 CST: owner caught v7 near hand STILL palm-side (inner palm + curled finger fronts = LEFT hand, thumb-top/pinky-bottom did not fix surface). V8 fresh generated DORSAL BACK of RIGHT fist eye-checked standalone BEFORE attach (proof/hand-near-piece-eye-check.jpg): tendon lines, knuckles index-top to pinky-bottom, NO palm, NO curled fingers, thumb hidden. Knees/tank/tape/layers kept, gate PASS. NOT APPROVED pending verdict, v7 superseded, approved v16 front unchanged. Path production/2d-parking-lot/brotherman-fla/angles-back-fist-v8/
+
+## Dec 20 2026 19:25 CST — universal 8-direction rig (cast lane)
+Owner verbatim (relayed): BROTHERMAN side v8 perfect approved; wants same rig
+facing other direction (mirror across vertical axis), back rig, approved front,
+both sides, 3/4 front/back both directions = 8 directions on ONE universal rig
+like Gumball/Foster's, for BROTHERMAN, Cape Jones and all other characters,
+industry mapping/targeting, automatic computing, Grease Pencil, accurate first
+time, push approved.
+Landed: docs/UNIVERSAL-8-DIRECTION-RIG.md + docs/universal-8dir-registry.json +
+production/universal-rig-8dir/cape-jones/ (8 directions, GP skeleton/full/
+combined overlays, contact sheet, turntable, gate). Status NOT APPROVED pending
+verdict; approved source rigs unchanged. Defects named in spec: Jones 3q-back
+angle/cape tucked (regenerate), generated cowl near-black vs approved purple,
+back belt-plate cleanup. Velvet/Roxie/Sable/AfroBeatz front-only approved,
+7 directions missing each; Jerome front pending verdict, 7 missing.
+BROTHERMAN directions are parent lane, untouched here.

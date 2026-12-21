@@ -101,3 +101,19 @@ contents API. A truncated tree listing is not proof of absence.
 - BROTHERMAN side RIGHT-HAND rig v7 (near RIGHT back-of-fist thumb TOP pinky BOTTOM, far LEFT hand, near arm above head far arm beneath head, zoom gate PASS): `production/2d-parking-lot/brotherman-fla/angles-right-hand-v7/` proof `renders/brotherman-side-v7-right-hand-proof.mp4` NOT APPROVED pending verdict Dec 20 2026. V6 superseded (left hand thumb underneath, head over near arm).
 
 - BROTHERMAN side BACK-OF-FIST rig v8 (near RIGHT dorsal back fist no palm/no curled fingers/thumb hidden, eye-checked before attach, near arm above head far beneath, zoom gate PASS): `production/2d-parking-lot/brotherman-fla/angles-back-fist-v8/` proof `renders/brotherman-side-v8-back-fist-proof.mp4` NOT APPROVED pending verdict Dec 20 2026. V7 superseded (palm-side left hand).
+
+## Dec 20 2026 19:25 CST — universal 8-direction rig (cast lane)
+Owner verbatim (relayed): BROTHERMAN side v8 perfect approved; wants same rig
+facing other direction (mirror across vertical axis), back rig, approved front,
+both sides, 3/4 front/back both directions = 8 directions on ONE universal rig
+like Gumball/Foster's, for BROTHERMAN, Cape Jones and all other characters,
+industry mapping/targeting, automatic computing, Grease Pencil, accurate first
+time, push approved.
+Landed: docs/UNIVERSAL-8-DIRECTION-RIG.md + docs/universal-8dir-registry.json +
+production/universal-rig-8dir/cape-jones/ (8 directions, GP skeleton/full/
+combined overlays, contact sheet, turntable, gate). Status NOT APPROVED pending
+verdict; approved source rigs unchanged. Defects named in spec: Jones 3q-back
+angle/cape tucked (regenerate), generated cowl near-black vs approved purple,
+back belt-plate cleanup. Velvet/Roxie/Sable/AfroBeatz front-only approved,
+7 directions missing each; Jerome front pending verdict, 7 missing.
+BROTHERMAN directions are parent lane, untouched here.
