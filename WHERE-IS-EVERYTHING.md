@@ -215,3 +215,22 @@ ramps in there and runs to the end. Vocal t=0 = title card fade
 pack, pre-VO picture/audio only, duck 0.35. For V19/V20 this
 replaces the dry default master in owner-vocal-v18-dec21.
 NOT APPROVED pending owner ear verdict.
+
+## EP01 TIMELINE + BUILDER LANDED (Dec 21 10:51 CST owner yes)
+Openable Blender Video Sequencer timeline for Episode 1 is in the repo:
+`production/ep01-immortal-qombat/timeline-dec21/`
+- `EP01-V18-timeline.blend` (24fps, 1280x720, sha256 fa05c2b4013b...)
+  Picture split at measured cuts 0 / 17.04 / 19.04 / 81.04 / 130.04 /
+  134.88s: cold open house, mask close-up, purple room, BOTH-3D temple
+  fight with health bars, IMMORTAL QOMBAT title. Echo vocal strip at
+  27.0s (dry to 2:02, echo to end), V18 baked audio muted reference so
+  nothing stacks. Markers: vocal in, fight in, echo in, title card.
+- `build_ep01_timeline.py` rebuilds it; `contact.jpg` eye-check frames;
+  `SHA256.txt` hashes; `land.py` re-lands/verifies.
+- The 2D-rig Cape vs Pantera cut is NOT in here and is NOT Episode 1
+  (owner correction Dec 21 09:49 CST). Before/both-3D cut is the episode.
+- Media referenced not packed; relink from landing-v18/ and
+  owner-vocal-echo-dec21/ (see README in the pack).
+- Still owed: v18/v19/v20 builder scripts and the saved .blend of the
+  3D arena fight scene itself. This timeline is the edit, not the scene.
+NOT APPROVED pending owner verdict.
