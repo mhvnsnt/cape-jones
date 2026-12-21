@@ -30,9 +30,16 @@ agent must push it or it gets rebuilt from default master with echo tail at 122s
 - Tekken7 held banks: kinrotsm.arc, common.arc, dnc bank; decoder TKMovesets2
   (Kiloutre, GPL-3.0, modding community) — decoded route, facing conversion
   proven (dnc arms-down fix 8ad89f90). Steam TEKKEN 7 owned app 389730.
-- Western Heart main e0034a1f holds fixed moves/decoder suite; grapple exact
-  paired clips (Giant Swing/Muscle Buster/Figure-Four/Frankensteiner/Tombstone)
-  still owed exact retarget — named, not faked.
+- Western Heart main e0034a1f: Pantera grapples largely DONE Dec4-9 lane.
+  game/assets/anim/t7/king/throws/pairs.json 25 inputs/27 entries/106 situations,
+  42 chain parents/74 links, 267 clips sha256; Giant Swing, Muscle Buster,
+  Reverse Arm Slam chain, Arm Breaker>Chicken Wing>RDC all paired attacker/
+  receiver, escapes, exact damage, FBIK worst joint 0.0001m, parity 78/78.
+  King graph 772 baked clips, moves.pack 178 moves. Owed only: Ultimate Tackle,
+  downed/item throws, Honest Hold legacy, pose residuals named.
+- Cape Jones moves: Alisa ASA bank 700 clips, 96 wired moves, only 5 throw
+  inputs, no chains; cyborgx 514 rows. Facing trap: cape-jones.glb faces -Z,
+  pantera +Z. Wire pairs.json+267 clips+t7-throw-clips/t7-fbik into show.
 
 ## V18 temple defects (eye-checked frames 92-132s)
 Flat untextured procedural temple, lily-pad discs, egg lamps; Cape washed white,
