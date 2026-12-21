@@ -107,3 +107,5 @@ Jerome rig v1/v2 render; dancers rig v3/v4; cold-open upgraded cut
 - Ep01 fight pose APPROVED PERFECT Dec20 18:11 CST (far-foot flip 396449573599 + near-foot clean 810c044fc8e5 going forward); pre-flip/cropped-toe NOT APPROVED. Detail: production/ep01-immortal-qombat/next-scene-proof-dec20/APPROVED-FIGHT-POSE.md
 
 - BROTHERMAN angles-measured-v4 side measured rig (similarity-fit generated FLA, elbow forward gated, head seated, GP dual overlays, zoom gate PASS): NOT APPROVED pending owner verdict Dec 20 2026 18:10 CST. Angles-generated-v3 superseded (elbow backwards). Approved v16 front remains default.
+
+- BROTHERMAN angles-tank-tape-v5 side tank+tape rig (generated FLA strap/armhole, white tape flush, measured landmarks, zoom gate PASS): NOT APPROVED pending owner verdict Dec 20 2026 18:27 CST. Angles-measured-v4 superseded (tank covered shoulder, wrist tape broken). Approved v16 front remains default.

@@ -93,3 +93,5 @@ contents API. A truncated tree listing is not proof of absence.
 - Ep01 approved fight pose: `production/ep01-immortal-qombat/next-scene-proof-dec20/APPROVED-FIGHT-POSE.md` (far-foot-flip/ approved, nearfoot-clean-fix/ companion)
 
 - BROTHERMAN side MEASURED rig v4 (elbow forward gated, flush joints, head seated, GP overlays, zoom gate PASS): `production/2d-parking-lot/brotherman-fla/angles-measured-v4/` proof `renders/brotherman-side-measured-proof.mp4` NOT APPROVED pending verdict Dec 20 2026. V3 generated side superseded.
+
+- BROTHERMAN side TANK+TAPE rig v5 (tank strap/armhole bare shoulder, white wrist tape flush, head seated, zoom gate PASS): `production/2d-parking-lot/brotherman-fla/angles-tank-tape-v5/` proof `renders/brotherman-side-v5-tank-tape-proof.mp4` NOT APPROVED pending verdict Dec 20 2026. V4 measured side superseded (tank covered shoulder, tape shard).

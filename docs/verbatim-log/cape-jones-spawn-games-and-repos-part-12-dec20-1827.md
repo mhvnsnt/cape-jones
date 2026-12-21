@@ -1,0 +1,4 @@
+# Verbatim log part Dec 20 2026 18:27 CST (BROTHERMAN tank + tape)
+
+Owner (2026-12-20 18:27:07 CST, replying to zoom joints measured):
+"Okay so you did hit shirt wrong and you covered it up too much because he's wearing a tank top so you kind of got it wrong like you're doing a lot of things wrong and then where you have his wrists connecting to his his hand you took away the wrist tape for some reason and the connection still not there but the white where the wrist tape is is supposed to be there. You're like not understanding his concept and how he's supposed to be dressed you're you're looking at stuff as defects and you're changing the wrong stuff and you're making more defects so you gotta fix all that and you gotta look at the concept art and stuff for him and work from there and stop getting creative with the extra stuff."
