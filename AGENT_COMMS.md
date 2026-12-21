@@ -172,3 +172,6 @@ Owner approved dancers arms-front sweep; law for ALL rigs/arm movement: arms fro
 
 ## 2026-12-20 17:54 CST - EP01 NEAR-FOOT SQUARE-CROP FIX
 Owner caught square crop cutting near toe (foot closest to Pantera). Root cause Leg_Back.png toe x166/168, 1px margin, 37-row straight run. Fix only: grafted full-toe piece padded Leg_Back_NEARFOOT_CLEAN.png border alpha 0 straight run 4, anchor/pose/scale unchanged. production/ep01-immortal-qombat/next-scene-proof-dec20/nearfoot-clean-fix/ proof+gate, NOT APPROVED pending verdict. Clean alpha gate: toe straight-run + margin check every piece.
+
+## 2026-12-20 17:53 CST - EP01 FAR FOOT FLIPPED ON AXIS
+Owner: flip only foot furthest from Pantera, shin/hip/upper leg exact, every frame, nothing else moves. Done rig-piece leg_L foot mirrored around ankle axis, shin identical gate, same 8s proof re-rendered production/ep01-immortal-qombat/next-scene-proof-dec20/far-foot-flip/ NOT APPROVED pending verdict.
