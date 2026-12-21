@@ -321,3 +321,5 @@ NOT APPROVED pending owner verdict.
 - Clean-alpha FLA pieces all 8 characters 40 spherical cells + no-shortcuts law/gate: `production/universal-rig-8dir/clean-alpha-fla-dec20/` brotherman 40/40 cells 600 pieces owed 0 coverage min 0.981 mean 0.991; cape-jones 40/40 cells 625 pieces owed 15 coverage min 0.978 mean 0.988; velvet 40/40 cells 593 pieces owed 7 coverage min 0.994 mean 0.996; roxie 40/40 cells 599 pieces owed 1 coverage min 0.992 mean 0.995; sable 40/40 cells 600 pieces owed 0 coverage min 0.984 mean 0.992; afrobeatz 40/40 cells 600 pieces owed 0 coverage min 0.995 mean 0.999; jerome 40/40 cells 600 pieces owed 0 coverage min 0.988 mean 0.998; pantera-2d 40/40 cells 600 pieces owed 0 coverage min 0.954 mean 0.994.
 
 - Google Flow route Roxie/Sable: `docs/google-flow-route-dec21/GOOGLE-FLOW-ROUTE-DEC21.md` + `flow-prompts.json`
+
+- Roxie/Sable Flow default40 batch+slice/gate: `production/universal-rig-8dir/roxie-sable-flow-dec21/README.md`
