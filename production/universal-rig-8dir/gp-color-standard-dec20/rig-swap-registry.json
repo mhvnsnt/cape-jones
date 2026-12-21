@@ -1,0 +1,97 @@
+{
+ "standard": "GP color + drawing substitution scroll, owner Dec20 20:22 CST",
+ "status": "NOT APPROVED pending verdict",
+ "palette": {
+  "outline": "#00C8FF cyan",
+  "inner_line": "#FF2EA6 magenta",
+  "shadow": "#3355FF blue translucent",
+  "highlight": "#FF8C00 orange translucent",
+  "medial": "#00C85A green",
+  "bone": "#FF3C3C red",
+  "joint": "#FFDC00 yellow",
+  "face": "#78FF3C lime"
+ },
+ "scroll": {
+  "keys": "[ prev / ] next drawing substitution per part layer",
+  "rule": "every swap same peg/pivot/canonical scale, no re-place by eye"
+ },
+ "characters": {
+  "brotherman": {
+   "directions": 8,
+   "gp_color": "done 8/8",
+   "swaps": [
+    "mouth",
+    "eyes",
+    "hands fist/open/point/grab",
+    "direction"
+   ]
+  },
+  "cape-jones": {
+   "directions": 8,
+   "gp_color": "done 8/8",
+   "swaps": [
+    "eyes white default/pupil expression",
+    "mouth",
+    "hands",
+    "direction",
+    "cape layer"
+   ]
+  },
+  "velvet": {
+   "directions": 1,
+   "gp_color": "owed neutral alpha",
+   "swaps": [
+    "mouth A/E/FV/O/U/rest",
+    "hands",
+    "outfits approved",
+    "chowder cheetah"
+   ]
+  },
+  "roxie": {
+   "directions": 1,
+   "gp_color": "owed neutral alpha",
+   "swaps": [
+    "mouth",
+    "hands",
+    "outfits approved",
+    "chowder tiger"
+   ]
+  },
+  "sable": {
+   "directions": 1,
+   "gp_color": "owed neutral alpha",
+   "swaps": [
+    "mouth",
+    "eyes",
+    "hands",
+    "outfits approved",
+    "chowder snow-leopard"
+   ]
+  },
+  "afrobeatz": {
+   "directions": 1,
+   "gp_color": "owed neutral alpha",
+   "swaps": [
+    "mouth rest/grin/shout/o",
+    "hands open/back/grab/fist/point",
+    "chain on/off authored"
+   ]
+  },
+  "jerome": {
+   "directions": 1,
+   "gp_color": "owed neutral alpha",
+   "swaps": [
+    "mouth",
+    "hands"
+   ]
+  }
+ },
+ "gaps_ranked": [
+  "substitution library registry all parts",
+  "7 missing dirs cast measured",
+  "deformer mesh weights elbows/knees/neck",
+  "IK chains bend direction",
+  "Foster reuse pose/walk library",
+  "mouth chart A-G/X naming all"
+ ]
+}
