@@ -1,0 +1,562 @@
+{
+ "pack": "ep01-immortal-qombat announcer western-heart coordination",
+ "date": "2026-12-21",
+ "owner_words": "Dec 21 00:14 CST: Pantera fight announcer lines sent to Western Heart chat, wire into episode once mixed by Western Heart chat, use in Immortal Kombat since it is the Cape Jones version of Western Heart.",
+ "status": "COORDINATION WIRED, PRE-MIX PROOF ONLY. Final announcer audio = Western Heart chat mixed bank swapped at same cue times/files. NOT APPROVED pending owner verdict.",
+ "raw_bank_count": 69,
+ "event_counts": {
+  "announcer-reaction": 3,
+  "fight-call": 1,
+  "finisher-call": 12,
+  "hard-hit-reaction": 16,
+  "kill-ko": 3,
+  "ko": 2,
+  "laugh-growl": 3,
+  "lose": 3,
+  "missed-counter": 1,
+  "near-death": 4,
+  "perfect": 1,
+  "pre-fight": 3,
+  "round-call": 11,
+  "secret-maneuver": 2,
+  "sudden-death": 2,
+  "win": 2
+ },
+ "bank": [
+  {
+   "file": "6_ft_under_random_announcer_saying_20_6oys.wav",
+   "event": "finisher-call",
+   "bytes": 564480,
+   "duration_s": 3.2,
+   "sha256": "3c47779e8922e6b2e91d9801f176eb01fe94958142ff6c0e52e3130e588eb787"
+  },
+  {
+   "file": "6_ft_under_random_announcer_saying_21_28gl.wav",
+   "event": "finisher-call",
+   "bytes": 564480,
+   "duration_s": 3.2,
+   "sha256": "3c47779e8922e6b2e91d9801f176eb01fe94958142ff6c0e52e3130e588eb787"
+  },
+  {
+   "file": "aggressive_laughing_announcer_random_powerful_hit_13_x9xl.wav",
+   "event": "laugh-growl",
+   "bytes": 677376,
+   "duration_s": 3.84,
+   "sha256": "c103afcd85989eb1c86df17970c706f6d96a434a963309a04432ba82354f5297"
+  },
+  {
+   "file": "amazing_random_announcer_saying_on._clean_hit_15_0ljj.wav",
+   "event": "hard-hit-reaction",
+   "bytes": 451584,
+   "duration_s": 2.56,
+   "sha256": "2f5da14d2fb8f06f54d1ea11a39d2ed2ab104ecb510869a65c9c488a343b0ac8"
+  },
+  {
+   "file": "annihilated_on_kill_or_ko_random_announcer_saying_14_9rhw.wav",
+   "event": "kill-ko",
+   "bytes": 508032,
+   "duration_s": 2.88,
+   "sha256": "33b3f1adef286464b5990d345b63d70618ae8bbe5d9c5def7a58ab500ff19440"
+  },
+  {
+   "file": "announcer_random_growl_argh_argghhhh_12_eu51.wav",
+   "event": "laugh-growl",
+   "bytes": 564480,
+   "duration_s": 3.2,
+   "sha256": "453561e9203d418ca6995635f23b9911cccc6811f8c3f66e54e1932e39fc4ce7"
+  },
+  {
+   "file": "aw_shit_random_announcer_comment_59_8hbv.wav",
+   "event": "announcer-reaction",
+   "bytes": 564480,
+   "duration_s": 3.2,
+   "sha256": "b62e34ed5c7e5c836f8f50d7f0c63f9df29882e0aaad20388339a27554e2d561"
+  },
+  {
+   "file": "aw_shit_random_announcer_comment_61_2mqg.wav",
+   "event": "announcer-reaction",
+   "bytes": 564480,
+   "duration_s": 3.2,
+   "sha256": "b62e34ed5c7e5c836f8f50d7f0c63f9df29882e0aaad20388339a27554e2d561"
+  },
+  {
+   "file": "banger_random_announcer_saying_on_hard_hit_46_7xsa.wav",
+   "event": "hard-hit-reaction",
+   "bytes": 338688,
+   "duration_s": 1.92,
+   "sha256": "1ee5f8a4e723b73133bad11cf253fd7884363da1896fc5a79f075a1a2abd461e"
+  },
+  {
+   "file": "banger_random_announcer_saying_on_hard_hit_53_5c3o.wav",
+   "event": "hard-hit-reaction",
+   "bytes": 338688,
+   "duration_s": 1.92,
+   "sha256": "1ee5f8a4e723b73133bad11cf253fd7884363da1896fc5a79f075a1a2abd461e"
+  },
+  {
+   "file": "bury_them_random_announcer_saying_19_de2i.wav",
+   "event": "finisher-call",
+   "bytes": 395136,
+   "duration_s": 2.24,
+   "sha256": "f944e46fde3f590f9494628eadb1262258038e3a37bb6d179dafbabbbfc8463c"
+  },
+  {
+   "file": "conclude_this_random_announcer_saying_18_7og0.wav",
+   "event": "finisher-call",
+   "bytes": 564480,
+   "duration_s": 3.2,
+   "sha256": "3fce6536fb2d3c16ee60ca7c1c7c90073c4daafb86647decefd8da404138f035"
+  },
+  {
+   "file": "destroy_them_random_announcer_shriek_17_9fcs.wav",
+   "event": "finisher-call",
+   "bytes": 677376,
+   "duration_s": 3.84,
+   "sha256": "5f05c352a06544f56814bcab36ec73d6dbef693acde6a7712326b6c7967799cc"
+  },
+  {
+   "file": "devastating_random_announcer_on_hard_hit_44_mgmc.wav",
+   "event": "hard-hit-reaction",
+   "bytes": 508032,
+   "duration_s": 2.88,
+   "sha256": "10b3673830a326210e226be5f38d6b6cfd053bb056c58af2e7c87ed302dea462"
+  },
+  {
+   "file": "end_them_random_announcer_saying_23_kgz0.wav",
+   "event": "finisher-call",
+   "bytes": 564480,
+   "duration_s": 3.2,
+   "sha256": "c24f09a5165c9a9278ae96f57fadb2d9b0ca231e96dbe9caa51fbb9f3266a5a9"
+  },
+  {
+   "file": "end_this_random_announcer_saying_24_l5c6.wav",
+   "event": "finisher-call",
+   "bytes": 451584,
+   "duration_s": 2.56,
+   "sha256": "093cf402c1d47715644945dcc5b2648b74a8a3e23bd3e1018100937b36d74377"
+  },
+  {
+   "file": "fight_3_z390.wav",
+   "event": "fight-call",
+   "bytes": 395136,
+   "duration_s": 2.24,
+   "sha256": "f79706391817602c967a6f374885334cabee9dcb306f131857f76c4d84ae9c85"
+  },
+  {
+   "file": "fight_of_the_century_random_announcer_28_61fv.wav",
+   "event": "finisher-call",
+   "bytes": 620928,
+   "duration_s": 3.52,
+   "sha256": "7f2bd4b107c4efe615da6919a1a813f5d809b082b5bf1d0261c41700ea7bf8e3"
+  },
+  {
+   "file": "fight_of_the_milennia_random_saying_27_ewiq.wav",
+   "event": "finisher-call",
+   "bytes": 677376,
+   "duration_s": 3.84,
+   "sha256": "df2eec9259f0c0459c67eaa341118cb7b942867c25b98e6534418727f5abd0f4"
+  },
+  {
+   "file": "get_them_random_announcer_saying_25_u4rn.wav",
+   "event": "finisher-call",
+   "bytes": 395136,
+   "duration_s": 2.24,
+   "sha256": "c88631f0cfcd32692c7d6149c60b6e384a3dbffd508c210709de0fe9a5287f0a"
+  },
+  {
+   "file": "have_what_it_takes_3_34_9mhl.wav",
+   "event": "pre-fight",
+   "bytes": 903168,
+   "duration_s": 5.12,
+   "sha256": "ab3665ff823df065ea8b6bec6a03882aa7edc4a15f8a1941963af6d68e8d1a0a"
+  },
+  {
+   "file": "have_what_it_takes_before_fight_2_35_tfzc.wav",
+   "event": "pre-fight",
+   "bytes": 733824,
+   "duration_s": 4.16,
+   "sha256": "868f8e56be0b02b0c1d4bf34f230145f4c2367a973699245342932ad404f9e39"
+  },
+  {
+   "file": "holy_fuck_random_announcer_saying_on_hard_hit_50_oilh.wav",
+   "event": "hard-hit-reaction",
+   "bytes": 508032,
+   "duration_s": 2.88,
+   "sha256": "65c4cc4d0ec036f1dadeb7a046caf4f4dd3c6fa50b3d8c1d575d37f4025ca4eb"
+  },
+  {
+   "file": "holy_fuck_random_announcer_saying_on_hard_hit_54_6xth.wav",
+   "event": "hard-hit-reaction",
+   "bytes": 508032,
+   "duration_s": 2.88,
+   "sha256": "65c4cc4d0ec036f1dadeb7a046caf4f4dd3c6fa50b3d8c1d575d37f4025ca4eb"
+  },
+  {
+   "file": "holy_shit_random_announcer_saying_on_clean_hardhit_58_gyt9.wav",
+   "event": "hard-hit-reaction",
+   "bytes": 564480,
+   "duration_s": 3.2,
+   "sha256": "0b06c2f687ef9980b9f8ed92ca60516a953886363e770f9a465a8123ab099941"
+  },
+  {
+   "file": "holy_shit_random_announcer_saying_on_hard_hit_47_2d3h.wav",
+   "event": "hard-hit-reaction",
+   "bytes": 564480,
+   "duration_s": 3.2,
+   "sha256": "a25589867477705ad49069a603bf55a8bc41a9d035a26560ebd54d2c960f16c1"
+  },
+  {
+   "file": "holy_shit_random_announcer_saying_on_hard_hit_56_c788.wav",
+   "event": "hard-hit-reaction",
+   "bytes": 564480,
+   "duration_s": 3.2,
+   "sha256": "a25589867477705ad49069a603bf55a8bc41a9d035a26560ebd54d2c960f16c1"
+  },
+  {
+   "file": "it_s_over_near_death_2_random_announcer_saying_33_d3xa.wav",
+   "event": "near-death",
+   "bytes": 564480,
+   "duration_s": 3.2,
+   "sha256": "50e1764162647f76230d6b7d89493ede811594b73524cef25f7390f1d8330d0a"
+  },
+  {
+   "file": "it_s_over_near_death_random_announcer_saying_3_29_1upk.wav",
+   "event": "near-death",
+   "bytes": 451584,
+   "duration_s": 2.56,
+   "sha256": "fedea188a9fc6f9aaceda67043b21375e019a9129e84fe9885f91065db40ab70"
+  },
+  {
+   "file": "it_s_over_near_death_random_announcer_saying_3_31_nxgs.wav",
+   "event": "near-death",
+   "bytes": 451584,
+   "duration_s": 2.56,
+   "sha256": "fedea188a9fc6f9aaceda67043b21375e019a9129e84fe9885f91065db40ab70"
+  },
+  {
+   "file": "it_s_over_random_announcer_saying_near_death_41_za1t.wav",
+   "event": "near-death",
+   "bytes": 508032,
+   "duration_s": 2.88,
+   "sha256": "a9246c9a5bdb7d347c63dfe58ef9de06afddb1b3da1e80c29ddb644d5f3ecdf8"
+  },
+  {
+   "file": "k.o._64_pusb.wav",
+   "event": "ko",
+   "bytes": 564480,
+   "duration_s": 3.2,
+   "sha256": "6edba18b4129fb714b607431f1e5872ee2b5c85644145d31383adba54f3f0240"
+  },
+  {
+   "file": "k.o._8_7tg6.wav",
+   "event": "ko",
+   "bytes": 564480,
+   "duration_s": 3.2,
+   "sha256": "6edba18b4129fb714b607431f1e5872ee2b5c85644145d31383adba54f3f0240"
+  },
+  {
+   "file": "killer_random_announcer_saying_on_clean_critical_39_ovxe.wav",
+   "event": "kill-ko",
+   "bytes": 338688,
+   "duration_s": 1.92,
+   "sha256": "8e7c0d24b00ae0a71c32995a34d4b607bb20fb1537d16b4197dfa0416225e406"
+  },
+  {
+   "file": "killshot_62_irpl.wav",
+   "event": "kill-ko",
+   "bytes": 451584,
+   "duration_s": 2.56,
+   "sha256": "c1a2e748b73e557e029239423192c23a4a637873e17e4a4b836096857692ee28"
+  },
+  {
+   "file": "oh_damn_on_hard_hit_random_announcer_saying_55_9zyc.wav",
+   "event": "hard-hit-reaction",
+   "bytes": 620928,
+   "duration_s": 3.52,
+   "sha256": "abba0c54ae9f1589ea0d9226c4355459082ca9ec42035a8c068cb8314f89b240"
+  },
+  {
+   "file": "oh_damn_random_announcer_on_hard_hit_45_1350.wav",
+   "event": "hard-hit-reaction",
+   "bytes": 395136,
+   "duration_s": 2.24,
+   "sha256": "cc7271bb3024c20d3d32126d17c565c831aceaaaa04ce857dcf98acefc9c982e"
+  },
+  {
+   "file": "oh_damn_random_announcer_on_hard_hit_51_4o14.wav",
+   "event": "hard-hit-reaction",
+   "bytes": 395136,
+   "duration_s": 2.24,
+   "sha256": "cc7271bb3024c20d3d32126d17c565c831aceaaaa04ce857dcf98acefc9c982e"
+  },
+  {
+   "file": "oh_my_God_random_announcer_on_hard_hit_49_m765.wav",
+   "event": "hard-hit-reaction",
+   "bytes": 620928,
+   "duration_s": 3.52,
+   "sha256": "7579bf7f6ca08a388e975145d48a966e72896390347c41ae0b5566f6c1b6b1c2"
+  },
+  {
+   "file": "pay_the_pri_missed_counter_random_announcer_saying_32_9ksg.wav",
+   "event": "missed-counter",
+   "bytes": 620928,
+   "duration_s": 3.52,
+   "sha256": "67c969683db884b66ff9e5968cc34939bcf101d3e0450a532ed79740b7df9560"
+  },
+  {
+   "file": "perfect_1_xyic.wav",
+   "event": "perfect",
+   "bytes": 451584,
+   "duration_s": 2.56,
+   "sha256": "b4e4a7e5211c6b1c8d6fdfe664d916a8e65a4ce36e043287a43ba3af28c4acd0"
+  },
+  {
+   "file": "phenomenal_random_announcer_saying_on_clean_hit_42_xmgg.wav",
+   "event": "hard-hit-reaction",
+   "bytes": 564480,
+   "duration_s": 3.2,
+   "sha256": "8270c0a77de19a297864d12f5010ea4690fcc8269610149eab409e43a047e92d"
+  },
+  {
+   "file": "random_announcer_saying_on_clean_critical_hit_43_s29t.wav",
+   "event": "hard-hit-reaction",
+   "bytes": 508032,
+   "duration_s": 2.88,
+   "sha256": "757847a3115e9509bf2e6d297e678d5255908d6a24055969aed86b74577fbc64"
+  },
+  {
+   "file": "random_saying_kill_them_announcer_26_tv2a.wav",
+   "event": "finisher-call",
+   "bytes": 508032,
+   "duration_s": 2.88,
+   "sha256": "5999a4fe8dd09bbc7d8bb21b4a9818e4758d1cd36582abbaada1f0479e1f15d5"
+  },
+  {
+   "file": "round_1_2_l9pw.wav",
+   "event": "round-call",
+   "bytes": 451584,
+   "duration_s": 2.56,
+   "sha256": "e50060b7e7d703b033290f3d1ef13449af103184c18899ebe6a2d54595c9efd3"
+  },
+  {
+   "file": "round_2_5_uwwc.wav",
+   "event": "round-call",
+   "bytes": 508032,
+   "duration_s": 2.88,
+   "sha256": "ffd85bb11f9c3f7a262b694fa09a237b9fd6accb35d16cd16c44bd1584724a85"
+  },
+  {
+   "file": "round_2_68_7wrf.wav",
+   "event": "round-call",
+   "bytes": 508032,
+   "duration_s": 2.88,
+   "sha256": "ffd85bb11f9c3f7a262b694fa09a237b9fd6accb35d16cd16c44bd1584724a85"
+  },
+  {
+   "file": "round_4_67_mag8.wav",
+   "event": "round-call",
+   "bytes": 677376,
+   "duration_s": 3.84,
+   "sha256": "b1fb3754b2fa7413695361cd6c2ea3491723fab079885770d5ee241fbcc439d1"
+  },
+  {
+   "file": "round_4_6_skac.wav",
+   "event": "round-call",
+   "bytes": 677376,
+   "duration_s": 3.84,
+   "sha256": "b1fb3754b2fa7413695361cd6c2ea3491723fab079885770d5ee241fbcc439d1"
+  },
+  {
+   "file": "round_5_66_jdpi.wav",
+   "event": "round-call",
+   "bytes": 508032,
+   "duration_s": 2.88,
+   "sha256": "742e646104289d2c1b6957c28a89d3bf7053451053e2c80905e7d1bd7658f8e5"
+  },
+  {
+   "file": "round_5_7_yhu0.wav",
+   "event": "round-call",
+   "bytes": 508032,
+   "duration_s": 2.88,
+   "sha256": "742e646104289d2c1b6957c28a89d3bf7053451053e2c80905e7d1bd7658f8e5"
+  },
+  {
+   "file": "round_random_laugh_57_0ip4.wav",
+   "event": "round-call",
+   "bytes": 677376,
+   "duration_s": 3.84,
+   "sha256": "d92690768a9f73f8635c1d3dd6d6c5f34dcd5c68ac25cdeaf48b4cf70f58e068"
+  },
+  {
+   "file": "round_random_laugh_60_zqpr.wav",
+   "event": "round-call",
+   "bytes": 677376,
+   "duration_s": 3.84,
+   "sha256": "d92690768a9f73f8635c1d3dd6d6c5f34dcd5c68ac25cdeaf48b4cf70f58e068"
+  },
+  {
+   "file": "round_three_4_wx1f.wav",
+   "event": "round-call",
+   "bytes": 508032,
+   "duration_s": 2.88,
+   "sha256": "4a16a9807f517ec95bd4e4d5d5d6d9f28a720f6a48fa45cae5221c7ffcbdeee7"
+  },
+  {
+   "file": "round_three_69_dr5k.wav",
+   "event": "round-call",
+   "bytes": 508032,
+   "duration_s": 2.88,
+   "sha256": "4a16a9807f517ec95bd4e4d5d5d6d9f28a720f6a48fa45cae5221c7ffcbdeee7"
+  },
+  {
+   "file": "secret_maneuver_saying_announcer_48_xqrz.wav",
+   "event": "secret-maneuver",
+   "bytes": 1016064,
+   "duration_s": 5.76,
+   "sha256": "ddf7d059cd31b18facb1ec291b31b29b1a2389b43d8d2e41a7a629eb09cba855"
+  },
+  {
+   "file": "secret_maneuver_saying_announcer_52_lnvx.wav",
+   "event": "secret-maneuver",
+   "bytes": 1016064,
+   "duration_s": 5.76,
+   "sha256": "ddf7d059cd31b18facb1ec291b31b29b1a2389b43d8d2e41a7a629eb09cba855"
+  },
+  {
+   "file": "sudden_death_10_vdgy.wav",
+   "event": "sudden-death",
+   "bytes": 564480,
+   "duration_s": 3.2,
+   "sha256": "bb9487dadc14e9ef9716202ebed8c2f25b7f220b3d4b497e10f4a49e6c72214c"
+  },
+  {
+   "file": "sudden_death_63_haf5.wav",
+   "event": "sudden-death",
+   "bytes": 564480,
+   "duration_s": 3.2,
+   "sha256": "bb9487dadc14e9ef9716202ebed8c2f25b7f220b3d4b497e10f4a49e6c72214c"
+  },
+  {
+   "file": "take_him_to_the_grave_announcer_saying_22_lv3y.wav",
+   "event": "finisher-call",
+   "bytes": 508032,
+   "duration_s": 2.88,
+   "sha256": "576620c016242b0d140586e5cfdc3bb72b59a7545316862756b515d09fda9209"
+  },
+  {
+   "file": "this_may_be_the_best_fight_I_ve_ever_seen_random_30_vyav.wav",
+   "event": "announcer-reaction",
+   "bytes": 677376,
+   "duration_s": 3.84,
+   "sha256": "9c9c3fa873f43ccfcb3a4e78b5dd54be74aa74e7f7e0d4474fbf1c41f916d269"
+  },
+  {
+   "file": "violent_laughter_announcer_random_11_3omz.wav",
+   "event": "laugh-growl",
+   "bytes": 790272,
+   "duration_s": 4.48,
+   "sha256": "d5b580f1dd316e63782152c6bdf3be1e631f82498f321db95feb786beac25ce1"
+  },
+  {
+   "file": "winner_announcer_saying_random_win_37_0q7i.wav",
+   "event": "win",
+   "bytes": 451584,
+   "duration_s": 2.56,
+   "sha256": "2cd78c5628ae953b39c8a00b7e413f1c61ac8fac012963464735bdf978ebc3ec"
+  },
+  {
+   "file": "wonderful_random_announcer_shriek_on_clean_hit_16_495a.wav",
+   "event": "hard-hit-reaction",
+   "bytes": 733824,
+   "duration_s": 4.16,
+   "sha256": "9abc42742c5d95a9bb26034e9530cbb49ce31a12598cdc07f134feef340b4e18"
+  },
+  {
+   "file": "you_lose_65_xsyr.wav",
+   "event": "lose",
+   "bytes": 508032,
+   "duration_s": 2.88,
+   "sha256": "65132484d633ea94c690b7863cbb87b13217fdfcb339a14dfe1e8e83eeb9f4e1"
+  },
+  {
+   "file": "you_lose_9_69q8.wav",
+   "event": "lose",
+   "bytes": 508032,
+   "duration_s": 2.88,
+   "sha256": "65132484d633ea94c690b7863cbb87b13217fdfcb339a14dfe1e8e83eeb9f4e1"
+  },
+  {
+   "file": "you_lose_number_2_I_think_38_2dz8.wav",
+   "event": "lose",
+   "bytes": 620928,
+   "duration_s": 3.52,
+   "sha256": "39e4a88e8643f6d0b9eca85fd8ba368b62d8e989cda7dc0806ab9f3ff3ced959"
+  },
+  {
+   "file": "you_think_you_have_what_it_takes_before_fight_say_40_el3k.wav",
+   "event": "pre-fight",
+   "bytes": 564480,
+   "duration_s": 3.2,
+   "sha256": "2c6edb241945e3cd4b622edfeaf86a2897bf9f1c80bbeea7cd52b0bbacd82a6d"
+  },
+  {
+   "file": "you_win_random_announcer_win_36_wklx.wav",
+   "event": "win",
+   "bytes": 564480,
+   "duration_s": 3.2,
+   "sha256": "f8df8bdbf2629d84a2bb2c4af0b39b74ff3875c93ce79c56c2c88f0f30b0efde"
+  }
+ ],
+ "episode_assembly": "production/ep01-immortal-qombat/approved-mix-assembly-dec20 (69s; fight-v2 46-61, arena pose 61-69)",
+ "cue_map": [
+  {
+   "t": 46.0,
+   "event": "pre-fight",
+   "file": "have_what_it_takes_before_fight_2_35_tfzc.wav",
+   "beat": "arena arrival, before round call"
+  },
+  {
+   "t": 48.5,
+   "event": "round-call",
+   "file": "round_1_2_l9pw.wav",
+   "beat": "round 1 call"
+  },
+  {
+   "t": 50.0,
+   "event": "fight-call",
+   "file": "fight_3_z390.wav",
+   "beat": "fight opens"
+  },
+  {
+   "t": 53.0,
+   "event": "hard-hit-reaction",
+   "file": "phenomenal_random_announcer_saying_on_clean_hit_42_xmgg.wav",
+   "beat": "first clean hit"
+  },
+  {
+   "t": 56.0,
+   "event": "hard-hit-reaction",
+   "file": "devastating_random_announcer_on_hard_hit_44_mgmc.wav",
+   "beat": "heavy exchange"
+  },
+  {
+   "t": 59.0,
+   "event": "near-death",
+   "file": "it_s_over_random_announcer_saying_near_death_41_za1t.wav",
+   "beat": "near finish"
+  },
+  {
+   "t": 61.5,
+   "event": "ko",
+   "file": "k.o._8_7tg6.wav",
+   "beat": "KO on arena pose cut"
+  },
+  {
+   "t": 63.5,
+   "event": "win",
+   "file": "winner_announcer_saying_random_win_37_0q7i.wav",
+   "beat": "winner call"
+  }
+ ],
+ "swap_rule": "Mixed bank keeps owner filenames/event names; attach script replaces raw path with mixed path per cue, timing unchanged. Owner vocal track starts at title card and is untouched; announcer cues sit only in fight segment 46-69."
+}
