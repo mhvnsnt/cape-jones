@@ -302,3 +302,14 @@ Sweep inventory `docs/source-rig-room-dec21/SWEEP-INVENTORY-DEC21.md`.
 NOT APPROVED pending owner verdict.
 
 - Repo audit Dec21 13:59 nothing hostage: `docs/REPO-AUDIT-DEC21-1359.md` (clean-alpha landing state, clean-fla-giga resume command, verbatim docs/verbatim-log/cape-jones-repo-audit-dec21-1359.md)
+
+## FULL RIG ALL CHARACTERS + GIGA REVERSE ENGINEERING (Dec 21 15:06 CST owner order)
+Pack `production/universal-rig-8dir/full-rig-dec21/`: research-videos-tools.md
+(native Animate Graphic Symbol pose banks + Frame Picker, flop opposite side,
+no auto-360 dial, turning = drawing substitution; Harmony/Tahoma/GP rebuild
+equivalents, FFDec SWF only; sourced/inferred labeled), giga-reverse-engineering.md
+(measured internals, study-only), character inventory, full-rig-manifest
+(8 characters 320/320 cells 5,108 labeled pieces), dial proof sheet all
+characters level row eye-checked. Defects named: Roxie/Sable default 39/40 owed,
+per-piece offset registry owed, clean-FLA pack landing rate windows.
+NOT APPROVED pending owner verdict.

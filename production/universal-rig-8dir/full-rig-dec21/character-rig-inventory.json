@@ -1,0 +1,471 @@
+{
+ "generated": "2026-12-21",
+ "status": "Inventory only; packs NOT APPROVED pending owner verdict unless noted approved in studio index",
+ "standard": "40 spherical cells x 15 anatomical socket FLA pieces + cloth/hair remainder, labeled char/cellNN-pitch-yaw/piece, canonical height1400, GP color overlay per cell",
+ "checked_paths": [
+  "~/workspace/cape-clean-fla-giga-dec20/registry.json",
+  "~/workspace/cape-clean-alpha-dec20/clean-alpha-index.json",
+  "~/workspace/cape-source-rig-room-dec21/rig-360-manifest.json",
+  "~/workspace/cape-studio-system-dec21/library/library-index.json",
+  "~/workspace/cape-timeline-all-dec21/",
+  "~/workspace/cape-timeline-projects-dec21/",
+  "~/workspace/cape-studio-dec21/",
+  "~/workspace/cape-default-attire-fix-dec20/",
+  "~/workspace/cape-jones-nopupils-rig-dec20/"
+ ],
+ "characters": {
+  "brotherman": {
+   "name": "BROTHERMAN",
+   "cells": {
+    "present": 40,
+    "of": 40,
+    "grid": "8 yaw x 5 pitch (top-down/high/level/low/bottom-up)"
+   },
+   "clean_fla_giga": {
+    "pieces_present": 640,
+    "pieces_of": 640,
+    "owed": 0,
+    "short_cells": [],
+    "coverage_min": 0.9981,
+    "path": "~/workspace/cape-clean-fla-giga-dec20/pieces/brotherman/cellNN-<pitch>-<yaw>/"
+   },
+   "clean_alpha": {
+    "pieces_present": 600,
+    "owed_pieces_index": 0,
+    "coverage_min": 0.9808,
+    "coverage_mean": 0.9905,
+    "path": "~/workspace/cape-clean-alpha-dec20/brotherman/pieces/",
+    "fla_registry": "~/workspace/cape-clean-alpha-dec20/brotherman/fla-registry.json"
+   },
+   "gp": {
+    "overlay_jpgs_present": 40,
+    "of": 40,
+    "path": "~/workspace/cape-clean-fla-giga-dec20/gp-overlays/brotherman/",
+    "note": "GP color overlay JPGs only; no per-character Grease Pencil .blend in checked packs"
+   },
+   "swap_banks": {
+    "mouth_viseme": "OWED - no bank files in checked packs (spec only in rig-360-manifest.json, Cape Jones)",
+    "eyes": "OWED as bank",
+    "hands": "baked L/R in pieces; no separate hand bank files",
+    "outfit": "OWED as separate bank files",
+    "head_angle": "40-cell drawing substitution present (whole body+head+shoulders swap), no separate headcomp bank"
+   },
+   "studio_index_entries": [
+    "stock-brotherman-rig-v016:APPROVED",
+    "stock-brotherman-side-rig-v008:APPROVED",
+    "stock-brotherman-belt-restore-v001:NOT APPROVED"
+   ],
+   "notes": [
+    "FLA/alpha complete 40/40; bandana missing some level source cells (clean-alpha README)"
+   ]
+  },
+  "cape-jones": {
+   "name": "Cape Jones (white-eyes default)",
+   "cells": {
+    "present": 40,
+    "of": 40,
+    "grid": "8 yaw x 5 pitch (top-down/high/level/low/bottom-up)"
+   },
+   "clean_fla_giga": {
+    "pieces_present": 639,
+    "pieces_of": 640,
+    "owed": 1,
+    "short_cells": [
+     {
+      "cell": "cell05-top-down-back",
+      "pieces": 15,
+      "of": 16
+     }
+    ],
+    "coverage_min": 0.999,
+    "path": "~/workspace/cape-clean-fla-giga-dec20/pieces/cape-jones/cellNN-<pitch>-<yaw>/"
+   },
+   "clean_alpha": {
+    "pieces_present": 625,
+    "owed_pieces_index": 15,
+    "coverage_min": 0.9779,
+    "coverage_mean": 0.9876,
+    "path": "~/workspace/cape-clean-alpha-dec20/cape-jones/pieces/",
+    "fla_registry": "~/workspace/cape-clean-alpha-dec20/cape-jones/fla-registry.json"
+   },
+   "gp": {
+    "overlay_jpgs_present": 40,
+    "of": 40,
+    "path": "~/workspace/cape-clean-fla-giga-dec20/gp-overlays/cape-jones/",
+    "note": "GP color overlay JPGs only; no per-character Grease Pencil .blend in checked packs except cape-rig-room-dec21.blend (Cape Jones)"
+   },
+   "swap_banks": {
+    "mouth_viseme": "OWED - no bank files in checked packs (spec only in rig-360-manifest.json, Cape Jones)",
+    "eyes": "OWED as bank except white-eyes default + pupils expression variant (see notes)",
+    "hands": "baked L/R in pieces; no separate hand bank files",
+    "outfit": "OWED as separate bank files",
+    "head_angle": "40-cell drawing substitution present (whole body+head+shoulders swap), no separate headcomp bank"
+   },
+   "studio_index_entries": [
+    "stock-cape-jones-2d-white-eyes-v001:APPROVED",
+    "stock-cape-jones-2d-pupils-expression-v001:NOT APPROVED",
+    "stock-cape-jones-3d-walk-v001:APPROVED",
+    "stock-cape-cloth-effect-v001:APPROVED",
+    "stock-walk-cycle-cape-3d-v001:APPROVED"
+   ],
+   "notes": [
+    "White-eyes default: clean-alpha pupil_px_removed=11124; default-attire-fix 40/40 white-eye cells (29->0 pupil-dark px), NOT APPROVED",
+    "FLA cell05-top-down-back 15/16 (cape_cloth_remainder absent); clean-alpha owed 15 pieces (hand/forearm/thigh/pelvis gaps), cape piece 40/40",
+    "Pupils expression variant only: ~/workspace/cape-jones-nopupils-rig-dec20/pupils-approved/ (2 files) + directions-nopupils 8, pieces-nopupils 88"
+   ]
+  },
+  "velvet": {
+   "name": "Velvet",
+   "cells": {
+    "present": 40,
+    "of": 40,
+    "grid": "8 yaw x 5 pitch (top-down/high/level/low/bottom-up)"
+   },
+   "clean_fla_giga": {
+    "pieces_present": 640,
+    "pieces_of": 640,
+    "owed": 0,
+    "short_cells": [],
+    "coverage_min": 0.9972,
+    "path": "~/workspace/cape-clean-fla-giga-dec20/pieces/velvet/cellNN-<pitch>-<yaw>/"
+   },
+   "clean_alpha": {
+    "pieces_present": 593,
+    "owed_pieces_index": 7,
+    "coverage_min": 0.9939,
+    "coverage_mean": 0.9961,
+    "path": "~/workspace/cape-clean-alpha-dec20/velvet/pieces/",
+    "fla_registry": "~/workspace/cape-clean-alpha-dec20/velvet/fla-registry.json"
+   },
+   "gp": {
+    "overlay_jpgs_present": 40,
+    "of": 40,
+    "path": "~/workspace/cape-clean-fla-giga-dec20/gp-overlays/velvet/",
+    "note": "GP color overlay JPGs only; no per-character Grease Pencil .blend in checked packs"
+   },
+   "swap_banks": {
+    "mouth_viseme": "OWED - no bank files in checked packs (spec only in rig-360-manifest.json, Cape Jones)",
+    "eyes": "OWED as bank",
+    "hands": "baked L/R in pieces; no separate hand bank files",
+    "outfit": "OWED as separate bank files ; dancers outfit rigs APPROVED per studio index at repo production/cold-open-pensive-window/rigs-golden/ (media not in checked local packs)",
+    "head_angle": "40-cell drawing substitution present (whole body+head+shoulders swap), no separate headcomp bank"
+   },
+   "studio_index_entries": [
+    "stock-velvet-golden-rig-v001:APPROVED"
+   ],
+   "notes": [
+    "Default original yellow cheetah one-piece 40/40 verified (default-attire-fix); clean-alpha owed 7 pelvis pieces"
+   ]
+  },
+  "roxie": {
+   "name": "Roxie",
+   "cells": {
+    "present": 40,
+    "of": 40,
+    "grid": "8 yaw x 5 pitch (top-down/high/level/low/bottom-up)"
+   },
+   "clean_fla_giga": {
+    "pieces_present": 639,
+    "pieces_of": 640,
+    "owed": 1,
+    "short_cells": [
+     {
+      "cell": "cell17-level-front",
+      "pieces": 15,
+      "of": 16
+     }
+    ],
+    "coverage_min": 0.9981,
+    "path": "~/workspace/cape-clean-fla-giga-dec20/pieces/roxie/cellNN-<pitch>-<yaw>/"
+   },
+   "clean_alpha": {
+    "pieces_present": 599,
+    "owed_pieces_index": 1,
+    "coverage_min": 0.9923,
+    "coverage_mean": 0.9947,
+    "path": "~/workspace/cape-clean-alpha-dec20/roxie/pieces/",
+    "fla_registry": "~/workspace/cape-clean-alpha-dec20/roxie/fla-registry.json"
+   },
+   "gp": {
+    "overlay_jpgs_present": 40,
+    "of": 40,
+    "path": "~/workspace/cape-clean-fla-giga-dec20/gp-overlays/roxie/",
+    "note": "GP color overlay JPGs only; no per-character Grease Pencil .blend in checked packs"
+   },
+   "swap_banks": {
+    "mouth_viseme": "OWED - no bank files in checked packs (spec only in rig-360-manifest.json, Cape Jones)",
+    "eyes": "OWED as bank",
+    "hands": "baked L/R in pieces; no separate hand bank files",
+    "outfit": "OWED as separate bank files ; dancers outfit rigs APPROVED per studio index at repo production/cold-open-pensive-window/rigs-golden/ (media not in checked local packs) ; catsuit swap = the FLA/alpha cells themselves, default attire 39/40 owed",
+    "head_angle": "40-cell drawing substitution present (whole body+head+shoulders swap), no separate headcomp bank"
+   },
+   "studio_index_entries": [
+    "stock-roxie-golden-rig-v001:APPROVED"
+   ],
+   "notes": [
+    "FLA/alpha cells are spy-catsuit SWAP, not default; default attire only 1/40, 39/40 OWED (default-attire-fix)",
+    "FLA cell17-level-front 15/16; clean-alpha owed 1 hand_L"
+   ]
+  },
+  "sable": {
+   "name": "Sable",
+   "cells": {
+    "present": 40,
+    "of": 40,
+    "grid": "8 yaw x 5 pitch (top-down/high/level/low/bottom-up)"
+   },
+   "clean_fla_giga": {
+    "pieces_present": 630,
+    "pieces_of": 640,
+    "owed": 10,
+    "short_cells": [
+     {
+      "cell": "cell17-level-front",
+      "pieces": 6,
+      "of": 16
+     }
+    ],
+    "coverage_min": 0.9975,
+    "path": "~/workspace/cape-clean-fla-giga-dec20/pieces/sable/cellNN-<pitch>-<yaw>/"
+   },
+   "clean_alpha": {
+    "pieces_present": 600,
+    "owed_pieces_index": 0,
+    "coverage_min": 0.9835,
+    "coverage_mean": 0.9924,
+    "path": "~/workspace/cape-clean-alpha-dec20/sable/pieces/",
+    "fla_registry": "~/workspace/cape-clean-alpha-dec20/sable/fla-registry.json"
+   },
+   "gp": {
+    "overlay_jpgs_present": 40,
+    "of": 40,
+    "path": "~/workspace/cape-clean-fla-giga-dec20/gp-overlays/sable/",
+    "note": "GP color overlay JPGs only; no per-character Grease Pencil .blend in checked packs"
+   },
+   "swap_banks": {
+    "mouth_viseme": "OWED - no bank files in checked packs (spec only in rig-360-manifest.json, Cape Jones)",
+    "eyes": "OWED as bank",
+    "hands": "baked L/R in pieces; no separate hand bank files",
+    "outfit": "OWED as separate bank files ; dancers outfit rigs APPROVED per studio index at repo production/cold-open-pensive-window/rigs-golden/ (media not in checked local packs) ; catsuit swap = the FLA/alpha cells themselves, default attire 39/40 owed",
+    "head_angle": "40-cell drawing substitution present (whole body+head+shoulders swap), no separate headcomp bank"
+   },
+   "studio_index_entries": [
+    "stock-sable-only-rig-v001:APPROVED"
+   ],
+   "notes": [
+    "FLA/alpha cells are spy-catsuit SWAP, not default; default attire only 1/40, 39/40 OWED (default-attire-fix)",
+    "FLA cell17-level-front only 6/16 pieces (10 missing) though clean-alpha 600/600; Chowder pattern baked in source, screen-space separation owed"
+   ]
+  },
+  "afrobeatz": {
+   "name": "AfroBeatz",
+   "cells": {
+    "present": 40,
+    "of": 40,
+    "grid": "8 yaw x 5 pitch (top-down/high/level/low/bottom-up)"
+   },
+   "clean_fla_giga": {
+    "pieces_present": 640,
+    "pieces_of": 640,
+    "owed": 0,
+    "short_cells": [],
+    "coverage_min": 0.9993,
+    "path": "~/workspace/cape-clean-fla-giga-dec20/pieces/afrobeatz/cellNN-<pitch>-<yaw>/"
+   },
+   "clean_alpha": {
+    "pieces_present": 600,
+    "owed_pieces_index": 0,
+    "coverage_min": 0.9946,
+    "coverage_mean": 0.999,
+    "path": "~/workspace/cape-clean-alpha-dec20/afrobeatz/pieces/",
+    "fla_registry": "~/workspace/cape-clean-alpha-dec20/afrobeatz/fla-registry.json"
+   },
+   "gp": {
+    "overlay_jpgs_present": 40,
+    "of": 40,
+    "path": "~/workspace/cape-clean-fla-giga-dec20/gp-overlays/afrobeatz/",
+    "note": "GP color overlay JPGs only; no per-character Grease Pencil .blend in checked packs"
+   },
+   "swap_banks": {
+    "mouth_viseme": "OWED - no bank files in checked packs (spec only in rig-360-manifest.json, Cape Jones)",
+    "eyes": "OWED as bank",
+    "hands": "baked L/R in pieces; no separate hand bank files",
+    "outfit": "OWED as separate bank files",
+    "head_angle": "40-cell drawing substitution present (whole body+head+shoulders swap), no separate headcomp bank"
+   },
+   "studio_index_entries": [
+    "stock-afrobeatz-rig-v007:APPROVED",
+    "stock-afrobeatz-face-v005:APPROVED"
+   ],
+   "notes": [
+    "Chain-on cells; face v5 approved perfect / rig v7 approved (studio index, repo paths, media not in checked local packs)"
+   ]
+  },
+  "jerome": {
+   "name": "Jerome",
+   "cells": {
+    "present": 40,
+    "of": 40,
+    "grid": "8 yaw x 5 pitch (top-down/high/level/low/bottom-up)"
+   },
+   "clean_fla_giga": {
+    "pieces_present": 640,
+    "pieces_of": 640,
+    "owed": 0,
+    "short_cells": [],
+    "coverage_min": 0.999,
+    "path": "~/workspace/cape-clean-fla-giga-dec20/pieces/jerome/cellNN-<pitch>-<yaw>/"
+   },
+   "clean_alpha": {
+    "pieces_present": 600,
+    "owed_pieces_index": 0,
+    "coverage_min": 0.9875,
+    "coverage_mean": 0.9981,
+    "path": "~/workspace/cape-clean-alpha-dec20/jerome/pieces/",
+    "fla_registry": "~/workspace/cape-clean-alpha-dec20/jerome/fla-registry.json"
+   },
+   "gp": {
+    "overlay_jpgs_present": 40,
+    "of": 40,
+    "path": "~/workspace/cape-clean-fla-giga-dec20/gp-overlays/jerome/",
+    "note": "GP color overlay JPGs only; no per-character Grease Pencil .blend in checked packs"
+   },
+   "swap_banks": {
+    "mouth_viseme": "OWED - no bank files in checked packs (spec only in rig-360-manifest.json, Cape Jones)",
+    "eyes": "OWED as bank",
+    "hands": "baked L/R in pieces; no separate hand bank files",
+    "outfit": "OWED as separate bank files",
+    "head_angle": "40-cell drawing substitution present (whole body+head+shoulders swap), no separate headcomp bank"
+   },
+   "studio_index_entries": [
+    "stock-jerome-rig-v003:NOT APPROVED"
+   ],
+   "notes": [
+    "Studio index: rig v3 NOT APPROVED; grill visibility defect in source cells"
+   ]
+  },
+  "pantera-2d": {
+   "name": "Pantera-2D",
+   "cells": {
+    "present": 40,
+    "of": 40,
+    "grid": "8 yaw x 5 pitch (top-down/high/level/low/bottom-up)"
+   },
+   "clean_fla_giga": {
+    "pieces_present": 640,
+    "pieces_of": 640,
+    "owed": 0,
+    "short_cells": [],
+    "coverage_min": 0.9988,
+    "path": "~/workspace/cape-clean-fla-giga-dec20/pieces/pantera-2d/cellNN-<pitch>-<yaw>/"
+   },
+   "clean_alpha": {
+    "pieces_present": 600,
+    "owed_pieces_index": 0,
+    "coverage_min": 0.9541,
+    "coverage_mean": 0.994,
+    "path": "~/workspace/cape-clean-alpha-dec20/pantera-2d/pieces/",
+    "fla_registry": "~/workspace/cape-clean-alpha-dec20/pantera-2d/fla-registry.json"
+   },
+   "gp": {
+    "overlay_jpgs_present": 40,
+    "of": 40,
+    "path": "~/workspace/cape-clean-fla-giga-dec20/gp-overlays/pantera-2d/",
+    "note": "GP color overlay JPGs only; no per-character Grease Pencil .blend in checked packs"
+   },
+   "swap_banks": {
+    "mouth_viseme": "OWED - no bank files in checked packs (spec only in rig-360-manifest.json, Cape Jones)",
+    "eyes": "OWED as bank",
+    "hands": "baked L/R in pieces; no separate hand bank files",
+    "outfit": "OWED as separate bank files",
+    "head_angle": "40-cell drawing substitution present (whole body+head+shoulders swap), no separate headcomp bank"
+   },
+   "studio_index_entries": [
+    "stock-pantera-design-v001:APPROVED",
+    "stock-pantera-3d-show-rig-v001:APPROVED",
+    "stock-pantera-2d-pieces-v001:NOT APPROVED"
+   ],
+   "notes": [
+    "Classic purple 2D design; 3D Pantera remains show default (2D is swap/reference, Ep1 fight is 3D)"
+   ]
+  }
+ },
+ "swap_banks_global": {
+  "spec_source": "~/workspace/cape-source-rig-room-dec21/rig-360-manifest.json (character: cape-jones-2d only)",
+  "spec": {
+   "eyes": {
+    "default": "all-white, no pupils (Batman/Robin)",
+    "expression_only": "pupils version APPROVED PERFECT Dec20 20:23 CST, scene beat only"
+   },
+   "hands": "baked L/R, no runtime mirror; side near = dorsal back of fist, thumb hidden/top, pinky bottom; wrist pivot at cut end, hand under forearm/tape, deviation <=3%",
+   "head_angle": "headcomp bank scrubbed by dial, whole head+shoulders+cape turn together, head-only on static body FAILS",
+   "mouth": "viseme bank, Preston Blair 12, same pivot/scale, covers mouth beneath, nose visible",
+   "outfit": "swap into approved slots same scale/peg/z; Chowder pattern screen-space separate layer"
+  },
+  "verdict": "Swap banks are SPECIFIED, not built as files, for all 8 characters in checked packs. Do not claim mouth/eye/hand/outfit banks present."
+ },
+ "timeline_studio_packs": {
+  "cape-timeline-all-dec21": {
+   "files": 66,
+   "by_ext": {
+    ".py": 4,
+    ".json": 19,
+    ".md": 19,
+    ".jpg": 2,
+    ".blend1": 4,
+    ".blend": 18
+   },
+   "character_media": "none - references/project.json/timeline.blend only"
+  },
+  "cape-timeline-projects-dec21": {
+   "files": 22,
+   "by_ext": {
+    ".py": 3,
+    ".json": 5,
+    ".md": 5,
+    ".jpg": 5,
+    ".blend": 4
+   },
+   "character_media": "none - references/project.json/timeline.blend only"
+  },
+  "cape-studio-system-dec21": {
+   "files": 48,
+   "by_ext": {
+    ".md": 34,
+    ".json": 3,
+    ".py": 1,
+    ".jpg": 1,
+    ".txt": 9
+   },
+   "character_media": "none - references/project.json/timeline.blend only"
+  },
+  "cape-studio-dec21": {
+   "files": 50,
+   "by_ext": {
+    ".md": 35,
+    ".py": 2,
+    ".json": 3,
+    ".jpg": 1,
+    ".txt": 9
+   },
+   "character_media": "none - references/project.json/timeline.blend only"
+  },
+  "cape-source-rig-room-dec21": {
+   "files": 7,
+   "by_ext": {
+    ".md": 2,
+    ".json": 1,
+    ".py": 2,
+    ".blend": 1,
+    ".jpg": 1
+   },
+   "character_media": "cape-rig-room-dec21.blend + rig-360-manifest.json (Cape Jones only)"
+  }
+ },
+ "totals": {
+  "cells": "320/320",
+  "clean_fla_pieces": "5108/5120",
+  "clean_alpha_pieces": 4817,
+  "gp_overlays": "320/320"
+ }
+}

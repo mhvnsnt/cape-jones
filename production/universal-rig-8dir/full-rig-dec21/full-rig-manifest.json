@@ -1,0 +1,61 @@
+{
+ "standard": "Full rig all characters Dec21: pose-bank graphic symbols, zero-tween substitution, 15-layer sandwich, pivots at joints, stock vs scene split",
+ "characters": {
+  "cape-jones": {
+   "cells": 40,
+   "pieces": 639,
+   "dial_mechanism": "drawing substitution: master dial 0-7 yaw x 5 pitch rows swaps whole part-set on locked pivots; nested swap banks eyes/mouth/hands scroll same pivot/scale",
+   "source": "cape-clean-fla-giga-dec20 pieces+gp-overlays (local, landing owed rate-limit)"
+  },
+  "brotherman": {
+   "cells": 40,
+   "pieces": 640,
+   "dial_mechanism": "drawing substitution: master dial 0-7 yaw x 5 pitch rows swaps whole part-set on locked pivots; nested swap banks eyes/mouth/hands scroll same pivot/scale",
+   "source": "cape-clean-fla-giga-dec20 pieces+gp-overlays (local, landing owed rate-limit)"
+  },
+  "velvet": {
+   "cells": 40,
+   "pieces": 640,
+   "dial_mechanism": "drawing substitution: master dial 0-7 yaw x 5 pitch rows swaps whole part-set on locked pivots; nested swap banks eyes/mouth/hands scroll same pivot/scale",
+   "source": "cape-clean-fla-giga-dec20 pieces+gp-overlays (local, landing owed rate-limit)"
+  },
+  "roxie": {
+   "cells": 40,
+   "pieces": 639,
+   "dial_mechanism": "drawing substitution: master dial 0-7 yaw x 5 pitch rows swaps whole part-set on locked pivots; nested swap banks eyes/mouth/hands scroll same pivot/scale",
+   "source": "cape-clean-fla-giga-dec20 pieces+gp-overlays (local, landing owed rate-limit)"
+  },
+  "sable": {
+   "cells": 40,
+   "pieces": 630,
+   "dial_mechanism": "drawing substitution: master dial 0-7 yaw x 5 pitch rows swaps whole part-set on locked pivots; nested swap banks eyes/mouth/hands scroll same pivot/scale",
+   "source": "cape-clean-fla-giga-dec20 pieces+gp-overlays (local, landing owed rate-limit)"
+  },
+  "afrobeatz": {
+   "cells": 40,
+   "pieces": 640,
+   "dial_mechanism": "drawing substitution: master dial 0-7 yaw x 5 pitch rows swaps whole part-set on locked pivots; nested swap banks eyes/mouth/hands scroll same pivot/scale",
+   "source": "cape-clean-fla-giga-dec20 pieces+gp-overlays (local, landing owed rate-limit)"
+  },
+  "jerome": {
+   "cells": 40,
+   "pieces": 640,
+   "dial_mechanism": "drawing substitution: master dial 0-7 yaw x 5 pitch rows swaps whole part-set on locked pivots; nested swap banks eyes/mouth/hands scroll same pivot/scale",
+   "source": "cape-clean-fla-giga-dec20 pieces+gp-overlays (local, landing owed rate-limit)"
+  },
+  "pantera-2d": {
+   "cells": 40,
+   "pieces": 640,
+   "dial_mechanism": "drawing substitution: master dial 0-7 yaw x 5 pitch rows swaps whole part-set on locked pivots; nested swap banks eyes/mouth/hands scroll same pivot/scale",
+   "source": "cape-clean-fla-giga-dec20 pieces+gp-overlays (local, landing owed rate-limit)"
+  }
+ },
+ "total_cells": 320,
+ "total_pieces": 5108,
+ "defects_named": [
+  "Roxie/Sable cells catsuit swap, default attire 39/40 owed each",
+  "piece offsets/pivots not in summary registry - rebuild registry with offset/z/pivot per piece owed",
+  "generated exploded FLA sheets per angle owed artist-clean source",
+  "Cape white-eyes default, pupils expression only"
+ ]
+}
