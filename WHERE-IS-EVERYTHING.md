@@ -323,3 +323,5 @@ NOT APPROVED pending owner verdict.
 - Google Flow route Roxie/Sable: `docs/google-flow-route-dec21/GOOGLE-FLOW-ROUTE-DEC21.md` + `flow-prompts.json`
 
 - Roxie/Sable Flow default40 batch+slice/gate: `production/universal-rig-8dir/roxie-sable-flow-dec21/README.md`
+
+- Roxie/Sable Flow downloaded sheets sliced+gate FAIL+report+v2 prompts: `production/universal-rig-8dir/roxie-sable-flow-dec21/downloaded-sliced-dec21/`

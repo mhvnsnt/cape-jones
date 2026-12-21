@@ -459,3 +459,5 @@ NOT APPROVED pending owner verdict.
 - Google Flow route Dec21 15:46 CST: correction sheets/avatar are Muse Image (Meta) not Google; Flow top image Nano Banana 3 0 credits daily cap, top video Omni Flash 1.2, Veo 3.1 Lite baseline, Pro Ultra-only retires Dec22. No unrestricted Flow, Google filter untested for Roxie/Sable. Route+prompts docs/google-flow-route-dec21/ NOT APPROVED pending verdict, browser execution parent route.
 
 - Flow Roxie Sheet A PASSED Nano Banana 3 project Dec21 15:52 CST (parent report); result download + Roxie B/Sable A/Sable B browser batch owed, slice/gate/FLA pipeline ready+tested production/universal-rig-8dir/roxie-sable-flow-dec21/. Default still 1/40 each on disk, NOT APPROVED pending verdict.
+
+- Flow Roxie/Sable sheets DOWNLOADED Dec21 16:02-16:10 CST, sliced 25+25 alpha-pass, canonical 40 GATE FAIL (photoreal, wrong outfits, front-hemisphere A, single-pitch B), FLA blocked, reference only NOT APPROVED, default still 1/40 each: `production/universal-rig-8dir/roxie-sable-flow-dec21/downloaded-sliced-dec21/REPORT-FLOW-SLICED-GATE-DEC21.md` v2 row prompts ready for Flow regeneration.
