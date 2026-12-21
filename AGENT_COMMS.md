@@ -288,3 +288,5 @@ previous cape-jones 8dir pack SUPERSEDED, approved front rig unchanged.
 - Spherical 40 labels Dec20 20:45 CST: layman cell names verbatim + 320 labeled slots 8 character rigs + chart; Giga correction gumball/fosters-home private study repos exist material in Releases study-only. Path production/universal-rig-8dir/spherical-40-labels-dec20/ NOT APPROVED.
 
 - Cape pupils/no-pupils rig Dec20 20:23 CST: measured turntable APPROVED PERFECT as with-pupils expression version; no-pupils default (90% white eyes) articulated FK 8-dir idle/walk/fight proof built+landed production/universal-rig-8dir/cape-jones-nopupils-rig-dec20/ NOT APPROVED pending verdict.
+
+- Cape attires 2D Dec20: inventory exact from files (western-heart cyborg-x ATTIRE-SLOTS + cape-jones attire2-pieces): Attire1 Cape Jones (Tripo) 2D FLA 40/40 cells layman-labeled, clean alpha, height1400/baseline1460, GP overlays, pieces+swap manifest; Attire2 female reskin STAGED blanks only not built 3D, 0/40 missing labeled. Path production/universal-rig-8dir/cape-jones-attires-2d-dec20/ NOT APPROVED pending verdict, pitch mild high/low named.

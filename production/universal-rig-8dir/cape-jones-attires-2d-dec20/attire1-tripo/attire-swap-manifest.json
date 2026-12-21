@@ -1,0 +1,2339 @@
+{
+ "attire": "attire1-cape-jones-tripo",
+ "display_name": "Cape Jones (Tripo)",
+ "source_3d": "western-heart roster/cyborg-x/ATTIRE-SLOTS.md slot1 game/assets/models/cape-jones.glb DEFAULT; cape-jones 3d-assets/cape-jones-tripo round8",
+ "pivot": {
+  "canvas": [
+   1100,
+   1520
+  ],
+  "height": 1400,
+  "baseline": 1460,
+  "center_x": 550,
+  "normalization": "similarity only (uniform scale+translation)"
+ },
+ "eyes": "90% white, no pupils default; pupils = expression swap only (pupils-approved version separate)",
+ "layer_law": "front/3Q-front/side arms front of torso, cape behind; back/3Q-back cape TOP layer covering back",
+ "cells": [
+  {
+   "cell": 1,
+   "id": "01-top-down-front",
+   "layman": "top-down front",
+   "pitch_row": "Top-down looking down at him",
+   "pitch_deg": 60,
+   "yaw": "front",
+   "yaw_deg": 0,
+   "file": "cells/01-top-down-front.png",
+   "pieces": {
+    "head": {
+     "offset": [
+      0,
+      0
+     ],
+     "size": [
+      1100,
+      430
+     ]
+    },
+    "torso": {
+     "offset": [
+      0,
+      360
+     ],
+     "size": [
+      1100,
+      540
+     ]
+    },
+    "pelvis": {
+     "offset": [
+      0,
+      830
+     ],
+     "size": [
+      1100,
+      250
+     ]
+    },
+    "legs": {
+     "offset": [
+      0,
+      1010
+     ],
+     "size": [
+      1100,
+      510
+     ]
+    }
+   },
+   "gp": "gp/01-top-down-front-gp.jpg",
+   "source": "held spherical pitch sheet row1 (cape-spherical-rig-dec20, NOT APPROVED)",
+   "defect": "pitch reads high/top-down intermediate",
+   "border_alpha_max": 0,
+   "figure_height_px": 1400,
+   "status": "built NOT APPROVED pending owner verdict"
+  },
+  {
+   "cell": 2,
+   "id": "02-top-down-front-right-corner",
+   "layman": "top-down front-right corner",
+   "pitch_row": "Top-down looking down at him",
+   "pitch_deg": 60,
+   "yaw": "front-right corner",
+   "yaw_deg": 45,
+   "file": "cells/02-top-down-front-right-corner.png",
+   "pieces": {
+    "head": {
+     "offset": [
+      0,
+      0
+     ],
+     "size": [
+      1100,
+      430
+     ]
+    },
+    "torso": {
+     "offset": [
+      0,
+      360
+     ],
+     "size": [
+      1100,
+      540
+     ]
+    },
+    "pelvis": {
+     "offset": [
+      0,
+      830
+     ],
+     "size": [
+      1100,
+      250
+     ]
+    },
+    "legs": {
+     "offset": [
+      0,
+      1010
+     ],
+     "size": [
+      1100,
+      510
+     ]
+    }
+   },
+   "gp": "gp/02-top-down-front-right-corner-gp.jpg",
+   "source": "held spherical pitch sheet row1 (cape-spherical-rig-dec20, NOT APPROVED)",
+   "defect": "pitch reads high/top-down intermediate",
+   "border_alpha_max": 0,
+   "figure_height_px": 1400,
+   "status": "built NOT APPROVED pending owner verdict"
+  },
+  {
+   "cell": 3,
+   "id": "03-top-down-right-side",
+   "layman": "top-down right side",
+   "pitch_row": "Top-down looking down at him",
+   "pitch_deg": 60,
+   "yaw": "right side",
+   "yaw_deg": 90,
+   "file": "cells/03-top-down-right-side.png",
+   "pieces": {
+    "head": {
+     "offset": [
+      0,
+      0
+     ],
+     "size": [
+      1100,
+      430
+     ]
+    },
+    "torso": {
+     "offset": [
+      0,
+      360
+     ],
+     "size": [
+      1100,
+      540
+     ]
+    },
+    "pelvis": {
+     "offset": [
+      0,
+      830
+     ],
+     "size": [
+      1100,
+      250
+     ]
+    },
+    "legs": {
+     "offset": [
+      0,
+      1010
+     ],
+     "size": [
+      1100,
+      510
+     ]
+    }
+   },
+   "gp": "gp/03-top-down-right-side-gp.jpg",
+   "source": "held spherical pitch sheet row1 (cape-spherical-rig-dec20, NOT APPROVED)",
+   "defect": "pitch reads high/top-down intermediate",
+   "border_alpha_max": 0,
+   "figure_height_px": 1400,
+   "status": "built NOT APPROVED pending owner verdict"
+  },
+  {
+   "cell": 4,
+   "id": "04-top-down-back-right-corner",
+   "layman": "top-down back-right corner",
+   "pitch_row": "Top-down looking down at him",
+   "pitch_deg": 60,
+   "yaw": "back-right corner",
+   "yaw_deg": 135,
+   "file": "cells/04-top-down-back-right-corner.png",
+   "pieces": {
+    "head": {
+     "offset": [
+      0,
+      0
+     ],
+     "size": [
+      1100,
+      430
+     ]
+    },
+    "torso": {
+     "offset": [
+      0,
+      360
+     ],
+     "size": [
+      1100,
+      540
+     ]
+    },
+    "pelvis": {
+     "offset": [
+      0,
+      830
+     ],
+     "size": [
+      1100,
+      250
+     ]
+    },
+    "legs": {
+     "offset": [
+      0,
+      1010
+     ],
+     "size": [
+      1100,
+      510
+     ]
+    }
+   },
+   "gp": "gp/04-top-down-back-right-corner-gp.jpg",
+   "source": "held spherical pitch sheet row1 (cape-spherical-rig-dec20, NOT APPROVED)",
+   "defect": "pitch reads high/top-down intermediate",
+   "border_alpha_max": 0,
+   "figure_height_px": 1400,
+   "status": "built NOT APPROVED pending owner verdict"
+  },
+  {
+   "cell": 5,
+   "id": "05-top-down-back",
+   "layman": "top-down back",
+   "pitch_row": "Top-down looking down at him",
+   "pitch_deg": 60,
+   "yaw": "back",
+   "yaw_deg": 180,
+   "file": "cells/05-top-down-back.png",
+   "pieces": {
+    "head": {
+     "offset": [
+      0,
+      0
+     ],
+     "size": [
+      1100,
+      430
+     ]
+    },
+    "torso": {
+     "offset": [
+      0,
+      360
+     ],
+     "size": [
+      1100,
+      540
+     ]
+    },
+    "pelvis": {
+     "offset": [
+      0,
+      830
+     ],
+     "size": [
+      1100,
+      250
+     ]
+    },
+    "legs": {
+     "offset": [
+      0,
+      1010
+     ],
+     "size": [
+      1100,
+      510
+     ]
+    }
+   },
+   "gp": "gp/05-top-down-back-gp.jpg",
+   "source": "held spherical pitch sheet row1 (cape-spherical-rig-dec20, NOT APPROVED)",
+   "defect": "pitch reads high/top-down intermediate",
+   "border_alpha_max": 0,
+   "figure_height_px": 1400,
+   "status": "built NOT APPROVED pending owner verdict"
+  },
+  {
+   "cell": 6,
+   "id": "06-top-down-back-left-corner",
+   "layman": "top-down back-left corner",
+   "pitch_row": "Top-down looking down at him",
+   "pitch_deg": 60,
+   "yaw": "back-left corner",
+   "yaw_deg": 225,
+   "file": "cells/06-top-down-back-left-corner.png",
+   "pieces": {
+    "head": {
+     "offset": [
+      0,
+      0
+     ],
+     "size": [
+      1100,
+      430
+     ]
+    },
+    "torso": {
+     "offset": [
+      0,
+      360
+     ],
+     "size": [
+      1100,
+      540
+     ]
+    },
+    "pelvis": {
+     "offset": [
+      0,
+      830
+     ],
+     "size": [
+      1100,
+      250
+     ]
+    },
+    "legs": {
+     "offset": [
+      0,
+      1010
+     ],
+     "size": [
+      1100,
+      510
+     ]
+    }
+   },
+   "gp": "gp/06-top-down-back-left-corner-gp.jpg",
+   "source": "baked vertical-axis flip of held 3q-back-right",
+   "defect": "mirror baked, never runtime negative scale",
+   "border_alpha_max": 0,
+   "figure_height_px": 1400,
+   "status": "built NOT APPROVED pending owner verdict"
+  },
+  {
+   "cell": 7,
+   "id": "07-top-down-left-side",
+   "layman": "top-down left side",
+   "pitch_row": "Top-down looking down at him",
+   "pitch_deg": 60,
+   "yaw": "left side",
+   "yaw_deg": 270,
+   "file": "cells/07-top-down-left-side.png",
+   "pieces": {
+    "head": {
+     "offset": [
+      0,
+      0
+     ],
+     "size": [
+      1100,
+      430
+     ]
+    },
+    "torso": {
+     "offset": [
+      0,
+      360
+     ],
+     "size": [
+      1100,
+      540
+     ]
+    },
+    "pelvis": {
+     "offset": [
+      0,
+      830
+     ],
+     "size": [
+      1100,
+      250
+     ]
+    },
+    "legs": {
+     "offset": [
+      0,
+      1010
+     ],
+     "size": [
+      1100,
+      510
+     ]
+    }
+   },
+   "gp": "gp/07-top-down-left-side-gp.jpg",
+   "source": "baked vertical-axis flip of held side-right",
+   "defect": "mirror baked",
+   "border_alpha_max": 0,
+   "figure_height_px": 1400,
+   "status": "built NOT APPROVED pending owner verdict"
+  },
+  {
+   "cell": 8,
+   "id": "08-top-down-front-left-corner",
+   "layman": "top-down front-left corner",
+   "pitch_row": "Top-down looking down at him",
+   "pitch_deg": 60,
+   "yaw": "front-left corner",
+   "yaw_deg": 315,
+   "file": "cells/08-top-down-front-left-corner.png",
+   "pieces": {
+    "head": {
+     "offset": [
+      0,
+      0
+     ],
+     "size": [
+      1100,
+      430
+     ]
+    },
+    "torso": {
+     "offset": [
+      0,
+      360
+     ],
+     "size": [
+      1100,
+      540
+     ]
+    },
+    "pelvis": {
+     "offset": [
+      0,
+      830
+     ],
+     "size": [
+      1100,
+      250
+     ]
+    },
+    "legs": {
+     "offset": [
+      0,
+      1010
+     ],
+     "size": [
+      1100,
+      510
+     ]
+    }
+   },
+   "gp": "gp/08-top-down-front-left-corner-gp.jpg",
+   "source": "baked vertical-axis flip of held 3q-front-right",
+   "defect": "mirror baked",
+   "border_alpha_max": 0,
+   "figure_height_px": 1400,
+   "status": "built NOT APPROVED pending owner verdict"
+  },
+  {
+   "cell": 9,
+   "id": "09-high-front",
+   "layman": "high front",
+   "pitch_row": "High angle slightly above",
+   "pitch_deg": 30,
+   "yaw": "front",
+   "yaw_deg": 0,
+   "file": "cells/09-high-front.png",
+   "pieces": {
+    "head": {
+     "offset": [
+      0,
+      0
+     ],
+     "size": [
+      1100,
+      430
+     ]
+    },
+    "torso": {
+     "offset": [
+      0,
+      360
+     ],
+     "size": [
+      1100,
+      540
+     ]
+    },
+    "pelvis": {
+     "offset": [
+      0,
+      830
+     ],
+     "size": [
+      1100,
+      250
+     ]
+    },
+    "legs": {
+     "offset": [
+      0,
+      1010
+     ],
+     "size": [
+      1100,
+      510
+     ]
+    }
+   },
+   "gp": "gp/09-high-front-gp.jpg",
+   "source": "generated sheet A Dec20 (identity-locked, white eyes)",
+   "defect": "pitch mild: reads high-angle not top-down; assigned to high row",
+   "border_alpha_max": 0,
+   "figure_height_px": 1400,
+   "status": "built NOT APPROVED pending owner verdict"
+  },
+  {
+   "cell": 10,
+   "id": "10-high-front-right-corner",
+   "layman": "high front-right corner",
+   "pitch_row": "High angle slightly above",
+   "pitch_deg": 30,
+   "yaw": "front-right corner",
+   "yaw_deg": 45,
+   "file": "cells/10-high-front-right-corner.png",
+   "pieces": {
+    "head": {
+     "offset": [
+      0,
+      0
+     ],
+     "size": [
+      1100,
+      430
+     ]
+    },
+    "torso": {
+     "offset": [
+      0,
+      360
+     ],
+     "size": [
+      1100,
+      540
+     ]
+    },
+    "pelvis": {
+     "offset": [
+      0,
+      830
+     ],
+     "size": [
+      1100,
+      250
+     ]
+    },
+    "legs": {
+     "offset": [
+      0,
+      1010
+     ],
+     "size": [
+      1100,
+      510
+     ]
+    }
+   },
+   "gp": "gp/10-high-front-right-corner-gp.jpg",
+   "source": "generated sheet A Dec20 (identity-locked, white eyes)",
+   "defect": "pitch mild: reads high-angle not top-down; assigned to high row",
+   "border_alpha_max": 0,
+   "figure_height_px": 1400,
+   "status": "built NOT APPROVED pending owner verdict"
+  },
+  {
+   "cell": 11,
+   "id": "11-high-right-side",
+   "layman": "high right side",
+   "pitch_row": "High angle slightly above",
+   "pitch_deg": 30,
+   "yaw": "right side",
+   "yaw_deg": 90,
+   "file": "cells/11-high-right-side.png",
+   "pieces": {
+    "head": {
+     "offset": [
+      0,
+      0
+     ],
+     "size": [
+      1100,
+      430
+     ]
+    },
+    "torso": {
+     "offset": [
+      0,
+      360
+     ],
+     "size": [
+      1100,
+      540
+     ]
+    },
+    "pelvis": {
+     "offset": [
+      0,
+      830
+     ],
+     "size": [
+      1100,
+      250
+     ]
+    },
+    "legs": {
+     "offset": [
+      0,
+      1010
+     ],
+     "size": [
+      1100,
+      510
+     ]
+    }
+   },
+   "gp": "gp/11-high-right-side-gp.jpg",
+   "source": "generated sheet A Dec20 (identity-locked, white eyes)",
+   "defect": "pitch mild: reads high-angle not top-down; assigned to high row",
+   "border_alpha_max": 0,
+   "figure_height_px": 1400,
+   "status": "built NOT APPROVED pending owner verdict"
+  },
+  {
+   "cell": 12,
+   "id": "12-high-back-right-corner",
+   "layman": "high back-right corner",
+   "pitch_row": "High angle slightly above",
+   "pitch_deg": 30,
+   "yaw": "back-right corner",
+   "yaw_deg": 135,
+   "file": "cells/12-high-back-right-corner.png",
+   "pieces": {
+    "head": {
+     "offset": [
+      0,
+      0
+     ],
+     "size": [
+      1100,
+      430
+     ]
+    },
+    "torso": {
+     "offset": [
+      0,
+      360
+     ],
+     "size": [
+      1100,
+      540
+     ]
+    },
+    "pelvis": {
+     "offset": [
+      0,
+      830
+     ],
+     "size": [
+      1100,
+      250
+     ]
+    },
+    "legs": {
+     "offset": [
+      0,
+      1010
+     ],
+     "size": [
+      1100,
+      510
+     ]
+    }
+   },
+   "gp": "gp/12-high-back-right-corner-gp.jpg",
+   "source": "generated sheet A Dec20 (identity-locked, white eyes)",
+   "defect": "pitch mild: reads high-angle not top-down; assigned to high row",
+   "border_alpha_max": 0,
+   "figure_height_px": 1400,
+   "status": "built NOT APPROVED pending owner verdict"
+  },
+  {
+   "cell": 13,
+   "id": "13-high-back",
+   "layman": "high back",
+   "pitch_row": "High angle slightly above",
+   "pitch_deg": 30,
+   "yaw": "back",
+   "yaw_deg": 180,
+   "file": "cells/13-high-back.png",
+   "pieces": {
+    "head": {
+     "offset": [
+      0,
+      0
+     ],
+     "size": [
+      1100,
+      430
+     ]
+    },
+    "torso": {
+     "offset": [
+      0,
+      360
+     ],
+     "size": [
+      1100,
+      540
+     ]
+    },
+    "pelvis": {
+     "offset": [
+      0,
+      830
+     ],
+     "size": [
+      1100,
+      250
+     ]
+    },
+    "legs": {
+     "offset": [
+      0,
+      1010
+     ],
+     "size": [
+      1100,
+      510
+     ]
+    }
+   },
+   "gp": "gp/13-high-back-gp.jpg",
+   "source": "generated sheet A Dec20 (identity-locked, white eyes)",
+   "defect": "pitch mild: reads high-angle not top-down; assigned to high row",
+   "border_alpha_max": 0,
+   "figure_height_px": 1400,
+   "status": "built NOT APPROVED pending owner verdict"
+  },
+  {
+   "cell": 14,
+   "id": "14-high-back-left-corner",
+   "layman": "high back-left corner",
+   "pitch_row": "High angle slightly above",
+   "pitch_deg": 30,
+   "yaw": "back-left corner",
+   "yaw_deg": 225,
+   "file": "cells/14-high-back-left-corner.png",
+   "pieces": {
+    "head": {
+     "offset": [
+      0,
+      0
+     ],
+     "size": [
+      1100,
+      430
+     ]
+    },
+    "torso": {
+     "offset": [
+      0,
+      360
+     ],
+     "size": [
+      1100,
+      540
+     ]
+    },
+    "pelvis": {
+     "offset": [
+      0,
+      830
+     ],
+     "size": [
+      1100,
+      250
+     ]
+    },
+    "legs": {
+     "offset": [
+      0,
+      1010
+     ],
+     "size": [
+      1100,
+      510
+     ]
+    }
+   },
+   "gp": "gp/14-high-back-left-corner-gp.jpg",
+   "source": "generated sheet A Dec20 (identity-locked, white eyes)",
+   "defect": "pitch mild: reads high-angle not top-down; assigned to high row",
+   "border_alpha_max": 0,
+   "figure_height_px": 1400,
+   "status": "built NOT APPROVED pending owner verdict"
+  },
+  {
+   "cell": 15,
+   "id": "15-high-left-side",
+   "layman": "high left side",
+   "pitch_row": "High angle slightly above",
+   "pitch_deg": 30,
+   "yaw": "left side",
+   "yaw_deg": 270,
+   "file": "cells/15-high-left-side.png",
+   "pieces": {
+    "head": {
+     "offset": [
+      0,
+      0
+     ],
+     "size": [
+      1100,
+      430
+     ]
+    },
+    "torso": {
+     "offset": [
+      0,
+      360
+     ],
+     "size": [
+      1100,
+      540
+     ]
+    },
+    "pelvis": {
+     "offset": [
+      0,
+      830
+     ],
+     "size": [
+      1100,
+      250
+     ]
+    },
+    "legs": {
+     "offset": [
+      0,
+      1010
+     ],
+     "size": [
+      1100,
+      510
+     ]
+    }
+   },
+   "gp": "gp/15-high-left-side-gp.jpg",
+   "source": "generated sheet A Dec20 (identity-locked, white eyes)",
+   "defect": "pitch mild: reads high-angle not top-down; assigned to high row",
+   "border_alpha_max": 0,
+   "figure_height_px": 1400,
+   "status": "built NOT APPROVED pending owner verdict"
+  },
+  {
+   "cell": 16,
+   "id": "16-high-front-left-corner",
+   "layman": "high front-left corner",
+   "pitch_row": "High angle slightly above",
+   "pitch_deg": 30,
+   "yaw": "front-left corner",
+   "yaw_deg": 315,
+   "file": "cells/16-high-front-left-corner.png",
+   "pieces": {
+    "head": {
+     "offset": [
+      0,
+      0
+     ],
+     "size": [
+      1100,
+      430
+     ]
+    },
+    "torso": {
+     "offset": [
+      0,
+      360
+     ],
+     "size": [
+      1100,
+      540
+     ]
+    },
+    "pelvis": {
+     "offset": [
+      0,
+      830
+     ],
+     "size": [
+      1100,
+      250
+     ]
+    },
+    "legs": {
+     "offset": [
+      0,
+      1010
+     ],
+     "size": [
+      1100,
+      510
+     ]
+    }
+   },
+   "gp": "gp/16-high-front-left-corner-gp.jpg",
+   "source": "generated sheet A Dec20 (identity-locked, white eyes)",
+   "defect": "pitch mild: reads high-angle not top-down; assigned to high row",
+   "border_alpha_max": 0,
+   "figure_height_px": 1400,
+   "status": "built NOT APPROVED pending owner verdict"
+  },
+  {
+   "cell": 17,
+   "id": "17-level-front",
+   "layman": "level front",
+   "pitch_row": "Level eye-level",
+   "pitch_deg": 0,
+   "yaw": "front",
+   "yaw_deg": 0,
+   "file": "cells/17-level-front.png",
+   "pieces": {
+    "head": {
+     "offset": [
+      0,
+      0
+     ],
+     "size": [
+      1100,
+      430
+     ]
+    },
+    "torso": {
+     "offset": [
+      0,
+      360
+     ],
+     "size": [
+      1100,
+      540
+     ]
+    },
+    "pelvis": {
+     "offset": [
+      0,
+      830
+     ],
+     "size": [
+      1100,
+      250
+     ]
+    },
+    "legs": {
+     "offset": [
+      0,
+      1010
+     ],
+     "size": [
+      1100,
+      510
+     ]
+    }
+   },
+   "gp": "gp/17-level-front-gp.jpg",
+   "source": "measured no-pupils 8-dir (cape-jones-nopupils-rig-dec20)",
+   "defect": "",
+   "border_alpha_max": 0,
+   "figure_height_px": 1397,
+   "status": "built NOT APPROVED pending owner verdict"
+  },
+  {
+   "cell": 18,
+   "id": "18-level-front-right-corner",
+   "layman": "level front-right corner",
+   "pitch_row": "Level eye-level",
+   "pitch_deg": 0,
+   "yaw": "front-right corner",
+   "yaw_deg": 45,
+   "file": "cells/18-level-front-right-corner.png",
+   "pieces": {
+    "head": {
+     "offset": [
+      0,
+      0
+     ],
+     "size": [
+      1100,
+      430
+     ]
+    },
+    "torso": {
+     "offset": [
+      0,
+      360
+     ],
+     "size": [
+      1100,
+      540
+     ]
+    },
+    "pelvis": {
+     "offset": [
+      0,
+      830
+     ],
+     "size": [
+      1100,
+      250
+     ]
+    },
+    "legs": {
+     "offset": [
+      0,
+      1010
+     ],
+     "size": [
+      1100,
+      510
+     ]
+    }
+   },
+   "gp": "gp/18-level-front-right-corner-gp.jpg",
+   "source": "measured no-pupils 8-dir (cape-jones-nopupils-rig-dec20)",
+   "defect": "",
+   "border_alpha_max": 0,
+   "figure_height_px": 1400,
+   "status": "built NOT APPROVED pending owner verdict"
+  },
+  {
+   "cell": 19,
+   "id": "19-level-right-side",
+   "layman": "level right side",
+   "pitch_row": "Level eye-level",
+   "pitch_deg": 0,
+   "yaw": "right side",
+   "yaw_deg": 90,
+   "file": "cells/19-level-right-side.png",
+   "pieces": {
+    "head": {
+     "offset": [
+      0,
+      0
+     ],
+     "size": [
+      1100,
+      430
+     ]
+    },
+    "torso": {
+     "offset": [
+      0,
+      360
+     ],
+     "size": [
+      1100,
+      540
+     ]
+    },
+    "pelvis": {
+     "offset": [
+      0,
+      830
+     ],
+     "size": [
+      1100,
+      250
+     ]
+    },
+    "legs": {
+     "offset": [
+      0,
+      1010
+     ],
+     "size": [
+      1100,
+      510
+     ]
+    }
+   },
+   "gp": "gp/19-level-right-side-gp.jpg",
+   "source": "measured no-pupils 8-dir (cape-jones-nopupils-rig-dec20)",
+   "defect": "",
+   "border_alpha_max": 0,
+   "figure_height_px": 1400,
+   "status": "built NOT APPROVED pending owner verdict"
+  },
+  {
+   "cell": 20,
+   "id": "20-level-back-right-corner",
+   "layman": "level back-right corner",
+   "pitch_row": "Level eye-level",
+   "pitch_deg": 0,
+   "yaw": "back-right corner",
+   "yaw_deg": 135,
+   "file": "cells/20-level-back-right-corner.png",
+   "pieces": {
+    "head": {
+     "offset": [
+      0,
+      0
+     ],
+     "size": [
+      1100,
+      430
+     ]
+    },
+    "torso": {
+     "offset": [
+      0,
+      360
+     ],
+     "size": [
+      1100,
+      540
+     ]
+    },
+    "pelvis": {
+     "offset": [
+      0,
+      830
+     ],
+     "size": [
+      1100,
+      250
+     ]
+    },
+    "legs": {
+     "offset": [
+      0,
+      1010
+     ],
+     "size": [
+      1100,
+      510
+     ]
+    }
+   },
+   "gp": "gp/20-level-back-right-corner-gp.jpg",
+   "source": "measured no-pupils 8-dir (cape-jones-nopupils-rig-dec20)",
+   "defect": "",
+   "border_alpha_max": 0,
+   "figure_height_px": 1400,
+   "status": "built NOT APPROVED pending owner verdict"
+  },
+  {
+   "cell": 21,
+   "id": "21-level-back",
+   "layman": "level back",
+   "pitch_row": "Level eye-level",
+   "pitch_deg": 0,
+   "yaw": "back",
+   "yaw_deg": 180,
+   "file": "cells/21-level-back.png",
+   "pieces": {
+    "head": {
+     "offset": [
+      0,
+      0
+     ],
+     "size": [
+      1100,
+      430
+     ]
+    },
+    "torso": {
+     "offset": [
+      0,
+      360
+     ],
+     "size": [
+      1100,
+      540
+     ]
+    },
+    "pelvis": {
+     "offset": [
+      0,
+      830
+     ],
+     "size": [
+      1100,
+      250
+     ]
+    },
+    "legs": {
+     "offset": [
+      0,
+      1010
+     ],
+     "size": [
+      1100,
+      510
+     ]
+    }
+   },
+   "gp": "gp/21-level-back-gp.jpg",
+   "source": "measured no-pupils 8-dir (cape-jones-nopupils-rig-dec20)",
+   "defect": "",
+   "border_alpha_max": 0,
+   "figure_height_px": 1400,
+   "status": "built NOT APPROVED pending owner verdict"
+  },
+  {
+   "cell": 22,
+   "id": "22-level-back-left-corner",
+   "layman": "level back-left corner",
+   "pitch_row": "Level eye-level",
+   "pitch_deg": 0,
+   "yaw": "back-left corner",
+   "yaw_deg": 225,
+   "file": "cells/22-level-back-left-corner.png",
+   "pieces": {
+    "head": {
+     "offset": [
+      0,
+      0
+     ],
+     "size": [
+      1100,
+      430
+     ]
+    },
+    "torso": {
+     "offset": [
+      0,
+      360
+     ],
+     "size": [
+      1100,
+      540
+     ]
+    },
+    "pelvis": {
+     "offset": [
+      0,
+      830
+     ],
+     "size": [
+      1100,
+      250
+     ]
+    },
+    "legs": {
+     "offset": [
+      0,
+      1010
+     ],
+     "size": [
+      1100,
+      510
+     ]
+    }
+   },
+   "gp": "gp/22-level-back-left-corner-gp.jpg",
+   "source": "measured no-pupils 8-dir (cape-jones-nopupils-rig-dec20)",
+   "defect": "",
+   "border_alpha_max": 0,
+   "figure_height_px": 1400,
+   "status": "built NOT APPROVED pending owner verdict"
+  },
+  {
+   "cell": 23,
+   "id": "23-level-left-side",
+   "layman": "level left side",
+   "pitch_row": "Level eye-level",
+   "pitch_deg": 0,
+   "yaw": "left side",
+   "yaw_deg": 270,
+   "file": "cells/23-level-left-side.png",
+   "pieces": {
+    "head": {
+     "offset": [
+      0,
+      0
+     ],
+     "size": [
+      1100,
+      430
+     ]
+    },
+    "torso": {
+     "offset": [
+      0,
+      360
+     ],
+     "size": [
+      1100,
+      540
+     ]
+    },
+    "pelvis": {
+     "offset": [
+      0,
+      830
+     ],
+     "size": [
+      1100,
+      250
+     ]
+    },
+    "legs": {
+     "offset": [
+      0,
+      1010
+     ],
+     "size": [
+      1100,
+      510
+     ]
+    }
+   },
+   "gp": "gp/23-level-left-side-gp.jpg",
+   "source": "measured no-pupils 8-dir (cape-jones-nopupils-rig-dec20)",
+   "defect": "",
+   "border_alpha_max": 0,
+   "figure_height_px": 1400,
+   "status": "built NOT APPROVED pending owner verdict"
+  },
+  {
+   "cell": 24,
+   "id": "24-level-front-left-corner",
+   "layman": "level front-left corner",
+   "pitch_row": "Level eye-level",
+   "pitch_deg": 0,
+   "yaw": "front-left corner",
+   "yaw_deg": 315,
+   "file": "cells/24-level-front-left-corner.png",
+   "pieces": {
+    "head": {
+     "offset": [
+      0,
+      0
+     ],
+     "size": [
+      1100,
+      430
+     ]
+    },
+    "torso": {
+     "offset": [
+      0,
+      360
+     ],
+     "size": [
+      1100,
+      540
+     ]
+    },
+    "pelvis": {
+     "offset": [
+      0,
+      830
+     ],
+     "size": [
+      1100,
+      250
+     ]
+    },
+    "legs": {
+     "offset": [
+      0,
+      1010
+     ],
+     "size": [
+      1100,
+      510
+     ]
+    }
+   },
+   "gp": "gp/24-level-front-left-corner-gp.jpg",
+   "source": "measured no-pupils 8-dir (cape-jones-nopupils-rig-dec20)",
+   "defect": "",
+   "border_alpha_max": 0,
+   "figure_height_px": 1400,
+   "status": "built NOT APPROVED pending owner verdict"
+  },
+  {
+   "cell": 25,
+   "id": "25-low-front",
+   "layman": "low front",
+   "pitch_row": "Low angle slightly below",
+   "pitch_deg": -30,
+   "yaw": "front",
+   "yaw_deg": 0,
+   "file": "cells/25-low-front.png",
+   "pieces": {
+    "head": {
+     "offset": [
+      0,
+      0
+     ],
+     "size": [
+      1100,
+      430
+     ]
+    },
+    "torso": {
+     "offset": [
+      0,
+      360
+     ],
+     "size": [
+      1100,
+      540
+     ]
+    },
+    "pelvis": {
+     "offset": [
+      0,
+      830
+     ],
+     "size": [
+      1100,
+      250
+     ]
+    },
+    "legs": {
+     "offset": [
+      0,
+      1010
+     ],
+     "size": [
+      1100,
+      510
+     ]
+    }
+   },
+   "gp": "gp/25-low-front-gp.jpg",
+   "source": "generated sheet B Dec20 low row",
+   "defect": "pitch mild low-angle",
+   "border_alpha_max": 0,
+   "figure_height_px": 1400,
+   "status": "built NOT APPROVED pending owner verdict"
+  },
+  {
+   "cell": 26,
+   "id": "26-low-front-right-corner",
+   "layman": "low front-right corner",
+   "pitch_row": "Low angle slightly below",
+   "pitch_deg": -30,
+   "yaw": "front-right corner",
+   "yaw_deg": 45,
+   "file": "cells/26-low-front-right-corner.png",
+   "pieces": {
+    "head": {
+     "offset": [
+      0,
+      0
+     ],
+     "size": [
+      1100,
+      430
+     ]
+    },
+    "torso": {
+     "offset": [
+      0,
+      360
+     ],
+     "size": [
+      1100,
+      540
+     ]
+    },
+    "pelvis": {
+     "offset": [
+      0,
+      830
+     ],
+     "size": [
+      1100,
+      250
+     ]
+    },
+    "legs": {
+     "offset": [
+      0,
+      1010
+     ],
+     "size": [
+      1100,
+      510
+     ]
+    }
+   },
+   "gp": "gp/26-low-front-right-corner-gp.jpg",
+   "source": "generated sheet B Dec20 low row",
+   "defect": "pitch mild low-angle",
+   "border_alpha_max": 0,
+   "figure_height_px": 1400,
+   "status": "built NOT APPROVED pending owner verdict"
+  },
+  {
+   "cell": 27,
+   "id": "27-low-right-side",
+   "layman": "low right side",
+   "pitch_row": "Low angle slightly below",
+   "pitch_deg": -30,
+   "yaw": "right side",
+   "yaw_deg": 90,
+   "file": "cells/27-low-right-side.png",
+   "pieces": {
+    "head": {
+     "offset": [
+      0,
+      0
+     ],
+     "size": [
+      1100,
+      430
+     ]
+    },
+    "torso": {
+     "offset": [
+      0,
+      360
+     ],
+     "size": [
+      1100,
+      540
+     ]
+    },
+    "pelvis": {
+     "offset": [
+      0,
+      830
+     ],
+     "size": [
+      1100,
+      250
+     ]
+    },
+    "legs": {
+     "offset": [
+      0,
+      1010
+     ],
+     "size": [
+      1100,
+      510
+     ]
+    }
+   },
+   "gp": "gp/27-low-right-side-gp.jpg",
+   "source": "generated sheet B Dec20 low row",
+   "defect": "pitch mild low-angle",
+   "border_alpha_max": 0,
+   "figure_height_px": 1400,
+   "status": "built NOT APPROVED pending owner verdict"
+  },
+  {
+   "cell": 28,
+   "id": "28-low-back-right-corner",
+   "layman": "low back-right corner",
+   "pitch_row": "Low angle slightly below",
+   "pitch_deg": -30,
+   "yaw": "back-right corner",
+   "yaw_deg": 135,
+   "file": "cells/28-low-back-right-corner.png",
+   "pieces": {
+    "head": {
+     "offset": [
+      0,
+      0
+     ],
+     "size": [
+      1100,
+      430
+     ]
+    },
+    "torso": {
+     "offset": [
+      0,
+      360
+     ],
+     "size": [
+      1100,
+      540
+     ]
+    },
+    "pelvis": {
+     "offset": [
+      0,
+      830
+     ],
+     "size": [
+      1100,
+      250
+     ]
+    },
+    "legs": {
+     "offset": [
+      0,
+      1010
+     ],
+     "size": [
+      1100,
+      510
+     ]
+    }
+   },
+   "gp": "gp/28-low-back-right-corner-gp.jpg",
+   "source": "generated sheet B Dec20 low row",
+   "defect": "pitch mild low-angle",
+   "border_alpha_max": 0,
+   "figure_height_px": 1400,
+   "status": "built NOT APPROVED pending owner verdict"
+  },
+  {
+   "cell": 29,
+   "id": "29-low-back",
+   "layman": "low back",
+   "pitch_row": "Low angle slightly below",
+   "pitch_deg": -30,
+   "yaw": "back",
+   "yaw_deg": 180,
+   "file": "cells/29-low-back.png",
+   "pieces": {
+    "head": {
+     "offset": [
+      0,
+      0
+     ],
+     "size": [
+      1100,
+      430
+     ]
+    },
+    "torso": {
+     "offset": [
+      0,
+      360
+     ],
+     "size": [
+      1100,
+      540
+     ]
+    },
+    "pelvis": {
+     "offset": [
+      0,
+      830
+     ],
+     "size": [
+      1100,
+      250
+     ]
+    },
+    "legs": {
+     "offset": [
+      0,
+      1010
+     ],
+     "size": [
+      1100,
+      510
+     ]
+    }
+   },
+   "gp": "gp/29-low-back-gp.jpg",
+   "source": "generated sheet B Dec20 low row",
+   "defect": "pitch mild low-angle",
+   "border_alpha_max": 0,
+   "figure_height_px": 1400,
+   "status": "built NOT APPROVED pending owner verdict"
+  },
+  {
+   "cell": 30,
+   "id": "30-low-back-left-corner",
+   "layman": "low back-left corner",
+   "pitch_row": "Low angle slightly below",
+   "pitch_deg": -30,
+   "yaw": "back-left corner",
+   "yaw_deg": 225,
+   "file": "cells/30-low-back-left-corner.png",
+   "pieces": {
+    "head": {
+     "offset": [
+      0,
+      0
+     ],
+     "size": [
+      1100,
+      430
+     ]
+    },
+    "torso": {
+     "offset": [
+      0,
+      360
+     ],
+     "size": [
+      1100,
+      540
+     ]
+    },
+    "pelvis": {
+     "offset": [
+      0,
+      830
+     ],
+     "size": [
+      1100,
+      250
+     ]
+    },
+    "legs": {
+     "offset": [
+      0,
+      1010
+     ],
+     "size": [
+      1100,
+      510
+     ]
+    }
+   },
+   "gp": "gp/30-low-back-left-corner-gp.jpg",
+   "source": "generated sheet B Dec20 low row",
+   "defect": "pitch mild low-angle",
+   "border_alpha_max": 0,
+   "figure_height_px": 1400,
+   "status": "built NOT APPROVED pending owner verdict"
+  },
+  {
+   "cell": 31,
+   "id": "31-low-left-side",
+   "layman": "low left side",
+   "pitch_row": "Low angle slightly below",
+   "pitch_deg": -30,
+   "yaw": "left side",
+   "yaw_deg": 270,
+   "file": "cells/31-low-left-side.png",
+   "pieces": {
+    "head": {
+     "offset": [
+      0,
+      0
+     ],
+     "size": [
+      1100,
+      430
+     ]
+    },
+    "torso": {
+     "offset": [
+      0,
+      360
+     ],
+     "size": [
+      1100,
+      540
+     ]
+    },
+    "pelvis": {
+     "offset": [
+      0,
+      830
+     ],
+     "size": [
+      1100,
+      250
+     ]
+    },
+    "legs": {
+     "offset": [
+      0,
+      1010
+     ],
+     "size": [
+      1100,
+      510
+     ]
+    }
+   },
+   "gp": "gp/31-low-left-side-gp.jpg",
+   "source": "generated sheet B Dec20 low row",
+   "defect": "pitch mild low-angle",
+   "border_alpha_max": 0,
+   "figure_height_px": 1400,
+   "status": "built NOT APPROVED pending owner verdict"
+  },
+  {
+   "cell": 32,
+   "id": "32-low-front-left-corner",
+   "layman": "low front-left corner",
+   "pitch_row": "Low angle slightly below",
+   "pitch_deg": -30,
+   "yaw": "front-left corner",
+   "yaw_deg": 315,
+   "file": "cells/32-low-front-left-corner.png",
+   "pieces": {
+    "head": {
+     "offset": [
+      0,
+      0
+     ],
+     "size": [
+      1100,
+      430
+     ]
+    },
+    "torso": {
+     "offset": [
+      0,
+      360
+     ],
+     "size": [
+      1100,
+      540
+     ]
+    },
+    "pelvis": {
+     "offset": [
+      0,
+      830
+     ],
+     "size": [
+      1100,
+      250
+     ]
+    },
+    "legs": {
+     "offset": [
+      0,
+      1010
+     ],
+     "size": [
+      1100,
+      510
+     ]
+    }
+   },
+   "gp": "gp/32-low-front-left-corner-gp.jpg",
+   "source": "generated sheet B Dec20 low row",
+   "defect": "pitch mild low-angle",
+   "border_alpha_max": 0,
+   "figure_height_px": 1400,
+   "status": "built NOT APPROVED pending owner verdict"
+  },
+  {
+   "cell": 33,
+   "id": "33-bottom-up-front",
+   "layman": "bottom-up front",
+   "pitch_row": "Bottom-up looking up at him",
+   "pitch_deg": -60,
+   "yaw": "front",
+   "yaw_deg": 0,
+   "file": "cells/33-bottom-up-front.png",
+   "pieces": {
+    "head": {
+     "offset": [
+      0,
+      0
+     ],
+     "size": [
+      1100,
+      430
+     ]
+    },
+    "torso": {
+     "offset": [
+      0,
+      360
+     ],
+     "size": [
+      1100,
+      540
+     ]
+    },
+    "pelvis": {
+     "offset": [
+      0,
+      830
+     ],
+     "size": [
+      1100,
+      250
+     ]
+    },
+    "legs": {
+     "offset": [
+      0,
+      1010
+     ],
+     "size": [
+      1100,
+      510
+     ]
+    }
+   },
+   "gp": "gp/33-bottom-up-front-gp.jpg",
+   "source": "generated sheet C Dec20 bottom-up row",
+   "defect": "boots oversized by foreshortening; design otherwise locked",
+   "border_alpha_max": 0,
+   "figure_height_px": 1400,
+   "status": "built NOT APPROVED pending owner verdict"
+  },
+  {
+   "cell": 34,
+   "id": "34-bottom-up-front-right-corner",
+   "layman": "bottom-up front-right corner",
+   "pitch_row": "Bottom-up looking up at him",
+   "pitch_deg": -60,
+   "yaw": "front-right corner",
+   "yaw_deg": 45,
+   "file": "cells/34-bottom-up-front-right-corner.png",
+   "pieces": {
+    "head": {
+     "offset": [
+      0,
+      0
+     ],
+     "size": [
+      1100,
+      430
+     ]
+    },
+    "torso": {
+     "offset": [
+      0,
+      360
+     ],
+     "size": [
+      1100,
+      540
+     ]
+    },
+    "pelvis": {
+     "offset": [
+      0,
+      830
+     ],
+     "size": [
+      1100,
+      250
+     ]
+    },
+    "legs": {
+     "offset": [
+      0,
+      1010
+     ],
+     "size": [
+      1100,
+      510
+     ]
+    }
+   },
+   "gp": "gp/34-bottom-up-front-right-corner-gp.jpg",
+   "source": "generated sheet C Dec20 bottom-up row",
+   "defect": "boots oversized by foreshortening; design otherwise locked",
+   "border_alpha_max": 0,
+   "figure_height_px": 1400,
+   "status": "built NOT APPROVED pending owner verdict"
+  },
+  {
+   "cell": 35,
+   "id": "35-bottom-up-right-side",
+   "layman": "bottom-up right side",
+   "pitch_row": "Bottom-up looking up at him",
+   "pitch_deg": -60,
+   "yaw": "right side",
+   "yaw_deg": 90,
+   "file": "cells/35-bottom-up-right-side.png",
+   "pieces": {
+    "head": {
+     "offset": [
+      0,
+      0
+     ],
+     "size": [
+      1100,
+      430
+     ]
+    },
+    "torso": {
+     "offset": [
+      0,
+      360
+     ],
+     "size": [
+      1100,
+      540
+     ]
+    },
+    "pelvis": {
+     "offset": [
+      0,
+      830
+     ],
+     "size": [
+      1100,
+      250
+     ]
+    },
+    "legs": {
+     "offset": [
+      0,
+      1010
+     ],
+     "size": [
+      1100,
+      510
+     ]
+    }
+   },
+   "gp": "gp/35-bottom-up-right-side-gp.jpg",
+   "source": "generated sheet C Dec20 bottom-up row",
+   "defect": "boots oversized by foreshortening; design otherwise locked",
+   "border_alpha_max": 0,
+   "figure_height_px": 1400,
+   "status": "built NOT APPROVED pending owner verdict"
+  },
+  {
+   "cell": 36,
+   "id": "36-bottom-up-back-right-corner",
+   "layman": "bottom-up back-right corner",
+   "pitch_row": "Bottom-up looking up at him",
+   "pitch_deg": -60,
+   "yaw": "back-right corner",
+   "yaw_deg": 135,
+   "file": "cells/36-bottom-up-back-right-corner.png",
+   "pieces": {
+    "head": {
+     "offset": [
+      0,
+      0
+     ],
+     "size": [
+      1100,
+      430
+     ]
+    },
+    "torso": {
+     "offset": [
+      0,
+      360
+     ],
+     "size": [
+      1100,
+      540
+     ]
+    },
+    "pelvis": {
+     "offset": [
+      0,
+      830
+     ],
+     "size": [
+      1100,
+      250
+     ]
+    },
+    "legs": {
+     "offset": [
+      0,
+      1010
+     ],
+     "size": [
+      1100,
+      510
+     ]
+    }
+   },
+   "gp": "gp/36-bottom-up-back-right-corner-gp.jpg",
+   "source": "generated sheet C Dec20 bottom-up row",
+   "defect": "boots oversized by foreshortening; design otherwise locked",
+   "border_alpha_max": 0,
+   "figure_height_px": 1400,
+   "status": "built NOT APPROVED pending owner verdict"
+  },
+  {
+   "cell": 37,
+   "id": "37-bottom-up-back",
+   "layman": "bottom-up back",
+   "pitch_row": "Bottom-up looking up at him",
+   "pitch_deg": -60,
+   "yaw": "back",
+   "yaw_deg": 180,
+   "file": "cells/37-bottom-up-back.png",
+   "pieces": {
+    "head": {
+     "offset": [
+      0,
+      0
+     ],
+     "size": [
+      1100,
+      430
+     ]
+    },
+    "torso": {
+     "offset": [
+      0,
+      360
+     ],
+     "size": [
+      1100,
+      540
+     ]
+    },
+    "pelvis": {
+     "offset": [
+      0,
+      830
+     ],
+     "size": [
+      1100,
+      250
+     ]
+    },
+    "legs": {
+     "offset": [
+      0,
+      1010
+     ],
+     "size": [
+      1100,
+      510
+     ]
+    }
+   },
+   "gp": "gp/37-bottom-up-back-gp.jpg",
+   "source": "generated sheet C Dec20 bottom-up row",
+   "defect": "boots oversized by foreshortening; design otherwise locked",
+   "border_alpha_max": 0,
+   "figure_height_px": 1400,
+   "status": "built NOT APPROVED pending owner verdict"
+  },
+  {
+   "cell": 38,
+   "id": "38-bottom-up-back-left-corner",
+   "layman": "bottom-up back-left corner",
+   "pitch_row": "Bottom-up looking up at him",
+   "pitch_deg": -60,
+   "yaw": "back-left corner",
+   "yaw_deg": 225,
+   "file": "cells/38-bottom-up-back-left-corner.png",
+   "pieces": {
+    "head": {
+     "offset": [
+      0,
+      0
+     ],
+     "size": [
+      1100,
+      430
+     ]
+    },
+    "torso": {
+     "offset": [
+      0,
+      360
+     ],
+     "size": [
+      1100,
+      540
+     ]
+    },
+    "pelvis": {
+     "offset": [
+      0,
+      830
+     ],
+     "size": [
+      1100,
+      250
+     ]
+    },
+    "legs": {
+     "offset": [
+      0,
+      1010
+     ],
+     "size": [
+      1100,
+      510
+     ]
+    }
+   },
+   "gp": "gp/38-bottom-up-back-left-corner-gp.jpg",
+   "source": "generated sheet C Dec20 bottom-up row",
+   "defect": "boots oversized by foreshortening; design otherwise locked",
+   "border_alpha_max": 0,
+   "figure_height_px": 1400,
+   "status": "built NOT APPROVED pending owner verdict"
+  },
+  {
+   "cell": 39,
+   "id": "39-bottom-up-left-side",
+   "layman": "bottom-up left side",
+   "pitch_row": "Bottom-up looking up at him",
+   "pitch_deg": -60,
+   "yaw": "left side",
+   "yaw_deg": 270,
+   "file": "cells/39-bottom-up-left-side.png",
+   "pieces": {
+    "head": {
+     "offset": [
+      0,
+      0
+     ],
+     "size": [
+      1100,
+      430
+     ]
+    },
+    "torso": {
+     "offset": [
+      0,
+      360
+     ],
+     "size": [
+      1100,
+      540
+     ]
+    },
+    "pelvis": {
+     "offset": [
+      0,
+      830
+     ],
+     "size": [
+      1100,
+      250
+     ]
+    },
+    "legs": {
+     "offset": [
+      0,
+      1010
+     ],
+     "size": [
+      1100,
+      510
+     ]
+    }
+   },
+   "gp": "gp/39-bottom-up-left-side-gp.jpg",
+   "source": "generated sheet C Dec20 bottom-up row",
+   "defect": "boots oversized by foreshortening; design otherwise locked",
+   "border_alpha_max": 0,
+   "figure_height_px": 1400,
+   "status": "built NOT APPROVED pending owner verdict"
+  },
+  {
+   "cell": 40,
+   "id": "40-bottom-up-front-left-corner",
+   "layman": "bottom-up front-left corner",
+   "pitch_row": "Bottom-up looking up at him",
+   "pitch_deg": -60,
+   "yaw": "front-left corner",
+   "yaw_deg": 315,
+   "file": "cells/40-bottom-up-front-left-corner.png",
+   "pieces": {
+    "head": {
+     "offset": [
+      0,
+      0
+     ],
+     "size": [
+      1100,
+      430
+     ]
+    },
+    "torso": {
+     "offset": [
+      0,
+      360
+     ],
+     "size": [
+      1100,
+      540
+     ]
+    },
+    "pelvis": {
+     "offset": [
+      0,
+      830
+     ],
+     "size": [
+      1100,
+      250
+     ]
+    },
+    "legs": {
+     "offset": [
+      0,
+      1010
+     ],
+     "size": [
+      1100,
+      510
+     ]
+    }
+   },
+   "gp": "gp/40-bottom-up-front-left-corner-gp.jpg",
+   "source": "generated sheet C Dec20 bottom-up row",
+   "defect": "boots oversized by foreshortening; design otherwise locked",
+   "border_alpha_max": 0,
+   "figure_height_px": 1400,
+   "status": "built NOT APPROVED pending owner verdict"
+  }
+ ]
+}

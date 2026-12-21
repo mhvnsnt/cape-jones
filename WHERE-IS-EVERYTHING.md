@@ -159,3 +159,5 @@ previous cape-jones 8dir pack SUPERSEDED, approved front rig unchanged.
 - Spherical 40 labeled cells per character (names verbatim, 320 slots, chart, Giga study correction): `production/universal-rig-8dir/spherical-40-labels-dec20/`
 
 - Cape Jones pupils APPROVED + no-pupils default articulated 8-dir rig (walk/fight proof, pivots, pieces): `production/universal-rig-8dir/cape-jones-nopupils-rig-dec20/`
+
+- Cape Jones 3D attires made 2D FLA 40 cells (Attire1 Tripo 40/40, Attire2 staged 0/40): `production/universal-rig-8dir/cape-jones-attires-2d-dec20/`
