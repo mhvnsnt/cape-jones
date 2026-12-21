@@ -1,0 +1,5 @@
+# Verbatim Dec20 20:50 CST spherical FLA pieces all characters
+
+Owner 20:50: "yeah we need all of these for every character and then we need FLA pieces of separate FLA pieces and clean alphas of all their parts from all those angles so we can make them and make their rigs cleanly just like Gumball Amazing World of Gumball Foster's Home imaginary Friends and Smiling Friends and all the other top level industry standard stuff exactly how they do it. Off of the research of the GigaLeak stuff and all the production and industry standard files and stuff."
+
+Build: separate clean-alpha FLA pieces (15 parts/cell: head, torso, pelvis, upper_arm/forearm/hand L+R, thigh/shin/foot L+R) extracted from every spherical cell (8 yaw x 5 pitch = 40/character, 8 characters) by DWPose landmarks + bone-distance anatomical shaped segmentation, underlap, permanent pivots, z-order arms-front, exact reassembly gate, border alpha 0, no rectangle bands/square crops/procedural. Giga study-only method (cn-gigaleak-gumball/fosters-home, technique never art). NOT APPROVED pending verdict. Owed cells named in registries, never faked.

@@ -1,0 +1,544 @@
+{
+ "character": "sable",
+ "cells_present": 1,
+ "cells_expected": 40,
+ "parts_per_cell": 15,
+ "method": "DWPose landmarks + bone-distance anatomical shaped segmentation, clean alpha border0, underlap, pivots, z-order, exact reassembly gate (extract_fla.py; broadcast seg_dist + exact RGBA save, no quantize)",
+ "cells": [
+  {
+   "cell": "cell17-level-front",
+   "status": "OK",
+   "reassembly_diff_px": 0,
+   "low_visibility_landmarks": [],
+   "pieces": [
+    {
+     "part": "head",
+     "file": "cell17-level-front__head.png",
+     "offset": [
+      315,
+      46
+     ],
+     "size": [
+      372,
+      462
+     ],
+     "pivot_cell": [
+      501.3,
+      468.6
+     ],
+     "pivot_piece": [
+      186.3,
+      422.6
+     ],
+     "z": 60,
+     "core_px": 101231,
+     "piece_px": 105262,
+     "border_alpha_max": 0
+    },
+    {
+     "part": "torso",
+     "file": "cell17-level-front__torso.png",
+     "offset": [
+      376,
+      452
+     ],
+     "size": [
+      250,
+      466
+     ],
+     "pivot_cell": [
+      499.5,
+      798.7
+     ],
+     "pivot_piece": [
+      123.5,
+      346.7
+     ],
+     "z": 40,
+     "core_px": 55441,
+     "piece_px": 62827,
+     "border_alpha_max": 0
+    },
+    {
+     "part": "pelvis",
+     "file": "cell17-level-front__pelvis.png",
+     "offset": [
+      328,
+      686
+     ],
+     "size": [
+      348,
+      216
+     ],
+     "pivot_cell": [
+      499.5,
+      798.7
+     ],
+     "pivot_piece": [
+      171.5,
+      112.7
+     ],
+     "z": 35,
+     "core_px": 27955,
+     "piece_px": 35657,
+     "border_alpha_max": 0
+    },
+    {
+     "part": "upper_arm_L",
+     "file": "cell17-level-front__upper_arm_L.png",
+     "offset": [
+      570,
+      320
+     ],
+     "size": [
+      190,
+      349
+     ],
+     "pivot_cell": [
+      657.3,
+      468.6
+     ],
+     "pivot_piece": [
+      87.3,
+      148.6
+     ],
+     "z": 16,
+     "core_px": 29326,
+     "piece_px": 32433,
+     "border_alpha_max": 0
+    },
+    {
+     "part": "forearm_L",
+     "file": "cell17-level-front__forearm_L.png",
+     "offset": [
+      600,
+      618
+     ],
+     "size": [
+      160,
+      196
+     ],
+     "pivot_cell": [
+      693.5,
+      642.7
+     ],
+     "pivot_piece": [
+      93.5,
+      24.7
+     ],
+     "z": 17,
+     "core_px": 11439,
+     "piece_px": 13326,
+     "border_alpha_max": 0
+    },
+    {
+     "part": "hand_L",
+     "file": "cell17-level-front__hand_L.png",
+     "offset": [
+      638,
+      760
+     ],
+     "size": [
+      164,
+      210
+     ],
+     "pivot_cell": [
+      715.3,
+      795.0
+     ],
+     "pivot_piece": [
+      77.3,
+      35.0
+     ],
+     "z": 18,
+     "core_px": 9362,
+     "piece_px": 11201,
+     "border_alpha_max": 0
+    },
+    {
+     "part": "thigh_L",
+     "file": "cell17-level-front__thigh_L.png",
+     "offset": [
+      492,
+      782
+     ],
+     "size": [
+      204,
+      340
+     ],
+     "pivot_cell": [
+      592.0,
+      798.7
+     ],
+     "pivot_piece": [
+      100.0,
+      16.7
+     ],
+     "z": 30,
+     "core_px": 33727,
+     "piece_px": 36881,
+     "border_alpha_max": 0
+    },
+    {
+     "part": "shin_L",
+     "file": "cell17-level-front__shin_L.png",
+     "offset": [
+      532,
+      1080
+     ],
+     "size": [
+      134,
+      268
+     ],
+     "pivot_cell": [
+      599.2,
+      1099.7
+     ],
+     "pivot_piece": [
+      67.2,
+      19.7
+     ],
+     "z": 29,
+     "core_px": 18417,
+     "piece_px": 19567,
+     "border_alpha_max": 0
+    },
+    {
+     "part": "foot_L",
+     "file": "cell17-level-front__foot_L.png",
+     "offset": [
+      552,
+      1296
+     ],
+     "size": [
+      154,
+      182
+     ],
+     "pivot_cell": [
+      613.7,
+      1328.2
+     ],
+     "pivot_piece": [
+      61.7,
+      32.2
+     ],
+     "z": 28,
+     "core_px": 12349,
+     "piece_px": 12869,
+     "border_alpha_max": 0
+    },
+    {
+     "part": "upper_arm_R",
+     "file": "cell17-level-front__upper_arm_R.png",
+     "offset": [
+      248,
+      310
+     ],
+     "size": [
+      186,
+      361
+     ],
+     "pivot_cell": [
+      345.3,
+      468.6
+     ],
+     "pivot_piece": [
+      97.3,
+      158.6
+     ],
+     "z": 64,
+     "core_px": 29829,
+     "piece_px": 33086,
+     "border_alpha_max": 0
+    },
+    {
+     "part": "forearm_R",
+     "file": "cell17-level-front__forearm_R.png",
+     "offset": [
+      247,
+      616
+     ],
+     "size": [
+      155,
+      198
+     ],
+     "pivot_cell": [
+      305.5,
+      639.1
+     ],
+     "pivot_piece": [
+      58.5,
+      23.1
+     ],
+     "z": 65,
+     "core_px": 11733,
+     "piece_px": 13635,
+     "border_alpha_max": 0
+    },
+    {
+     "part": "hand_R",
+     "file": "cell17-level-front__hand_R.png",
+     "offset": [
+      202,
+      762
+     ],
+     "size": [
+      164,
+      212
+     ],
+     "pivot_cell": [
+      287.3,
+      795.0
+     ],
+     "pivot_piece": [
+      85.3,
+      33.0
+     ],
+     "z": 66,
+     "core_px": 9555,
+     "piece_px": 11411,
+     "border_alpha_max": 0
+    },
+    {
+     "part": "thigh_R",
+     "file": "cell17-level-front__thigh_R.png",
+     "offset": [
+      305,
+      782
+     ],
+     "size": [
+      203,
+      338
+     ],
+     "pivot_cell": [
+      407.0,
+      798.7
+     ],
+     "pivot_piece": [
+      102.0,
+      16.7
+     ],
+     "z": 30,
+     "core_px": 33337,
+     "piece_px": 36492,
+     "border_alpha_max": 0
+    },
+    {
+     "part": "shin_R",
+     "file": "cell17-level-front__shin_R.png",
+     "offset": [
+      334,
+      1082
+     ],
+     "size": [
+      134,
+      264
+     ],
+     "pivot_cell": [
+      396.1,
+      1099.7
+     ],
+     "pivot_piece": [
+      62.1,
+      17.7
+     ],
+     "z": 29,
+     "core_px": 18473,
+     "piece_px": 19581,
+     "border_alpha_max": 0
+    },
+    {
+     "part": "foot_R",
+     "file": "cell17-level-front__foot_R.png",
+     "offset": [
+      297,
+      1296
+     ],
+     "size": [
+      155,
+      180
+     ],
+     "pivot_cell": [
+      388.9,
+      1328.2
+     ],
+     "pivot_piece": [
+      91.9,
+      32.2
+     ],
+     "z": 28,
+     "core_px": 12413,
+     "piece_px": 12942,
+     "border_alpha_max": 0
+    }
+   ],
+   "landmarks": {
+    "nose": {
+     "xy": [
+      504.9,
+      298.1
+     ],
+     "vis": 0.978
+    },
+    "eye_L": {
+     "xy": [
+      544.8,
+      254.6
+     ],
+     "vis": 0.982
+    },
+    "eye_R": {
+     "xy": [
+      457.8,
+      254.6
+     ],
+     "vis": 1.009
+    },
+    "ear_L": {
+     "xy": [
+      588.4,
+      269.1
+     ],
+     "vis": 0.856
+    },
+    "ear_R": {
+     "xy": [
+      414.3,
+      269.1
+     ],
+     "vis": 0.868
+    },
+    "shoulder_L": {
+     "xy": [
+      657.3,
+      468.6
+     ],
+     "vis": 0.785
+    },
+    "shoulder_R": {
+     "xy": [
+      345.3,
+      468.6
+     ],
+     "vis": 0.784
+    },
+    "elbow_L": {
+     "xy": [
+      693.5,
+      642.7
+     ],
+     "vis": 0.908
+    },
+    "elbow_R": {
+     "xy": [
+      305.5,
+      639.1
+     ],
+     "vis": 0.917
+    },
+    "wrist_L": {
+     "xy": [
+      715.3,
+      795.0
+     ],
+     "vis": 0.929
+    },
+    "wrist_R": {
+     "xy": [
+      287.3,
+      795.0
+     ],
+     "vis": 0.899
+    },
+    "hip_L": {
+     "xy": [
+      592.0,
+      798.7
+     ],
+     "vis": 0.783
+    },
+    "hip_R": {
+     "xy": [
+      407.0,
+      798.7
+     ],
+     "vis": 0.797
+    },
+    "knee_L": {
+     "xy": [
+      599.2,
+      1099.7
+     ],
+     "vis": 0.916
+    },
+    "knee_R": {
+     "xy": [
+      396.1,
+      1099.7
+     ],
+     "vis": 0.936
+    },
+    "ankle_L": {
+     "xy": [
+      613.7,
+      1328.2
+     ],
+     "vis": 0.943
+    },
+    "ankle_R": {
+     "xy": [
+      388.9,
+      1328.2
+     ],
+     "vis": 0.94
+    },
+    "foot_bigtoe_L": {
+     "xy": [
+      650.0,
+      1447.9
+     ],
+     "vis": 0.894
+    },
+    "foot_smalltoe_L": {
+     "xy": [
+      682.7,
+      1426.1
+     ],
+     "vis": 0.885
+    },
+    "heel_L": {
+     "xy": [
+      592.0,
+      1350.0
+     ],
+     "vis": 0.835
+    },
+    "foot_bigtoe_R": {
+     "xy": [
+      349.0,
+      1447.9
+     ],
+     "vis": 0.948
+    },
+    "foot_smalltoe_R": {
+     "xy": [
+      320.0,
+      1422.5
+     ],
+     "vis": 0.907
+    },
+    "heel_R": {
+     "xy": [
+      414.3,
+      1353.6
+     ],
+     "vis": 0.848
+    }
+   },
+   "nn": 17,
+   "pitch": 0,
+   "yaw": "front",
+   "source": "pitch+0_front.png"
+  }
+ ]
+}
