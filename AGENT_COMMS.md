@@ -286,3 +286,5 @@ previous cape-jones 8dir pack SUPERSEDED, approved front rig unchanged.
 - Cast 8-direction rigs Dec20 20:32 CST: Sable/Roxie/Velvet/Jerome/AfroBeatz measured 8-dir packs + Pantera 2D attire rig (3D remains show default), GP color overlays, turntables, manifests, gates. Path production/universal-rig-8dir/cast-8dir-dec20/ NOT APPROVED pending verdict.
 
 - Spherical 40 labels Dec20 20:45 CST: layman cell names verbatim + 320 labeled slots 8 character rigs + chart; Giga correction gumball/fosters-home private study repos exist material in Releases study-only. Path production/universal-rig-8dir/spherical-40-labels-dec20/ NOT APPROVED.
+
+- Cape pupils/no-pupils rig Dec20 20:23 CST: measured turntable APPROVED PERFECT as with-pupils expression version; no-pupils default (90% white eyes) articulated FK 8-dir idle/walk/fight proof built+landed production/universal-rig-8dir/cape-jones-nopupils-rig-dec20/ NOT APPROVED pending verdict.
