@@ -1,0 +1,126 @@
+{
+  "name": "EP01 approved-mix assembly 69s (WRONG CUT for vocal)",
+  "slug": "ep01-assembly-69s-superseded",
+  "actual_filename": "production/ep01-immortal-qombat/ assembly 69s",
+  "role": "SUPERSEDED \u2014 wrong cut, do not build on",
+  "status": "superseded",
+  "fps": 24,
+  "resolution": [
+    1280,
+    720
+  ],
+  "duration_s": 69.0,
+  "strips": [
+    {
+      "name": "01 production/ep01-immortal-qombat/ assembly 69s",
+      "kind": "movie",
+      "channel": 2,
+      "start_s": 0,
+      "trim_start_s": 0,
+      "duration_s": 69.0,
+      "media": {
+        "repo_path": "production/ep01-immortal-qombat/",
+        "local_hint": ""
+      }
+    },
+    {
+      "name": "AUDIO reference / vocal / music (see layers)",
+      "kind": "sound",
+      "channel": 3,
+      "start_s": 27.0,
+      "duration_s": 42.0,
+      "muted": true,
+      "media": {
+        "repo_path": "production/ep01-immortal-qombat/owner-vocal-dec20/",
+        "local_hint": ""
+      }
+    }
+  ],
+  "markers": [
+    {
+      "t_s": 0,
+      "name": "START production/ep01-immortal-qombat/ assembly 69s"
+    }
+  ],
+  "rigs": [
+    {
+      "character": "Cape Jones 2D",
+      "kind": "2d",
+      "repo_path": "tools/cj_sit_rig.py",
+      "notes": "Approved 2D rig; white eyes default"
+    },
+    {
+      "character": "Pantera 3D",
+      "kind": "3d",
+      "repo_path": "characters/pantera/show-rig/",
+      "notes": "Show default; exact pants approved"
+    },
+    {
+      "character": "Velvet",
+      "kind": "2d",
+      "repo_path": "production/cold-open-pensive-window/rigs-golden/velvet/",
+      "notes": "Golden approved; cheetah Chowder"
+    },
+    {
+      "character": "Roxie",
+      "kind": "2d",
+      "repo_path": "production/cold-open-pensive-window/rigs-golden/roxie/",
+      "notes": "Golden approved; bangs over eyes"
+    },
+    {
+      "character": "Sable",
+      "kind": "2d",
+      "repo_path": "production/cold-open-pensive-window/rigs-golden/sable/",
+      "notes": "Only rig approved; snow-leopard Chowder"
+    }
+  ],
+  "layers": [
+    {
+      "layer": "01 PICTURE / TIMELINE",
+      "channel": 2,
+      "repo_path": "production/ep01-immortal-qombat/",
+      "edit": "EDIT scene VSE: trim/split/order strips in project.json, rebuild"
+    },
+    {
+      "layer": "02 RIGS",
+      "channel": 5,
+      "repo_path": "timeline-projects/projects/",
+      "edit": "RIG-LINKS scene: each rig referenced to repo home; edit rig there, never copy into project",
+      "rigs": [
+        "Cape Jones 2D",
+        "Pantera 3D",
+        "Velvet",
+        "Roxie",
+        "Sable"
+      ]
+    },
+    {
+      "layer": "03 PRODUCTION",
+      "channel": 6,
+      "repo_path": "production/ep01-immortal-qombat/",
+      "edit": "PRODUCTION-LAYERS scene + builder in repo_path; change scene/pose/camera at source, re-render strip"
+    },
+    {
+      "layer": "04 POST-PRODUCTION",
+      "channel": 7,
+      "repo_path": "production/ep01-immortal-qombat/timeline-dec21/",
+      "edit": "POST-PRODUCTION scene compositor nodes (grade/glow/vignette placeholders labeled); edit node values or post builder"
+    },
+    {
+      "layer": "05 AUDIO",
+      "channel": 3,
+      "repo_path": "production/ep01-immortal-qombat/owner-vocal-dec20/",
+      "edit": "EDIT scene sound strips channels 3-4; vocal/announcer/music separate, ducking in builder"
+    }
+  ],
+  "editors": [
+    "EDIT (Blender VSE timeline: strips/markers/channels)",
+    "RIG-LINKS (rig references to repo homes)",
+    "PRODUCTION-LAYERS (scene/pose/camera/lighting layer map)",
+    "POST-PRODUCTION (compositor grade/glow/vignette nodes)",
+    "project.json (source of truth: strips/layers/rigs/markers)"
+  ],
+  "base_project": "timeline-projects/projects/ep01-assembly-69s-superseded/",
+  "notes": "Vocal was wrongly placed here Dec20; superseded by V18 both-3D episode.",
+  "verdict": "SUPERSEDED \u2014 do not use"
+}

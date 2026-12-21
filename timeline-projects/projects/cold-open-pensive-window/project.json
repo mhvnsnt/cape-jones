@@ -1,6 +1,8 @@
 {
-  "name": "Cold Open Pensive Window v6 title-card fade",
+  "name": "pensive-window-v6-titlecard-fade.mp4",
   "slug": "cold-open-pensive-window",
+  "actual_filename": "pensive-window-v6-titlecard-fade.mp4",
+  "role": "OTHER CUT \u2014 cold open approved base",
   "status": "approved-base",
   "fps": 24,
   "resolution": [
@@ -10,14 +12,27 @@
   "duration_s": 30.0,
   "strips": [
     {
-      "name": "Pensive Window v6 title-card fade",
+      "name": "01 pensive-window-v6-titlecard-fade.mp4",
       "kind": "movie",
       "channel": 2,
       "start_s": 0,
+      "trim_start_s": 0,
       "duration_s": 30.0,
       "media": {
         "repo_path": "production/cold-open-pensive-window/scene-titlecard-fade/",
         "local_hint": "~/workspace/cape-coldopen-correct-dec20/pensive-window-v6-titlecard-fade.mp4"
+      }
+    },
+    {
+      "name": "AUDIO reference / vocal / music (see layers)",
+      "kind": "sound",
+      "channel": 3,
+      "start_s": 0,
+      "duration_s": 30.0,
+      "muted": false,
+      "media": {
+        "repo_path": "production/music/three-girls-dancing/",
+        "local_hint": ""
       }
     }
   ],
@@ -32,27 +47,73 @@
       "character": "Cape Jones 2D",
       "kind": "2d",
       "repo_path": "tools/cj_sit_rig.py",
-      "notes": "Approved sitting rig; white eyes default, pupils expression only"
+      "notes": "Approved 2D rig; white eyes default"
     },
     {
       "character": "Velvet",
       "kind": "2d",
       "repo_path": "production/cold-open-pensive-window/rigs-golden/velvet/",
-      "notes": "Golden APPROVED PERFECT"
+      "notes": "Golden approved; cheetah Chowder"
     },
     {
       "character": "Roxie",
       "kind": "2d",
       "repo_path": "production/cold-open-pensive-window/rigs-golden/roxie/",
-      "notes": "Golden APPROVED PERFECT"
+      "notes": "Golden approved; bangs over eyes"
     },
     {
       "character": "Sable",
       "kind": "2d",
       "repo_path": "production/cold-open-pensive-window/rigs-golden/sable/",
-      "notes": "Only rig APPROVED PERFECT"
+      "notes": "Only rig approved; snow-leopard Chowder"
     }
   ],
-  "notes": "Approved v6 base (Dec 19) + title-card fade cut pending verdict. Re-render owed with fixed Sable eyes/elbow/Chowder once builder recovered.",
-  "verdict": "v6 APPROVED base; title-card fade NOT APPROVED pending owner verdict"
+  "layers": [
+    {
+      "layer": "01 PICTURE / TIMELINE",
+      "channel": 2,
+      "repo_path": "production/cold-open-pensive-window/scene-titlecard-fade/",
+      "edit": "EDIT scene VSE: trim/split/order strips in project.json, rebuild"
+    },
+    {
+      "layer": "02 RIGS",
+      "channel": 5,
+      "repo_path": "timeline-projects/projects/",
+      "edit": "RIG-LINKS scene: each rig referenced to repo home; edit rig there, never copy into project",
+      "rigs": [
+        "Cape Jones 2D",
+        "Velvet",
+        "Roxie",
+        "Sable"
+      ]
+    },
+    {
+      "layer": "03 PRODUCTION",
+      "channel": 6,
+      "repo_path": "production/cold-open-pensive-window/",
+      "edit": "PRODUCTION-LAYERS scene + builder in repo_path; change scene/pose/camera at source, re-render strip"
+    },
+    {
+      "layer": "04 POST-PRODUCTION",
+      "channel": 7,
+      "repo_path": "production/cold-open-pensive-window/scene-upgraded-v6/",
+      "edit": "POST-PRODUCTION scene compositor nodes (grade/glow/vignette placeholders labeled); edit node values or post builder"
+    },
+    {
+      "layer": "05 AUDIO",
+      "channel": 3,
+      "repo_path": "production/music/three-girls-dancing/",
+      "edit": "EDIT scene sound strips channels 3-4; vocal/announcer/music separate, ducking in builder"
+    }
+  ],
+  "editors": [
+    "EDIT (Blender VSE timeline: strips/markers/channels)",
+    "RIG-LINKS (rig references to repo homes)",
+    "PRODUCTION-LAYERS (scene/pose/camera/lighting layer map)",
+    "POST-PRODUCTION (compositor grade/glow/vignette nodes)",
+    "project.json (source of truth: strips/layers/rigs/markers)"
+  ],
+  "base_project": "timeline-projects/projects/cold-open-pensive-window/",
+  "notes": "v6 approved base Dec19; title fade pending. Sable eye/elbow/Chowder fixes in rig source.",
+  "verdict": "v6 APPROVED base; title-card fade NOT APPROVED"
 }

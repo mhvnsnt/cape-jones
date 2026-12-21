@@ -1,0 +1,105 @@
+{
+  "name": "BROTHERMAN vs Pantera rivalry proof (Ep4/5)",
+  "slug": "brotherman-pantera-rivalry",
+  "actual_filename": "production/2d-parking-lot/brotherman-pantera-rivalry/ proof",
+  "role": "OTHER CUT \u2014 Ep4/5 rivalry proof",
+  "status": "working",
+  "fps": 24,
+  "resolution": [
+    1280,
+    720
+  ],
+  "duration_s": 8.0,
+  "strips": [
+    {
+      "name": "01 production/2d-parking-lot/brotherman-pantera-rivalry/ proof",
+      "kind": "movie",
+      "channel": 2,
+      "start_s": 0,
+      "trim_start_s": 0,
+      "duration_s": 8.0,
+      "media": {
+        "repo_path": "docs/story/BROTHERMAN-PANTERA-RIVALRY-CANON.md",
+        "local_hint": ""
+      }
+    },
+    {
+      "name": "AUDIO reference / vocal / music (see layers)",
+      "kind": "sound",
+      "channel": 3,
+      "start_s": 0,
+      "duration_s": 8.0,
+      "muted": false,
+      "media": {
+        "repo_path": "voice/voices.json",
+        "local_hint": ""
+      }
+    }
+  ],
+  "markers": [
+    {
+      "t_s": 0,
+      "name": "START production/2d-parking-lot/brotherman-pantera-rivalry/ proof"
+    }
+  ],
+  "rigs": [
+    {
+      "character": "BROTHERMAN",
+      "kind": "2d",
+      "repo_path": "production/2d-parking-lot/brotherman-fla/full-gp-v16/",
+      "notes": "v16 approved; side v8 back-fist; belt restore"
+    },
+    {
+      "character": "Pantera 3D",
+      "kind": "3d",
+      "repo_path": "characters/pantera/show-rig/",
+      "notes": "Show default; exact pants approved"
+    }
+  ],
+  "layers": [
+    {
+      "layer": "01 PICTURE / TIMELINE",
+      "channel": 2,
+      "repo_path": "docs/story/BROTHERMAN-PANTERA-RIVALRY-CANON.md",
+      "edit": "EDIT scene VSE: trim/split/order strips in project.json, rebuild"
+    },
+    {
+      "layer": "02 RIGS",
+      "channel": 5,
+      "repo_path": "timeline-projects/projects/",
+      "edit": "RIG-LINKS scene: each rig referenced to repo home; edit rig there, never copy into project",
+      "rigs": [
+        "BROTHERMAN",
+        "Pantera 3D"
+      ]
+    },
+    {
+      "layer": "03 PRODUCTION",
+      "channel": 6,
+      "repo_path": "docs/story/BROTHERMAN-PANTERA-RIVALRY-CANON.md",
+      "edit": "PRODUCTION-LAYERS scene + builder in repo_path; change scene/pose/camera at source, re-render strip"
+    },
+    {
+      "layer": "04 POST-PRODUCTION",
+      "channel": 7,
+      "repo_path": "production/universal-rig-8dir/",
+      "edit": "POST-PRODUCTION scene compositor nodes (grade/glow/vignette placeholders labeled); edit node values or post builder"
+    },
+    {
+      "layer": "05 AUDIO",
+      "channel": 3,
+      "repo_path": "voice/voices.json",
+      "edit": "EDIT scene sound strips channels 3-4; vocal/announcer/music separate, ducking in builder"
+    }
+  ],
+  "editors": [
+    "EDIT (Blender VSE timeline: strips/markers/channels)",
+    "RIG-LINKS (rig references to repo homes)",
+    "PRODUCTION-LAYERS (scene/pose/camera/lighting layer map)",
+    "POST-PRODUCTION (compositor grade/glow/vignette nodes)",
+    "project.json (source of truth: strips/layers/rigs/markers)"
+  ],
+  "base_project": "timeline-projects/projects/brotherman-pantera-rivalry/",
+  "notes": "2D BROTHERMAN vs 3D Pantera dimension clash.",
+  "verdict": "NOT APPROVED pending owner verdict"
+}

@@ -1,6 +1,8 @@
 {
-  "name": "EP01 V19 Working (echo + announcer)",
+  "name": "EP01 scenes V19 (echo scream 2:02)",
   "slug": "ep01-v19-working",
+  "actual_filename": "landing-v19/ EP01 v19 full mp4 parts",
+  "role": "EPISODE ONE CUT \u2014 next version of THE episode",
   "status": "draft",
   "fps": 24,
   "resolution": [
@@ -116,33 +118,80 @@
       "character": "Cape Jones 3D",
       "kind": "3d",
       "repo_path": "spawn/quality/walkmasc-capecloth-frontfix/",
-      "notes": "Approved masculine walk default; cape colliders gated"
+      "notes": "Approved masculine walk; cape colliders"
     },
     {
       "character": "Pantera 3D",
       "kind": "3d",
       "repo_path": "characters/pantera/show-rig/",
-      "notes": "Show default 3D; exact pants design approved Dec 20"
+      "notes": "Show default; exact pants approved"
     },
     {
       "character": "Velvet",
       "kind": "2d",
       "repo_path": "production/cold-open-pensive-window/rigs-golden/velvet/",
-      "notes": "Golden APPROVED PERFECT; Chowder cheetah screen-space"
+      "notes": "Golden approved; cheetah Chowder"
     },
     {
       "character": "Roxie",
       "kind": "2d",
       "repo_path": "production/cold-open-pensive-window/rigs-golden/roxie/",
-      "notes": "Golden APPROVED PERFECT; eyes never shown"
+      "notes": "Golden approved; bangs over eyes"
     },
     {
       "character": "Sable",
       "kind": "2d",
       "repo_path": "production/cold-open-pensive-window/rigs-golden/sable/",
-      "notes": "Only rig APPROVED PERFECT; snow-leopard Chowder"
+      "notes": "Only rig approved; snow-leopard Chowder"
     }
   ],
-  "notes": "THE Episode 1 project: both-3D temple fight with health bars (owner Dec 21 09:49). The 2D-rig Cape vs Pantera cut is NOT episode material and is not in here. Migrated from production/ep01-immortal-qombat/timeline-dec21/.\nSaved-as from ep01-immortal-qombat; edit freely, original untouched.",
+  "layers": [
+    {
+      "layer": "01 PICTURE / TIMELINE",
+      "channel": 2,
+      "repo_path": "production/ep01-immortal-qombat/landing-v19/",
+      "edit": "EDIT scene VSE: trim/split/order strips in project.json, rebuild"
+    },
+    {
+      "layer": "02 RIGS",
+      "channel": 5,
+      "repo_path": "timeline-projects/projects/",
+      "edit": "RIG-LINKS scene: each rig referenced to repo home; edit rig there, never copy into project",
+      "rigs": [
+        "Cape Jones 3D",
+        "Pantera 3D",
+        "Velvet",
+        "Roxie",
+        "Sable"
+      ]
+    },
+    {
+      "layer": "03 PRODUCTION",
+      "channel": 6,
+      "repo_path": "production/ep01-immortal-qombat/",
+      "edit": "PRODUCTION-LAYERS scene + builder in repo_path; change scene/pose/camera at source, re-render strip"
+    },
+    {
+      "layer": "04 POST-PRODUCTION",
+      "channel": 7,
+      "repo_path": "production/ep01-immortal-qombat/owner-vocal-echo-dec21/",
+      "edit": "POST-PRODUCTION scene compositor nodes (grade/glow/vignette placeholders labeled); edit node values or post builder"
+    },
+    {
+      "layer": "05 AUDIO",
+      "channel": 3,
+      "repo_path": "production/ep01-immortal-qombat/owner-vocal-echo-dec21/",
+      "edit": "EDIT scene sound strips channels 3-4; vocal/announcer/music separate, ducking in builder"
+    }
+  ],
+  "editors": [
+    "EDIT (Blender VSE timeline: strips/markers/channels)",
+    "RIG-LINKS (rig references to repo homes)",
+    "PRODUCTION-LAYERS (scene/pose/camera/lighting layer map)",
+    "POST-PRODUCTION (compositor grade/glow/vignette nodes)",
+    "project.json (source of truth: strips/layers/rigs/markers)"
+  ],
+  "base_project": "timeline-projects/projects/ep01-v19-working/",
+  "notes": "Echo baked; separate track/builder pinged Dec21. Swap default-voice echo master + mixed announcer here.",
   "verdict": "NOT APPROVED pending owner verdict"
 }

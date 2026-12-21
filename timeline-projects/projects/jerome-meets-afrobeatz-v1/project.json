@@ -1,0 +1,112 @@
+{
+  "name": "jerome-meets-afrobeatz-v1.mp4",
+  "slug": "jerome-meets-afrobeatz-v1",
+  "actual_filename": "jerome-meets-afrobeatz-v1.mp4",
+  "role": "OTHER CUT \u2014 scene",
+  "status": "working",
+  "fps": 24,
+  "resolution": [
+    1280,
+    720
+  ],
+  "duration_s": 15.9,
+  "strips": [
+    {
+      "name": "01 jerome-meets-afrobeatz-v1.mp4",
+      "kind": "movie",
+      "channel": 2,
+      "start_s": 0,
+      "trim_start_s": 0,
+      "duration_s": 15.9,
+      "media": {
+        "repo_path": "production/scenes/jerome-meets-afrobeatz/",
+        "local_hint": "~/workspace/cape-scene-jerome-meets-afrobeatz-dec20/jerome-meets-afrobeatz-v1.mp4"
+      }
+    },
+    {
+      "name": "AUDIO reference / vocal / music (see layers)",
+      "kind": "sound",
+      "channel": 3,
+      "start_s": 0,
+      "duration_s": 15.9,
+      "muted": false,
+      "media": {
+        "repo_path": "production/characters/jerome/voice/",
+        "local_hint": ""
+      }
+    }
+  ],
+  "markers": [
+    {
+      "t_s": 0,
+      "name": "START jerome-meets-afrobeatz-v1.mp4"
+    }
+  ],
+  "rigs": [
+    {
+      "character": "BROTHERMAN",
+      "kind": "2d",
+      "repo_path": "production/2d-parking-lot/brotherman-fla/full-gp-v16/",
+      "notes": "v16 approved; side v8 back-fist; belt restore"
+    },
+    {
+      "character": "Jerome",
+      "kind": "2d",
+      "repo_path": "production/characters/jerome/rig-v3/",
+      "notes": "v3 pending; wrist standard"
+    },
+    {
+      "character": "AfroBeatz",
+      "kind": "2d",
+      "repo_path": "production/characters/afrobeatz/rig-v7/",
+      "notes": "v7 approved; chain consistency"
+    }
+  ],
+  "layers": [
+    {
+      "layer": "01 PICTURE / TIMELINE",
+      "channel": 2,
+      "repo_path": "production/scenes/jerome-meets-afrobeatz/",
+      "edit": "EDIT scene VSE: trim/split/order strips in project.json, rebuild"
+    },
+    {
+      "layer": "02 RIGS",
+      "channel": 5,
+      "repo_path": "timeline-projects/projects/",
+      "edit": "RIG-LINKS scene: each rig referenced to repo home; edit rig there, never copy into project",
+      "rigs": [
+        "BROTHERMAN",
+        "Jerome",
+        "AfroBeatz"
+      ]
+    },
+    {
+      "layer": "03 PRODUCTION",
+      "channel": 6,
+      "repo_path": "production/scenes/jerome-meets-afrobeatz/",
+      "edit": "PRODUCTION-LAYERS scene + builder in repo_path; change scene/pose/camera at source, re-render strip"
+    },
+    {
+      "layer": "04 POST-PRODUCTION",
+      "channel": 7,
+      "repo_path": "production/scenes/jerome-meets-afrobeatz/",
+      "edit": "POST-PRODUCTION scene compositor nodes (grade/glow/vignette placeholders labeled); edit node values or post builder"
+    },
+    {
+      "layer": "05 AUDIO",
+      "channel": 3,
+      "repo_path": "production/characters/jerome/voice/",
+      "edit": "EDIT scene sound strips channels 3-4; vocal/announcer/music separate, ducking in builder"
+    }
+  ],
+  "editors": [
+    "EDIT (Blender VSE timeline: strips/markers/channels)",
+    "RIG-LINKS (rig references to repo homes)",
+    "PRODUCTION-LAYERS (scene/pose/camera/lighting layer map)",
+    "POST-PRODUCTION (compositor grade/glow/vignette nodes)",
+    "project.json (source of truth: strips/layers/rigs/markers)"
+  ],
+  "base_project": "timeline-projects/projects/jerome-meets-afrobeatz-v1/",
+  "notes": "Jerome silent cool pose; voice v3 pending ear.",
+  "verdict": "NOT APPROVED pending owner verdict"
+}

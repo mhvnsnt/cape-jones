@@ -1,23 +1,38 @@
 {
-  "name": "BROTHERMAN Introduces AfroBeatz v5",
+  "name": "afrobeatz-intro-v5 (production/scenes/afrobeatz-intro-v5/)",
   "slug": "brotherman-introduces-afrobeatz",
+  "actual_filename": "afrobeatz-intro-v5",
+  "role": "OTHER CUT \u2014 intro scene",
   "status": "approved",
   "fps": 24,
   "resolution": [
-    960,
-    1200
+    1280,
+    720
   ],
   "duration_s": 15.92,
   "strips": [
     {
-      "name": "Intro v5 approved",
+      "name": "01 afrobeatz-intro-v5",
       "kind": "movie",
       "channel": 2,
       "start_s": 0,
+      "trim_start_s": 0,
       "duration_s": 15.92,
       "media": {
         "repo_path": "production/scenes/afrobeatz-intro-v5/",
-        "local_hint": "~/workspace/cape-scene-afrobeatz-intro-v5-dec20/brotherman-introduces-afrobeatz-v5.mp4"
+        "local_hint": ""
+      }
+    },
+    {
+      "name": "AUDIO reference / vocal / music (see layers)",
+      "kind": "sound",
+      "channel": 3,
+      "start_s": 0,
+      "duration_s": 15.92,
+      "muted": false,
+      "media": {
+        "repo_path": "production/music/took-all-my-hoes/",
+        "local_hint": ""
       }
     }
   ],
@@ -27,15 +42,59 @@
       "character": "BROTHERMAN",
       "kind": "2d",
       "repo_path": "production/2d-parking-lot/brotherman-fla/full-gp-v16/",
-      "notes": "v16 APPROVED; side v8 back-of-fist APPROVED; locked funny voice"
+      "notes": "v16 approved; side v8 back-fist; belt restore"
     },
     {
       "character": "AfroBeatz",
       "kind": "2d",
       "repo_path": "production/characters/afrobeatz/rig-v7/",
-      "notes": "v7 APPROVED; katana chain consistency law"
+      "notes": "v7 approved; chain consistency"
     }
   ],
-  "notes": "Intro v5 APPROVED Dec 20 12:56. Saved as its own project so agents never mix it into Ep1.",
+  "layers": [
+    {
+      "layer": "01 PICTURE / TIMELINE",
+      "channel": 2,
+      "repo_path": "production/scenes/afrobeatz-intro-v5/",
+      "edit": "EDIT scene VSE: trim/split/order strips in project.json, rebuild"
+    },
+    {
+      "layer": "02 RIGS",
+      "channel": 5,
+      "repo_path": "timeline-projects/projects/",
+      "edit": "RIG-LINKS scene: each rig referenced to repo home; edit rig there, never copy into project",
+      "rigs": [
+        "BROTHERMAN",
+        "AfroBeatz"
+      ]
+    },
+    {
+      "layer": "03 PRODUCTION",
+      "channel": 6,
+      "repo_path": "production/scenes/afrobeatz-intro-v5/",
+      "edit": "PRODUCTION-LAYERS scene + builder in repo_path; change scene/pose/camera at source, re-render strip"
+    },
+    {
+      "layer": "04 POST-PRODUCTION",
+      "channel": 7,
+      "repo_path": "production/scenes/afrobeatz-intro-v5/",
+      "edit": "POST-PRODUCTION scene compositor nodes (grade/glow/vignette placeholders labeled); edit node values or post builder"
+    },
+    {
+      "layer": "05 AUDIO",
+      "channel": 3,
+      "repo_path": "production/music/took-all-my-hoes/",
+      "edit": "EDIT scene sound strips channels 3-4; vocal/announcer/music separate, ducking in builder"
+    }
+  ],
+  "editors": [
+    "EDIT (Blender VSE timeline: strips/markers/channels)",
+    "RIG-LINKS (rig references to repo homes)",
+    "PRODUCTION-LAYERS (scene/pose/camera/lighting layer map)",
+    "POST-PRODUCTION (compositor grade/glow/vignette nodes)",
+    "project.json (source of truth: strips/layers/rigs/markers)"
+  ],
+  "base_project": "timeline-projects/projects/brotherman-introduces-afrobeatz/",
+  "notes": "Intro v5 approved Dec20 12:56.",
   "verdict": "APPROVED (owner Dec 20 12:56 CST)"
 }

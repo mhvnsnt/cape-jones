@@ -95,6 +95,30 @@ for i, rig in enumerate(proj.get("rigs", [])):
                 if coll:
                     rig_scene.collection.children.link(coll)
 
+# PRODUCTION-LAYERS scene: layer map, edit at source repo_path
+prod_scene = bpy.data.scenes.new("PRODUCTION-LAYERS")
+for i, layer in enumerate(proj.get("layers", [])):
+    empty = bpy.data.objects.new(layer["layer"], None)
+    empty.location = (i * 2.0, 2.0, 0)
+    empty["channel"] = layer.get("channel", 0)
+    empty["repo_path"] = layer.get("repo_path", "")
+    empty["edit"] = layer.get("edit", "")
+    prod_scene.collection.objects.link(empty)
+# POST-PRODUCTION scene: compositor grade/glow/vignette node placeholders
+post_scene = bpy.data.scenes.new("POST-PRODUCTION")
+post_scene.use_nodes = True
+nt = post_scene.node_tree
+nt.nodes.clear()
+rl = nt.nodes.new("CompositorNodeRLayers"); rl.location = (-600, 0); rl.label = "PICTURE IN"
+grade = nt.nodes.new("CompositorNodeColorBalance"); grade.location = (-350, 0); grade.label = "GRADE edit values"
+glow = nt.nodes.new("CompositorNodeGlare"); glow.location = (-100, 0); glow.label = "GLOW sparkle"
+vig = nt.nodes.new("CompositorNodeEllipseMask"); vig.location = (-100, -300); vig.label = "VIGNETTE mask"
+comp = nt.nodes.new("CompositorNodeComposite"); comp.location = (200, 0); comp.label = "OUT"
+nt.links.new(rl.outputs["Image"], grade.inputs["Image"])
+nt.links.new(grade.outputs["Image"], glow.inputs["Image"])
+nt.links.new(glow.outputs["Image"], comp.inputs["Image"])
+for key in ("actual_filename", "role", "base_project"):
+    scene[key] = proj.get(key, "")
 text = bpy.data.texts.new("PROJECT.json")
 text.write(json.dumps(proj, indent=2))
 
@@ -106,3 +130,5 @@ for s in seq:
           "muted" if s.mute else "")
 print("MARKERS", [(m.name, m.frame) for m in scene.timeline_markers])
 print("RIGS", [r["character"] for r in proj.get("rigs", [])])
+print("SCENES", [s.name for s in bpy.data.scenes])
+print("ROLE", proj.get("role",""), proj.get("actual_filename",""))

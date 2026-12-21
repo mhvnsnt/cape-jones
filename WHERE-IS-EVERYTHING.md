@@ -251,3 +251,15 @@ Multiple saved timeline projects, CapCut/FL style, now live at repo root:
 - Any agent: pick the named project, edit project.json, validate, build,
   land. Do not mix projects; save-as for a new version.
 NOT APPROVED pending owner verdict (approved projects keep their status).
+
+## TIMELINE PROJECTS ALL CUTS LABELED (Dec 21 13:14 CST owner order)
+18 saved projects in `timeline-projects/`, read `projects.json` first.
+OFFICIAL WORKING CUT Episode 1: `EP01-PARTIAL-scenes-V18-full.mp4`
+(both 3D Cape Jones vs Pantera, temple arena, health bars) at
+`timeline-projects/projects/ep01-immortal-qombat/`. V17/V19/V20 same
+episode versions. 2D fight-v2 = REFERENCE ONLY not Episode 1.
+Every project: actual_filename + role + 5 layers (picture/rigs/
+production/post/audio) + editors EDIT/RIG-LINKS/PRODUCTION-LAYERS/
+POST-PRODUCTION in timeline.blend + project.json source of truth.
+Validate gate fails missing filename/role/layers/editors or copy-paste.
+NOT APPROVED pending owner verdict (approved keep status).

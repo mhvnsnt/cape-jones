@@ -1,38 +1,246 @@
 {
   "projects": [
     {
+      "slug": "all-three-dance",
+      "name": "all-three-dance.mp4",
+      "status": "working",
+      "fps": 24,
+      "duration_s": 15.0,
+      "strips": 2,
+      "rigs": [
+        "Velvet",
+        "Roxie",
+        "Sable"
+      ],
+      "actual_filename": "all-three-dance.mp4",
+      "role": "OTHER CUT \u2014 dancers golden dance",
+      "layers": [
+        "01 PICTURE / TIMELINE",
+        "02 RIGS",
+        "03 PRODUCTION",
+        "04 POST-PRODUCTION",
+        "05 AUDIO"
+      ],
+      "path": "timeline-projects/projects/all-three-dance/",
+      "verdict": "Dance APPROVED; cut NOT APPROVED pending verdict"
+    },
+    {
       "slug": "brotherman-introduces-afrobeatz",
-      "name": "BROTHERMAN Introduces AfroBeatz v5",
+      "name": "afrobeatz-intro-v5 (production/scenes/afrobeatz-intro-v5/)",
       "status": "approved",
       "fps": 24,
       "duration_s": 15.92,
-      "strips": 1,
+      "strips": 2,
       "rigs": [
         "BROTHERMAN",
         "AfroBeatz"
+      ],
+      "actual_filename": "afrobeatz-intro-v5",
+      "role": "OTHER CUT \u2014 intro scene",
+      "layers": [
+        "01 PICTURE / TIMELINE",
+        "02 RIGS",
+        "03 PRODUCTION",
+        "04 POST-PRODUCTION",
+        "05 AUDIO"
       ],
       "path": "timeline-projects/projects/brotherman-introduces-afrobeatz/",
       "verdict": "APPROVED (owner Dec 20 12:56 CST)"
     },
     {
+      "slug": "brotherman-pantera-rivalry",
+      "name": "BROTHERMAN vs Pantera rivalry proof (Ep4/5)",
+      "status": "working",
+      "fps": 24,
+      "duration_s": 8.0,
+      "strips": 2,
+      "rigs": [
+        "BROTHERMAN",
+        "Pantera 3D"
+      ],
+      "actual_filename": "production/2d-parking-lot/brotherman-pantera-rivalry/ proof",
+      "role": "OTHER CUT \u2014 Ep4/5 rivalry proof",
+      "layers": [
+        "01 PICTURE / TIMELINE",
+        "02 RIGS",
+        "03 PRODUCTION",
+        "04 POST-PRODUCTION",
+        "05 AUDIO"
+      ],
+      "path": "timeline-projects/projects/brotherman-pantera-rivalry/",
+      "verdict": "NOT APPROVED pending owner verdict"
+    },
+    {
+      "slug": "brotherman-this-used-to-be-me",
+      "name": "brotherman-this-used-to-be-me.mp4",
+      "status": "approved",
+      "fps": 24,
+      "duration_s": 14.7,
+      "strips": 2,
+      "rigs": [
+        "BROTHERMAN",
+        "Cape Jones 2D"
+      ],
+      "actual_filename": "brotherman-this-used-to-be-me.mp4",
+      "role": "OTHER CUT \u2014 approved scene",
+      "layers": [
+        "01 PICTURE / TIMELINE",
+        "02 RIGS",
+        "03 PRODUCTION",
+        "04 POST-PRODUCTION",
+        "05 AUDIO"
+      ],
+      "path": "timeline-projects/projects/brotherman-this-used-to-be-me/",
+      "verdict": "APPROVED (owner Dec 19 22:16 CST)"
+    },
+    {
+      "slug": "cape-tv-portal-transform",
+      "name": "cape_tv_portal_transform.mp4",
+      "status": "working",
+      "fps": 24,
+      "duration_s": 10.0,
+      "strips": 2,
+      "rigs": [
+        "Cape Jones 2D",
+        "Cape Jones 3D",
+        "Pantera 3D"
+      ],
+      "actual_filename": "cape_tv_portal_transform.mp4",
+      "role": "OTHER CUT \u2014 TV portal piece",
+      "layers": [
+        "01 PICTURE / TIMELINE",
+        "02 RIGS",
+        "03 PRODUCTION",
+        "04 POST-PRODUCTION",
+        "05 AUDIO"
+      ],
+      "path": "timeline-projects/projects/cape-tv-portal-transform/",
+      "verdict": "NOT APPROVED pending owner verdict"
+    },
+    {
       "slug": "cold-open-pensive-window",
-      "name": "Cold Open Pensive Window v6 title-card fade",
+      "name": "pensive-window-v6-titlecard-fade.mp4",
       "status": "approved-base",
       "fps": 24,
       "duration_s": 30.0,
-      "strips": 1,
+      "strips": 2,
       "rigs": [
         "Cape Jones 2D",
         "Velvet",
         "Roxie",
         "Sable"
       ],
+      "actual_filename": "pensive-window-v6-titlecard-fade.mp4",
+      "role": "OTHER CUT \u2014 cold open approved base",
+      "layers": [
+        "01 PICTURE / TIMELINE",
+        "02 RIGS",
+        "03 PRODUCTION",
+        "04 POST-PRODUCTION",
+        "05 AUDIO"
+      ],
       "path": "timeline-projects/projects/cold-open-pensive-window/",
-      "verdict": "v6 APPROVED base; title-card fade NOT APPROVED pending owner verdict"
+      "verdict": "v6 APPROVED base; title-card fade NOT APPROVED"
+    },
+    {
+      "slug": "dancers-tip-jar-case",
+      "name": "Tip Jar Case (dancers side story)",
+      "status": "working",
+      "fps": 24,
+      "duration_s": 12.0,
+      "strips": 2,
+      "rigs": [
+        "Velvet",
+        "Roxie",
+        "Sable"
+      ],
+      "actual_filename": "production/dancers-side-stories/ tip-jar scene",
+      "role": "OTHER CUT \u2014 dancers side story",
+      "layers": [
+        "01 PICTURE / TIMELINE",
+        "02 RIGS",
+        "03 PRODUCTION",
+        "04 POST-PRODUCTION",
+        "05 AUDIO"
+      ],
+      "path": "timeline-projects/projects/dancers-tip-jar-case/",
+      "verdict": "NOT APPROVED pending owner verdict"
+    },
+    {
+      "slug": "dancers-wardrobe-trope",
+      "name": "Dancers wardrobe trope scene",
+      "status": "working",
+      "fps": 24,
+      "duration_s": 12.0,
+      "strips": 2,
+      "rigs": [
+        "Velvet",
+        "Roxie",
+        "Sable"
+      ],
+      "actual_filename": "production/dancers-side-stories/ wardrobe scene",
+      "role": "OTHER CUT \u2014 wardrobe/trope",
+      "layers": [
+        "01 PICTURE / TIMELINE",
+        "02 RIGS",
+        "03 PRODUCTION",
+        "04 POST-PRODUCTION",
+        "05 AUDIO"
+      ],
+      "path": "timeline-projects/projects/dancers-wardrobe-trope/",
+      "verdict": "NOT APPROVED pending owner verdict"
+    },
+    {
+      "slug": "dnc-bank-on-pantera",
+      "name": "dnc_bank_on_pantera_proof_v2.mp4",
+      "status": "working",
+      "fps": 24,
+      "duration_s": 15.0,
+      "strips": 2,
+      "rigs": [
+        "Pantera 3D"
+      ],
+      "actual_filename": "dnc_bank_on_pantera_proof_v2.mp4",
+      "role": "OTHER CUT \u2014 dance bank proof",
+      "layers": [
+        "01 PICTURE / TIMELINE",
+        "02 RIGS",
+        "03 PRODUCTION",
+        "04 POST-PRODUCTION",
+        "05 AUDIO"
+      ],
+      "path": "timeline-projects/projects/dnc-bank-on-pantera/",
+      "verdict": "NOT APPROVED pending owner verdict"
+    },
+    {
+      "slug": "ep01-assembly-69s-superseded",
+      "name": "EP01 approved-mix assembly 69s (WRONG CUT for vocal)",
+      "status": "superseded",
+      "fps": 24,
+      "duration_s": 69.0,
+      "strips": 2,
+      "rigs": [
+        "Cape Jones 2D",
+        "Pantera 3D",
+        "Velvet",
+        "Roxie",
+        "Sable"
+      ],
+      "actual_filename": "production/ep01-immortal-qombat/ assembly 69s",
+      "role": "SUPERSEDED \u2014 wrong cut, do not build on",
+      "layers": [
+        "01 PICTURE / TIMELINE",
+        "02 RIGS",
+        "03 PRODUCTION",
+        "04 POST-PRODUCTION",
+        "05 AUDIO"
+      ],
+      "path": "timeline-projects/projects/ep01-assembly-69s-superseded/",
+      "verdict": "SUPERSEDED \u2014 do not use"
     },
     {
       "slug": "ep01-immortal-qombat",
-      "name": "EP01 Immortal Qombat (both-3D episode)",
+      "name": "EP01-PARTIAL-scenes-V18-full.mp4 \u2014 OFFICIAL WORKING CUT Episode 1 (3D Cape Jones vs 3D Pantera)",
       "status": "working",
       "fps": 24,
       "duration_s": 134.88,
@@ -44,12 +252,47 @@
         "Roxie",
         "Sable"
       ],
+      "actual_filename": "EP01-PARTIAL-scenes-V18-full.mp4",
+      "role": "OFFICIAL WORKING CUT Episode 1 \u2014 both Cape Jones and Pantera 3D, 3D temple arena, health bars",
+      "layers": [
+        "01 PICTURE / TIMELINE",
+        "02 RIGS",
+        "03 PRODUCTION",
+        "04 POST-PRODUCTION",
+        "05 AUDIO"
+      ],
       "path": "timeline-projects/projects/ep01-immortal-qombat/",
       "verdict": "NOT APPROVED pending owner verdict"
     },
     {
+      "slug": "ep01-v17",
+      "name": "EP01-v17-full.mp4",
+      "status": "superseded-by-v18",
+      "fps": 24,
+      "duration_s": 125.0,
+      "strips": 2,
+      "rigs": [
+        "Cape Jones 3D",
+        "Pantera 3D",
+        "Velvet",
+        "Roxie",
+        "Sable"
+      ],
+      "actual_filename": "EP01-v17-full.mp4",
+      "role": "EPISODE ONE CUT \u2014 earlier version, no VO",
+      "layers": [
+        "01 PICTURE / TIMELINE",
+        "02 RIGS",
+        "03 PRODUCTION",
+        "04 POST-PRODUCTION",
+        "05 AUDIO"
+      ],
+      "path": "timeline-projects/projects/ep01-v17/",
+      "verdict": "NOT APPROVED pending owner verdict"
+    },
+    {
       "slug": "ep01-v19-working",
-      "name": "EP01 V19 Working (echo + announcer)",
+      "name": "EP01 scenes V19 (echo scream 2:02)",
       "status": "draft",
       "fps": 24,
       "duration_s": 134.88,
@@ -61,7 +304,134 @@
         "Roxie",
         "Sable"
       ],
+      "actual_filename": "landing-v19/ EP01 v19 full mp4 parts",
+      "role": "EPISODE ONE CUT \u2014 next version of THE episode",
+      "layers": [
+        "01 PICTURE / TIMELINE",
+        "02 RIGS",
+        "03 PRODUCTION",
+        "04 POST-PRODUCTION",
+        "05 AUDIO"
+      ],
       "path": "timeline-projects/projects/ep01-v19-working/",
+      "verdict": "NOT APPROVED pending owner verdict"
+    },
+    {
+      "slug": "ep01-v20",
+      "name": "EP01 scenes V20 (echo 2:02-end)",
+      "status": "draft",
+      "fps": 24,
+      "duration_s": 134.88,
+      "strips": 2,
+      "rigs": [
+        "Cape Jones 3D",
+        "Pantera 3D",
+        "Velvet",
+        "Roxie",
+        "Sable"
+      ],
+      "actual_filename": "landing-v20/ EP01 v20 full mp4 parts",
+      "role": "EPISODE ONE CUT \u2014 latest version of THE episode",
+      "layers": [
+        "01 PICTURE / TIMELINE",
+        "02 RIGS",
+        "03 PRODUCTION",
+        "04 POST-PRODUCTION",
+        "05 AUDIO"
+      ],
+      "path": "timeline-projects/projects/ep01-v20/",
+      "verdict": "NOT APPROVED pending owner verdict"
+    },
+    {
+      "slug": "fight-v2-tekken2d-reference",
+      "name": "cape-jones-vs-pantera-fight-v2-tekken2d.mp4",
+      "status": "reference",
+      "fps": 24,
+      "duration_s": 15.0,
+      "strips": 2,
+      "rigs": [
+        "Cape Jones 2D",
+        "Pantera 3D"
+      ],
+      "actual_filename": "cape-jones-vs-pantera-fight-v2-tekken2d.mp4",
+      "role": "REFERENCE ONLY \u2014 2D-rig Cape vs Pantera, NOT Episode 1",
+      "layers": [
+        "01 PICTURE / TIMELINE",
+        "02 RIGS",
+        "03 PRODUCTION",
+        "04 POST-PRODUCTION",
+        "05 AUDIO"
+      ],
+      "path": "timeline-projects/projects/fight-v2-tekken2d-reference/",
+      "verdict": "REFERENCE ONLY \u2014 not episode material"
+    },
+    {
+      "slug": "jerome-meets-afrobeatz-v1",
+      "name": "jerome-meets-afrobeatz-v1.mp4",
+      "status": "working",
+      "fps": 24,
+      "duration_s": 15.9,
+      "strips": 2,
+      "rigs": [
+        "BROTHERMAN",
+        "Jerome",
+        "AfroBeatz"
+      ],
+      "actual_filename": "jerome-meets-afrobeatz-v1.mp4",
+      "role": "OTHER CUT \u2014 scene",
+      "layers": [
+        "01 PICTURE / TIMELINE",
+        "02 RIGS",
+        "03 PRODUCTION",
+        "04 POST-PRODUCTION",
+        "05 AUDIO"
+      ],
+      "path": "timeline-projects/projects/jerome-meets-afrobeatz-v1/",
+      "verdict": "NOT APPROVED pending owner verdict"
+    },
+    {
+      "slug": "pantera-vs-cape-fight-round8",
+      "name": "pantera-vs-cape-fight-round8.mp4",
+      "status": "working",
+      "fps": 24,
+      "duration_s": 15.0,
+      "strips": 2,
+      "rigs": [
+        "Cape Jones 2D",
+        "Pantera 3D"
+      ],
+      "actual_filename": "pantera-vs-cape-fight-round8.mp4",
+      "role": "OTHER CUT \u2014 round8 fight proof",
+      "layers": [
+        "01 PICTURE / TIMELINE",
+        "02 RIGS",
+        "03 PRODUCTION",
+        "04 POST-PRODUCTION",
+        "05 AUDIO"
+      ],
+      "path": "timeline-projects/projects/pantera-vs-cape-fight-round8/",
+      "verdict": "NOT APPROVED pending owner verdict"
+    },
+    {
+      "slug": "sunset-punch-improved",
+      "name": "sunset-punch-improved-20261220 (90s, CJ-01..CJ-30)",
+      "status": "working",
+      "fps": 24,
+      "duration_s": 90.0,
+      "strips": 2,
+      "rigs": [
+        "Cape Jones 2D"
+      ],
+      "actual_filename": "sunset-punch-improved-20261220/ mp4",
+      "role": "OTHER CUT \u2014 standalone short / Ep3-4 anchor undecided",
+      "layers": [
+        "01 PICTURE / TIMELINE",
+        "02 RIGS",
+        "03 PRODUCTION",
+        "04 POST-PRODUCTION",
+        "05 AUDIO"
+      ],
+      "path": "timeline-projects/projects/sunset-punch-improved/",
       "verdict": "NOT APPROVED pending owner verdict"
     }
   ]

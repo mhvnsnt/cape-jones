@@ -1,52 +1,36 @@
-# Timeline Projects — saved projects, CapCut/FL style
+# Timeline Projects — ALL cuts labeled (Dec 21 13:14 CST owner order)
 
-Owner Dec 21 2026 11:11 CST: multiple projects saved in the timeline
-editor, named, openable, editable, so any agent can work on any saved
-project without mixing them up, editing the full timeline and full
-rigs without hand-tooling or copy-paste.
+Read `projects.json` first. Every project named by ACTUAL filename, role labeled so nothing gets mixed up.
 
-## How it works
+## OFFICIAL WORKING CUT Episode 1
+`EP01-PARTIAL-scenes-V18-full.mp4` — both Cape Jones and Pantera 3D, 3D temple arena, health bars. Project: `projects/ep01-immortal-qombat/`. V19/V20 are next versions of same episode. The 2D-rig Cape vs Pantera cut (`cape-jones-vs-pantera-fight-v2-tekken2d.mp4`) is REFERENCE ONLY, not Episode 1.
 
-- `projects.json` — registry of every saved project. Read this first.
-- `projects/<slug>/project.json` — source of truth for one project:
-  name, status, fps, strips (channel/start/trim/duration/mute),
-  markers, and rig references.
-- `projects/<slug>/timeline.blend` — openable Blender file built from
-  project.json. Scene **EDIT** = Video Sequencer timeline.
-  Scene **RIG-LINKS** = one named empty per rig carrying its repo
-  path; `.blend` rigs under a repo checkout are library-linked.
-  Text block **PROJECT.json** embeds the exact definition.
-- Media and rigs are **referenced by repo path only**. Nothing is
-  copy-pasted into a project; edit the rig at its repo home and every
-  project using it sees the same rig. No hand-tooled duplicates.
+## All saved projects
 
-## Commands (tools/timeline_projects.py)
+- `all-three-dance.mp4` — OTHER CUT — dancers golden dance [working] → `projects/all-three-dance/`
+- `afrobeatz-intro-v5` — OTHER CUT — intro scene [approved] → `projects/brotherman-introduces-afrobeatz/`
+- `production/2d-parking-lot/brotherman-pantera-rivalry/ proof` — OTHER CUT — Ep4/5 rivalry proof [working] → `projects/brotherman-pantera-rivalry/`
+- `brotherman-this-used-to-be-me.mp4` — OTHER CUT — approved scene [approved] → `projects/brotherman-this-used-to-be-me/`
+- `cape_tv_portal_transform.mp4` — OTHER CUT — TV portal piece [working] → `projects/cape-tv-portal-transform/`
+- `pensive-window-v6-titlecard-fade.mp4` — OTHER CUT — cold open approved base [approved-base] → `projects/cold-open-pensive-window/`
+- `production/dancers-side-stories/ tip-jar scene` — OTHER CUT — dancers side story [working] → `projects/dancers-tip-jar-case/`
+- `production/dancers-side-stories/ wardrobe scene` — OTHER CUT — wardrobe/trope [working] → `projects/dancers-wardrobe-trope/`
+- `dnc_bank_on_pantera_proof_v2.mp4` — OTHER CUT — dance bank proof [working] → `projects/dnc-bank-on-pantera/`
+- `production/ep01-immortal-qombat/ assembly 69s` — SUPERSEDED — wrong cut, do not build on [superseded] → `projects/ep01-assembly-69s-superseded/`
+- `EP01-PARTIAL-scenes-V18-full.mp4` — THE EPISODE ONE CUT — both Cape Jones and Pantera 3D, 3D temple arena, health bars [working] → `projects/ep01-immortal-qombat/`
+- `EP01-v17-full.mp4` — EPISODE ONE CUT — earlier version, no VO [superseded-by-v18] → `projects/ep01-v17/`
+- `landing-v19/ EP01 v19 full mp4 parts` — EPISODE ONE CUT — next version of THE episode [draft] → `projects/ep01-v19-working/`
+- `landing-v20/ EP01 v20 full mp4 parts` — EPISODE ONE CUT — latest version of THE episode [draft] → `projects/ep01-v20/`
+- `cape-jones-vs-pantera-fight-v2-tekken2d.mp4` — REFERENCE ONLY — 2D-rig Cape vs Pantera, NOT Episode 1 [reference] → `projects/fight-v2-tekken2d-reference/`
+- `jerome-meets-afrobeatz-v1.mp4` — OTHER CUT — scene [working] → `projects/jerome-meets-afrobeatz-v1/`
+- `pantera-vs-cape-fight-round8.mp4` — OTHER CUT — round8 fight proof [working] → `projects/pantera-vs-cape-fight-round8/`
+- `sunset-punch-improved-20261220/ mp4` — OTHER CUT — standalone short / Ep3-4 anchor undecided [working] → `projects/sunset-punch-improved/`
 
-```
-python3 timeline-projects/tools/timeline_projects.py list
-python3 timeline-projects/tools/timeline_projects.py info ep01-immortal-qombat
-python3 timeline-projects/tools/timeline_projects.py new my-scene "My Scene"
-python3 timeline-projects/tools/timeline_projects.py save-as ep01-immortal-qombat ep01-v19-working "EP01 V19 Working"
-python3 timeline-projects/tools/timeline_projects.py validate
-python3 timeline-projects/tools/timeline_projects.py build ep01-immortal-qombat [--repo-root /path/to/cape-jones]
-```
+## Full editors in every timeline.blend
+- EDIT: Blender VSE timeline strips/markers/channels
+- RIG-LINKS: rigs referenced to repo homes, edit rig there
+- PRODUCTION-LAYERS: picture/rigs/production/post/audio layer map with repo_paths
+- POST-PRODUCTION: compositor grade/glow/vignette nodes
+- project.json: source of truth (strips/layers/rigs/markers/actual_filename/role)
 
-Edit flow: change `project.json` (or edit strips in Blender and mirror
-the change back into project.json), run `validate`, run `build`, land
-both files. The validate gate fails on channel overlaps, strips past
-duration, markers outside duration, and any strip/rig without a
-repo_path reference (the copy-paste ban, executable).
-
-## Saved projects (Dec 21 2026)
-
-1. `ep01-immortal-qombat` — EP01 both-3D episode, working. 7 strips,
-   echo vocal at 27s, fight marker 81.04s, 5 rigs referenced.
-   The 2D-rig cut is NOT in here (owner Dec 21 09:49).
-2. `ep01-v19-working` — save-as copy of Ep1 for V19 work, draft.
-   Original untouched.
-3. `cold-open-pensive-window` — v6 title-card fade, approved base.
-4. `brotherman-introduces-afrobeatz` — intro v5, APPROVED.
-
-NOT APPROVED pending owner verdict (except where a project README
-records an earlier approval). Media referenced not packed; relink
-from the repo paths in each project.json.
+Edit base specific: change project.json or rig/production/post at its repo home, `tools/timeline_projects.py validate`, `build <slug>`, land. No hand-tooling, no copy-paste, no 'no access to timeline/layering'. Media referenced not packed; relink from repo_path.

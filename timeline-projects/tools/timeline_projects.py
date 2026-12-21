@@ -49,6 +49,8 @@ def sync_registry():
             "slug": p["slug"], "name": p["name"], "status": p["status"],
             "fps": p["fps"], "duration_s": p["duration_s"],
             "strips": len(p["strips"]), "rigs": [r["character"] for r in p.get("rigs", [])],
+            "actual_filename": p.get("actual_filename",""), "role": p.get("role",""),
+            "layers": [l["layer"] for l in p.get("layers",[])],
             "path": f"timeline-projects/projects/{p['slug']}/",
             "verdict": p.get("verdict", "NOT APPROVED pending owner verdict"),
         })
@@ -114,6 +116,14 @@ def validate(p):
         errs.append("bad slug")
     if not p.get("name"):
         errs.append("missing name")
+    if not p.get("actual_filename"):
+        errs.append("missing actual_filename label")
+    if not p.get("role"):
+        errs.append("missing role (episode/other/reference/superseded)")
+    if len(p.get("layers", [])) < 5:
+        errs.append("missing full layers picture/rigs/production/post/audio")
+    if len(p.get("editors", [])) < 4:
+        errs.append("missing full editors")
     by_channel = {}
     for s in p.get("strips", []):
         if not s["media"].get("repo_path"):
