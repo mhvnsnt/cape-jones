@@ -1,7 +1,7 @@
 # Pantera pants side design exact + all Western Heart attires, 8 angles (owner Dec 20 20:49 CST)
 
 Status: other cast 8-direction packs APPROVED by owner Dec 20 20:49 CST.
-Pantera fixed pack + attire sheets NOT APPROVED pending owner verdict.
+Pantera exact pants design + classic-purple fixed 8-dir sheet APPROVED PERFECT by owner Dec 20 22:51 CST ("Perfect."). Other attire sheets keep prior status.
 2D Pantera is occasional-fun attire rig only; 3D Pantera remains show default.
 
 ## Exact pants side design found (not a black splotch)
@@ -57,3 +57,13 @@ black trunks texture (customization/decal-library/pantera/).
   approves the designs.
 - P2 wordmark on trunks kept as PANTERA red in 2D swap; exact P2 logo is
   bronze KING (texture in proof sheet) - swap owed if owner wants KING.
+
+## APPROVED PERFECT — owner Dec 20 22:51 CST
+Owner replying to the design-zoom + classic-fixed sheet presentation: "Perfect."
+The exact Pantera pants side design (black leaping panther, snarling fangs/yellow
+eye, red claw-scratch marks at all four paws, long curling tail on purple
+tights, both thighs mirrored) and the classic-purple fixed 8-direction sheet
+are APPROVED PERFECT and locked as the design standard — never a black splotch,
+never regress. 3D Pantera remains show default; 2D is occasional-fun swap.
+Other Western Heart attire sheets in this pack keep their prior status unless
+owner approves them separately.

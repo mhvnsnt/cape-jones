@@ -298,3 +298,5 @@ previous cape-jones 8dir pack SUPERSEDED, approved front rig unchanged.
 - Pantera pants exact + Western Heart attires Dec20 20:49 CST: black leaping panther red-scratch thigh design (not splotch) fixed all 8 dirs classic purple + PANTERA wordmark; all 6 WH attire 8-angle sheets (Leo man/Leopard King/Classic/Snow Leopard/Crimson Rage/T7 P2 bronze), design zoom proof, gate. Path production/universal-rig-8dir/pantera-attires-dec20/ NOT APPROVED pending verdict; other cast 8-dir APPROVED. Cyborg/Tekken3 owed exact.
 
 - Spherical FLA pieces Dec20 20:50 CST: BROTHERMAN/Cape/Velvet/AfroBeatz/Jerome 40/40 cells 600 pieces each diff0 border0; Pantera-2D 40/40 599 (1 owed shin); Roxie/Sable 1/40 15 each, 39 cells owed generation. Defects: cape piece split, BROTHERMAN bandana level row, Pantera pants design, Chowder baked, side far-limb slivers. Path production/universal-rig-8dir/spherical-fla-pieces-dec20/ NOT APPROVED.
+
+- Pantera design APPROVED PERFECT Dec20 22:51 CST: owner "Perfect." Exact panther thigh design + classic-purple fixed 8-dir locked; other attire sheets prior status. production/universal-rig-8dir/pantera-attires-dec20/

@@ -163,3 +163,5 @@ previous cape-jones 8dir pack SUPERSEDED, approved front rig unchanged.
 - Cape Jones measured turntable WITH PUPILS: APPROVED PERFECT owner Dec20 20:23 CST (expression variant). No-pupils articulated 8-dir rig: NOT APPROVED pending verdict. Path production/universal-rig-8dir/cape-jones-nopupils-rig-dec20/
 
 - Pantera classic fixed (exact panther thigh design) + 6 Western Heart attire 8-angle sheets Dec20 20:49: NOT APPROVED pending verdict (production/universal-rig-8dir/pantera-attires-dec20/). Other cast 8-dir packs APPROVED Dec20 20:49 CST.
+
+- Pantera exact pants design + classic-purple fixed 8-dir: APPROVED PERFECT Dec20 22:51 CST owner "Perfect." (production/universal-rig-8dir/pantera-attires-dec20/). Locked, never splotch/regress.
