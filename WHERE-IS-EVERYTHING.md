@@ -200,3 +200,5 @@ Dec 20 master sha 25cee50e, sha256 file 1727162d...e3d3 verified
 read-back + reassembled Dec 21). For V19/V20 swap in the default
 voice master from owner-vocal-v18-dec21. Wrong 69s assembly proof
 superseded. NOT APPROVED pending owner verdict.
+
+- Xbox/Steam inventory + Tekken 7 held material Dec 21: `docs/XBOX-STEAM-TEKKEN7-INVENTORY-DEC21.md`, pack `production/tekken7-xbox-steam-dec21/` (manifest.json, proof stills + dnc-on-Pantera video). Banks: `production/animation/banks/` kinrotsm.arc/common.arc/dncrotsm.arc.

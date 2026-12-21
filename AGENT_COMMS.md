@@ -334,3 +334,5 @@ Dec 20 master sha 25cee50e, sha256 file 1727162d...e3d3 verified
 read-back + reassembled Dec 21). For V19/V20 swap in the default
 voice master from owner-vocal-v18-dec21. Wrong 69s assembly proof
 superseded. NOT APPROVED pending owner verdict.
+
+- Dec 21 02:58 CST Xbox/Steam inventory + Cape Tekken 7 shared/held extracted-decrypted material landed: docs/XBOX-STEAM-TEKKEN7-INVENTORY-DEC21.md + production/tekken7-xbox-steam-dec21/ (manifest + proof). Saved Steam + live.com sign-ins verified metadata-only; live signed-in enumeration is parent/main browser route, agent-clicked. Tekken 7 owned on Steam vil3m app 389730; held banks kin/common/dnc verified on main; GRE 58 rotsm banks + decrypted pakchunk0/1 verified; DepotDownloader selective pak pull pending Steam Mobile approval. Nothing held hostage.
