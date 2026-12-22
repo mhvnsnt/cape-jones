@@ -1,4 +1,4 @@
-# Jerome rig v4 mouth-placement fix — NOT APPROVED pending owner verdict
+# Jerome rig v4 mouth-placement fix — APPROVED Dec22 09:50 CST by owner thumbs-up reaction on proof video
 
 Owner verdict Dec 21, 2026 23:06 CST on Jerome rig v3 proof: **DISAPPROVED for mouth placement only; everything else good.** Mouth floating too much to the side/off his face, center it better with computing and zoom, teeth showing, show fixed version.
 
@@ -14,4 +14,4 @@ Owner verdict Dec 21, 2026 23:06 CST on Jerome rig v3 proof: **DISAPPROVED for m
 - Mouth frames checked: 58; max center error **0.40 front px**.
 - No-crop-window: 80 frames, border alpha max 0, min margin 316px.
 - Proof: `proof/before-after-talk-face.jpg`, `proof/before-after-laugh-face.jpg`, `proof/before-after-raise-face.jpg`, `proof/poses-v4-mouth-fix.jpg`, `renders/jerome-rig-v4-mouth-fix-proof.mp4` (80 frames @8fps, teeth held).
-- Status: **NOT APPROVED pending owner verdict.** v3 recorded DISAPPROVED mouth placement only.
+- Status: **APPROVED Dec22 09:50 CST** (owner thumbs-up reaction on renders/jerome-rig-v4-mouth-fix-proof.mp4, landed b163d7dd484f). v3 mouth pivot (285,256) superseded/retired for Jerome mouth placement; v3 DISAPPROVED mouth placement only Dec21 23:06 CST, everything else good. Jerome sheet v3 and voice v3 are not approved by this reaction.
