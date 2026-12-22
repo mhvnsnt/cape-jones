@@ -11,7 +11,14 @@ const R := 300.0; const C := Vector2(640, 430)
 const ANCHORS := {"eyeL":Vector2(-23,13),"eyeR":Vector2(23,13),"browL":Vector2(-23,28),
 	"browR":Vector2(23,28),"nose":Vector2(0,-3),"mouth":Vector2(0,-25),
 	"earL":Vector2(-80,3),"earR":Vector2(80,3)}
-const YAWS := [-180,-135,-90,-45,0,45,90,135]; const PITCHES := [60,30,0,-30,-60] # 40 cells
+const YAWS := [0,22.5,45,67.5,90,112.5,135,157.5,180,202.5,225,247.5,270,292.5,315,337.5] # 16 yaw incl diagonals
+const PITCHES := [60,45,30,15,0,-15,-30,-45,-60] # 9 pitch = 144 cells
+func cell_id() -> String:
+	var yi := int(round(wrapf(yaw,0,360)/22.5)) % 16
+	var pi := 0; var best := 999.0
+	for i in PITCHES.size():
+		if absf(pitch-PITCHES[i]) < best: best = absf(pitch-PITCHES[i]); pi = i
+	return "y%.1f_p%+d" % [YAWS[yi], PITCHES[pi]]
 
 func orbit(lon: float, lat: float) -> Dictionary:
 	var lo := deg_to_rad(lon + yaw); var la := deg_to_rad(lat)

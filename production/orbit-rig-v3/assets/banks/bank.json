@@ -12,121 +12,450 @@
  "eyes": {
   "default-blank": {
    "file": "assets/banks/eyes-default-blank.png",
-   "source_piece": "production/2d-parking-lot/v2/rig-parts/eyes_white_default.png DEFAULT"
+   "source_piece": "production/2d-parking-lot/v2/rig-parts/eyes_white_default.png DEFAULT",
+   "provenance": "actual-source",
+   "placement": {
+    "piece_white_bbox": [
+     13,
+     6,
+     93,
+     21
+    ],
+    "scale": [
+     1.125,
+     0.7826
+    ],
+    "target_socket_white_bbox": [
+     190,
+     87,
+     286,
+     105
+    ],
+    "placed_alpha_bbox": [
+     180,
+     86,
+     295,
+     106
+    ],
+    "placed_white_bbox": [
+     192,
+     91,
+     282,
+     102
+    ]
+   }
   },
   "pupils-center": {
    "file": "assets/banks/eyes-pupils-center.png",
-   "source_piece": "production/2d-parking-lot/v2/rig-parts/eyes_pupil_center.png EXPRESSION ONLY"
+   "source_piece": "production/2d-parking-lot/v2/rig-parts/eyes_pupil_center.png EXPRESSION ONLY",
+   "provenance": "actual-source",
+   "placement": {
+    "piece_white_bbox": [
+     13,
+     6,
+     93,
+     21
+    ],
+    "scale": [
+     1.125,
+     0.7826
+    ],
+    "target_socket_white_bbox": [
+     190,
+     87,
+     286,
+     105
+    ],
+    "placed_alpha_bbox": [
+     180,
+     86,
+     295,
+     106
+    ],
+    "placed_white_bbox": [
+     192,
+     91,
+     282,
+     102
+    ]
+   }
   },
   "pupils-audience": {
    "file": "assets/banks/eyes-pupils-audience.png",
-   "source_piece": "production/2d-parking-lot/v2/rig-parts/eyes_pupil_audience.png EXPRESSION ONLY"
+   "source_piece": "production/2d-parking-lot/v2/rig-parts/eyes_pupil_audience.png EXPRESSION ONLY",
+   "provenance": "actual-source",
+   "placement": {
+    "piece_white_bbox": [
+     13,
+     7,
+     93,
+     22
+    ],
+    "scale": [
+     1.125,
+     0.7826
+    ],
+    "target_socket_white_bbox": [
+     190,
+     87,
+     286,
+     105
+    ],
+    "placed_alpha_bbox": [
+     180,
+     85,
+     295,
+     105
+    ],
+    "placed_white_bbox": [
+     193,
+     90,
+     282,
+     102
+    ]
+   }
   },
   "look-left": {
    "file": "assets/banks/eyes-look-left.png",
-   "source_piece": "production/2d-parking-lot/v2/rig-parts/eyes_look_left.png"
+   "source_piece": "production/2d-parking-lot/v2/rig-parts/eyes_look_left.png",
+   "provenance": "actual-source",
+   "placement": {
+    "piece_white_bbox": [
+     9,
+     6,
+     89,
+     21
+    ],
+    "scale": [
+     1.125,
+     0.75
+    ],
+    "target_socket_white_bbox": [
+     190,
+     87,
+     286,
+     105
+    ],
+    "placed_alpha_bbox": [
+     185,
+     86,
+     296,
+     106
+    ],
+    "placed_white_bbox": [
+     193,
+     91,
+     283,
+     102
+    ]
+   }
   },
   "look-down": {
    "file": "assets/banks/eyes-look-down.png",
-   "source_piece": "production/2d-parking-lot/v2/rig-parts/eyes_look_down.png"
+   "source_piece": "production/2d-parking-lot/v2/rig-parts/eyes_look_down.png",
+   "provenance": "actual-source",
+   "placement": {
+    "piece_white_bbox": [
+     12,
+     5,
+     88,
+     20
+    ],
+    "scale": [
+     1.1842,
+     0.7826
+    ],
+    "target_socket_white_bbox": [
+     190,
+     87,
+     286,
+     105
+    ],
+    "placed_alpha_bbox": [
+     179,
+     87,
+     295,
+     107
+    ],
+    "placed_white_bbox": [
+     194,
+     91,
+     283,
+     102
+    ]
+   }
   },
   "look-up": {
    "file": "assets/banks/eyes-look-up.png",
-   "source_piece": "production/2d-parking-lot/v2/rig-parts/eyes_look_up_c.png"
+   "source_piece": "production/2d-parking-lot/v2/rig-parts/eyes_look_up_c.png",
+   "provenance": "actual-source",
+   "placement": {
+    "piece_white_bbox": [
+     14,
+     4,
+     93,
+     26
+    ],
+    "scale": [
+     1.1392,
+     0.6207
+    ],
+    "target_socket_white_bbox": [
+     190,
+     87,
+     286,
+     105
+    ],
+    "placed_alpha_bbox": [
+     179,
+     87,
+     297,
+     107
+    ],
+    "placed_white_bbox": [
+     193,
+     90,
+     283,
+     103
+    ]
+   }
   },
   "angry": {
    "file": "assets/banks/eyes-angry.png",
-   "source_piece": "production/2d-parking-lot/v2/rig-parts/eyes_angry.png"
+   "source_piece": "production/2d-parking-lot/v2/rig-parts/eyes_angry.png",
+   "provenance": "actual-source",
+   "placement": {
+    "piece_white_bbox": [
+     10,
+     8,
+     89,
+     30
+    ],
+    "scale": [
+     1.1392,
+     0.5143
+    ],
+    "target_socket_white_bbox": [
+     190,
+     87,
+     286,
+     105
+    ],
+    "placed_alpha_bbox": [
+     185,
+     86,
+     295,
+     106
+    ],
+    "placed_white_bbox": [
+     194,
+     90,
+     283,
+     102
+    ]
+   }
   },
   "closed": {
    "file": "assets/banks/eyes-closed.png",
-   "source_piece": "production/2d-parking-lot/v2/rig-parts/eyes_closed.png"
+   "source_piece": "production/2d-parking-lot/v2/rig-parts/eyes_closed.png",
+   "provenance": "actual-source",
+   "placement": {
+    "piece_white_bbox": [
+     10,
+     4,
+     89,
+     19
+    ],
+    "scale": [
+     1.1392,
+     0.7826
+    ],
+    "target_socket_white_bbox": [
+     190,
+     87,
+     286,
+     105
+    ],
+    "placed_alpha_bbox": [
+     186,
+     87,
+     294,
+     107
+    ],
+    "placed_white_bbox": [
+     194,
+     90,
+     283,
+     102
+    ]
+   }
   },
   "sideeye": {
    "file": "assets/banks/eyes-sideeye.png",
-   "source_piece": "production/2d-parking-lot/v2/rig-parts/eyes_sideeye_a.png"
+   "source_piece": "production/2d-parking-lot/v2/rig-parts/eyes_sideeye_a.png",
+   "provenance": "actual-source",
+   "placement": {
+    "piece_white_bbox": [
+     12,
+     5,
+     90,
+     20
+    ],
+    "scale": [
+     1.1538,
+     0.7826
+    ],
+    "target_socket_white_bbox": [
+     190,
+     87,
+     286,
+     105
+    ],
+    "placed_alpha_bbox": [
+     180,
+     87,
+     294,
+     107
+    ],
+    "placed_white_bbox": [
+     193,
+     91,
+     283,
+     102
+    ]
+   }
   },
   "smug-sideeye": {
    "file": "assets/banks/eyes-smug-sideeye.png",
-   "source_piece": "production/2d-parking-lot/v2/rig-parts/eyes_smug_sideeye.png"
+   "source_piece": "production/2d-parking-lot/v2/rig-parts/eyes_smug_sideeye.png",
+   "provenance": "actual-source",
+   "placement": {
+    "piece_white_bbox": [
+     16,
+     10,
+     90,
+     20
+    ],
+    "scale": [
+     1.2162,
+     0.6429
+    ],
+    "target_socket_white_bbox": [
+     190,
+     87,
+     286,
+     105
+    ],
+    "placed_alpha_bbox": [
+     174,
+     87,
+     303,
+     107
+    ],
+    "placed_white_bbox": [
+     194,
+     94,
+     283,
+     100
+    ]
+   }
   }
  },
  "mouths": {
   "stern-default": {
    "file": "assets/banks/mouths-stern-default.png",
-   "source_piece": "apply-donor-to-rigs-v2-20261220/mouths-clean/Mouth_Closed_Clean.png DEFAULT"
+   "source_piece": "apply-donor-to-rigs-v2-20261220/mouths-clean/Mouth_Closed_Clean.png DEFAULT",
+   "provenance": "actual-source"
   },
   "open": {
    "file": "assets/banks/mouths-open.png",
-   "source_piece": "mouths-clean/Mouth_Open_Clean.png"
+   "source_piece": "mouths-clean/Mouth_Open_Clean.png",
+   "provenance": "actual-source"
   },
   "shout": {
    "file": "assets/banks/mouths-shout.png",
-   "source_piece": "mouths-clean/Mouth_Shout_Clean.png"
+   "source_piece": "mouths-clean/Mouth_Shout_Clean.png",
+   "provenance": "actual-source"
   },
   "smile": {
    "file": "assets/banks/mouths-smile.png",
-   "source_piece": "mouths-clean/Mouth_Smile_Clean.png"
+   "source_piece": "mouths-clean/Mouth_Smile_Clean.png",
+   "provenance": "actual-source"
   },
   "teeth": {
    "file": "assets/banks/mouths-teeth.png",
-   "source_piece": "mouths-clean/Mouth_Teeth_Clean.png"
+   "source_piece": "mouths-clean/Mouth_Teeth_Clean.png",
+   "provenance": "actual-source"
   },
   "halfsmile": {
    "file": "assets/banks/mouths-halfsmile.png",
-   "source_piece": "production/2d-parking-lot/v2/rig-parts/mouth_halfsmile.png"
+   "source_piece": "production/2d-parking-lot/v2/rig-parts/mouth_halfsmile.png",
+   "provenance": "actual-source"
   },
   "viseme-ee": {
    "file": "assets/banks/mouths-viseme-ee.png",
-   "source_piece": "cape-jones-rig/pack4-20261031/visemes/viseme-02-ee-20261031.png"
+   "provenance": "generated-clean (image-model sheet, magenta-keyed, decontaminated, no black halo)",
+   "source_piece": "assets/generated/viseme-sheet Dec22"
   },
   "viseme-eh": {
    "file": "assets/banks/mouths-viseme-eh.png",
-   "source_piece": "cape-jones-rig/pack4-20261031/visemes/viseme-03-eh-20261031.png"
+   "provenance": "generated-clean (image-model sheet, magenta-keyed, decontaminated, no black halo)",
+   "source_piece": "assets/generated/viseme-sheet Dec22"
   },
   "viseme-ah": {
    "file": "assets/banks/mouths-viseme-ah.png",
-   "source_piece": "cape-jones-rig/pack4-20261031/visemes/viseme-04-ah-20261031.png"
+   "provenance": "generated-clean (image-model sheet, magenta-keyed, decontaminated, no black halo)",
+   "source_piece": "assets/generated/viseme-sheet Dec22"
   },
   "viseme-oh": {
    "file": "assets/banks/mouths-viseme-oh.png",
-   "source_piece": "cape-jones-rig/pack4-20261031/visemes/viseme-05-oh-20261031.png"
+   "provenance": "generated-clean (image-model sheet, magenta-keyed, decontaminated, no black halo)",
+   "source_piece": "assets/generated/viseme-sheet Dec22"
   },
   "viseme-oo": {
    "file": "assets/banks/mouths-viseme-oo.png",
-   "source_piece": "cape-jones-rig/pack4-20261031/visemes/viseme-06-oo-20261031.png"
+   "source_piece": "cape-jones-rig/pack4-20261031/visemes/viseme-06-oo-20261031.png",
+   "provenance": "procedural-original RETAINED per owner correction"
   },
   "viseme-mbp": {
    "file": "assets/banks/mouths-viseme-mbp.png",
-   "source_piece": "cape-jones-rig/pack4-20261031/visemes/viseme-07-mbp-20261031.png"
+   "provenance": "generated-clean (image-model sheet, magenta-keyed, decontaminated, no black halo)",
+   "source_piece": "assets/generated/viseme-sheet Dec22"
   },
   "viseme-fv": {
    "file": "assets/banks/mouths-viseme-fv.png",
-   "source_piece": "cape-jones-rig/pack4-20261031/visemes/viseme-08-fv-20261031.png"
+   "provenance": "generated-clean (image-model sheet, magenta-keyed, decontaminated, no black halo)",
+   "source_piece": "assets/generated/viseme-sheet Dec22"
   },
   "viseme-l": {
    "file": "assets/banks/mouths-viseme-l.png",
-   "source_piece": "cape-jones-rig/pack4-20261031/visemes/viseme-09-l-20261031.png"
+   "provenance": "generated-clean (image-model sheet, magenta-keyed, decontaminated, no black halo)",
+   "source_piece": "assets/generated/viseme-sheet Dec22"
   },
   "viseme-sz": {
    "file": "assets/banks/mouths-viseme-sz.png",
-   "source_piece": "cape-jones-rig/pack4-20261031/visemes/viseme-10-sz-20261031.png"
+   "provenance": "generated-clean (image-model sheet, magenta-keyed, decontaminated, no black halo)",
+   "source_piece": "assets/generated/viseme-sheet Dec22"
   },
   "viseme-th": {
    "file": "assets/banks/mouths-viseme-th.png",
-   "source_piece": "cape-jones-rig/pack4-20261031/visemes/viseme-11-th-20261031.png"
+   "provenance": "generated-clean (image-model sheet, magenta-keyed, decontaminated, no black halo)",
+   "source_piece": "assets/generated/viseme-sheet Dec22"
   },
   "viseme-r": {
    "file": "assets/banks/mouths-viseme-r.png",
-   "source_piece": "cape-jones-rig/pack4-20261031/visemes/viseme-12-r-20261031.png"
+   "provenance": "generated-clean (image-model sheet, magenta-keyed, decontaminated, no black halo)",
+   "source_piece": "assets/generated/viseme-sheet Dec22"
   },
   "viseme-w": {
    "file": "assets/banks/mouths-viseme-w.png",
-   "source_piece": "cape-jones-rig/pack4-20261031/visemes/viseme-13-w-20261031.png"
+   "provenance": "generated-clean (image-model sheet, magenta-keyed, decontaminated, no black halo)",
+   "source_piece": "assets/generated/viseme-sheet Dec22"
   },
   "viseme-gk": {
    "file": "assets/banks/mouths-viseme-gk.png",
-   "source_piece": "cape-jones-rig/pack4-20261031/visemes/viseme-14-gk-20261031.png"
+   "provenance": "generated-clean (image-model sheet, magenta-keyed, decontaminated, no black halo)",
+   "source_piece": "assets/generated/viseme-sheet Dec22"
   }
  },
  "brows": {
@@ -134,5 +463,26 @@
    "file": "assets/banks/brows-neutral.png",
    "source_piece": "DEFAULT none (source art)"
   }
+ },
+ "audit_dec22": {
+  "procedural_removed": [
+   "pack4 viseme-ee (procedural ellipse shape)",
+   "pack4 viseme-eh (procedural ellipse shape)",
+   "pack4 viseme-ah (procedural ellipse shape)",
+   "pack4 viseme-oh (procedural ellipse shape)",
+   "pack4 viseme-mbp (procedural ellipse shape)",
+   "pack4 viseme-fv (procedural ellipse shape)",
+   "pack4 viseme-l (procedural ellipse shape)",
+   "pack4 viseme-sz (procedural ellipse shape)",
+   "pack4 viseme-th (procedural ellipse shape)",
+   "pack4 viseme-r (procedural ellipse shape)",
+   "pack4 viseme-w (procedural ellipse shape)",
+   "pack4 viseme-gk (procedural ellipse shape)"
+  ],
+  "procedural_retained": [
+   "viseme-oo original retained per owner correction Dec22"
+  ],
+  "actual_source": "eyes_* rig-parts + mouths-clean = actual clean FLA pieces",
+  "clean_alpha": "alpha threshold + dark-fringe decontamination, no black halo"
  }
 }

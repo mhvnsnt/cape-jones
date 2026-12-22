@@ -1,12 +1,12 @@
-<!doctype html><meta charset=utf-8><title>Cape Jones Rig v4 — DEFAULT NO PUPILS, pupils expression-only</title>
+<!doctype html><meta charset=utf-8><title>Cape Jones Rig v5 FULL 360 (144 cells) — DEFAULT NO PUPILS, pupils expression-only</title>
 <style>body{background:#121218;color:#eee;font-family:sans-serif;text-align:center}
 .wrap{display:flex;gap:24px;justify-content:center;flex-wrap:wrap}img{height:76vh}
 canvas{height:76vh;background:#181820}input{width:340px}label{display:block;margin:4px}</style>
-<h2>Cape Jones Rig v4 — DEFAULT NO PUPILS (pupils = expression only) + eye/mouth/brow banks + FK</h2>
+<h2>Cape Jones Rig v5 FULL 360 (144 cells) — DEFAULT NO PUPILS (pupils = expression only) + eye/mouth/brow banks + FK</h2>
 <div class=wrap>
 <div><div style="position:relative;display:inline-block"><img id=fig src="assets/expressions/nopupils/directions-nopupils/cape-jones-front-nopupils.png"><img id=ovB style="position:absolute;left:15.06%;top:0.49%;width:69.88%;height:auto;pointer-events:none"><img id=ovE style="position:absolute;left:15.06%;top:0.49%;width:69.88%;height:auto;pointer-events:none"><img id=ovM style="position:absolute;left:15.06%;top:0.49%;width:69.88%;height:auto;pointer-events:none"></div>
-<label>Yaw <input id=yaw type=range min=-180 max=180 value=0></label>
-<label>Pitch <input id=pitch type=range min=-40 max=40 value=0></label>
+<label>Yaw 0-360 (22.5 steps, diagonals incl) <input id=yaw type=range min=0 max=337.5 step=22.5 value=0></label>
+<label>Pitch -60..60 (15 steps) <input id=pitch type=range min=-60 max=60 step=15 value=0></label>
 <label><input id=pupils type=checkbox style="width:auto"> EXPRESSION: pupils (default OFF = no pupils, character law)</label>
 <label>Eyes (FLA pieces) <select id=eyes><option>default-blank</option><option>pupils-center</option><option>pupils-audience</option><option>look-left</option><option>look-down</option><option>look-up</option><option>angry</option><option>closed</option><option>sideeye</option><option>smug-sideeye</option></select></label>
 <label>Mouth (FLA pieces) <select id=mouth><option>stern-default</option><option>open</option><option>shout</option><option>smile</option><option>teeth</option><option>halfsmile</option><option>viseme-ee</option><option>viseme-eh</option><option>viseme-ah</option><option>viseme-oh</option><option>viseme-oo</option><option>viseme-mbp</option><option>viseme-fv</option><option>viseme-l</option><option>viseme-sz</option><option>viseme-th</option><option>viseme-r</option><option>viseme-w</option><option>viseme-gk</option></select></label>
@@ -26,16 +26,16 @@ canvas{height:76vh;background:#181820}input{width:340px}label{display:block;marg
 const D=["front","3q-front-right","side-right","3q-back-right","back","3q-back-left","side-left","3q-front-left"];
 const fig=document.getElementById('fig'),yaw=document.getElementById('yaw'),pitch=document.getElementById('pitch'),
 lab=document.getElementById('lab'),pup=document.getElementById('pupils');let drag=null;
-function upd(){let y=+yaw.value,p=+pitch.value;let i=((Math.round(y/45)%8)+8)%8;
-fig.src=pup.checked?`assets/directions/cape-jones-${D[i]}.png`
-:`assets/expressions/nopupils/directions-nopupils/cape-jones-${D[i]}-nopupils.png`;
-fig.style.transform=`scaleY(${1-Math.abs(p)/220}) skewY(${-p/8}deg)`;
+function upd(){let y=+yaw.value,p=+pitch.value;let i=Math.round(y/45)%8;
+const cell=`assets/cells144/cells/cell-y${y.toFixed(1).padStart(5,'0').replace('.','_')}-p${p>=0?'+':''}${String(p).padStart(3,'0')}.png`;
+fig.src=pup.checked?`assets/directions/cape-jones-${D[i]}.png`:cell;
+fig.style.transform='';
 const front=i===0;for(const [id,kind] of [['ovE','eyes'],['ovM','mouths'],['ovB','brows']]){const el=document.getElementById(id),sel=document.getElementById(kind==='eyes'?'eyes':kind==='mouths'?'mouth':'brows');el.src=`assets/banks/${kind}-${sel.value}.png`;el.style.display=front&&!pup.checked?'block':'none';}
-lab.textContent=`${D[i]} · yaw ${y} · pitch ${p} (pitch = transform, pitch art missing) · ${pup.checked?'PUPILS EXPRESSION':'NO-PUPILS DEFAULT'}`;}
+lab.textContent=`144-cell y${y} p${p} ${y%45?'DIAGONAL ':''}${(y%45==0&&[60,30,0,-30,-60].includes(p))?'SOURCE-ART':'TRANSFORM-DERIVED'} · ${pup.checked?'PUPILS EXPRESSION':'NO-PUPILS DEFAULT'}`;}
 yaw.oninput=pitch.oninput=pup.onchange=upd;for(const id of['eyes','mouth','brows'])document.getElementById(id).onchange=upd;
 fig.onpointerdown=e=>drag=[e.clientX,+yaw.value,e.clientY,+pitch.value];
-onpointermove=e=>{if(drag){yaw.value=Math.max(-180,Math.min(180,drag[1]+(e.clientX-drag[0])/2));
-pitch.value=Math.max(-40,Math.min(40,drag[3]+(e.clientY-drag[2])/3));upd();}};
+onpointermove=e=>{if(drag){yaw.value=((drag[1]+(e.clientX-drag[0])/2)%360+360)%360;
+pitch.value=Math.max(-60,Math.min(60,drag[3]+(e.clientY-drag[2])/3));upd();}};
 onpointerup=()=>drag=null;upd();
 // FK assembly
 const OFF={cape:[6,213],head:[97,7],torso:[57,207],pelvis:[45,627],upper_arm_L:[74,270],upper_arm_R:[329,270],

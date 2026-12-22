@@ -1,0 +1,469 @@
+{
+ "canvas": [
+  450,
+  222
+ ],
+ "head_source": "assets/expressions/nopupils/pieces-nopupils/front/head.png",
+ "eye_socket_white_L": [
+  193,
+  90,
+  224,
+  102
+ ],
+ "eye_socket_white_R": [
+  253,
+  90,
+  283,
+  102
+ ],
+ "eye_socket_pair_white": [
+  190,
+  87,
+  286,
+  105
+ ],
+ "eye_centre": [
+  238,
+  96
+ ],
+ "tan_face_bbox": [
+  194,
+  121,
+  288,
+  203
+ ],
+ "mouth_centre": [
+  239,
+  154
+ ],
+ "stern_mouth_width_px": 52,
+ "method": "per-piece white-bbox affine registration to measured socket; mouth centre/width measured",
+ "pieces": {
+  "eyes-default-blank": {
+   "piece_white_bbox": [
+    13,
+    6,
+    93,
+    21
+   ],
+   "scale": [
+    1.125,
+    0.7826
+   ],
+   "target_socket_white_bbox": [
+    190,
+    87,
+    286,
+    105
+   ],
+   "placed_alpha_bbox": [
+    180,
+    86,
+    295,
+    106
+   ],
+   "placed_white_bbox": [
+    192,
+    91,
+    282,
+    102
+   ]
+  },
+  "eyes-pupils-center": {
+   "piece_white_bbox": [
+    13,
+    6,
+    93,
+    21
+   ],
+   "scale": [
+    1.125,
+    0.7826
+   ],
+   "target_socket_white_bbox": [
+    190,
+    87,
+    286,
+    105
+   ],
+   "placed_alpha_bbox": [
+    180,
+    86,
+    295,
+    106
+   ],
+   "placed_white_bbox": [
+    192,
+    91,
+    282,
+    102
+   ]
+  },
+  "eyes-pupils-audience": {
+   "piece_white_bbox": [
+    13,
+    7,
+    93,
+    22
+   ],
+   "scale": [
+    1.125,
+    0.7826
+   ],
+   "target_socket_white_bbox": [
+    190,
+    87,
+    286,
+    105
+   ],
+   "placed_alpha_bbox": [
+    180,
+    85,
+    295,
+    105
+   ],
+   "placed_white_bbox": [
+    193,
+    90,
+    282,
+    102
+   ]
+  },
+  "eyes-look-left": {
+   "piece_white_bbox": [
+    9,
+    6,
+    89,
+    21
+   ],
+   "scale": [
+    1.125,
+    0.75
+   ],
+   "target_socket_white_bbox": [
+    190,
+    87,
+    286,
+    105
+   ],
+   "placed_alpha_bbox": [
+    185,
+    86,
+    296,
+    106
+   ],
+   "placed_white_bbox": [
+    193,
+    91,
+    283,
+    102
+   ]
+  },
+  "eyes-look-down": {
+   "piece_white_bbox": [
+    12,
+    5,
+    88,
+    20
+   ],
+   "scale": [
+    1.1842,
+    0.7826
+   ],
+   "target_socket_white_bbox": [
+    190,
+    87,
+    286,
+    105
+   ],
+   "placed_alpha_bbox": [
+    179,
+    87,
+    295,
+    107
+   ],
+   "placed_white_bbox": [
+    194,
+    91,
+    283,
+    102
+   ]
+  },
+  "eyes-look-up": {
+   "piece_white_bbox": [
+    14,
+    4,
+    93,
+    26
+   ],
+   "scale": [
+    1.1392,
+    0.6207
+   ],
+   "target_socket_white_bbox": [
+    190,
+    87,
+    286,
+    105
+   ],
+   "placed_alpha_bbox": [
+    179,
+    87,
+    297,
+    107
+   ],
+   "placed_white_bbox": [
+    193,
+    90,
+    283,
+    103
+   ]
+  },
+  "eyes-angry": {
+   "piece_white_bbox": [
+    10,
+    8,
+    89,
+    30
+   ],
+   "scale": [
+    1.1392,
+    0.5143
+   ],
+   "target_socket_white_bbox": [
+    190,
+    87,
+    286,
+    105
+   ],
+   "placed_alpha_bbox": [
+    185,
+    86,
+    295,
+    106
+   ],
+   "placed_white_bbox": [
+    194,
+    90,
+    283,
+    102
+   ]
+  },
+  "eyes-closed": {
+   "piece_white_bbox": [
+    10,
+    4,
+    89,
+    19
+   ],
+   "scale": [
+    1.1392,
+    0.7826
+   ],
+   "target_socket_white_bbox": [
+    190,
+    87,
+    286,
+    105
+   ],
+   "placed_alpha_bbox": [
+    186,
+    87,
+    294,
+    107
+   ],
+   "placed_white_bbox": [
+    194,
+    90,
+    283,
+    102
+   ]
+  },
+  "eyes-sideeye": {
+   "piece_white_bbox": [
+    12,
+    5,
+    90,
+    20
+   ],
+   "scale": [
+    1.1538,
+    0.7826
+   ],
+   "target_socket_white_bbox": [
+    190,
+    87,
+    286,
+    105
+   ],
+   "placed_alpha_bbox": [
+    180,
+    87,
+    294,
+    107
+   ],
+   "placed_white_bbox": [
+    193,
+    91,
+    283,
+    102
+   ]
+  },
+  "eyes-smug-sideeye": {
+   "piece_white_bbox": [
+    16,
+    10,
+    90,
+    20
+   ],
+   "scale": [
+    1.2162,
+    0.6429
+   ],
+   "target_socket_white_bbox": [
+    190,
+    87,
+    286,
+    105
+   ],
+   "placed_alpha_bbox": [
+    174,
+    87,
+    303,
+    107
+   ],
+   "placed_white_bbox": [
+    194,
+    94,
+    283,
+    100
+   ]
+  },
+  "mouths-stern-default": {
+   "centre": [
+    239,
+    154
+   ],
+   "width_px": 52
+  },
+  "mouths-open": {
+   "centre": [
+    239,
+    154
+   ],
+   "width_px": 40
+  },
+  "mouths-shout": {
+   "centre": [
+    239,
+    154
+   ],
+   "width_px": 48
+  },
+  "mouths-smile": {
+   "centre": [
+    239,
+    154
+   ],
+   "width_px": 58
+  },
+  "mouths-teeth": {
+   "centre": [
+    239,
+    154
+   ],
+   "width_px": 56
+  },
+  "mouths-halfsmile": {
+   "centre": [
+    239,
+    154
+   ],
+   "width_px": 44
+  },
+  "mouths-viseme-ee": {
+   "centre": [
+    239,
+    154
+   ],
+   "width_px": 56
+  },
+  "mouths-viseme-eh": {
+   "centre": [
+    239,
+    154
+   ],
+   "width_px": 54
+  },
+  "mouths-viseme-ah": {
+   "centre": [
+    239,
+    154
+   ],
+   "width_px": 50
+  },
+  "mouths-viseme-mbp": {
+   "centre": [
+    239,
+    154
+   ],
+   "width_px": 52
+  },
+  "mouths-viseme-fv": {
+   "centre": [
+    239,
+    154
+   ],
+   "width_px": 52
+  },
+  "mouths-viseme-l": {
+   "centre": [
+    239,
+    154
+   ],
+   "width_px": 54
+  },
+  "mouths-viseme-sz": {
+   "centre": [
+    239,
+    154
+   ],
+   "width_px": 56
+  },
+  "mouths-viseme-th": {
+   "centre": [
+    239,
+    154
+   ],
+   "width_px": 54
+  },
+  "mouths-viseme-r": {
+   "centre": [
+    239,
+    154
+   ],
+   "width_px": 48
+  },
+  "mouths-viseme-gk": {
+   "centre": [
+    239,
+    154
+   ],
+   "width_px": 52
+  },
+  "mouths-viseme-oh": {
+   "centre": [
+    239,
+    154
+   ],
+   "width_px": 34
+  },
+  "mouths-viseme-w": {
+   "centre": [
+    239,
+    154
+   ],
+   "width_px": 30
+  }
+ }
+}

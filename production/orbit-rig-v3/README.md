@@ -155,3 +155,35 @@ Landed: production/orbit-rig-v3/ on mhvnsnt/cape-jones main (see AGENT_COMMS).
 - Default eyes: ALL-WHITE, NO PUPILS. Pupils only during expressions, as swappable clean FLA eye pieces.
 - Never hand-fill/hand-paint pupils. Use actual clean FLA swappable eye pieces.
 - Full turnable rig, all swappable pieces, no shortcuts.
+
+## v5 — FULL 360: 144 cells + measured placement + generated visemes (2026-12-22)
+- **16 yaw (22.5° steps, diagonals included) × 9 pitch (-60..+60/15°) = 144 cells**,
+  every cell addressable in index.html (yaw/pitch sliders snap to cells, drag orbits)
+  and Godot (`cell_id()`), manifest `assets/cells144/manifest.json`.
+- Source art found: `production/universal-rig-8dir/spherical-40-dec20/cape-jones/cells`
+  = 8 yaw × 5 pitch (+60/+30/0/-30/-60) clean-alpha, all-white eyes. Repo tree
+  (97,200 paths) searched: NO diagonal/intermediate-yaw or intermediate-pitch
+  Cape source cells exist. Counts: **40 source-art, 40 diagonal-yaw warp,
+  32 pitch-interp, 32 diagonal+pitch** — per-cell type in manifest, no faking.
+  Diagonal/pitch cells = single-source cylindrical warp (foreshorten+skew+shift,
+  Foster mandatory skew), no crossfade ghosting.
+- Proofs: `proof/contact-sheet-144.png` (ALL 144, SRC/TRF labelled),
+  `proof/level-diagonal-row-16yaw.png`, `proof/pitch-column-9.png`,
+  `proof/orbit-360.gif` (level 360 + pitch sweep + diagonal orbit, in-betweens),
+  `proof/inbetween-front-to-side.png`.
+- **In-between method (industry standard):** key angle drawings + in-betweens via
+  transform/skew + drawing-swap at thresholds — Gumball/Foster's Flash puppet +
+  Harmony Master Controller grid (research: cape-jones-rig-research.md).
+  Orbit renderer interpolates continuously through cells and in-betweens.
+- **Measured placement** (`assets/banks/placement.json`, never guessed again):
+  head canvas 450×222; eye white sockets L[193,90,224,102] R[253,90,283,102],
+  pair centre (238,96), outline socket [190,87,286,105]; tan face [194,121,288,203];
+  mouth centre (239,154), stern width 52px. Eye pieces hybrid-registered
+  (x by white bbox, y by outline bbox); placed white bbox verified [192,91,282,102].
+- **Provenance audit:** pack4 visemes (14) were procedural ellipse shapes — REMOVED.
+  Visemes ee/eh/ah/oh/mbp/fv/l/sz/th/r/w/gk now **generated-clean** (image-model
+  mouth-only sheet, magenta-keyed, decontaminated, no black halo; oh = inner O
+  only, no outer ring). viseme-oo retained original per owner correction.
+  Eyes + mouths-clean = actual clean FLA pieces. Per-piece provenance in bank.json.
+- **Clean alpha law:** in-face pieces carry NO black outline/halo around alpha
+  edges — alpha threshold + dark-fringe decontamination on every bank piece.
