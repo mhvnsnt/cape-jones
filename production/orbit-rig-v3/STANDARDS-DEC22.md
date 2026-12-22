@@ -175,3 +175,10 @@ assets/cells144/manifest.json.
 - Documentation law (owner Dec 22): "make sure you're getting all of this
   documented and put into the repo because these are the new standards all of the
   last like 20 or 40 messages all of this stuff from me and from you." — this file.
+
+## 11. QUALITY GATE LAW (owner Dec 22)
+Every agent runs `gate.py` before shipping any proof/piece/sheet. PASS ship,
+FAIL blocked — do not show owner. Enforces frozen hashed masters, proofs
+never inputs, one resample, placement diff, sharpness floor, pupil/flat-fill/
+pink-lip audits, clean alpha no black halo, provenance, lane ownership.
+See GATE-STANDARD-DEC22.md. Approved masters only, never downscale.
