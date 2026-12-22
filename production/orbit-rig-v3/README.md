@@ -187,3 +187,32 @@ Landed: production/orbit-rig-v3/ on mhvnsnt/cape-jones main (see AGENT_COMMS).
   Eyes + mouths-clean = actual clean FLA pieces. Per-piece provenance in bank.json.
 - **Clean alpha law:** in-face pieces carry NO black outline/halo around alpha
   edges — alpha threshold + dark-fringe decontamination on every bank piece.
+
+## v6 — DRAWN generated-art visemes (2026-12-22, owner verdict)
+Previous viseme sheet APPROVED ONLY as **procedural viseme sheet** placeholder
+(`assets/generated-drawn/procedural-viseme-sheet-PLACEHOLDER.png`, labelled in
+bank.json `procedural_viseme_sheet`). Superseded by generated-drawn pieces:
+13 visemes (ee eh ah oh oo mbp fv l sz th r w gk) + 16 expression mouths
+(stern halfsmile smile grin teeth frown open shout laugh worried snarl
+surprised determined smirk yawn whisper), proof
+`proof/expression-bank-drawn-v6.png`, zoom `proof/viseme-zoom-v6.png`.
+Provenance per piece in bank.json: `generated-drawn` vs
+`procedural-placeholder` vs `actual-source`.
+
+### FLA piece generation pipeline (all piece types: mouths/eyes/brows/hands/cells)
+1. Identity lock: pass approved head/figure piece as reference image; prompt
+   locks skin tone, line weight, CN puppet look; piece-only, no face/head.
+2. Sheet layout: strict 4x4 grid, one piece per cell, solid magenta #FF00FF,
+   large centred pieces, no text/labels/shadow/halo, no tan/skin surround
+   blob for in-face pieces (mouth opening only).
+3. Quality passes: generate -> visual gate (drawn teeth/tongue dimension,
+   not flat procedural shapes) -> regenerate with fix notes (e.g. remove
+   surround) -> gate again.
+4. Keying: magenta key + fringe removal + edge-only spill decontamination
+   (never recolour interior; tongue stays pink). NO black outline/halo
+   around alpha edges of in-face pieces.
+5. Slicing: grid slice, alpha-bbox crop, clean alpha, no square crop.
+6. Measured registration: place at documented centre/scale only
+   (mouth centre 239,154, stern width 52, placement.json); never guessed.
+7. Gate: composite on real head, zoom proof, provenance label per piece
+   (actual-source / generated-drawn / procedural-placeholder), owner verdict.
