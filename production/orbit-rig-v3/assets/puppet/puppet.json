@@ -1476,5 +1476,78 @@
  "face_mask": {
   "clip": "ellipse(14% 30% at 53% 64%) in overlay coords; tan_face [194,121,288,203], eye socket [190,87,286,105]",
   "wired": "index.html .facemask wrapper; godot FACE_MASK rect + mask_contains()"
+ },
+ "layering": {
+  "law": "Layers are NOT permanent locks: default stack + angle-bucket rules + pose rules + animator frame/scene overrides (layer keyframes). Nearest surface to camera wins.",
+  "depth_scale": "0=backmost .. 100=frontmost; gaps of 10 leave room for inserts/overrides",
+  "default_stack_front_view": [
+   {
+    "piece": "cape_back",
+    "depth": 0
+   },
+   {
+    "piece": "arm_far (upper+forearm+hand)",
+    "depth": 10
+   },
+   {
+    "piece": "leg_far",
+    "depth": 20
+   },
+   {
+    "piece": "pelvis",
+    "depth": 30
+   },
+   {
+    "piece": "torso",
+    "depth": 40
+   },
+   {
+    "piece": "leg_near",
+    "depth": 50
+   },
+   {
+    "piece": "head_hood",
+    "depth": 60
+   },
+   {
+    "piece": "face_pieces_masked (brows/eyes/mouth)",
+    "depth": 70
+   },
+   {
+    "piece": "arm_near (upper+forearm+hand)",
+    "depth": 80
+   },
+   {
+    "piece": "cape_front_parts (clasp/shoulders/wrap)",
+    "depth": 90
+   },
+   {
+    "piece": "effects (smear/impact)",
+    "depth": 100
+   }
+  ],
+  "angle_bucket_rules": {
+   "front/3q-front": "default stack; far arm behind torso, near arm in front of torso",
+   "side": "far limbs depth 10/20 hidden behind torso 40; near limbs 50/80; cape 0 trailing behind",
+   "3q-back/back": "cape becomes frontmost body layer depth 85 (covers torso 40, arms at rest 10/80 partially); face pieces hidden; head hood 60 under cape top edge",
+   "pitch_top_down": "head/shoulders depth up (+10), legs down (-10); cape spreads behind 0",
+   "pitch_bottom_up": "legs/cape hem depth up, head down; face masked pieces still 70 when visible"
+  },
+  "pose_rules": {
+   "arm_in_front_of_torso": "arm depth 80 (>torso 40)",
+   "arm_behind_torso": "arm depth 15 (<torso 40, >cape 0)",
+   "hand_in_front_of_face": "forearm/hand depth 75 (>face 70, <cape_front 90); upper arm stays 80 or splits at elbow",
+   "hand_behind_head": "forearm/hand depth 55 (<head 60, >torso 40): hand disappears behind hood, elbow may stay visible at side",
+   "arm_cross_body": "crossing forearm depth 82, crossed-under arm 78; both >torso",
+   "cape_wrap": "cape_front depth 95 covers torso/arms; clasp 96; face 70 stays visible above wrap line",
+   "cape_billow_behind": "cape 0; cape_front parts 90 only at clasp/shoulders",
+   "leg_cross/step": "stepping leg 50, planted leg 20; swap at contact frame"
+  },
+  "overrides": {
+   "system": "animator layer keyframes: {frame, piece, depth} or {frame, piece, mode:auto|front|behind}; hold until next key; scene defaults may restack whole character vs props/bg (character root depth vs foreground 110 / background -10)",
+   "rule": "override beats pose rule beats angle rule beats default stack; never edit default stack per-scene",
+   "ui": "index.html pose preset + per-piece Auto/Front/Behind selects; Godot set_layer_override(piece,depth)"
+  },
+  "cast_note": "same stack/laws every character; cape layers only where character has cape; hair/hat = hood slot 60, face masked 70"
  }
 }
