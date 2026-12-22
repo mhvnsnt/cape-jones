@@ -1,0 +1,382 @@
+{
+ "character": "brotherman",
+ "standard": "PIVOT-GRID-STANDARD-DEC22",
+ "source_sheet": "verdict/brotherman-40sheet.jpg",
+ "front_level_cell_px": [
+  300,
+  484
+ ],
+ "measured_figure_bbox_in_cell": [
+  8,
+  0,
+  295,
+  483
+ ],
+ "figure_w_h_px": [
+  287,
+  483
+ ],
+ "directions": {
+  "front": {
+   "joints": {
+    "neck": {
+     "cell_px": [
+      152,
+      78
+     ],
+     "grid_units": [
+      0.0,
+      837.9
+     ],
+     "method": "TEMPLATE-DERIVED from measured front-cell bbox + Cape proportions; NOT anatomy-measured"
+    },
+    "waist": {
+     "cell_px": [
+      152,
+      218
+     ],
+     "grid_units": [
+      0.0,
+      548.6
+     ],
+     "method": "TEMPLATE-DERIVED from measured front-cell bbox + Cape proportions; NOT anatomy-measured"
+    },
+    "shoulder_L": {
+     "cell_px": [
+      68,
+      115
+     ],
+     "grid_units": [
+      -172.2,
+      762.9
+     ],
+     "method": "TEMPLATE-DERIVED from measured front-cell bbox + Cape proportions; NOT anatomy-measured"
+    },
+    "shoulder_R": {
+     "cell_px": [
+      235,
+      115
+     ],
+     "grid_units": [
+      173.2,
+      762.9
+     ],
+     "method": "TEMPLATE-DERIVED from measured front-cell bbox + Cape proportions; NOT anatomy-measured"
+    },
+    "elbow_L": {
+     "cell_px": [
+      61,
+      178
+     ],
+     "grid_units": [
+      -186.4,
+      630.7
+     ],
+     "method": "TEMPLATE-DERIVED from measured front-cell bbox + Cape proportions; NOT anatomy-measured"
+    },
+    "elbow_R": {
+     "cell_px": [
+      242,
+      178
+     ],
+     "grid_units": [
+      187.3,
+      630.7
+     ],
+     "method": "TEMPLATE-DERIVED from measured front-cell bbox + Cape proportions; NOT anatomy-measured"
+    },
+    "wrist_L": {
+     "cell_px": [
+      61,
+      265
+     ],
+     "grid_units": [
+      -186.4,
+      452.1
+     ],
+     "method": "TEMPLATE-DERIVED from measured front-cell bbox + Cape proportions; NOT anatomy-measured"
+    },
+    "wrist_R": {
+     "cell_px": [
+      244,
+      265
+     ],
+     "grid_units": [
+      192.1,
+      452.1
+     ],
+     "method": "TEMPLATE-DERIVED from measured front-cell bbox + Cape proportions; NOT anatomy-measured"
+    },
+    "hip_L": {
+     "cell_px": [
+      119,
+      249
+     ],
+     "grid_units": [
+      -68.1,
+      484.3
+     ],
+     "method": "TEMPLATE-DERIVED from measured front-cell bbox + Cape proportions; NOT anatomy-measured"
+    },
+    "hip_R": {
+     "cell_px": [
+      187,
+      249
+     ],
+     "grid_units": [
+      73.8,
+      484.3
+     ],
+     "method": "TEMPLATE-DERIVED from measured front-cell bbox + Cape proportions; NOT anatomy-measured"
+    },
+    "knee_L": {
+     "cell_px": [
+      114,
+      342
+     ],
+     "grid_units": [
+      -77.6,
+      291.4
+     ],
+     "method": "TEMPLATE-DERIVED from measured front-cell bbox + Cape proportions; NOT anatomy-measured"
+    },
+    "knee_R": {
+     "cell_px": [
+      192,
+      342
+     ],
+     "grid_units": [
+      83.3,
+      291.4
+     ],
+     "method": "TEMPLATE-DERIVED from measured front-cell bbox + Cape proportions; NOT anatomy-measured"
+    },
+    "ankle_L": {
+     "cell_px": [
+      105,
+      451
+     ],
+     "grid_units": [
+      -96.5,
+      66.4
+     ],
+     "method": "TEMPLATE-DERIVED from measured front-cell bbox + Cape proportions; NOT anatomy-measured"
+    },
+    "ankle_R": {
+     "cell_px": [
+      201,
+      451
+     ],
+     "grid_units": [
+      102.2,
+      66.4
+     ],
+     "method": "TEMPLATE-DERIVED from measured front-cell bbox + Cape proportions; NOT anatomy-measured"
+    }
+   },
+   "bones": {
+    "neck->waist": {
+     "from": [
+      152,
+      78
+     ],
+     "to": [
+      152,
+      218
+     ],
+     "length_px": 140.0,
+     "length_units": 100.0,
+     "dx_px": 0,
+     "dy_px": 140,
+     "angle_from_vertical_deg": 0.0
+    },
+    "shoulder_L->elbow_L": {
+     "from": [
+      68,
+      115
+     ],
+     "to": [
+      61,
+      178
+     ],
+     "length_px": 63.4,
+     "length_units": 45.3,
+     "dx_px": -7,
+     "dy_px": 63,
+     "angle_from_vertical_deg": -6.3
+    },
+    "elbow_L->wrist_L": {
+     "from": [
+      61,
+      178
+     ],
+     "to": [
+      61,
+      265
+     ],
+     "length_px": 87.0,
+     "length_units": 62.1,
+     "dx_px": 0,
+     "dy_px": 87,
+     "angle_from_vertical_deg": 0.0
+    },
+    "shoulder_R->elbow_R": {
+     "from": [
+      235,
+      115
+     ],
+     "to": [
+      242,
+      178
+     ],
+     "length_px": 63.4,
+     "length_units": 45.3,
+     "dx_px": 7,
+     "dy_px": 63,
+     "angle_from_vertical_deg": 6.3
+    },
+    "elbow_R->wrist_R": {
+     "from": [
+      242,
+      178
+     ],
+     "to": [
+      244,
+      265
+     ],
+     "length_px": 87.0,
+     "length_units": 62.2,
+     "dx_px": 2,
+     "dy_px": 87,
+     "angle_from_vertical_deg": 1.3
+    },
+    "hip_L->knee_L": {
+     "from": [
+      119,
+      249
+     ],
+     "to": [
+      114,
+      342
+     ],
+     "length_px": 93.1,
+     "length_units": 66.5,
+     "dx_px": -5,
+     "dy_px": 93,
+     "angle_from_vertical_deg": -3.1
+    },
+    "knee_L->ankle_L": {
+     "from": [
+      114,
+      342
+     ],
+     "to": [
+      105,
+      451
+     ],
+     "length_px": 109.4,
+     "length_units": 78.1,
+     "dx_px": -9,
+     "dy_px": 109,
+     "angle_from_vertical_deg": -4.7
+    },
+    "hip_R->knee_R": {
+     "from": [
+      187,
+      249
+     ],
+     "to": [
+      192,
+      342
+     ],
+     "length_px": 93.1,
+     "length_units": 66.5,
+     "dx_px": 5,
+     "dy_px": 93,
+     "angle_from_vertical_deg": 3.1
+    },
+    "knee_R->ankle_R": {
+     "from": [
+      192,
+      342
+     ],
+     "to": [
+      201,
+      451
+     ],
+     "length_px": 109.4,
+     "length_units": 78.1,
+     "dx_px": 9,
+     "dy_px": 109,
+     "angle_from_vertical_deg": 4.7
+    },
+    "shoulder_L->shoulder_R": {
+     "from": [
+      68,
+      115
+     ],
+     "to": [
+      235,
+      115
+     ],
+     "length_px": 167.0,
+     "length_units": 119.3,
+     "dx_px": 167,
+     "dy_px": 0,
+     "angle_from_vertical_deg": 90.0
+    },
+    "hip_L->hip_R": {
+     "from": [
+      119,
+      249
+     ],
+     "to": [
+      187,
+      249
+     ],
+     "length_px": 68.0,
+     "length_units": 48.6,
+     "dx_px": 68,
+     "dy_px": 0,
+     "angle_from_vertical_deg": 90.0
+    },
+    "waist->hip_L": {
+     "from": [
+      152,
+      218
+     ],
+     "to": [
+      119,
+      249
+     ],
+     "length_px": 45.3,
+     "length_units": 32.3,
+     "dx_px": -33,
+     "dy_px": 31,
+     "angle_from_vertical_deg": -46.8
+    },
+    "waist->hip_R": {
+     "from": [
+      152,
+      218
+     ],
+     "to": [
+      187,
+      249
+     ],
+     "length_px": 46.8,
+     "length_units": 33.4,
+     "dx_px": 35,
+     "dy_px": 31,
+     "angle_from_vertical_deg": 48.5
+    }
+   }
+  }
+ },
+ "gaps": [
+  "piece pack not local: pivots template-derived, must re-measure from FLA pieces per direction",
+  "7 directions + pitch rows owed",
+  "joint caps owed",
+  "caps/cycles owed"
+ ]
+}
