@@ -216,3 +216,35 @@ Provenance per piece in bank.json: `generated-drawn` vs
    (mouth centre 239,154, stern width 52, placement.json); never guessed.
 7. Gate: composite on real head, zoom proof, provenance label per piece
    (actual-source / generated-drawn / procedural-placeholder), owner verdict.
+
+## v7 — 178-ANGLE STANDARD (2026-12-22, owner approved)
+144 + p+75 row (16) + p-75 row (16) + pole +90 top-down (1) + pole -90
+bottom-up (1) = **178 unique key cells** = 16 yaw x 11 pitch rows + 2 poles.
+Poles are single views (yaw undefined at pole, roll only). Generated-drawn
+keys: both poles + front p+-75 (identity-locked, magenta-keyed clean alpha,
+no black halo, all-white eyes). Other p+-75 yaw cells transform-extrapolated
+from p+-60, labelled per cell in `assets/cells178/manifest.json`.
+Counts: 40 source-art, 4 generated-drawn-key, 134 transform-derived.
+Proofs: proof/contact-sheet-178.png, proof/pitch-column-poles.png,
+proof/orbit-178-poles.gif (drone over top / under bottom + level + diagonal).
+index.html pitch -90..90; Godot cell_id() pole-aware.
+**266 luxury tier** (24 yaw x 11 + 2 poles) documented; build next per owner.
+
+## v8 — PUPPET DEPTH to Gumball/Foster standard (2026-12-22)
+Generated-drawn lanes (assets/puppet-v8/, identity-locked magenta sheets,
+clean alpha, NO black halo/extra outline inside pieces, provenance per piece):
+- Eyes 10 -> **37 labels** (GB200 depth): +27 (look dirs, lids, wide, squint,
+  winks, pupils-left/right/up/down EXPRESSION ONLY; default all-white no pupils)
+- Mouths 32 -> **144 labels** (GB200 133 exceeded): +112 viseme intensity/
+  talk/expression/battle variants, centre (239,154) measured
+- Brows 1 -> **16 labels**: angry/raised/worried/sad/determined/questioning/
+  smug/surprised/furrowed/relaxed/stern/confused/fear/contempt/focused
+- Hands +16 glove gestures (28 total w/ fla-pieces), cape cycle 12 frames +
+  cape parts 4 (shoulder L/R, clasp, hem-wave), pivots in lane manifest
+- Mask wiring: index.html FaceMask clip ellipse (measured) over eye/brow/mouth
+  swaps; Godot FACE_MASK + mask_contains + label arrays + cycle_frame
+- Cycles: index cycle player idle/walk/fight (FK, 12fps frame-sync) + cape
+  12-frame cycle; puppet.json cycles + frame_labels rebuilt (build_banks_v8.py)
+- Proofs: proof/bank-v8-eyes|brows|mouths.png; lane proofs in puppet-v8/*/
+Defects flagged honest in lane manifests (mouths-a lip-ring/pout set, subtle
+look dirs, hand snap/salute/claw) — owner verdict. 354/tricks = separate lane.

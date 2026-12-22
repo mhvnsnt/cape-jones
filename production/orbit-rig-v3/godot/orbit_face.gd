@@ -12,12 +12,13 @@ const ANCHORS := {"eyeL":Vector2(-23,13),"eyeR":Vector2(23,13),"browL":Vector2(-
 	"browR":Vector2(23,28),"nose":Vector2(0,-3),"mouth":Vector2(0,-25),
 	"earL":Vector2(-80,3),"earR":Vector2(80,3)}
 const YAWS := [0,22.5,45,67.5,90,112.5,135,157.5,180,202.5,225,247.5,270,292.5,315,337.5] # 16 yaw incl diagonals
-const PITCHES := [60,45,30,15,0,-15,-30,-45,-60] # 9 pitch = 144 cells
+const PITCHES := [90,75,60,45,30,15,0,-15,-30,-45,-60,-75,-90] # 13 pitch, poles single = 178 cells
 func cell_id() -> String:
 	var yi := int(round(wrapf(yaw,0,360)/22.5)) % 16
 	var pi := 0; var best := 999.0
 	for i in PITCHES.size():
 		if absf(pitch-PITCHES[i]) < best: best = absf(pitch-PITCHES[i]); pi = i
+	if absf(pitch) >= 82.5: return "pole-%s_p%+d" % ["top" if pitch>0 else "bottom", 90 if pitch>0 else -90]
 	return "y%.1f_p%+d" % [YAWS[yi], PITCHES[pi]]
 
 func orbit(lon: float, lat: float) -> Dictionary:
@@ -41,7 +42,7 @@ func _unhandled_input(e):
 		dragging = e.pressed; drag_from = e.position; drag_pose = Vector2(t_yaw, t_pitch)
 	if e is InputEventMouseMotion and dragging:
 		t_yaw = clampf(drag_pose.x + (e.position.x-drag_from.x)*.5, -180, 180)
-		t_pitch = clampf(drag_pose.y - (e.position.y-drag_from.y)*.4, -60, 60)
+		t_pitch = clampf(drag_pose.y - (e.position.y-drag_from.y)*.4, -90, 90)
 	if e is InputEventKey and e.pressed:
 		match e.keycode:
 			KEY_A: auto = !auto
@@ -89,3 +90,12 @@ func _draw():
 	draw_string(ThemeDB.fallback_font, Vector2(24,40),
 		"yaw %.0f pitch %.0f bucket %s  drag=orbit A=auto 1/2/3 eyes Q/W/E mouth" % [yaw,pitch,bucket()],
 		HORIZONTAL_ALIGNMENT_LEFT, -1, 22, Color.WHITE)
+
+# v8 puppet depth: frame labels (eyes 37, mouths 144, brows 16)
+const EYE_LABELS := ['default-blank', 'pupils-center', 'pupils-audience', 'look-left', 'look-down', 'look-up', 'angry', 'closed', 'sideeye', 'smug-sideeye', 'deadpan', 'determined', 'focused', 'half-lid', 'happy-arc', 'heavy-lid', 'intrigued', 'look-down-left', 'look-down-right', 'look-right', 'look-up-left', 'look-up-right', 'pupils-down', 'pupils-left', 'pupils-right', 'pupils-up', 'questioning', 'sad-droop', 'sideeye-right', 'squint', 'straining', 'suspicious-narrow', 'tired', 'wide-fear', 'wide-surprised', 'wink-left', 'wink-right']
+const MOUTH_LABELS := ['stern-default', 'open', 'shout', 'smile', 'teeth', 'halfsmile', 'viseme-ee', 'viseme-eh', 'viseme-ah', 'viseme-oh', 'viseme-oo', 'viseme-mbp', 'viseme-fv', 'viseme-l', 'viseme-sz', 'viseme-th', 'viseme-r', 'viseme-w', 'viseme-gk', 'stern-drawn', 'open-drawn', 'shout-drawn', 'grin', 'frown', 'laugh', 'worried', 'snarl', 'surprised', 'determined', 'smirk', 'yawn', 'whisper', 'bite-lip', 'chew', 'contempt', 'determined-open', 'frown-deep', 'grimace', 'grin-small', 'grin-wide', 'halfsmile-left', 'halfsmile-right', 'laugh-small', 'laugh-wide', 'open-small', 'open-wide', 'pout', 'puff-cheeks', 'shout-wide', 'smile-small', 'smile-wide', 'smirk-left', 'smirk-right', 'snarl-wide', 'stern-soft', 'stern-tight', 'surprised-small', 'surprised-wide', 'talk-1', 'talk-2', 'talk-3', 'talk-4', 'talk-5', 'talk-6', 'teeth-clench', 'teeth-grit', 'tongue-out', 'viseme-ah-small', 'viseme-ah-wide', 'viseme-ee-small', 'viseme-ee-wide', 'viseme-eh-small', 'viseme-eh-wide', 'viseme-fv-bite', 'viseme-fv-small', 'viseme-gk-open', 'viseme-gk-small', 'viseme-l-curl', 'viseme-l-small', 'viseme-mbp-small', 'viseme-mbp-tight', 'viseme-oh-small', 'viseme-oh-wide', 'viseme-oo-small', 'viseme-oo-wide', 'viseme-r-growl', 'viseme-r-small', 'viseme-sz-clench', 'viseme-sz-small', 'viseme-th-bite', 'viseme-th-small', 'viseme-w-pucker', 'viseme-w-small', 'whisper-small', 'worried-open', 'yawn-wide', 'angry-clench', 'angry-open', 'awkward-grin', 'battle-cry', 'blow', 'breath-in', 'breath-out', 'charge-shout', 'confused-mouth', 'cry-open', 'determined-grin', 'determined-shout', 'dizzy-mouth', 'drink-mouth', 'eat-mouth', 'effort-grit', 'effort-shout', 'evil-grin', 'gasp', 'hero-grin', 'hit-reaction', 'hmm', 'impact-grimace', 'knocked-out-mouth', 'laugh-tears', 'nervous-grin', 'no-stern', 'oh-no', 'pain-grit', 'pain-open', 'proud-smile', 'question-mouth', 'relieved-smile', 'sad-open', 'sad-tremble', 'sigh', 'sing-open', 'sing-wide', 'sleepy-mouth', 'smug-grin', 'spit-mouth', 'taunt-grin', 'taunt-open', 'thinking-mouth', 'uh-oh', 'war-shout', 'whistle', 'yeah-grin']
+const BROW_LABELS := ['neutral', 'angry', 'confused-asym', 'contempt', 'determined', 'fear', 'focused', 'furrowed', 'questioning-one', 'raised', 'relaxed', 'sad', 'smug', 'stern', 'surprised', 'worried']
+const FACE_MASK := Rect2(180, 80, 123, 125) # measured head-canvas mask (tan face + eye socket)
+func mask_contains(p: Vector2) -> bool: return FACE_MASK.has_point(p) # clip swaps inside face
+func cycle_frame(t: float, fps: float, frames: int) -> int: return int(t * fps) % frames # graphic-symbol sync
+const CYCLES := {"cape": 12, "idle": 24, "walk": 16, "fight": 16}

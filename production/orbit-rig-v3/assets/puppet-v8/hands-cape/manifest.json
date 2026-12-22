@@ -1,0 +1,1207 @@
+{
+  "lane": "D hands/cape/cycles",
+  "provenance": "generated-drawn identity-locked (media.image_gen, 4x4 magenta sheets, piece-only)",
+  "clean_alpha_law": "magenta key + unmix decontamination + despill; black only actual drawn linework/outer edge, no added outline/halo/shadow",
+  "slice_method": "connected-component slice of keyed sheet (pieces may cross nominal 400px grid), other components masked out, 8px pad",
+  "existing_inventory": {
+    "hands_fla_pieces": 12,
+    "cape_fla_pieces": 10
+  },
+  "sheets": {
+    "hands": {
+      "raw": "raw/hands-sheet-raw.png",
+      "size": [
+        1600,
+        1600
+      ],
+      "grid": "4x4",
+      "identity_refs": [
+        "assets/directions/cape-jones-front.png",
+        "assets/pieces-front/forearm_hand_R.png",
+        "assets/fla-pieces/hands/hand_glove_open_R.png"
+      ],
+      "order_row_major": [
+        "peace",
+        "thumbs-up",
+        "thumbs-down",
+        "open-palm-stop",
+        "claw",
+        "chop",
+        "beckon",
+        "snap",
+        "ok-sign",
+        "point-down",
+        "point-up",
+        "fist-pump",
+        "wave",
+        "salute",
+        "shrug-palm-up",
+        "crossed-fingers"
+      ]
+    },
+    "cape": {
+      "raw": "raw/cape-sheet-raw.png",
+      "size": [
+        1600,
+        1600
+      ],
+      "grid": "4x4",
+      "identity_refs": [
+        "assets/directions/cape-jones-front.png",
+        "assets/pieces-front/cape.png"
+      ],
+      "order_row_major": [
+        "cape-cycle-01",
+        "cape-cycle-02",
+        "cape-cycle-03",
+        "cape-cycle-04",
+        "cape-cycle-05",
+        "cape-cycle-06",
+        "cape-cycle-07",
+        "cape-cycle-08",
+        "cape-cycle-09",
+        "cape-cycle-10",
+        "cape-cycle-11",
+        "cape-cycle-12",
+        "cape-shoulder-left",
+        "cape-shoulder-right",
+        "cape-clasp",
+        "cape-hem-wave"
+      ]
+    }
+  },
+  "pieces": [
+    {
+      "name": "hand-peace",
+      "file": "pieces/hand-peace.png",
+      "kind": "hands",
+      "cell_index": 0,
+      "content_bbox_in_sheet": [
+        108,
+        42,
+        292,
+        384
+      ],
+      "component_area_px": 41630,
+      "size": [
+        200,
+        358
+      ],
+      "content_bbox_in_piece": [
+        8,
+        8,
+        192,
+        350
+      ],
+      "pivot_px": [
+        100.0,
+        350
+      ],
+      "pivot_normalized": [
+        0.5,
+        0.9777
+      ],
+      "pivot_type": "wrist: measured content bbox bottom-centre",
+      "magenta_residue_opaque_px": 0,
+      "provenance": "generated-drawn",
+      "gate_note": "pass"
+    },
+    {
+      "name": "hand-thumbs-up",
+      "file": "pieces/hand-thumbs-up.png",
+      "kind": "hands",
+      "cell_index": 1,
+      "content_bbox_in_sheet": [
+        507,
+        62,
+        702,
+        366
+      ],
+      "component_area_px": 35073,
+      "size": [
+        211,
+        320
+      ],
+      "content_bbox_in_piece": [
+        8,
+        8,
+        203,
+        312
+      ],
+      "pivot_px": [
+        105.5,
+        312
+      ],
+      "pivot_normalized": [
+        0.5,
+        0.975
+      ],
+      "pivot_type": "wrist: measured content bbox bottom-centre",
+      "magenta_residue_opaque_px": 0,
+      "provenance": "generated-drawn",
+      "gate_note": "pass"
+    },
+    {
+      "name": "hand-thumbs-down",
+      "file": "pieces/hand-thumbs-down.png",
+      "kind": "hands",
+      "cell_index": 2,
+      "content_bbox_in_sheet": [
+        910,
+        64,
+        1104,
+        370
+      ],
+      "component_area_px": 35100,
+      "size": [
+        210,
+        322
+      ],
+      "content_bbox_in_piece": [
+        8,
+        8,
+        202,
+        314
+      ],
+      "pivot_px": [
+        105.0,
+        314
+      ],
+      "pivot_normalized": [
+        0.5,
+        0.9752
+      ],
+      "pivot_type": "wrist: measured content bbox bottom-centre",
+      "magenta_residue_opaque_px": 0,
+      "provenance": "generated-drawn",
+      "gate_note": "pass"
+    },
+    {
+      "name": "hand-open-palm-stop",
+      "file": "pieces/hand-open-palm-stop.png",
+      "kind": "hands",
+      "cell_index": 3,
+      "content_bbox_in_sheet": [
+        1264,
+        42,
+        1508,
+        384
+      ],
+      "component_area_px": 50754,
+      "size": [
+        260,
+        358
+      ],
+      "content_bbox_in_piece": [
+        8,
+        8,
+        252,
+        350
+      ],
+      "pivot_px": [
+        130.0,
+        350
+      ],
+      "pivot_normalized": [
+        0.5,
+        0.9777
+      ],
+      "pivot_type": "wrist: measured content bbox bottom-centre",
+      "magenta_residue_opaque_px": 0,
+      "provenance": "generated-drawn",
+      "gate_note": "pass"
+    },
+    {
+      "name": "hand-claw",
+      "file": "pieces/hand-claw.png",
+      "kind": "hands",
+      "cell_index": 4,
+      "content_bbox_in_sheet": [
+        88,
+        444,
+        330,
+        770
+      ],
+      "component_area_px": 47518,
+      "size": [
+        258,
+        342
+      ],
+      "content_bbox_in_piece": [
+        8,
+        8,
+        250,
+        334
+      ],
+      "pivot_px": [
+        129.0,
+        334
+      ],
+      "pivot_normalized": [
+        0.5,
+        0.9766
+      ],
+      "pivot_type": "wrist: measured content bbox bottom-centre",
+      "magenta_residue_opaque_px": 0,
+      "provenance": "generated-drawn",
+      "gate_note": "pointed claw fingertips as drawn; usable"
+    },
+    {
+      "name": "hand-chop",
+      "file": "pieces/hand-chop.png",
+      "kind": "hands",
+      "cell_index": 5,
+      "content_bbox_in_sheet": [
+        539,
+        441,
+        649,
+        770
+      ],
+      "component_area_px": 26175,
+      "size": [
+        126,
+        345
+      ],
+      "content_bbox_in_piece": [
+        8,
+        8,
+        118,
+        337
+      ],
+      "pivot_px": [
+        63.0,
+        337
+      ],
+      "pivot_normalized": [
+        0.5,
+        0.9768
+      ],
+      "pivot_type": "wrist: measured content bbox bottom-centre",
+      "magenta_residue_opaque_px": 0,
+      "provenance": "generated-drawn",
+      "gate_note": "pass"
+    },
+    {
+      "name": "hand-beckon",
+      "file": "pieces/hand-beckon.png",
+      "kind": "hands",
+      "cell_index": 6,
+      "content_bbox_in_sheet": [
+        906,
+        452,
+        1097,
+        759
+      ],
+      "component_area_px": 40082,
+      "size": [
+        207,
+        323
+      ],
+      "content_bbox_in_piece": [
+        8,
+        8,
+        199,
+        315
+      ],
+      "pivot_px": [
+        103.5,
+        315
+      ],
+      "pivot_normalized": [
+        0.5,
+        0.9752
+      ],
+      "pivot_type": "wrist: measured content bbox bottom-centre",
+      "magenta_residue_opaque_px": 0,
+      "provenance": "generated-drawn",
+      "gate_note": "pass"
+    },
+    {
+      "name": "hand-snap",
+      "file": "pieces/hand-snap.png",
+      "kind": "hands",
+      "cell_index": 7,
+      "content_bbox_in_sheet": [
+        1307,
+        444,
+        1484,
+        774
+      ],
+      "component_area_px": 38194,
+      "size": [
+        193,
+        346
+      ],
+      "content_bbox_in_piece": [
+        8,
+        8,
+        185,
+        338
+      ],
+      "pivot_px": [
+        96.5,
+        338
+      ],
+      "pivot_normalized": [
+        0.5,
+        0.9769
+      ],
+      "pivot_type": "wrist: measured content bbox bottom-centre",
+      "magenta_residue_opaque_px": 0,
+      "provenance": "generated-drawn",
+      "gate_note": "reads as thumb/middle snap with crossed index; usable, flag for owner verdict"
+    },
+    {
+      "name": "hand-ok-sign",
+      "file": "pieces/hand-ok-sign.png",
+      "kind": "hands",
+      "cell_index": 8,
+      "content_bbox_in_sheet": [
+        109,
+        834,
+        306,
+        1168
+      ],
+      "component_area_px": 42355,
+      "size": [
+        213,
+        350
+      ],
+      "content_bbox_in_piece": [
+        8,
+        8,
+        205,
+        342
+      ],
+      "pivot_px": [
+        106.5,
+        342
+      ],
+      "pivot_normalized": [
+        0.5,
+        0.9771
+      ],
+      "pivot_type": "wrist: measured content bbox bottom-centre",
+      "magenta_residue_opaque_px": 0,
+      "provenance": "generated-drawn",
+      "gate_note": "pass"
+    },
+    {
+      "name": "hand-point-down",
+      "file": "pieces/hand-point-down.png",
+      "kind": "hands",
+      "cell_index": 9,
+      "content_bbox_in_sheet": [
+        504,
+        835,
+        681,
+        1170
+      ],
+      "component_area_px": 35503,
+      "size": [
+        193,
+        351
+      ],
+      "content_bbox_in_piece": [
+        8,
+        8,
+        185,
+        343
+      ],
+      "pivot_px": [
+        96.5,
+        343
+      ],
+      "pivot_normalized": [
+        0.5,
+        0.9772
+      ],
+      "pivot_type": "wrist: measured content bbox bottom-centre",
+      "magenta_residue_opaque_px": 0,
+      "provenance": "generated-drawn",
+      "gate_note": "pass"
+    },
+    {
+      "name": "hand-point-up",
+      "file": "pieces/hand-point-up.png",
+      "kind": "hands",
+      "cell_index": 10,
+      "content_bbox_in_sheet": [
+        910,
+        834,
+        1088,
+        1170
+      ],
+      "component_area_px": 35854,
+      "size": [
+        194,
+        352
+      ],
+      "content_bbox_in_piece": [
+        8,
+        8,
+        186,
+        344
+      ],
+      "pivot_px": [
+        97.0,
+        344
+      ],
+      "pivot_normalized": [
+        0.5,
+        0.9773
+      ],
+      "pivot_type": "wrist: measured content bbox bottom-centre",
+      "magenta_residue_opaque_px": 0,
+      "provenance": "generated-drawn",
+      "gate_note": "pass"
+    },
+    {
+      "name": "hand-fist-pump",
+      "file": "pieces/hand-fist-pump.png",
+      "kind": "hands",
+      "cell_index": 11,
+      "content_bbox_in_sheet": [
+        1294,
+        888,
+        1498,
+        1126
+      ],
+      "component_area_px": 37434,
+      "size": [
+        220,
+        254
+      ],
+      "content_bbox_in_piece": [
+        8,
+        8,
+        212,
+        246
+      ],
+      "pivot_px": [
+        110.0,
+        246
+      ],
+      "pivot_normalized": [
+        0.5,
+        0.9685
+      ],
+      "pivot_type": "wrist: measured content bbox bottom-centre",
+      "magenta_residue_opaque_px": 0,
+      "provenance": "generated-drawn",
+      "gate_note": "pass"
+    },
+    {
+      "name": "hand-wave",
+      "file": "pieces/hand-wave.png",
+      "kind": "hands",
+      "cell_index": 12,
+      "content_bbox_in_sheet": [
+        90,
+        1223,
+        332,
+        1558
+      ],
+      "component_area_px": 46279,
+      "size": [
+        258,
+        351
+      ],
+      "content_bbox_in_piece": [
+        8,
+        8,
+        250,
+        343
+      ],
+      "pivot_px": [
+        129.0,
+        343
+      ],
+      "pivot_normalized": [
+        0.5,
+        0.9772
+      ],
+      "pivot_type": "wrist: measured content bbox bottom-centre",
+      "magenta_residue_opaque_px": 0,
+      "provenance": "generated-drawn",
+      "gate_note": "pass"
+    },
+    {
+      "name": "hand-salute",
+      "file": "pieces/hand-salute.png",
+      "kind": "hands",
+      "cell_index": 13,
+      "content_bbox_in_sheet": [
+        454,
+        1272,
+        742,
+        1516
+      ],
+      "component_area_px": 31130,
+      "size": [
+        304,
+        260
+      ],
+      "content_bbox_in_piece": [
+        8,
+        8,
+        296,
+        252
+      ],
+      "pivot_px": [
+        152.0,
+        252
+      ],
+      "pivot_normalized": [
+        0.5,
+        0.9692
+      ],
+      "pivot_type": "wrist: measured content bbox bottom-centre",
+      "magenta_residue_opaque_px": 0,
+      "provenance": "generated-drawn",
+      "gate_note": "diagonal flat-hand salute; usable, flag for owner verdict"
+    },
+    {
+      "name": "hand-shrug-palm-up",
+      "file": "pieces/hand-shrug-palm-up.png",
+      "kind": "hands",
+      "cell_index": 14,
+      "content_bbox_in_sheet": [
+        857,
+        1300,
+        1150,
+        1509
+      ],
+      "component_area_px": 36814,
+      "size": [
+        309,
+        225
+      ],
+      "content_bbox_in_piece": [
+        8,
+        8,
+        301,
+        217
+      ],
+      "pivot_px": [
+        154.5,
+        217
+      ],
+      "pivot_normalized": [
+        0.5,
+        0.9644
+      ],
+      "pivot_type": "wrist: measured content bbox bottom-centre",
+      "magenta_residue_opaque_px": 0,
+      "provenance": "generated-drawn",
+      "gate_note": "pass"
+    },
+    {
+      "name": "hand-crossed-fingers",
+      "file": "pieces/hand-crossed-fingers.png",
+      "kind": "hands",
+      "cell_index": 15,
+      "content_bbox_in_sheet": [
+        1307,
+        1230,
+        1490,
+        1558
+      ],
+      "component_area_px": 37428,
+      "size": [
+        199,
+        344
+      ],
+      "content_bbox_in_piece": [
+        8,
+        8,
+        191,
+        336
+      ],
+      "pivot_px": [
+        99.5,
+        336
+      ],
+      "pivot_normalized": [
+        0.5,
+        0.9767
+      ],
+      "pivot_type": "wrist: measured content bbox bottom-centre",
+      "magenta_residue_opaque_px": 0,
+      "provenance": "generated-drawn",
+      "gate_note": "pass"
+    },
+    {
+      "name": "cape-cycle-01",
+      "file": "pieces/cape-cycle-01.png",
+      "kind": "cape",
+      "cell_index": 0,
+      "content_bbox_in_sheet": [
+        133,
+        34,
+        271,
+        427
+      ],
+      "component_area_px": 43557,
+      "size": [
+        154,
+        409
+      ],
+      "content_bbox_in_piece": [
+        8,
+        8,
+        146,
+        401
+      ],
+      "pivot_px": [
+        77.0,
+        8
+      ],
+      "pivot_normalized": [
+        0.5,
+        0.0196
+      ],
+      "pivot_type": "clasp: measured content bbox top-centre",
+      "magenta_residue_opaque_px": 0,
+      "provenance": "generated-drawn",
+      "gate_note": "pass"
+    },
+    {
+      "name": "cape-cycle-02",
+      "file": "pieces/cape-cycle-02.png",
+      "kind": "cape",
+      "cell_index": 1,
+      "content_bbox_in_sheet": [
+        429,
+        36,
+        642,
+        428
+      ],
+      "component_area_px": 47587,
+      "size": [
+        229,
+        408
+      ],
+      "content_bbox_in_piece": [
+        8,
+        8,
+        221,
+        400
+      ],
+      "pivot_px": [
+        114.5,
+        8
+      ],
+      "pivot_normalized": [
+        0.5,
+        0.0196
+      ],
+      "pivot_type": "clasp: measured content bbox top-centre",
+      "magenta_residue_opaque_px": 0,
+      "provenance": "generated-drawn",
+      "gate_note": "pass"
+    },
+    {
+      "name": "cape-cycle-03",
+      "file": "pieces/cape-cycle-03.png",
+      "kind": "cape",
+      "cell_index": 2,
+      "content_bbox_in_sheet": [
+        773,
+        36,
+        1042,
+        430
+      ],
+      "component_area_px": 62860,
+      "size": [
+        285,
+        410
+      ],
+      "content_bbox_in_piece": [
+        8,
+        8,
+        277,
+        402
+      ],
+      "pivot_px": [
+        142.5,
+        8
+      ],
+      "pivot_normalized": [
+        0.5,
+        0.0195
+      ],
+      "pivot_type": "clasp: measured content bbox top-centre",
+      "magenta_residue_opaque_px": 0,
+      "provenance": "generated-drawn",
+      "gate_note": "pass"
+    },
+    {
+      "name": "cape-cycle-04",
+      "file": "pieces/cape-cycle-04.png",
+      "kind": "cape",
+      "cell_index": 3,
+      "content_bbox_in_sheet": [
+        1150,
+        37,
+        1554,
+        408
+      ],
+      "component_area_px": 80531,
+      "size": [
+        420,
+        387
+      ],
+      "content_bbox_in_piece": [
+        8,
+        8,
+        412,
+        379
+      ],
+      "pivot_px": [
+        210.0,
+        8
+      ],
+      "pivot_normalized": [
+        0.5,
+        0.0207
+      ],
+      "pivot_type": "clasp: measured content bbox top-centre",
+      "magenta_residue_opaque_px": 0,
+      "provenance": "generated-drawn",
+      "gate_note": "pass"
+    },
+    {
+      "name": "cape-cycle-05",
+      "file": "pieces/cape-cycle-05.png",
+      "kind": "cape",
+      "cell_index": 4,
+      "content_bbox_in_sheet": [
+        10,
+        492,
+        414,
+        864
+      ],
+      "component_area_px": 80617,
+      "size": [
+        420,
+        388
+      ],
+      "content_bbox_in_piece": [
+        8,
+        8,
+        412,
+        380
+      ],
+      "pivot_px": [
+        210.0,
+        8
+      ],
+      "pivot_normalized": [
+        0.5,
+        0.0206
+      ],
+      "pivot_type": "clasp: measured content bbox top-centre",
+      "magenta_residue_opaque_px": 0,
+      "provenance": "generated-drawn",
+      "gate_note": "pass"
+    },
+    {
+      "name": "cape-cycle-06",
+      "file": "pieces/cape-cycle-06.png",
+      "kind": "cape",
+      "cell_index": 5,
+      "content_bbox_in_sheet": [
+        439,
+        494,
+        803,
+        871
+      ],
+      "component_area_px": 71944,
+      "size": [
+        380,
+        393
+      ],
+      "content_bbox_in_piece": [
+        8,
+        8,
+        372,
+        385
+      ],
+      "pivot_px": [
+        190.0,
+        8
+      ],
+      "pivot_normalized": [
+        0.5,
+        0.0204
+      ],
+      "pivot_type": "clasp: measured content bbox top-centre",
+      "magenta_residue_opaque_px": 0,
+      "provenance": "generated-drawn",
+      "gate_note": "pass"
+    },
+    {
+      "name": "cape-cycle-07",
+      "file": "pieces/cape-cycle-07.png",
+      "kind": "cape",
+      "cell_index": 6,
+      "content_bbox_in_sheet": [
+        827,
+        494,
+        1204,
+        873
+      ],
+      "component_area_px": 72404,
+      "size": [
+        393,
+        395
+      ],
+      "content_bbox_in_piece": [
+        8,
+        8,
+        385,
+        387
+      ],
+      "pivot_px": [
+        196.5,
+        8
+      ],
+      "pivot_normalized": [
+        0.5,
+        0.0203
+      ],
+      "pivot_type": "clasp: measured content bbox top-centre",
+      "magenta_residue_opaque_px": 0,
+      "provenance": "generated-drawn",
+      "gate_note": "pass"
+    },
+    {
+      "name": "cape-cycle-08",
+      "file": "pieces/cape-cycle-08.png",
+      "kind": "cape",
+      "cell_index": 7,
+      "content_bbox_in_sheet": [
+        1232,
+        492,
+        1592,
+        876
+      ],
+      "component_area_px": 67046,
+      "size": [
+        376,
+        400
+      ],
+      "content_bbox_in_piece": [
+        8,
+        8,
+        368,
+        392
+      ],
+      "pivot_px": [
+        188.0,
+        8
+      ],
+      "pivot_normalized": [
+        0.5,
+        0.02
+      ],
+      "pivot_type": "clasp: measured content bbox top-centre",
+      "magenta_residue_opaque_px": 0,
+      "provenance": "generated-drawn",
+      "gate_note": "pass"
+    },
+    {
+      "name": "cape-cycle-09",
+      "file": "pieces/cape-cycle-09.png",
+      "kind": "cape",
+      "cell_index": 8,
+      "content_bbox_in_sheet": [
+        90,
+        944,
+        319,
+        1335
+      ],
+      "component_area_px": 56796,
+      "size": [
+        245,
+        407
+      ],
+      "content_bbox_in_piece": [
+        8,
+        8,
+        237,
+        399
+      ],
+      "pivot_px": [
+        122.5,
+        8
+      ],
+      "pivot_normalized": [
+        0.5,
+        0.0197
+      ],
+      "pivot_type": "clasp: measured content bbox top-centre",
+      "magenta_residue_opaque_px": 0,
+      "provenance": "generated-drawn",
+      "gate_note": "pass"
+    },
+    {
+      "name": "cape-cycle-10",
+      "file": "pieces/cape-cycle-10.png",
+      "kind": "cape",
+      "cell_index": 9,
+      "content_bbox_in_sheet": [
+        459,
+        945,
+        717,
+        1333
+      ],
+      "component_area_px": 58998,
+      "size": [
+        274,
+        404
+      ],
+      "content_bbox_in_piece": [
+        8,
+        8,
+        266,
+        396
+      ],
+      "pivot_px": [
+        137.0,
+        8
+      ],
+      "pivot_normalized": [
+        0.5,
+        0.0198
+      ],
+      "pivot_type": "clasp: measured content bbox top-centre",
+      "magenta_residue_opaque_px": 0,
+      "provenance": "generated-drawn",
+      "gate_note": "pass"
+    },
+    {
+      "name": "cape-cycle-11",
+      "file": "pieces/cape-cycle-11.png",
+      "kind": "cape",
+      "cell_index": 10,
+      "content_bbox_in_sheet": [
+        851,
+        945,
+        1040,
+        1330
+      ],
+      "component_area_px": 47087,
+      "size": [
+        205,
+        401
+      ],
+      "content_bbox_in_piece": [
+        8,
+        8,
+        197,
+        393
+      ],
+      "pivot_px": [
+        102.5,
+        8
+      ],
+      "pivot_normalized": [
+        0.5,
+        0.02
+      ],
+      "pivot_type": "clasp: measured content bbox top-centre",
+      "magenta_residue_opaque_px": 0,
+      "provenance": "generated-drawn",
+      "gate_note": "pass"
+    },
+    {
+      "name": "cape-cycle-12",
+      "file": "pieces/cape-cycle-12.png",
+      "kind": "cape",
+      "cell_index": 11,
+      "content_bbox_in_sheet": [
+        1239,
+        944,
+        1412,
+        1326
+      ],
+      "component_area_px": 43793,
+      "size": [
+        189,
+        398
+      ],
+      "content_bbox_in_piece": [
+        8,
+        8,
+        181,
+        390
+      ],
+      "pivot_px": [
+        94.5,
+        8
+      ],
+      "pivot_normalized": [
+        0.5,
+        0.0201
+      ],
+      "pivot_type": "clasp: measured content bbox top-centre",
+      "magenta_residue_opaque_px": 0,
+      "provenance": "generated-drawn",
+      "gate_note": "pass"
+    },
+    {
+      "name": "cape-shoulder-left",
+      "file": "pieces/cape-shoulder-left.png",
+      "kind": "cape",
+      "cell_index": 12,
+      "content_bbox_in_sheet": [
+        62,
+        1390,
+        296,
+        1564
+      ],
+      "component_area_px": 21382,
+      "size": [
+        250,
+        190
+      ],
+      "content_bbox_in_piece": [
+        8,
+        8,
+        242,
+        182
+      ],
+      "pivot_px": [
+        125.0,
+        8
+      ],
+      "pivot_normalized": [
+        0.5,
+        0.0421
+      ],
+      "pivot_type": "clasp: measured content bbox top-centre",
+      "magenta_residue_opaque_px": 0,
+      "provenance": "generated-drawn",
+      "gate_note": "pass"
+    },
+    {
+      "name": "cape-shoulder-right",
+      "file": "pieces/cape-shoulder-right.png",
+      "kind": "cape",
+      "cell_index": 13,
+      "content_bbox_in_sheet": [
+        482,
+        1390,
+        716,
+        1564
+      ],
+      "component_area_px": 21388,
+      "size": [
+        250,
+        190
+      ],
+      "content_bbox_in_piece": [
+        8,
+        8,
+        242,
+        182
+      ],
+      "pivot_px": [
+        125.0,
+        8
+      ],
+      "pivot_normalized": [
+        0.5,
+        0.0421
+      ],
+      "pivot_type": "clasp: measured content bbox top-centre",
+      "magenta_residue_opaque_px": 0,
+      "provenance": "generated-drawn",
+      "gate_note": "pass"
+    },
+    {
+      "name": "cape-clasp",
+      "file": "pieces/cape-clasp.png",
+      "kind": "cape",
+      "cell_index": 14,
+      "content_bbox_in_sheet": [
+        838,
+        1436,
+        1071,
+        1512
+      ],
+      "component_area_px": 9047,
+      "size": [
+        249,
+        92
+      ],
+      "content_bbox_in_piece": [
+        8,
+        8,
+        241,
+        84
+      ],
+      "pivot_px": [
+        124.5,
+        8
+      ],
+      "pivot_normalized": [
+        0.5,
+        0.087
+      ],
+      "pivot_type": "clasp: measured content bbox top-centre",
+      "magenta_residue_opaque_px": 0,
+      "provenance": "generated-drawn",
+      "gate_note": "pass"
+    },
+    {
+      "name": "cape-hem-wave",
+      "file": "pieces/cape-hem-wave.png",
+      "kind": "cape",
+      "cell_index": 15,
+      "content_bbox_in_sheet": [
+        1142,
+        1419,
+        1570,
+        1541
+      ],
+      "component_area_px": 30071,
+      "size": [
+        444,
+        138
+      ],
+      "content_bbox_in_piece": [
+        8,
+        8,
+        436,
+        130
+      ],
+      "pivot_px": [
+        222.0,
+        8
+      ],
+      "pivot_normalized": [
+        0.5,
+        0.058
+      ],
+      "pivot_type": "clasp: measured content bbox top-centre",
+      "magenta_residue_opaque_px": 0,
+      "provenance": "generated-drawn",
+      "gate_note": "pass"
+    }
+  ],
+  "proof": [
+    "proof/proof-hands-16.png",
+    "proof/proof-cape-cycle-parts-16.png",
+    "proof/proof-edge-zoom.png"
+  ],
+  "counts": {
+    "hands_new": 16,
+    "cape_cycle_new": 12,
+    "cape_parts_new": 4,
+    "total_new": 32
+  },
+  "decontamination_pass2": "all visible pixels: min(R,B)-G clamped <=8 (magenta fringe removed), alpha<20 zeroed"
+}
