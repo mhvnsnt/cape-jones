@@ -1,0 +1,4 @@
+[gd_scene load_steps=2 format=3 uid="uid://capejonesorbit"]
+[ext_resource type="Script" path="res://orbit_face.gd" id="1"]
+[node name="CapeJonesOrbitFace" type="Node2D"]
+script = ExtResource("1")

@@ -1,0 +1,157 @@
+# Cape Jones Orbit-Face Rig — Prototype v1 (NOT APPROVED, pending owner verdict)
+
+Local workspace build only. **Not pushed to GitHub** — batch push after verdict.
+Spec: `~/workspace/cape-jones-rig-research.md`. Godot binary not available on this VM,
+so: Godot 4 project files + HTML5 canvas fallback + Python/PIL sheet renderer,
+all implementing identical orbit math. Open `index.html` in any browser; open
+`godot/` in Godot 4 to run in-engine.
+
+## Controls
+- Drag head = orbit yaw/pitch; sliders yaw −180..180, pitch −60..60, roll
+- Auto-orbit toggle; 40-cell grid view; click any of 40 cells (8 yaw × 5 pitch) to pose — interpolates, no pops
+- Swap libraries: eyes open/blink/half/happy/angry/wide · mouth closed/smile/wide/O/teeth/frown · brows neutral/raised/angry/worried
+- Godot keys: drag, A auto, 1/2/3 eyes, Q/W/E mouth
+
+## Architecture (Gumball/Foster/Smiling Friends method, computed)
+Static white hood sphere silhouette + black face void. Features (eyeL/R, browL/R,
+nose, mouth, earL/R) anchored at fixed sphere lon/lat. Per frame: rotate yaw→pitch,
+orthographic project, depth z = visibility/z-order (hide z≤0, wrap behind),
+foreshorten along tangent + **Foster mandatory skew**, clip to void. Angle buckets
+front/3Q/profile/back3Q/back select swap drawings at thresholds (Harmony grid rule).
+40-cell whole-figure substitution (owner law) + interpolation between cells.
+Clean alpha, shaped silhouette, no square crop, vector shapes in code, no external assets.
+
+## Inventory — approved/used versions in mhvnsnt/cape-jones (reuse first)
+Sources: research report + `docs/RIGS-AND-FLA.md` read 2026-12-21 (paced, no 429 hit;
+one search_code returned 0). Binary FLA/blend pieces are referenced, not copied —
+prototype reuses their *standards/pivots/libraries*, approved art drops in as swap
+drawings at FLA stage (no CN art into show files).
+
+| Version / piece | Path | Status | Reused in prototype | Missing / to build |
+|---|---|---|---|---|
+| Cape Jones 2D rig | cape-jones-rig/ (sliced-clean-20261031 packs A–G) | APPROVED, dance-proven | front look: white hood, black void, white eyes; clean-alpha/no-crop law | orbit angles beyond front |
+| Spherical 40-cell standard | docs/SPHERICAL-TURNAROUND-RIG-STANDARD.md; production/universal-rig-8dir/spherical-40-dec20 | NOT APPROVED pending verdict | 8 yaw × 5 pitch grid, baked-mirror rule, bucket swaps | owner verdict; gated cell art |
+| Clean-alpha FLA sweep 8/8 | production/universal-rig-8dir/clean-alpha-fla-dec20 | NOT APPROVED | shaped alpha, gate/extractor standard | verdict; Cape head pieces per cell |
+| Pantera-2D FLA rebuild 9/9 | production/universal-rig-8dir/ (Dec 21 chunks) | NOT APPROVED | 40 spherical cells, socket pieces method | verdict |
+| Fight v10 no-square-crop | production/pantera-show/fight-v10-no-square-crop-20261220, PR #525 merged | merged, approval unverified | margin gate ≥24px, limb layers | verify approval |
+| Cape checkpoints | cape-checkpoints-20261220/, PRs #526/#527 merged | merged | builders/frames/stills preserved | — |
+| BROTHERMAN v16 / AfroBeatz v7 / intro v5 | production/2d-parking-lot/brotheman/ etc | APPROVED | cast rollout targets after Cape perfect | orbit versions later |
+| Sable/Velvet/Roxie golden rigs | production/universal-rig-8dir/ | APPROVED (golden) | swap-library standard | orbit versions later |
+| Roxie/Sable canonical40 sheets | production/universal-rig-8dir/roxie-sable-default40-dec21 | GATE FAIL (photoreal/wrong outfit), reference only | slice/alpha pipeline lesson | regenerate identity-locked |
+| Blender rigs: brotheman ×3 | production/2d-parking-lot/brotheman/ | ON MAIN | anatomical pivots, 26-bone reference | — |
+| purple-lot v2/v3 rigs (Rig Jones 1/2) | production/2d-parking-lot/rig/, v3/ | STAGED; v2 official, handswap/mixed rejected cuts, rigs landed | socket-cut joins, measured pivots, hand swap | no-caps fix on handswap |
+| Gumball vault 138 FLA / GB200 v008 | docs/FLA-INVENTORY.md; Release gumball-fla-unique-79.zip | study only, no CN art in show files | 61 symbols, mouth 133 labels, eyes 37, per-side arms, no joint caps | JPEXS parse 9 binary FLA |
+| Gigaleak 39 repos | cn-gigaleak-space-ghost/-fosters/-gumball… | private, study only | production method | tree traversal (was 429) |
+| TRIPPEDD FLA standard | TRIPPEDD-Production-studios- docs/wizard-gang/ | derived standard | FLA-PRODUCTION-STANDARD, WG-RIG-TEMPLATE | read in full next pass |
+| JSFL builders / Spine export | cape-jones repo (build-cape-jones-rig*.jsfl, cape-jones-rig-spine.json) | existing | FLA master + interchange path | orbit JSFL version |
+
+**Built new here (only the missing piece):** continuous orbit-face math + controls +
+40-cell posing/interpolation + expression swaps, in Godot/HTML/Python. No approved
+art redrawn; placeholder vector shapes stand in for approved drawings.
+
+## Maps to FLA/Animate master + repo layout
+FLA symbol library = swap sets above (Eye[expr][bucket], Mouth[phoneme][bucket]…);
+orbit math ports to JSFL/Animate JS or drives symbol transforms per frame; Godot
+scene = in-engine runtime (TOP LAW), GDevelop web export, Spine interchange.
+Target repo home (batched push after verdict):
+`production/universal-rig-8dir/cape-jones-spherical-v1/{cells,face,hands,outfits,cape,rig/{cape-jones.fla,build.jsfl,orbit.json,godot,spine.json},proof}`
+
+## Proof renders
+`proof/level-row-8yaw.png` (8 yaw @ pitch 0, front-first) ·
+`proof/contact-sheet-40.png` (8×5) · `proof/expression-swaps.png`
+Regenerate: `python3 render_sheets.py`
+
+## Next steps
+1. Owner verdict on prototype + existing spherical chart (gate packet).
+2. Drop approved Cape drawings into swap slots; identity-locked sheet regen for missing buckets.
+3. Body part rig per cell (IK/FK, hands, cape deformer), idle/walk/fight cycles.
+4. FLA orbit version via JSFL; Godot binary run + orbit-test video; comp pass.
+5. Cast rollout only after Cape perfect. Batched GitHub push.
+
+## v2 — ACTUAL pieces wired (2026-12-21)
+Source: `production/universal-rig-8dir/cape-jones-v2/` on mhvnsnt/cape-jones main
+(NOT APPROVED pending verdict per WHERE-IS-EVERYTHING; approved front likeness:
+purple cowl, white eyes, tan lower face, stern mouth, white suit purple V, black cape).
+Fetched via GitHub connector listing + raw download (sparse git checkout blocked
+by execution-risk check on local clone; no git commands run in clone).
+- `assets/directions/` 8 whole-figure clean-alpha PNGs (front/3Q/side/back…)
+- `assets/pieces-front/` 12 FLA pieces: cape, torso, pelvis, head, upper_arm L/R,
+  forearm_hand L/R, thigh L/R, shin_boot L/R
+- `assets/head360/` 8 head pieces + head-pivots.json (neck pivots measured)
+- `render_v2.py` renders proof/level-row-8yaw.png (real 8 directions),
+  proof/contact-sheet-40.png (8 yaw × 5 pitch; pitch rows = squash/skew transform
+  of level art — pitch cell art still missing), proof/expression-swaps.png
+  (real head-360 strip; eye/mouth expression banks still missing — next:
+  cape-jones-nopupils-rig-dec20 pupils-approved + mouth banks)
+- `index.html` v2: drag/slider yaw bucket-swaps real direction art, pitch transform.
+Missing: pitch-row art, eye/mouth/brow expression banks, per-direction piece
+download (88 pieces exist in repo), body IK/FK wiring, Godot run (no binary).
+Local only, NOT pushed.
+
+## v3 — all 88 pieces + pupils/no-pupils + FK assembly (2026-12-21)
+Fetched read-only via GitHub connector listings + raw download, paced, no 429,
+no push. Sources in mhvnsnt/cape-jones `production/universal-rig-8dir/`:
+- `cape-jones-v2/pieces/` → `assets/pieces-<direction>/`: **88 pieces**
+  (12 each front/3Q-front-L/R/3Q-back-L/R/back, 8 near-side each side-L/R)
+  + `assets/pieces-head-360/` 8 heads + head-pivots.json. Pack NOT APPROVED
+  pending verdict (front likeness approved). All RGBA clean alpha verified.
+- `cape-jones-nopupils-rig-dec20/` → `assets/expressions/nopupils/`:
+  8 no-pupils whole figures, 88 no-pupils pieces, rig-pivots.json, README,
+  proof/gate json. Per its README: **pupils version APPROVED PERFECT**
+  (owner Dec 20 20:23 CST; pupils-approved/ holds only turntable mp4 +
+  corrected-sheet jpg — no separate pupil PNG bank), **no-pupils default
+  face NOT APPROVED pending verdict**. No mouth/brow/eye-expression bank
+  exists in either pack (full listings checked; zero mouth/brow/eye files)
+  — not faked. The eye swap that exists is pupils ⇄ no-pupils, wired in
+  index.html as a bucket-aware toggle over all 8 directions.
+- Pivots: no pivot JSON in cape-jones-v2; nopupils rig-pivots.json is
+  alpha-centroid prox/dist in ~half-scale coords (kept as reference).
+  Front piece placement **measured**: exact template match of all 12 pieces
+  into whole-figure front, mean RGB diff **0.0** every piece; offsets +
+  estimated anatomical joint pivots (visually checked) in
+  `assets/pieces-front/body-pivots.json`.
+- `render_v3.py` → `proof/body-assembly-fk.png`: whole vs assembled-neutral
+  (**pixel-identical**, diff 0.0, same alpha count) vs FK arm-raise vs FK
+  leg-swing, real pieces. Pieces are overlapping band slices, so posed
+  frames use derived socket-masked copies (`assets/pieces-front-masked/`,
+  11; originals untouched, no redraw). Known socket artifacts: black cape
+  mantle triangles at shoulders, straight thigh inner cut in leg swing.
+- `proof/expression-pupils-vs-nopupils.png`: real head crops front/3Q/side.
+- `index.html` v3: yaw/pitch orbit (pitch still transform-only) + pupils
+  toggle + canvas piece-assembly FK view (arm/forearm/thigh/shin sliders,
+  chained pivots; 0 = exact neutral assembly).
+Still missing: pitch-row art, mouth/brow expression banks (don't exist in
+source packs), per-direction FK wiring beyond front, IK, Godot binary run,
+owner verdict on v2/nopupils packs, batched GitHub push. Local only.
+
+## v4 — DEFAULT NO PUPILS + expression banks (2026-12-22, owner law)
+**Character law: Cape Jones has NO pupils at default/all the time. Pupils
+appear only during expressions.** v3 defaulted pupils — fixed everywhere:
+index.html (toggle default OFF, labelled EXPRESSION), renders, Godot
+(eye_set="default-blank"; pupils drawn only for pupils-* expression sets),
+FK head piece = no-pupils head.
+- `build_banks.py` → `assets/banks/` from ACTUAL clean FLA pieces only
+  (no hand-painted pupils/mouths/brows; hand-drawn draft deleted Dec 22):
+  eyes default-blank = eyes_white_default (DEFAULT all-white), pupils-center/
+  audience (EXPRESSION ONLY), look-left/down/up, angry, closed, sideeye,
+  smug-sideeye — all production/2d-parking-lot/v2/rig-parts/eyes_*;
+  mouths stern/open/shout/smile/teeth = mouths-clean, halfsmile, visemes
+  ee/eh/ah/oh/oo/mbp/fv/l/sz/th/r/w/gk = pack4 visemes; brows neutral only
+  (no separate brow piece exists; angry brow is in eyes_angry piece).
+  Searched: cape-jones-rig/pieces, eyes-normal-v4, pack4, nopupils-rig-dec20,
+  repo-wide ls-tree (no .fla binaries in repo; these are clean FLA pieces).
+  Source pieces copied to assets/fla-pieces/ (eyes/mouths/hands/cape/visemes).
+  Full-canvas 450x222 clean-alpha overlays registering on front head piece.
+- `render_v4.py` proofs: level-row-8yaw + contact-sheet-40 (8 yaw x 5 pitch;
+  pitch rows still squash/skew transform — no pitch-row source art, labelled),
+  expression-bank.png, default-nopupils-vs-pupils-expression.png.
+  body-assembly-fk.png re-rendered no-pupils, assembly diff still 0.0.
+- index.html v4: eye/mouth/brow swap selects (front-bucket overlay register),
+  pupils expression toggle swaps all 8 directions, FK assembly no-pupils.
+Still missing: pitch-row art, per-direction FK beyond front, IK, Godot run.
+Landed: production/orbit-rig-v3/ on mhvnsnt/cape-jones main (see AGENT_COMMS).
+
+## LAW (user 2026-12-22)
+- Default eyes: ALL-WHITE, NO PUPILS. Pupils only during expressions, as swappable clean FLA eye pieces.
+- Never hand-fill/hand-paint pupils. Use actual clean FLA swappable eye pieces.
+- Full turnable rig, all swappable pieces, no shortcuts.

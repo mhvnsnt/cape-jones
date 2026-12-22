@@ -1,0 +1,64 @@
+<!doctype html><meta charset=utf-8><title>Cape Jones Rig v4 — DEFAULT NO PUPILS, pupils expression-only</title>
+<style>body{background:#121218;color:#eee;font-family:sans-serif;text-align:center}
+.wrap{display:flex;gap:24px;justify-content:center;flex-wrap:wrap}img{height:76vh}
+canvas{height:76vh;background:#181820}input{width:340px}label{display:block;margin:4px}</style>
+<h2>Cape Jones Rig v4 — DEFAULT NO PUPILS (pupils = expression only) + eye/mouth/brow banks + FK</h2>
+<div class=wrap>
+<div><div style="position:relative;display:inline-block"><img id=fig src="assets/expressions/nopupils/directions-nopupils/cape-jones-front-nopupils.png"><img id=ovB style="position:absolute;left:15.06%;top:0.49%;width:69.88%;height:auto;pointer-events:none"><img id=ovE style="position:absolute;left:15.06%;top:0.49%;width:69.88%;height:auto;pointer-events:none"><img id=ovM style="position:absolute;left:15.06%;top:0.49%;width:69.88%;height:auto;pointer-events:none"></div>
+<label>Yaw <input id=yaw type=range min=-180 max=180 value=0></label>
+<label>Pitch <input id=pitch type=range min=-40 max=40 value=0></label>
+<label><input id=pupils type=checkbox style="width:auto"> EXPRESSION: pupils (default OFF = no pupils, character law)</label>
+<label>Eyes (FLA pieces) <select id=eyes><option>default-blank</option><option>pupils-center</option><option>pupils-audience</option><option>look-left</option><option>look-down</option><option>look-up</option><option>angry</option><option>closed</option><option>sideeye</option><option>smug-sideeye</option></select></label>
+<label>Mouth (FLA pieces) <select id=mouth><option>stern-default</option><option>open</option><option>shout</option><option>smile</option><option>teeth</option><option>halfsmile</option><option>viseme-ee</option><option>viseme-eh</option><option>viseme-ah</option><option>viseme-oh</option><option>viseme-oo</option><option>viseme-mbp</option><option>viseme-fv</option><option>viseme-l</option><option>viseme-sz</option><option>viseme-th</option><option>viseme-r</option><option>viseme-w</option><option>viseme-gk</option></select></label>
+<label>Brows <select id=brows><option>neutral</option></select></label> (angry brow = eyes angry piece)
+<p>Expression overlays register on front bucket; pupils toggle swaps all 8 directions.</p>
+<p id=lab></p></div>
+<div><canvas id=cv width=980 height=1500></canvas>
+<label>Arm L raise <input id=aL type=range min=-90 max=30 value=0></label>
+<label>Forearm L bend <input id=fL type=range min=-90 max=30 value=0></label>
+<label>Thigh L swing <input id=tL type=range min=-35 max=35 value=0></label>
+<label>Thigh R swing <input id=tR type=range min=-35 max=35 value=0></label>
+<label>Shin L bend <input id=sL type=range min=-10 max=60 value=0></label>
+<label>Shin R bend <input id=sR type=range min=-10 max=60 value=0></label>
+<p>Piece assembly (front) — measured offsets, estimated joint pivots,<br>socket-masked limb copies. 0 = neutral assembly = whole figure exactly.</p></div>
+</div>
+<script>
+const D=["front","3q-front-right","side-right","3q-back-right","back","3q-back-left","side-left","3q-front-left"];
+const fig=document.getElementById('fig'),yaw=document.getElementById('yaw'),pitch=document.getElementById('pitch'),
+lab=document.getElementById('lab'),pup=document.getElementById('pupils');let drag=null;
+function upd(){let y=+yaw.value,p=+pitch.value;let i=((Math.round(y/45)%8)+8)%8;
+fig.src=pup.checked?`assets/directions/cape-jones-${D[i]}.png`
+:`assets/expressions/nopupils/directions-nopupils/cape-jones-${D[i]}-nopupils.png`;
+fig.style.transform=`scaleY(${1-Math.abs(p)/220}) skewY(${-p/8}deg)`;
+const front=i===0;for(const [id,kind] of [['ovE','eyes'],['ovM','mouths'],['ovB','brows']]){const el=document.getElementById(id),sel=document.getElementById(kind==='eyes'?'eyes':kind==='mouths'?'mouth':'brows');el.src=`assets/banks/${kind}-${sel.value}.png`;el.style.display=front&&!pup.checked?'block':'none';}
+lab.textContent=`${D[i]} · yaw ${y} · pitch ${p} (pitch = transform, pitch art missing) · ${pup.checked?'PUPILS EXPRESSION':'NO-PUPILS DEFAULT'}`;}
+yaw.oninput=pitch.oninput=pup.onchange=upd;for(const id of['eyes','mouth','brows'])document.getElementById(id).onchange=upd;
+fig.onpointerdown=e=>drag=[e.clientX,+yaw.value,e.clientY,+pitch.value];
+onpointermove=e=>{if(drag){yaw.value=Math.max(-180,Math.min(180,drag[1]+(e.clientX-drag[0])/2));
+pitch.value=Math.max(-40,Math.min(40,drag[3]+(e.clientY-drag[2])/3));upd();}};
+onpointerup=()=>drag=null;upd();
+// FK assembly
+const OFF={cape:[6,213],head:[97,7],torso:[57,207],pelvis:[45,627],upper_arm_L:[74,270],upper_arm_R:[329,270],
+forearm_hand_L:[29,529],forearm_hand_R:[329,529],thigh_L:[15,704],thigh_R:[329,704],shin_boot_L:[7,977],shin_boot_R:[341,977]};
+const J={shoulder_L:[140,340],elbow_L:[125,525],hip_L:[250,730],knee_L:[240,1000],hip_R:[400,730],knee_R:[410,1000]};
+const ORDER=["cape","shin_boot_L","shin_boot_R","thigh_L","thigh_R","pelvis","torso","upper_arm_R","forearm_hand_R","upper_arm_L","forearm_hand_L","head"];
+const MASKED=new Set(["cape","torso","pelvis","upper_arm_L","upper_arm_R","forearm_hand_L","forearm_hand_R","thigh_L","thigh_R","shin_boot_L","shin_boot_R"]);
+const imgs={};let loaded=0;
+for(const n of ORDER){const im=new Image();
+im.src=n==='head'?'assets/expressions/nopupils/pieces-nopupils/front/head.png':MASKED.has(n)?`assets/pieces-front-masked/${n}.png`:`assets/pieces-front/${n}.png`;
+im.onload=()=>{if(++loaded===ORDER.length)draw();};imgs[n]=im;}
+const cv=document.getElementById('cv'),ctx=cv.getContext('2d');
+const val=id=>+document.getElementById(id).value, rad=d=>d*Math.PI/180;
+function drawPiece(n,chain){ // chain: [[pivot,deg],...] parent-first
+ ctx.save();ctx.translate(170,40);
+ let prev=[0,0];
+ for(const [piv,deg] of chain){ctx.translate(piv[0]-prev[0],piv[1]-prev[1]);ctx.rotate(rad(deg));prev=piv;}
+ ctx.drawImage(imgs[n],OFF[n][0]-prev[0],OFF[n][1]-prev[1]);ctx.restore();}
+function draw(){ctx.clearRect(0,0,cv.width,cv.height);
+ const aL=val('aL'),fL=val('fL'),tL=val('tL'),tR=val('tR'),sL=val('sL'),sR=val('sR');
+ const chains={upper_arm_L:[[J.shoulder_L,aL]],forearm_hand_L:[[J.shoulder_L,aL],[J.elbow_L,fL]],
+ thigh_L:[[J.hip_L,tL]],shin_boot_L:[[J.hip_L,tL],[J.knee_L,sL]],
+ thigh_R:[[J.hip_R,tR]],shin_boot_R:[[J.hip_R,tR],[J.knee_R,sR]]};
+ for(const n of ORDER)drawPiece(n,chains[n]||[]);}
+for(const id of['aL','fL','tL','tR','sL','sR'])document.getElementById(id).oninput=draw;
+</script>

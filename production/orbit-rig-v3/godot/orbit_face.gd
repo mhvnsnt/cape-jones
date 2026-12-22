@@ -1,0 +1,84 @@
+extends Node2D
+## Cape Jones mathematical orbit face — same math as ../index.html + ../render_sheets.py
+## Static sphere hood silhouette; features anchored lon/lat on sphere, yaw/pitch orbit,
+## orthographic projection, depth-hide, foreshorten + Foster mandatory skew, clip to void.
+## Swap libraries keyed [expression][angle-bucket]: front/3Q/profile/back3Q/back.
+var yaw := 0.0; var pitch := 0.0; var t_yaw := 0.0; var t_pitch := 0.0
+var auto := false; var dragging := false; var drag_from := Vector2.ZERO; var drag_pose := Vector2.ZERO
+var eye_set := "default-blank" # DEFAULT NO PUPILS (owner law Dec 22); pupils-* = expression only
+var mouth_set := "stern-default"; var brow_set := "neutral"
+const R := 300.0; const C := Vector2(640, 430)
+const ANCHORS := {"eyeL":Vector2(-23,13),"eyeR":Vector2(23,13),"browL":Vector2(-23,28),
+	"browR":Vector2(23,28),"nose":Vector2(0,-3),"mouth":Vector2(0,-25),
+	"earL":Vector2(-80,3),"earR":Vector2(80,3)}
+const YAWS := [-180,-135,-90,-45,0,45,90,135]; const PITCHES := [60,30,0,-30,-60] # 40 cells
+
+func orbit(lon: float, lat: float) -> Dictionary:
+	var lo := deg_to_rad(lon + yaw); var la := deg_to_rad(lat)
+	var px := sin(lo) * cos(la); var py := sin(la); var pz := cos(lo) * cos(la)
+	var p := deg_to_rad(pitch)
+	return {"x":px, "y":py*cos(p)-pz*sin(p), "z":py*sin(p)+pz*cos(p),
+		"fore":maxf(.12, sqrt(maxf(0., 1.-px*px))), "skew":-px*.45}
+
+func bucket() -> String:
+	var y := absf(wrapf(yaw + 180., 0., 360.) - 180.)
+	return "front" if y<25 else "3Q" if y<65 else "profile" if y<115 else "back3Q" if y<155 else "back"
+
+func _process(dt):
+	if auto: t_yaw = wrapf(t_yaw + dt*40. + 180., 0., 360.) - 180.; t_pitch = sin(Time.get_ticks_msec()/1400.)*38.
+	yaw = lerpf(yaw, t_yaw, .14); pitch = lerpf(pitch, t_pitch, .14) # cell interpolation, no pops
+	queue_redraw()
+
+func _unhandled_input(e):
+	if e is InputEventMouseButton and e.button_index == MOUSE_BUTTON_LEFT:
+		dragging = e.pressed; drag_from = e.position; drag_pose = Vector2(t_yaw, t_pitch)
+	if e is InputEventMouseMotion and dragging:
+		t_yaw = clampf(drag_pose.x + (e.position.x-drag_from.x)*.5, -180, 180)
+		t_pitch = clampf(drag_pose.y - (e.position.y-drag_from.y)*.4, -60, 60)
+	if e is InputEventKey and e.pressed:
+		match e.keycode:
+			KEY_A: auto = !auto
+			KEY_1: eye_set = "default-blank"; KEY_2: eye_set = "blink"; KEY_3: eye_set = "angry"; KEY_4: eye_set = "pupils-center" # expression only
+			KEY_Q: mouth_set = "stern-default"; KEY_W: mouth_set = "grin"; KEY_E: mouth_set = "talk-o"
+
+func ellipse(c: Vector2, rx: float, ry: float, col: Color):
+	var pts := PackedVector2Array()
+	for i in 48: var a := TAU*i/48.; pts.append(c + Vector2(cos(a)*rx, sin(a)*ry))
+	draw_colored_polygon(pts, col)
+
+func _draw():
+	draw_colored_polygon(PackedVector2Array([C+Vector2(-R*.95,R*1.25),C+Vector2(R*.95,R*1.25),
+		C+Vector2(R*.8,R*1.45),C+Vector2(-R*.8,R*1.45)]), Color(.91,.91,.93)) # cape/shoulders
+	for s in [-1., 1.]:
+		var e := orbit(s*80., 3.)
+		if e.z > -.25: ellipse(C+Vector2(e.x*R, -e.y*R), R*.13*e.fore, R*.2, Color(.87,.87,.9))
+	ellipse(C, R*.88, R*1.1, Color(.94,.94,.96)) # white hood, static sphere silhouette
+	var fv := maxf(0., cos(deg_to_rad(yaw)))
+	if fv > .03:
+		var f := Vector2(sin(deg_to_rad(yaw))*R*.34, sin(deg_to_rad(pitch))*R*.3)
+		ellipse(C+f, R*.58*maxf(.18,fv), R*.68, Color(.02,.02,.04)) # black void (clip region)
+		var feats := []
+		for k in ANCHORS: if not k.begins_with("ear"): feats.append([k, orbit(ANCHORS[k].x, ANCHORS[k].y)])
+		feats.sort_custom(func(a,b): return a[1].z < b[1].z)
+		for pair in feats:
+			var o: Dictionary = pair[1]
+			if o.z <= .02: continue # depth-hide behind sphere
+			var p := C + Vector2(o.x*R*.82 + f.x*.25, -o.y*R*.92 + f.y*.55)
+			var w := o.fore # foreshorten; skew applied via x-offset on strokes below
+			match pair[0]:
+				"eyeL","eyeR":
+					if eye_set == "blink": draw_line(p-Vector2(32*w,0), p+Vector2(32*w,0), Color.WHITE, 8)
+					else:
+						ellipse(p, 32*w, 35, Color.WHITE) # blank white = DEFAULT, no pupils
+						if eye_set.begins_with("pupils"): ellipse(p, 9*w, 12, Color(.06,.05,.08)) # expression only
+				"browL","browR": draw_line(p+Vector2(-34*w, o.skew*34), p+Vector2(34*w, -o.skew*34), Color.WHITE, 9)
+				"nose": draw_polyline(PackedVector2Array([p+Vector2(0,-22), p+Vector2(12*w,17), p+Vector2(-7,22)]), Color.WHITE, 7)
+				"mouth":
+					if mouth_set == "O": ellipse(p, 24*w, 34, Color.WHITE)
+					elif mouth_set == "wide": ellipse(p, 62*w, 31, Color.WHITE)
+					else: draw_arc(p+Vector2(0,-17), 50*w, .15*PI, .85*PI, 24, Color.WHITE, 9)
+	else:
+		draw_line(C+Vector2(0,-R), C+Vector2(0,R*.95), Color(.77,.77,.82), 7) # back seam
+	draw_string(ThemeDB.fallback_font, Vector2(24,40),
+		"yaw %.0f pitch %.0f bucket %s  drag=orbit A=auto 1/2/3 eyes Q/W/E mouth" % [yaw,pitch,bucket()],
+		HORIZONTAL_ALIGNMENT_LEFT, -1, 22, Color.WHITE)

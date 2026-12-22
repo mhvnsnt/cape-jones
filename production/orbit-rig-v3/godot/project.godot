@@ -1,0 +1,11 @@
+; Cape Jones Orbit-Face Rig — Godot 4 project (in-repo, $0, in-engine rendering)
+config_version=5
+[application]
+config/name="Cape Jones Orbit-Face Rig"
+run/main_scene="res://main.tscn"
+[display]
+window/size/viewport_width=1280
+window/size/viewport_height=900
+[rendering]
+renderer/rendering_method="gl_compatibility"
+environment/defaults/default_clear_color=Color(0.078, 0.086, 0.11, 1)

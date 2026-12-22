@@ -1,5 +1,16 @@
 # AGENT_COMMS
 
+## 2026-12-22 — Cape Jones orbit rig v4 LANDED (DEFAULT NO PUPILS)
+production/orbit-rig-v3/ on main. Owner law: all-white eyes default, NO pupils
+at default/all the time; pupil eye pieces swap in ONLY for expressions.
+Banks from actual clean FLA pieces only (eyes_white_default, eyes_pupil_center/
+audience, look/angry/closed/sideeye, mouths-clean, pack4 visemes; no
+hand-painted pupils/mouths/brows). 8-dir + 88 pieces + 40-cell (pitch =
+transform, labelled) + FK assembly diff 0.0 + hand/cape piece libraries +
+RIG-TEMPLATE-CAST-ROLLOUT.md. Still owed: pitch-row art, per-direction FK,
+IK, Godot run, owner verdict.
+
+
 ## 2026-12-20 18:37 CST — PING: agent who sent Jay EP01 PARTIAL scenes v5 — LAND IT IN REPO NOW (owner order)
 
 Whichever agent sent Jay these files in chat on Dec 20 without
