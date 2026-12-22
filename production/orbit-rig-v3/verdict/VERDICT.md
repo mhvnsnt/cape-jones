@@ -157,7 +157,7 @@ Index: index-all-characters-40sheets.jpg
 | afrobeatz/3q-front-left/p-60 | 3q-front-left (315) | -60 | yes | NOT APPROVED pending verdict |
 
 ## Sable
-- Sheet: `sable-40sheet.jpg` (existing repo sheet, labeled per cell)
+- Sheets: `sable-default-40sheet.jpg` (default outfit 1/40 + 39 MISSING) + `sable-catsuit-40sheet.jpg` (catsuit swap 40/40) (existing repo sheet, labeled per cell)
 - Cells present: 40/40; default outfit 1/40 (owed 39)
 - Approved base: APPROVED only rig Dec20 12:44 CST c4cde47d416b; 40 cells are spy-catsuit SWAP
 - Pack status: NOT APPROVED pending verdict; Flow v2 reference-only FAIL
@@ -257,7 +257,7 @@ Index: index-all-characters-40sheets.jpg
 | velvet/3q-front-left/p-60 | 3q-front-left (315) | -60 | yes | NOT APPROVED pending verdict |
 
 ## Roxie
-- Sheet: `roxie-40sheet.jpg` (existing repo sheet, labeled per cell)
+- Sheets: `roxie-default-40sheet.jpg` (default outfit 1/40 + 39 MISSING) + `roxie-catsuit-40sheet.jpg` (catsuit swap 40/40) (existing repo sheet, labeled per cell)
 - Cells present: 40/40; default outfit 1/40 (owed 39)
 - Approved base: APPROVED PERFECT golden rig Dec19 05:01 CST; 40 cells are spy-catsuit SWAP
 - Pack status: NOT APPROVED pending verdict; Flow v2 reference-only FAIL
