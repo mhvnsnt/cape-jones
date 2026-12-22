@@ -1,11 +1,11 @@
-<!doctype html><meta charset=utf-8><title>Cape Jones Rig v8 PUPPET DEPTH 178-ANGLE STANDARD — DEFAULT NO PUPILS, pupils expression-only</title>
+<!doctype html><meta charset=utf-8><title>Cape Jones Rig v8 PUPPET DEPTH 354-CELL FULL GRID (178 standard subset) — DEFAULT NO PUPILS, pupils expression-only</title>
 <style>body{background:#121218;color:#eee;font-family:sans-serif;text-align:center}
 .wrap{display:flex;gap:24px;justify-content:center;flex-wrap:wrap}img{height:76vh}
 canvas{height:76vh;background:#181820}input{width:340px}label{display:block;margin:4px}</style>
-<h2>Cape Jones Rig v8 PUPPET DEPTH 178-ANGLE STANDARD — DEFAULT NO PUPILS (pupils = expression only) + eye/mouth/brow banks + FK</h2>
+<h2>Cape Jones Rig v8 PUPPET DEPTH 354-CELL FULL GRID (178 standard subset) — DEFAULT NO PUPILS (pupils = expression only) + eye/mouth/brow banks + FK</h2>
 <div class=wrap>
 <div><div style="position:relative;display:inline-block"><img id=fig src="assets/expressions/nopupils/directions-nopupils/cape-jones-front-nopupils.png"><div class=facemask style="position:absolute;inset:0;clip-path:ellipse(14% 30% at 53% 64%);pointer-events:none"><img id=ovB style="position:absolute;left:15.06%;top:0.49%;width:69.88%;height:auto;pointer-events:none"><img id=ovE style="position:absolute;left:15.06%;top:0.49%;width:69.88%;height:auto;pointer-events:none"><img id=ovM style="position:absolute;left:15.06%;top:0.49%;width:69.88%;height:auto;pointer-events:none"></div></div>
-<label>Yaw 0-360 (22.5 steps, diagonals incl) <input id=yaw type=range min=0 max=337.5 step=22.5 value=0></label>
+<label>Yaw 0-360 (11.25 steps, 32 yaw) <input id=yaw type=range min=0 max=348.75 step=11.25 value=0></label>
 <label>Pitch -90..90 (15 steps, poles at +-90) <input id=pitch type=range min=-90 max=90 step=15 value=0></label>
 <label><input id=pupils type=checkbox style="width:auto"> EXPRESSION: pupils (default OFF = no pupils, character law)</label>
 <label>Eyes (FLA pieces) <select id=eyes><option>default-blank</option><option>pupils-center</option><option>pupils-audience</option><option>look-left</option><option>look-down</option><option>look-up</option><option>angry</option><option>closed</option><option>sideeye</option><option>smug-sideeye</option><option>deadpan</option><option>determined</option><option>focused</option><option>half-lid</option><option>happy-arc</option><option>heavy-lid</option><option>intrigued</option><option>look-down-left</option><option>look-down-right</option><option>look-right</option><option>look-up-left</option><option>look-up-right</option><option>pupils-down</option><option>pupils-left</option><option>pupils-right</option><option>pupils-up</option><option>questioning</option><option>sad-droop</option><option>sideeye-right</option><option>squint</option><option>straining</option><option>suspicious-narrow</option><option>tired</option><option>wide-fear</option><option>wide-surprised</option><option>wink-left</option><option>wink-right</option></select></label>
@@ -15,6 +15,9 @@ canvas{height:76vh;background:#181820}input{width:340px}label{display:block;marg
 <p id=lab></p></div>
 <div><canvas id=cv width=980 height=1500></canvas>
 <label>Cycle <select id=cycleSel><option>none</option><option>idle</option><option>walk</option><option>fight</option><option>cape</option></select></label><img id=capeCyc style="height:18vh;display:none">
+<label>Layer pose <select id=pose><option>neutral</option><option>arm-front-torso</option><option>arm-behind-torso</option><option>hand-front-face</option><option>hand-behind-head</option><option>arm-cross-body</option><option>cape-wrap</option></select></label>
+<label>Override armL <select id=ovArmL><option>auto</option><option>front</option><option>behind</option></select></label>
+<label>Override cape <select id=ovCape><option>auto</option><option>front</option><option>behind</option></select></label>
 <label>Arm L raise <input id=aL type=range min=-90 max=30 value=0></label>
 <label>Forearm L bend <input id=fL type=range min=-90 max=30 value=0></label>
 <label>Thigh L swing <input id=tL type=range min=-35 max=35 value=0></label>
@@ -32,7 +35,7 @@ const cell=Math.abs(p)==90?`assets/cells178/cells/cell-pole-${p>0?'top':'bottom'
 fig.src=pup.checked?`assets/directions/cape-jones-${D[i]}.png`:cell;
 fig.style.transform='';
 const front=i===0;for(const [id,kind] of [['ovE','eyes'],['ovM','mouths'],['ovB','brows']]){const el=document.getElementById(id),sel=document.getElementById(kind==='eyes'?'eyes':kind==='mouths'?'mouth':'brows');el.src=`assets/banks/${kind}-${sel.value}.png`;el.style.display=front&&!pup.checked?'block':'none';}
-lab.textContent=`178-cell y${y} p${p} ${y%45?'DIAGONAL ':''}${(y%45==0&&[60,30,0,-30,-60].includes(p))?'SOURCE-ART':'TRANSFORM-DERIVED'} · ${pup.checked?'PUPILS EXPRESSION':'NO-PUPILS DEFAULT'}`;}
+lab.textContent=`354-cell y${y} p${p} ${y%45?'DIAGONAL ':''}${(y%45==0&&[60,30,0,-30,-60].includes(p))?'SOURCE-ART':'TRANSFORM-DERIVED'} · ${pup.checked?'PUPILS EXPRESSION':'NO-PUPILS DEFAULT'}`;}
 yaw.oninput=pitch.oninput=pup.onchange=upd;for(const id of['eyes','mouth','brows'])document.getElementById(id).onchange=upd;
 fig.onpointerdown=e=>drag=[e.clientX,+yaw.value,e.clientY,+pitch.value];
 onpointermove=e=>{if(drag){yaw.value=((drag[1]+(e.clientX-drag[0])/2)%360+360)%360;
@@ -60,8 +63,19 @@ function draw(){ctx.clearRect(0,0,cv.width,cv.height);
  const chains={upper_arm_L:[[J.shoulder_L,aL]],forearm_hand_L:[[J.shoulder_L,aL],[J.elbow_L,fL]],
  thigh_L:[[J.hip_L,tL]],shin_boot_L:[[J.hip_L,tL],[J.knee_L,sL]],
  thigh_R:[[J.hip_R,tR]],shin_boot_R:[[J.hip_R,tR],[J.knee_R,sR]]};
- for(const n of ORDER)drawPiece(n,chains[n]||[]);}
+ const pose=document.getElementById('pose').value;
+ const DEPTH={cape:0,upper_arm_R:10,forearm_hand_R:10,shin_boot_R:20,thigh_R:20,pelvis:30,torso:40,shin_boot_L:50,thigh_L:50,head:60,upper_arm_L:80,forearm_hand_L:80};
+ if(pose==='arm-behind-torso'){DEPTH.upper_arm_L=15;DEPTH.forearm_hand_L=15;}
+ if(pose==='hand-front-face')DEPTH.forearm_hand_L=75; // over face 70
+ if(pose==='hand-behind-head')DEPTH.forearm_hand_L=55; // behind hood 60, front of torso 40
+ if(pose==='arm-cross-body'){DEPTH.forearm_hand_L=82;DEPTH.forearm_hand_R=78;DEPTH.upper_arm_R=80;}
+ if(pose==='cape-wrap')DEPTH.cape=95;
+ const ovA=document.getElementById('ovArmL').value,ovC=document.getElementById('ovCape').value;
+ if(ovA==='front'){DEPTH.upper_arm_L=85;DEPTH.forearm_hand_L=85;} if(ovA==='behind'){DEPTH.upper_arm_L=5;DEPTH.forearm_hand_L=5;}
+ if(ovC==='front')DEPTH.cape=95; if(ovC==='behind')DEPTH.cape=0;
+ for(const n of [...ORDER].sort((a,b)=>DEPTH[a]-DEPTH[b]))drawPiece(n,chains[n]||[]);}
 for(const id of['aL','fL','tL','tR','sL','sR'])document.getElementById(id).oninput=draw;
+for(const id of['pose','ovArmL','ovCape'])document.getElementById(id).onchange=draw;
 // cycles: graphic-symbol frame-sync (12fps), FK joints + cape cycle frames
 let cycT=0;const capeFrames=Array.from({length:12},(_,i)=>`assets/puppet-v8/hands-cape/pieces/cape-cycle-${String(i+1).padStart(2,'0')}.png`);
 setInterval(()=>{const c=document.getElementById('cycleSel').value;if(c==='none')return;cycT+=1/12;const t=cycT,s=Math.sin;

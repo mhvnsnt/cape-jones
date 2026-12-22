@@ -11,10 +11,10 @@ const R := 300.0; const C := Vector2(640, 430)
 const ANCHORS := {"eyeL":Vector2(-23,13),"eyeR":Vector2(23,13),"browL":Vector2(-23,28),
 	"browR":Vector2(23,28),"nose":Vector2(0,-3),"mouth":Vector2(0,-25),
 	"earL":Vector2(-80,3),"earR":Vector2(80,3)}
-const YAWS := [0,22.5,45,67.5,90,112.5,135,157.5,180,202.5,225,247.5,270,292.5,315,337.5] # 16 yaw incl diagonals
-const PITCHES := [90,75,60,45,30,15,0,-15,-30,-45,-60,-75,-90] # 13 pitch, poles single = 178 cells
+const YAWS := [0,11.25,22.5,33.75,45,56.25,67.5,78.75,90,101.25,112.5,123.75,135,146.25,157.5,168.75,180,191.25,202.5,213.75,225,236.25,247.5,258.75,270,281.25,292.5,303.75,315,326.25,337.5,348.75] # 32 yaw = 354 grid
+const PITCHES := [90,75,60,45,30,15,0,-15,-30,-45,-60,-75,-90] # 13 pitch, poles single; 32x11+2=354 cells (178=16yaw subset, 266=24yaw)
 func cell_id() -> String:
-	var yi := int(round(wrapf(yaw,0,360)/22.5)) % 16
+	var yi := int(round(wrapf(yaw,0,360)/11.25)) % 32
 	var pi := 0; var best := 999.0
 	for i in PITCHES.size():
 		if absf(pitch-PITCHES[i]) < best: best = absf(pitch-PITCHES[i]); pi = i
@@ -99,3 +99,20 @@ const FACE_MASK := Rect2(180, 80, 123, 125) # measured head-canvas mask (tan fac
 func mask_contains(p: Vector2) -> bool: return FACE_MASK.has_point(p) # clip swaps inside face
 func cycle_frame(t: float, fps: float, frames: int) -> int: return int(t * fps) % frames # graphic-symbol sync
 const CYCLES := {"cape": 12, "idle": 24, "walk": 16, "fight": 16}
+
+# --- Layering/depth laws (Dec22, puppet.json "layering") ---
+const LAYER_DEPTH := {"cape":0,"arm_far":10,"leg_far":20,"pelvis":30,"torso":40,
+	"leg_near":50,"head":60,"face_masked":70,"arm_near":80,"cape_front":90,"effects":100}
+var layer_overrides := {}  # animator layer keyframes: piece -> depth (beats pose/angle/default)
+func set_layer_override(piece: String, depth: int) -> void: layer_overrides[piece] = depth
+func clear_layer_override(piece: String) -> void: layer_overrides.erase(piece)
+func layer_depth(piece: String, pose: String = "neutral", yaw_deg: float = 0.0) -> int:
+	if layer_overrides.has(piece): return layer_overrides[piece]
+	var d: int = LAYER_DEPTH.get(piece, 40)
+	if yaw_deg >= 112.5 and yaw_deg <= 247.5 and piece == "cape": d = 85  # back view: cape frontmost
+	match pose:
+		"arm-behind-torso": if piece in ["arm_near"]: d = 15
+		"hand-front-face": if piece == "forearm_hand_near": d = 75
+		"hand-behind-head": if piece == "forearm_hand_near": d = 55
+		"cape-wrap": if piece == "cape": d = 95
+	return d

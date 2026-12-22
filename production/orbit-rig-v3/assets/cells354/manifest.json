@@ -1,0 +1,3220 @@
+{
+ "rig": "Cape Jones 354-cell tier",
+ "grid": "32 yaw x 11 pitch rows + 2 poles = 354",
+ "yaw_step_deg": 11.25,
+ "pitch_deg": [
+  90,
+  75,
+  60,
+  45,
+  30,
+  15,
+  0,
+  -15,
+  -30,
+  -45,
+  -60,
+  -75,
+  -90
+ ],
+ "counts": {
+  "generated-drawn-key": 4,
+  "transform-derived:yaw-warp-354": 176,
+  "transform-derived:pitch-extrapolation+diagonal-yaw": 16,
+  "transform-derived:pitch-extrapolation": 14,
+  "source-art": 40,
+  "transform-derived:diagonal-yaw-warp": 40,
+  "transform-derived:pitch-interp": 32,
+  "transform-derived:diagonal-yaw+pitch-interp": 32
+ },
+ "total": 354,
+ "law": "DEFAULT all-white eyes NO PUPILS; clean alpha no black halo; provenance per cell",
+ "cells": [
+  {
+   "id": "y0.0_p+75",
+   "yaw_deg": 0.0,
+   "pitch_deg": 75,
+   "type": "generated-drawn-key",
+   "file": "assets/cells354/cells/cell-y0_0_p+75.png",
+   "default_eyes": "all-white NO PUPILS",
+   "source": "image-model generated drawn, identity-locked to spherical-40 front/+60/-60, magenta-keyed clean alpha"
+  },
+  {
+   "id": "y11.25_p+75",
+   "yaw_deg": 11.25,
+   "pitch_deg": 75,
+   "type": "transform-derived:yaw-warp-354",
+   "file": "assets/cells354/cells/cell-y11_25_p+75.png",
+   "default_eyes": "all-white NO PUPILS",
+   "source": "warp +11.25deg from y0.0 p+75 (generated-drawn-key)"
+  },
+  {
+   "id": "y22.5_p+75",
+   "yaw_deg": 22.5,
+   "pitch_deg": 75,
+   "type": "transform-derived:pitch-extrapolation+diagonal-yaw",
+   "file": "assets/cells354/cells/cell-y22_5_p+75.png",
+   "default_eyes": "all-white NO PUPILS",
+   "source": "warp extrapolation from p+60 cell (no source art at p+75 this yaw)"
+  },
+  {
+   "id": "y33.75_p+75",
+   "yaw_deg": 33.75,
+   "pitch_deg": 75,
+   "type": "transform-derived:yaw-warp-354",
+   "file": "assets/cells354/cells/cell-y33_75_p+75.png",
+   "default_eyes": "all-white NO PUPILS",
+   "source": "warp +11.25deg from y22.5 p+75 (transform-derived:pitch-extrapolation+diagonal-yaw)"
+  },
+  {
+   "id": "y45.0_p+75",
+   "yaw_deg": 45.0,
+   "pitch_deg": 75,
+   "type": "transform-derived:pitch-extrapolation",
+   "file": "assets/cells354/cells/cell-y45_0_p+75.png",
+   "default_eyes": "all-white NO PUPILS",
+   "source": "warp extrapolation from p+60 cell (no source art at p+75 this yaw)"
+  },
+  {
+   "id": "y56.25_p+75",
+   "yaw_deg": 56.25,
+   "pitch_deg": 75,
+   "type": "transform-derived:yaw-warp-354",
+   "file": "assets/cells354/cells/cell-y56_25_p+75.png",
+   "default_eyes": "all-white NO PUPILS",
+   "source": "warp +11.25deg from y45.0 p+75 (transform-derived:pitch-extrapolation)"
+  },
+  {
+   "id": "y67.5_p+75",
+   "yaw_deg": 67.5,
+   "pitch_deg": 75,
+   "type": "transform-derived:pitch-extrapolation+diagonal-yaw",
+   "file": "assets/cells354/cells/cell-y67_5_p+75.png",
+   "default_eyes": "all-white NO PUPILS",
+   "source": "warp extrapolation from p+60 cell (no source art at p+75 this yaw)"
+  },
+  {
+   "id": "y78.75_p+75",
+   "yaw_deg": 78.75,
+   "pitch_deg": 75,
+   "type": "transform-derived:yaw-warp-354",
+   "file": "assets/cells354/cells/cell-y78_75_p+75.png",
+   "default_eyes": "all-white NO PUPILS",
+   "source": "warp +11.25deg from y67.5 p+75 (transform-derived:pitch-extrapolation+diagonal-yaw)"
+  },
+  {
+   "id": "y90.0_p+75",
+   "yaw_deg": 90.0,
+   "pitch_deg": 75,
+   "type": "transform-derived:pitch-extrapolation",
+   "file": "assets/cells354/cells/cell-y90_0_p+75.png",
+   "default_eyes": "all-white NO PUPILS",
+   "source": "warp extrapolation from p+60 cell (no source art at p+75 this yaw)"
+  },
+  {
+   "id": "y101.25_p+75",
+   "yaw_deg": 101.25,
+   "pitch_deg": 75,
+   "type": "transform-derived:yaw-warp-354",
+   "file": "assets/cells354/cells/cell-y101_25_p+75.png",
+   "default_eyes": "all-white NO PUPILS",
+   "source": "warp +11.25deg from y90.0 p+75 (transform-derived:pitch-extrapolation)"
+  },
+  {
+   "id": "y112.5_p+75",
+   "yaw_deg": 112.5,
+   "pitch_deg": 75,
+   "type": "transform-derived:pitch-extrapolation+diagonal-yaw",
+   "file": "assets/cells354/cells/cell-y112_5_p+75.png",
+   "default_eyes": "all-white NO PUPILS",
+   "source": "warp extrapolation from p+60 cell (no source art at p+75 this yaw)"
+  },
+  {
+   "id": "y123.75_p+75",
+   "yaw_deg": 123.75,
+   "pitch_deg": 75,
+   "type": "transform-derived:yaw-warp-354",
+   "file": "assets/cells354/cells/cell-y123_75_p+75.png",
+   "default_eyes": "all-white NO PUPILS",
+   "source": "warp +11.25deg from y112.5 p+75 (transform-derived:pitch-extrapolation+diagonal-yaw)"
+  },
+  {
+   "id": "y135.0_p+75",
+   "yaw_deg": 135.0,
+   "pitch_deg": 75,
+   "type": "transform-derived:pitch-extrapolation",
+   "file": "assets/cells354/cells/cell-y135_0_p+75.png",
+   "default_eyes": "all-white NO PUPILS",
+   "source": "warp extrapolation from p+60 cell (no source art at p+75 this yaw)"
+  },
+  {
+   "id": "y146.25_p+75",
+   "yaw_deg": 146.25,
+   "pitch_deg": 75,
+   "type": "transform-derived:yaw-warp-354",
+   "file": "assets/cells354/cells/cell-y146_25_p+75.png",
+   "default_eyes": "all-white NO PUPILS",
+   "source": "warp +11.25deg from y135.0 p+75 (transform-derived:pitch-extrapolation)"
+  },
+  {
+   "id": "y157.5_p+75",
+   "yaw_deg": 157.5,
+   "pitch_deg": 75,
+   "type": "transform-derived:pitch-extrapolation+diagonal-yaw",
+   "file": "assets/cells354/cells/cell-y157_5_p+75.png",
+   "default_eyes": "all-white NO PUPILS",
+   "source": "warp extrapolation from p+60 cell (no source art at p+75 this yaw)"
+  },
+  {
+   "id": "y168.75_p+75",
+   "yaw_deg": 168.75,
+   "pitch_deg": 75,
+   "type": "transform-derived:yaw-warp-354",
+   "file": "assets/cells354/cells/cell-y168_75_p+75.png",
+   "default_eyes": "all-white NO PUPILS",
+   "source": "warp +11.25deg from y157.5 p+75 (transform-derived:pitch-extrapolation+diagonal-yaw)"
+  },
+  {
+   "id": "y180.0_p+75",
+   "yaw_deg": 180.0,
+   "pitch_deg": 75,
+   "type": "transform-derived:pitch-extrapolation",
+   "file": "assets/cells354/cells/cell-y180_0_p+75.png",
+   "default_eyes": "all-white NO PUPILS",
+   "source": "warp extrapolation from p+60 cell (no source art at p+75 this yaw)"
+  },
+  {
+   "id": "y191.25_p+75",
+   "yaw_deg": 191.25,
+   "pitch_deg": 75,
+   "type": "transform-derived:yaw-warp-354",
+   "file": "assets/cells354/cells/cell-y191_25_p+75.png",
+   "default_eyes": "all-white NO PUPILS",
+   "source": "warp +11.25deg from y180.0 p+75 (transform-derived:pitch-extrapolation)"
+  },
+  {
+   "id": "y202.5_p+75",
+   "yaw_deg": 202.5,
+   "pitch_deg": 75,
+   "type": "transform-derived:pitch-extrapolation+diagonal-yaw",
+   "file": "assets/cells354/cells/cell-y202_5_p+75.png",
+   "default_eyes": "all-white NO PUPILS",
+   "source": "warp extrapolation from p+60 cell (no source art at p+75 this yaw)"
+  },
+  {
+   "id": "y213.75_p+75",
+   "yaw_deg": 213.75,
+   "pitch_deg": 75,
+   "type": "transform-derived:yaw-warp-354",
+   "file": "assets/cells354/cells/cell-y213_75_p+75.png",
+   "default_eyes": "all-white NO PUPILS",
+   "source": "warp +11.25deg from y202.5 p+75 (transform-derived:pitch-extrapolation+diagonal-yaw)"
+  },
+  {
+   "id": "y225.0_p+75",
+   "yaw_deg": 225.0,
+   "pitch_deg": 75,
+   "type": "transform-derived:pitch-extrapolation",
+   "file": "assets/cells354/cells/cell-y225_0_p+75.png",
+   "default_eyes": "all-white NO PUPILS",
+   "source": "warp extrapolation from p+60 cell (no source art at p+75 this yaw)"
+  },
+  {
+   "id": "y236.25_p+75",
+   "yaw_deg": 236.25,
+   "pitch_deg": 75,
+   "type": "transform-derived:yaw-warp-354",
+   "file": "assets/cells354/cells/cell-y236_25_p+75.png",
+   "default_eyes": "all-white NO PUPILS",
+   "source": "warp +11.25deg from y225.0 p+75 (transform-derived:pitch-extrapolation)"
+  },
+  {
+   "id": "y247.5_p+75",
+   "yaw_deg": 247.5,
+   "pitch_deg": 75,
+   "type": "transform-derived:pitch-extrapolation+diagonal-yaw",
+   "file": "assets/cells354/cells/cell-y247_5_p+75.png",
+   "default_eyes": "all-white NO PUPILS",
+   "source": "warp extrapolation from p+60 cell (no source art at p+75 this yaw)"
+  },
+  {
+   "id": "y258.75_p+75",
+   "yaw_deg": 258.75,
+   "pitch_deg": 75,
+   "type": "transform-derived:yaw-warp-354",
+   "file": "assets/cells354/cells/cell-y258_75_p+75.png",
+   "default_eyes": "all-white NO PUPILS",
+   "source": "warp +11.25deg from y247.5 p+75 (transform-derived:pitch-extrapolation+diagonal-yaw)"
+  },
+  {
+   "id": "y270.0_p+75",
+   "yaw_deg": 270.0,
+   "pitch_deg": 75,
+   "type": "transform-derived:pitch-extrapolation",
+   "file": "assets/cells354/cells/cell-y270_0_p+75.png",
+   "default_eyes": "all-white NO PUPILS",
+   "source": "warp extrapolation from p+60 cell (no source art at p+75 this yaw)"
+  },
+  {
+   "id": "y281.25_p+75",
+   "yaw_deg": 281.25,
+   "pitch_deg": 75,
+   "type": "transform-derived:yaw-warp-354",
+   "file": "assets/cells354/cells/cell-y281_25_p+75.png",
+   "default_eyes": "all-white NO PUPILS",
+   "source": "warp +11.25deg from y270.0 p+75 (transform-derived:pitch-extrapolation)"
+  },
+  {
+   "id": "y292.5_p+75",
+   "yaw_deg": 292.5,
+   "pitch_deg": 75,
+   "type": "transform-derived:pitch-extrapolation+diagonal-yaw",
+   "file": "assets/cells354/cells/cell-y292_5_p+75.png",
+   "default_eyes": "all-white NO PUPILS",
+   "source": "warp extrapolation from p+60 cell (no source art at p+75 this yaw)"
+  },
+  {
+   "id": "y303.75_p+75",
+   "yaw_deg": 303.75,
+   "pitch_deg": 75,
+   "type": "transform-derived:yaw-warp-354",
+   "file": "assets/cells354/cells/cell-y303_75_p+75.png",
+   "default_eyes": "all-white NO PUPILS",
+   "source": "warp +11.25deg from y292.5 p+75 (transform-derived:pitch-extrapolation+diagonal-yaw)"
+  },
+  {
+   "id": "y315.0_p+75",
+   "yaw_deg": 315.0,
+   "pitch_deg": 75,
+   "type": "transform-derived:pitch-extrapolation",
+   "file": "assets/cells354/cells/cell-y315_0_p+75.png",
+   "default_eyes": "all-white NO PUPILS",
+   "source": "warp extrapolation from p+60 cell (no source art at p+75 this yaw)"
+  },
+  {
+   "id": "y326.25_p+75",
+   "yaw_deg": 326.25,
+   "pitch_deg": 75,
+   "type": "transform-derived:yaw-warp-354",
+   "file": "assets/cells354/cells/cell-y326_25_p+75.png",
+   "default_eyes": "all-white NO PUPILS",
+   "source": "warp +11.25deg from y315.0 p+75 (transform-derived:pitch-extrapolation)"
+  },
+  {
+   "id": "y337.5_p+75",
+   "yaw_deg": 337.5,
+   "pitch_deg": 75,
+   "type": "transform-derived:pitch-extrapolation+diagonal-yaw",
+   "file": "assets/cells354/cells/cell-y337_5_p+75.png",
+   "default_eyes": "all-white NO PUPILS",
+   "source": "warp extrapolation from p+60 cell (no source art at p+75 this yaw)"
+  },
+  {
+   "id": "y348.75_p+75",
+   "yaw_deg": 348.75,
+   "pitch_deg": 75,
+   "type": "transform-derived:yaw-warp-354",
+   "file": "assets/cells354/cells/cell-y348_75_p+75.png",
+   "default_eyes": "all-white NO PUPILS",
+   "source": "warp -11.25deg from y0.0 p+75 (generated-drawn-key)"
+  },
+  {
+   "id": "y0.0_p+60",
+   "yaw_deg": 0.0,
+   "pitch_deg": 60,
+   "type": "source-art",
+   "file": "assets/cells354/cells/cell-y0_0_p+60.png",
+   "default_eyes": "all-white NO PUPILS",
+   "source": "production/universal-rig-8dir/spherical-40-dec20/cape-jones/cells (8x5)"
+  },
+  {
+   "id": "y11.25_p+60",
+   "yaw_deg": 11.25,
+   "pitch_deg": 60,
+   "type": "transform-derived:yaw-warp-354",
+   "file": "assets/cells354/cells/cell-y11_25_p+60.png",
+   "default_eyes": "all-white NO PUPILS",
+   "source": "warp +11.25deg from y0.0 p+60 (source-art)"
+  },
+  {
+   "id": "y22.5_p+60",
+   "yaw_deg": 22.5,
+   "pitch_deg": 60,
+   "type": "transform-derived:diagonal-yaw-warp",
+   "file": "assets/cells354/cells/cell-y22_5_p+60.png",
+   "default_eyes": "all-white NO PUPILS",
+   "source": "interpolation between real neighbouring source cells"
+  },
+  {
+   "id": "y33.75_p+60",
+   "yaw_deg": 33.75,
+   "pitch_deg": 60,
+   "type": "transform-derived:yaw-warp-354",
+   "file": "assets/cells354/cells/cell-y33_75_p+60.png",
+   "default_eyes": "all-white NO PUPILS",
+   "source": "warp +11.25deg from y22.5 p+60 (transform-derived:diagonal-yaw-warp)"
+  },
+  {
+   "id": "y45.0_p+60",
+   "yaw_deg": 45.0,
+   "pitch_deg": 60,
+   "type": "source-art",
+   "file": "assets/cells354/cells/cell-y45_0_p+60.png",
+   "default_eyes": "all-white NO PUPILS",
+   "source": "production/universal-rig-8dir/spherical-40-dec20/cape-jones/cells (8x5)"
+  },
+  {
+   "id": "y56.25_p+60",
+   "yaw_deg": 56.25,
+   "pitch_deg": 60,
+   "type": "transform-derived:yaw-warp-354",
+   "file": "assets/cells354/cells/cell-y56_25_p+60.png",
+   "default_eyes": "all-white NO PUPILS",
+   "source": "warp +11.25deg from y45.0 p+60 (source-art)"
+  },
+  {
+   "id": "y67.5_p+60",
+   "yaw_deg": 67.5,
+   "pitch_deg": 60,
+   "type": "transform-derived:diagonal-yaw-warp",
+   "file": "assets/cells354/cells/cell-y67_5_p+60.png",
+   "default_eyes": "all-white NO PUPILS",
+   "source": "interpolation between real neighbouring source cells"
+  },
+  {
+   "id": "y78.75_p+60",
+   "yaw_deg": 78.75,
+   "pitch_deg": 60,
+   "type": "transform-derived:yaw-warp-354",
+   "file": "assets/cells354/cells/cell-y78_75_p+60.png",
+   "default_eyes": "all-white NO PUPILS",
+   "source": "warp +11.25deg from y67.5 p+60 (transform-derived:diagonal-yaw-warp)"
+  },
+  {
+   "id": "y90.0_p+60",
+   "yaw_deg": 90.0,
+   "pitch_deg": 60,
+   "type": "source-art",
+   "file": "assets/cells354/cells/cell-y90_0_p+60.png",
+   "default_eyes": "all-white NO PUPILS",
+   "source": "production/universal-rig-8dir/spherical-40-dec20/cape-jones/cells (8x5)"
+  },
+  {
+   "id": "y101.25_p+60",
+   "yaw_deg": 101.25,
+   "pitch_deg": 60,
+   "type": "transform-derived:yaw-warp-354",
+   "file": "assets/cells354/cells/cell-y101_25_p+60.png",
+   "default_eyes": "all-white NO PUPILS",
+   "source": "warp +11.25deg from y90.0 p+60 (source-art)"
+  },
+  {
+   "id": "y112.5_p+60",
+   "yaw_deg": 112.5,
+   "pitch_deg": 60,
+   "type": "transform-derived:diagonal-yaw-warp",
+   "file": "assets/cells354/cells/cell-y112_5_p+60.png",
+   "default_eyes": "all-white NO PUPILS",
+   "source": "interpolation between real neighbouring source cells"
+  },
+  {
+   "id": "y123.75_p+60",
+   "yaw_deg": 123.75,
+   "pitch_deg": 60,
+   "type": "transform-derived:yaw-warp-354",
+   "file": "assets/cells354/cells/cell-y123_75_p+60.png",
+   "default_eyes": "all-white NO PUPILS",
+   "source": "warp +11.25deg from y112.5 p+60 (transform-derived:diagonal-yaw-warp)"
+  },
+  {
+   "id": "y135.0_p+60",
+   "yaw_deg": 135.0,
+   "pitch_deg": 60,
+   "type": "source-art",
+   "file": "assets/cells354/cells/cell-y135_0_p+60.png",
+   "default_eyes": "all-white NO PUPILS",
+   "source": "production/universal-rig-8dir/spherical-40-dec20/cape-jones/cells (8x5)"
+  },
+  {
+   "id": "y146.25_p+60",
+   "yaw_deg": 146.25,
+   "pitch_deg": 60,
+   "type": "transform-derived:yaw-warp-354",
+   "file": "assets/cells354/cells/cell-y146_25_p+60.png",
+   "default_eyes": "all-white NO PUPILS",
+   "source": "warp +11.25deg from y135.0 p+60 (source-art)"
+  },
+  {
+   "id": "y157.5_p+60",
+   "yaw_deg": 157.5,
+   "pitch_deg": 60,
+   "type": "transform-derived:diagonal-yaw-warp",
+   "file": "assets/cells354/cells/cell-y157_5_p+60.png",
+   "default_eyes": "all-white NO PUPILS",
+   "source": "interpolation between real neighbouring source cells"
+  },
+  {
+   "id": "y168.75_p+60",
+   "yaw_deg": 168.75,
+   "pitch_deg": 60,
+   "type": "transform-derived:yaw-warp-354",
+   "file": "assets/cells354/cells/cell-y168_75_p+60.png",
+   "default_eyes": "all-white NO PUPILS",
+   "source": "warp +11.25deg from y157.5 p+60 (transform-derived:diagonal-yaw-warp)"
+  },
+  {
+   "id": "y180.0_p+60",
+   "yaw_deg": 180.0,
+   "pitch_deg": 60,
+   "type": "source-art",
+   "file": "assets/cells354/cells/cell-y180_0_p+60.png",
+   "default_eyes": "all-white NO PUPILS",
+   "source": "production/universal-rig-8dir/spherical-40-dec20/cape-jones/cells (8x5)"
+  },
+  {
+   "id": "y191.25_p+60",
+   "yaw_deg": 191.25,
+   "pitch_deg": 60,
+   "type": "transform-derived:yaw-warp-354",
+   "file": "assets/cells354/cells/cell-y191_25_p+60.png",
+   "default_eyes": "all-white NO PUPILS",
+   "source": "warp +11.25deg from y180.0 p+60 (source-art)"
+  },
+  {
+   "id": "y202.5_p+60",
+   "yaw_deg": 202.5,
+   "pitch_deg": 60,
+   "type": "transform-derived:diagonal-yaw-warp",
+   "file": "assets/cells354/cells/cell-y202_5_p+60.png",
+   "default_eyes": "all-white NO PUPILS",
+   "source": "interpolation between real neighbouring source cells"
+  },
+  {
+   "id": "y213.75_p+60",
+   "yaw_deg": 213.75,
+   "pitch_deg": 60,
+   "type": "transform-derived:yaw-warp-354",
+   "file": "assets/cells354/cells/cell-y213_75_p+60.png",
+   "default_eyes": "all-white NO PUPILS",
+   "source": "warp +11.25deg from y202.5 p+60 (transform-derived:diagonal-yaw-warp)"
+  },
+  {
+   "id": "y225.0_p+60",
+   "yaw_deg": 225.0,
+   "pitch_deg": 60,
+   "type": "source-art",
+   "file": "assets/cells354/cells/cell-y225_0_p+60.png",
+   "default_eyes": "all-white NO PUPILS",
+   "source": "production/universal-rig-8dir/spherical-40-dec20/cape-jones/cells (8x5)"
+  },
+  {
+   "id": "y236.25_p+60",
+   "yaw_deg": 236.25,
+   "pitch_deg": 60,
+   "type": "transform-derived:yaw-warp-354",
+   "file": "assets/cells354/cells/cell-y236_25_p+60.png",
+   "default_eyes": "all-white NO PUPILS",
+   "source": "warp +11.25deg from y225.0 p+60 (source-art)"
+  },
+  {
+   "id": "y247.5_p+60",
+   "yaw_deg": 247.5,
+   "pitch_deg": 60,
+   "type": "transform-derived:diagonal-yaw-warp",
+   "file": "assets/cells354/cells/cell-y247_5_p+60.png",
+   "default_eyes": "all-white NO PUPILS",
+   "source": "interpolation between real neighbouring source cells"
+  },
+  {
+   "id": "y258.75_p+60",
+   "yaw_deg": 258.75,
+   "pitch_deg": 60,
+   "type": "transform-derived:yaw-warp-354",
+   "file": "assets/cells354/cells/cell-y258_75_p+60.png",
+   "default_eyes": "all-white NO PUPILS",
+   "source": "warp +11.25deg from y247.5 p+60 (transform-derived:diagonal-yaw-warp)"
+  },
+  {
+   "id": "y270.0_p+60",
+   "yaw_deg": 270.0,
+   "pitch_deg": 60,
+   "type": "source-art",
+   "file": "assets/cells354/cells/cell-y270_0_p+60.png",
+   "default_eyes": "all-white NO PUPILS",
+   "source": "production/universal-rig-8dir/spherical-40-dec20/cape-jones/cells (8x5)"
+  },
+  {
+   "id": "y281.25_p+60",
+   "yaw_deg": 281.25,
+   "pitch_deg": 60,
+   "type": "transform-derived:yaw-warp-354",
+   "file": "assets/cells354/cells/cell-y281_25_p+60.png",
+   "default_eyes": "all-white NO PUPILS",
+   "source": "warp +11.25deg from y270.0 p+60 (source-art)"
+  },
+  {
+   "id": "y292.5_p+60",
+   "yaw_deg": 292.5,
+   "pitch_deg": 60,
+   "type": "transform-derived:diagonal-yaw-warp",
+   "file": "assets/cells354/cells/cell-y292_5_p+60.png",
+   "default_eyes": "all-white NO PUPILS",
+   "source": "interpolation between real neighbouring source cells"
+  },
+  {
+   "id": "y303.75_p+60",
+   "yaw_deg": 303.75,
+   "pitch_deg": 60,
+   "type": "transform-derived:yaw-warp-354",
+   "file": "assets/cells354/cells/cell-y303_75_p+60.png",
+   "default_eyes": "all-white NO PUPILS",
+   "source": "warp +11.25deg from y292.5 p+60 (transform-derived:diagonal-yaw-warp)"
+  },
+  {
+   "id": "y315.0_p+60",
+   "yaw_deg": 315.0,
+   "pitch_deg": 60,
+   "type": "source-art",
+   "file": "assets/cells354/cells/cell-y315_0_p+60.png",
+   "default_eyes": "all-white NO PUPILS",
+   "source": "production/universal-rig-8dir/spherical-40-dec20/cape-jones/cells (8x5)"
+  },
+  {
+   "id": "y326.25_p+60",
+   "yaw_deg": 326.25,
+   "pitch_deg": 60,
+   "type": "transform-derived:yaw-warp-354",
+   "file": "assets/cells354/cells/cell-y326_25_p+60.png",
+   "default_eyes": "all-white NO PUPILS",
+   "source": "warp +11.25deg from y315.0 p+60 (source-art)"
+  },
+  {
+   "id": "y337.5_p+60",
+   "yaw_deg": 337.5,
+   "pitch_deg": 60,
+   "type": "transform-derived:diagonal-yaw-warp",
+   "file": "assets/cells354/cells/cell-y337_5_p+60.png",
+   "default_eyes": "all-white NO PUPILS",
+   "source": "interpolation between real neighbouring source cells"
+  },
+  {
+   "id": "y348.75_p+60",
+   "yaw_deg": 348.75,
+   "pitch_deg": 60,
+   "type": "transform-derived:yaw-warp-354",
+   "file": "assets/cells354/cells/cell-y348_75_p+60.png",
+   "default_eyes": "all-white NO PUPILS",
+   "source": "warp -11.25deg from y0.0 p+60 (source-art)"
+  },
+  {
+   "id": "y0.0_p+45",
+   "yaw_deg": 0.0,
+   "pitch_deg": 45,
+   "type": "transform-derived:pitch-interp",
+   "file": "assets/cells354/cells/cell-y0_0_p+45.png",
+   "default_eyes": "all-white NO PUPILS",
+   "source": "interpolation between real neighbouring source cells"
+  },
+  {
+   "id": "y11.25_p+45",
+   "yaw_deg": 11.25,
+   "pitch_deg": 45,
+   "type": "transform-derived:yaw-warp-354",
+   "file": "assets/cells354/cells/cell-y11_25_p+45.png",
+   "default_eyes": "all-white NO PUPILS",
+   "source": "warp +11.25deg from y0.0 p+45 (transform-derived:pitch-interp)"
+  },
+  {
+   "id": "y22.5_p+45",
+   "yaw_deg": 22.5,
+   "pitch_deg": 45,
+   "type": "transform-derived:diagonal-yaw+pitch-interp",
+   "file": "assets/cells354/cells/cell-y22_5_p+45.png",
+   "default_eyes": "all-white NO PUPILS",
+   "source": "interpolation between real neighbouring source cells"
+  },
+  {
+   "id": "y33.75_p+45",
+   "yaw_deg": 33.75,
+   "pitch_deg": 45,
+   "type": "transform-derived:yaw-warp-354",
+   "file": "assets/cells354/cells/cell-y33_75_p+45.png",
+   "default_eyes": "all-white NO PUPILS",
+   "source": "warp +11.25deg from y22.5 p+45 (transform-derived:diagonal-yaw+pitch-interp)"
+  },
+  {
+   "id": "y45.0_p+45",
+   "yaw_deg": 45.0,
+   "pitch_deg": 45,
+   "type": "transform-derived:pitch-interp",
+   "file": "assets/cells354/cells/cell-y45_0_p+45.png",
+   "default_eyes": "all-white NO PUPILS",
+   "source": "interpolation between real neighbouring source cells"
+  },
+  {
+   "id": "y56.25_p+45",
+   "yaw_deg": 56.25,
+   "pitch_deg": 45,
+   "type": "transform-derived:yaw-warp-354",
+   "file": "assets/cells354/cells/cell-y56_25_p+45.png",
+   "default_eyes": "all-white NO PUPILS",
+   "source": "warp +11.25deg from y45.0 p+45 (transform-derived:pitch-interp)"
+  },
+  {
+   "id": "y67.5_p+45",
+   "yaw_deg": 67.5,
+   "pitch_deg": 45,
+   "type": "transform-derived:diagonal-yaw+pitch-interp",
+   "file": "assets/cells354/cells/cell-y67_5_p+45.png",
+   "default_eyes": "all-white NO PUPILS",
+   "source": "interpolation between real neighbouring source cells"
+  },
+  {
+   "id": "y78.75_p+45",
+   "yaw_deg": 78.75,
+   "pitch_deg": 45,
+   "type": "transform-derived:yaw-warp-354",
+   "file": "assets/cells354/cells/cell-y78_75_p+45.png",
+   "default_eyes": "all-white NO PUPILS",
+   "source": "warp +11.25deg from y67.5 p+45 (transform-derived:diagonal-yaw+pitch-interp)"
+  },
+  {
+   "id": "y90.0_p+45",
+   "yaw_deg": 90.0,
+   "pitch_deg": 45,
+   "type": "transform-derived:pitch-interp",
+   "file": "assets/cells354/cells/cell-y90_0_p+45.png",
+   "default_eyes": "all-white NO PUPILS",
+   "source": "interpolation between real neighbouring source cells"
+  },
+  {
+   "id": "y101.25_p+45",
+   "yaw_deg": 101.25,
+   "pitch_deg": 45,
+   "type": "transform-derived:yaw-warp-354",
+   "file": "assets/cells354/cells/cell-y101_25_p+45.png",
+   "default_eyes": "all-white NO PUPILS",
+   "source": "warp +11.25deg from y90.0 p+45 (transform-derived:pitch-interp)"
+  },
+  {
+   "id": "y112.5_p+45",
+   "yaw_deg": 112.5,
+   "pitch_deg": 45,
+   "type": "transform-derived:diagonal-yaw+pitch-interp",
+   "file": "assets/cells354/cells/cell-y112_5_p+45.png",
+   "default_eyes": "all-white NO PUPILS",
+   "source": "interpolation between real neighbouring source cells"
+  },
+  {
+   "id": "y123.75_p+45",
+   "yaw_deg": 123.75,
+   "pitch_deg": 45,
+   "type": "transform-derived:yaw-warp-354",
+   "file": "assets/cells354/cells/cell-y123_75_p+45.png",
+   "default_eyes": "all-white NO PUPILS",
+   "source": "warp +11.25deg from y112.5 p+45 (transform-derived:diagonal-yaw+pitch-interp)"
+  },
+  {
+   "id": "y135.0_p+45",
+   "yaw_deg": 135.0,
+   "pitch_deg": 45,
+   "type": "transform-derived:pitch-interp",
+   "file": "assets/cells354/cells/cell-y135_0_p+45.png",
+   "default_eyes": "all-white NO PUPILS",
+   "source": "interpolation between real neighbouring source cells"
+  },
+  {
+   "id": "y146.25_p+45",
+   "yaw_deg": 146.25,
+   "pitch_deg": 45,
+   "type": "transform-derived:yaw-warp-354",
+   "file": "assets/cells354/cells/cell-y146_25_p+45.png",
+   "default_eyes": "all-white NO PUPILS",
+   "source": "warp +11.25deg from y135.0 p+45 (transform-derived:pitch-interp)"
+  },
+  {
+   "id": "y157.5_p+45",
+   "yaw_deg": 157.5,
+   "pitch_deg": 45,
+   "type": "transform-derived:diagonal-yaw+pitch-interp",
+   "file": "assets/cells354/cells/cell-y157_5_p+45.png",
+   "default_eyes": "all-white NO PUPILS",
+   "source": "interpolation between real neighbouring source cells"
+  },
+  {
+   "id": "y168.75_p+45",
+   "yaw_deg": 168.75,
+   "pitch_deg": 45,
+   "type": "transform-derived:yaw-warp-354",
+   "file": "assets/cells354/cells/cell-y168_75_p+45.png",
+   "default_eyes": "all-white NO PUPILS",
+   "source": "warp +11.25deg from y157.5 p+45 (transform-derived:diagonal-yaw+pitch-interp)"
+  },
+  {
+   "id": "y180.0_p+45",
+   "yaw_deg": 180.0,
+   "pitch_deg": 45,
+   "type": "transform-derived:pitch-interp",
+   "file": "assets/cells354/cells/cell-y180_0_p+45.png",
+   "default_eyes": "all-white NO PUPILS",
+   "source": "interpolation between real neighbouring source cells"
+  },
+  {
+   "id": "y191.25_p+45",
+   "yaw_deg": 191.25,
+   "pitch_deg": 45,
+   "type": "transform-derived:yaw-warp-354",
+   "file": "assets/cells354/cells/cell-y191_25_p+45.png",
+   "default_eyes": "all-white NO PUPILS",
+   "source": "warp +11.25deg from y180.0 p+45 (transform-derived:pitch-interp)"
+  },
+  {
+   "id": "y202.5_p+45",
+   "yaw_deg": 202.5,
+   "pitch_deg": 45,
+   "type": "transform-derived:diagonal-yaw+pitch-interp",
+   "file": "assets/cells354/cells/cell-y202_5_p+45.png",
+   "default_eyes": "all-white NO PUPILS",
+   "source": "interpolation between real neighbouring source cells"
+  },
+  {
+   "id": "y213.75_p+45",
+   "yaw_deg": 213.75,
+   "pitch_deg": 45,
+   "type": "transform-derived:yaw-warp-354",
+   "file": "assets/cells354/cells/cell-y213_75_p+45.png",
+   "default_eyes": "all-white NO PUPILS",
+   "source": "warp +11.25deg from y202.5 p+45 (transform-derived:diagonal-yaw+pitch-interp)"
+  },
+  {
+   "id": "y225.0_p+45",
+   "yaw_deg": 225.0,
+   "pitch_deg": 45,
+   "type": "transform-derived:pitch-interp",
+   "file": "assets/cells354/cells/cell-y225_0_p+45.png",
+   "default_eyes": "all-white NO PUPILS",
+   "source": "interpolation between real neighbouring source cells"
+  },
+  {
+   "id": "y236.25_p+45",
+   "yaw_deg": 236.25,
+   "pitch_deg": 45,
+   "type": "transform-derived:yaw-warp-354",
+   "file": "assets/cells354/cells/cell-y236_25_p+45.png",
+   "default_eyes": "all-white NO PUPILS",
+   "source": "warp +11.25deg from y225.0 p+45 (transform-derived:pitch-interp)"
+  },
+  {
+   "id": "y247.5_p+45",
+   "yaw_deg": 247.5,
+   "pitch_deg": 45,
+   "type": "transform-derived:diagonal-yaw+pitch-interp",
+   "file": "assets/cells354/cells/cell-y247_5_p+45.png",
+   "default_eyes": "all-white NO PUPILS",
+   "source": "interpolation between real neighbouring source cells"
+  },
+  {
+   "id": "y258.75_p+45",
+   "yaw_deg": 258.75,
+   "pitch_deg": 45,
+   "type": "transform-derived:yaw-warp-354",
+   "file": "assets/cells354/cells/cell-y258_75_p+45.png",
+   "default_eyes": "all-white NO PUPILS",
+   "source": "warp +11.25deg from y247.5 p+45 (transform-derived:diagonal-yaw+pitch-interp)"
+  },
+  {
+   "id": "y270.0_p+45",
+   "yaw_deg": 270.0,
+   "pitch_deg": 45,
+   "type": "transform-derived:pitch-interp",
+   "file": "assets/cells354/cells/cell-y270_0_p+45.png",
+   "default_eyes": "all-white NO PUPILS",
+   "source": "interpolation between real neighbouring source cells"
+  },
+  {
+   "id": "y281.25_p+45",
+   "yaw_deg": 281.25,
+   "pitch_deg": 45,
+   "type": "transform-derived:yaw-warp-354",
+   "file": "assets/cells354/cells/cell-y281_25_p+45.png",
+   "default_eyes": "all-white NO PUPILS",
+   "source": "warp +11.25deg from y270.0 p+45 (transform-derived:pitch-interp)"
+  },
+  {
+   "id": "y292.5_p+45",
+   "yaw_deg": 292.5,
+   "pitch_deg": 45,
+   "type": "transform-derived:diagonal-yaw+pitch-interp",
+   "file": "assets/cells354/cells/cell-y292_5_p+45.png",
+   "default_eyes": "all-white NO PUPILS",
+   "source": "interpolation between real neighbouring source cells"
+  },
+  {
+   "id": "y303.75_p+45",
+   "yaw_deg": 303.75,
+   "pitch_deg": 45,
+   "type": "transform-derived:yaw-warp-354",
+   "file": "assets/cells354/cells/cell-y303_75_p+45.png",
+   "default_eyes": "all-white NO PUPILS",
+   "source": "warp +11.25deg from y292.5 p+45 (transform-derived:diagonal-yaw+pitch-interp)"
+  },
+  {
+   "id": "y315.0_p+45",
+   "yaw_deg": 315.0,
+   "pitch_deg": 45,
+   "type": "transform-derived:pitch-interp",
+   "file": "assets/cells354/cells/cell-y315_0_p+45.png",
+   "default_eyes": "all-white NO PUPILS",
+   "source": "interpolation between real neighbouring source cells"
+  },
+  {
+   "id": "y326.25_p+45",
+   "yaw_deg": 326.25,
+   "pitch_deg": 45,
+   "type": "transform-derived:yaw-warp-354",
+   "file": "assets/cells354/cells/cell-y326_25_p+45.png",
+   "default_eyes": "all-white NO PUPILS",
+   "source": "warp +11.25deg from y315.0 p+45 (transform-derived:pitch-interp)"
+  },
+  {
+   "id": "y337.5_p+45",
+   "yaw_deg": 337.5,
+   "pitch_deg": 45,
+   "type": "transform-derived:diagonal-yaw+pitch-interp",
+   "file": "assets/cells354/cells/cell-y337_5_p+45.png",
+   "default_eyes": "all-white NO PUPILS",
+   "source": "interpolation between real neighbouring source cells"
+  },
+  {
+   "id": "y348.75_p+45",
+   "yaw_deg": 348.75,
+   "pitch_deg": 45,
+   "type": "transform-derived:yaw-warp-354",
+   "file": "assets/cells354/cells/cell-y348_75_p+45.png",
+   "default_eyes": "all-white NO PUPILS",
+   "source": "warp -11.25deg from y0.0 p+45 (transform-derived:pitch-interp)"
+  },
+  {
+   "id": "y0.0_p+30",
+   "yaw_deg": 0.0,
+   "pitch_deg": 30,
+   "type": "source-art",
+   "file": "assets/cells354/cells/cell-y0_0_p+30.png",
+   "default_eyes": "all-white NO PUPILS",
+   "source": "production/universal-rig-8dir/spherical-40-dec20/cape-jones/cells (8x5)"
+  },
+  {
+   "id": "y11.25_p+30",
+   "yaw_deg": 11.25,
+   "pitch_deg": 30,
+   "type": "transform-derived:yaw-warp-354",
+   "file": "assets/cells354/cells/cell-y11_25_p+30.png",
+   "default_eyes": "all-white NO PUPILS",
+   "source": "warp +11.25deg from y0.0 p+30 (source-art)"
+  },
+  {
+   "id": "y22.5_p+30",
+   "yaw_deg": 22.5,
+   "pitch_deg": 30,
+   "type": "transform-derived:diagonal-yaw-warp",
+   "file": "assets/cells354/cells/cell-y22_5_p+30.png",
+   "default_eyes": "all-white NO PUPILS",
+   "source": "interpolation between real neighbouring source cells"
+  },
+  {
+   "id": "y33.75_p+30",
+   "yaw_deg": 33.75,
+   "pitch_deg": 30,
+   "type": "transform-derived:yaw-warp-354",
+   "file": "assets/cells354/cells/cell-y33_75_p+30.png",
+   "default_eyes": "all-white NO PUPILS",
+   "source": "warp +11.25deg from y22.5 p+30 (transform-derived:diagonal-yaw-warp)"
+  },
+  {
+   "id": "y45.0_p+30",
+   "yaw_deg": 45.0,
+   "pitch_deg": 30,
+   "type": "source-art",
+   "file": "assets/cells354/cells/cell-y45_0_p+30.png",
+   "default_eyes": "all-white NO PUPILS",
+   "source": "production/universal-rig-8dir/spherical-40-dec20/cape-jones/cells (8x5)"
+  },
+  {
+   "id": "y56.25_p+30",
+   "yaw_deg": 56.25,
+   "pitch_deg": 30,
+   "type": "transform-derived:yaw-warp-354",
+   "file": "assets/cells354/cells/cell-y56_25_p+30.png",
+   "default_eyes": "all-white NO PUPILS",
+   "source": "warp +11.25deg from y45.0 p+30 (source-art)"
+  },
+  {
+   "id": "y67.5_p+30",
+   "yaw_deg": 67.5,
+   "pitch_deg": 30,
+   "type": "transform-derived:diagonal-yaw-warp",
+   "file": "assets/cells354/cells/cell-y67_5_p+30.png",
+   "default_eyes": "all-white NO PUPILS",
+   "source": "interpolation between real neighbouring source cells"
+  },
+  {
+   "id": "y78.75_p+30",
+   "yaw_deg": 78.75,
+   "pitch_deg": 30,
+   "type": "transform-derived:yaw-warp-354",
+   "file": "assets/cells354/cells/cell-y78_75_p+30.png",
+   "default_eyes": "all-white NO PUPILS",
+   "source": "warp +11.25deg from y67.5 p+30 (transform-derived:diagonal-yaw-warp)"
+  },
+  {
+   "id": "y90.0_p+30",
+   "yaw_deg": 90.0,
+   "pitch_deg": 30,
+   "type": "source-art",
+   "file": "assets/cells354/cells/cell-y90_0_p+30.png",
+   "default_eyes": "all-white NO PUPILS",
+   "source": "production/universal-rig-8dir/spherical-40-dec20/cape-jones/cells (8x5)"
+  },
+  {
+   "id": "y101.25_p+30",
+   "yaw_deg": 101.25,
+   "pitch_deg": 30,
+   "type": "transform-derived:yaw-warp-354",
+   "file": "assets/cells354/cells/cell-y101_25_p+30.png",
+   "default_eyes": "all-white NO PUPILS",
+   "source": "warp +11.25deg from y90.0 p+30 (source-art)"
+  },
+  {
+   "id": "y112.5_p+30",
+   "yaw_deg": 112.5,
+   "pitch_deg": 30,
+   "type": "transform-derived:diagonal-yaw-warp",
+   "file": "assets/cells354/cells/cell-y112_5_p+30.png",
+   "default_eyes": "all-white NO PUPILS",
+   "source": "interpolation between real neighbouring source cells"
+  },
+  {
+   "id": "y123.75_p+30",
+   "yaw_deg": 123.75,
+   "pitch_deg": 30,
+   "type": "transform-derived:yaw-warp-354",
+   "file": "assets/cells354/cells/cell-y123_75_p+30.png",
+   "default_eyes": "all-white NO PUPILS",
+   "source": "warp +11.25deg from y112.5 p+30 (transform-derived:diagonal-yaw-warp)"
+  },
+  {
+   "id": "y135.0_p+30",
+   "yaw_deg": 135.0,
+   "pitch_deg": 30,
+   "type": "source-art",
+   "file": "assets/cells354/cells/cell-y135_0_p+30.png",
+   "default_eyes": "all-white NO PUPILS",
+   "source": "production/universal-rig-8dir/spherical-40-dec20/cape-jones/cells (8x5)"
+  },
+  {
+   "id": "y146.25_p+30",
+   "yaw_deg": 146.25,
+   "pitch_deg": 30,
+   "type": "transform-derived:yaw-warp-354",
+   "file": "assets/cells354/cells/cell-y146_25_p+30.png",
+   "default_eyes": "all-white NO PUPILS",
+   "source": "warp +11.25deg from y135.0 p+30 (source-art)"
+  },
+  {
+   "id": "y157.5_p+30",
+   "yaw_deg": 157.5,
+   "pitch_deg": 30,
+   "type": "transform-derived:diagonal-yaw-warp",
+   "file": "assets/cells354/cells/cell-y157_5_p+30.png",
+   "default_eyes": "all-white NO PUPILS",
+   "source": "interpolation between real neighbouring source cells"
+  },
+  {
+   "id": "y168.75_p+30",
+   "yaw_deg": 168.75,
+   "pitch_deg": 30,
+   "type": "transform-derived:yaw-warp-354",
+   "file": "assets/cells354/cells/cell-y168_75_p+30.png",
+   "default_eyes": "all-white NO PUPILS",
+   "source": "warp +11.25deg from y157.5 p+30 (transform-derived:diagonal-yaw-warp)"
+  },
+  {
+   "id": "y180.0_p+30",
+   "yaw_deg": 180.0,
+   "pitch_deg": 30,
+   "type": "source-art",
+   "file": "assets/cells354/cells/cell-y180_0_p+30.png",
+   "default_eyes": "all-white NO PUPILS",
+   "source": "production/universal-rig-8dir/spherical-40-dec20/cape-jones/cells (8x5)"
+  },
+  {
+   "id": "y191.25_p+30",
+   "yaw_deg": 191.25,
+   "pitch_deg": 30,
+   "type": "transform-derived:yaw-warp-354",
+   "file": "assets/cells354/cells/cell-y191_25_p+30.png",
+   "default_eyes": "all-white NO PUPILS",
+   "source": "warp +11.25deg from y180.0 p+30 (source-art)"
+  },
+  {
+   "id": "y202.5_p+30",
+   "yaw_deg": 202.5,
+   "pitch_deg": 30,
+   "type": "transform-derived:diagonal-yaw-warp",
+   "file": "assets/cells354/cells/cell-y202_5_p+30.png",
+   "default_eyes": "all-white NO PUPILS",
+   "source": "interpolation between real neighbouring source cells"
+  },
+  {
+   "id": "y213.75_p+30",
+   "yaw_deg": 213.75,
+   "pitch_deg": 30,
+   "type": "transform-derived:yaw-warp-354",
+   "file": "assets/cells354/cells/cell-y213_75_p+30.png",
+   "default_eyes": "all-white NO PUPILS",
+   "source": "warp +11.25deg from y202.5 p+30 (transform-derived:diagonal-yaw-warp)"
+  },
+  {
+   "id": "y225.0_p+30",
+   "yaw_deg": 225.0,
+   "pitch_deg": 30,
+   "type": "source-art",
+   "file": "assets/cells354/cells/cell-y225_0_p+30.png",
+   "default_eyes": "all-white NO PUPILS",
+   "source": "production/universal-rig-8dir/spherical-40-dec20/cape-jones/cells (8x5)"
+  },
+  {
+   "id": "y236.25_p+30",
+   "yaw_deg": 236.25,
+   "pitch_deg": 30,
+   "type": "transform-derived:yaw-warp-354",
+   "file": "assets/cells354/cells/cell-y236_25_p+30.png",
+   "default_eyes": "all-white NO PUPILS",
+   "source": "warp +11.25deg from y225.0 p+30 (source-art)"
+  },
+  {
+   "id": "y247.5_p+30",
+   "yaw_deg": 247.5,
+   "pitch_deg": 30,
+   "type": "transform-derived:diagonal-yaw-warp",
+   "file": "assets/cells354/cells/cell-y247_5_p+30.png",
+   "default_eyes": "all-white NO PUPILS",
+   "source": "interpolation between real neighbouring source cells"
+  },
+  {
+   "id": "y258.75_p+30",
+   "yaw_deg": 258.75,
+   "pitch_deg": 30,
+   "type": "transform-derived:yaw-warp-354",
+   "file": "assets/cells354/cells/cell-y258_75_p+30.png",
+   "default_eyes": "all-white NO PUPILS",
+   "source": "warp +11.25deg from y247.5 p+30 (transform-derived:diagonal-yaw-warp)"
+  },
+  {
+   "id": "y270.0_p+30",
+   "yaw_deg": 270.0,
+   "pitch_deg": 30,
+   "type": "source-art",
+   "file": "assets/cells354/cells/cell-y270_0_p+30.png",
+   "default_eyes": "all-white NO PUPILS",
+   "source": "production/universal-rig-8dir/spherical-40-dec20/cape-jones/cells (8x5)"
+  },
+  {
+   "id": "y281.25_p+30",
+   "yaw_deg": 281.25,
+   "pitch_deg": 30,
+   "type": "transform-derived:yaw-warp-354",
+   "file": "assets/cells354/cells/cell-y281_25_p+30.png",
+   "default_eyes": "all-white NO PUPILS",
+   "source": "warp +11.25deg from y270.0 p+30 (source-art)"
+  },
+  {
+   "id": "y292.5_p+30",
+   "yaw_deg": 292.5,
+   "pitch_deg": 30,
+   "type": "transform-derived:diagonal-yaw-warp",
+   "file": "assets/cells354/cells/cell-y292_5_p+30.png",
+   "default_eyes": "all-white NO PUPILS",
+   "source": "interpolation between real neighbouring source cells"
+  },
+  {
+   "id": "y303.75_p+30",
+   "yaw_deg": 303.75,
+   "pitch_deg": 30,
+   "type": "transform-derived:yaw-warp-354",
+   "file": "assets/cells354/cells/cell-y303_75_p+30.png",
+   "default_eyes": "all-white NO PUPILS",
+   "source": "warp +11.25deg from y292.5 p+30 (transform-derived:diagonal-yaw-warp)"
+  },
+  {
+   "id": "y315.0_p+30",
+   "yaw_deg": 315.0,
+   "pitch_deg": 30,
+   "type": "source-art",
+   "file": "assets/cells354/cells/cell-y315_0_p+30.png",
+   "default_eyes": "all-white NO PUPILS",
+   "source": "production/universal-rig-8dir/spherical-40-dec20/cape-jones/cells (8x5)"
+  },
+  {
+   "id": "y326.25_p+30",
+   "yaw_deg": 326.25,
+   "pitch_deg": 30,
+   "type": "transform-derived:yaw-warp-354",
+   "file": "assets/cells354/cells/cell-y326_25_p+30.png",
+   "default_eyes": "all-white NO PUPILS",
+   "source": "warp +11.25deg from y315.0 p+30 (source-art)"
+  },
+  {
+   "id": "y337.5_p+30",
+   "yaw_deg": 337.5,
+   "pitch_deg": 30,
+   "type": "transform-derived:diagonal-yaw-warp",
+   "file": "assets/cells354/cells/cell-y337_5_p+30.png",
+   "default_eyes": "all-white NO PUPILS",
+   "source": "interpolation between real neighbouring source cells"
+  },
+  {
+   "id": "y348.75_p+30",
+   "yaw_deg": 348.75,
+   "pitch_deg": 30,
+   "type": "transform-derived:yaw-warp-354",
+   "file": "assets/cells354/cells/cell-y348_75_p+30.png",
+   "default_eyes": "all-white NO PUPILS",
+   "source": "warp -11.25deg from y0.0 p+30 (source-art)"
+  },
+  {
+   "id": "y0.0_p+15",
+   "yaw_deg": 0.0,
+   "pitch_deg": 15,
+   "type": "transform-derived:pitch-interp",
+   "file": "assets/cells354/cells/cell-y0_0_p+15.png",
+   "default_eyes": "all-white NO PUPILS",
+   "source": "interpolation between real neighbouring source cells"
+  },
+  {
+   "id": "y11.25_p+15",
+   "yaw_deg": 11.25,
+   "pitch_deg": 15,
+   "type": "transform-derived:yaw-warp-354",
+   "file": "assets/cells354/cells/cell-y11_25_p+15.png",
+   "default_eyes": "all-white NO PUPILS",
+   "source": "warp +11.25deg from y0.0 p+15 (transform-derived:pitch-interp)"
+  },
+  {
+   "id": "y22.5_p+15",
+   "yaw_deg": 22.5,
+   "pitch_deg": 15,
+   "type": "transform-derived:diagonal-yaw+pitch-interp",
+   "file": "assets/cells354/cells/cell-y22_5_p+15.png",
+   "default_eyes": "all-white NO PUPILS",
+   "source": "interpolation between real neighbouring source cells"
+  },
+  {
+   "id": "y33.75_p+15",
+   "yaw_deg": 33.75,
+   "pitch_deg": 15,
+   "type": "transform-derived:yaw-warp-354",
+   "file": "assets/cells354/cells/cell-y33_75_p+15.png",
+   "default_eyes": "all-white NO PUPILS",
+   "source": "warp +11.25deg from y22.5 p+15 (transform-derived:diagonal-yaw+pitch-interp)"
+  },
+  {
+   "id": "y45.0_p+15",
+   "yaw_deg": 45.0,
+   "pitch_deg": 15,
+   "type": "transform-derived:pitch-interp",
+   "file": "assets/cells354/cells/cell-y45_0_p+15.png",
+   "default_eyes": "all-white NO PUPILS",
+   "source": "interpolation between real neighbouring source cells"
+  },
+  {
+   "id": "y56.25_p+15",
+   "yaw_deg": 56.25,
+   "pitch_deg": 15,
+   "type": "transform-derived:yaw-warp-354",
+   "file": "assets/cells354/cells/cell-y56_25_p+15.png",
+   "default_eyes": "all-white NO PUPILS",
+   "source": "warp +11.25deg from y45.0 p+15 (transform-derived:pitch-interp)"
+  },
+  {
+   "id": "y67.5_p+15",
+   "yaw_deg": 67.5,
+   "pitch_deg": 15,
+   "type": "transform-derived:diagonal-yaw+pitch-interp",
+   "file": "assets/cells354/cells/cell-y67_5_p+15.png",
+   "default_eyes": "all-white NO PUPILS",
+   "source": "interpolation between real neighbouring source cells"
+  },
+  {
+   "id": "y78.75_p+15",
+   "yaw_deg": 78.75,
+   "pitch_deg": 15,
+   "type": "transform-derived:yaw-warp-354",
+   "file": "assets/cells354/cells/cell-y78_75_p+15.png",
+   "default_eyes": "all-white NO PUPILS",
+   "source": "warp +11.25deg from y67.5 p+15 (transform-derived:diagonal-yaw+pitch-interp)"
+  },
+  {
+   "id": "y90.0_p+15",
+   "yaw_deg": 90.0,
+   "pitch_deg": 15,
+   "type": "transform-derived:pitch-interp",
+   "file": "assets/cells354/cells/cell-y90_0_p+15.png",
+   "default_eyes": "all-white NO PUPILS",
+   "source": "interpolation between real neighbouring source cells"
+  },
+  {
+   "id": "y101.25_p+15",
+   "yaw_deg": 101.25,
+   "pitch_deg": 15,
+   "type": "transform-derived:yaw-warp-354",
+   "file": "assets/cells354/cells/cell-y101_25_p+15.png",
+   "default_eyes": "all-white NO PUPILS",
+   "source": "warp +11.25deg from y90.0 p+15 (transform-derived:pitch-interp)"
+  },
+  {
+   "id": "y112.5_p+15",
+   "yaw_deg": 112.5,
+   "pitch_deg": 15,
+   "type": "transform-derived:diagonal-yaw+pitch-interp",
+   "file": "assets/cells354/cells/cell-y112_5_p+15.png",
+   "default_eyes": "all-white NO PUPILS",
+   "source": "interpolation between real neighbouring source cells"
+  },
+  {
+   "id": "y123.75_p+15",
+   "yaw_deg": 123.75,
+   "pitch_deg": 15,
+   "type": "transform-derived:yaw-warp-354",
+   "file": "assets/cells354/cells/cell-y123_75_p+15.png",
+   "default_eyes": "all-white NO PUPILS",
+   "source": "warp +11.25deg from y112.5 p+15 (transform-derived:diagonal-yaw+pitch-interp)"
+  },
+  {
+   "id": "y135.0_p+15",
+   "yaw_deg": 135.0,
+   "pitch_deg": 15,
+   "type": "transform-derived:pitch-interp",
+   "file": "assets/cells354/cells/cell-y135_0_p+15.png",
+   "default_eyes": "all-white NO PUPILS",
+   "source": "interpolation between real neighbouring source cells"
+  },
+  {
+   "id": "y146.25_p+15",
+   "yaw_deg": 146.25,
+   "pitch_deg": 15,
+   "type": "transform-derived:yaw-warp-354",
+   "file": "assets/cells354/cells/cell-y146_25_p+15.png",
+   "default_eyes": "all-white NO PUPILS",
+   "source": "warp +11.25deg from y135.0 p+15 (transform-derived:pitch-interp)"
+  },
+  {
+   "id": "y157.5_p+15",
+   "yaw_deg": 157.5,
+   "pitch_deg": 15,
+   "type": "transform-derived:diagonal-yaw+pitch-interp",
+   "file": "assets/cells354/cells/cell-y157_5_p+15.png",
+   "default_eyes": "all-white NO PUPILS",
+   "source": "interpolation between real neighbouring source cells"
+  },
+  {
+   "id": "y168.75_p+15",
+   "yaw_deg": 168.75,
+   "pitch_deg": 15,
+   "type": "transform-derived:yaw-warp-354",
+   "file": "assets/cells354/cells/cell-y168_75_p+15.png",
+   "default_eyes": "all-white NO PUPILS",
+   "source": "warp +11.25deg from y157.5 p+15 (transform-derived:diagonal-yaw+pitch-interp)"
+  },
+  {
+   "id": "y180.0_p+15",
+   "yaw_deg": 180.0,
+   "pitch_deg": 15,
+   "type": "transform-derived:pitch-interp",
+   "file": "assets/cells354/cells/cell-y180_0_p+15.png",
+   "default_eyes": "all-white NO PUPILS",
+   "source": "interpolation between real neighbouring source cells"
+  },
+  {
+   "id": "y191.25_p+15",
+   "yaw_deg": 191.25,
+   "pitch_deg": 15,
+   "type": "transform-derived:yaw-warp-354",
+   "file": "assets/cells354/cells/cell-y191_25_p+15.png",
+   "default_eyes": "all-white NO PUPILS",
+   "source": "warp +11.25deg from y180.0 p+15 (transform-derived:pitch-interp)"
+  },
+  {
+   "id": "y202.5_p+15",
+   "yaw_deg": 202.5,
+   "pitch_deg": 15,
+   "type": "transform-derived:diagonal-yaw+pitch-interp",
+   "file": "assets/cells354/cells/cell-y202_5_p+15.png",
+   "default_eyes": "all-white NO PUPILS",
+   "source": "interpolation between real neighbouring source cells"
+  },
+  {
+   "id": "y213.75_p+15",
+   "yaw_deg": 213.75,
+   "pitch_deg": 15,
+   "type": "transform-derived:yaw-warp-354",
+   "file": "assets/cells354/cells/cell-y213_75_p+15.png",
+   "default_eyes": "all-white NO PUPILS",
+   "source": "warp +11.25deg from y202.5 p+15 (transform-derived:diagonal-yaw+pitch-interp)"
+  },
+  {
+   "id": "y225.0_p+15",
+   "yaw_deg": 225.0,
+   "pitch_deg": 15,
+   "type": "transform-derived:pitch-interp",
+   "file": "assets/cells354/cells/cell-y225_0_p+15.png",
+   "default_eyes": "all-white NO PUPILS",
+   "source": "interpolation between real neighbouring source cells"
+  },
+  {
+   "id": "y236.25_p+15",
+   "yaw_deg": 236.25,
+   "pitch_deg": 15,
+   "type": "transform-derived:yaw-warp-354",
+   "file": "assets/cells354/cells/cell-y236_25_p+15.png",
+   "default_eyes": "all-white NO PUPILS",
+   "source": "warp +11.25deg from y225.0 p+15 (transform-derived:pitch-interp)"
+  },
+  {
+   "id": "y247.5_p+15",
+   "yaw_deg": 247.5,
+   "pitch_deg": 15,
+   "type": "transform-derived:diagonal-yaw+pitch-interp",
+   "file": "assets/cells354/cells/cell-y247_5_p+15.png",
+   "default_eyes": "all-white NO PUPILS",
+   "source": "interpolation between real neighbouring source cells"
+  },
+  {
+   "id": "y258.75_p+15",
+   "yaw_deg": 258.75,
+   "pitch_deg": 15,
+   "type": "transform-derived:yaw-warp-354",
+   "file": "assets/cells354/cells/cell-y258_75_p+15.png",
+   "default_eyes": "all-white NO PUPILS",
+   "source": "warp +11.25deg from y247.5 p+15 (transform-derived:diagonal-yaw+pitch-interp)"
+  },
+  {
+   "id": "y270.0_p+15",
+   "yaw_deg": 270.0,
+   "pitch_deg": 15,
+   "type": "transform-derived:pitch-interp",
+   "file": "assets/cells354/cells/cell-y270_0_p+15.png",
+   "default_eyes": "all-white NO PUPILS",
+   "source": "interpolation between real neighbouring source cells"
+  },
+  {
+   "id": "y281.25_p+15",
+   "yaw_deg": 281.25,
+   "pitch_deg": 15,
+   "type": "transform-derived:yaw-warp-354",
+   "file": "assets/cells354/cells/cell-y281_25_p+15.png",
+   "default_eyes": "all-white NO PUPILS",
+   "source": "warp +11.25deg from y270.0 p+15 (transform-derived:pitch-interp)"
+  },
+  {
+   "id": "y292.5_p+15",
+   "yaw_deg": 292.5,
+   "pitch_deg": 15,
+   "type": "transform-derived:diagonal-yaw+pitch-interp",
+   "file": "assets/cells354/cells/cell-y292_5_p+15.png",
+   "default_eyes": "all-white NO PUPILS",
+   "source": "interpolation between real neighbouring source cells"
+  },
+  {
+   "id": "y303.75_p+15",
+   "yaw_deg": 303.75,
+   "pitch_deg": 15,
+   "type": "transform-derived:yaw-warp-354",
+   "file": "assets/cells354/cells/cell-y303_75_p+15.png",
+   "default_eyes": "all-white NO PUPILS",
+   "source": "warp +11.25deg from y292.5 p+15 (transform-derived:diagonal-yaw+pitch-interp)"
+  },
+  {
+   "id": "y315.0_p+15",
+   "yaw_deg": 315.0,
+   "pitch_deg": 15,
+   "type": "transform-derived:pitch-interp",
+   "file": "assets/cells354/cells/cell-y315_0_p+15.png",
+   "default_eyes": "all-white NO PUPILS",
+   "source": "interpolation between real neighbouring source cells"
+  },
+  {
+   "id": "y326.25_p+15",
+   "yaw_deg": 326.25,
+   "pitch_deg": 15,
+   "type": "transform-derived:yaw-warp-354",
+   "file": "assets/cells354/cells/cell-y326_25_p+15.png",
+   "default_eyes": "all-white NO PUPILS",
+   "source": "warp +11.25deg from y315.0 p+15 (transform-derived:pitch-interp)"
+  },
+  {
+   "id": "y337.5_p+15",
+   "yaw_deg": 337.5,
+   "pitch_deg": 15,
+   "type": "transform-derived:diagonal-yaw+pitch-interp",
+   "file": "assets/cells354/cells/cell-y337_5_p+15.png",
+   "default_eyes": "all-white NO PUPILS",
+   "source": "interpolation between real neighbouring source cells"
+  },
+  {
+   "id": "y348.75_p+15",
+   "yaw_deg": 348.75,
+   "pitch_deg": 15,
+   "type": "transform-derived:yaw-warp-354",
+   "file": "assets/cells354/cells/cell-y348_75_p+15.png",
+   "default_eyes": "all-white NO PUPILS",
+   "source": "warp -11.25deg from y0.0 p+15 (transform-derived:pitch-interp)"
+  },
+  {
+   "id": "y0.0_p+0",
+   "yaw_deg": 0.0,
+   "pitch_deg": 0,
+   "type": "source-art",
+   "file": "assets/cells354/cells/cell-y0_0_p+0.png",
+   "default_eyes": "all-white NO PUPILS",
+   "source": "production/universal-rig-8dir/spherical-40-dec20/cape-jones/cells (8x5)"
+  },
+  {
+   "id": "y11.25_p+0",
+   "yaw_deg": 11.25,
+   "pitch_deg": 0,
+   "type": "transform-derived:yaw-warp-354",
+   "file": "assets/cells354/cells/cell-y11_25_p+0.png",
+   "default_eyes": "all-white NO PUPILS",
+   "source": "warp +11.25deg from y0.0 p+0 (source-art)"
+  },
+  {
+   "id": "y22.5_p+0",
+   "yaw_deg": 22.5,
+   "pitch_deg": 0,
+   "type": "transform-derived:diagonal-yaw-warp",
+   "file": "assets/cells354/cells/cell-y22_5_p+0.png",
+   "default_eyes": "all-white NO PUPILS",
+   "source": "interpolation between real neighbouring source cells"
+  },
+  {
+   "id": "y33.75_p+0",
+   "yaw_deg": 33.75,
+   "pitch_deg": 0,
+   "type": "transform-derived:yaw-warp-354",
+   "file": "assets/cells354/cells/cell-y33_75_p+0.png",
+   "default_eyes": "all-white NO PUPILS",
+   "source": "warp +11.25deg from y22.5 p+0 (transform-derived:diagonal-yaw-warp)"
+  },
+  {
+   "id": "y45.0_p+0",
+   "yaw_deg": 45.0,
+   "pitch_deg": 0,
+   "type": "source-art",
+   "file": "assets/cells354/cells/cell-y45_0_p+0.png",
+   "default_eyes": "all-white NO PUPILS",
+   "source": "production/universal-rig-8dir/spherical-40-dec20/cape-jones/cells (8x5)"
+  },
+  {
+   "id": "y56.25_p+0",
+   "yaw_deg": 56.25,
+   "pitch_deg": 0,
+   "type": "transform-derived:yaw-warp-354",
+   "file": "assets/cells354/cells/cell-y56_25_p+0.png",
+   "default_eyes": "all-white NO PUPILS",
+   "source": "warp +11.25deg from y45.0 p+0 (source-art)"
+  },
+  {
+   "id": "y67.5_p+0",
+   "yaw_deg": 67.5,
+   "pitch_deg": 0,
+   "type": "transform-derived:diagonal-yaw-warp",
+   "file": "assets/cells354/cells/cell-y67_5_p+0.png",
+   "default_eyes": "all-white NO PUPILS",
+   "source": "interpolation between real neighbouring source cells"
+  },
+  {
+   "id": "y78.75_p+0",
+   "yaw_deg": 78.75,
+   "pitch_deg": 0,
+   "type": "transform-derived:yaw-warp-354",
+   "file": "assets/cells354/cells/cell-y78_75_p+0.png",
+   "default_eyes": "all-white NO PUPILS",
+   "source": "warp +11.25deg from y67.5 p+0 (transform-derived:diagonal-yaw-warp)"
+  },
+  {
+   "id": "y90.0_p+0",
+   "yaw_deg": 90.0,
+   "pitch_deg": 0,
+   "type": "source-art",
+   "file": "assets/cells354/cells/cell-y90_0_p+0.png",
+   "default_eyes": "all-white NO PUPILS",
+   "source": "production/universal-rig-8dir/spherical-40-dec20/cape-jones/cells (8x5)"
+  },
+  {
+   "id": "y101.25_p+0",
+   "yaw_deg": 101.25,
+   "pitch_deg": 0,
+   "type": "transform-derived:yaw-warp-354",
+   "file": "assets/cells354/cells/cell-y101_25_p+0.png",
+   "default_eyes": "all-white NO PUPILS",
+   "source": "warp +11.25deg from y90.0 p+0 (source-art)"
+  },
+  {
+   "id": "y112.5_p+0",
+   "yaw_deg": 112.5,
+   "pitch_deg": 0,
+   "type": "transform-derived:diagonal-yaw-warp",
+   "file": "assets/cells354/cells/cell-y112_5_p+0.png",
+   "default_eyes": "all-white NO PUPILS",
+   "source": "interpolation between real neighbouring source cells"
+  },
+  {
+   "id": "y123.75_p+0",
+   "yaw_deg": 123.75,
+   "pitch_deg": 0,
+   "type": "transform-derived:yaw-warp-354",
+   "file": "assets/cells354/cells/cell-y123_75_p+0.png",
+   "default_eyes": "all-white NO PUPILS",
+   "source": "warp +11.25deg from y112.5 p+0 (transform-derived:diagonal-yaw-warp)"
+  },
+  {
+   "id": "y135.0_p+0",
+   "yaw_deg": 135.0,
+   "pitch_deg": 0,
+   "type": "source-art",
+   "file": "assets/cells354/cells/cell-y135_0_p+0.png",
+   "default_eyes": "all-white NO PUPILS",
+   "source": "production/universal-rig-8dir/spherical-40-dec20/cape-jones/cells (8x5)"
+  },
+  {
+   "id": "y146.25_p+0",
+   "yaw_deg": 146.25,
+   "pitch_deg": 0,
+   "type": "transform-derived:yaw-warp-354",
+   "file": "assets/cells354/cells/cell-y146_25_p+0.png",
+   "default_eyes": "all-white NO PUPILS",
+   "source": "warp +11.25deg from y135.0 p+0 (source-art)"
+  },
+  {
+   "id": "y157.5_p+0",
+   "yaw_deg": 157.5,
+   "pitch_deg": 0,
+   "type": "transform-derived:diagonal-yaw-warp",
+   "file": "assets/cells354/cells/cell-y157_5_p+0.png",
+   "default_eyes": "all-white NO PUPILS",
+   "source": "interpolation between real neighbouring source cells"
+  },
+  {
+   "id": "y168.75_p+0",
+   "yaw_deg": 168.75,
+   "pitch_deg": 0,
+   "type": "transform-derived:yaw-warp-354",
+   "file": "assets/cells354/cells/cell-y168_75_p+0.png",
+   "default_eyes": "all-white NO PUPILS",
+   "source": "warp +11.25deg from y157.5 p+0 (transform-derived:diagonal-yaw-warp)"
+  },
+  {
+   "id": "y180.0_p+0",
+   "yaw_deg": 180.0,
+   "pitch_deg": 0,
+   "type": "source-art",
+   "file": "assets/cells354/cells/cell-y180_0_p+0.png",
+   "default_eyes": "all-white NO PUPILS",
+   "source": "production/universal-rig-8dir/spherical-40-dec20/cape-jones/cells (8x5)"
+  },
+  {
+   "id": "y191.25_p+0",
+   "yaw_deg": 191.25,
+   "pitch_deg": 0,
+   "type": "transform-derived:yaw-warp-354",
+   "file": "assets/cells354/cells/cell-y191_25_p+0.png",
+   "default_eyes": "all-white NO PUPILS",
+   "source": "warp +11.25deg from y180.0 p+0 (source-art)"
+  },
+  {
+   "id": "y202.5_p+0",
+   "yaw_deg": 202.5,
+   "pitch_deg": 0,
+   "type": "transform-derived:diagonal-yaw-warp",
+   "file": "assets/cells354/cells/cell-y202_5_p+0.png",
+   "default_eyes": "all-white NO PUPILS",
+   "source": "interpolation between real neighbouring source cells"
+  },
+  {
+   "id": "y213.75_p+0",
+   "yaw_deg": 213.75,
+   "pitch_deg": 0,
+   "type": "transform-derived:yaw-warp-354",
+   "file": "assets/cells354/cells/cell-y213_75_p+0.png",
+   "default_eyes": "all-white NO PUPILS",
+   "source": "warp +11.25deg from y202.5 p+0 (transform-derived:diagonal-yaw-warp)"
+  },
+  {
+   "id": "y225.0_p+0",
+   "yaw_deg": 225.0,
+   "pitch_deg": 0,
+   "type": "source-art",
+   "file": "assets/cells354/cells/cell-y225_0_p+0.png",
+   "default_eyes": "all-white NO PUPILS",
+   "source": "production/universal-rig-8dir/spherical-40-dec20/cape-jones/cells (8x5)"
+  },
+  {
+   "id": "y236.25_p+0",
+   "yaw_deg": 236.25,
+   "pitch_deg": 0,
+   "type": "transform-derived:yaw-warp-354",
+   "file": "assets/cells354/cells/cell-y236_25_p+0.png",
+   "default_eyes": "all-white NO PUPILS",
+   "source": "warp +11.25deg from y225.0 p+0 (source-art)"
+  },
+  {
+   "id": "y247.5_p+0",
+   "yaw_deg": 247.5,
+   "pitch_deg": 0,
+   "type": "transform-derived:diagonal-yaw-warp",
+   "file": "assets/cells354/cells/cell-y247_5_p+0.png",
+   "default_eyes": "all-white NO PUPILS",
+   "source": "interpolation between real neighbouring source cells"
+  },
+  {
+   "id": "y258.75_p+0",
+   "yaw_deg": 258.75,
+   "pitch_deg": 0,
+   "type": "transform-derived:yaw-warp-354",
+   "file": "assets/cells354/cells/cell-y258_75_p+0.png",
+   "default_eyes": "all-white NO PUPILS",
+   "source": "warp +11.25deg from y247.5 p+0 (transform-derived:diagonal-yaw-warp)"
+  },
+  {
+   "id": "y270.0_p+0",
+   "yaw_deg": 270.0,
+   "pitch_deg": 0,
+   "type": "source-art",
+   "file": "assets/cells354/cells/cell-y270_0_p+0.png",
+   "default_eyes": "all-white NO PUPILS",
+   "source": "production/universal-rig-8dir/spherical-40-dec20/cape-jones/cells (8x5)"
+  },
+  {
+   "id": "y281.25_p+0",
+   "yaw_deg": 281.25,
+   "pitch_deg": 0,
+   "type": "transform-derived:yaw-warp-354",
+   "file": "assets/cells354/cells/cell-y281_25_p+0.png",
+   "default_eyes": "all-white NO PUPILS",
+   "source": "warp +11.25deg from y270.0 p+0 (source-art)"
+  },
+  {
+   "id": "y292.5_p+0",
+   "yaw_deg": 292.5,
+   "pitch_deg": 0,
+   "type": "transform-derived:diagonal-yaw-warp",
+   "file": "assets/cells354/cells/cell-y292_5_p+0.png",
+   "default_eyes": "all-white NO PUPILS",
+   "source": "interpolation between real neighbouring source cells"
+  },
+  {
+   "id": "y303.75_p+0",
+   "yaw_deg": 303.75,
+   "pitch_deg": 0,
+   "type": "transform-derived:yaw-warp-354",
+   "file": "assets/cells354/cells/cell-y303_75_p+0.png",
+   "default_eyes": "all-white NO PUPILS",
+   "source": "warp +11.25deg from y292.5 p+0 (transform-derived:diagonal-yaw-warp)"
+  },
+  {
+   "id": "y315.0_p+0",
+   "yaw_deg": 315.0,
+   "pitch_deg": 0,
+   "type": "source-art",
+   "file": "assets/cells354/cells/cell-y315_0_p+0.png",
+   "default_eyes": "all-white NO PUPILS",
+   "source": "production/universal-rig-8dir/spherical-40-dec20/cape-jones/cells (8x5)"
+  },
+  {
+   "id": "y326.25_p+0",
+   "yaw_deg": 326.25,
+   "pitch_deg": 0,
+   "type": "transform-derived:yaw-warp-354",
+   "file": "assets/cells354/cells/cell-y326_25_p+0.png",
+   "default_eyes": "all-white NO PUPILS",
+   "source": "warp +11.25deg from y315.0 p+0 (source-art)"
+  },
+  {
+   "id": "y337.5_p+0",
+   "yaw_deg": 337.5,
+   "pitch_deg": 0,
+   "type": "transform-derived:diagonal-yaw-warp",
+   "file": "assets/cells354/cells/cell-y337_5_p+0.png",
+   "default_eyes": "all-white NO PUPILS",
+   "source": "interpolation between real neighbouring source cells"
+  },
+  {
+   "id": "y348.75_p+0",
+   "yaw_deg": 348.75,
+   "pitch_deg": 0,
+   "type": "transform-derived:yaw-warp-354",
+   "file": "assets/cells354/cells/cell-y348_75_p+0.png",
+   "default_eyes": "all-white NO PUPILS",
+   "source": "warp -11.25deg from y0.0 p+0 (source-art)"
+  },
+  {
+   "id": "y0.0_p-15",
+   "yaw_deg": 0.0,
+   "pitch_deg": -15,
+   "type": "transform-derived:pitch-interp",
+   "file": "assets/cells354/cells/cell-y0_0_p-15.png",
+   "default_eyes": "all-white NO PUPILS",
+   "source": "interpolation between real neighbouring source cells"
+  },
+  {
+   "id": "y11.25_p-15",
+   "yaw_deg": 11.25,
+   "pitch_deg": -15,
+   "type": "transform-derived:yaw-warp-354",
+   "file": "assets/cells354/cells/cell-y11_25_p-15.png",
+   "default_eyes": "all-white NO PUPILS",
+   "source": "warp +11.25deg from y0.0 p-15 (transform-derived:pitch-interp)"
+  },
+  {
+   "id": "y22.5_p-15",
+   "yaw_deg": 22.5,
+   "pitch_deg": -15,
+   "type": "transform-derived:diagonal-yaw+pitch-interp",
+   "file": "assets/cells354/cells/cell-y22_5_p-15.png",
+   "default_eyes": "all-white NO PUPILS",
+   "source": "interpolation between real neighbouring source cells"
+  },
+  {
+   "id": "y33.75_p-15",
+   "yaw_deg": 33.75,
+   "pitch_deg": -15,
+   "type": "transform-derived:yaw-warp-354",
+   "file": "assets/cells354/cells/cell-y33_75_p-15.png",
+   "default_eyes": "all-white NO PUPILS",
+   "source": "warp +11.25deg from y22.5 p-15 (transform-derived:diagonal-yaw+pitch-interp)"
+  },
+  {
+   "id": "y45.0_p-15",
+   "yaw_deg": 45.0,
+   "pitch_deg": -15,
+   "type": "transform-derived:pitch-interp",
+   "file": "assets/cells354/cells/cell-y45_0_p-15.png",
+   "default_eyes": "all-white NO PUPILS",
+   "source": "interpolation between real neighbouring source cells"
+  },
+  {
+   "id": "y56.25_p-15",
+   "yaw_deg": 56.25,
+   "pitch_deg": -15,
+   "type": "transform-derived:yaw-warp-354",
+   "file": "assets/cells354/cells/cell-y56_25_p-15.png",
+   "default_eyes": "all-white NO PUPILS",
+   "source": "warp +11.25deg from y45.0 p-15 (transform-derived:pitch-interp)"
+  },
+  {
+   "id": "y67.5_p-15",
+   "yaw_deg": 67.5,
+   "pitch_deg": -15,
+   "type": "transform-derived:diagonal-yaw+pitch-interp",
+   "file": "assets/cells354/cells/cell-y67_5_p-15.png",
+   "default_eyes": "all-white NO PUPILS",
+   "source": "interpolation between real neighbouring source cells"
+  },
+  {
+   "id": "y78.75_p-15",
+   "yaw_deg": 78.75,
+   "pitch_deg": -15,
+   "type": "transform-derived:yaw-warp-354",
+   "file": "assets/cells354/cells/cell-y78_75_p-15.png",
+   "default_eyes": "all-white NO PUPILS",
+   "source": "warp +11.25deg from y67.5 p-15 (transform-derived:diagonal-yaw+pitch-interp)"
+  },
+  {
+   "id": "y90.0_p-15",
+   "yaw_deg": 90.0,
+   "pitch_deg": -15,
+   "type": "transform-derived:pitch-interp",
+   "file": "assets/cells354/cells/cell-y90_0_p-15.png",
+   "default_eyes": "all-white NO PUPILS",
+   "source": "interpolation between real neighbouring source cells"
+  },
+  {
+   "id": "y101.25_p-15",
+   "yaw_deg": 101.25,
+   "pitch_deg": -15,
+   "type": "transform-derived:yaw-warp-354",
+   "file": "assets/cells354/cells/cell-y101_25_p-15.png",
+   "default_eyes": "all-white NO PUPILS",
+   "source": "warp +11.25deg from y90.0 p-15 (transform-derived:pitch-interp)"
+  },
+  {
+   "id": "y112.5_p-15",
+   "yaw_deg": 112.5,
+   "pitch_deg": -15,
+   "type": "transform-derived:diagonal-yaw+pitch-interp",
+   "file": "assets/cells354/cells/cell-y112_5_p-15.png",
+   "default_eyes": "all-white NO PUPILS",
+   "source": "interpolation between real neighbouring source cells"
+  },
+  {
+   "id": "y123.75_p-15",
+   "yaw_deg": 123.75,
+   "pitch_deg": -15,
+   "type": "transform-derived:yaw-warp-354",
+   "file": "assets/cells354/cells/cell-y123_75_p-15.png",
+   "default_eyes": "all-white NO PUPILS",
+   "source": "warp +11.25deg from y112.5 p-15 (transform-derived:diagonal-yaw+pitch-interp)"
+  },
+  {
+   "id": "y135.0_p-15",
+   "yaw_deg": 135.0,
+   "pitch_deg": -15,
+   "type": "transform-derived:pitch-interp",
+   "file": "assets/cells354/cells/cell-y135_0_p-15.png",
+   "default_eyes": "all-white NO PUPILS",
+   "source": "interpolation between real neighbouring source cells"
+  },
+  {
+   "id": "y146.25_p-15",
+   "yaw_deg": 146.25,
+   "pitch_deg": -15,
+   "type": "transform-derived:yaw-warp-354",
+   "file": "assets/cells354/cells/cell-y146_25_p-15.png",
+   "default_eyes": "all-white NO PUPILS",
+   "source": "warp +11.25deg from y135.0 p-15 (transform-derived:pitch-interp)"
+  },
+  {
+   "id": "y157.5_p-15",
+   "yaw_deg": 157.5,
+   "pitch_deg": -15,
+   "type": "transform-derived:diagonal-yaw+pitch-interp",
+   "file": "assets/cells354/cells/cell-y157_5_p-15.png",
+   "default_eyes": "all-white NO PUPILS",
+   "source": "interpolation between real neighbouring source cells"
+  },
+  {
+   "id": "y168.75_p-15",
+   "yaw_deg": 168.75,
+   "pitch_deg": -15,
+   "type": "transform-derived:yaw-warp-354",
+   "file": "assets/cells354/cells/cell-y168_75_p-15.png",
+   "default_eyes": "all-white NO PUPILS",
+   "source": "warp +11.25deg from y157.5 p-15 (transform-derived:diagonal-yaw+pitch-interp)"
+  },
+  {
+   "id": "y180.0_p-15",
+   "yaw_deg": 180.0,
+   "pitch_deg": -15,
+   "type": "transform-derived:pitch-interp",
+   "file": "assets/cells354/cells/cell-y180_0_p-15.png",
+   "default_eyes": "all-white NO PUPILS",
+   "source": "interpolation between real neighbouring source cells"
+  },
+  {
+   "id": "y191.25_p-15",
+   "yaw_deg": 191.25,
+   "pitch_deg": -15,
+   "type": "transform-derived:yaw-warp-354",
+   "file": "assets/cells354/cells/cell-y191_25_p-15.png",
+   "default_eyes": "all-white NO PUPILS",
+   "source": "warp +11.25deg from y180.0 p-15 (transform-derived:pitch-interp)"
+  },
+  {
+   "id": "y202.5_p-15",
+   "yaw_deg": 202.5,
+   "pitch_deg": -15,
+   "type": "transform-derived:diagonal-yaw+pitch-interp",
+   "file": "assets/cells354/cells/cell-y202_5_p-15.png",
+   "default_eyes": "all-white NO PUPILS",
+   "source": "interpolation between real neighbouring source cells"
+  },
+  {
+   "id": "y213.75_p-15",
+   "yaw_deg": 213.75,
+   "pitch_deg": -15,
+   "type": "transform-derived:yaw-warp-354",
+   "file": "assets/cells354/cells/cell-y213_75_p-15.png",
+   "default_eyes": "all-white NO PUPILS",
+   "source": "warp +11.25deg from y202.5 p-15 (transform-derived:diagonal-yaw+pitch-interp)"
+  },
+  {
+   "id": "y225.0_p-15",
+   "yaw_deg": 225.0,
+   "pitch_deg": -15,
+   "type": "transform-derived:pitch-interp",
+   "file": "assets/cells354/cells/cell-y225_0_p-15.png",
+   "default_eyes": "all-white NO PUPILS",
+   "source": "interpolation between real neighbouring source cells"
+  },
+  {
+   "id": "y236.25_p-15",
+   "yaw_deg": 236.25,
+   "pitch_deg": -15,
+   "type": "transform-derived:yaw-warp-354",
+   "file": "assets/cells354/cells/cell-y236_25_p-15.png",
+   "default_eyes": "all-white NO PUPILS",
+   "source": "warp +11.25deg from y225.0 p-15 (transform-derived:pitch-interp)"
+  },
+  {
+   "id": "y247.5_p-15",
+   "yaw_deg": 247.5,
+   "pitch_deg": -15,
+   "type": "transform-derived:diagonal-yaw+pitch-interp",
+   "file": "assets/cells354/cells/cell-y247_5_p-15.png",
+   "default_eyes": "all-white NO PUPILS",
+   "source": "interpolation between real neighbouring source cells"
+  },
+  {
+   "id": "y258.75_p-15",
+   "yaw_deg": 258.75,
+   "pitch_deg": -15,
+   "type": "transform-derived:yaw-warp-354",
+   "file": "assets/cells354/cells/cell-y258_75_p-15.png",
+   "default_eyes": "all-white NO PUPILS",
+   "source": "warp +11.25deg from y247.5 p-15 (transform-derived:diagonal-yaw+pitch-interp)"
+  },
+  {
+   "id": "y270.0_p-15",
+   "yaw_deg": 270.0,
+   "pitch_deg": -15,
+   "type": "transform-derived:pitch-interp",
+   "file": "assets/cells354/cells/cell-y270_0_p-15.png",
+   "default_eyes": "all-white NO PUPILS",
+   "source": "interpolation between real neighbouring source cells"
+  },
+  {
+   "id": "y281.25_p-15",
+   "yaw_deg": 281.25,
+   "pitch_deg": -15,
+   "type": "transform-derived:yaw-warp-354",
+   "file": "assets/cells354/cells/cell-y281_25_p-15.png",
+   "default_eyes": "all-white NO PUPILS",
+   "source": "warp +11.25deg from y270.0 p-15 (transform-derived:pitch-interp)"
+  },
+  {
+   "id": "y292.5_p-15",
+   "yaw_deg": 292.5,
+   "pitch_deg": -15,
+   "type": "transform-derived:diagonal-yaw+pitch-interp",
+   "file": "assets/cells354/cells/cell-y292_5_p-15.png",
+   "default_eyes": "all-white NO PUPILS",
+   "source": "interpolation between real neighbouring source cells"
+  },
+  {
+   "id": "y303.75_p-15",
+   "yaw_deg": 303.75,
+   "pitch_deg": -15,
+   "type": "transform-derived:yaw-warp-354",
+   "file": "assets/cells354/cells/cell-y303_75_p-15.png",
+   "default_eyes": "all-white NO PUPILS",
+   "source": "warp +11.25deg from y292.5 p-15 (transform-derived:diagonal-yaw+pitch-interp)"
+  },
+  {
+   "id": "y315.0_p-15",
+   "yaw_deg": 315.0,
+   "pitch_deg": -15,
+   "type": "transform-derived:pitch-interp",
+   "file": "assets/cells354/cells/cell-y315_0_p-15.png",
+   "default_eyes": "all-white NO PUPILS",
+   "source": "interpolation between real neighbouring source cells"
+  },
+  {
+   "id": "y326.25_p-15",
+   "yaw_deg": 326.25,
+   "pitch_deg": -15,
+   "type": "transform-derived:yaw-warp-354",
+   "file": "assets/cells354/cells/cell-y326_25_p-15.png",
+   "default_eyes": "all-white NO PUPILS",
+   "source": "warp +11.25deg from y315.0 p-15 (transform-derived:pitch-interp)"
+  },
+  {
+   "id": "y337.5_p-15",
+   "yaw_deg": 337.5,
+   "pitch_deg": -15,
+   "type": "transform-derived:diagonal-yaw+pitch-interp",
+   "file": "assets/cells354/cells/cell-y337_5_p-15.png",
+   "default_eyes": "all-white NO PUPILS",
+   "source": "interpolation between real neighbouring source cells"
+  },
+  {
+   "id": "y348.75_p-15",
+   "yaw_deg": 348.75,
+   "pitch_deg": -15,
+   "type": "transform-derived:yaw-warp-354",
+   "file": "assets/cells354/cells/cell-y348_75_p-15.png",
+   "default_eyes": "all-white NO PUPILS",
+   "source": "warp -11.25deg from y0.0 p-15 (transform-derived:pitch-interp)"
+  },
+  {
+   "id": "y0.0_p-30",
+   "yaw_deg": 0.0,
+   "pitch_deg": -30,
+   "type": "source-art",
+   "file": "assets/cells354/cells/cell-y0_0_p-30.png",
+   "default_eyes": "all-white NO PUPILS",
+   "source": "production/universal-rig-8dir/spherical-40-dec20/cape-jones/cells (8x5)"
+  },
+  {
+   "id": "y11.25_p-30",
+   "yaw_deg": 11.25,
+   "pitch_deg": -30,
+   "type": "transform-derived:yaw-warp-354",
+   "file": "assets/cells354/cells/cell-y11_25_p-30.png",
+   "default_eyes": "all-white NO PUPILS",
+   "source": "warp +11.25deg from y0.0 p-30 (source-art)"
+  },
+  {
+   "id": "y22.5_p-30",
+   "yaw_deg": 22.5,
+   "pitch_deg": -30,
+   "type": "transform-derived:diagonal-yaw-warp",
+   "file": "assets/cells354/cells/cell-y22_5_p-30.png",
+   "default_eyes": "all-white NO PUPILS",
+   "source": "interpolation between real neighbouring source cells"
+  },
+  {
+   "id": "y33.75_p-30",
+   "yaw_deg": 33.75,
+   "pitch_deg": -30,
+   "type": "transform-derived:yaw-warp-354",
+   "file": "assets/cells354/cells/cell-y33_75_p-30.png",
+   "default_eyes": "all-white NO PUPILS",
+   "source": "warp +11.25deg from y22.5 p-30 (transform-derived:diagonal-yaw-warp)"
+  },
+  {
+   "id": "y45.0_p-30",
+   "yaw_deg": 45.0,
+   "pitch_deg": -30,
+   "type": "source-art",
+   "file": "assets/cells354/cells/cell-y45_0_p-30.png",
+   "default_eyes": "all-white NO PUPILS",
+   "source": "production/universal-rig-8dir/spherical-40-dec20/cape-jones/cells (8x5)"
+  },
+  {
+   "id": "y56.25_p-30",
+   "yaw_deg": 56.25,
+   "pitch_deg": -30,
+   "type": "transform-derived:yaw-warp-354",
+   "file": "assets/cells354/cells/cell-y56_25_p-30.png",
+   "default_eyes": "all-white NO PUPILS",
+   "source": "warp +11.25deg from y45.0 p-30 (source-art)"
+  },
+  {
+   "id": "y67.5_p-30",
+   "yaw_deg": 67.5,
+   "pitch_deg": -30,
+   "type": "transform-derived:diagonal-yaw-warp",
+   "file": "assets/cells354/cells/cell-y67_5_p-30.png",
+   "default_eyes": "all-white NO PUPILS",
+   "source": "interpolation between real neighbouring source cells"
+  },
+  {
+   "id": "y78.75_p-30",
+   "yaw_deg": 78.75,
+   "pitch_deg": -30,
+   "type": "transform-derived:yaw-warp-354",
+   "file": "assets/cells354/cells/cell-y78_75_p-30.png",
+   "default_eyes": "all-white NO PUPILS",
+   "source": "warp +11.25deg from y67.5 p-30 (transform-derived:diagonal-yaw-warp)"
+  },
+  {
+   "id": "y90.0_p-30",
+   "yaw_deg": 90.0,
+   "pitch_deg": -30,
+   "type": "source-art",
+   "file": "assets/cells354/cells/cell-y90_0_p-30.png",
+   "default_eyes": "all-white NO PUPILS",
+   "source": "production/universal-rig-8dir/spherical-40-dec20/cape-jones/cells (8x5)"
+  },
+  {
+   "id": "y101.25_p-30",
+   "yaw_deg": 101.25,
+   "pitch_deg": -30,
+   "type": "transform-derived:yaw-warp-354",
+   "file": "assets/cells354/cells/cell-y101_25_p-30.png",
+   "default_eyes": "all-white NO PUPILS",
+   "source": "warp +11.25deg from y90.0 p-30 (source-art)"
+  },
+  {
+   "id": "y112.5_p-30",
+   "yaw_deg": 112.5,
+   "pitch_deg": -30,
+   "type": "transform-derived:diagonal-yaw-warp",
+   "file": "assets/cells354/cells/cell-y112_5_p-30.png",
+   "default_eyes": "all-white NO PUPILS",
+   "source": "interpolation between real neighbouring source cells"
+  },
+  {
+   "id": "y123.75_p-30",
+   "yaw_deg": 123.75,
+   "pitch_deg": -30,
+   "type": "transform-derived:yaw-warp-354",
+   "file": "assets/cells354/cells/cell-y123_75_p-30.png",
+   "default_eyes": "all-white NO PUPILS",
+   "source": "warp +11.25deg from y112.5 p-30 (transform-derived:diagonal-yaw-warp)"
+  },
+  {
+   "id": "y135.0_p-30",
+   "yaw_deg": 135.0,
+   "pitch_deg": -30,
+   "type": "source-art",
+   "file": "assets/cells354/cells/cell-y135_0_p-30.png",
+   "default_eyes": "all-white NO PUPILS",
+   "source": "production/universal-rig-8dir/spherical-40-dec20/cape-jones/cells (8x5)"
+  },
+  {
+   "id": "y146.25_p-30",
+   "yaw_deg": 146.25,
+   "pitch_deg": -30,
+   "type": "transform-derived:yaw-warp-354",
+   "file": "assets/cells354/cells/cell-y146_25_p-30.png",
+   "default_eyes": "all-white NO PUPILS",
+   "source": "warp +11.25deg from y135.0 p-30 (source-art)"
+  },
+  {
+   "id": "y157.5_p-30",
+   "yaw_deg": 157.5,
+   "pitch_deg": -30,
+   "type": "transform-derived:diagonal-yaw-warp",
+   "file": "assets/cells354/cells/cell-y157_5_p-30.png",
+   "default_eyes": "all-white NO PUPILS",
+   "source": "interpolation between real neighbouring source cells"
+  },
+  {
+   "id": "y168.75_p-30",
+   "yaw_deg": 168.75,
+   "pitch_deg": -30,
+   "type": "transform-derived:yaw-warp-354",
+   "file": "assets/cells354/cells/cell-y168_75_p-30.png",
+   "default_eyes": "all-white NO PUPILS",
+   "source": "warp +11.25deg from y157.5 p-30 (transform-derived:diagonal-yaw-warp)"
+  },
+  {
+   "id": "y180.0_p-30",
+   "yaw_deg": 180.0,
+   "pitch_deg": -30,
+   "type": "source-art",
+   "file": "assets/cells354/cells/cell-y180_0_p-30.png",
+   "default_eyes": "all-white NO PUPILS",
+   "source": "production/universal-rig-8dir/spherical-40-dec20/cape-jones/cells (8x5)"
+  },
+  {
+   "id": "y191.25_p-30",
+   "yaw_deg": 191.25,
+   "pitch_deg": -30,
+   "type": "transform-derived:yaw-warp-354",
+   "file": "assets/cells354/cells/cell-y191_25_p-30.png",
+   "default_eyes": "all-white NO PUPILS",
+   "source": "warp +11.25deg from y180.0 p-30 (source-art)"
+  },
+  {
+   "id": "y202.5_p-30",
+   "yaw_deg": 202.5,
+   "pitch_deg": -30,
+   "type": "transform-derived:diagonal-yaw-warp",
+   "file": "assets/cells354/cells/cell-y202_5_p-30.png",
+   "default_eyes": "all-white NO PUPILS",
+   "source": "interpolation between real neighbouring source cells"
+  },
+  {
+   "id": "y213.75_p-30",
+   "yaw_deg": 213.75,
+   "pitch_deg": -30,
+   "type": "transform-derived:yaw-warp-354",
+   "file": "assets/cells354/cells/cell-y213_75_p-30.png",
+   "default_eyes": "all-white NO PUPILS",
+   "source": "warp +11.25deg from y202.5 p-30 (transform-derived:diagonal-yaw-warp)"
+  },
+  {
+   "id": "y225.0_p-30",
+   "yaw_deg": 225.0,
+   "pitch_deg": -30,
+   "type": "source-art",
+   "file": "assets/cells354/cells/cell-y225_0_p-30.png",
+   "default_eyes": "all-white NO PUPILS",
+   "source": "production/universal-rig-8dir/spherical-40-dec20/cape-jones/cells (8x5)"
+  },
+  {
+   "id": "y236.25_p-30",
+   "yaw_deg": 236.25,
+   "pitch_deg": -30,
+   "type": "transform-derived:yaw-warp-354",
+   "file": "assets/cells354/cells/cell-y236_25_p-30.png",
+   "default_eyes": "all-white NO PUPILS",
+   "source": "warp +11.25deg from y225.0 p-30 (source-art)"
+  },
+  {
+   "id": "y247.5_p-30",
+   "yaw_deg": 247.5,
+   "pitch_deg": -30,
+   "type": "transform-derived:diagonal-yaw-warp",
+   "file": "assets/cells354/cells/cell-y247_5_p-30.png",
+   "default_eyes": "all-white NO PUPILS",
+   "source": "interpolation between real neighbouring source cells"
+  },
+  {
+   "id": "y258.75_p-30",
+   "yaw_deg": 258.75,
+   "pitch_deg": -30,
+   "type": "transform-derived:yaw-warp-354",
+   "file": "assets/cells354/cells/cell-y258_75_p-30.png",
+   "default_eyes": "all-white NO PUPILS",
+   "source": "warp +11.25deg from y247.5 p-30 (transform-derived:diagonal-yaw-warp)"
+  },
+  {
+   "id": "y270.0_p-30",
+   "yaw_deg": 270.0,
+   "pitch_deg": -30,
+   "type": "source-art",
+   "file": "assets/cells354/cells/cell-y270_0_p-30.png",
+   "default_eyes": "all-white NO PUPILS",
+   "source": "production/universal-rig-8dir/spherical-40-dec20/cape-jones/cells (8x5)"
+  },
+  {
+   "id": "y281.25_p-30",
+   "yaw_deg": 281.25,
+   "pitch_deg": -30,
+   "type": "transform-derived:yaw-warp-354",
+   "file": "assets/cells354/cells/cell-y281_25_p-30.png",
+   "default_eyes": "all-white NO PUPILS",
+   "source": "warp +11.25deg from y270.0 p-30 (source-art)"
+  },
+  {
+   "id": "y292.5_p-30",
+   "yaw_deg": 292.5,
+   "pitch_deg": -30,
+   "type": "transform-derived:diagonal-yaw-warp",
+   "file": "assets/cells354/cells/cell-y292_5_p-30.png",
+   "default_eyes": "all-white NO PUPILS",
+   "source": "interpolation between real neighbouring source cells"
+  },
+  {
+   "id": "y303.75_p-30",
+   "yaw_deg": 303.75,
+   "pitch_deg": -30,
+   "type": "transform-derived:yaw-warp-354",
+   "file": "assets/cells354/cells/cell-y303_75_p-30.png",
+   "default_eyes": "all-white NO PUPILS",
+   "source": "warp +11.25deg from y292.5 p-30 (transform-derived:diagonal-yaw-warp)"
+  },
+  {
+   "id": "y315.0_p-30",
+   "yaw_deg": 315.0,
+   "pitch_deg": -30,
+   "type": "source-art",
+   "file": "assets/cells354/cells/cell-y315_0_p-30.png",
+   "default_eyes": "all-white NO PUPILS",
+   "source": "production/universal-rig-8dir/spherical-40-dec20/cape-jones/cells (8x5)"
+  },
+  {
+   "id": "y326.25_p-30",
+   "yaw_deg": 326.25,
+   "pitch_deg": -30,
+   "type": "transform-derived:yaw-warp-354",
+   "file": "assets/cells354/cells/cell-y326_25_p-30.png",
+   "default_eyes": "all-white NO PUPILS",
+   "source": "warp +11.25deg from y315.0 p-30 (source-art)"
+  },
+  {
+   "id": "y337.5_p-30",
+   "yaw_deg": 337.5,
+   "pitch_deg": -30,
+   "type": "transform-derived:diagonal-yaw-warp",
+   "file": "assets/cells354/cells/cell-y337_5_p-30.png",
+   "default_eyes": "all-white NO PUPILS",
+   "source": "interpolation between real neighbouring source cells"
+  },
+  {
+   "id": "y348.75_p-30",
+   "yaw_deg": 348.75,
+   "pitch_deg": -30,
+   "type": "transform-derived:yaw-warp-354",
+   "file": "assets/cells354/cells/cell-y348_75_p-30.png",
+   "default_eyes": "all-white NO PUPILS",
+   "source": "warp -11.25deg from y0.0 p-30 (source-art)"
+  },
+  {
+   "id": "y0.0_p-45",
+   "yaw_deg": 0.0,
+   "pitch_deg": -45,
+   "type": "transform-derived:pitch-interp",
+   "file": "assets/cells354/cells/cell-y0_0_p-45.png",
+   "default_eyes": "all-white NO PUPILS",
+   "source": "interpolation between real neighbouring source cells"
+  },
+  {
+   "id": "y11.25_p-45",
+   "yaw_deg": 11.25,
+   "pitch_deg": -45,
+   "type": "transform-derived:yaw-warp-354",
+   "file": "assets/cells354/cells/cell-y11_25_p-45.png",
+   "default_eyes": "all-white NO PUPILS",
+   "source": "warp +11.25deg from y0.0 p-45 (transform-derived:pitch-interp)"
+  },
+  {
+   "id": "y22.5_p-45",
+   "yaw_deg": 22.5,
+   "pitch_deg": -45,
+   "type": "transform-derived:diagonal-yaw+pitch-interp",
+   "file": "assets/cells354/cells/cell-y22_5_p-45.png",
+   "default_eyes": "all-white NO PUPILS",
+   "source": "interpolation between real neighbouring source cells"
+  },
+  {
+   "id": "y33.75_p-45",
+   "yaw_deg": 33.75,
+   "pitch_deg": -45,
+   "type": "transform-derived:yaw-warp-354",
+   "file": "assets/cells354/cells/cell-y33_75_p-45.png",
+   "default_eyes": "all-white NO PUPILS",
+   "source": "warp +11.25deg from y22.5 p-45 (transform-derived:diagonal-yaw+pitch-interp)"
+  },
+  {
+   "id": "y45.0_p-45",
+   "yaw_deg": 45.0,
+   "pitch_deg": -45,
+   "type": "transform-derived:pitch-interp",
+   "file": "assets/cells354/cells/cell-y45_0_p-45.png",
+   "default_eyes": "all-white NO PUPILS",
+   "source": "interpolation between real neighbouring source cells"
+  },
+  {
+   "id": "y56.25_p-45",
+   "yaw_deg": 56.25,
+   "pitch_deg": -45,
+   "type": "transform-derived:yaw-warp-354",
+   "file": "assets/cells354/cells/cell-y56_25_p-45.png",
+   "default_eyes": "all-white NO PUPILS",
+   "source": "warp +11.25deg from y45.0 p-45 (transform-derived:pitch-interp)"
+  },
+  {
+   "id": "y67.5_p-45",
+   "yaw_deg": 67.5,
+   "pitch_deg": -45,
+   "type": "transform-derived:diagonal-yaw+pitch-interp",
+   "file": "assets/cells354/cells/cell-y67_5_p-45.png",
+   "default_eyes": "all-white NO PUPILS",
+   "source": "interpolation between real neighbouring source cells"
+  },
+  {
+   "id": "y78.75_p-45",
+   "yaw_deg": 78.75,
+   "pitch_deg": -45,
+   "type": "transform-derived:yaw-warp-354",
+   "file": "assets/cells354/cells/cell-y78_75_p-45.png",
+   "default_eyes": "all-white NO PUPILS",
+   "source": "warp +11.25deg from y67.5 p-45 (transform-derived:diagonal-yaw+pitch-interp)"
+  },
+  {
+   "id": "y90.0_p-45",
+   "yaw_deg": 90.0,
+   "pitch_deg": -45,
+   "type": "transform-derived:pitch-interp",
+   "file": "assets/cells354/cells/cell-y90_0_p-45.png",
+   "default_eyes": "all-white NO PUPILS",
+   "source": "interpolation between real neighbouring source cells"
+  },
+  {
+   "id": "y101.25_p-45",
+   "yaw_deg": 101.25,
+   "pitch_deg": -45,
+   "type": "transform-derived:yaw-warp-354",
+   "file": "assets/cells354/cells/cell-y101_25_p-45.png",
+   "default_eyes": "all-white NO PUPILS",
+   "source": "warp +11.25deg from y90.0 p-45 (transform-derived:pitch-interp)"
+  },
+  {
+   "id": "y112.5_p-45",
+   "yaw_deg": 112.5,
+   "pitch_deg": -45,
+   "type": "transform-derived:diagonal-yaw+pitch-interp",
+   "file": "assets/cells354/cells/cell-y112_5_p-45.png",
+   "default_eyes": "all-white NO PUPILS",
+   "source": "interpolation between real neighbouring source cells"
+  },
+  {
+   "id": "y123.75_p-45",
+   "yaw_deg": 123.75,
+   "pitch_deg": -45,
+   "type": "transform-derived:yaw-warp-354",
+   "file": "assets/cells354/cells/cell-y123_75_p-45.png",
+   "default_eyes": "all-white NO PUPILS",
+   "source": "warp +11.25deg from y112.5 p-45 (transform-derived:diagonal-yaw+pitch-interp)"
+  },
+  {
+   "id": "y135.0_p-45",
+   "yaw_deg": 135.0,
+   "pitch_deg": -45,
+   "type": "transform-derived:pitch-interp",
+   "file": "assets/cells354/cells/cell-y135_0_p-45.png",
+   "default_eyes": "all-white NO PUPILS",
+   "source": "interpolation between real neighbouring source cells"
+  },
+  {
+   "id": "y146.25_p-45",
+   "yaw_deg": 146.25,
+   "pitch_deg": -45,
+   "type": "transform-derived:yaw-warp-354",
+   "file": "assets/cells354/cells/cell-y146_25_p-45.png",
+   "default_eyes": "all-white NO PUPILS",
+   "source": "warp +11.25deg from y135.0 p-45 (transform-derived:pitch-interp)"
+  },
+  {
+   "id": "y157.5_p-45",
+   "yaw_deg": 157.5,
+   "pitch_deg": -45,
+   "type": "transform-derived:diagonal-yaw+pitch-interp",
+   "file": "assets/cells354/cells/cell-y157_5_p-45.png",
+   "default_eyes": "all-white NO PUPILS",
+   "source": "interpolation between real neighbouring source cells"
+  },
+  {
+   "id": "y168.75_p-45",
+   "yaw_deg": 168.75,
+   "pitch_deg": -45,
+   "type": "transform-derived:yaw-warp-354",
+   "file": "assets/cells354/cells/cell-y168_75_p-45.png",
+   "default_eyes": "all-white NO PUPILS",
+   "source": "warp +11.25deg from y157.5 p-45 (transform-derived:diagonal-yaw+pitch-interp)"
+  },
+  {
+   "id": "y180.0_p-45",
+   "yaw_deg": 180.0,
+   "pitch_deg": -45,
+   "type": "transform-derived:pitch-interp",
+   "file": "assets/cells354/cells/cell-y180_0_p-45.png",
+   "default_eyes": "all-white NO PUPILS",
+   "source": "interpolation between real neighbouring source cells"
+  },
+  {
+   "id": "y191.25_p-45",
+   "yaw_deg": 191.25,
+   "pitch_deg": -45,
+   "type": "transform-derived:yaw-warp-354",
+   "file": "assets/cells354/cells/cell-y191_25_p-45.png",
+   "default_eyes": "all-white NO PUPILS",
+   "source": "warp +11.25deg from y180.0 p-45 (transform-derived:pitch-interp)"
+  },
+  {
+   "id": "y202.5_p-45",
+   "yaw_deg": 202.5,
+   "pitch_deg": -45,
+   "type": "transform-derived:diagonal-yaw+pitch-interp",
+   "file": "assets/cells354/cells/cell-y202_5_p-45.png",
+   "default_eyes": "all-white NO PUPILS",
+   "source": "interpolation between real neighbouring source cells"
+  },
+  {
+   "id": "y213.75_p-45",
+   "yaw_deg": 213.75,
+   "pitch_deg": -45,
+   "type": "transform-derived:yaw-warp-354",
+   "file": "assets/cells354/cells/cell-y213_75_p-45.png",
+   "default_eyes": "all-white NO PUPILS",
+   "source": "warp +11.25deg from y202.5 p-45 (transform-derived:diagonal-yaw+pitch-interp)"
+  },
+  {
+   "id": "y225.0_p-45",
+   "yaw_deg": 225.0,
+   "pitch_deg": -45,
+   "type": "transform-derived:pitch-interp",
+   "file": "assets/cells354/cells/cell-y225_0_p-45.png",
+   "default_eyes": "all-white NO PUPILS",
+   "source": "interpolation between real neighbouring source cells"
+  },
+  {
+   "id": "y236.25_p-45",
+   "yaw_deg": 236.25,
+   "pitch_deg": -45,
+   "type": "transform-derived:yaw-warp-354",
+   "file": "assets/cells354/cells/cell-y236_25_p-45.png",
+   "default_eyes": "all-white NO PUPILS",
+   "source": "warp +11.25deg from y225.0 p-45 (transform-derived:pitch-interp)"
+  },
+  {
+   "id": "y247.5_p-45",
+   "yaw_deg": 247.5,
+   "pitch_deg": -45,
+   "type": "transform-derived:diagonal-yaw+pitch-interp",
+   "file": "assets/cells354/cells/cell-y247_5_p-45.png",
+   "default_eyes": "all-white NO PUPILS",
+   "source": "interpolation between real neighbouring source cells"
+  },
+  {
+   "id": "y258.75_p-45",
+   "yaw_deg": 258.75,
+   "pitch_deg": -45,
+   "type": "transform-derived:yaw-warp-354",
+   "file": "assets/cells354/cells/cell-y258_75_p-45.png",
+   "default_eyes": "all-white NO PUPILS",
+   "source": "warp +11.25deg from y247.5 p-45 (transform-derived:diagonal-yaw+pitch-interp)"
+  },
+  {
+   "id": "y270.0_p-45",
+   "yaw_deg": 270.0,
+   "pitch_deg": -45,
+   "type": "transform-derived:pitch-interp",
+   "file": "assets/cells354/cells/cell-y270_0_p-45.png",
+   "default_eyes": "all-white NO PUPILS",
+   "source": "interpolation between real neighbouring source cells"
+  },
+  {
+   "id": "y281.25_p-45",
+   "yaw_deg": 281.25,
+   "pitch_deg": -45,
+   "type": "transform-derived:yaw-warp-354",
+   "file": "assets/cells354/cells/cell-y281_25_p-45.png",
+   "default_eyes": "all-white NO PUPILS",
+   "source": "warp +11.25deg from y270.0 p-45 (transform-derived:pitch-interp)"
+  },
+  {
+   "id": "y292.5_p-45",
+   "yaw_deg": 292.5,
+   "pitch_deg": -45,
+   "type": "transform-derived:diagonal-yaw+pitch-interp",
+   "file": "assets/cells354/cells/cell-y292_5_p-45.png",
+   "default_eyes": "all-white NO PUPILS",
+   "source": "interpolation between real neighbouring source cells"
+  },
+  {
+   "id": "y303.75_p-45",
+   "yaw_deg": 303.75,
+   "pitch_deg": -45,
+   "type": "transform-derived:yaw-warp-354",
+   "file": "assets/cells354/cells/cell-y303_75_p-45.png",
+   "default_eyes": "all-white NO PUPILS",
+   "source": "warp +11.25deg from y292.5 p-45 (transform-derived:diagonal-yaw+pitch-interp)"
+  },
+  {
+   "id": "y315.0_p-45",
+   "yaw_deg": 315.0,
+   "pitch_deg": -45,
+   "type": "transform-derived:pitch-interp",
+   "file": "assets/cells354/cells/cell-y315_0_p-45.png",
+   "default_eyes": "all-white NO PUPILS",
+   "source": "interpolation between real neighbouring source cells"
+  },
+  {
+   "id": "y326.25_p-45",
+   "yaw_deg": 326.25,
+   "pitch_deg": -45,
+   "type": "transform-derived:yaw-warp-354",
+   "file": "assets/cells354/cells/cell-y326_25_p-45.png",
+   "default_eyes": "all-white NO PUPILS",
+   "source": "warp +11.25deg from y315.0 p-45 (transform-derived:pitch-interp)"
+  },
+  {
+   "id": "y337.5_p-45",
+   "yaw_deg": 337.5,
+   "pitch_deg": -45,
+   "type": "transform-derived:diagonal-yaw+pitch-interp",
+   "file": "assets/cells354/cells/cell-y337_5_p-45.png",
+   "default_eyes": "all-white NO PUPILS",
+   "source": "interpolation between real neighbouring source cells"
+  },
+  {
+   "id": "y348.75_p-45",
+   "yaw_deg": 348.75,
+   "pitch_deg": -45,
+   "type": "transform-derived:yaw-warp-354",
+   "file": "assets/cells354/cells/cell-y348_75_p-45.png",
+   "default_eyes": "all-white NO PUPILS",
+   "source": "warp -11.25deg from y0.0 p-45 (transform-derived:pitch-interp)"
+  },
+  {
+   "id": "y0.0_p-60",
+   "yaw_deg": 0.0,
+   "pitch_deg": -60,
+   "type": "source-art",
+   "file": "assets/cells354/cells/cell-y0_0_p-60.png",
+   "default_eyes": "all-white NO PUPILS",
+   "source": "production/universal-rig-8dir/spherical-40-dec20/cape-jones/cells (8x5)"
+  },
+  {
+   "id": "y11.25_p-60",
+   "yaw_deg": 11.25,
+   "pitch_deg": -60,
+   "type": "transform-derived:yaw-warp-354",
+   "file": "assets/cells354/cells/cell-y11_25_p-60.png",
+   "default_eyes": "all-white NO PUPILS",
+   "source": "warp +11.25deg from y0.0 p-60 (source-art)"
+  },
+  {
+   "id": "y22.5_p-60",
+   "yaw_deg": 22.5,
+   "pitch_deg": -60,
+   "type": "transform-derived:diagonal-yaw-warp",
+   "file": "assets/cells354/cells/cell-y22_5_p-60.png",
+   "default_eyes": "all-white NO PUPILS",
+   "source": "interpolation between real neighbouring source cells"
+  },
+  {
+   "id": "y33.75_p-60",
+   "yaw_deg": 33.75,
+   "pitch_deg": -60,
+   "type": "transform-derived:yaw-warp-354",
+   "file": "assets/cells354/cells/cell-y33_75_p-60.png",
+   "default_eyes": "all-white NO PUPILS",
+   "source": "warp +11.25deg from y22.5 p-60 (transform-derived:diagonal-yaw-warp)"
+  },
+  {
+   "id": "y45.0_p-60",
+   "yaw_deg": 45.0,
+   "pitch_deg": -60,
+   "type": "source-art",
+   "file": "assets/cells354/cells/cell-y45_0_p-60.png",
+   "default_eyes": "all-white NO PUPILS",
+   "source": "production/universal-rig-8dir/spherical-40-dec20/cape-jones/cells (8x5)"
+  },
+  {
+   "id": "y56.25_p-60",
+   "yaw_deg": 56.25,
+   "pitch_deg": -60,
+   "type": "transform-derived:yaw-warp-354",
+   "file": "assets/cells354/cells/cell-y56_25_p-60.png",
+   "default_eyes": "all-white NO PUPILS",
+   "source": "warp +11.25deg from y45.0 p-60 (source-art)"
+  },
+  {
+   "id": "y67.5_p-60",
+   "yaw_deg": 67.5,
+   "pitch_deg": -60,
+   "type": "transform-derived:diagonal-yaw-warp",
+   "file": "assets/cells354/cells/cell-y67_5_p-60.png",
+   "default_eyes": "all-white NO PUPILS",
+   "source": "interpolation between real neighbouring source cells"
+  },
+  {
+   "id": "y78.75_p-60",
+   "yaw_deg": 78.75,
+   "pitch_deg": -60,
+   "type": "transform-derived:yaw-warp-354",
+   "file": "assets/cells354/cells/cell-y78_75_p-60.png",
+   "default_eyes": "all-white NO PUPILS",
+   "source": "warp +11.25deg from y67.5 p-60 (transform-derived:diagonal-yaw-warp)"
+  },
+  {
+   "id": "y90.0_p-60",
+   "yaw_deg": 90.0,
+   "pitch_deg": -60,
+   "type": "source-art",
+   "file": "assets/cells354/cells/cell-y90_0_p-60.png",
+   "default_eyes": "all-white NO PUPILS",
+   "source": "production/universal-rig-8dir/spherical-40-dec20/cape-jones/cells (8x5)"
+  },
+  {
+   "id": "y101.25_p-60",
+   "yaw_deg": 101.25,
+   "pitch_deg": -60,
+   "type": "transform-derived:yaw-warp-354",
+   "file": "assets/cells354/cells/cell-y101_25_p-60.png",
+   "default_eyes": "all-white NO PUPILS",
+   "source": "warp +11.25deg from y90.0 p-60 (source-art)"
+  },
+  {
+   "id": "y112.5_p-60",
+   "yaw_deg": 112.5,
+   "pitch_deg": -60,
+   "type": "transform-derived:diagonal-yaw-warp",
+   "file": "assets/cells354/cells/cell-y112_5_p-60.png",
+   "default_eyes": "all-white NO PUPILS",
+   "source": "interpolation between real neighbouring source cells"
+  },
+  {
+   "id": "y123.75_p-60",
+   "yaw_deg": 123.75,
+   "pitch_deg": -60,
+   "type": "transform-derived:yaw-warp-354",
+   "file": "assets/cells354/cells/cell-y123_75_p-60.png",
+   "default_eyes": "all-white NO PUPILS",
+   "source": "warp +11.25deg from y112.5 p-60 (transform-derived:diagonal-yaw-warp)"
+  },
+  {
+   "id": "y135.0_p-60",
+   "yaw_deg": 135.0,
+   "pitch_deg": -60,
+   "type": "source-art",
+   "file": "assets/cells354/cells/cell-y135_0_p-60.png",
+   "default_eyes": "all-white NO PUPILS",
+   "source": "production/universal-rig-8dir/spherical-40-dec20/cape-jones/cells (8x5)"
+  },
+  {
+   "id": "y146.25_p-60",
+   "yaw_deg": 146.25,
+   "pitch_deg": -60,
+   "type": "transform-derived:yaw-warp-354",
+   "file": "assets/cells354/cells/cell-y146_25_p-60.png",
+   "default_eyes": "all-white NO PUPILS",
+   "source": "warp +11.25deg from y135.0 p-60 (source-art)"
+  },
+  {
+   "id": "y157.5_p-60",
+   "yaw_deg": 157.5,
+   "pitch_deg": -60,
+   "type": "transform-derived:diagonal-yaw-warp",
+   "file": "assets/cells354/cells/cell-y157_5_p-60.png",
+   "default_eyes": "all-white NO PUPILS",
+   "source": "interpolation between real neighbouring source cells"
+  },
+  {
+   "id": "y168.75_p-60",
+   "yaw_deg": 168.75,
+   "pitch_deg": -60,
+   "type": "transform-derived:yaw-warp-354",
+   "file": "assets/cells354/cells/cell-y168_75_p-60.png",
+   "default_eyes": "all-white NO PUPILS",
+   "source": "warp +11.25deg from y157.5 p-60 (transform-derived:diagonal-yaw-warp)"
+  },
+  {
+   "id": "y180.0_p-60",
+   "yaw_deg": 180.0,
+   "pitch_deg": -60,
+   "type": "source-art",
+   "file": "assets/cells354/cells/cell-y180_0_p-60.png",
+   "default_eyes": "all-white NO PUPILS",
+   "source": "production/universal-rig-8dir/spherical-40-dec20/cape-jones/cells (8x5)"
+  },
+  {
+   "id": "y191.25_p-60",
+   "yaw_deg": 191.25,
+   "pitch_deg": -60,
+   "type": "transform-derived:yaw-warp-354",
+   "file": "assets/cells354/cells/cell-y191_25_p-60.png",
+   "default_eyes": "all-white NO PUPILS",
+   "source": "warp +11.25deg from y180.0 p-60 (source-art)"
+  },
+  {
+   "id": "y202.5_p-60",
+   "yaw_deg": 202.5,
+   "pitch_deg": -60,
+   "type": "transform-derived:diagonal-yaw-warp",
+   "file": "assets/cells354/cells/cell-y202_5_p-60.png",
+   "default_eyes": "all-white NO PUPILS",
+   "source": "interpolation between real neighbouring source cells"
+  },
+  {
+   "id": "y213.75_p-60",
+   "yaw_deg": 213.75,
+   "pitch_deg": -60,
+   "type": "transform-derived:yaw-warp-354",
+   "file": "assets/cells354/cells/cell-y213_75_p-60.png",
+   "default_eyes": "all-white NO PUPILS",
+   "source": "warp +11.25deg from y202.5 p-60 (transform-derived:diagonal-yaw-warp)"
+  },
+  {
+   "id": "y225.0_p-60",
+   "yaw_deg": 225.0,
+   "pitch_deg": -60,
+   "type": "source-art",
+   "file": "assets/cells354/cells/cell-y225_0_p-60.png",
+   "default_eyes": "all-white NO PUPILS",
+   "source": "production/universal-rig-8dir/spherical-40-dec20/cape-jones/cells (8x5)"
+  },
+  {
+   "id": "y236.25_p-60",
+   "yaw_deg": 236.25,
+   "pitch_deg": -60,
+   "type": "transform-derived:yaw-warp-354",
+   "file": "assets/cells354/cells/cell-y236_25_p-60.png",
+   "default_eyes": "all-white NO PUPILS",
+   "source": "warp +11.25deg from y225.0 p-60 (source-art)"
+  },
+  {
+   "id": "y247.5_p-60",
+   "yaw_deg": 247.5,
+   "pitch_deg": -60,
+   "type": "transform-derived:diagonal-yaw-warp",
+   "file": "assets/cells354/cells/cell-y247_5_p-60.png",
+   "default_eyes": "all-white NO PUPILS",
+   "source": "interpolation between real neighbouring source cells"
+  },
+  {
+   "id": "y258.75_p-60",
+   "yaw_deg": 258.75,
+   "pitch_deg": -60,
+   "type": "transform-derived:yaw-warp-354",
+   "file": "assets/cells354/cells/cell-y258_75_p-60.png",
+   "default_eyes": "all-white NO PUPILS",
+   "source": "warp +11.25deg from y247.5 p-60 (transform-derived:diagonal-yaw-warp)"
+  },
+  {
+   "id": "y270.0_p-60",
+   "yaw_deg": 270.0,
+   "pitch_deg": -60,
+   "type": "source-art",
+   "file": "assets/cells354/cells/cell-y270_0_p-60.png",
+   "default_eyes": "all-white NO PUPILS",
+   "source": "production/universal-rig-8dir/spherical-40-dec20/cape-jones/cells (8x5)"
+  },
+  {
+   "id": "y281.25_p-60",
+   "yaw_deg": 281.25,
+   "pitch_deg": -60,
+   "type": "transform-derived:yaw-warp-354",
+   "file": "assets/cells354/cells/cell-y281_25_p-60.png",
+   "default_eyes": "all-white NO PUPILS",
+   "source": "warp +11.25deg from y270.0 p-60 (source-art)"
+  },
+  {
+   "id": "y292.5_p-60",
+   "yaw_deg": 292.5,
+   "pitch_deg": -60,
+   "type": "transform-derived:diagonal-yaw-warp",
+   "file": "assets/cells354/cells/cell-y292_5_p-60.png",
+   "default_eyes": "all-white NO PUPILS",
+   "source": "interpolation between real neighbouring source cells"
+  },
+  {
+   "id": "y303.75_p-60",
+   "yaw_deg": 303.75,
+   "pitch_deg": -60,
+   "type": "transform-derived:yaw-warp-354",
+   "file": "assets/cells354/cells/cell-y303_75_p-60.png",
+   "default_eyes": "all-white NO PUPILS",
+   "source": "warp +11.25deg from y292.5 p-60 (transform-derived:diagonal-yaw-warp)"
+  },
+  {
+   "id": "y315.0_p-60",
+   "yaw_deg": 315.0,
+   "pitch_deg": -60,
+   "type": "source-art",
+   "file": "assets/cells354/cells/cell-y315_0_p-60.png",
+   "default_eyes": "all-white NO PUPILS",
+   "source": "production/universal-rig-8dir/spherical-40-dec20/cape-jones/cells (8x5)"
+  },
+  {
+   "id": "y326.25_p-60",
+   "yaw_deg": 326.25,
+   "pitch_deg": -60,
+   "type": "transform-derived:yaw-warp-354",
+   "file": "assets/cells354/cells/cell-y326_25_p-60.png",
+   "default_eyes": "all-white NO PUPILS",
+   "source": "warp +11.25deg from y315.0 p-60 (source-art)"
+  },
+  {
+   "id": "y337.5_p-60",
+   "yaw_deg": 337.5,
+   "pitch_deg": -60,
+   "type": "transform-derived:diagonal-yaw-warp",
+   "file": "assets/cells354/cells/cell-y337_5_p-60.png",
+   "default_eyes": "all-white NO PUPILS",
+   "source": "interpolation between real neighbouring source cells"
+  },
+  {
+   "id": "y348.75_p-60",
+   "yaw_deg": 348.75,
+   "pitch_deg": -60,
+   "type": "transform-derived:yaw-warp-354",
+   "file": "assets/cells354/cells/cell-y348_75_p-60.png",
+   "default_eyes": "all-white NO PUPILS",
+   "source": "warp -11.25deg from y0.0 p-60 (source-art)"
+  },
+  {
+   "id": "y0.0_p-75",
+   "yaw_deg": 0.0,
+   "pitch_deg": -75,
+   "type": "generated-drawn-key",
+   "file": "assets/cells354/cells/cell-y0_0_p-75.png",
+   "default_eyes": "all-white NO PUPILS",
+   "source": "image-model generated drawn, identity-locked to spherical-40 front/+60/-60, magenta-keyed clean alpha"
+  },
+  {
+   "id": "y11.25_p-75",
+   "yaw_deg": 11.25,
+   "pitch_deg": -75,
+   "type": "transform-derived:yaw-warp-354",
+   "file": "assets/cells354/cells/cell-y11_25_p-75.png",
+   "default_eyes": "all-white NO PUPILS",
+   "source": "warp +11.25deg from y0.0 p-75 (generated-drawn-key)"
+  },
+  {
+   "id": "y22.5_p-75",
+   "yaw_deg": 22.5,
+   "pitch_deg": -75,
+   "type": "transform-derived:pitch-extrapolation+diagonal-yaw",
+   "file": "assets/cells354/cells/cell-y22_5_p-75.png",
+   "default_eyes": "all-white NO PUPILS",
+   "source": "warp extrapolation from p-60 cell (no source art at p-75 this yaw)"
+  },
+  {
+   "id": "y33.75_p-75",
+   "yaw_deg": 33.75,
+   "pitch_deg": -75,
+   "type": "transform-derived:yaw-warp-354",
+   "file": "assets/cells354/cells/cell-y33_75_p-75.png",
+   "default_eyes": "all-white NO PUPILS",
+   "source": "warp +11.25deg from y22.5 p-75 (transform-derived:pitch-extrapolation+diagonal-yaw)"
+  },
+  {
+   "id": "y45.0_p-75",
+   "yaw_deg": 45.0,
+   "pitch_deg": -75,
+   "type": "transform-derived:pitch-extrapolation",
+   "file": "assets/cells354/cells/cell-y45_0_p-75.png",
+   "default_eyes": "all-white NO PUPILS",
+   "source": "warp extrapolation from p-60 cell (no source art at p-75 this yaw)"
+  },
+  {
+   "id": "y56.25_p-75",
+   "yaw_deg": 56.25,
+   "pitch_deg": -75,
+   "type": "transform-derived:yaw-warp-354",
+   "file": "assets/cells354/cells/cell-y56_25_p-75.png",
+   "default_eyes": "all-white NO PUPILS",
+   "source": "warp +11.25deg from y45.0 p-75 (transform-derived:pitch-extrapolation)"
+  },
+  {
+   "id": "y67.5_p-75",
+   "yaw_deg": 67.5,
+   "pitch_deg": -75,
+   "type": "transform-derived:pitch-extrapolation+diagonal-yaw",
+   "file": "assets/cells354/cells/cell-y67_5_p-75.png",
+   "default_eyes": "all-white NO PUPILS",
+   "source": "warp extrapolation from p-60 cell (no source art at p-75 this yaw)"
+  },
+  {
+   "id": "y78.75_p-75",
+   "yaw_deg": 78.75,
+   "pitch_deg": -75,
+   "type": "transform-derived:yaw-warp-354",
+   "file": "assets/cells354/cells/cell-y78_75_p-75.png",
+   "default_eyes": "all-white NO PUPILS",
+   "source": "warp +11.25deg from y67.5 p-75 (transform-derived:pitch-extrapolation+diagonal-yaw)"
+  },
+  {
+   "id": "y90.0_p-75",
+   "yaw_deg": 90.0,
+   "pitch_deg": -75,
+   "type": "transform-derived:pitch-extrapolation",
+   "file": "assets/cells354/cells/cell-y90_0_p-75.png",
+   "default_eyes": "all-white NO PUPILS",
+   "source": "warp extrapolation from p-60 cell (no source art at p-75 this yaw)"
+  },
+  {
+   "id": "y101.25_p-75",
+   "yaw_deg": 101.25,
+   "pitch_deg": -75,
+   "type": "transform-derived:yaw-warp-354",
+   "file": "assets/cells354/cells/cell-y101_25_p-75.png",
+   "default_eyes": "all-white NO PUPILS",
+   "source": "warp +11.25deg from y90.0 p-75 (transform-derived:pitch-extrapolation)"
+  },
+  {
+   "id": "y112.5_p-75",
+   "yaw_deg": 112.5,
+   "pitch_deg": -75,
+   "type": "transform-derived:pitch-extrapolation+diagonal-yaw",
+   "file": "assets/cells354/cells/cell-y112_5_p-75.png",
+   "default_eyes": "all-white NO PUPILS",
+   "source": "warp extrapolation from p-60 cell (no source art at p-75 this yaw)"
+  },
+  {
+   "id": "y123.75_p-75",
+   "yaw_deg": 123.75,
+   "pitch_deg": -75,
+   "type": "transform-derived:yaw-warp-354",
+   "file": "assets/cells354/cells/cell-y123_75_p-75.png",
+   "default_eyes": "all-white NO PUPILS",
+   "source": "warp +11.25deg from y112.5 p-75 (transform-derived:pitch-extrapolation+diagonal-yaw)"
+  },
+  {
+   "id": "y135.0_p-75",
+   "yaw_deg": 135.0,
+   "pitch_deg": -75,
+   "type": "transform-derived:pitch-extrapolation",
+   "file": "assets/cells354/cells/cell-y135_0_p-75.png",
+   "default_eyes": "all-white NO PUPILS",
+   "source": "warp extrapolation from p-60 cell (no source art at p-75 this yaw)"
+  },
+  {
+   "id": "y146.25_p-75",
+   "yaw_deg": 146.25,
+   "pitch_deg": -75,
+   "type": "transform-derived:yaw-warp-354",
+   "file": "assets/cells354/cells/cell-y146_25_p-75.png",
+   "default_eyes": "all-white NO PUPILS",
+   "source": "warp +11.25deg from y135.0 p-75 (transform-derived:pitch-extrapolation)"
+  },
+  {
+   "id": "y157.5_p-75",
+   "yaw_deg": 157.5,
+   "pitch_deg": -75,
+   "type": "transform-derived:pitch-extrapolation+diagonal-yaw",
+   "file": "assets/cells354/cells/cell-y157_5_p-75.png",
+   "default_eyes": "all-white NO PUPILS",
+   "source": "warp extrapolation from p-60 cell (no source art at p-75 this yaw)"
+  },
+  {
+   "id": "y168.75_p-75",
+   "yaw_deg": 168.75,
+   "pitch_deg": -75,
+   "type": "transform-derived:yaw-warp-354",
+   "file": "assets/cells354/cells/cell-y168_75_p-75.png",
+   "default_eyes": "all-white NO PUPILS",
+   "source": "warp +11.25deg from y157.5 p-75 (transform-derived:pitch-extrapolation+diagonal-yaw)"
+  },
+  {
+   "id": "y180.0_p-75",
+   "yaw_deg": 180.0,
+   "pitch_deg": -75,
+   "type": "transform-derived:pitch-extrapolation",
+   "file": "assets/cells354/cells/cell-y180_0_p-75.png",
+   "default_eyes": "all-white NO PUPILS",
+   "source": "warp extrapolation from p-60 cell (no source art at p-75 this yaw)"
+  },
+  {
+   "id": "y191.25_p-75",
+   "yaw_deg": 191.25,
+   "pitch_deg": -75,
+   "type": "transform-derived:yaw-warp-354",
+   "file": "assets/cells354/cells/cell-y191_25_p-75.png",
+   "default_eyes": "all-white NO PUPILS",
+   "source": "warp +11.25deg from y180.0 p-75 (transform-derived:pitch-extrapolation)"
+  },
+  {
+   "id": "y202.5_p-75",
+   "yaw_deg": 202.5,
+   "pitch_deg": -75,
+   "type": "transform-derived:pitch-extrapolation+diagonal-yaw",
+   "file": "assets/cells354/cells/cell-y202_5_p-75.png",
+   "default_eyes": "all-white NO PUPILS",
+   "source": "warp extrapolation from p-60 cell (no source art at p-75 this yaw)"
+  },
+  {
+   "id": "y213.75_p-75",
+   "yaw_deg": 213.75,
+   "pitch_deg": -75,
+   "type": "transform-derived:yaw-warp-354",
+   "file": "assets/cells354/cells/cell-y213_75_p-75.png",
+   "default_eyes": "all-white NO PUPILS",
+   "source": "warp +11.25deg from y202.5 p-75 (transform-derived:pitch-extrapolation+diagonal-yaw)"
+  },
+  {
+   "id": "y225.0_p-75",
+   "yaw_deg": 225.0,
+   "pitch_deg": -75,
+   "type": "transform-derived:pitch-extrapolation",
+   "file": "assets/cells354/cells/cell-y225_0_p-75.png",
+   "default_eyes": "all-white NO PUPILS",
+   "source": "warp extrapolation from p-60 cell (no source art at p-75 this yaw)"
+  },
+  {
+   "id": "y236.25_p-75",
+   "yaw_deg": 236.25,
+   "pitch_deg": -75,
+   "type": "transform-derived:yaw-warp-354",
+   "file": "assets/cells354/cells/cell-y236_25_p-75.png",
+   "default_eyes": "all-white NO PUPILS",
+   "source": "warp +11.25deg from y225.0 p-75 (transform-derived:pitch-extrapolation)"
+  },
+  {
+   "id": "y247.5_p-75",
+   "yaw_deg": 247.5,
+   "pitch_deg": -75,
+   "type": "transform-derived:pitch-extrapolation+diagonal-yaw",
+   "file": "assets/cells354/cells/cell-y247_5_p-75.png",
+   "default_eyes": "all-white NO PUPILS",
+   "source": "warp extrapolation from p-60 cell (no source art at p-75 this yaw)"
+  },
+  {
+   "id": "y258.75_p-75",
+   "yaw_deg": 258.75,
+   "pitch_deg": -75,
+   "type": "transform-derived:yaw-warp-354",
+   "file": "assets/cells354/cells/cell-y258_75_p-75.png",
+   "default_eyes": "all-white NO PUPILS",
+   "source": "warp +11.25deg from y247.5 p-75 (transform-derived:pitch-extrapolation+diagonal-yaw)"
+  },
+  {
+   "id": "y270.0_p-75",
+   "yaw_deg": 270.0,
+   "pitch_deg": -75,
+   "type": "transform-derived:pitch-extrapolation",
+   "file": "assets/cells354/cells/cell-y270_0_p-75.png",
+   "default_eyes": "all-white NO PUPILS",
+   "source": "warp extrapolation from p-60 cell (no source art at p-75 this yaw)"
+  },
+  {
+   "id": "y281.25_p-75",
+   "yaw_deg": 281.25,
+   "pitch_deg": -75,
+   "type": "transform-derived:yaw-warp-354",
+   "file": "assets/cells354/cells/cell-y281_25_p-75.png",
+   "default_eyes": "all-white NO PUPILS",
+   "source": "warp +11.25deg from y270.0 p-75 (transform-derived:pitch-extrapolation)"
+  },
+  {
+   "id": "y292.5_p-75",
+   "yaw_deg": 292.5,
+   "pitch_deg": -75,
+   "type": "transform-derived:pitch-extrapolation+diagonal-yaw",
+   "file": "assets/cells354/cells/cell-y292_5_p-75.png",
+   "default_eyes": "all-white NO PUPILS",
+   "source": "warp extrapolation from p-60 cell (no source art at p-75 this yaw)"
+  },
+  {
+   "id": "y303.75_p-75",
+   "yaw_deg": 303.75,
+   "pitch_deg": -75,
+   "type": "transform-derived:yaw-warp-354",
+   "file": "assets/cells354/cells/cell-y303_75_p-75.png",
+   "default_eyes": "all-white NO PUPILS",
+   "source": "warp +11.25deg from y292.5 p-75 (transform-derived:pitch-extrapolation+diagonal-yaw)"
+  },
+  {
+   "id": "y315.0_p-75",
+   "yaw_deg": 315.0,
+   "pitch_deg": -75,
+   "type": "transform-derived:pitch-extrapolation",
+   "file": "assets/cells354/cells/cell-y315_0_p-75.png",
+   "default_eyes": "all-white NO PUPILS",
+   "source": "warp extrapolation from p-60 cell (no source art at p-75 this yaw)"
+  },
+  {
+   "id": "y326.25_p-75",
+   "yaw_deg": 326.25,
+   "pitch_deg": -75,
+   "type": "transform-derived:yaw-warp-354",
+   "file": "assets/cells354/cells/cell-y326_25_p-75.png",
+   "default_eyes": "all-white NO PUPILS",
+   "source": "warp +11.25deg from y315.0 p-75 (transform-derived:pitch-extrapolation)"
+  },
+  {
+   "id": "y337.5_p-75",
+   "yaw_deg": 337.5,
+   "pitch_deg": -75,
+   "type": "transform-derived:pitch-extrapolation+diagonal-yaw",
+   "file": "assets/cells354/cells/cell-y337_5_p-75.png",
+   "default_eyes": "all-white NO PUPILS",
+   "source": "warp extrapolation from p-60 cell (no source art at p-75 this yaw)"
+  },
+  {
+   "id": "y348.75_p-75",
+   "yaw_deg": 348.75,
+   "pitch_deg": -75,
+   "type": "transform-derived:yaw-warp-354",
+   "file": "assets/cells354/cells/cell-y348_75_p-75.png",
+   "default_eyes": "all-white NO PUPILS",
+   "source": "warp -11.25deg from y0.0 p-75 (generated-drawn-key)"
+  },
+  {
+   "id": "pole-top_p+90",
+   "yaw_deg": null,
+   "pitch_deg": 90,
+   "type": "generated-drawn-key",
+   "file": "assets/cells354/cells/cell-pole-top_p+90.png",
+   "default_eyes": "all-white NO PUPILS",
+   "source": "image-model generated drawn top-down, identity-locked, magenta-keyed clean alpha"
+  },
+  {
+   "id": "pole-bottom_p-90",
+   "yaw_deg": null,
+   "pitch_deg": -90,
+   "type": "generated-drawn-key",
+   "file": "assets/cells354/cells/cell-pole-bottom_p-90.png",
+   "default_eyes": "all-white NO PUPILS",
+   "source": "image-model generated drawn bottom-up, identity-locked, magenta-keyed clean alpha"
+  }
+ ]
+}

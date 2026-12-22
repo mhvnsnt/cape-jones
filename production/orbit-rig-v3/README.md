@@ -248,3 +248,30 @@ clean alpha, NO black halo/extra outline inside pieces, provenance per piece):
 - Proofs: proof/bank-v8-eyes|brows|mouths.png; lane proofs in puppet-v8/*/
 Defects flagged honest in lane manifests (mouths-a lip-ring/pout set, subtle
 look dirs, hand snap/salute/claw) — owner verdict. 354/tricks = separate lane.
+
+## v8 — 266 + 354 FULL GRID + tricks + libraries (2026-12-22, owner)
+Sequence built: **178 standard** (16 yaw) → **266** (24 yaw x11 +2 poles) →
+**354 full grid** (32 yaw x11 pitch rows +2 poles, yaw step 11.25°).
+Individual cell files + manifests with per-cell provenance in
+`assets/cells178|cells266|cells354/`; FLA-style contact sheets per pitch row
+`proof/sheets354/row-p*.png` + full `proof/contact-sheet-354.png`.
+354 counts: 40 source-art, 4 generated-drawn keys, 310 transform-derived
+(yaw/pitch warp — drawn replacement owed per doctrine below).
+**Trick/extreme pieces: 76** (`assets/tricks/`, proof/trick-sheet.png):
+4 generated-drawn keys (fist-to-camera, foot-to-camera, wide-lens hero,
+smear-multiples) + 72 transform variants (smear/squash/stretch/wide/tele/
+multiples/foreshorten/cape-billow x hero angles).
+**FLA piece count full coverage: 354 cells x 11 pieces avg = 3,894 +
+face banks ~525 + tricks 76 = 4,495 pieces** (`assets/cells354/fla-piece-count.json`).
+**Libraries** (`assets/libraries/libraries.json`, proof/libraries-sheet.png,
+proof/cape-cycle.gif): 12 generated-drawn expressions, cape cycle 8 generated
++ 10 source cape pieces (billow/sweep/hang/settle/diag — cape is unique,
+most CN characters lack it), hands 12 source (+16 new in bank), eye cycle +
+mouth cycle frame lists, body cycles idle/walk/fight 8f each, pivots measured
+16 yaw level (head/body/arm estimates labelled; front exact).
+Banks already at Gumball depth in bank.json: **eyes 37 labels, mouths 144,
+brows 16** (target eyes 37 / mouths 133 — met/exceeded, per-bucket owed).
+**Doctrine: draw every angle AND use skew where necessary** (in-betweens,
+cycles, extremes) — skew supplements drawn keys, never replaces them.
+Separate head/body/arm pivots all directions. Clean alpha, no black halo,
+all-white default eyes throughout.
