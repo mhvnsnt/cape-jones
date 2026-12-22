@@ -31,8 +31,12 @@ sheet(cells,8,f"{B}/proof/contact-sheet-40.png",240)
 head=Image.open(f"{B}/assets/expressions/nopupils/pieces-nopupils/front/head.png").convert("RGBA")
 def comp(eyes=None,mouth=None,brow=None):
     im=head.copy()
-    if mouth:  # compositing only: erase default stern mouth with sampled face tan
-        from PIL import ImageDraw as _D; _D.Draw(im).rounded_rectangle([208,140,272,172],8,fill=(242,183,140,255))
+    if mouth:  # erase default stern mouth by sampled-pixel interpolation, NO flat fill (owner law Dec22)
+        x0,y0,x1,y1=208,140,272,172
+        for x in range(x0,x1+1):
+            top=head.getpixel((x,y0-2)); bot=head.getpixel((x,y1+2))
+            for y in range(y0,y1+1):
+                t=(y-y0)/(y1-y0); im.putpixel((x,y),tuple(round(top[i]*(1-t)+bot[i]*t) for i in range(3))+(255,))
     for kind,name in [("brows",brow),("eyes",eyes),("mouths",mouth)]:
         if name: im.alpha_composite(Image.open(f"{B}/assets/banks/{kind}-{name}.png").convert("RGBA"))
     return im.crop((150,20,330,215))

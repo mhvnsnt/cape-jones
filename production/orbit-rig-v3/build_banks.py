@@ -6,8 +6,7 @@ Sources (mhvnsnt/cape-jones): production/2d-parking-lot/v2/rig-parts/eyes_*
 cape-jones-rig/pieces/Eye_White_L/R + Eyes_AngryStrip, eyes-normal-superhero-v4
 strips, pack4 eye-strips + visemes, apply-donor mouths-clean + pieces/Mouth_*.
 Overlays are full head-piece canvas 450x222, pieces scaled/registered only
-(transform of actual piece pixels, no redraw). Mouth swap uses a tan patch
-sampled from face to erase default mouth under the swapped piece (compositing,
+(transform of actual piece pixels, no redraw). Mouth swap erases default mouth by sampled-pixel interpolation at composite time (no flat fill,
 mouth shape itself is the actual piece)."""
 from PIL import Image
 import numpy as np, json, os, glob
@@ -41,8 +40,7 @@ for name,f in [("default-blank","eyes_white_default.png"),("pupils-center","eyes
 # mouths over tan erase-patch
 from PIL import ImageDraw
 def mouth(name,path,width,src):
-    out=Image.new("RGBA",(W,H),(0,0,0,0)); d=ImageDraw.Draw(out)
-    d.rounded_rectangle([206,140,272,170],8,fill=tan+(255,))
+    out=Image.new("RGBA",(W,H),(0,0,0,0))  # NO flat tan patch baked in (owner law Dec22); blank at composite via sampled interpolation
     out.alpha_composite(place(path,239,155,width)); save("mouths",name,out,src)
 mouth("stern-default",f"{M}/Mouth_Closed_Clean.png",62,"apply-donor-to-rigs-v2-20261220/mouths-clean/Mouth_Closed_Clean.png DEFAULT")
 mouth("open",f"{M}/Mouth_Open_Clean.png",46,"mouths-clean/Mouth_Open_Clean.png")

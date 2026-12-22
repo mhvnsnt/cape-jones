@@ -64,8 +64,18 @@ json.dump(placement,open(f"{OUT}/placement.json","w"),indent=1)
 # proof: head composite, erase default mouth with tan sample, overlay drawn pieces
 head=Image.open(f"{B}/assets/expressions/nopupils/pieces-nopupils/front/head.png").convert("RGBA")
 tan=head.getpixel((239,140))[:3]
+def blank_interp(im, head, box):
+    """Blank feature by vertical interpolation of exact sampled pixels above/below
+    per column. NO flat fills ever (owner law Dec22)."""
+    x0,y0,x1,y1=box
+    for x in range(x0,x1+1):
+        top=head.getpixel((x,y0-2)); bot=head.getpixel((x,y1+2))
+        for y in range(y0,y1+1):
+            t=(y-y0)/(y1-y0)
+            im.putpixel((x,y),tuple(round(top[i]*(1-t)+bot[i]*t) for i in range(3))+(255,))
+    return im
 def comp(name):
-    im=head.copy(); d=ImageDraw.Draw(im); d.rectangle([205,138,274,172],fill=tan+(255,))
+    im=blank_interp(head.copy(),head,(205,138,274,172))
     im.alpha_composite(Image.open(f"{OUT}/mouths-{name}.png"))
     return im.crop((150,55,330,222)).resize((360,334),Image.LANCZOS)
 items=[("DEFAULT stern",comp("stern-default"))]+[(n,comp(n)) for n,_ in VIS[:13]]+[(n,comp(n)) for n,_ in EXPR[1:]]

@@ -275,3 +275,22 @@ brows 16** (target eyes 37 / mouths 133 — met/exceeded, per-bucket owed).
 cycles, extremes) — skew supplements drawn keys, never replaces them.
 Separate head/body/arm pivots all directions. Clean alpha, no black halo,
 all-white default eyes throughout.
+
+## DEFECT FIX Dec22: purple pill behind eyes
+Cause: proof renderer hand-tooled flat rectangle fill (90,40,140) to blank original eyes — mismatched purple, proof-only; eye pieces verified clean (no purple). Fix: blank by vertical interpolation of exact sampled mask pixels; same for mouth tan rectangle. Also cleaned gray semi-transparent line artifacts from source eye pieces (3956 px). No flat fills behind face pieces ever.
+
+## APPROVED Dec22: eyes bank (fixed version only)
+Owner: fixed eye sheet "perfect and approved". Eyes bank 37 labels APPROVED
+(fixed version only — sampled-interpolation blanking, no flat fill, no purple
+pill; proof/bank-v8-eyes.png). Default all-white NO pupils, pupils
+expression-only. Wrong flat-fill versions archived
+assets/superseded-do-not-use/ — DO NOT USE. Only approved fixed eye pieces
+referenced in bank.json / index.html / Godot EYE_LABELS.
+Flat-fill audit Dec22 (all sheets/pieces): banks 197, puppet-v8 197,
+tricks/libraries 44, proofs 24 scanned — pieces clean (no flat purple/tan,
+no purple in eye pieces, no tan-rect mouth overlays). Defect was proof/script
+only: build_banks.py (tan patch baked in mouth overlay builder),
+build_banks_v6.py + render_v4.py (flat tan rectangle in proofs). All three
+fixed to exact sampled-pixel interpolation; proofs regenerated:
+expression-bank.png, expression-bank-drawn-v6.png, viseme-zoom-v6.png
+(flat-color pixel count 0, zoom verified). No flat fills behind face pieces ever.

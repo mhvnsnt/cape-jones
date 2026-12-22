@@ -408,3 +408,7 @@ Index: index-all-characters-40sheets.jpg
 
 ## Chowder / dancers
 No 40-cell sheet documented; dancer outfit rigs APPROVED, Chowder baked into Sable/Velvet cells (separation owed). No sheet to verdict yet.
+
+## Eyes bank verdict (Dec22)
+APPROVED — owner approved fixed eye sheet ("perfect and approved").
+37 eye labels, fixed version only; wrong flat-fill versions superseded-do-not-use.
