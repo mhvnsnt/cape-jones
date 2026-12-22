@@ -1,0 +1,203 @@
+{
+ "kind": "other-outfit rig cut",
+ "approval": "NOT APPROVED pending owner verdict",
+ "angles_cells_held": [
+  "front rig pose"
+ ],
+ "angles_owed": "39/40 spherical cells (all except level-front rig pose); pose bank via rig transforms only, no angle art held",
+ "colourway_own": [
+  146,
+  114,
+  80
+ ],
+ "colourway_matching": [
+  158,
+  124,
+  82
+ ],
+ "chowder_mask": "orange tiger, period34 width9, seed19; mask = <piece>-mask.png fill only, screen-space, behind shadow-linework",
+ "defects": "front pose reads complete in held contact; no angle proof",
+ "pieces": [
+  {
+   "file": "roxie/detective-trench/pieces/_overlay-fill.png",
+   "piece": "_overlay",
+   "layer": "fill",
+   "cell_angle": "front rig pose (only angle held)",
+   "slot_rig": "lower_torso",
+   "slot_clean_fla": "cloth_remainder (pegged pelvis/lower_torso)",
+   "pivot": [
+    166,
+    202
+   ],
+   "parent": null,
+   "z": 44,
+   "source": "cape-dancers-outfit-rigs-dec20/pieces/roxie/detective-trench/_overlay-fill.png"
+  },
+  {
+   "file": "roxie/detective-trench/pieces/_overlay-mask.png",
+   "piece": "_overlay",
+   "layer": "mask",
+   "cell_angle": "front rig pose (only angle held)",
+   "slot_rig": "lower_torso",
+   "slot_clean_fla": "cloth_remainder (pegged pelvis/lower_torso)",
+   "pivot": [
+    166,
+    202
+   ],
+   "parent": null,
+   "z": 44,
+   "source": "cape-dancers-outfit-rigs-dec20/pieces/roxie/detective-trench/_overlay-mask.png"
+  },
+  {
+   "file": "roxie/detective-trench/pieces/_overlay-shadow-linework.png",
+   "piece": "_overlay",
+   "layer": "shadow-linework",
+   "cell_angle": "front rig pose (only angle held)",
+   "slot_rig": "lower_torso",
+   "slot_clean_fla": "cloth_remainder (pegged pelvis/lower_torso)",
+   "pivot": [
+    166,
+    202
+   ],
+   "parent": null,
+   "z": 44,
+   "source": "cape-dancers-outfit-rigs-dec20/pieces/roxie/detective-trench/_overlay-shadow-linework.png"
+  },
+  {
+   "file": "roxie/detective-trench/pieces/_overlay_upper-fill.png",
+   "piece": "_overlay_upper",
+   "layer": "fill",
+   "cell_angle": "front rig pose (only angle held)",
+   "slot_rig": "upper_torso",
+   "slot_clean_fla": "cloth_remainder (pegged torso/upper_torso)",
+   "pivot": [
+    152,
+    302
+   ],
+   "parent": "lower_torso",
+   "z": 44,
+   "source": "cape-dancers-outfit-rigs-dec20/pieces/roxie/detective-trench/_overlay_upper-fill.png"
+  },
+  {
+   "file": "roxie/detective-trench/pieces/_overlay_upper-mask.png",
+   "piece": "_overlay_upper",
+   "layer": "mask",
+   "cell_angle": "front rig pose (only angle held)",
+   "slot_rig": "upper_torso",
+   "slot_clean_fla": "cloth_remainder (pegged torso/upper_torso)",
+   "pivot": [
+    152,
+    302
+   ],
+   "parent": "lower_torso",
+   "z": 44,
+   "source": "cape-dancers-outfit-rigs-dec20/pieces/roxie/detective-trench/_overlay_upper-mask.png"
+  },
+  {
+   "file": "roxie/detective-trench/pieces/_overlay_upper-shadow-linework.png",
+   "piece": "_overlay_upper",
+   "layer": "shadow-linework",
+   "cell_angle": "front rig pose (only angle held)",
+   "slot_rig": "upper_torso",
+   "slot_clean_fla": "cloth_remainder (pegged torso/upper_torso)",
+   "pivot": [
+    152,
+    302
+   ],
+   "parent": "lower_torso",
+   "z": 44,
+   "source": "cape-dancers-outfit-rigs-dec20/pieces/roxie/detective-trench/_overlay_upper-shadow-linework.png"
+  },
+  {
+   "file": "roxie/detective-trench/pieces/lower_torso-fill.png",
+   "piece": "lower_torso",
+   "layer": "fill",
+   "cell_angle": "front rig pose (only angle held)",
+   "slot_rig": "lower_torso",
+   "slot_clean_fla": "pelvis",
+   "pivot": [
+    166,
+    202
+   ],
+   "parent": null,
+   "z": 30,
+   "source": "cape-dancers-outfit-rigs-dec20/pieces/roxie/detective-trench/lower_torso-fill.png"
+  },
+  {
+   "file": "roxie/detective-trench/pieces/lower_torso-mask.png",
+   "piece": "lower_torso",
+   "layer": "mask",
+   "cell_angle": "front rig pose (only angle held)",
+   "slot_rig": "lower_torso",
+   "slot_clean_fla": "pelvis",
+   "pivot": [
+    166,
+    202
+   ],
+   "parent": null,
+   "z": 30,
+   "source": "cape-dancers-outfit-rigs-dec20/pieces/roxie/detective-trench/lower_torso-mask.png"
+  },
+  {
+   "file": "roxie/detective-trench/pieces/lower_torso-shadow-linework.png",
+   "piece": "lower_torso",
+   "layer": "shadow-linework",
+   "cell_angle": "front rig pose (only angle held)",
+   "slot_rig": "lower_torso",
+   "slot_clean_fla": "pelvis",
+   "pivot": [
+    166,
+    202
+   ],
+   "parent": null,
+   "z": 30,
+   "source": "cape-dancers-outfit-rigs-dec20/pieces/roxie/detective-trench/lower_torso-shadow-linework.png"
+  },
+  {
+   "file": "roxie/detective-trench/pieces/upper_torso-fill.png",
+   "piece": "upper_torso",
+   "layer": "fill",
+   "cell_angle": "front rig pose (only angle held)",
+   "slot_rig": "upper_torso",
+   "slot_clean_fla": "torso",
+   "pivot": [
+    152,
+    302
+   ],
+   "parent": "lower_torso",
+   "z": 40,
+   "source": "cape-dancers-outfit-rigs-dec20/pieces/roxie/detective-trench/upper_torso-fill.png"
+  },
+  {
+   "file": "roxie/detective-trench/pieces/upper_torso-mask.png",
+   "piece": "upper_torso",
+   "layer": "mask",
+   "cell_angle": "front rig pose (only angle held)",
+   "slot_rig": "upper_torso",
+   "slot_clean_fla": "torso",
+   "pivot": [
+    152,
+    302
+   ],
+   "parent": "lower_torso",
+   "z": 40,
+   "source": "cape-dancers-outfit-rigs-dec20/pieces/roxie/detective-trench/upper_torso-mask.png"
+  },
+  {
+   "file": "roxie/detective-trench/pieces/upper_torso-shadow-linework.png",
+   "piece": "upper_torso",
+   "layer": "shadow-linework",
+   "cell_angle": "front rig pose (only angle held)",
+   "slot_rig": "upper_torso",
+   "slot_clean_fla": "torso",
+   "pivot": [
+    152,
+    302
+   ],
+   "parent": "lower_torso",
+   "z": 40,
+   "source": "cape-dancers-outfit-rigs-dec20/pieces/roxie/detective-trench/upper_torso-shadow-linework.png"
+  }
+ ],
+ "source_dir": "cape-dancers-outfit-rigs-dec20/pieces/roxie/detective-trench/"
+}

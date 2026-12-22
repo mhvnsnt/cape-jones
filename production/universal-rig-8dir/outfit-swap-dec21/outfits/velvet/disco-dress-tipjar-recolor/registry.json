@@ -1,0 +1,32 @@
+{
+ "kind": "Tip Jar side-story recolor, same silhouette as cold-open (superseded by wardrobe cut)",
+ "approval": "NOT APPROVED pending owner verdict",
+ "angles_cells_held": [
+  "front rig pose + Tip Jar scene pose renders"
+ ],
+ "angles_owed": "39/40 spherical cells",
+ "chowder_mask": "yellow cheetah, step30 rx3.5-7, seed19; outfits-system texture layer, identity default, alt stars/plaid/dots named in source registry (Velvet renders held only)",
+ "defects": "silhouette identical to default by design (gate silhouette_identical=true); not a distinct cut",
+ "pieces": [
+  {
+   "file": "velvet/disco-dress-tipjar-recolor/pieces/lower_torso.png",
+   "piece": "lower_torso",
+   "layer": "recolored torso piece (pattern baked by outfits system, not separated)",
+   "cell_angle": "front rig pose",
+   "slot_rig": "lower_torso",
+   "slot_clean_fla": "pelvis",
+   "source": "cape-dancers-outfits-dec20/pieces/velvet/disco-dress/lower_torso.png"
+  },
+  {
+   "file": "velvet/disco-dress-tipjar-recolor/pieces/upper_torso.png",
+   "piece": "upper_torso",
+   "layer": "recolored torso piece (pattern baked by outfits system, not separated)",
+   "cell_angle": "front rig pose",
+   "slot_rig": "upper_torso",
+   "slot_clean_fla": "torso",
+   "source": "cape-dancers-outfits-dec20/pieces/velvet/disco-dress/upper_torso.png"
+  }
+ ],
+ "source_dir": "cape-dancers-outfits-dec20/pieces/velvet/disco-dress/",
+ "scene": "cape-dancers-outfits-dec20/proof/velvet-roxie-sable-tip-jar-case.mp4 (The Case of the Missing Tip Jar)"
+}

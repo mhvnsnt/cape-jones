@@ -463,3 +463,15 @@ NOT APPROVED pending owner verdict.
 - Flow Roxie/Sable sheets DOWNLOADED Dec21 16:02-16:10 CST, sliced 25+25 alpha-pass, canonical 40 GATE FAIL (photoreal, wrong outfits, front-hemisphere A, single-pitch B), FLA blocked, reference only NOT APPROVED, default still 1/40 each: `production/universal-rig-8dir/roxie-sable-flow-dec21/downloaded-sliced-dec21/REPORT-FLOW-SLICED-GATE-DEC21.md` v2 row prompts ready for Flow regeneration.
 
 - Flow/Gemini v2 Roxie/Sable sheets Dec21 16:40-16:53 CST sliced reference 40+25, EYE GATE FAIL (Roxie eyes visible halter+shorts, Sable shorts+garter bob, angles/pitch not spec), FLA blocked, reference only NOT APPROVED, default still 1/40 each: `production/universal-rig-8dir/roxie-sable-flow-dec21/v2-eye-gate-dec21/REPORT-FLOW-V2-EYE-GATE-DEC21.md` Next browser: approved front+Velvet chart attached as references, 5-fig pitch rows, eye-check row 1 first.
+
+## OUTFIT SWAP + APPROVAL QUEUE + DIAGONAL 160 (Dec 21 23:04-23:09 CST owner orders)
+Pack `production/universal-rig-8dir/outfit-swap-dec21/`: 8-character inventory
+(AfroBeatz done APPROVED rig v7 40/40 default; Jerome chart APPROVED Dec21
+23:06 CST chart only, sheet/rig/voice v3 pending, grill only in close-up;
+only Roxie/Sable default 39/40 owed each, cast default 242/320), outfit-swap
+research (same master rig, outfit part banks per touched slot, sourced/
+inferred labeled), Roxie/Sable/Velvet other-outfit sheets+manifest+gate
+(defects labeled, catsuit swap-only), 34-item approval queue top versions
+only, diagonal 80 + 160 specs (32 yaw x5 pitch=160/char, 1280 slots, 960
+owed, smoother turn steps not FPS). NOT APPROVED pending owner verdict
+except Jerome chart.

@@ -1,0 +1,338 @@
+{
+ "kind": "other-outfit rig cut",
+ "approval": "NOT APPROVED pending owner verdict",
+ "angles_cells_held": [
+  "front rig pose"
+ ],
+ "angles_owed": "39/40 spherical cells (all except level-front rig pose); pose bank via rig transforms only, no angle art held",
+ "colourway_own": [
+  190,
+  28,
+  56
+ ],
+ "colourway_matching": [
+  20,
+  140,
+  140
+ ],
+ "chowder_mask": "orange tiger, period34 width9, seed19; mask = <piece>-mask.png fill only, screen-space, behind shadow-linework",
+ "defects": "rig cut is sleeveless top + thigh-high legs, cold-open bottom visible at pelvis; NOT the full-coverage 40-cell catsuit",
+ "pieces": [
+  {
+   "file": "roxie/spy-catsuit/pieces/_overlay_upper-fill.png",
+   "piece": "_overlay_upper",
+   "layer": "fill",
+   "cell_angle": "front rig pose (only angle held)",
+   "slot_rig": "upper_torso",
+   "slot_clean_fla": "cloth_remainder (pegged torso/upper_torso)",
+   "pivot": [
+    152,
+    302
+   ],
+   "parent": "lower_torso",
+   "z": 44,
+   "source": "cape-dancers-outfit-rigs-dec20/pieces/roxie/spy-catsuit/_overlay_upper-fill.png"
+  },
+  {
+   "file": "roxie/spy-catsuit/pieces/_overlay_upper-mask.png",
+   "piece": "_overlay_upper",
+   "layer": "mask",
+   "cell_angle": "front rig pose (only angle held)",
+   "slot_rig": "upper_torso",
+   "slot_clean_fla": "cloth_remainder (pegged torso/upper_torso)",
+   "pivot": [
+    152,
+    302
+   ],
+   "parent": "lower_torso",
+   "z": 44,
+   "source": "cape-dancers-outfit-rigs-dec20/pieces/roxie/spy-catsuit/_overlay_upper-mask.png"
+  },
+  {
+   "file": "roxie/spy-catsuit/pieces/_overlay_upper-shadow-linework.png",
+   "piece": "_overlay_upper",
+   "layer": "shadow-linework",
+   "cell_angle": "front rig pose (only angle held)",
+   "slot_rig": "upper_torso",
+   "slot_clean_fla": "cloth_remainder (pegged torso/upper_torso)",
+   "pivot": [
+    152,
+    302
+   ],
+   "parent": "lower_torso",
+   "z": 44,
+   "source": "cape-dancers-outfit-rigs-dec20/pieces/roxie/spy-catsuit/_overlay_upper-shadow-linework.png"
+  },
+  {
+   "file": "roxie/spy-catsuit/pieces/calf_L-fill.png",
+   "piece": "calf_L",
+   "layer": "fill",
+   "cell_angle": "front rig pose (only angle held)",
+   "slot_rig": "calf_L",
+   "slot_clean_fla": "shin_L",
+   "pivot": [
+    36.9,
+    29.0
+   ],
+   "parent": "thigh_L",
+   "z": 24,
+   "source": "cape-dancers-outfit-rigs-dec20/pieces/roxie/spy-catsuit/calf_L-fill.png"
+  },
+  {
+   "file": "roxie/spy-catsuit/pieces/calf_L-mask.png",
+   "piece": "calf_L",
+   "layer": "mask",
+   "cell_angle": "front rig pose (only angle held)",
+   "slot_rig": "calf_L",
+   "slot_clean_fla": "shin_L",
+   "pivot": [
+    36.9,
+    29.0
+   ],
+   "parent": "thigh_L",
+   "z": 24,
+   "source": "cape-dancers-outfit-rigs-dec20/pieces/roxie/spy-catsuit/calf_L-mask.png"
+  },
+  {
+   "file": "roxie/spy-catsuit/pieces/calf_L-shadow-linework.png",
+   "piece": "calf_L",
+   "layer": "shadow-linework",
+   "cell_angle": "front rig pose (only angle held)",
+   "slot_rig": "calf_L",
+   "slot_clean_fla": "shin_L",
+   "pivot": [
+    36.9,
+    29.0
+   ],
+   "parent": "thigh_L",
+   "z": 24,
+   "source": "cape-dancers-outfit-rigs-dec20/pieces/roxie/spy-catsuit/calf_L-shadow-linework.png"
+  },
+  {
+   "file": "roxie/spy-catsuit/pieces/calf_R-fill.png",
+   "piece": "calf_R",
+   "layer": "fill",
+   "cell_angle": "front rig pose (only angle held)",
+   "slot_rig": "calf_R",
+   "slot_clean_fla": "shin_R",
+   "pivot": [
+    43.7,
+    28.6
+   ],
+   "parent": "thigh_R",
+   "z": 22,
+   "source": "cape-dancers-outfit-rigs-dec20/pieces/roxie/spy-catsuit/calf_R-fill.png"
+  },
+  {
+   "file": "roxie/spy-catsuit/pieces/calf_R-mask.png",
+   "piece": "calf_R",
+   "layer": "mask",
+   "cell_angle": "front rig pose (only angle held)",
+   "slot_rig": "calf_R",
+   "slot_clean_fla": "shin_R",
+   "pivot": [
+    43.7,
+    28.6
+   ],
+   "parent": "thigh_R",
+   "z": 22,
+   "source": "cape-dancers-outfit-rigs-dec20/pieces/roxie/spy-catsuit/calf_R-mask.png"
+  },
+  {
+   "file": "roxie/spy-catsuit/pieces/calf_R-shadow-linework.png",
+   "piece": "calf_R",
+   "layer": "shadow-linework",
+   "cell_angle": "front rig pose (only angle held)",
+   "slot_rig": "calf_R",
+   "slot_clean_fla": "shin_R",
+   "pivot": [
+    43.7,
+    28.6
+   ],
+   "parent": "thigh_R",
+   "z": 22,
+   "source": "cape-dancers-outfit-rigs-dec20/pieces/roxie/spy-catsuit/calf_R-shadow-linework.png"
+  },
+  {
+   "file": "roxie/spy-catsuit/pieces/lower_torso-fill.png",
+   "piece": "lower_torso",
+   "layer": "fill",
+   "cell_angle": "front rig pose (only angle held)",
+   "slot_rig": "lower_torso",
+   "slot_clean_fla": "pelvis",
+   "pivot": [
+    166,
+    202
+   ],
+   "parent": null,
+   "z": 30,
+   "source": "cape-dancers-outfit-rigs-dec20/pieces/roxie/spy-catsuit/lower_torso-fill.png"
+  },
+  {
+   "file": "roxie/spy-catsuit/pieces/lower_torso-mask.png",
+   "piece": "lower_torso",
+   "layer": "mask",
+   "cell_angle": "front rig pose (only angle held)",
+   "slot_rig": "lower_torso",
+   "slot_clean_fla": "pelvis",
+   "pivot": [
+    166,
+    202
+   ],
+   "parent": null,
+   "z": 30,
+   "source": "cape-dancers-outfit-rigs-dec20/pieces/roxie/spy-catsuit/lower_torso-mask.png"
+  },
+  {
+   "file": "roxie/spy-catsuit/pieces/lower_torso-shadow-linework.png",
+   "piece": "lower_torso",
+   "layer": "shadow-linework",
+   "cell_angle": "front rig pose (only angle held)",
+   "slot_rig": "lower_torso",
+   "slot_clean_fla": "pelvis",
+   "pivot": [
+    166,
+    202
+   ],
+   "parent": null,
+   "z": 30,
+   "source": "cape-dancers-outfit-rigs-dec20/pieces/roxie/spy-catsuit/lower_torso-shadow-linework.png"
+  },
+  {
+   "file": "roxie/spy-catsuit/pieces/thigh_L-fill.png",
+   "piece": "thigh_L",
+   "layer": "fill",
+   "cell_angle": "front rig pose (only angle held)",
+   "slot_rig": "thigh_L",
+   "slot_clean_fla": "thigh_L",
+   "pivot": [
+    73.9,
+    42.0
+   ],
+   "parent": "lower_torso",
+   "z": 25,
+   "source": "cape-dancers-outfit-rigs-dec20/pieces/roxie/spy-catsuit/thigh_L-fill.png"
+  },
+  {
+   "file": "roxie/spy-catsuit/pieces/thigh_L-mask.png",
+   "piece": "thigh_L",
+   "layer": "mask",
+   "cell_angle": "front rig pose (only angle held)",
+   "slot_rig": "thigh_L",
+   "slot_clean_fla": "thigh_L",
+   "pivot": [
+    73.9,
+    42.0
+   ],
+   "parent": "lower_torso",
+   "z": 25,
+   "source": "cape-dancers-outfit-rigs-dec20/pieces/roxie/spy-catsuit/thigh_L-mask.png"
+  },
+  {
+   "file": "roxie/spy-catsuit/pieces/thigh_L-shadow-linework.png",
+   "piece": "thigh_L",
+   "layer": "shadow-linework",
+   "cell_angle": "front rig pose (only angle held)",
+   "slot_rig": "thigh_L",
+   "slot_clean_fla": "thigh_L",
+   "pivot": [
+    73.9,
+    42.0
+   ],
+   "parent": "lower_torso",
+   "z": 25,
+   "source": "cape-dancers-outfit-rigs-dec20/pieces/roxie/spy-catsuit/thigh_L-shadow-linework.png"
+  },
+  {
+   "file": "roxie/spy-catsuit/pieces/thigh_R-fill.png",
+   "piece": "thigh_R",
+   "layer": "fill",
+   "cell_angle": "front rig pose (only angle held)",
+   "slot_rig": "thigh_R",
+   "slot_clean_fla": "thigh_R",
+   "pivot": [
+    49.4,
+    42.1
+   ],
+   "parent": "lower_torso",
+   "z": 23,
+   "source": "cape-dancers-outfit-rigs-dec20/pieces/roxie/spy-catsuit/thigh_R-fill.png"
+  },
+  {
+   "file": "roxie/spy-catsuit/pieces/thigh_R-mask.png",
+   "piece": "thigh_R",
+   "layer": "mask",
+   "cell_angle": "front rig pose (only angle held)",
+   "slot_rig": "thigh_R",
+   "slot_clean_fla": "thigh_R",
+   "pivot": [
+    49.4,
+    42.1
+   ],
+   "parent": "lower_torso",
+   "z": 23,
+   "source": "cape-dancers-outfit-rigs-dec20/pieces/roxie/spy-catsuit/thigh_R-mask.png"
+  },
+  {
+   "file": "roxie/spy-catsuit/pieces/thigh_R-shadow-linework.png",
+   "piece": "thigh_R",
+   "layer": "shadow-linework",
+   "cell_angle": "front rig pose (only angle held)",
+   "slot_rig": "thigh_R",
+   "slot_clean_fla": "thigh_R",
+   "pivot": [
+    49.4,
+    42.1
+   ],
+   "parent": "lower_torso",
+   "z": 23,
+   "source": "cape-dancers-outfit-rigs-dec20/pieces/roxie/spy-catsuit/thigh_R-shadow-linework.png"
+  },
+  {
+   "file": "roxie/spy-catsuit/pieces/upper_torso-fill.png",
+   "piece": "upper_torso",
+   "layer": "fill",
+   "cell_angle": "front rig pose (only angle held)",
+   "slot_rig": "upper_torso",
+   "slot_clean_fla": "torso",
+   "pivot": [
+    152,
+    302
+   ],
+   "parent": "lower_torso",
+   "z": 40,
+   "source": "cape-dancers-outfit-rigs-dec20/pieces/roxie/spy-catsuit/upper_torso-fill.png"
+  },
+  {
+   "file": "roxie/spy-catsuit/pieces/upper_torso-mask.png",
+   "piece": "upper_torso",
+   "layer": "mask",
+   "cell_angle": "front rig pose (only angle held)",
+   "slot_rig": "upper_torso",
+   "slot_clean_fla": "torso",
+   "pivot": [
+    152,
+    302
+   ],
+   "parent": "lower_torso",
+   "z": 40,
+   "source": "cape-dancers-outfit-rigs-dec20/pieces/roxie/spy-catsuit/upper_torso-mask.png"
+  },
+  {
+   "file": "roxie/spy-catsuit/pieces/upper_torso-shadow-linework.png",
+   "piece": "upper_torso",
+   "layer": "shadow-linework",
+   "cell_angle": "front rig pose (only angle held)",
+   "slot_rig": "upper_torso",
+   "slot_clean_fla": "torso",
+   "pivot": [
+    152,
+    302
+   ],
+   "parent": "lower_torso",
+   "z": 40,
+   "source": "cape-dancers-outfit-rigs-dec20/pieces/roxie/spy-catsuit/upper_torso-shadow-linework.png"
+  }
+ ],
+ "source_dir": "cape-dancers-outfit-rigs-dec20/pieces/roxie/spy-catsuit/"
+}

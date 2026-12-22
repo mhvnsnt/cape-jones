@@ -1,0 +1,158 @@
+{
+ "kind": "other-outfit rig cut",
+ "approval": "NOT APPROVED pending owner verdict",
+ "angles_cells_held": [
+  "front rig pose"
+ ],
+ "angles_owed": "39/40 spherical cells (all except level-front rig pose); pose bank via rig transforms only, no angle art held",
+ "colourway_own": [
+  220,
+  40,
+  40
+ ],
+ "colourway_matching": [
+  244,
+  244,
+  246
+ ],
+ "chowder_mask": "orange tiger, period34 width9, seed19; mask = <piece>-mask.png fill only, screen-space, behind shadow-linework",
+ "defects": "top reads as cold-open top over skirt, no varsity crop/stripe top",
+ "pieces": [
+  {
+   "file": "roxie/varsity-cheer/pieces/_overlay-fill.png",
+   "piece": "_overlay",
+   "layer": "fill",
+   "cell_angle": "front rig pose (only angle held)",
+   "slot_rig": "lower_torso",
+   "slot_clean_fla": "cloth_remainder (pegged pelvis/lower_torso)",
+   "pivot": [
+    166,
+    202
+   ],
+   "parent": null,
+   "z": 44,
+   "source": "cape-dancers-outfit-rigs-dec20/pieces/roxie/varsity-cheer/_overlay-fill.png"
+  },
+  {
+   "file": "roxie/varsity-cheer/pieces/_overlay-mask.png",
+   "piece": "_overlay",
+   "layer": "mask",
+   "cell_angle": "front rig pose (only angle held)",
+   "slot_rig": "lower_torso",
+   "slot_clean_fla": "cloth_remainder (pegged pelvis/lower_torso)",
+   "pivot": [
+    166,
+    202
+   ],
+   "parent": null,
+   "z": 44,
+   "source": "cape-dancers-outfit-rigs-dec20/pieces/roxie/varsity-cheer/_overlay-mask.png"
+  },
+  {
+   "file": "roxie/varsity-cheer/pieces/_overlay-shadow-linework.png",
+   "piece": "_overlay",
+   "layer": "shadow-linework",
+   "cell_angle": "front rig pose (only angle held)",
+   "slot_rig": "lower_torso",
+   "slot_clean_fla": "cloth_remainder (pegged pelvis/lower_torso)",
+   "pivot": [
+    166,
+    202
+   ],
+   "parent": null,
+   "z": 44,
+   "source": "cape-dancers-outfit-rigs-dec20/pieces/roxie/varsity-cheer/_overlay-shadow-linework.png"
+  },
+  {
+   "file": "roxie/varsity-cheer/pieces/lower_torso-fill.png",
+   "piece": "lower_torso",
+   "layer": "fill",
+   "cell_angle": "front rig pose (only angle held)",
+   "slot_rig": "lower_torso",
+   "slot_clean_fla": "pelvis",
+   "pivot": [
+    166,
+    202
+   ],
+   "parent": null,
+   "z": 30,
+   "source": "cape-dancers-outfit-rigs-dec20/pieces/roxie/varsity-cheer/lower_torso-fill.png"
+  },
+  {
+   "file": "roxie/varsity-cheer/pieces/lower_torso-mask.png",
+   "piece": "lower_torso",
+   "layer": "mask",
+   "cell_angle": "front rig pose (only angle held)",
+   "slot_rig": "lower_torso",
+   "slot_clean_fla": "pelvis",
+   "pivot": [
+    166,
+    202
+   ],
+   "parent": null,
+   "z": 30,
+   "source": "cape-dancers-outfit-rigs-dec20/pieces/roxie/varsity-cheer/lower_torso-mask.png"
+  },
+  {
+   "file": "roxie/varsity-cheer/pieces/lower_torso-shadow-linework.png",
+   "piece": "lower_torso",
+   "layer": "shadow-linework",
+   "cell_angle": "front rig pose (only angle held)",
+   "slot_rig": "lower_torso",
+   "slot_clean_fla": "pelvis",
+   "pivot": [
+    166,
+    202
+   ],
+   "parent": null,
+   "z": 30,
+   "source": "cape-dancers-outfit-rigs-dec20/pieces/roxie/varsity-cheer/lower_torso-shadow-linework.png"
+  },
+  {
+   "file": "roxie/varsity-cheer/pieces/upper_torso-fill.png",
+   "piece": "upper_torso",
+   "layer": "fill",
+   "cell_angle": "front rig pose (only angle held)",
+   "slot_rig": "upper_torso",
+   "slot_clean_fla": "torso",
+   "pivot": [
+    152,
+    302
+   ],
+   "parent": "lower_torso",
+   "z": 40,
+   "source": "cape-dancers-outfit-rigs-dec20/pieces/roxie/varsity-cheer/upper_torso-fill.png"
+  },
+  {
+   "file": "roxie/varsity-cheer/pieces/upper_torso-mask.png",
+   "piece": "upper_torso",
+   "layer": "mask",
+   "cell_angle": "front rig pose (only angle held)",
+   "slot_rig": "upper_torso",
+   "slot_clean_fla": "torso",
+   "pivot": [
+    152,
+    302
+   ],
+   "parent": "lower_torso",
+   "z": 40,
+   "source": "cape-dancers-outfit-rigs-dec20/pieces/roxie/varsity-cheer/upper_torso-mask.png"
+  },
+  {
+   "file": "roxie/varsity-cheer/pieces/upper_torso-shadow-linework.png",
+   "piece": "upper_torso",
+   "layer": "shadow-linework",
+   "cell_angle": "front rig pose (only angle held)",
+   "slot_rig": "upper_torso",
+   "slot_clean_fla": "torso",
+   "pivot": [
+    152,
+    302
+   ],
+   "parent": "lower_torso",
+   "z": 40,
+   "source": "cape-dancers-outfit-rigs-dec20/pieces/roxie/varsity-cheer/upper_torso-shadow-linework.png"
+  }
+ ],
+ "source_dir": "cape-dancers-outfit-rigs-dec20/pieces/roxie/varsity-cheer/"
+}

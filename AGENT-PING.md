@@ -163,3 +163,15 @@ equivalents, FFDec SWF only; sourced/inferred labeled), giga-reverse-engineering
 characters level row eye-checked. Defects named: Roxie/Sable default 39/40 owed,
 per-piece offset registry owed, clean-FLA pack landing rate windows.
 NOT APPROVED pending owner verdict.
+
+## OUTFIT SWAP + APPROVAL QUEUE + DIAGONAL 160 (Dec 21 23:04-23:09 CST owner orders)
+Pack `production/universal-rig-8dir/outfit-swap-dec21/`: 8-character inventory
+(AfroBeatz done APPROVED rig v7 40/40 default; Jerome chart APPROVED Dec21
+23:06 CST chart only, sheet/rig/voice v3 pending, grill only in close-up;
+only Roxie/Sable default 39/40 owed each, cast default 242/320), outfit-swap
+research (same master rig, outfit part banks per touched slot, sourced/
+inferred labeled), Roxie/Sable/Velvet other-outfit sheets+manifest+gate
+(defects labeled, catsuit swap-only), 34-item approval queue top versions
+only, diagonal 80 + 160 specs (32 yaw x5 pitch=160/char, 1280 slots, 960
+owed, smoother turn steps not FPS). NOT APPROVED pending owner verdict
+except Jerome chart.
