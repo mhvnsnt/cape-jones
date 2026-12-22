@@ -1,0 +1,435 @@
+{
+ "standard": "Cape Jones puppet systems Dec22: nested symbols, frame labels, registration, masking, graphic-symbol frame-sync cycles, easing, comp, library. Default all-white eyes NO PUPILS.",
+ "nested_tree": {
+  "CharacterRoot": {
+   "BodyRig": {
+    "capeBack": {},
+    "torso": {},
+    "pelvis": {},
+    "armL": {
+     "upper_arm_L": {
+      "forearm_hand_L": {
+       "handL_swap": {}
+      }
+     }
+    },
+    "armR": {
+     "upper_arm_R": {
+      "forearm_hand_R": {
+       "handR_swap": {}
+      }
+     }
+    },
+    "legL": {
+     "thigh_L": {
+      "shin_boot_L": {}
+     }
+    },
+    "legR": {
+     "thigh_R": {
+      "shin_boot_R": {}
+     }
+    }
+   },
+   "HeadRoot": {
+    "hoodBack": {},
+    "HeadSphere": {},
+    "FaceMask_clip": {
+     "brows_swap": {},
+     "eyes_swap": {},
+     "mouth_swap": {}
+    },
+    "hoodFront": {}
+   }
+  }
+ },
+ "frame_labels": {
+  "eyes": {
+   "default-blank": {
+    "frame": 1,
+    "label": "default-blank",
+    "file": "assets/banks/eyes-default-blank.png",
+    "provenance": "actual-source"
+   },
+   "pupils-center": {
+    "frame": 2,
+    "label": "pupils-center",
+    "file": "assets/banks/eyes-pupils-center.png",
+    "provenance": "actual-source"
+   },
+   "pupils-audience": {
+    "frame": 3,
+    "label": "pupils-audience",
+    "file": "assets/banks/eyes-pupils-audience.png",
+    "provenance": "actual-source"
+   },
+   "look-left": {
+    "frame": 4,
+    "label": "look-left",
+    "file": "assets/banks/eyes-look-left.png",
+    "provenance": "actual-source"
+   },
+   "look-down": {
+    "frame": 5,
+    "label": "look-down",
+    "file": "assets/banks/eyes-look-down.png",
+    "provenance": "actual-source"
+   },
+   "look-up": {
+    "frame": 6,
+    "label": "look-up",
+    "file": "assets/banks/eyes-look-up.png",
+    "provenance": "actual-source"
+   },
+   "angry": {
+    "frame": 7,
+    "label": "angry",
+    "file": "assets/banks/eyes-angry.png",
+    "provenance": "actual-source"
+   },
+   "closed": {
+    "frame": 8,
+    "label": "closed",
+    "file": "assets/banks/eyes-closed.png",
+    "provenance": "actual-source"
+   },
+   "sideeye": {
+    "frame": 9,
+    "label": "sideeye",
+    "file": "assets/banks/eyes-sideeye.png",
+    "provenance": "actual-source"
+   },
+   "smug-sideeye": {
+    "frame": 10,
+    "label": "smug-sideeye",
+    "file": "assets/banks/eyes-smug-sideeye.png",
+    "provenance": "actual-source"
+   }
+  },
+  "mouths": {
+   "stern-default": {
+    "frame": 1,
+    "label": "stern-default",
+    "file": "assets/banks/mouths-stern-default.png",
+    "provenance": "generated-drawn (image-model drawn sheet, identity-locked head ref, magenta-keyed, decontaminated, no black halo)"
+   },
+   "open": {
+    "frame": 2,
+    "label": "open",
+    "file": "assets/banks/mouths-open.png",
+    "provenance": "generated-drawn (image-model drawn sheet, identity-locked head ref, magenta-keyed, decontaminated, no black halo)"
+   },
+   "shout": {
+    "frame": 3,
+    "label": "shout",
+    "file": "assets/banks/mouths-shout.png",
+    "provenance": "generated-drawn (image-model drawn sheet, identity-locked head ref, magenta-keyed, decontaminated, no black halo)"
+   },
+   "smile": {
+    "frame": 4,
+    "label": "smile",
+    "file": "assets/banks/mouths-smile.png",
+    "provenance": "generated-drawn (image-model drawn sheet, identity-locked head ref, magenta-keyed, decontaminated, no black halo)"
+   },
+   "teeth": {
+    "frame": 5,
+    "label": "teeth",
+    "file": "assets/banks/mouths-teeth.png",
+    "provenance": "generated-drawn (image-model drawn sheet, identity-locked head ref, magenta-keyed, decontaminated, no black halo)"
+   },
+   "halfsmile": {
+    "frame": 6,
+    "label": "halfsmile",
+    "file": "assets/banks/mouths-halfsmile.png",
+    "provenance": "generated-drawn (image-model drawn sheet, identity-locked head ref, magenta-keyed, decontaminated, no black halo)"
+   },
+   "viseme-ee": {
+    "frame": 7,
+    "label": "viseme-ee",
+    "file": "assets/banks/mouths-viseme-ee.png",
+    "provenance": "generated-drawn (image-model drawn sheet, identity-locked head ref, magenta-keyed, decontaminated, no black halo)"
+   },
+   "viseme-eh": {
+    "frame": 8,
+    "label": "viseme-eh",
+    "file": "assets/banks/mouths-viseme-eh.png",
+    "provenance": "generated-drawn (image-model drawn sheet, identity-locked head ref, magenta-keyed, decontaminated, no black halo)"
+   },
+   "viseme-ah": {
+    "frame": 9,
+    "label": "viseme-ah",
+    "file": "assets/banks/mouths-viseme-ah.png",
+    "provenance": "generated-drawn (image-model drawn sheet, identity-locked head ref, magenta-keyed, decontaminated, no black halo)"
+   },
+   "viseme-oh": {
+    "frame": 10,
+    "label": "viseme-oh",
+    "file": "assets/banks/mouths-viseme-oh.png",
+    "provenance": "generated-drawn (image-model drawn sheet, identity-locked head ref, magenta-keyed, decontaminated, no black halo)"
+   },
+   "viseme-oo": {
+    "frame": 11,
+    "label": "viseme-oo",
+    "file": "assets/banks/mouths-viseme-oo.png",
+    "provenance": "generated-drawn (image-model drawn sheet, identity-locked head ref, magenta-keyed, decontaminated, no black halo)"
+   },
+   "viseme-mbp": {
+    "frame": 12,
+    "label": "viseme-mbp",
+    "file": "assets/banks/mouths-viseme-mbp.png",
+    "provenance": "generated-drawn (image-model drawn sheet, identity-locked head ref, magenta-keyed, decontaminated, no black halo)"
+   },
+   "viseme-fv": {
+    "frame": 13,
+    "label": "viseme-fv",
+    "file": "assets/banks/mouths-viseme-fv.png",
+    "provenance": "generated-drawn (image-model drawn sheet, identity-locked head ref, magenta-keyed, decontaminated, no black halo)"
+   },
+   "viseme-l": {
+    "frame": 14,
+    "label": "viseme-l",
+    "file": "assets/banks/mouths-viseme-l.png",
+    "provenance": "generated-drawn (image-model drawn sheet, identity-locked head ref, magenta-keyed, decontaminated, no black halo)"
+   },
+   "viseme-sz": {
+    "frame": 15,
+    "label": "viseme-sz",
+    "file": "assets/banks/mouths-viseme-sz.png",
+    "provenance": "generated-drawn (image-model drawn sheet, identity-locked head ref, magenta-keyed, decontaminated, no black halo)"
+   },
+   "viseme-th": {
+    "frame": 16,
+    "label": "viseme-th",
+    "file": "assets/banks/mouths-viseme-th.png",
+    "provenance": "generated-drawn (image-model drawn sheet, identity-locked head ref, magenta-keyed, decontaminated, no black halo)"
+   },
+   "viseme-r": {
+    "frame": 17,
+    "label": "viseme-r",
+    "file": "assets/banks/mouths-viseme-r.png",
+    "provenance": "generated-drawn (image-model drawn sheet, identity-locked head ref, magenta-keyed, decontaminated, no black halo)"
+   },
+   "viseme-w": {
+    "frame": 18,
+    "label": "viseme-w",
+    "file": "assets/banks/mouths-viseme-w.png",
+    "provenance": "generated-drawn (image-model drawn sheet, identity-locked head ref, magenta-keyed, decontaminated, no black halo)"
+   },
+   "viseme-gk": {
+    "frame": 19,
+    "label": "viseme-gk",
+    "file": "assets/banks/mouths-viseme-gk.png",
+    "provenance": "generated-drawn (image-model drawn sheet, identity-locked head ref, magenta-keyed, decontaminated, no black halo)"
+   },
+   "stern-drawn": {
+    "frame": 20,
+    "label": "stern-drawn",
+    "file": "assets/banks/mouths-stern-drawn.png",
+    "provenance": "generated-drawn (image-model drawn sheet, identity-locked head ref, magenta-keyed, decontaminated, no black halo)"
+   },
+   "open-drawn": {
+    "frame": 21,
+    "label": "open-drawn",
+    "file": "assets/banks/mouths-open-drawn.png",
+    "provenance": "generated-drawn (image-model drawn sheet, identity-locked head ref, magenta-keyed, decontaminated, no black halo)"
+   },
+   "shout-drawn": {
+    "frame": 22,
+    "label": "shout-drawn",
+    "file": "assets/banks/mouths-shout-drawn.png",
+    "provenance": "generated-drawn (image-model drawn sheet, identity-locked head ref, magenta-keyed, decontaminated, no black halo)"
+   },
+   "grin": {
+    "frame": 23,
+    "label": "grin",
+    "file": "assets/banks/mouths-grin.png",
+    "provenance": "generated-drawn (image-model drawn sheet, identity-locked head ref, magenta-keyed, decontaminated, no black halo)"
+   },
+   "frown": {
+    "frame": 24,
+    "label": "frown",
+    "file": "assets/banks/mouths-frown.png",
+    "provenance": "generated-drawn (image-model drawn sheet, identity-locked head ref, magenta-keyed, decontaminated, no black halo)"
+   },
+   "laugh": {
+    "frame": 25,
+    "label": "laugh",
+    "file": "assets/banks/mouths-laugh.png",
+    "provenance": "generated-drawn (image-model drawn sheet, identity-locked head ref, magenta-keyed, decontaminated, no black halo)"
+   },
+   "worried": {
+    "frame": 26,
+    "label": "worried",
+    "file": "assets/banks/mouths-worried.png",
+    "provenance": "generated-drawn (image-model drawn sheet, identity-locked head ref, magenta-keyed, decontaminated, no black halo)"
+   },
+   "snarl": {
+    "frame": 27,
+    "label": "snarl",
+    "file": "assets/banks/mouths-snarl.png",
+    "provenance": "generated-drawn (image-model drawn sheet, identity-locked head ref, magenta-keyed, decontaminated, no black halo)"
+   },
+   "surprised": {
+    "frame": 28,
+    "label": "surprised",
+    "file": "assets/banks/mouths-surprised.png",
+    "provenance": "generated-drawn (image-model drawn sheet, identity-locked head ref, magenta-keyed, decontaminated, no black halo)"
+   },
+   "determined": {
+    "frame": 29,
+    "label": "determined",
+    "file": "assets/banks/mouths-determined.png",
+    "provenance": "generated-drawn (image-model drawn sheet, identity-locked head ref, magenta-keyed, decontaminated, no black halo)"
+   },
+   "smirk": {
+    "frame": 30,
+    "label": "smirk",
+    "file": "assets/banks/mouths-smirk.png",
+    "provenance": "generated-drawn (image-model drawn sheet, identity-locked head ref, magenta-keyed, decontaminated, no black halo)"
+   },
+   "yawn": {
+    "frame": 31,
+    "label": "yawn",
+    "file": "assets/banks/mouths-yawn.png",
+    "provenance": "generated-drawn (image-model drawn sheet, identity-locked head ref, magenta-keyed, decontaminated, no black halo)"
+   },
+   "whisper": {
+    "frame": 32,
+    "label": "whisper",
+    "file": "assets/banks/mouths-whisper.png",
+    "provenance": "generated-drawn (image-model drawn sheet, identity-locked head ref, magenta-keyed, decontaminated, no black halo)"
+   }
+  },
+  "brows": {
+   "neutral": {
+    "frame": 1,
+    "label": "neutral",
+    "file": "assets/banks/brows-neutral.png",
+    "provenance": null
+   }
+  }
+ },
+ "label_counts": {
+  "eyes": 10,
+  "mouths": 32,
+  "brows": 1
+ },
+ "gumball_targets": {
+  "eyes_labels": 37,
+  "mouth_labels": 133
+ },
+ "registration_points": {
+  "head_canvas": [
+   450,
+   222
+  ],
+  "eye_socket_white_L": [
+   193,
+   90,
+   224,
+   102
+  ],
+  "eye_socket_white_R": [
+   253,
+   90,
+   283,
+   102
+  ],
+  "eye_centre": [
+   238,
+   96
+  ],
+  "mouth_centre": [
+   239,
+   154
+  ],
+  "stern_mouth_width_px": 52,
+  "joints_front": {
+   "shoulder_L": [
+    140,
+    340
+   ],
+   "elbow_L": [
+    125,
+    525
+   ],
+   "hip_L": [
+    250,
+    730
+   ],
+   "knee_L": [
+    240,
+    1000
+   ],
+   "hip_R": [
+    400,
+    730
+   ],
+   "knee_R": [
+    410,
+    1000
+   ]
+  }
+ },
+ "masking": {
+  "face_clip": "clip eye/mouth/brow swaps to tan_face_bbox [194, 121, 288, 203] + hood opening; canvas clip()/CSS clip-path; Godot CanvasItem clip_children",
+  "pupil_clip": "pupils expression-only, clipped inside eye whites"
+ },
+ "cycles_frame_sync": {
+  "fps": 25,
+  "mode": "graphic-symbol: cycle frame = floor(t*fps)%frames, scrub-locked to master timeline, loop/single-frame/first-frame modes",
+  "cycles": {
+   "blink": {
+    "frames": [
+     "default-blank",
+     "closed",
+     "default-blank"
+    ],
+    "hold": [
+     70,
+     2,
+     1
+    ]
+   },
+   "mouth_lipsync": {
+    "source": "mouths labels by phoneme"
+   },
+   "cape_flap": {
+    "pieces": "assets/fla-pieces/cape",
+    "status": "library present, cycle frames owed"
+   },
+   "idle_walk_fight": {
+    "status": "owed, Foster reuse-library method"
+   }
+  }
+ },
+ "easing": {
+  "curves": {
+   "easeOut": "cubic-bezier(.17,.67,.35,1)",
+   "easeInOut": "cubic-bezier(.42,0,.58,1)",
+   "overshoot": "cubic-bezier(.34,1.56,.64,1)",
+   "snap": "cubic-bezier(.9,0,.1,1)"
+  },
+  "rule": "never linear for character motion; skew mandatory with scale/rotation"
+ },
+ "library_folders": [
+  "library/01-head/{eyes,mouths,brows}",
+  "library/02-body/{torso,pelvis,arms,legs,hands}",
+  "library/03-cape",
+  "library/04-cycles/{blink,idle,walk,fight,cape}",
+  "library/05-cells/{178,266,354}",
+  "library/06-tricks",
+  "library/07-comp"
+ ],
+ "comp_pass": {
+  "order": [
+   "shadow",
+   "rim",
+   "texture/grain",
+   "DOF blur fg/bg",
+   "color"
+  ],
+  "tools": "After Effects method; free: Natron/Blender/Godot",
+  "rule": "comp in post, not baked into rig pieces"
+ }
+}
