@@ -477,3 +477,5 @@ owed, smoother turn steps not FPS). NOT APPROVED pending owner verdict
 except Jerome chart.
 
 - [Dec21 23:06 CST verdict] Jerome rig v3 DISAPPROVED mouth placement only/everything else good. v4 mouth fix landed production/characters/jerome/rig-v4-mouth-fix/ computed center (294.0,253.5), teeth-anchored, error 0.40px, NOT APPROVED pending owner verdict.
+
+- Roxie Flow reference-attached rows Dec21 night: LEVEL row eye-check PASS likeness/outfit/hair/style, sliced 5 clean-alpha level cells (front/3q-front/side/3q-back/back) border0 gate PASS; +60/+30/-30 identity pass pitch FAIL near-level reference only, not pitch cells; Roxie -60 + Sable all rows ungenerated, Flow usage limit, no safety block. NOT APPROVED pending verdict: `production/universal-rig-8dir/roxie-flow-ref-dec21/`

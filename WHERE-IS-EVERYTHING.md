@@ -341,3 +341,5 @@ owed, smoother turn steps not FPS). NOT APPROVED pending owner verdict
 except Jerome chart.
 
 - Jerome rig v4 mouth fix (NOT APPROVED): production/characters/jerome/rig-v4-mouth-fix/ README, mouth-registry.json, before/after face proof, renders/jerome-rig-v4-mouth-fix-proof.mp4. v3 DISAPPROVED mouth placement only Dec21 23:06 CST.
+
+- Roxie default Flow reference-attached rows + level cells + proof: `production/universal-rig-8dir/roxie-flow-ref-dec21/`
