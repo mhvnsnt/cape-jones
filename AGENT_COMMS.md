@@ -475,3 +475,5 @@ inferred labeled), Roxie/Sable/Velvet other-outfit sheets+manifest+gate
 only, diagonal 80 + 160 specs (32 yaw x5 pitch=160/char, 1280 slots, 960
 owed, smoother turn steps not FPS). NOT APPROVED pending owner verdict
 except Jerome chart.
+
+- [Dec21 23:06 CST verdict] Jerome rig v3 DISAPPROVED mouth placement only/everything else good. v4 mouth fix landed production/characters/jerome/rig-v4-mouth-fix/ computed center (294.0,253.5), teeth-anchored, error 0.40px, NOT APPROVED pending owner verdict.

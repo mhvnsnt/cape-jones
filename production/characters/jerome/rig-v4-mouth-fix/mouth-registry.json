@@ -1,0 +1,64 @@
+{
+ "status": "NOT APPROVED pending owner verdict",
+ "owner_verdict_dec21_2306": "Jerome rig v3 DISAPPROVED for mouth placement only; everything else good. Mouth floating too much to side/off face, center better, computing + zoom, teeth showing, show fixed version.",
+ "face_center_x_front_px": 294.0,
+ "symmetry_error": 23.14105251841101,
+ "native_mouth_bbox_front_px": {
+  "x": [
+   276,
+   312
+  ],
+  "y": [
+   244,
+   263
+  ]
+ },
+ "native_mouth_center": [
+  294.0,
+  253.5
+ ],
+ "nose_bottom_y": 237,
+ "chin_y": 299,
+ "mouth_target_front_px": [
+  294.0,
+  253.5
+ ],
+ "old_pivot_front_px": [
+  285,
+  256
+ ],
+ "old_pivot_error_px": [
+  -9.0,
+  2.5
+ ],
+ "teeth_bbox_piece_px": [
+  43,
+  50,
+  204,
+  118
+ ],
+ "teeth_anchor_piece_px": [
+  123.5,
+  84.0
+ ],
+ "teeth_centroid_piece_px": [
+  118.80616421863714,
+  81.65302191187094
+ ],
+ "piece_size": [
+  242,
+  172
+ ],
+ "piece_border_alpha": 0,
+ "swaps": {
+  "grill": {
+   "teeth_span_front_px": 44,
+   "height_mult": 1.0
+  },
+  "laugh": {
+   "teeth_span_front_px": 50,
+   "height_mult": 1.18
+  }
+ },
+ "rule": "anchor teeth bbox center on mouth_target, rotate about head pivot with head_tilt, cover native mouth, nose visible, canonical scale per swap, no image-box centering"
+}
