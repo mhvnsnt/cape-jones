@@ -66,7 +66,8 @@ def gate_file(path, lane=None):
     decl=json.load(open(side)) if os.path.exists(side) else {}
     srcs=decl.get("sources",[])
     bad=[s for s in srcs if "/proof/" in s or s.startswith("proof/") or "/verdict/" in s or "hires" in s]
-    check(f"{name}:proofs-never-inputs",not bad,f"bad sources {bad}" if bad else f"sources={srcs or 'master (assumed, declare in .gate.json)'}")
+    check(f"{name}:proofs-never-inputs",not bad,f"bad sources {bad}" if bad else f"sources={srcs}")
+    check(f"{name}:source-is-master",bool(srcs) and all(s.startswith(("master/","assets/master/","assets/banks/","assets/pieces","assets/cells","assets/puppet","assets/libraries","assets/tricks")) for s in srcs),f"sources must declare master/ layered source in .gate.json, got {srcs or 'UNDECLARED'}")
     check(f"{name}:one-resample",decl.get("resamples",1)<=1 and not decl.get("nearest"),
           f"resamples={decl.get('resamples',1)} nearest={decl.get('nearest',False)}")
     if path.lower().endswith((".jpg",".jpeg",".gif")):
