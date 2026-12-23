@@ -203,3 +203,5 @@ then and his actual canon usable look is nowhere close to that anymore."
 - Clean sheets Dec22 rows: NOT APPROVED pending owner verdict. `production/universal-rig-8dir/clean-sheets-dec22/` Velvet level/+60/+30/-30 redraw/-60 PASS, Sable level PASS, Roxie pitch FAIL reference only. (Roxie clean level APPROVED separately 13a9f2ef.)
 
 - APPROVED Dec22: Roxie clean level, Roxie +60 redraw, Velvet level, Velvet +60 redraw (double-bang fix ordered all Velvet), Sable level kept, Sable +60 detailed 21:59. Quality lock no flat Sable/rig, better rigs/FLA clean alphas no action figure. NOT APPROVED: Roxie +30/-30/-60 redraws pending verdict.
+
+- APPROVED Dec 22 23:33 CST: outfit-swap proof image only (outfit-swap-proof.jpg, sha256 733d5890...22e9) "Okay I approve this". Scope proof only; Dec 21 outfit-swap pack ca487b9014b6 remains NOT APPROVED except separately approved items. <!-- outfit-swap-proof-approved-dec22-2333 -->
