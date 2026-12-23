@@ -353,3 +353,7 @@ except Jerome chart.
 - Outfit-swap proof APPROVED Dec22 23:33 CST (proof image only): verbatim `docs/verbatim-log/cape-jones-outfit-swap-proof-approval-dec22-2333.md`; pack ca487b9014b6 otherwise NOT APPROVED. <!-- outfit-swap-proof-approved-dec22-2333 -->
 
 - Diagonal 354 tier addendum + proof: production/universal-rig-8dir/outfit-swap-dec21/diagonal160/DIAGONAL-354-TIER-ADDENDUM-DEC22.md
+
+
+## Jerome grills Dec 22 2026
+Black diamond grill variant + cleaner v2 clean-alpha-outside-only landed production/characters/jerome/grill-dec22/; old grill kept, replacement pending owner verdict; grill color per episode/character variant.

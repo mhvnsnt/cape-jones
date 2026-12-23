@@ -502,3 +502,7 @@ except Jerome chart.
 - APPROVAL QUEUE APPROVED Dec22 23:33 CST: owner 'I approve all of these' all 34 top versions, list docs/APPROVAL-QUEUE-APPROVED-DEC22.md. Superseded stay superseded.
 
 - Dec22 23:35 CST 354 tier added to diagonal graph: 40/80/160/354, 354=59x6 proposed, proof diagonal354-proof.jpg, layout pick pending, no cells faked.
+
+
+## Jerome grills Dec 22 2026
+Black diamond grill variant + cleaner v2 clean-alpha-outside-only landed production/characters/jerome/grill-dec22/; old grill kept, replacement pending owner verdict; grill color per episode/character variant.
