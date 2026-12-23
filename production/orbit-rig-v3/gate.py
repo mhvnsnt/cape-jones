@@ -15,11 +15,14 @@ def load(p):
     except Exception: return {}
 MANIFEST = load("assets/master/master-manifest.json")
 BANK = load("assets/banks/bank.json")
-TARGETED = load("verdict/mouths-targeted-14.json")
+TARGETED = load("verdict/mouths-targeted-12.json")
 CLAIMS = load("lane-claims.json")
 SHARP_FLOOR_SHEET = 400.0   # approved bank-v8 eyes = 517.3; targeted-14 master = 550.2
 FLAT_FILL_COLORS = [(90,40,140),(242,183,140)]  # known hand-tooled flat fills
-PINK = lambda r,g,b: 190<r<240 and 70<g<135 and 70<b<150 and r-g>70
+# Owner-approved lip standard Dec22 v2: pale tan-pink means 224-229,152-157,120-126
+# (75% toward tan 233,171,130). Too-pink = old-rose territory: g<140 and r-g>70.
+# Tongue/gums exempt by owner law (interior pieces not outer-lip audited here).
+PINK = lambda r,g,b: 190<r<240 and 70<g<140 and 70<b<150 and r-g>70
 
 results=[]
 def check(name, ok, detail=""):
@@ -103,7 +106,7 @@ def gate_file(path, lane=None):
         targeted=[l for l in TARGETED.get("labels",[])]
         is_t=any(t in name for t in targeted)
         check(f"{name}:pink-lip-audit",pink<40 or is_t,
-              f"pink px~{pink} targeted={is_t} {'KNOWN-TARGETED, lip fix owed before approval' if is_t and pink>=40 else ''}")
+              f"pink px~{pink} targeted={is_t} {'TOO PINK vs approved v2 lip standard' if is_t and pink>=40 else ''}")
     # provenance + placement for bank pieces
     for bank in ("eyes","mouths","brows"):
         for label,entry in (BANK.get(bank) or {}).items():

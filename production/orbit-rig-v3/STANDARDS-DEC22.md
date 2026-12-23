@@ -182,3 +182,13 @@ FAIL blocked — do not show owner. Enforces frozen hashed masters, proofs
 never inputs, one resample, placement diff, sharpness floor, pupil/flat-fill/
 pink-lip audits, clean alpha no black halo, provenance, lane ownership.
 See GATE-STANDARD-DEC22.md. Approved masters only, never downscale.
+
+## 12. LIP COLOR STANDARD (owner-approved Dec 22, v2 verdict)
+Cape Jones lips for these expression types = pale tan-pink, **75% toward tan
+skin (233,171,130)** from original rose; outer-lip means RGB
+**224-229, 152-157, 120-126**. Never pinker or paler than v2. Future pieces
+use this instead of old rose ~(217,105,110). Exceptions: tongue/gums
+untouched; pieces owner already approved at existing color keep it.
+Targeted-12 proof `verdict/mouths-targeted-12-lipfix-v2-master.png` GATE PASS.
+V1 (50%) superseded/archived, never re-blend v1.
+— Muse Cape

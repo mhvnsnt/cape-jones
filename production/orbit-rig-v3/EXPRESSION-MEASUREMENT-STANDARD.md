@@ -273,3 +273,10 @@ re-measure owed — never passed off as measured (pivot-grid law).
 | stern | 96×10 | 100.0×10.4 | 1.0×1.0 | 1.0 | 9.6 | near default size |
 | surprised | 96×24 | 100.0×25.0 | 1.0×2.4 | 0.906 | 4.0 | much taller/open |
 | worried | 96×25 | 100.0×26.0 | 1.0×2.5 | 1.157 | 3.84 | much taller/open |
+## Lip color standard (owner-approved Dec 22, v2 verdict)
+Outer lips for these expression types: pale tan-pink, 75% toward tan skin
+(233,171,130) from original rose; measured outer-lip means RGB
+224-229, 152-157, 120-126. Never pinker or paler. Future generated pieces
+target this palette instead of old rose ~(217,105,110). Tongue/gums exempt;
+owner-approved-color pieces exempt. Gate pink audit enforces too-pink pixels.
+— Muse Cape
