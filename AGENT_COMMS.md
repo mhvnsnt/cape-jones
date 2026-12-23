@@ -506,3 +506,7 @@ except Jerome chart.
 
 ## Jerome grills Dec 22 2026
 Black diamond grill variant + cleaner v2 clean-alpha-outside-only landed production/characters/jerome/grill-dec22/; old grill kept, replacement pending owner verdict; grill color per episode/character variant.
+
+
+## Sable alternate catsuit rows Dec 23 2026
+4 detailed clean rows (high+30/low-30/bottom-up-60/level) landed production/universal-rig-8dir/clean-sheets-dec22/sable/alternate-catsuit-dec23/ as ALTERNATE outfit sheets, NOT default; default-outfit detailed rows still owed.
