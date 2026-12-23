@@ -29,6 +29,17 @@ FLAT_FILL_COLORS = [(90,40,140),(242,183,140)]  # known hand-tooled flat fills
 # — Muse Cape
 PINK = lambda r,g,b: 190<r<240 and 70<g<140 and 70<b<150 and r-g>70
 PALE = lambda r,g,b: r>220 and 162<g<190 and 118<b<150 and 45<r-g<75
+# PALETTE LOCK Dec22 (PALETTE-LOCK-DEC22.md): Cape CURRENT attire only.
+# Cowl flat canonical master mode (90,39,114); anchors y0 (107,33,122),
+# y45 ~(88,29,88). Generated cells declare cowl_target (anchor-interpolated)
+# in .gate.json; dominant purple mode must land within +-12/channel.
+# Without a target, mode must sit in canonical box. Other outfits/colorways
+# are exceptions ONLY on owner instruction (declare palette exception).
+# Also: magenta keyer eats purple alpha (interior ~170 vs anchor 255) —
+# semi-transparent purple interior px must stay near zero.
+# — Muse Cape
+COWL_BOX = ((80,115),(24,48),(80,130))  # r,g,b ranges for dominant mode
+COWL_TOL = 12
 
 results=[]
 def check(name, ok, detail=""):
@@ -136,6 +147,28 @@ def gate_file(path, lane=None):
                     bb=pl["placed_alpha_bbox"]; exp=(bb[2]-bb[0],bb[3]-bb[1])
                     # piece file native size may differ from placed; record only
                     check(f"{name}:placement-recorded",True,f"placed bbox {bb} {exp[0]}x{exp[1]} centre recorded")
+    # palette lock: Cape current attire cowl (see PALETTE-LOCK-DEC22.md)
+    if decl.get("palette") == "cape-current" or decl.get("cowl_target"):
+        r,g,b = rgb[:,:,0],rgb[:,:,1],rgb[:,:,2]
+        pmask = (alpha>80)&(r>g+8)&(b>g+8)&(r<210)&(b<210)&(rgb.max(axis=2)>35)
+        px = rgb[pmask]
+        if len(px):
+            vals, counts = np.unique(px, axis=0, return_counts=True)
+            mode = vals[counts.argmax()]
+            tgt = decl.get("cowl_target")
+            if tgt:
+                delta = [int(abs(int(mode[i])-tgt[i])) for i in range(3)]
+                ok = all(d<=COWL_TOL for d in delta)
+                detail = f"cowl mode {tuple(int(x) for x in mode)} target {tuple(tgt)} delta {delta} tol {COWL_TOL}"
+            else:
+                ok = all(COWL_BOX[i][0]<=mode[i]<=COWL_BOX[i][1] for i in range(3))
+                detail = f"cowl mode {tuple(int(x) for x in mode)} canonical box {COWL_BOX}"
+            semi = int((pmask&(alpha>100)&(alpha<=200)).sum())
+            check(f"{name}:palette-lock-cowl", ok, detail)
+            check(f"{name}:cowl-alpha-interior", semi<5000,
+                  f"semi-transparent purple px={semi} (magenta keyer alpha-eat; anchors 0)")
+        else:
+            check(f"{name}:palette-lock-cowl", False, "no purple cowl px found")
     # spherical-progression: 354 sheets must declare audit; neighbor repeats FAIL
     if decl.get("spherical_audit"):
         au=load(decl["spherical_audit"])

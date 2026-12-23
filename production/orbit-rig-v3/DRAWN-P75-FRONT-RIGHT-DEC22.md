@@ -14,8 +14,14 @@ Proof: proof/drawn-p75/strip-p75-angle1-to-angle2.png + individual proofs
 Audit: proof/drawn-p75/audit-p75-front-right.json
 Neighbor ahash16 distances: 22 / 18 / 37 / 38 — 0 identical, monotonic
 distance from y0 anchor (22→32→43→57). GATE PASS all three cells + strip.
-Honest note: cowl purple renders slightly darker than y0 anchor; owner
-verdict pending before final-master status. Clean unique count 58 → 61/354
+Cowl drift FIXED Dec 22 evening: root cause magenta-key alpha-eat
+(interior alpha ~170 vs anchor 255) + RGB drift mode ~(67-70,27-30,67-70).
+Palette-locked regeneration rejected (72,11,132); measured correction
+(proof/drawn-p75/palette_correct.py) to anchor-interpolated
+(102,32,113)/(98,31,105)/(93,30,97), alpha restored 255, GATE PASS
+palette-lock-cowl delta 0; drift originals archived superseded-do-not-use/
+palette-drift-p75/ and gate-FAIL verified. Standard: PALETTE-LOCK-DEC22.md.
+Owner verdict pending before final-master status. Clean unique 58 → 61/354
 pending verdict.
 
 — Muse Cape

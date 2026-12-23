@@ -32,7 +32,7 @@
     704,
     1021
    ],
-   "sha256": "879bac6e5a3b33fd18e67ac2ebc5ab678bcb8d93158aca028298f37ffef8bec8"
+   "sha256": "48b5ccd547f356f9a7294fe4dfdb1a1c7f0348e019b637d7b19da334b19a4e33"
   },
   {
    "id": "y22.5 p+75",
@@ -48,7 +48,7 @@
     668,
     1006
    ],
-   "sha256": "52f010487cd2d8b38ba76f2352c64fdd0447d2a1709dc628d5364df19f88ab3e"
+   "sha256": "efd8cb4b77632c25471a0b01f8e3182f28bbcb110e1e74ac4c8a28b75c9bb4c6"
   },
   {
    "id": "y33.75 p+75",
@@ -64,7 +64,7 @@
     679,
     1117
    ],
-   "sha256": "6bcd4acb57b662271a262ace1c1cab89bccf2cbba7aaa9a96eac0c5ea3af18a2"
+   "sha256": "0fd735d75e34ed02e09dafa7b6d440eebf084d22b3030a7bc22cc749e91b8112"
   },
   {
    "id": "y45 p+75",
@@ -102,5 +102,6 @@
   37,
   38
  ],
- "neighbor_identical": 0
+ "neighbor_identical": 0,
+ "palette_correction": "Dec22 cowl drift fixed: before mode ~(67-70,27-30,67-70) alpha~170, after (102,32,113)/(98,31,105)/(93,30,97) alpha 255; PALETTE-LOCK-DEC22.md; gate palette-lock-cowl + cowl-alpha-interior PASS, drift original FAIL verified"
 }

@@ -23,6 +23,7 @@ No exceptions. Gate report (PASS/FAIL per check) goes in the handoff.
 9. Clean alpha, no black halo (semi-transparent near-black edge >5% = FAIL)
 10. Provenance required per bank piece (source/generated-drawn/procedural-placeholder)
 11. Lane file ownership claim check (lane-claims.json; other lane's file = FAIL)
+12. Palette lock (PALETTE-LOCK-DEC22.md, Cape current attire): declared cowl_target mode delta >12/channel = FAIL; semi-transparent purple interior >=5000px (magenta-key alpha-eat) = FAIL. Other outfits/colorways exception only on owner instruction.
 
 ## Tested Dec 22
 - targeted-14 master + native master: GATE PASS (lap 550.2)
