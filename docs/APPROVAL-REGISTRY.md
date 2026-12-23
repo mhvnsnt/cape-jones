@@ -201,3 +201,5 @@ then and his actual canon usable look is nowhere close to that anymore."
 - Roxie clean level row pilot: APPROVED Dec 22 2026 20:56 CST (owner thumbs-up). `production/universal-rig-8dir/roxie-clean-level-dec22/roxie-clean-level-row-approved-dec22.jpg` sha256 9486b8ae131f437e611f6761b182f8bd3d7e2efb033f09a16dc42b92fa57c338. Scope: level row pilot only; caveats center ring small, slightly less tall/shaded. Clean-sheet generation method LOCKED same message (`docs/CLEAN-SHEET-GENERATION-METHOD-LOCKED.md`). Dec 21 jointed Roxie level row superseded as sheet source.
 
 - Clean sheets Dec22 rows: NOT APPROVED pending owner verdict. `production/universal-rig-8dir/clean-sheets-dec22/` Velvet level/+60/+30/-30 redraw/-60 PASS, Sable level PASS, Roxie pitch FAIL reference only. (Roxie clean level APPROVED separately 13a9f2ef.)
+
+- APPROVED Dec22: Roxie clean level, Roxie +60 redraw, Velvet level, Velvet +60 redraw (double-bang fix ordered all Velvet), Sable level kept, Sable +60 detailed 21:59. Quality lock no flat Sable/rig, better rigs/FLA clean alphas no action figure. NOT APPROVED: Roxie +30/-30/-60 redraws pending verdict.
