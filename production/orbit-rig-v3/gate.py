@@ -136,6 +136,11 @@ def gate_file(path, lane=None):
                     bb=pl["placed_alpha_bbox"]; exp=(bb[2]-bb[0],bb[3]-bb[1])
                     # piece file native size may differ from placed; record only
                     check(f"{name}:placement-recorded",True,f"placed bbox {bb} {exp[0]}x{exp[1]} centre recorded")
+    # spherical-progression: 354 sheets must declare audit; neighbor repeats FAIL
+    if decl.get("spherical_audit"):
+        au=load(decl["spherical_audit"])
+        ok=(au.get("total")==354 and au.get("ahash16_unique")==354 and au.get("neighbor_identical")==0 and au.get("near_duplicate_pairs_dist_le20",9999)<939)
+        check(f"{name}:spherical-progression",ok,f"audit={au} (must be 354 unique, 0 neighbor-identical, pairs<939 before)")
     return True
 
 def placement_sleepy():
