@@ -351,3 +351,5 @@ except Jerome chart.
 - Dec22 clean sheet rows (Velvet/Sable PASS rows, Roxie pitch FAIL reference): `production/universal-rig-8dir/clean-sheets-dec22/REPORT-CLEAN-SHEETS-DEC22.md`
 
 - Outfit-swap proof APPROVED Dec22 23:33 CST (proof image only): verbatim `docs/verbatim-log/cape-jones-outfit-swap-proof-approval-dec22-2333.md`; pack ca487b9014b6 otherwise NOT APPROVED. <!-- outfit-swap-proof-approved-dec22-2333 -->
+
+- Diagonal 354 tier addendum + proof: production/universal-rig-8dir/outfit-swap-dec21/diagonal160/DIAGONAL-354-TIER-ADDENDUM-DEC22.md

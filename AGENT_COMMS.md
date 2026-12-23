@@ -500,3 +500,5 @@ except Jerome chart.
 - APPROVAL Dec22 23:33 CST: outfit-swap proof image APPROVED ("Okay I approve this"), proof only, pack ca487b9014b6 still NOT APPROVED otherwise. <!-- outfit-swap-proof-approved-dec22-2333 -->
 
 - APPROVAL QUEUE APPROVED Dec22 23:33 CST: owner 'I approve all of these' all 34 top versions, list docs/APPROVAL-QUEUE-APPROVED-DEC22.md. Superseded stay superseded.
+
+- Dec22 23:35 CST 354 tier added to diagonal graph: 40/80/160/354, 354=59x6 proposed, proof diagonal354-proof.jpg, layout pick pending, no cells faked.
