@@ -20,9 +20,15 @@ CLAIMS = load("lane-claims.json")
 SHARP_FLOOR_SHEET = 400.0   # approved bank-v8 eyes = 517.3; targeted-14 master = 550.2
 FLAT_FILL_COLORS = [(90,40,140),(242,183,140)]  # known hand-tooled flat fills
 # Owner-approved lip standard Dec22 v2: pale tan-pink means 224-229,152-157,120-126
-# (75% toward tan 233,171,130). Too-pink = old-rose territory: g<140 and r-g>70.
-# Tongue/gums exempt by owner law (interior pieces not outer-lip audited here).
+# (75% toward tan 233,171,130). Never pinker OR paler than v2.
+# Too-pink = old-rose territory: g<140 and r-g>70. Too-pale = washed toward
+# skin past v2: g>162 with r-g 46..74 in the skin band.
+# Audited in the 4px outer-alpha band only, so interior tongue/gums (owner
+# exempt) cannot trigger it: v2 targeted-12 max 13px either way, archived
+# rose originals min 78 too-pink px. Threshold 40.
+# — Muse Cape
 PINK = lambda r,g,b: 190<r<240 and 70<g<140 and 70<b<150 and r-g>70
+PALE = lambda r,g,b: r>220 and 162<g<190 and 118<b<150 and 45<r-g<75
 
 results=[]
 def check(name, ok, detail=""):
@@ -98,15 +104,28 @@ def gate_file(path, lane=None):
     halo=int(((alpha>10)&(alpha<240)&(rgb.sum(axis=2)<90)).sum())
     opaque=max(1,int((alpha>200).sum()))
     check(f"{name}:clean-alpha-no-black-halo",halo/opaque<0.05,f"halo px={halo} ({100*halo/opaque:.2f}% of opaque)")
-    # pink-lip audit for mouth pieces
+    # pink/pale lip audit for mouth pieces: targeted-12 are OWNER-APPROVED at
+    # v2, so they must FAIL outside the standard (pre-approval logic exempted
+    # them as "known, fix owed" — inverted after approval, fixed Dec22).
+    # Non-targeted mouths keep owner-approved existing colors: report only.
     if "mouth" in name.lower() and max(img.size)<900:
-        edge=(alpha>200)
-        pink=int(sum(1 for r,g,b in rgb[edge][::7] if PINK(r,g,b)))*7
-        label=re.sub(r'.*mouths?-','',name[:-4])
+        opaque=(alpha>200)
+        band=np.zeros_like(opaque)
+        band[1:,:]|=opaque[1:,:]&~opaque[:-1,:]; band[:-1,:]|=opaque[:-1,:]&~opaque[1:,:]
+        band[:,1:]|=opaque[:,1:]&~opaque[:,:-1]; band[:,:-1]|=opaque[:,:-1]&~opaque[:,1:]
+        for _ in range(4):
+            d=band.copy(); d[1:,:]|=band[:-1,:]; d[:-1,:]|=band[1:,:]
+            d[:,1:]|=band[:,:-1]; d[:,:-1]|=band[:,1:]; band=d
+        band&=opaque
+        pink=int(sum(1 for r,g,b in rgb[band] if PINK(r,g,b)))
+        pale=int(sum(1 for r,g,b in rgb[band] if PALE(r,g,b)))
         targeted=[l for l in TARGETED.get("labels",[])]
         is_t=any(t in name for t in targeted)
-        check(f"{name}:pink-lip-audit",pink<40 or is_t,
-              f"pink px~{pink} targeted={is_t} {'TOO PINK vs approved v2 lip standard' if is_t and pink>=40 else ''}")
+        ok=(pink<40 and pale<40) if is_t else True
+        why=("TOO PINK vs approved v2 lip standard" if pink>=40 else
+             "TOO PALE vs approved v2 lip standard" if pale>=40 else "")
+        check(f"{name}:pink-lip-audit",ok,
+              f"outer-band too-pink px={pink} too-pale px={pale} targeted={is_t} {why if is_t else '(report only, owner-approved color)'}")
     # provenance + placement for bank pieces
     for bank in ("eyes","mouths","brows"):
         for label,entry in (BANK.get(bank) or {}).items():

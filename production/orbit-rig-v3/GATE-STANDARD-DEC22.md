@@ -19,7 +19,7 @@ No exceptions. Gate report (PASS/FAIL per check) goes in the handoff.
 5. Sharpness floor sheets lap>=400 (approved bank-v8 eyes 517.3, targeted-14 master 550.2)
 6. Pupil audit: 0 dark px in eye interiors unless pupil-labeled expression
 7. Flat-fill audit: known hand-tooled flat colors (90,40,140)/(242,183,140) exact px = FAIL
-8. Pink-lip audit vs targeted list (pink outer lip outside targeted = FAIL; targeted = known, fix owed before approval)
+8. Pink/pale lip audit vs owner-approved v2 standard (targeted-12 outer band: too-pink old-rose OR too-pale washed-to-skin >=40px = FAIL; tongue/gums interior exempt; non-targeted owner-approved colors report-only). Post-approval fix Dec 22: pre-approval logic exempted targeted pieces, so old rose passed the pink audit — inverted and verified (v2 max 13px, rose originals min 78px).
 9. Clean alpha, no black halo (semi-transparent near-black edge >5% = FAIL)
 10. Provenance required per bank piece (source/generated-drawn/procedural-placeholder)
 11. Lane file ownership claim check (lane-claims.json; other lane's file = FAIL)
@@ -32,3 +32,5 @@ No exceptions. Gate report (PASS/FAIL per check) goes in the handoff.
 QUALITY-FREEZE-DEC22.md (masters/one-resample), STANDARDS-DEC22.md,
 EXPRESSION-MEASUREMENT-STANDARD.md, PIVOT-GRID-STANDARD.md, LAYERING-LAWS.md.
 Approved masters only — never re-render proofs as sources, never downscale.
+
+— Muse Cape
