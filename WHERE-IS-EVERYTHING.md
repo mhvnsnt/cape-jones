@@ -345,3 +345,5 @@ except Jerome chart.
 - Roxie default Flow reference-attached rows + level cells + proof: `production/universal-rig-8dir/roxie-flow-ref-dec21/`
 
 - Jerome rig v4 mouth fix APPROVED Dec22 09:50 CST by owner thumbs-up on proof video: production/characters/jerome/rig-v4-mouth-fix/ (README, mouth-registry.json, renders/jerome-rig-v4-mouth-fix-proof.mp4, landed b163d7dd484f). v3 mouth pivot superseded for mouth placement. Jerome sheet v3 / voice v3 still own pending status, not approved by this reaction.
+
+- Locked clean-sheet generation method (Flow Nano Banana reference-attached, no exploded sheet, no joints): `docs/CLEAN-SHEET-GENERATION-METHOD-LOCKED.md`; Roxie clean level row APPROVED Dec22: `production/universal-rig-8dir/roxie-clean-level-dec22/`
