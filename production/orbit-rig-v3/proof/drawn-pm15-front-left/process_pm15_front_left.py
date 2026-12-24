@@ -1,0 +1,131 @@
+#!/usr/bin/env python3
+"""Key + palette-lock + scale-register p-15 front-left drawn cells y270/y281.25/y292.5. Dec 23.
+Each generated ONE AT A TIME serially, identity-locked same-yaw p0/p-30 anchors
+(y270 spherical; y281.25/y292.5 drawn p0-front-left + pm30-front-left), edit-first-image
+p0 phrasing: p-30 anchors are MIRRORED (facing right) vs p0 (facing left); new cells
+keep p0 left-facing yaw, p-30 used only for low-angle pitch amount. Magenta flood key,
+enclosed pockets, despill, cowl to (90,30,90), alpha restore, unsharp RGB 60x3,
+uniform scale registration single resample to interp height/top/center-x.
+Interp targets mirror-corrected for cx (p-30 cx flipped 800-cx before mean):
+y270 h1120/top48/cx400.25 (p0 1120/48/399.5 + p-30 1120/48/399.0->401),
+y281.25 h1110/top54/cx425.75 (1105/56/406.5 + 1115/52/355->445),
+y292.5 h1113/top52/cx416.25 (1111/53/399 + 1114/51/366.5->433.5).
+No rejects. No warp/composite/non-uniform. — Muse Cape"""
+import json, collections, hashlib
+import numpy as np
+from PIL import Image, ImageFilter
+from scipy import ndimage
+
+ROOT = "/home/hatch/workspace/cape-jones-rig/"
+# name: (raw uid, target_h, target_top, target_center_x)
+CELLS = {
+    "cell-y270_0_p-15.png":  ("20bd80f9-3e98-4b95-81c0-2eba57e75e39", 1120, 48, 400.25),
+    "cell-y281_25_p-15.png": ("282669f2-9f4a-4b65-a1bd-4de71862c4f8", 1110, 54, 425.75),
+    "cell-y292_5_p-15.png":  ("13c70838-08bd-46cd-bb01-631156b6be13", 1113, 52, 416.25),
+}
+TARGET = (90, 30, 90)
+
+def purple_mask(a):
+    rgb = a[:, :, :3]; r, g, b = rgb[:, :, 0], rgb[:, :, 1], rgb[:, :, 2]
+    return (a[:, :, 3] > 80) & (r > g + 8) & (b > g + 8) & (r < 210) & (b < 210) & (rgb.max(axis=2) > 35)
+
+def mode_of(a, mask):
+    px = a[:, :, :3][mask]
+    return collections.Counter(map(tuple, px.tolist())).most_common(1)[0][0]
+
+report = {}
+for name, (uid, th, ttop, tcx) in CELLS.items():
+    raw_path = ROOT + f"proof/drawn-pm15-front-left/raw/media-generation-draw-one-single-full-body-cart-0-{uid}.webp"
+    raw = Image.open(raw_path).convert("RGB")
+    na = np.array(raw).astype(int)
+    r, g, b = na[:, :, 0], na[:, :, 1], na[:, :, 2]
+    bgm = (g < 90) & (r > g + 80) & (b > g + 60) & (r > 110)
+    ys, xs = np.where(~bgm)
+    raw_h800 = (ys.max() - ys.min() + 1) * 1200 / raw.height
+    s = th / raw_h800
+    W, H = round(800 * s), round(1200 * s)
+    scaled = raw.resize((W, H), Image.LANCZOS)  # the single resample
+    k = W / raw.width
+    ox = round(tcx - (xs.min() + xs.max()) / 2 * k)
+    oy = round(ttop - ys.min() * k)
+    canvas = Image.new("RGB", (800, 1200), (255, 0, 255))
+    canvas.paste(scaled, (ox, oy))
+    a = np.array(canvas).astype(float)
+    r, g, b = a[:, :, 0], a[:, :, 1], a[:, :, 2]
+    bg_like = (g < 90) & (r > g + 80) & (b > g + 60) & (r > 110)
+    lab, n = ndimage.label(bg_like)
+    border = set(np.unique(np.concatenate([lab[0], lab[-1], lab[:, 0], lab[:, -1]]))) - {0}
+    bg = np.isin(lab, list(border))
+    enc = bg_like & ~bg
+    lab_e, n_e = ndimage.label(enc)
+    pocket_px = 0
+    if n_e:
+        mean_r = ndimage.mean(r, lab_e, range(1, n_e + 1))
+        mean_g = ndimage.mean(g, lab_e, range(1, n_e + 1))
+        pocket = np.isin(lab_e, np.where((np.asarray(mean_r) > 120) & (np.asarray(mean_g) < 12))[0] + 1)
+        pocket_px = int(pocket.sum())
+        print(name, "enclosed magenta pocket px keyed:", pocket_px)
+        bg = bg | pocket
+    alpha = np.where(bg, 0, 255).astype(float)
+    fringe = ndimage.binary_dilation(bg, iterations=1) & ~bg & bg_like
+    alpha[fringe] = 0
+    out = np.dstack([a, alpha])
+    edge = ndimage.binary_dilation(bg, iterations=2) & (alpha > 0)
+    for c in (0, 2):
+        cap = out[:, :, 1] + 60
+        sel = edge & (out[:, :, c] > cap) & (out[:, :, 1] < 90)
+        out[:, :, c][sel] = cap[sel]
+    mask = purple_mask(out)
+    lab2, n2 = ndimage.label(mask)
+    sizes = ndimage.sum(mask, lab2, range(1, n2 + 1))
+    comp = np.isin(lab2, np.argsort(-sizes)[:2] + 1)
+    before_mode = mode_of(out, comp)
+    before_mean = out[:, :, :3][comp].mean(axis=0)
+    dil = ndimage.binary_dilation(comp, iterations=2)
+    rgb = out[:, :, :3]; rr, gg, bb = rgb[:, :, 0], rgb[:, :, 1], rgb[:, :, 2]
+    e2 = dil & ~comp & (out[:, :, 3] > 80) & (rr >= gg) & (bb >= gg) & (rgb.max(axis=2) > 35) & (rgb.max(axis=2) < 210)
+    src = np.array(before_mode, float); tgt = np.array(TARGET, float)
+    for region, w in ((comp, 1.0), (e2, 0.6)):
+        corrected = tgt + (rgb[region] - src) * 0.5
+        rgb[region] = rgb[region] * (1 - w) + corrected * w
+    out[:, :, :3] = np.clip(rgb, 0, 255)
+    out[:, :, 3][comp] = 255
+    path = ROOT + "assets/cells354-drawn/pm15-front-left/" + name
+    Image.fromarray(out.astype(np.uint8), "RGBA").save(path)
+    a2 = np.array(Image.open(path).convert("RGBA")).astype(float)
+    m2 = purple_mask(a2)
+    lab3, n3 = ndimage.label(m2)
+    s3 = ndimage.sum(m2, lab3, range(1, n3 + 1))
+    comp2 = np.isin(lab3, np.argsort(-s3)[:2] + 1)
+    semi = int(((a2[:, :, 3] > 20) & (a2[:, :, 3] < 235) & m2).sum())
+    ys2, xs2 = np.where(a2[:, :, 3] > 10)
+    report[name] = {
+        "raw_uid": uid, "target": TARGET,
+        "interp_target_h": th, "interp_target_top": ttop, "interp_target_center_x": tcx,
+        "raw_h_at_800": round(float(raw_h800), 1),
+        "raw_drift_pct": round(float((raw_h800 / th - 1) * 100), 2),
+        "registration_scale": round(float(s), 4), "paste_offset": [ox, oy],
+        "before_mode": before_mode,
+        "before_mean": before_mean.round(1).tolist(),
+        "after_mode": mode_of(a2, comp2),
+        "after_mean": a2[:, :, :3][comp2].mean(axis=0).round(1).tolist(),
+        "corrected_px": int(comp.sum()), "semi_transparent_purple_px": semi,
+        "enclosed_magenta_pocket_px_keyed": pocket_px,
+        "alpha_bbox": [int(xs2.min()), int(ys2.min()), int(xs2.max()), int(ys2.max())],
+        "alpha_h": int(ys2.max() - ys2.min() + 1), "alpha_w": int(xs2.max() - xs2.min() + 1),
+        "sha256": hashlib.sha256(open(path, "rb").read()).hexdigest(),
+    }
+    print(name, report[name])
+json.dump(report, open(ROOT + "proof/drawn-pm15-front-left/palette-correction.json", "w"), indent=1)
+for name in CELLS:
+    path = ROOT + "assets/cells354-drawn/pm15-front-left/" + name
+    im = Image.open(path).convert("RGBA")
+    for _ in range(3):
+        r, g, b, a = im.split()
+        rgb = Image.merge("RGB", (r, g, b)).filter(ImageFilter.UnsharpMask(radius=2, percent=60, threshold=2))
+        im = Image.merge("RGBA", (*rgb.split(), a))
+    im.save(path)
+    report[name]["unsharp"] = "RGB-only radius2 percent60 x3"
+    report[name]["sha256"] = hashlib.sha256(open(path, "rb").read()).hexdigest()
+json.dump(report, open(ROOT + "proof/drawn-pm15-front-left/palette-correction.json", "w"), indent=1)
+print("signed — Muse Cape")
