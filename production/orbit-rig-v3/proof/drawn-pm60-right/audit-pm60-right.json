@@ -1,0 +1,78 @@
+{
+ "row": "p-60 front-right to right",
+ "method": "generated-drawn one at a time, identity-locked to both anchors, magenta flood key, palette-locked (90,30,90), NO warp/composite/transform",
+ "presentation": "separate strip between anchors + individual proofs; NO clean sheet/manifest (parent integrates)",
+ "cells": [
+  {
+   "id": "y45 p-60",
+   "layman": "front-right 3/4, steep low-angle looking up 60 (anchor)",
+   "file": "assets/cells354-spherical/cells/cell-y45_0_p-60.png",
+   "size": [
+    800,
+    1200
+   ],
+   "sha256": "eab02ebea1c703d571e91667bf82509d3b04a9c7d2f488b31ad37a39a8544ea6"
+  },
+  {
+   "id": "y56.25 p-60",
+   "layman": "just past 3/4 toward side, both arms/legs visible, huge boot soles toward viewer, steep low-angle looking up 60",
+   "file": "assets/cells354-drawn/pm60-right/cell-y56_25_p-60.png",
+   "size": [
+    800,
+    1200
+   ],
+   "sha256": "5100735d3c2b3adf48412d0ef130fcf297d70cf882bb1feb460ff3652ac7653b"
+  },
+  {
+   "id": "y67.5 p-60",
+   "layman": "halfway 3/4-to-side, narrower torso, chest/belt sliver, far fist/knee peeking, huge boot soles, steep low-angle looking up 60",
+   "file": "assets/cells354-drawn/pm60-right/cell-y67_5_p-60.png",
+   "size": [
+    800,
+    1200
+   ],
+   "sha256": "b64e2b6606c152b33622a07779f0e37003b238df338e63b1cdadf18edfcfd37d"
+  },
+  {
+   "id": "y78.75 p-60",
+   "layman": "nearly side profile, one eye, chest sliver, far fist/knee/boot toe peeking, huge near boot sole, steep low-angle looking up 60",
+   "file": "assets/cells354-drawn/pm60-right/cell-y78_75_p-60.png",
+   "size": [
+    800,
+    1200
+   ],
+   "sha256": "cf2852e05e5cde0afdd613f7b6e1cdc2c6e189461ae4f6b1848c69826859f0a5"
+  },
+  {
+   "id": "y90 p-60",
+   "layman": "right side profile, steep low-angle looking up 60 (anchor)",
+   "file": "assets/cells354-spherical/cells/cell-y90_0_p-60.png",
+   "size": [
+    800,
+    1200
+   ],
+   "sha256": "4e91f0ac0c2b032501002d85353cce01152efb5f50d03750218274cdfb4cc01a"
+  }
+ ],
+ "ahash16_pairwise_dist": {
+  "y45 p-60 vs y56.25 p-60": 33,
+  "y45 p-60 vs y67.5 p-60": 41,
+  "y45 p-60 vs y78.75 p-60": 55,
+  "y45 p-60 vs y90 p-60": 68,
+  "y56.25 p-60 vs y67.5 p-60": 46,
+  "y56.25 p-60 vs y78.75 p-60": 56,
+  "y56.25 p-60 vs y90 p-60": 65,
+  "y67.5 p-60 vs y78.75 p-60": 26,
+  "y67.5 p-60 vs y90 p-60": 37,
+  "y78.75 p-60 vs y90 p-60": 21
+ },
+ "neighbor_dist": [
+  33,
+  46,
+  26,
+  21
+ ],
+ "neighbor_identical": 0,
+ "signed": "\u2014 Muse Cape",
+ "generation_note": "3 slots one at a time, 0 rejects: y56.25 read just past 3/4 (broad chest, both arms/legs, huge boot soles); y67.5 halfway (chest/belt sliver, far fist/knee peeking); y78.75 nearly profile (chest sliver, far fist/knee/boot toe peeking, not pure profile). Scale lock 1090-1120 vs y90 anchor h1120/top48 (y45 anchor h1015/top153 is row outlier; widths 736 anchor / new / 616 anchor in audit doc), uniform registration to h1105/top52 where outside (palette-correction.json). Owner verdict on angle reads."
+}

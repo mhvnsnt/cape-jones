@@ -1,0 +1,85 @@
+{
+ "row": "p-60 extreme-low-angle right profile to back-right",
+ "status": "COMPLETE 3/3",
+ "method": "generated-drawn one at a time, identity-locked to both anchors + drawn neighbor y112.5, magenta flood key, palette-locked (90,30,90) 0.25 shading retention, scale-lock register>3% (none registered, deviations y101.25 0.27% / y112.5 1.88% / y123.75 0.89%), unsharp RGB-only percent60 x3, NO warp/composite/transform",
+ "presentation": "separate strip between anchors + individual proofs (no sheet/git per parent direction this lane)",
+ "cells": [
+  {
+   "id": "y90 p-60",
+   "layman": "right side profile, extreme low angle (anchor)",
+   "file": "assets/cells354-spherical/cells/cell-y90_0_p-60.png",
+   "size": [
+    800,
+    1200
+   ],
+   "sha256": "4e91f0ac0c2b032501002d85353cce01152efb5f50d03750218274cdfb4cc01a"
+  },
+  {
+   "id": "y101.25 p-60",
+   "layman": "mostly right profile beginning to turn away, tan jaw/white-eye sliver, cape about one-third of back, near sole huge, far toe just peeking, extreme low angle",
+   "file": "assets/cells354-drawn/pm60-back-right/cell-y101_25_p-60.png",
+   "size": [
+    800,
+    1200
+   ],
+   "sha256": "54b02c014bf69b20347113b0e881cbef9b4929b893d4624edb94e5cd8bb19ec6"
+  },
+  {
+   "id": "y112.5 p-60",
+   "layman": "halfway side-to-back-right, tiny cheek sliver, cape covering about half the back, both enormous boot soles, extreme low angle",
+   "file": "assets/cells354-drawn/pm60-back-right/cell-y112_5_p-60.png",
+   "size": [
+    800,
+    1200
+   ],
+   "sha256": "0d1d5cd3d0d3ab60a8396fa061462c86854acea7f8308e5f906e03e3f4854c76"
+  },
+  {
+   "id": "y123.75 p-60",
+   "layman": "mostly back-right, no skin visible, cape covering about two-thirds of back, arm sliver at cape edge, both enormous boot soles clear, extreme low angle",
+   "file": "assets/cells354-drawn/pm60-back-right/cell-y123_75_p-60.png",
+   "size": [
+    800,
+    1200
+   ],
+   "sha256": "558f891b5c0d14d477fea1aa5a013e3daeeb413f4ccca2b169edd756acf45c96"
+  },
+  {
+   "id": "y135 p-60",
+   "layman": "back-right three-quarter, extreme low angle (anchor)",
+   "file": "assets/cells354-spherical/cells/cell-y135_0_p-60.png",
+   "size": [
+    800,
+    1200
+   ],
+   "sha256": "77c4a1ffeb07810bb4d1763c60402489ad533b68ff6a246a2eaf461d967ae5f8"
+  }
+ ],
+ "ahash16_pairwise_dist": {
+  "y90 p-60 vs y101.25 p-60": 23,
+  "y90 p-60 vs y112.5 p-60": 50,
+  "y90 p-60 vs y123.75 p-60": 67,
+  "y90 p-60 vs y135 p-60": 56,
+  "y101.25 p-60 vs y112.5 p-60": 57,
+  "y101.25 p-60 vs y123.75 p-60": 68,
+  "y101.25 p-60 vs y135 p-60": 67,
+  "y112.5 p-60 vs y123.75 p-60": 27,
+  "y112.5 p-60 vs y135 p-60": 28,
+  "y123.75 p-60 vs y135 p-60": 31
+ },
+ "neighbor_dist": [
+  23,
+  57,
+  27,
+  31
+ ],
+ "neighbor_identical": 0,
+ "dist_from_first_anchor": [
+  23,
+  50,
+  67,
+  56
+ ],
+ "signed": "\u2014 Muse Cape",
+ "generation_note": "Generated ONE AT A TIME, viewed after each: y101.25 a2de02b9 mostly profile beginning to turn away, jaw/eye sliver, cape ~1/3 back, far toe peeking; y112.5 d5cd23ff (prior lane) halfway, tiny cheek sliver, cape ~half back; y123.75 3d72a005 mostly back-right, no skin, cape ~2/3 back, both soles clear. Identity-locked to anchors y90/y135 + drawn neighbor y112.5. No rejects needed. Monotonic turn, no angle quantization flag."
+}
