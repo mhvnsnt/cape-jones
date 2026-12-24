@@ -1,0 +1,204 @@
+{
+ "row": "p-60 back-left to left profile",
+ "method": "generated-drawn one at a time, identity-locked to both anchors + approved front, magenta flood key incl enclosed pockets, palette-locked (90,30,90), scale-lock vs anchors h1120 register only if >3% deviation, NO warp/composite/transform",
+ "presentation": "separate strip between anchors (3/3 fills present) + individual proofs (no clean sheet/manifest/git per parent)",
+ "missing": [],
+ "cells": [
+  {
+   "id": "y225 p-60",
+   "layman": "back-left three-quarter, extreme low-angle looking up 60, huge boot soles foreground (anchor)",
+   "file": "assets/cells354-spherical/cells/cell-y225_0_p-60.png",
+   "size": [
+    800,
+    1200
+   ],
+   "sha256": "de302afbade48c69c8a12034a97c02e7645ceec1319ab9cab3c26ae22e9ad763"
+  },
+  {
+   "id": "y236.25 p-60",
+   "layman": "just past back-left toward left profile, broad black cape image-left/center, near arm image-right, narrow tan cheek sliver, no eye, huge boot soles, extreme low-angle looking up 60",
+   "file": "assets/cells354-drawn/pm60-left/cell-y236_25_p-60.png",
+   "size": [
+    800,
+    1200
+   ],
+   "sha256": "093702172173d8eb7b182039eff4e419b29a43e80da1088eb686f267877cf577"
+  },
+  {
+   "id": "y247.5 p-60",
+   "layman": "halfway back-left to left profile facing image-right, cape broad but narrowing image-left/center, near arm/fist profile image-right, tan cheek sliver + tiny all-white eye edge no pupil, near boot sole elongating image-right, far sole smaller image-left, extreme low-angle looking up 60",
+   "file": "assets/cells354-drawn/pm60-left/cell-y247_5_p-60.png",
+   "size": [
+    800,
+    1200
+   ],
+   "sha256": "439a068fa0d311110fd423d658591afdb76c7e438bb7071be5d700c5913daef3"
+  },
+  {
+   "id": "y258.75 p-60",
+   "layman": "nearly left profile facing image-right, clear all-white eye no pupil, tan jaw profile, far fist/leg peeking, cape broader than profile anchor, huge near boot sole, extreme low-angle looking up 60",
+   "file": "assets/cells354-drawn/pm60-left/cell-y258_75_p-60.png",
+   "size": [
+    800,
+    1200
+   ],
+   "sha256": "74bc491d22863c201fe55e8ae845586e2cc9fdad6cce2558cb6a9982b97e1667"
+  },
+  {
+   "id": "y270 p-60",
+   "layman": "left profile facing image-right, extreme low-angle looking up 60 (anchor)",
+   "file": "assets/cells354-spherical/cells/cell-y270_0_p-60.png",
+   "size": [
+    800,
+    1200
+   ],
+   "sha256": "9e829d51548e6ce82935541108446b63fae3e936772a809d325c3d39c6784bc2"
+  }
+ ],
+ "ahash16_pairwise_dist": {
+  "y225 p-60 vs y236.25 p-60": 36,
+  "y225 p-60 vs y247.5 p-60": 55,
+  "y225 p-60 vs y258.75 p-60": 38,
+  "y225 p-60 vs y270 p-60": 56,
+  "y236.25 p-60 vs y247.5 p-60": 47,
+  "y236.25 p-60 vs y258.75 p-60": 46,
+  "y236.25 p-60 vs y270 p-60": 66,
+  "y247.5 p-60 vs y258.75 p-60": 35,
+  "y247.5 p-60 vs y270 p-60": 39,
+  "y258.75 p-60 vs y270 p-60": 34
+ },
+ "neighbor_dist_present": [
+  36,
+  47,
+  35,
+  34
+ ],
+ "neighbor_identical": 0,
+ "palette_correction": {
+  "cell-y236_25_p-60.png": {
+   "target": [
+    90,
+    30,
+    90
+   ],
+   "before_mode": [
+    106.0,
+    30.0,
+    119.0
+   ],
+   "before_mean": [
+    90.0,
+    28.4,
+    101.5
+   ],
+   "after_mode": [
+    90.0,
+    30.0,
+    90.0
+   ],
+   "after_mean": [
+    81.9,
+    29.1,
+    81.1
+   ],
+   "corrected_px": 3321,
+   "semi_transparent_purple_px": 0,
+   "enclosed_magenta_pocket_px_keyed": 0,
+   "enclosed_pocket_signature": "mean_r>120 and mean_g<12, or size>50px and mean_r>120 (p30-back-left deviation), or size>=20px and mean_r>140",
+   "scale_registration": null,
+   "alpha_bbox": [
+    43,
+    41,
+    725,
+    1158
+   ],
+   "alpha_bbox_h": 1118,
+   "sha256": "093702172173d8eb7b182039eff4e419b29a43e80da1088eb686f267877cf577",
+   "unsharp": "RGB-only radius2 percent60 x3"
+  },
+  "cell-y247_5_p-60.png": {
+   "target": [
+    90,
+    30,
+    90
+   ],
+   "before_mode": [
+    85.0,
+    28.0,
+    84.0
+   ],
+   "before_mean": [
+    81.8,
+    29.8,
+    81.5
+   ],
+   "after_mode": [
+    90.0,
+    30.0,
+    90.0
+   ],
+   "after_mean": [
+    88.2,
+    30.7,
+    88.5
+   ],
+   "corrected_px": 2203,
+   "semi_transparent_purple_px": 0,
+   "enclosed_magenta_pocket_px_keyed": 95,
+   "enclosed_pocket_signature": "mean_r>120 and mean_g<12, or size>50px and mean_r>120 (p30-back-left deviation), or size>=20px and mean_r>140",
+   "scale_registration": null,
+   "alpha_bbox": [
+    20,
+    40,
+    704,
+    1160
+   ],
+   "alpha_bbox_h": 1121,
+   "sha256": "439a068fa0d311110fd423d658591afdb76c7e438bb7071be5d700c5913daef3",
+   "unsharp": "RGB-only radius2 percent60 x3"
+  },
+  "cell-y258_75_p-60.png": {
+   "target": [
+    90,
+    30,
+    90
+   ],
+   "before_mode": [
+    111.0,
+    29.0,
+    128.0
+   ],
+   "before_mean": [
+    97.1,
+    34.2,
+    109.6
+   ],
+   "after_mode": [
+    90.0,
+    30.0,
+    90.0
+   ],
+   "after_mean": [
+    83.0,
+    32.8,
+    80.6
+   ],
+   "corrected_px": 2342,
+   "semi_transparent_purple_px": 0,
+   "enclosed_magenta_pocket_px_keyed": 0,
+   "enclosed_pocket_signature": "mean_r>120 and mean_g<12, or size>50px and mean_r>120 (p30-back-left deviation), or size>=20px and mean_r>140",
+   "scale_registration": null,
+   "alpha_bbox": [
+    29,
+    46,
+    765,
+    1152
+   ],
+   "alpha_bbox_h": 1107,
+   "sha256": "74bc491d22863c201fe55e8ae845586e2cc9fdad6cce2558cb6a9982b97e1667",
+   "unsharp": "RGB-only radius2 percent60 x3"
+  }
+ },
+ "signed": "\u2014 Muse Cape",
+ "generation_note": "Generated one at a time identity-locked to both p-60 anchors + front y0 p-60 (y258.75 swapped anchor order, profile first). y247.5 filled on parent requeue, generated identity-locked to neighbors y236.25/y258.75 (raw 9c5bbb41), halfway back-left to left profile. First y258.75 (30591612) REJECTED on view: head/jaw pointed image-left, torso front three-quarter, opposite y270 profile facing image-right; redrawn once explicit facing-image-right cues (ee178067 used, reject retained in raw/). Strip monotonic back-left to profile facing image-right where present, cape narrowing image-left. Owner verdict on angle reads."
+}
