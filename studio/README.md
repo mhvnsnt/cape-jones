@@ -30,3 +30,5 @@ Finish first: one locked-scope finished thing, polish after. Ready before
 credits. Snowball: each approved piece locks into the library and makes the
 next scene bigger/faster. No Layer N / Symbol N / copy / (N) duplicates /
 personal paths - the gate fails them.
+
+- Smiling Friends + Gumball design-rules wiring (Dec 24, 2026): `docs/SMILING-FRIENDS-GUMBALL-DESIGN-RULES-WIRING-DEC24.md` — apply/adapt/do-not-apply vs Cape canon, DEADPAN/ACTION/TRIP registers, trippy-effects playbook. Muse Fringe.
