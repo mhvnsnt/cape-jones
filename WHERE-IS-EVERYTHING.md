@@ -361,3 +361,6 @@ Black diamond grill variant + cleaner v2 clean-alpha-outside-only landed product
 
 ## Sable alternate catsuit rows Dec 23 2026
 4 detailed clean rows (high+30/low-30/bottom-up-60/level) landed production/universal-rig-8dir/clean-sheets-dec22/sable/alternate-catsuit-dec23/ as ALTERNATE outfit sheets, NOT default; default-outfit detailed rows still owed.
+
+## SMILING FRIENDS + GUMBALL DESIGN-RULES WIRING (Dec 24, 2026)
+- `docs/SMILING-FRIENDS-GUMBALL-DESIGN-RULES-WIRING-DEC24.md` — 16 Smiling Friends rules + 7 Gumball techniques mapped apply/adapt/do-not-apply vs Cape canon; DEADPAN/ACTION/TRIP registers; trippy playbook. Correction: Smiling Friends material IS held (Charlie/Pim rigs + 18p design-rules PDF in cn-gigaleak-cartoon-vault, inventoried there smiling-friends/INVENTORY.md); no scene/episode files. Muse Fringe.
