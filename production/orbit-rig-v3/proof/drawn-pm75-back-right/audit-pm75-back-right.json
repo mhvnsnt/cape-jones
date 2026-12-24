@@ -1,0 +1,100 @@
+{
+ "row": "p-75 worm's-eye right profile to back-right",
+ "status": "COMPLETE 3/3 - y101.25 + y112.5 retry landed Dec 23 serially, no overload; one 22px width inversion y112.5->y123.75 flagged",
+ "method": "generated-drawn one at a time serially, identity-locked to both anchors + drawn y123.75, magenta flood key, palette-locked (90,30,90) 0.25 shading retention, scale-lock register>3% (deviations 1.29%/1.59%/1.68%, none registered), unsharp RGB-only percent60 x3, NO warp/composite/transform",
+ "presentation": "separate strip between anchors + individual proofs (no sheet/git per parent direction)",
+ "cells": [
+  {
+   "id": "y90 p-75",
+   "layman": "right side profile, worm's-eye (anchor)",
+   "file": "assets/cells354-spherical/cells/cell-y90_0_p-75.png",
+   "size": [
+    800,
+    1200
+   ],
+   "sha256": "cd88dc205fe2ffc7295b0a18d9c312b484564d9cd63d8258c9ec169c535844cd"
+  },
+  {
+   "id": "y101.25 p-75",
+   "layman": "mostly right profile beginning to turn back-right, tiny tan skin sliver, white torso/arm left, cape widening right to a point, enormous diagonal unequal soles, worm's-eye",
+   "file": "assets/cells354-drawn/pm75-back-right/cell-y101_25_p-75.png",
+   "size": [
+    800,
+    1200
+   ],
+   "sha256": "6f755855f8056b32c3a6a37e937218a29857251c53040272aa251ab9e3e1380a"
+  },
+  {
+   "id": "y112.5 p-75",
+   "layman": "halfway right-profile to back-right, pinpoint skin/eye sliver at cowl edge, cape majority asymmetric trapezoid, moderate white arm sliver left, both enormous vertical soles unequal and separated, worm's-eye",
+   "file": "assets/cells354-drawn/pm75-back-right/cell-y112_5_p-75.png",
+   "size": [
+    800,
+    1200
+   ],
+   "sha256": "5a18e5153ae7ae4b64e87710311c2402e2676b759664ab25daf3f0bd9c2c6db2"
+  },
+  {
+   "id": "y123.75 p-75",
+   "layman": "mostly back-right, no skin/eyes, cape near-full asymmetric trapezoid, larger white arm sliver at left cape edge, both enormous vertical oval soles unequal, worm's-eye",
+   "file": "assets/cells354-drawn/pm75-back-right/cell-y123_75_p-75.png",
+   "size": [
+    800,
+    1200
+   ],
+   "sha256": "6ca0d5ca3974a2110b2bdb5f59ba7552834a7bdcb4ff18274e6260e4d5ea87a8"
+  },
+  {
+   "id": "y135 p-75",
+   "layman": "back-right three-quarter, worm's-eye (anchor)",
+   "file": "assets/cells354-spherical/cells/cell-y135_0_p-75.png",
+   "size": [
+    800,
+    1200
+   ],
+   "sha256": "49be46115875a3d2aee5066db43ab2a3a7e4424e1368e97b9c6fc02367e883bf"
+  }
+ ],
+ "ahash16_pairwise_dist": {
+  "y90 p-75 vs y101.25 p-75": 29,
+  "y90 p-75 vs y112.5 p-75": 56,
+  "y90 p-75 vs y123.75 p-75": 56,
+  "y90 p-75 vs y135 p-75": 85,
+  "y101.25 p-75 vs y112.5 p-75": 33,
+  "y101.25 p-75 vs y123.75 p-75": 35,
+  "y101.25 p-75 vs y135 p-75": 66,
+  "y112.5 p-75 vs y123.75 p-75": 12,
+  "y112.5 p-75 vs y135 p-75": 43,
+  "y123.75 p-75 vs y135 p-75": 41
+ },
+ "neighbor_dist": [
+  29,
+  33,
+  12,
+  41
+ ],
+ "widths": [
+  449,
+  494,
+  597,
+  575,
+  712
+ ],
+ "heights": [
+  1009,
+  996,
+  993,
+  992,
+  1009
+ ],
+ "tops": [
+  129,
+  133,
+  137,
+  140,
+  129
+ ],
+ "neighbor_identical": 0,
+ "signed": "\u2014 Muse Cape",
+ "generation_note": "Retry lane Dec 23, generated ONE AT A TIME serially, viewed after each, no service_overloaded this time. y101.25 5e67abf8 landed first try. y112.5 attempt1 ec8df314 w611 and attempt2 5cf02f74 w400 superseded on measured width; attempt3 7c8b20ed w597 used. Identity-locked to anchors y90/y135 + drawn y123.75. Viewed strip: turn read monotonic (white torso/arm left shrinking to sliver, cape covering more and symmetrizing, soles rotating diagonal to vertical, separating and equalizing, skin sliver vanishing by y123.75). Measured widths 449 -> 494 -> 597 -> 575 -> 712: ONE width inversion y112.5->y123.75 of 22px (cape corner flare), flagged honestly, not hidden. Heights 1009/996/993/992/1009, tops 129/133/137/140/129."
+}
