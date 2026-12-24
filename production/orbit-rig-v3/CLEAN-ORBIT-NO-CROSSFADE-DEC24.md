@@ -44,3 +44,27 @@ shin L/R, foot L/R, cape-back, cape-front.
   image service overloaded — redraw owed). Render uses 339 drawn in-betweens.
   Palette correction applied 251 cells; gate sample PASS.
 - Gate PASS ≠ owner approval. — Muse Cape (clean in-betweens lane)
+
+## Purple-square alpha defect — root cause + fix (Dec 24, owner-spotted)
+Owner: exact-16 clean, squares in clean 24/48 (48 best, fix priority).
+Audit all 360 keys + 350 in-betweens: keys 0 rectangular; **33 in-betweens**
+(ib-006/007/008, 042/043/044, 063/064/065, 105/106/107, 177/178/179,
+240/241/242, 249–257, 342/343/344, 354/355/356) carried an opaque dark-purple
+rectangle (alpha-bbox fill 0.985–1.000 vs figure max 0.747). Root cause:
+those batches generated on dark-purple background ~(30,0,30)
+(ib-249..251: ~(86,28,86)) instead of magenta; magenta keyer signature
+(r>120,g<12) missed it, rectangle stayed opaque. NOT palette-correction
+spill. Gate clean-alpha checked corners/halo only — rectangle was inset
+from canvas corners, so it PASSed. Exact videos clean because they use
+keys only; clean-16 contained the same 33 (shorter holds, less visible);
+48 holds each ~4–5 frames, most visible.
+Fix (`proof/fix_purple_square_alpha.py`): flood-key background-signature
+component + enclosed pockets + fringe to clean alpha, figure never
+repainted; originals archived
+`assets/superseded-do-not-use/purple-square-ib-dec24/`. Revealed masked
+defects fixed too: cowl palette correction on 8 (42/43/249/250/251/256/
+342/344, established affine method to (90,30,90)), unsharp ib-252.
+Gate gained `clean-alpha-no-rectangle` (alpha-bbox fill <0.90): archived
+original FAILs fill=1.000, all 33 fixed PASS (332 checks, 0 fails).
+Clean 16/24/48 re-rendered exact-frames-only, same timing (48: 3159f,
+65.8s). — Muse Cape (alpha fix lane)

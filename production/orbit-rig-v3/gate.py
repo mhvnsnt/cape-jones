@@ -115,6 +115,16 @@ def gate_file(path, lane=None):
     halo=int(((alpha>10)&(alpha<240)&(rgb.sum(axis=2)<90)).sum())
     opaque=max(1,int((alpha>200).sum()))
     check(f"{name}:clean-alpha-no-black-halo",halo/opaque<0.05,f"halo px={halo} ({100*halo/opaque:.2f}% of opaque)")
+    # clean-alpha rectangle (Dec24 purple-square defect): a figure on clean
+    # alpha fills <~0.76 of its alpha bbox; an unkeyed background rectangle
+    # fills >0.90. Corners/halo checks missed it (rectangle inset from
+    # canvas corners). Single-figure pieces/cells only (not sheets).
+    if max(img.size)<=1300 and "sheet" not in name.lower():
+        m=alpha>10; ys,xs=np.where(m)
+        if len(ys):
+            fill=float(m.sum()/((xs.max()-xs.min()+1)*(ys.max()-ys.min()+1)))
+            check(f"{name}:clean-alpha-no-rectangle",fill<0.90,
+                  f"alpha bbox fill={fill:.3f} (figure <0.76, unkeyed bg rectangle >0.90)")
     # pink/pale lip audit for mouth pieces: targeted-12 are OWNER-APPROVED at
     # v2, so they must FAIL outside the standard (pre-approval logic exempted
     # them as "known, fix owed" — inverted after approval, fixed Dec22).
