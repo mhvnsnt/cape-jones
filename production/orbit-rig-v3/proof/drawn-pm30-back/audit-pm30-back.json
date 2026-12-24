@@ -1,0 +1,84 @@
+{
+ "row": "p-30 back-right to back",
+ "method": "generated-drawn one at a time, identity-locked to both anchors, magenta flood key, palette-locked (90,30,90), NO warp/composite/transform",
+ "presentation": "separate strip between anchors + individual proofs (no clean sheet/manifest per parent direction this lane)",
+ "cells": [
+  {
+   "id": "y135 p-30",
+   "layman": "back-right three-quarter, low angle (anchor)",
+   "file": "assets/cells354/cells/cell-y135_0_p-30.png",
+   "size": [
+    800,
+    1200
+   ],
+   "sha256": "5de4b06d87318e96b3e1077d7f011647c314eeb4b75a0058d904b6d2da064f9b"
+  },
+  {
+   "id": "y146.25 p-30",
+   "layman": "back-right, no face, viewer-left arm prominent, viewer-right arm just peeking, cape asymmetric diagonal hem, low angle",
+   "file": "assets/cells354-drawn/pm30-back/cell-y146_25_p-30.png",
+   "size": [
+    800,
+    1200
+   ],
+   "sha256": "c1d9577c345742e9e9f3c145d6289dfcd7ebec7442354bd26dd726cb482b9802"
+  },
+  {
+   "id": "y157.5 p-30",
+   "layman": "halfway back-right to back, no face, both arms visible viewer-left larger, cape slightly asymmetric, low angle",
+   "file": "assets/cells354-drawn/pm30-back/cell-y157_5_p-30.png",
+   "size": [
+    800,
+    1200
+   ],
+   "sha256": "ce83cbc522bba1896ca6e201944bafd865e313df459b960db6236d03b0df3de6"
+  },
+  {
+   "id": "y168.75 p-30",
+   "layman": "nearly straight back, narrow arm slivers viewer-left a touch wider, cape near symmetric level hem, low angle",
+   "file": "assets/cells354-drawn/pm30-back/cell-y168_75_p-30.png",
+   "size": [
+    800,
+    1200
+   ],
+   "sha256": "3e50fa7fc300d31c8ded47aa83d6d1928108ac19474f6fe85c12ea2ef2a811d7"
+  },
+  {
+   "id": "y180 p-30",
+   "layman": "straight back, low angle (anchor)",
+   "file": "assets/cells354/cells/cell-y180_0_p-30.png",
+   "size": [
+    800,
+    1200
+   ],
+   "sha256": "87dd84cb66c9b4dd19c57abd27fa7fe33c330a578e0452e41cb459b6df22a87f"
+  }
+ ],
+ "ahash16_pairwise_dist": {
+  "y135 p-30 vs y146.25 p-30": 10,
+  "y135 p-30 vs y157.5 p-30": 28,
+  "y135 p-30 vs y168.75 p-30": 34,
+  "y135 p-30 vs y180 p-30": 25,
+  "y146.25 p-30 vs y157.5 p-30": 22,
+  "y146.25 p-30 vs y168.75 p-30": 30,
+  "y146.25 p-30 vs y180 p-30": 27,
+  "y157.5 p-30 vs y168.75 p-30": 14,
+  "y157.5 p-30 vs y180 p-30": 21,
+  "y168.75 p-30 vs y180 p-30": 21
+ },
+ "neighbor_dist": [
+  10,
+  22,
+  14,
+  21
+ ],
+ "neighbor_identical": 0,
+ "dist_from_first_anchor": [
+  10,
+  28,
+  34,
+  25
+ ],
+ "signed": "\u2014 Muse Cape",
+ "generation_note": "Generated one at a time: y146.25 accepted; y157.5 call failed service-overloaded (no file, not repeated); y168.75 call 871dee67 read halfway on view and was honestly reassigned to y157.5; y168.75 regen faed48ab accepted near-back. Owner verdict on angle reads."
+}

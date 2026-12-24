@@ -1,0 +1,84 @@
+{
+ "row": "p-30 low-angle right profile to back-right",
+ "method": "generated-drawn one at a time, identity-locked to both anchors, magenta flood key, palette-locked (90,30,90), scale-lock register>3% (none registered, max deviation 1.16%), unsharp RGB-only percent60 x3, NO warp/composite/transform",
+ "presentation": "separate strip between anchors + individual proofs (no sheet/git per parent direction this lane)",
+ "cells": [
+  {
+   "id": "y90 p-30",
+   "layman": "right side profile, low angle (anchor)",
+   "file": "assets/cells354-spherical/cells/cell-y90_0_p-30.png",
+   "size": [
+    800,
+    1200
+   ],
+   "sha256": "c97d6342e9d9daa4e5c2dc61f219ab731413fba8472ea05deceb9931872c33d0"
+  },
+  {
+   "id": "y101.25 p-30",
+   "layman": "just past side profile toward back-right, narrow profile face/all-white eye, cape wider, far-leg sliver, low angle",
+   "file": "assets/cells354-drawn/pm30-back-right/cell-y101_25_p-30.png",
+   "size": [
+    800,
+    1200
+   ],
+   "sha256": "31f155e69779afc7d1d87bd344867f48c9c482c587bc846fd318eab8d8b7d2bd"
+  },
+  {
+   "id": "y112.5 p-30",
+   "layman": "halfway side-to-back-right, cheek/eye sliver at cowl edge, cape beginning to cover back, both legs visible, low angle",
+   "file": "assets/cells354-drawn/pm30-back-right/cell-y112_5_p-30.png",
+   "size": [
+    800,
+    1200
+   ],
+   "sha256": "33bcdf2321b0618bd34d20a23f4449070f28f0ca79ff721a7cd4d155f9e6a161"
+  },
+  {
+   "id": "y123.75 p-30",
+   "layman": "nearly back-right three-quarter, tiny cheek sliver at cowl edge, cape covering most of back, both legs/boots visible, low angle",
+   "file": "assets/cells354-drawn/pm30-back-right/cell-y123_75_p-30.png",
+   "size": [
+    800,
+    1200
+   ],
+   "sha256": "a49718479db1a11fd2ac28038451bb505145008be041985afb4e7009c6c27db9"
+  },
+  {
+   "id": "y135 p-30",
+   "layman": "back-right three-quarter, low angle (anchor)",
+   "file": "assets/cells354-spherical/cells/cell-y135_0_p-30.png",
+   "size": [
+    800,
+    1200
+   ],
+   "sha256": "0901a7af85123d16796dd6106bcefd03ee4b6dd73839ea366b8185ec3b601c57"
+  }
+ ],
+ "ahash16_pairwise_dist": {
+  "y90 p-30 vs y101.25 p-30": 8,
+  "y90 p-30 vs y112.5 p-30": 41,
+  "y90 p-30 vs y123.75 p-30": 53,
+  "y90 p-30 vs y135 p-30": 67,
+  "y101.25 p-30 vs y112.5 p-30": 37,
+  "y101.25 p-30 vs y123.75 p-30": 49,
+  "y101.25 p-30 vs y135 p-30": 63,
+  "y112.5 p-30 vs y123.75 p-30": 28,
+  "y112.5 p-30 vs y135 p-30": 40,
+  "y123.75 p-30 vs y135 p-30": 18
+ },
+ "neighbor_dist": [
+  8,
+  37,
+  28,
+  18
+ ],
+ "neighbor_identical": 0,
+ "dist_from_first_anchor": [
+  8,
+  41,
+  53,
+  67
+ ],
+ "signed": "\u2014 Muse Cape",
+ "generation_note": "Generated ONE AT A TIME, viewed after each: y101.25 a355f98f just past profile; y112.5 cc835141 halfway, cheek sliver, cape beginning to cover back; y123.75 dddc0089 nearly back-right, tiny cheek sliver, not near-duplicate of y135 anchor. No rejects needed. Monotonic turn, no angle quantization flag."
+}
