@@ -1,0 +1,194 @@
+{
+ "label": "y315 p+15",
+ "batch": "redraw11-y315-retry",
+ "signed": "\u2014 Muse Cape",
+ "file": "assets/cells354-drawn/redraw11/cell-y315_0_p+15.png",
+ "raw": "assets/cells354-drawn/redraw11/raw/media-generation-draw-one-single-full-body-cart-0-b05ab35d-ab4e-4410-bf68-aa925a6062bc.webp",
+ "anchors": {
+  "y315 p+0": {
+   "file": "assets/cells354-spherical/cells/cell-y315_0_p+0.png",
+   "ratios": {
+    "bbox": [
+     181,
+     48,
+     618,
+     1167
+    ],
+    "h": 1120,
+    "w": 438,
+    "head_ratio": 0.1688,
+    "centroid_ratio": 0.5068,
+    "width10_ratio": 0.1018,
+    "width50_ratio": 0.35,
+    "width90_ratio": 0.167
+   },
+   "ahash16_dist_to_new": 4,
+   "sha256": "d7221665e7115e6e200f05d5fefb3c2d543a62599e17215346a2b15252e218ab"
+  },
+  "y315 p+30": {
+   "file": "assets/cells354-spherical/cells/cell-y315_0_p+30.png",
+   "ratios": {
+    "bbox": [
+     184,
+     48,
+     615,
+     1167
+    ],
+    "h": 1120,
+    "w": 432,
+    "head_ratio": 0.2054,
+    "centroid_ratio": 0.4757,
+    "width10_ratio": 0.1393,
+    "width50_ratio": 0.3661,
+    "width90_ratio": 0.1214
+   },
+   "ahash16_dist_to_new": 27,
+   "sha256": "a31597c3f544b2c7713dacd4b92a7cd79d25f4da1f2ddcef803fddce2e8e7b31"
+  }
+ },
+ "old": {
+  "file": "assets/cells354-drawn/p15-front-left2/cell-y315_0_p+15.png",
+  "ratios": {
+   "bbox": [
+    183,
+    49,
+    641,
+    1171
+   ],
+   "h": 1123,
+   "w": 459,
+   "head_ratio": 0.2004,
+   "centroid_ratio": 0.4803,
+   "width10_ratio": 0.1282,
+   "width50_ratio": 0.3731,
+   "width90_ratio": 0.0997
+  },
+  "ahash16_dist_to_new": 25,
+  "sha256": "80c5f35c719bd9f8cc826a96a8f9b3a2528b599339f87bed83c06ce960e653c0"
+ },
+ "failed_archived": {
+  "file": "assets/superseded-do-not-use/redraw11-y315-p15-dist0-failed/cell-y315_0_p+15.png",
+  "ratios": {
+   "bbox": [
+    185,
+    48,
+    614,
+    1167
+   ],
+   "h": 1120,
+   "w": 430,
+   "head_ratio": 0.2045,
+   "centroid_ratio": 0.4728,
+   "width10_ratio": 0.1348,
+   "width50_ratio": 0.3625,
+   "width90_ratio": 0.1196
+  },
+  "ahash16_dist_to_new": 25,
+  "sha256": "a5589e7eed10d5dcab84e8fd6f919fe7351dbdd27386e7653dd28a4e1baf0050"
+ },
+ "failed_archive_dir": "assets/superseded-do-not-use/redraw11-y315-p15-dist0-failed/",
+ "new_ratios": {
+  "bbox": [
+   181,
+   48,
+   618,
+   1167
+  ],
+  "h": 1120,
+  "w": 438,
+  "head_ratio": 0.1723,
+  "centroid_ratio": 0.5059,
+  "width10_ratio": 0.1009,
+  "width50_ratio": 0.3491,
+  "width90_ratio": 0.1652
+ },
+ "monotonic_between_pitch_neighbors": {
+  "head_ratio": true,
+  "centroid_ratio": true,
+  "width90_ratio": true
+ },
+ "ahash16_dist": {
+  "to_y315_p+0": 4,
+  "to_y315_p+30": 27,
+  "to_old": 25,
+  "to_failed": 25,
+  "failed_to_old": 0,
+  "failed_to_y315_p+30": 2,
+  "p+0_to_p+30": 29
+ },
+ "palette": {
+  "cowl_target": [
+   90,
+   30,
+   90
+  ],
+  "cowl_mode_after": [
+   90,
+   30,
+   90
+  ],
+  "delta": [
+   0,
+   0,
+   0
+  ],
+  "before_mode": [
+   100,
+   30,
+   113
+  ]
+ },
+ "process": {
+  "script": "proof/redraw11-b-process.py",
+  "scale": 1.0108,
+  "target_h": 1120,
+  "target_top": 48,
+  "alpha_bbox": [
+   181,
+   48,
+   618,
+   1167
+  ],
+  "resamples": 1,
+  "method": "generated-drawn one at a time, anchors y315 p+0 + p+30, closer-to-level halfway pitch, both eyes, longer legs; magenta flood key, cowl palette correction to (90,30,90) + alpha restore, uniform scale registration to pitch-neighbor mean h/top, unsharp RGB60x3, no warp/composite"
+ },
+ "gate": "gate.py PASS (exit 0): palette-lock-cowl delta [0,0,0], sharpness lap=3509.6, halo 794px 0.25%, flat-fill 0, one-resample",
+ "visual": "both all-white eye slits clearly visible, no pupils; long legs, side-on feet; closer to level p+0 than failed cell (failed: one eye sliver, foreshortened p+30 legs)",
+ "attempts": [
+  {
+   "raw": "b05ab35d",
+   "kept": true,
+   "dist_p0": 4,
+   "dist_p30": 27,
+   "dist_old": 25,
+   "note": "closer-to-level, monotonic ratios, bbox identical to p+0 anchor"
+  },
+  {
+   "raw": "eb66b1e4",
+   "kept": false,
+   "dist_p0": 26,
+   "dist_p30": 7,
+   "dist_old": 7,
+   "note": "exact-halfway prompt snapped to p+30 end, head_ratio 0.2188 > p+30 0.2054"
+  },
+  {
+   "raw": "f043e5c4",
+   "kept": false,
+   "dist_p0": 5,
+   "dist_p30": 26,
+   "dist_old": 24,
+   "note": "one-third prompt also p+0-close, no better than kept"
+  },
+  {
+   "raw": "604b74d0",
+   "kept": false,
+   "dist_p0": 37,
+   "dist_p30": 26,
+   "dist_old": 26,
+   "note": "distinct but proportion drift: w466 vs anchors 438/432, head 0.2205/centroid 0.4693/w90 0.225 non-monotonic, scale 1.1877"
+  }
+ ],
+ "flag": "PASS vs failed criterion (dist to old 0->25, to p+30 2->27, both eyes, longer legs, gate PASS, palette exact); honest caveat: reads closer to level than exact midpoint \u2014 dist 4 to p+0, head 0.1723 vs midpoint 0.1871, centroid 0.5059 vs midpoint 0.4913; model snapped to anchors on all 4 attempts, kept cell is the scale/likeness-clean closer-to-level one per task direction",
+ "sha256": "67266d581809c67cc8772d9354c54aefda75231e45830f6d3e47d30a483455db",
+ "pushed": false
+}
