@@ -1,0 +1,84 @@
+{
+ "row": "p+30 front-left to front",
+ "method": "generated-drawn one at a time, identity-locked to both anchors, magenta flood key, palette-locked (90,30,90), NO warp/composite/transform",
+ "presentation": "separate strip between anchors + individual proofs (no clean sheet/manifest per parent direction this lane)",
+ "cells": [
+  {
+   "id": "y315 p+30",
+   "layman": "front-left three-quarter, slightly high angle (anchor)",
+   "file": "assets/cells354-spherical/cells/cell-y315_0_p+30.png",
+   "size": [
+    800,
+    1200
+   ],
+   "sha256": "a31597c3f544b2c7713dacd4b92a7cd79d25f4da1f2ddcef803fddce2e8e7b31"
+  },
+  {
+   "id": "y326.25 p+30",
+   "layman": "front-left three-quarter toward front, far eye sliver, emblem slightly left of center, large/near arm image-RIGHT matching y315 anchor, slightly high angle - side-flip redraw",
+   "file": "assets/cells354-drawn/p30-front/cell-y326_25_p+30.png",
+   "size": [
+    800,
+    1200
+   ],
+   "sha256": "4696ec5af822c538068eb021d2f6272af1982fb5eb1070e0034ca3a735e4ed56"
+  },
+  {
+   "id": "y337.5 p+30",
+   "layman": "halfway 3/4-to-front, both eyes wide, emblem near center, large arm image-right matching y315 anchor side",
+   "file": "assets/cells354-drawn/p30-front/cell-y337_5_p+30.png",
+   "size": [
+    800,
+    1200
+   ],
+   "sha256": "f23a2403d5a704da257e1f948b7bdeb6c15824a39b913c6a39fb710958bb6fd4"
+  },
+  {
+   "id": "y348.75 p+30",
+   "layman": "nearly straight front, only very slight turn, both eyes symmetric wide solid white, emblem almost dead center, arms almost equal, head straight, slightly high angle - quantized redraw take1 5a5f99df",
+   "file": "assets/cells354-drawn/p30-front/cell-y348_75_p+30.png",
+   "size": [
+    800,
+    1200
+   ],
+   "sha256": "1ccaa7c127dcf66d1132cf57056fe2e86cfaa50b4c254c90f5954ad31dda10f3"
+  },
+  {
+   "id": "y0 p+30",
+   "layman": "straight front, slightly high angle (anchor)",
+   "file": "assets/cells354-spherical/cells/cell-y0_0_p+30.png",
+   "size": [
+    800,
+    1200
+   ],
+   "sha256": "4f860089137adbe5b5cc12f24e5107e9d22c94760cd046ab5a71b669407cec98"
+  }
+ ],
+ "ahash16_pairwise_dist": {
+  "y315 p+30 vs y326.25 p+30": 4,
+  "y315 p+30 vs y337.5 p+30": 13,
+  "y315 p+30 vs y348.75 p+30": 39,
+  "y315 p+30 vs y0 p+30": 40,
+  "y326.25 p+30 vs y337.5 p+30": 11,
+  "y326.25 p+30 vs y348.75 p+30": 37,
+  "y326.25 p+30 vs y0 p+30": 38,
+  "y337.5 p+30 vs y348.75 p+30": 32,
+  "y337.5 p+30 vs y0 p+30": 33,
+  "y348.75 p+30 vs y0 p+30": 1
+ },
+ "neighbor_dist": [
+  4,
+  11,
+  32,
+  1
+ ],
+ "neighbor_identical": 0,
+ "dist_from_first_anchor": [
+  4,
+  13,
+  39,
+  40
+ ],
+ "signed": "\u2014 Muse Cape",
+ "generation_note": "Quantized redraw Dec23: prior y348.75 (2db63ef9) ahash16 dist 0 from y337.5 (repeat, too turned) archived assets/superseded-do-not-use/quantized-y348_75-p30/. Two takes one at a time identity-locked y337.5 cell + y0 p+30 anchor + y0 p+0 front, 1280x1920: take1 5a5f99df nearly straight front (dist 32 from y337.5, dist 1 from y0), take2 da8b22ae too turned (dist 1 from y337.5, dist 32 from y0, rejected). Neither reached dist>=10 from both neighbors; take1 installed as closest to the described nearly-front angle. HONEST FLAG: still quantized, now to the y0 front anchor (dist 1) instead of y337.5; progression jumps at 337.5->348.75 and barely moves 348.75->y0. Owner verdict owed. \u2014 Muse Cape"
+}

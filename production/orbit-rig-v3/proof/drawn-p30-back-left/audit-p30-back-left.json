@@ -1,0 +1,84 @@
+{
+ "row": "p+30 back to back-left",
+ "method": "generated-drawn one at a time, identity-locked to both anchors, magenta flood key, palette-locked (90,30,90), NO warp/composite/transform",
+ "presentation": "separate strip between anchors + individual proofs (no clean sheet/manifest per parent direction this lane)",
+ "cells": [
+  {
+   "id": "y180 p+30",
+   "layman": "straight back, slightly high angle (anchor)",
+   "file": "assets/cells354-spherical/cells/cell-y180_0_p+30.png",
+   "size": [
+    800,
+    1200
+   ],
+   "sha256": "4f77051d2997c009f5b5e5a887675d4150d19ab76f6569f1f19dd20006bfaa24"
+  },
+  {
+   "id": "y191.25 p+30",
+   "layman": "nearly straight back just past back toward back-left, no face, both arms visible image-right slightly larger, cape near-symmetric slightly asymmetric, slightly high angle",
+   "file": "assets/cells354-drawn/p30-back-left/cell-y191_25_p+30.png",
+   "size": [
+    800,
+    1200
+   ],
+   "sha256": "1172fe983520c74bb3b06a2f842b17854f4b7e3ce63c115a24c60b9a26979bcd"
+  },
+  {
+   "id": "y202.5 p+30",
+   "layman": "halfway back to back-left, tiny tan cheek sliver at image-right cowl edge, image-right arm clearly larger, far arm peeking, cape asymmetric, slightly high angle",
+   "file": "assets/cells354-drawn/p30-back-left/cell-y202_5_p+30.png",
+   "size": [
+    800,
+    1200
+   ],
+   "sha256": "75fa64cfa308b3caaad890bd38aa280bc465b97b87a8852853b59bc1b46014d1"
+  },
+  {
+   "id": "y213.75 p+30",
+   "layman": "nearly back-left three-quarter, small tan cheek/jaw sliver image-right, near arm prominent, far arm mostly hidden peeking, cape asymmetric, slightly high angle",
+   "file": "assets/cells354-drawn/p30-back-left/cell-y213_75_p+30.png",
+   "size": [
+    800,
+    1200
+   ],
+   "sha256": "2c392ceee56a76634cbaaa665a673cb45cf9823925c584b70df3c2bcd138adcd"
+  },
+  {
+   "id": "y225 p+30",
+   "layman": "back-left three-quarter, slightly high angle (anchor)",
+   "file": "assets/cells354-spherical/cells/cell-y225_0_p+30.png",
+   "size": [
+    800,
+    1200
+   ],
+   "sha256": "babafe94f94cd2cd05c71d34f893ac184012e91dd87595f60fd17ad2e601f728"
+  }
+ ],
+ "ahash16_pairwise_dist": {
+  "y180 p+30 vs y191.25 p+30": 15,
+  "y180 p+30 vs y202.5 p+30": 28,
+  "y180 p+30 vs y213.75 p+30": 47,
+  "y180 p+30 vs y225 p+30": 47,
+  "y191.25 p+30 vs y202.5 p+30": 17,
+  "y191.25 p+30 vs y213.75 p+30": 40,
+  "y191.25 p+30 vs y225 p+30": 42,
+  "y202.5 p+30 vs y213.75 p+30": 27,
+  "y202.5 p+30 vs y225 p+30": 25,
+  "y213.75 p+30 vs y225 p+30": 4
+ },
+ "neighbor_dist": [
+  15,
+  17,
+  27,
+  4
+ ],
+ "neighbor_identical": 0,
+ "dist_from_first_anchor": [
+  15,
+  28,
+  47,
+  47
+ ],
+ "signed": "\u2014 Muse Cape",
+ "generation_note": "Batch of 3, each prompted at its assigned angle and read at that angle; no overshoot reassignment. y191.25 nearly straight back/no face/image-right arm slightly larger; y202.5 halfway/tiny cheek sliver/cape asymmetric; y213.75 nearly back-left/small cheek sliver/near arm prominent. Owner verdict on angle reads."
+}
