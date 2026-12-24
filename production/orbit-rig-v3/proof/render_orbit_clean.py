@@ -14,6 +14,11 @@ FPS = int(sys.argv[2]) if len(sys.argv) > 2 else 24
 man = json.load(open(f"{B}/proof/clean-360-manifest.json"))
 by_label = {c["label"]: c["file"] for c in man}
 assert len(by_label) == 360
+import hashlib as _hl
+_BLOCK=set(json.load(open(f"{B}/assets/UNUSED-BLOCKLIST.json"))["hashes"])
+def _assert_not_blocklisted(rel):
+    h=_hl.sha256(open(os.path.join(B,rel),'rb').read()).hexdigest()
+    assert h not in _BLOCK, f"UNUSED blocklisted cell in render: {rel}"
 
 def lab(y, p):
     return f"y{'%g' % y} p{('+%g' % p) if p >= 0 else ('%g' % p)}"
@@ -36,13 +41,13 @@ IB_DIR = f"{B}/assets/inbetween-path"
 seq = []  # (kind, file, yaw, pitch, label) kind: original|inbetween
 SKIPPED = []
 for i, (cy, p, label) in enumerate(keys):
-    seq.append(("original", by_label[label], cy, p, label))
+    _assert_not_blocklisted(by_label[label]); seq.append(("original", by_label[label], cy, p, label))
     if MODE == "inbetween" and i + 1 < len(keys):
         f = f"assets/inbetween-path/ib-{i:03d}.png"
         if not os.path.exists(os.path.join(B, f)) or i in (53, 54, 59, 122, 134, 135, 137, 138, 170, 276, 324):
             SKIPPED.append(i); continue  # missing/FAIL in-between: hold exact key, never blend
         ny, np_, _ = keys[i + 1]
-        seq.append(("inbetween", f, (cy + ny) / 2, (p + np_) / 2,
+        _assert_not_blocklisted(f); seq.append(("inbetween", f, (cy + ny) / 2, (p + np_) / 2,
                     f"ib-{i:03d} {label}..{keys[i+1][2]}"))
 
 # timing: same angular speed as first video 60deg/s yaw-equivalent path speed.

@@ -17,6 +17,7 @@ MANIFEST = load("assets/master/master-manifest.json")
 BANK = load("assets/banks/bank.json")
 TARGETED = load("verdict/mouths-targeted-12.json")
 CLAIMS = load("lane-claims.json")
+BLOCKLIST = set(load("assets/UNUSED-BLOCKLIST.json").get("hashes",[]))  # RAW ALPHA LAW Dec24
 SHARP_FLOOR_SHEET = 400.0   # approved bank-v8 eyes = 517.3; targeted-14 master = 550.2
 FLAT_FILL_COLORS = [(90,40,140),(242,183,140)]  # known hand-tooled flat fills
 # Owner-approved lip standard Dec22 v2: pale tan-pink means 224-229,152-157,120-126
@@ -77,6 +78,10 @@ def gate_file(path, lane=None):
     name=os.path.basename(path); rel=os.path.relpath(os.path.abspath(path),ROOT)
     print(f"\n== {rel} ==")
     if not os.path.exists(path): return check(f"{name}:exists",False,"missing")
+    # RAW ALPHA LAW (owner Dec24): disapproved/likeness-drift UNUSED hash
+    # blocklist — a blocklisted hash can never ship in render/sheet/proof.
+    check(f"{name}:unused-blocklist", sha(path) not in BLOCKLIST,
+          f"sha in UNUSED-BLOCKLIST ({len(BLOCKLIST)} hashes) = DISAPPROVED, blocked" if sha(path) in BLOCKLIST else f"not blocklisted ({len(BLOCKLIST)} hashes)")
     # lane ownership
     owner=(CLAIMS.get("claims") or {}).get(rel)
     check(f"{name}:lane-ownership", owner in (None,lane) or lane is None and owner is None or owner==lane,
@@ -123,6 +128,9 @@ def gate_file(path, lane=None):
         m=alpha>10; ys,xs=np.where(m)
         if len(ys):
             fill=float(m.sum()/((xs.max()-xs.min()+1)*(ys.max()-ys.min()+1)))
+            if name.startswith("ib-"):
+                edge = xs.min()<=2 or ys.min()<=2 or xs.max()>=img.size[0]-3 or ys.max()>=img.size[1]-3
+                check(f"{name}:weird-crop-edge",not edge,f"alpha bbox x{xs.min()}-{xs.max()} y{ys.min()}-{ys.max()} canvas {img.size} (edge-touch = cropped)")
             check(f"{name}:clean-alpha-no-rectangle",fill<0.90,
                   f"alpha bbox fill={fill:.3f} (figure <0.76, unkeyed bg rectangle >0.90)")
     # pink/pale lip audit for mouth pieces: targeted-12 are OWNER-APPROVED at
@@ -186,7 +194,7 @@ def gate_file(path, lane=None):
     # post-processing introduces defects — minimal processing, preserve
     # originals, diff audit per cell, processing altering eyes/mask/alpha
     # outside its target = FAIL; prefer redraw/re-key over corrective stacks.
-    if decl.get("source") == "drawn-inbetween-sheet":
+    if decl.get("source") == "drawn-inbetween-sheet" or name.startswith("ib-"):
         from scipy import ndimage as _ndi
         r,g,b = rgb[:,:,0],rgb[:,:,1],rgb[:,:,2]
         purple=(alpha>200)&(r>g+15)&(b>g+15)&(r<180)&(b<180)&(r>40)
@@ -198,8 +206,8 @@ def gate_file(path, lane=None):
             if comp.sum()>=500:
                 rr=r.astype(float); d=np.abs(rr-np.roll(rr,2,axis=1))+np.abs(rr-np.roll(rr,2,axis=0))
                 sp=float((d[comp]>35).mean())
-        check(f"{name}:eye-mask-purple-blotch", sp<=0.06,
-              f"cowl speckle={sp:.4f} (blotch defect >0.06, keys median 0.019, fixed ib ~0.01)")
+        check(f"{name}:eye-mask-purple-blotch", sp<=0.035,
+              f"cowl speckle={sp:.4f} (splotch defect >0.035, keys median 0.019; quarantine, never smooth-fix)")
     # spherical-progression: 354 sheets must declare audit; neighbor repeats FAIL
     if decl.get("spherical_audit"):
         au=load(decl["spherical_audit"])
