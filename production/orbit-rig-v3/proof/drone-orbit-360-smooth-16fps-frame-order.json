@@ -1,0 +1,8445 @@
+{
+ "stats": {
+  "frames": 1202,
+  "fps": 16,
+  "duration_s": 75.12,
+  "cell_keyframes": 360,
+  "distinct_cells_shown_exact": 360,
+  "transition_frames": 842,
+  "max_abs_dyaw_per_frame": 3.75,
+  "max_abs_dpitch_per_frame": 3.0,
+  "mean_abs_dyaw_per_frame": 3.597,
+  "yaw_direction_reversals": 0,
+  "method": "same path/duration all fps; true ones, deg/frame scales with fps",
+  "old_serpentine": {
+   "frames": 360,
+   "fps": 24,
+   "max_abs_dyaw": 120.0,
+   "max_abs_dpitch": 15.0,
+   "yaw_reversals": 12
+  },
+  "first_video_354": {
+   "frames": 272,
+   "fps": 16,
+   "dyaw_per_frame": 3.75
+  }
+ },
+ "supersedes": "proof/drone-orbit-360.mp4 (serpentine, owner: too jumpy)",
+ "path": "continuous spiral descent top pole -> 11 pitch rows -> bottom pole, yaw monotonic, near-pole interleaved, registration-warped labelled transitions (not cells), swept return to front level",
+ "frames": [
+  {
+   "yaw": 0.0,
+   "pitch": 90.0,
+   "kind": "cell",
+   "label": "pole-top_p+90",
+   "seg": "TOP-DOWN"
+  },
+  {
+   "yaw": 0.0,
+   "pitch": 87.5,
+   "kind": "transition",
+   "label": "pole-top_p+90 -> y0 p+82.5 t=0.33",
+   "seg": "TOP-DOWN"
+  },
+  {
+   "yaw": 0.0,
+   "pitch": 85.0,
+   "kind": "transition",
+   "label": "pole-top_p+90 -> y0 p+82.5 t=0.67",
+   "seg": "TOP-DOWN"
+  },
+  {
+   "yaw": 0.0,
+   "pitch": 82.5,
+   "kind": "cell",
+   "label": "y0 p+82.5",
+   "seg": "SPIRAL DOWN"
+  },
+  {
+   "yaw": 0.0,
+   "pitch": 80.0,
+   "kind": "transition",
+   "label": "y0 p+82.5 -> y0 p+75 t=0.33",
+   "seg": "SPIRAL DOWN"
+  },
+  {
+   "yaw": 0.0,
+   "pitch": 77.5,
+   "kind": "transition",
+   "label": "y0 p+82.5 -> y0 p+75 t=0.67",
+   "seg": "SPIRAL DOWN"
+  },
+  {
+   "yaw": 0.0,
+   "pitch": 75.0,
+   "kind": "cell",
+   "label": "y0 p+75",
+   "seg": "SPIRAL DOWN"
+  },
+  {
+   "yaw": 3.75,
+   "pitch": 75.0,
+   "kind": "transition",
+   "label": "y0 p+75 -> y11.25 p+75 t=0.33",
+   "seg": "SPIRAL DOWN"
+  },
+  {
+   "yaw": 7.5,
+   "pitch": 75.0,
+   "kind": "transition",
+   "label": "y0 p+75 -> y11.25 p+75 t=0.67",
+   "seg": "SPIRAL DOWN"
+  },
+  {
+   "yaw": 11.25,
+   "pitch": 75.0,
+   "kind": "cell",
+   "label": "y11.25 p+75",
+   "seg": "SPIRAL DOWN"
+  },
+  {
+   "yaw": 15.0,
+   "pitch": 75.0,
+   "kind": "transition",
+   "label": "y11.25 p+75 -> y22.5 p+75 t=0.33",
+   "seg": "SPIRAL DOWN"
+  },
+  {
+   "yaw": 18.75,
+   "pitch": 75.0,
+   "kind": "transition",
+   "label": "y11.25 p+75 -> y22.5 p+75 t=0.67",
+   "seg": "SPIRAL DOWN"
+  },
+  {
+   "yaw": 22.5,
+   "pitch": 75.0,
+   "kind": "cell",
+   "label": "y22.5 p+75",
+   "seg": "SPIRAL DOWN"
+  },
+  {
+   "yaw": 26.25,
+   "pitch": 75.0,
+   "kind": "transition",
+   "label": "y22.5 p+75 -> y33.75 p+75 t=0.33",
+   "seg": "SPIRAL DOWN"
+  },
+  {
+   "yaw": 30.0,
+   "pitch": 75.0,
+   "kind": "transition",
+   "label": "y22.5 p+75 -> y33.75 p+75 t=0.67",
+   "seg": "SPIRAL DOWN"
+  },
+  {
+   "yaw": 33.75,
+   "pitch": 75.0,
+   "kind": "cell",
+   "label": "y33.75 p+75",
+   "seg": "SPIRAL DOWN"
+  },
+  {
+   "yaw": 37.5,
+   "pitch": 75.0,
+   "kind": "transition",
+   "label": "y33.75 p+75 -> y45 p+75 t=0.33",
+   "seg": "SPIRAL DOWN"
+  },
+  {
+   "yaw": 41.25,
+   "pitch": 75.0,
+   "kind": "transition",
+   "label": "y33.75 p+75 -> y45 p+75 t=0.67",
+   "seg": "SPIRAL DOWN"
+  },
+  {
+   "yaw": 45.0,
+   "pitch": 75.0,
+   "kind": "cell",
+   "label": "y45 p+75",
+   "seg": "SPIRAL DOWN"
+  },
+  {
+   "yaw": 48.75,
+   "pitch": 75.0,
+   "kind": "transition",
+   "label": "y45 p+75 -> y56.25 p+75 t=0.33",
+   "seg": "SPIRAL DOWN"
+  },
+  {
+   "yaw": 52.5,
+   "pitch": 75.0,
+   "kind": "transition",
+   "label": "y45 p+75 -> y56.25 p+75 t=0.67",
+   "seg": "SPIRAL DOWN"
+  },
+  {
+   "yaw": 56.25,
+   "pitch": 75.0,
+   "kind": "cell",
+   "label": "y56.25 p+75",
+   "seg": "SPIRAL DOWN"
+  },
+  {
+   "yaw": 60.0,
+   "pitch": 75.0,
+   "kind": "transition",
+   "label": "y56.25 p+75 -> y67.5 p+75 t=0.33",
+   "seg": "SPIRAL DOWN"
+  },
+  {
+   "yaw": 63.75,
+   "pitch": 75.0,
+   "kind": "transition",
+   "label": "y56.25 p+75 -> y67.5 p+75 t=0.67",
+   "seg": "SPIRAL DOWN"
+  },
+  {
+   "yaw": 67.5,
+   "pitch": 75.0,
+   "kind": "cell",
+   "label": "y67.5 p+75",
+   "seg": "SPIRAL DOWN"
+  },
+  {
+   "yaw": 71.25,
+   "pitch": 75.0,
+   "kind": "transition",
+   "label": "y67.5 p+75 -> y78.75 p+75 t=0.33",
+   "seg": "SPIRAL DOWN"
+  },
+  {
+   "yaw": 75.0,
+   "pitch": 75.0,
+   "kind": "transition",
+   "label": "y67.5 p+75 -> y78.75 p+75 t=0.67",
+   "seg": "SPIRAL DOWN"
+  },
+  {
+   "yaw": 78.75,
+   "pitch": 75.0,
+   "kind": "cell",
+   "label": "y78.75 p+75",
+   "seg": "SPIRAL DOWN"
+  },
+  {
+   "yaw": 82.5,
+   "pitch": 75.0,
+   "kind": "transition",
+   "label": "y78.75 p+75 -> y90 p+75 t=0.33",
+   "seg": "SPIRAL DOWN"
+  },
+  {
+   "yaw": 86.25,
+   "pitch": 75.0,
+   "kind": "transition",
+   "label": "y78.75 p+75 -> y90 p+75 t=0.67",
+   "seg": "SPIRAL DOWN"
+  },
+  {
+   "yaw": 90.0,
+   "pitch": 75.0,
+   "kind": "cell",
+   "label": "y90 p+75",
+   "seg": "SPIRAL DOWN"
+  },
+  {
+   "yaw": 93.75,
+   "pitch": 75.0,
+   "kind": "transition",
+   "label": "y90 p+75 -> y101.25 p+75 t=0.33",
+   "seg": "SPIRAL DOWN"
+  },
+  {
+   "yaw": 97.5,
+   "pitch": 75.0,
+   "kind": "transition",
+   "label": "y90 p+75 -> y101.25 p+75 t=0.67",
+   "seg": "SPIRAL DOWN"
+  },
+  {
+   "yaw": 101.25,
+   "pitch": 75.0,
+   "kind": "cell",
+   "label": "y101.25 p+75",
+   "seg": "SPIRAL DOWN"
+  },
+  {
+   "yaw": 105.0,
+   "pitch": 75.0,
+   "kind": "transition",
+   "label": "y101.25 p+75 -> y112.5 p+75 t=0.33",
+   "seg": "SPIRAL DOWN"
+  },
+  {
+   "yaw": 108.75,
+   "pitch": 75.0,
+   "kind": "transition",
+   "label": "y101.25 p+75 -> y112.5 p+75 t=0.67",
+   "seg": "SPIRAL DOWN"
+  },
+  {
+   "yaw": 112.5,
+   "pitch": 75.0,
+   "kind": "cell",
+   "label": "y112.5 p+75",
+   "seg": "SPIRAL DOWN"
+  },
+  {
+   "yaw": 115.0,
+   "pitch": 77.5,
+   "kind": "transition",
+   "label": "y112.5 p+75 -> y120 p+82.5 t=0.33",
+   "seg": "SPIRAL DOWN"
+  },
+  {
+   "yaw": 117.5,
+   "pitch": 80.0,
+   "kind": "transition",
+   "label": "y112.5 p+75 -> y120 p+82.5 t=0.67",
+   "seg": "SPIRAL DOWN"
+  },
+  {
+   "yaw": 120.0,
+   "pitch": 82.5,
+   "kind": "cell",
+   "label": "y120 p+82.5",
+   "seg": "SPIRAL DOWN"
+  },
+  {
+   "yaw": 121.25,
+   "pitch": 80.0,
+   "kind": "transition",
+   "label": "y120 p+82.5 -> y123.75 p+75 t=0.33",
+   "seg": "SPIRAL DOWN"
+  },
+  {
+   "yaw": 122.5,
+   "pitch": 77.5,
+   "kind": "transition",
+   "label": "y120 p+82.5 -> y123.75 p+75 t=0.67",
+   "seg": "SPIRAL DOWN"
+  },
+  {
+   "yaw": 123.75,
+   "pitch": 75.0,
+   "kind": "cell",
+   "label": "y123.75 p+75",
+   "seg": "SPIRAL DOWN"
+  },
+  {
+   "yaw": 127.5,
+   "pitch": 75.0,
+   "kind": "transition",
+   "label": "y123.75 p+75 -> y135 p+75 t=0.33",
+   "seg": "SPIRAL DOWN"
+  },
+  {
+   "yaw": 131.25,
+   "pitch": 75.0,
+   "kind": "transition",
+   "label": "y123.75 p+75 -> y135 p+75 t=0.67",
+   "seg": "SPIRAL DOWN"
+  },
+  {
+   "yaw": 135.0,
+   "pitch": 75.0,
+   "kind": "cell",
+   "label": "y135 p+75",
+   "seg": "SPIRAL DOWN"
+  },
+  {
+   "yaw": 138.75,
+   "pitch": 75.0,
+   "kind": "transition",
+   "label": "y135 p+75 -> y146.25 p+75 t=0.33",
+   "seg": "SPIRAL DOWN"
+  },
+  {
+   "yaw": 142.5,
+   "pitch": 75.0,
+   "kind": "transition",
+   "label": "y135 p+75 -> y146.25 p+75 t=0.67",
+   "seg": "SPIRAL DOWN"
+  },
+  {
+   "yaw": 146.25,
+   "pitch": 75.0,
+   "kind": "cell",
+   "label": "y146.25 p+75",
+   "seg": "SPIRAL DOWN"
+  },
+  {
+   "yaw": 150.0,
+   "pitch": 75.0,
+   "kind": "transition",
+   "label": "y146.25 p+75 -> y157.5 p+75 t=0.33",
+   "seg": "SPIRAL DOWN"
+  },
+  {
+   "yaw": 153.75,
+   "pitch": 75.0,
+   "kind": "transition",
+   "label": "y146.25 p+75 -> y157.5 p+75 t=0.67",
+   "seg": "SPIRAL DOWN"
+  },
+  {
+   "yaw": 157.5,
+   "pitch": 75.0,
+   "kind": "cell",
+   "label": "y157.5 p+75",
+   "seg": "SPIRAL DOWN"
+  },
+  {
+   "yaw": 161.25,
+   "pitch": 75.0,
+   "kind": "transition",
+   "label": "y157.5 p+75 -> y168.75 p+75 t=0.33",
+   "seg": "SPIRAL DOWN"
+  },
+  {
+   "yaw": 165.0,
+   "pitch": 75.0,
+   "kind": "transition",
+   "label": "y157.5 p+75 -> y168.75 p+75 t=0.67",
+   "seg": "SPIRAL DOWN"
+  },
+  {
+   "yaw": 168.75,
+   "pitch": 75.0,
+   "kind": "cell",
+   "label": "y168.75 p+75",
+   "seg": "SPIRAL DOWN"
+  },
+  {
+   "yaw": 172.5,
+   "pitch": 75.0,
+   "kind": "transition",
+   "label": "y168.75 p+75 -> y180 p+75 t=0.33",
+   "seg": "SPIRAL DOWN"
+  },
+  {
+   "yaw": 176.25,
+   "pitch": 75.0,
+   "kind": "transition",
+   "label": "y168.75 p+75 -> y180 p+75 t=0.67",
+   "seg": "SPIRAL DOWN"
+  },
+  {
+   "yaw": 180.0,
+   "pitch": 75.0,
+   "kind": "cell",
+   "label": "y180 p+75",
+   "seg": "SPIRAL DOWN"
+  },
+  {
+   "yaw": 183.75,
+   "pitch": 75.0,
+   "kind": "transition",
+   "label": "y180 p+75 -> y191.25 p+75 t=0.33",
+   "seg": "SPIRAL DOWN"
+  },
+  {
+   "yaw": 187.5,
+   "pitch": 75.0,
+   "kind": "transition",
+   "label": "y180 p+75 -> y191.25 p+75 t=0.67",
+   "seg": "SPIRAL DOWN"
+  },
+  {
+   "yaw": 191.25,
+   "pitch": 75.0,
+   "kind": "cell",
+   "label": "y191.25 p+75",
+   "seg": "SPIRAL DOWN"
+  },
+  {
+   "yaw": 195.0,
+   "pitch": 75.0,
+   "kind": "transition",
+   "label": "y191.25 p+75 -> y202.5 p+75 t=0.33",
+   "seg": "SPIRAL DOWN"
+  },
+  {
+   "yaw": 198.75,
+   "pitch": 75.0,
+   "kind": "transition",
+   "label": "y191.25 p+75 -> y202.5 p+75 t=0.67",
+   "seg": "SPIRAL DOWN"
+  },
+  {
+   "yaw": 202.5,
+   "pitch": 75.0,
+   "kind": "cell",
+   "label": "y202.5 p+75",
+   "seg": "SPIRAL DOWN"
+  },
+  {
+   "yaw": 206.25,
+   "pitch": 75.0,
+   "kind": "transition",
+   "label": "y202.5 p+75 -> y213.75 p+75 t=0.33",
+   "seg": "SPIRAL DOWN"
+  },
+  {
+   "yaw": 210.0,
+   "pitch": 75.0,
+   "kind": "transition",
+   "label": "y202.5 p+75 -> y213.75 p+75 t=0.67",
+   "seg": "SPIRAL DOWN"
+  },
+  {
+   "yaw": 213.75,
+   "pitch": 75.0,
+   "kind": "cell",
+   "label": "y213.75 p+75",
+   "seg": "SPIRAL DOWN"
+  },
+  {
+   "yaw": 217.5,
+   "pitch": 75.0,
+   "kind": "transition",
+   "label": "y213.75 p+75 -> y225 p+75 t=0.33",
+   "seg": "SPIRAL DOWN"
+  },
+  {
+   "yaw": 221.25,
+   "pitch": 75.0,
+   "kind": "transition",
+   "label": "y213.75 p+75 -> y225 p+75 t=0.67",
+   "seg": "SPIRAL DOWN"
+  },
+  {
+   "yaw": 225.0,
+   "pitch": 75.0,
+   "kind": "cell",
+   "label": "y225 p+75",
+   "seg": "SPIRAL DOWN"
+  },
+  {
+   "yaw": 228.75,
+   "pitch": 75.0,
+   "kind": "transition",
+   "label": "y225 p+75 -> y236.25 p+75 t=0.33",
+   "seg": "SPIRAL DOWN"
+  },
+  {
+   "yaw": 232.5,
+   "pitch": 75.0,
+   "kind": "transition",
+   "label": "y225 p+75 -> y236.25 p+75 t=0.67",
+   "seg": "SPIRAL DOWN"
+  },
+  {
+   "yaw": 236.25,
+   "pitch": 75.0,
+   "kind": "cell",
+   "label": "y236.25 p+75",
+   "seg": "SPIRAL DOWN"
+  },
+  {
+   "yaw": 237.5,
+   "pitch": 77.5,
+   "kind": "transition",
+   "label": "y236.25 p+75 -> y240 p+82.5 t=0.33",
+   "seg": "SPIRAL DOWN"
+  },
+  {
+   "yaw": 238.75,
+   "pitch": 80.0,
+   "kind": "transition",
+   "label": "y236.25 p+75 -> y240 p+82.5 t=0.67",
+   "seg": "SPIRAL DOWN"
+  },
+  {
+   "yaw": 240.0,
+   "pitch": 82.5,
+   "kind": "cell",
+   "label": "y240 p+82.5",
+   "seg": "SPIRAL DOWN"
+  },
+  {
+   "yaw": 242.5,
+   "pitch": 80.0,
+   "kind": "transition",
+   "label": "y240 p+82.5 -> y247.5 p+75 t=0.33",
+   "seg": "SPIRAL DOWN"
+  },
+  {
+   "yaw": 245.0,
+   "pitch": 77.5,
+   "kind": "transition",
+   "label": "y240 p+82.5 -> y247.5 p+75 t=0.67",
+   "seg": "SPIRAL DOWN"
+  },
+  {
+   "yaw": 247.5,
+   "pitch": 75.0,
+   "kind": "cell",
+   "label": "y247.5 p+75",
+   "seg": "SPIRAL DOWN"
+  },
+  {
+   "yaw": 251.25,
+   "pitch": 75.0,
+   "kind": "transition",
+   "label": "y247.5 p+75 -> y258.75 p+75 t=0.33",
+   "seg": "SPIRAL DOWN"
+  },
+  {
+   "yaw": 255.0,
+   "pitch": 75.0,
+   "kind": "transition",
+   "label": "y247.5 p+75 -> y258.75 p+75 t=0.67",
+   "seg": "SPIRAL DOWN"
+  },
+  {
+   "yaw": 258.75,
+   "pitch": 75.0,
+   "kind": "cell",
+   "label": "y258.75 p+75",
+   "seg": "SPIRAL DOWN"
+  },
+  {
+   "yaw": 262.5,
+   "pitch": 75.0,
+   "kind": "transition",
+   "label": "y258.75 p+75 -> y270 p+75 t=0.33",
+   "seg": "SPIRAL DOWN"
+  },
+  {
+   "yaw": 266.25,
+   "pitch": 75.0,
+   "kind": "transition",
+   "label": "y258.75 p+75 -> y270 p+75 t=0.67",
+   "seg": "SPIRAL DOWN"
+  },
+  {
+   "yaw": 270.0,
+   "pitch": 75.0,
+   "kind": "cell",
+   "label": "y270 p+75",
+   "seg": "SPIRAL DOWN"
+  },
+  {
+   "yaw": 273.75,
+   "pitch": 75.0,
+   "kind": "transition",
+   "label": "y270 p+75 -> y281.25 p+75 t=0.33",
+   "seg": "SPIRAL DOWN"
+  },
+  {
+   "yaw": 277.5,
+   "pitch": 75.0,
+   "kind": "transition",
+   "label": "y270 p+75 -> y281.25 p+75 t=0.67",
+   "seg": "SPIRAL DOWN"
+  },
+  {
+   "yaw": 281.25,
+   "pitch": 75.0,
+   "kind": "cell",
+   "label": "y281.25 p+75",
+   "seg": "SPIRAL DOWN"
+  },
+  {
+   "yaw": 285.0,
+   "pitch": 75.0,
+   "kind": "transition",
+   "label": "y281.25 p+75 -> y292.5 p+75 t=0.33",
+   "seg": "SPIRAL DOWN"
+  },
+  {
+   "yaw": 288.75,
+   "pitch": 75.0,
+   "kind": "transition",
+   "label": "y281.25 p+75 -> y292.5 p+75 t=0.67",
+   "seg": "SPIRAL DOWN"
+  },
+  {
+   "yaw": 292.5,
+   "pitch": 75.0,
+   "kind": "cell",
+   "label": "y292.5 p+75",
+   "seg": "SPIRAL DOWN"
+  },
+  {
+   "yaw": 296.25,
+   "pitch": 75.0,
+   "kind": "transition",
+   "label": "y292.5 p+75 -> y303.75 p+75 t=0.33",
+   "seg": "SPIRAL DOWN"
+  },
+  {
+   "yaw": 300.0,
+   "pitch": 75.0,
+   "kind": "transition",
+   "label": "y292.5 p+75 -> y303.75 p+75 t=0.67",
+   "seg": "SPIRAL DOWN"
+  },
+  {
+   "yaw": 303.75,
+   "pitch": 75.0,
+   "kind": "cell",
+   "label": "y303.75 p+75",
+   "seg": "SPIRAL DOWN"
+  },
+  {
+   "yaw": 307.5,
+   "pitch": 75.0,
+   "kind": "transition",
+   "label": "y303.75 p+75 -> y315 p+75 t=0.33",
+   "seg": "SPIRAL DOWN"
+  },
+  {
+   "yaw": 311.25,
+   "pitch": 75.0,
+   "kind": "transition",
+   "label": "y303.75 p+75 -> y315 p+75 t=0.67",
+   "seg": "SPIRAL DOWN"
+  },
+  {
+   "yaw": 315.0,
+   "pitch": 75.0,
+   "kind": "cell",
+   "label": "y315 p+75",
+   "seg": "SPIRAL DOWN"
+  },
+  {
+   "yaw": 318.75,
+   "pitch": 75.0,
+   "kind": "transition",
+   "label": "y315 p+75 -> y326.25 p+75 t=0.33",
+   "seg": "SPIRAL DOWN"
+  },
+  {
+   "yaw": 322.5,
+   "pitch": 75.0,
+   "kind": "transition",
+   "label": "y315 p+75 -> y326.25 p+75 t=0.67",
+   "seg": "SPIRAL DOWN"
+  },
+  {
+   "yaw": 326.25,
+   "pitch": 75.0,
+   "kind": "cell",
+   "label": "y326.25 p+75",
+   "seg": "SPIRAL DOWN"
+  },
+  {
+   "yaw": 330.0,
+   "pitch": 75.0,
+   "kind": "transition",
+   "label": "y326.25 p+75 -> y337.5 p+75 t=0.33",
+   "seg": "SPIRAL DOWN"
+  },
+  {
+   "yaw": 333.75,
+   "pitch": 75.0,
+   "kind": "transition",
+   "label": "y326.25 p+75 -> y337.5 p+75 t=0.67",
+   "seg": "SPIRAL DOWN"
+  },
+  {
+   "yaw": 337.5,
+   "pitch": 75.0,
+   "kind": "cell",
+   "label": "y337.5 p+75",
+   "seg": "SPIRAL DOWN"
+  },
+  {
+   "yaw": 341.25,
+   "pitch": 75.0,
+   "kind": "transition",
+   "label": "y337.5 p+75 -> y348.75 p+75 t=0.33",
+   "seg": "SPIRAL DOWN"
+  },
+  {
+   "yaw": 345.0,
+   "pitch": 75.0,
+   "kind": "transition",
+   "label": "y337.5 p+75 -> y348.75 p+75 t=0.67",
+   "seg": "SPIRAL DOWN"
+  },
+  {
+   "yaw": 348.75,
+   "pitch": 75.0,
+   "kind": "cell",
+   "label": "y348.75 p+75",
+   "seg": "SPIRAL DOWN"
+  },
+  {
+   "yaw": 351.0,
+   "pitch": 72.0,
+   "kind": "transition",
+   "label": "y348.75 p+75 -> y0 p+60 t=0.20",
+   "seg": "SPIRAL DOWN"
+  },
+  {
+   "yaw": 353.25,
+   "pitch": 69.0,
+   "kind": "transition",
+   "label": "y348.75 p+75 -> y0 p+60 t=0.40",
+   "seg": "SPIRAL DOWN"
+  },
+  {
+   "yaw": 355.5,
+   "pitch": 66.0,
+   "kind": "transition",
+   "label": "y348.75 p+75 -> y0 p+60 t=0.60",
+   "seg": "SPIRAL DOWN"
+  },
+  {
+   "yaw": 357.75,
+   "pitch": 63.0,
+   "kind": "transition",
+   "label": "y348.75 p+75 -> y0 p+60 t=0.80",
+   "seg": "SPIRAL DOWN"
+  },
+  {
+   "yaw": 360.0,
+   "pitch": 60.0,
+   "kind": "cell",
+   "label": "y0 p+60",
+   "seg": "SPIRAL DOWN"
+  },
+  {
+   "yaw": 363.75,
+   "pitch": 60.0,
+   "kind": "transition",
+   "label": "y0 p+60 -> y11.25 p+60 t=0.33",
+   "seg": "SPIRAL DOWN"
+  },
+  {
+   "yaw": 367.5,
+   "pitch": 60.0,
+   "kind": "transition",
+   "label": "y0 p+60 -> y11.25 p+60 t=0.67",
+   "seg": "SPIRAL DOWN"
+  },
+  {
+   "yaw": 371.25,
+   "pitch": 60.0,
+   "kind": "cell",
+   "label": "y11.25 p+60",
+   "seg": "SPIRAL DOWN"
+  },
+  {
+   "yaw": 375.0,
+   "pitch": 60.0,
+   "kind": "transition",
+   "label": "y11.25 p+60 -> y22.5 p+60 t=0.33",
+   "seg": "SPIRAL DOWN"
+  },
+  {
+   "yaw": 378.75,
+   "pitch": 60.0,
+   "kind": "transition",
+   "label": "y11.25 p+60 -> y22.5 p+60 t=0.67",
+   "seg": "SPIRAL DOWN"
+  },
+  {
+   "yaw": 382.5,
+   "pitch": 60.0,
+   "kind": "cell",
+   "label": "y22.5 p+60",
+   "seg": "SPIRAL DOWN"
+  },
+  {
+   "yaw": 386.25,
+   "pitch": 60.0,
+   "kind": "transition",
+   "label": "y22.5 p+60 -> y33.75 p+60 t=0.33",
+   "seg": "SPIRAL DOWN"
+  },
+  {
+   "yaw": 390.0,
+   "pitch": 60.0,
+   "kind": "transition",
+   "label": "y22.5 p+60 -> y33.75 p+60 t=0.67",
+   "seg": "SPIRAL DOWN"
+  },
+  {
+   "yaw": 393.75,
+   "pitch": 60.0,
+   "kind": "cell",
+   "label": "y33.75 p+60",
+   "seg": "SPIRAL DOWN"
+  },
+  {
+   "yaw": 397.5,
+   "pitch": 60.0,
+   "kind": "transition",
+   "label": "y33.75 p+60 -> y45 p+60 t=0.33",
+   "seg": "SPIRAL DOWN"
+  },
+  {
+   "yaw": 401.25,
+   "pitch": 60.0,
+   "kind": "transition",
+   "label": "y33.75 p+60 -> y45 p+60 t=0.67",
+   "seg": "SPIRAL DOWN"
+  },
+  {
+   "yaw": 405.0,
+   "pitch": 60.0,
+   "kind": "cell",
+   "label": "y45 p+60",
+   "seg": "SPIRAL DOWN"
+  },
+  {
+   "yaw": 408.75,
+   "pitch": 60.0,
+   "kind": "transition",
+   "label": "y45 p+60 -> y56.25 p+60 t=0.33",
+   "seg": "SPIRAL DOWN"
+  },
+  {
+   "yaw": 412.5,
+   "pitch": 60.0,
+   "kind": "transition",
+   "label": "y45 p+60 -> y56.25 p+60 t=0.67",
+   "seg": "SPIRAL DOWN"
+  },
+  {
+   "yaw": 416.25,
+   "pitch": 60.0,
+   "kind": "cell",
+   "label": "y56.25 p+60",
+   "seg": "SPIRAL DOWN"
+  },
+  {
+   "yaw": 420.0,
+   "pitch": 60.0,
+   "kind": "transition",
+   "label": "y56.25 p+60 -> y67.5 p+60 t=0.33",
+   "seg": "SPIRAL DOWN"
+  },
+  {
+   "yaw": 423.75,
+   "pitch": 60.0,
+   "kind": "transition",
+   "label": "y56.25 p+60 -> y67.5 p+60 t=0.67",
+   "seg": "SPIRAL DOWN"
+  },
+  {
+   "yaw": 427.5,
+   "pitch": 60.0,
+   "kind": "cell",
+   "label": "y67.5 p+60",
+   "seg": "SPIRAL DOWN"
+  },
+  {
+   "yaw": 431.25,
+   "pitch": 60.0,
+   "kind": "transition",
+   "label": "y67.5 p+60 -> y78.75 p+60 t=0.33",
+   "seg": "SPIRAL DOWN"
+  },
+  {
+   "yaw": 435.0,
+   "pitch": 60.0,
+   "kind": "transition",
+   "label": "y67.5 p+60 -> y78.75 p+60 t=0.67",
+   "seg": "SPIRAL DOWN"
+  },
+  {
+   "yaw": 438.75,
+   "pitch": 60.0,
+   "kind": "cell",
+   "label": "y78.75 p+60",
+   "seg": "SPIRAL DOWN"
+  },
+  {
+   "yaw": 442.5,
+   "pitch": 60.0,
+   "kind": "transition",
+   "label": "y78.75 p+60 -> y90 p+60 t=0.33",
+   "seg": "SPIRAL DOWN"
+  },
+  {
+   "yaw": 446.25,
+   "pitch": 60.0,
+   "kind": "transition",
+   "label": "y78.75 p+60 -> y90 p+60 t=0.67",
+   "seg": "SPIRAL DOWN"
+  },
+  {
+   "yaw": 450.0,
+   "pitch": 60.0,
+   "kind": "cell",
+   "label": "y90 p+60",
+   "seg": "SPIRAL DOWN"
+  },
+  {
+   "yaw": 453.75,
+   "pitch": 60.0,
+   "kind": "transition",
+   "label": "y90 p+60 -> y101.25 p+60 t=0.33",
+   "seg": "SPIRAL DOWN"
+  },
+  {
+   "yaw": 457.5,
+   "pitch": 60.0,
+   "kind": "transition",
+   "label": "y90 p+60 -> y101.25 p+60 t=0.67",
+   "seg": "SPIRAL DOWN"
+  },
+  {
+   "yaw": 461.25,
+   "pitch": 60.0,
+   "kind": "cell",
+   "label": "y101.25 p+60",
+   "seg": "SPIRAL DOWN"
+  },
+  {
+   "yaw": 465.0,
+   "pitch": 60.0,
+   "kind": "transition",
+   "label": "y101.25 p+60 -> y112.5 p+60 t=0.33",
+   "seg": "SPIRAL DOWN"
+  },
+  {
+   "yaw": 468.75,
+   "pitch": 60.0,
+   "kind": "transition",
+   "label": "y101.25 p+60 -> y112.5 p+60 t=0.67",
+   "seg": "SPIRAL DOWN"
+  },
+  {
+   "yaw": 472.5,
+   "pitch": 60.0,
+   "kind": "cell",
+   "label": "y112.5 p+60",
+   "seg": "SPIRAL DOWN"
+  },
+  {
+   "yaw": 476.25,
+   "pitch": 60.0,
+   "kind": "transition",
+   "label": "y112.5 p+60 -> y123.75 p+60 t=0.33",
+   "seg": "SPIRAL DOWN"
+  },
+  {
+   "yaw": 480.0,
+   "pitch": 60.0,
+   "kind": "transition",
+   "label": "y112.5 p+60 -> y123.75 p+60 t=0.67",
+   "seg": "SPIRAL DOWN"
+  },
+  {
+   "yaw": 483.75,
+   "pitch": 60.0,
+   "kind": "cell",
+   "label": "y123.75 p+60",
+   "seg": "SPIRAL DOWN"
+  },
+  {
+   "yaw": 487.5,
+   "pitch": 60.0,
+   "kind": "transition",
+   "label": "y123.75 p+60 -> y135 p+60 t=0.33",
+   "seg": "SPIRAL DOWN"
+  },
+  {
+   "yaw": 491.25,
+   "pitch": 60.0,
+   "kind": "transition",
+   "label": "y123.75 p+60 -> y135 p+60 t=0.67",
+   "seg": "SPIRAL DOWN"
+  },
+  {
+   "yaw": 495.0,
+   "pitch": 60.0,
+   "kind": "cell",
+   "label": "y135 p+60",
+   "seg": "SPIRAL DOWN"
+  },
+  {
+   "yaw": 498.75,
+   "pitch": 60.0,
+   "kind": "transition",
+   "label": "y135 p+60 -> y146.25 p+60 t=0.33",
+   "seg": "SPIRAL DOWN"
+  },
+  {
+   "yaw": 502.5,
+   "pitch": 60.0,
+   "kind": "transition",
+   "label": "y135 p+60 -> y146.25 p+60 t=0.67",
+   "seg": "SPIRAL DOWN"
+  },
+  {
+   "yaw": 506.25,
+   "pitch": 60.0,
+   "kind": "cell",
+   "label": "y146.25 p+60",
+   "seg": "SPIRAL DOWN"
+  },
+  {
+   "yaw": 510.0,
+   "pitch": 60.0,
+   "kind": "transition",
+   "label": "y146.25 p+60 -> y157.5 p+60 t=0.33",
+   "seg": "SPIRAL DOWN"
+  },
+  {
+   "yaw": 513.75,
+   "pitch": 60.0,
+   "kind": "transition",
+   "label": "y146.25 p+60 -> y157.5 p+60 t=0.67",
+   "seg": "SPIRAL DOWN"
+  },
+  {
+   "yaw": 517.5,
+   "pitch": 60.0,
+   "kind": "cell",
+   "label": "y157.5 p+60",
+   "seg": "SPIRAL DOWN"
+  },
+  {
+   "yaw": 521.25,
+   "pitch": 60.0,
+   "kind": "transition",
+   "label": "y157.5 p+60 -> y168.75 p+60 t=0.33",
+   "seg": "SPIRAL DOWN"
+  },
+  {
+   "yaw": 525.0,
+   "pitch": 60.0,
+   "kind": "transition",
+   "label": "y157.5 p+60 -> y168.75 p+60 t=0.67",
+   "seg": "SPIRAL DOWN"
+  },
+  {
+   "yaw": 528.75,
+   "pitch": 60.0,
+   "kind": "cell",
+   "label": "y168.75 p+60",
+   "seg": "SPIRAL DOWN"
+  },
+  {
+   "yaw": 532.5,
+   "pitch": 60.0,
+   "kind": "transition",
+   "label": "y168.75 p+60 -> y180 p+60 t=0.33",
+   "seg": "SPIRAL DOWN"
+  },
+  {
+   "yaw": 536.25,
+   "pitch": 60.0,
+   "kind": "transition",
+   "label": "y168.75 p+60 -> y180 p+60 t=0.67",
+   "seg": "SPIRAL DOWN"
+  },
+  {
+   "yaw": 540.0,
+   "pitch": 60.0,
+   "kind": "cell",
+   "label": "y180 p+60",
+   "seg": "SPIRAL DOWN"
+  },
+  {
+   "yaw": 543.75,
+   "pitch": 60.0,
+   "kind": "transition",
+   "label": "y180 p+60 -> y191.25 p+60 t=0.33",
+   "seg": "SPIRAL DOWN"
+  },
+  {
+   "yaw": 547.5,
+   "pitch": 60.0,
+   "kind": "transition",
+   "label": "y180 p+60 -> y191.25 p+60 t=0.67",
+   "seg": "SPIRAL DOWN"
+  },
+  {
+   "yaw": 551.25,
+   "pitch": 60.0,
+   "kind": "cell",
+   "label": "y191.25 p+60",
+   "seg": "SPIRAL DOWN"
+  },
+  {
+   "yaw": 555.0,
+   "pitch": 60.0,
+   "kind": "transition",
+   "label": "y191.25 p+60 -> y202.5 p+60 t=0.33",
+   "seg": "SPIRAL DOWN"
+  },
+  {
+   "yaw": 558.75,
+   "pitch": 60.0,
+   "kind": "transition",
+   "label": "y191.25 p+60 -> y202.5 p+60 t=0.67",
+   "seg": "SPIRAL DOWN"
+  },
+  {
+   "yaw": 562.5,
+   "pitch": 60.0,
+   "kind": "cell",
+   "label": "y202.5 p+60",
+   "seg": "SPIRAL DOWN"
+  },
+  {
+   "yaw": 566.25,
+   "pitch": 60.0,
+   "kind": "transition",
+   "label": "y202.5 p+60 -> y213.75 p+60 t=0.33",
+   "seg": "SPIRAL DOWN"
+  },
+  {
+   "yaw": 570.0,
+   "pitch": 60.0,
+   "kind": "transition",
+   "label": "y202.5 p+60 -> y213.75 p+60 t=0.67",
+   "seg": "SPIRAL DOWN"
+  },
+  {
+   "yaw": 573.75,
+   "pitch": 60.0,
+   "kind": "cell",
+   "label": "y213.75 p+60",
+   "seg": "SPIRAL DOWN"
+  },
+  {
+   "yaw": 577.5,
+   "pitch": 60.0,
+   "kind": "transition",
+   "label": "y213.75 p+60 -> y225 p+60 t=0.33",
+   "seg": "SPIRAL DOWN"
+  },
+  {
+   "yaw": 581.25,
+   "pitch": 60.0,
+   "kind": "transition",
+   "label": "y213.75 p+60 -> y225 p+60 t=0.67",
+   "seg": "SPIRAL DOWN"
+  },
+  {
+   "yaw": 585.0,
+   "pitch": 60.0,
+   "kind": "cell",
+   "label": "y225 p+60",
+   "seg": "SPIRAL DOWN"
+  },
+  {
+   "yaw": 588.75,
+   "pitch": 60.0,
+   "kind": "transition",
+   "label": "y225 p+60 -> y236.25 p+60 t=0.33",
+   "seg": "SPIRAL DOWN"
+  },
+  {
+   "yaw": 592.5,
+   "pitch": 60.0,
+   "kind": "transition",
+   "label": "y225 p+60 -> y236.25 p+60 t=0.67",
+   "seg": "SPIRAL DOWN"
+  },
+  {
+   "yaw": 596.25,
+   "pitch": 60.0,
+   "kind": "cell",
+   "label": "y236.25 p+60",
+   "seg": "SPIRAL DOWN"
+  },
+  {
+   "yaw": 600.0,
+   "pitch": 60.0,
+   "kind": "transition",
+   "label": "y236.25 p+60 -> y247.5 p+60 t=0.33",
+   "seg": "SPIRAL DOWN"
+  },
+  {
+   "yaw": 603.75,
+   "pitch": 60.0,
+   "kind": "transition",
+   "label": "y236.25 p+60 -> y247.5 p+60 t=0.67",
+   "seg": "SPIRAL DOWN"
+  },
+  {
+   "yaw": 607.5,
+   "pitch": 60.0,
+   "kind": "cell",
+   "label": "y247.5 p+60",
+   "seg": "SPIRAL DOWN"
+  },
+  {
+   "yaw": 611.25,
+   "pitch": 60.0,
+   "kind": "transition",
+   "label": "y247.5 p+60 -> y258.75 p+60 t=0.33",
+   "seg": "SPIRAL DOWN"
+  },
+  {
+   "yaw": 615.0,
+   "pitch": 60.0,
+   "kind": "transition",
+   "label": "y247.5 p+60 -> y258.75 p+60 t=0.67",
+   "seg": "SPIRAL DOWN"
+  },
+  {
+   "yaw": 618.75,
+   "pitch": 60.0,
+   "kind": "cell",
+   "label": "y258.75 p+60",
+   "seg": "SPIRAL DOWN"
+  },
+  {
+   "yaw": 622.5,
+   "pitch": 60.0,
+   "kind": "transition",
+   "label": "y258.75 p+60 -> y270 p+60 t=0.33",
+   "seg": "SPIRAL DOWN"
+  },
+  {
+   "yaw": 626.25,
+   "pitch": 60.0,
+   "kind": "transition",
+   "label": "y258.75 p+60 -> y270 p+60 t=0.67",
+   "seg": "SPIRAL DOWN"
+  },
+  {
+   "yaw": 630.0,
+   "pitch": 60.0,
+   "kind": "cell",
+   "label": "y270 p+60",
+   "seg": "SPIRAL DOWN"
+  },
+  {
+   "yaw": 633.75,
+   "pitch": 60.0,
+   "kind": "transition",
+   "label": "y270 p+60 -> y281.25 p+60 t=0.33",
+   "seg": "SPIRAL DOWN"
+  },
+  {
+   "yaw": 637.5,
+   "pitch": 60.0,
+   "kind": "transition",
+   "label": "y270 p+60 -> y281.25 p+60 t=0.67",
+   "seg": "SPIRAL DOWN"
+  },
+  {
+   "yaw": 641.25,
+   "pitch": 60.0,
+   "kind": "cell",
+   "label": "y281.25 p+60",
+   "seg": "SPIRAL DOWN"
+  },
+  {
+   "yaw": 645.0,
+   "pitch": 60.0,
+   "kind": "transition",
+   "label": "y281.25 p+60 -> y292.5 p+60 t=0.33",
+   "seg": "SPIRAL DOWN"
+  },
+  {
+   "yaw": 648.75,
+   "pitch": 60.0,
+   "kind": "transition",
+   "label": "y281.25 p+60 -> y292.5 p+60 t=0.67",
+   "seg": "SPIRAL DOWN"
+  },
+  {
+   "yaw": 652.5,
+   "pitch": 60.0,
+   "kind": "cell",
+   "label": "y292.5 p+60",
+   "seg": "SPIRAL DOWN"
+  },
+  {
+   "yaw": 656.25,
+   "pitch": 60.0,
+   "kind": "transition",
+   "label": "y292.5 p+60 -> y303.75 p+60 t=0.33",
+   "seg": "SPIRAL DOWN"
+  },
+  {
+   "yaw": 660.0,
+   "pitch": 60.0,
+   "kind": "transition",
+   "label": "y292.5 p+60 -> y303.75 p+60 t=0.67",
+   "seg": "SPIRAL DOWN"
+  },
+  {
+   "yaw": 663.75,
+   "pitch": 60.0,
+   "kind": "cell",
+   "label": "y303.75 p+60",
+   "seg": "SPIRAL DOWN"
+  },
+  {
+   "yaw": 667.5,
+   "pitch": 60.0,
+   "kind": "transition",
+   "label": "y303.75 p+60 -> y315 p+60 t=0.33",
+   "seg": "SPIRAL DOWN"
+  },
+  {
+   "yaw": 671.25,
+   "pitch": 60.0,
+   "kind": "transition",
+   "label": "y303.75 p+60 -> y315 p+60 t=0.67",
+   "seg": "SPIRAL DOWN"
+  },
+  {
+   "yaw": 675.0,
+   "pitch": 60.0,
+   "kind": "cell",
+   "label": "y315 p+60",
+   "seg": "SPIRAL DOWN"
+  },
+  {
+   "yaw": 678.75,
+   "pitch": 60.0,
+   "kind": "transition",
+   "label": "y315 p+60 -> y326.25 p+60 t=0.33",
+   "seg": "SPIRAL DOWN"
+  },
+  {
+   "yaw": 682.5,
+   "pitch": 60.0,
+   "kind": "transition",
+   "label": "y315 p+60 -> y326.25 p+60 t=0.67",
+   "seg": "SPIRAL DOWN"
+  },
+  {
+   "yaw": 686.25,
+   "pitch": 60.0,
+   "kind": "cell",
+   "label": "y326.25 p+60",
+   "seg": "SPIRAL DOWN"
+  },
+  {
+   "yaw": 690.0,
+   "pitch": 60.0,
+   "kind": "transition",
+   "label": "y326.25 p+60 -> y337.5 p+60 t=0.33",
+   "seg": "SPIRAL DOWN"
+  },
+  {
+   "yaw": 693.75,
+   "pitch": 60.0,
+   "kind": "transition",
+   "label": "y326.25 p+60 -> y337.5 p+60 t=0.67",
+   "seg": "SPIRAL DOWN"
+  },
+  {
+   "yaw": 697.5,
+   "pitch": 60.0,
+   "kind": "cell",
+   "label": "y337.5 p+60",
+   "seg": "SPIRAL DOWN"
+  },
+  {
+   "yaw": 701.25,
+   "pitch": 60.0,
+   "kind": "transition",
+   "label": "y337.5 p+60 -> y348.75 p+60 t=0.33",
+   "seg": "SPIRAL DOWN"
+  },
+  {
+   "yaw": 705.0,
+   "pitch": 60.0,
+   "kind": "transition",
+   "label": "y337.5 p+60 -> y348.75 p+60 t=0.67",
+   "seg": "SPIRAL DOWN"
+  },
+  {
+   "yaw": 708.75,
+   "pitch": 60.0,
+   "kind": "cell",
+   "label": "y348.75 p+60",
+   "seg": "SPIRAL DOWN"
+  },
+  {
+   "yaw": 711.0,
+   "pitch": 57.0,
+   "kind": "transition",
+   "label": "y348.75 p+60 -> y0 p+45 t=0.20",
+   "seg": "SPIRAL DOWN"
+  },
+  {
+   "yaw": 713.25,
+   "pitch": 54.0,
+   "kind": "transition",
+   "label": "y348.75 p+60 -> y0 p+45 t=0.40",
+   "seg": "SPIRAL DOWN"
+  },
+  {
+   "yaw": 715.5,
+   "pitch": 51.0,
+   "kind": "transition",
+   "label": "y348.75 p+60 -> y0 p+45 t=0.60",
+   "seg": "SPIRAL DOWN"
+  },
+  {
+   "yaw": 717.75,
+   "pitch": 48.0,
+   "kind": "transition",
+   "label": "y348.75 p+60 -> y0 p+45 t=0.80",
+   "seg": "SPIRAL DOWN"
+  },
+  {
+   "yaw": 720.0,
+   "pitch": 45.0,
+   "kind": "cell",
+   "label": "y0 p+45",
+   "seg": "SPIRAL DOWN"
+  },
+  {
+   "yaw": 723.75,
+   "pitch": 45.0,
+   "kind": "transition",
+   "label": "y0 p+45 -> y11.25 p+45 t=0.33",
+   "seg": "SPIRAL DOWN"
+  },
+  {
+   "yaw": 727.5,
+   "pitch": 45.0,
+   "kind": "transition",
+   "label": "y0 p+45 -> y11.25 p+45 t=0.67",
+   "seg": "SPIRAL DOWN"
+  },
+  {
+   "yaw": 731.25,
+   "pitch": 45.0,
+   "kind": "cell",
+   "label": "y11.25 p+45",
+   "seg": "SPIRAL DOWN"
+  },
+  {
+   "yaw": 735.0,
+   "pitch": 45.0,
+   "kind": "transition",
+   "label": "y11.25 p+45 -> y22.5 p+45 t=0.33",
+   "seg": "SPIRAL DOWN"
+  },
+  {
+   "yaw": 738.75,
+   "pitch": 45.0,
+   "kind": "transition",
+   "label": "y11.25 p+45 -> y22.5 p+45 t=0.67",
+   "seg": "SPIRAL DOWN"
+  },
+  {
+   "yaw": 742.5,
+   "pitch": 45.0,
+   "kind": "cell",
+   "label": "y22.5 p+45",
+   "seg": "SPIRAL DOWN"
+  },
+  {
+   "yaw": 746.25,
+   "pitch": 45.0,
+   "kind": "transition",
+   "label": "y22.5 p+45 -> y33.75 p+45 t=0.33",
+   "seg": "SPIRAL DOWN"
+  },
+  {
+   "yaw": 750.0,
+   "pitch": 45.0,
+   "kind": "transition",
+   "label": "y22.5 p+45 -> y33.75 p+45 t=0.67",
+   "seg": "SPIRAL DOWN"
+  },
+  {
+   "yaw": 753.75,
+   "pitch": 45.0,
+   "kind": "cell",
+   "label": "y33.75 p+45",
+   "seg": "SPIRAL DOWN"
+  },
+  {
+   "yaw": 757.5,
+   "pitch": 45.0,
+   "kind": "transition",
+   "label": "y33.75 p+45 -> y45 p+45 t=0.33",
+   "seg": "SPIRAL DOWN"
+  },
+  {
+   "yaw": 761.25,
+   "pitch": 45.0,
+   "kind": "transition",
+   "label": "y33.75 p+45 -> y45 p+45 t=0.67",
+   "seg": "SPIRAL DOWN"
+  },
+  {
+   "yaw": 765.0,
+   "pitch": 45.0,
+   "kind": "cell",
+   "label": "y45 p+45",
+   "seg": "SPIRAL DOWN"
+  },
+  {
+   "yaw": 768.75,
+   "pitch": 45.0,
+   "kind": "transition",
+   "label": "y45 p+45 -> y56.25 p+45 t=0.33",
+   "seg": "SPIRAL DOWN"
+  },
+  {
+   "yaw": 772.5,
+   "pitch": 45.0,
+   "kind": "transition",
+   "label": "y45 p+45 -> y56.25 p+45 t=0.67",
+   "seg": "SPIRAL DOWN"
+  },
+  {
+   "yaw": 776.25,
+   "pitch": 45.0,
+   "kind": "cell",
+   "label": "y56.25 p+45",
+   "seg": "SPIRAL DOWN"
+  },
+  {
+   "yaw": 780.0,
+   "pitch": 45.0,
+   "kind": "transition",
+   "label": "y56.25 p+45 -> y67.5 p+45 t=0.33",
+   "seg": "SPIRAL DOWN"
+  },
+  {
+   "yaw": 783.75,
+   "pitch": 45.0,
+   "kind": "transition",
+   "label": "y56.25 p+45 -> y67.5 p+45 t=0.67",
+   "seg": "SPIRAL DOWN"
+  },
+  {
+   "yaw": 787.5,
+   "pitch": 45.0,
+   "kind": "cell",
+   "label": "y67.5 p+45",
+   "seg": "SPIRAL DOWN"
+  },
+  {
+   "yaw": 791.25,
+   "pitch": 45.0,
+   "kind": "transition",
+   "label": "y67.5 p+45 -> y78.75 p+45 t=0.33",
+   "seg": "SPIRAL DOWN"
+  },
+  {
+   "yaw": 795.0,
+   "pitch": 45.0,
+   "kind": "transition",
+   "label": "y67.5 p+45 -> y78.75 p+45 t=0.67",
+   "seg": "SPIRAL DOWN"
+  },
+  {
+   "yaw": 798.75,
+   "pitch": 45.0,
+   "kind": "cell",
+   "label": "y78.75 p+45",
+   "seg": "SPIRAL DOWN"
+  },
+  {
+   "yaw": 802.5,
+   "pitch": 45.0,
+   "kind": "transition",
+   "label": "y78.75 p+45 -> y90 p+45 t=0.33",
+   "seg": "SPIRAL DOWN"
+  },
+  {
+   "yaw": 806.25,
+   "pitch": 45.0,
+   "kind": "transition",
+   "label": "y78.75 p+45 -> y90 p+45 t=0.67",
+   "seg": "SPIRAL DOWN"
+  },
+  {
+   "yaw": 810.0,
+   "pitch": 45.0,
+   "kind": "cell",
+   "label": "y90 p+45",
+   "seg": "SPIRAL DOWN"
+  },
+  {
+   "yaw": 813.75,
+   "pitch": 45.0,
+   "kind": "transition",
+   "label": "y90 p+45 -> y101.25 p+45 t=0.33",
+   "seg": "SPIRAL DOWN"
+  },
+  {
+   "yaw": 817.5,
+   "pitch": 45.0,
+   "kind": "transition",
+   "label": "y90 p+45 -> y101.25 p+45 t=0.67",
+   "seg": "SPIRAL DOWN"
+  },
+  {
+   "yaw": 821.25,
+   "pitch": 45.0,
+   "kind": "cell",
+   "label": "y101.25 p+45",
+   "seg": "SPIRAL DOWN"
+  },
+  {
+   "yaw": 825.0,
+   "pitch": 45.0,
+   "kind": "transition",
+   "label": "y101.25 p+45 -> y112.5 p+45 t=0.33",
+   "seg": "SPIRAL DOWN"
+  },
+  {
+   "yaw": 828.75,
+   "pitch": 45.0,
+   "kind": "transition",
+   "label": "y101.25 p+45 -> y112.5 p+45 t=0.67",
+   "seg": "SPIRAL DOWN"
+  },
+  {
+   "yaw": 832.5,
+   "pitch": 45.0,
+   "kind": "cell",
+   "label": "y112.5 p+45",
+   "seg": "SPIRAL DOWN"
+  },
+  {
+   "yaw": 836.25,
+   "pitch": 45.0,
+   "kind": "transition",
+   "label": "y112.5 p+45 -> y123.75 p+45 t=0.33",
+   "seg": "SPIRAL DOWN"
+  },
+  {
+   "yaw": 840.0,
+   "pitch": 45.0,
+   "kind": "transition",
+   "label": "y112.5 p+45 -> y123.75 p+45 t=0.67",
+   "seg": "SPIRAL DOWN"
+  },
+  {
+   "yaw": 843.75,
+   "pitch": 45.0,
+   "kind": "cell",
+   "label": "y123.75 p+45",
+   "seg": "SPIRAL DOWN"
+  },
+  {
+   "yaw": 847.5,
+   "pitch": 45.0,
+   "kind": "transition",
+   "label": "y123.75 p+45 -> y135 p+45 t=0.33",
+   "seg": "SPIRAL DOWN"
+  },
+  {
+   "yaw": 851.25,
+   "pitch": 45.0,
+   "kind": "transition",
+   "label": "y123.75 p+45 -> y135 p+45 t=0.67",
+   "seg": "SPIRAL DOWN"
+  },
+  {
+   "yaw": 855.0,
+   "pitch": 45.0,
+   "kind": "cell",
+   "label": "y135 p+45",
+   "seg": "SPIRAL DOWN"
+  },
+  {
+   "yaw": 858.75,
+   "pitch": 45.0,
+   "kind": "transition",
+   "label": "y135 p+45 -> y146.25 p+45 t=0.33",
+   "seg": "SPIRAL DOWN"
+  },
+  {
+   "yaw": 862.5,
+   "pitch": 45.0,
+   "kind": "transition",
+   "label": "y135 p+45 -> y146.25 p+45 t=0.67",
+   "seg": "SPIRAL DOWN"
+  },
+  {
+   "yaw": 866.25,
+   "pitch": 45.0,
+   "kind": "cell",
+   "label": "y146.25 p+45",
+   "seg": "SPIRAL DOWN"
+  },
+  {
+   "yaw": 870.0,
+   "pitch": 45.0,
+   "kind": "transition",
+   "label": "y146.25 p+45 -> y157.5 p+45 t=0.33",
+   "seg": "SPIRAL DOWN"
+  },
+  {
+   "yaw": 873.75,
+   "pitch": 45.0,
+   "kind": "transition",
+   "label": "y146.25 p+45 -> y157.5 p+45 t=0.67",
+   "seg": "SPIRAL DOWN"
+  },
+  {
+   "yaw": 877.5,
+   "pitch": 45.0,
+   "kind": "cell",
+   "label": "y157.5 p+45",
+   "seg": "SPIRAL DOWN"
+  },
+  {
+   "yaw": 881.25,
+   "pitch": 45.0,
+   "kind": "transition",
+   "label": "y157.5 p+45 -> y168.75 p+45 t=0.33",
+   "seg": "SPIRAL DOWN"
+  },
+  {
+   "yaw": 885.0,
+   "pitch": 45.0,
+   "kind": "transition",
+   "label": "y157.5 p+45 -> y168.75 p+45 t=0.67",
+   "seg": "SPIRAL DOWN"
+  },
+  {
+   "yaw": 888.75,
+   "pitch": 45.0,
+   "kind": "cell",
+   "label": "y168.75 p+45",
+   "seg": "SPIRAL DOWN"
+  },
+  {
+   "yaw": 892.5,
+   "pitch": 45.0,
+   "kind": "transition",
+   "label": "y168.75 p+45 -> y180 p+45 t=0.33",
+   "seg": "SPIRAL DOWN"
+  },
+  {
+   "yaw": 896.25,
+   "pitch": 45.0,
+   "kind": "transition",
+   "label": "y168.75 p+45 -> y180 p+45 t=0.67",
+   "seg": "SPIRAL DOWN"
+  },
+  {
+   "yaw": 900.0,
+   "pitch": 45.0,
+   "kind": "cell",
+   "label": "y180 p+45",
+   "seg": "SPIRAL DOWN"
+  },
+  {
+   "yaw": 903.75,
+   "pitch": 45.0,
+   "kind": "transition",
+   "label": "y180 p+45 -> y191.25 p+45 t=0.33",
+   "seg": "SPIRAL DOWN"
+  },
+  {
+   "yaw": 907.5,
+   "pitch": 45.0,
+   "kind": "transition",
+   "label": "y180 p+45 -> y191.25 p+45 t=0.67",
+   "seg": "SPIRAL DOWN"
+  },
+  {
+   "yaw": 911.25,
+   "pitch": 45.0,
+   "kind": "cell",
+   "label": "y191.25 p+45",
+   "seg": "SPIRAL DOWN"
+  },
+  {
+   "yaw": 915.0,
+   "pitch": 45.0,
+   "kind": "transition",
+   "label": "y191.25 p+45 -> y202.5 p+45 t=0.33",
+   "seg": "SPIRAL DOWN"
+  },
+  {
+   "yaw": 918.75,
+   "pitch": 45.0,
+   "kind": "transition",
+   "label": "y191.25 p+45 -> y202.5 p+45 t=0.67",
+   "seg": "SPIRAL DOWN"
+  },
+  {
+   "yaw": 922.5,
+   "pitch": 45.0,
+   "kind": "cell",
+   "label": "y202.5 p+45",
+   "seg": "SPIRAL DOWN"
+  },
+  {
+   "yaw": 926.25,
+   "pitch": 45.0,
+   "kind": "transition",
+   "label": "y202.5 p+45 -> y213.75 p+45 t=0.33",
+   "seg": "SPIRAL DOWN"
+  },
+  {
+   "yaw": 930.0,
+   "pitch": 45.0,
+   "kind": "transition",
+   "label": "y202.5 p+45 -> y213.75 p+45 t=0.67",
+   "seg": "SPIRAL DOWN"
+  },
+  {
+   "yaw": 933.75,
+   "pitch": 45.0,
+   "kind": "cell",
+   "label": "y213.75 p+45",
+   "seg": "SPIRAL DOWN"
+  },
+  {
+   "yaw": 937.5,
+   "pitch": 45.0,
+   "kind": "transition",
+   "label": "y213.75 p+45 -> y225 p+45 t=0.33",
+   "seg": "SPIRAL DOWN"
+  },
+  {
+   "yaw": 941.25,
+   "pitch": 45.0,
+   "kind": "transition",
+   "label": "y213.75 p+45 -> y225 p+45 t=0.67",
+   "seg": "SPIRAL DOWN"
+  },
+  {
+   "yaw": 945.0,
+   "pitch": 45.0,
+   "kind": "cell",
+   "label": "y225 p+45",
+   "seg": "SPIRAL DOWN"
+  },
+  {
+   "yaw": 948.75,
+   "pitch": 45.0,
+   "kind": "transition",
+   "label": "y225 p+45 -> y236.25 p+45 t=0.33",
+   "seg": "SPIRAL DOWN"
+  },
+  {
+   "yaw": 952.5,
+   "pitch": 45.0,
+   "kind": "transition",
+   "label": "y225 p+45 -> y236.25 p+45 t=0.67",
+   "seg": "SPIRAL DOWN"
+  },
+  {
+   "yaw": 956.25,
+   "pitch": 45.0,
+   "kind": "cell",
+   "label": "y236.25 p+45",
+   "seg": "SPIRAL DOWN"
+  },
+  {
+   "yaw": 960.0,
+   "pitch": 45.0,
+   "kind": "transition",
+   "label": "y236.25 p+45 -> y247.5 p+45 t=0.33",
+   "seg": "SPIRAL DOWN"
+  },
+  {
+   "yaw": 963.75,
+   "pitch": 45.0,
+   "kind": "transition",
+   "label": "y236.25 p+45 -> y247.5 p+45 t=0.67",
+   "seg": "SPIRAL DOWN"
+  },
+  {
+   "yaw": 967.5,
+   "pitch": 45.0,
+   "kind": "cell",
+   "label": "y247.5 p+45",
+   "seg": "SPIRAL DOWN"
+  },
+  {
+   "yaw": 971.25,
+   "pitch": 45.0,
+   "kind": "transition",
+   "label": "y247.5 p+45 -> y258.75 p+45 t=0.33",
+   "seg": "SPIRAL DOWN"
+  },
+  {
+   "yaw": 975.0,
+   "pitch": 45.0,
+   "kind": "transition",
+   "label": "y247.5 p+45 -> y258.75 p+45 t=0.67",
+   "seg": "SPIRAL DOWN"
+  },
+  {
+   "yaw": 978.75,
+   "pitch": 45.0,
+   "kind": "cell",
+   "label": "y258.75 p+45",
+   "seg": "SPIRAL DOWN"
+  },
+  {
+   "yaw": 982.5,
+   "pitch": 45.0,
+   "kind": "transition",
+   "label": "y258.75 p+45 -> y270 p+45 t=0.33",
+   "seg": "SPIRAL DOWN"
+  },
+  {
+   "yaw": 986.25,
+   "pitch": 45.0,
+   "kind": "transition",
+   "label": "y258.75 p+45 -> y270 p+45 t=0.67",
+   "seg": "SPIRAL DOWN"
+  },
+  {
+   "yaw": 990.0,
+   "pitch": 45.0,
+   "kind": "cell",
+   "label": "y270 p+45",
+   "seg": "SPIRAL DOWN"
+  },
+  {
+   "yaw": 993.75,
+   "pitch": 45.0,
+   "kind": "transition",
+   "label": "y270 p+45 -> y281.25 p+45 t=0.33",
+   "seg": "SPIRAL DOWN"
+  },
+  {
+   "yaw": 997.5,
+   "pitch": 45.0,
+   "kind": "transition",
+   "label": "y270 p+45 -> y281.25 p+45 t=0.67",
+   "seg": "SPIRAL DOWN"
+  },
+  {
+   "yaw": 1001.25,
+   "pitch": 45.0,
+   "kind": "cell",
+   "label": "y281.25 p+45",
+   "seg": "SPIRAL DOWN"
+  },
+  {
+   "yaw": 1005.0,
+   "pitch": 45.0,
+   "kind": "transition",
+   "label": "y281.25 p+45 -> y292.5 p+45 t=0.33",
+   "seg": "SPIRAL DOWN"
+  },
+  {
+   "yaw": 1008.75,
+   "pitch": 45.0,
+   "kind": "transition",
+   "label": "y281.25 p+45 -> y292.5 p+45 t=0.67",
+   "seg": "SPIRAL DOWN"
+  },
+  {
+   "yaw": 1012.5,
+   "pitch": 45.0,
+   "kind": "cell",
+   "label": "y292.5 p+45",
+   "seg": "SPIRAL DOWN"
+  },
+  {
+   "yaw": 1016.25,
+   "pitch": 45.0,
+   "kind": "transition",
+   "label": "y292.5 p+45 -> y303.75 p+45 t=0.33",
+   "seg": "SPIRAL DOWN"
+  },
+  {
+   "yaw": 1020.0,
+   "pitch": 45.0,
+   "kind": "transition",
+   "label": "y292.5 p+45 -> y303.75 p+45 t=0.67",
+   "seg": "SPIRAL DOWN"
+  },
+  {
+   "yaw": 1023.75,
+   "pitch": 45.0,
+   "kind": "cell",
+   "label": "y303.75 p+45",
+   "seg": "SPIRAL DOWN"
+  },
+  {
+   "yaw": 1027.5,
+   "pitch": 45.0,
+   "kind": "transition",
+   "label": "y303.75 p+45 -> y315 p+45 t=0.33",
+   "seg": "SPIRAL DOWN"
+  },
+  {
+   "yaw": 1031.25,
+   "pitch": 45.0,
+   "kind": "transition",
+   "label": "y303.75 p+45 -> y315 p+45 t=0.67",
+   "seg": "SPIRAL DOWN"
+  },
+  {
+   "yaw": 1035.0,
+   "pitch": 45.0,
+   "kind": "cell",
+   "label": "y315 p+45",
+   "seg": "SPIRAL DOWN"
+  },
+  {
+   "yaw": 1038.75,
+   "pitch": 45.0,
+   "kind": "transition",
+   "label": "y315 p+45 -> y326.25 p+45 t=0.33",
+   "seg": "SPIRAL DOWN"
+  },
+  {
+   "yaw": 1042.5,
+   "pitch": 45.0,
+   "kind": "transition",
+   "label": "y315 p+45 -> y326.25 p+45 t=0.67",
+   "seg": "SPIRAL DOWN"
+  },
+  {
+   "yaw": 1046.25,
+   "pitch": 45.0,
+   "kind": "cell",
+   "label": "y326.25 p+45",
+   "seg": "SPIRAL DOWN"
+  },
+  {
+   "yaw": 1050.0,
+   "pitch": 45.0,
+   "kind": "transition",
+   "label": "y326.25 p+45 -> y337.5 p+45 t=0.33",
+   "seg": "SPIRAL DOWN"
+  },
+  {
+   "yaw": 1053.75,
+   "pitch": 45.0,
+   "kind": "transition",
+   "label": "y326.25 p+45 -> y337.5 p+45 t=0.67",
+   "seg": "SPIRAL DOWN"
+  },
+  {
+   "yaw": 1057.5,
+   "pitch": 45.0,
+   "kind": "cell",
+   "label": "y337.5 p+45",
+   "seg": "SPIRAL DOWN"
+  },
+  {
+   "yaw": 1061.25,
+   "pitch": 45.0,
+   "kind": "transition",
+   "label": "y337.5 p+45 -> y348.75 p+45 t=0.33",
+   "seg": "SPIRAL DOWN"
+  },
+  {
+   "yaw": 1065.0,
+   "pitch": 45.0,
+   "kind": "transition",
+   "label": "y337.5 p+45 -> y348.75 p+45 t=0.67",
+   "seg": "SPIRAL DOWN"
+  },
+  {
+   "yaw": 1068.75,
+   "pitch": 45.0,
+   "kind": "cell",
+   "label": "y348.75 p+45",
+   "seg": "SPIRAL DOWN"
+  },
+  {
+   "yaw": 1071.0,
+   "pitch": 42.0,
+   "kind": "transition",
+   "label": "y348.75 p+45 -> y0 p+30 t=0.20",
+   "seg": "SPIRAL DOWN"
+  },
+  {
+   "yaw": 1073.25,
+   "pitch": 39.0,
+   "kind": "transition",
+   "label": "y348.75 p+45 -> y0 p+30 t=0.40",
+   "seg": "SPIRAL DOWN"
+  },
+  {
+   "yaw": 1075.5,
+   "pitch": 36.0,
+   "kind": "transition",
+   "label": "y348.75 p+45 -> y0 p+30 t=0.60",
+   "seg": "SPIRAL DOWN"
+  },
+  {
+   "yaw": 1077.75,
+   "pitch": 33.0,
+   "kind": "transition",
+   "label": "y348.75 p+45 -> y0 p+30 t=0.80",
+   "seg": "SPIRAL DOWN"
+  },
+  {
+   "yaw": 1080.0,
+   "pitch": 30.0,
+   "kind": "cell",
+   "label": "y0 p+30",
+   "seg": "SPIRAL DOWN"
+  },
+  {
+   "yaw": 1083.75,
+   "pitch": 30.0,
+   "kind": "transition",
+   "label": "y0 p+30 -> y11.25 p+30 t=0.33",
+   "seg": "SPIRAL DOWN"
+  },
+  {
+   "yaw": 1087.5,
+   "pitch": 30.0,
+   "kind": "transition",
+   "label": "y0 p+30 -> y11.25 p+30 t=0.67",
+   "seg": "SPIRAL DOWN"
+  },
+  {
+   "yaw": 1091.25,
+   "pitch": 30.0,
+   "kind": "cell",
+   "label": "y11.25 p+30",
+   "seg": "SPIRAL DOWN"
+  },
+  {
+   "yaw": 1095.0,
+   "pitch": 30.0,
+   "kind": "transition",
+   "label": "y11.25 p+30 -> y22.5 p+30 t=0.33",
+   "seg": "SPIRAL DOWN"
+  },
+  {
+   "yaw": 1098.75,
+   "pitch": 30.0,
+   "kind": "transition",
+   "label": "y11.25 p+30 -> y22.5 p+30 t=0.67",
+   "seg": "SPIRAL DOWN"
+  },
+  {
+   "yaw": 1102.5,
+   "pitch": 30.0,
+   "kind": "cell",
+   "label": "y22.5 p+30",
+   "seg": "SPIRAL DOWN"
+  },
+  {
+   "yaw": 1106.25,
+   "pitch": 30.0,
+   "kind": "transition",
+   "label": "y22.5 p+30 -> y33.75 p+30 t=0.33",
+   "seg": "SPIRAL DOWN"
+  },
+  {
+   "yaw": 1110.0,
+   "pitch": 30.0,
+   "kind": "transition",
+   "label": "y22.5 p+30 -> y33.75 p+30 t=0.67",
+   "seg": "SPIRAL DOWN"
+  },
+  {
+   "yaw": 1113.75,
+   "pitch": 30.0,
+   "kind": "cell",
+   "label": "y33.75 p+30",
+   "seg": "SPIRAL DOWN"
+  },
+  {
+   "yaw": 1117.5,
+   "pitch": 30.0,
+   "kind": "transition",
+   "label": "y33.75 p+30 -> y45 p+30 t=0.33",
+   "seg": "SPIRAL DOWN"
+  },
+  {
+   "yaw": 1121.25,
+   "pitch": 30.0,
+   "kind": "transition",
+   "label": "y33.75 p+30 -> y45 p+30 t=0.67",
+   "seg": "SPIRAL DOWN"
+  },
+  {
+   "yaw": 1125.0,
+   "pitch": 30.0,
+   "kind": "cell",
+   "label": "y45 p+30",
+   "seg": "SPIRAL DOWN"
+  },
+  {
+   "yaw": 1128.75,
+   "pitch": 30.0,
+   "kind": "transition",
+   "label": "y45 p+30 -> y56.25 p+30 t=0.33",
+   "seg": "SPIRAL DOWN"
+  },
+  {
+   "yaw": 1132.5,
+   "pitch": 30.0,
+   "kind": "transition",
+   "label": "y45 p+30 -> y56.25 p+30 t=0.67",
+   "seg": "SPIRAL DOWN"
+  },
+  {
+   "yaw": 1136.25,
+   "pitch": 30.0,
+   "kind": "cell",
+   "label": "y56.25 p+30",
+   "seg": "SPIRAL DOWN"
+  },
+  {
+   "yaw": 1140.0,
+   "pitch": 30.0,
+   "kind": "transition",
+   "label": "y56.25 p+30 -> y67.5 p+30 t=0.33",
+   "seg": "SPIRAL DOWN"
+  },
+  {
+   "yaw": 1143.75,
+   "pitch": 30.0,
+   "kind": "transition",
+   "label": "y56.25 p+30 -> y67.5 p+30 t=0.67",
+   "seg": "SPIRAL DOWN"
+  },
+  {
+   "yaw": 1147.5,
+   "pitch": 30.0,
+   "kind": "cell",
+   "label": "y67.5 p+30",
+   "seg": "SPIRAL DOWN"
+  },
+  {
+   "yaw": 1151.25,
+   "pitch": 30.0,
+   "kind": "transition",
+   "label": "y67.5 p+30 -> y78.75 p+30 t=0.33",
+   "seg": "SPIRAL DOWN"
+  },
+  {
+   "yaw": 1155.0,
+   "pitch": 30.0,
+   "kind": "transition",
+   "label": "y67.5 p+30 -> y78.75 p+30 t=0.67",
+   "seg": "SPIRAL DOWN"
+  },
+  {
+   "yaw": 1158.75,
+   "pitch": 30.0,
+   "kind": "cell",
+   "label": "y78.75 p+30",
+   "seg": "SPIRAL DOWN"
+  },
+  {
+   "yaw": 1162.5,
+   "pitch": 30.0,
+   "kind": "transition",
+   "label": "y78.75 p+30 -> y90 p+30 t=0.33",
+   "seg": "SPIRAL DOWN"
+  },
+  {
+   "yaw": 1166.25,
+   "pitch": 30.0,
+   "kind": "transition",
+   "label": "y78.75 p+30 -> y90 p+30 t=0.67",
+   "seg": "SPIRAL DOWN"
+  },
+  {
+   "yaw": 1170.0,
+   "pitch": 30.0,
+   "kind": "cell",
+   "label": "y90 p+30",
+   "seg": "SPIRAL DOWN"
+  },
+  {
+   "yaw": 1173.75,
+   "pitch": 30.0,
+   "kind": "transition",
+   "label": "y90 p+30 -> y101.25 p+30 t=0.33",
+   "seg": "SPIRAL DOWN"
+  },
+  {
+   "yaw": 1177.5,
+   "pitch": 30.0,
+   "kind": "transition",
+   "label": "y90 p+30 -> y101.25 p+30 t=0.67",
+   "seg": "SPIRAL DOWN"
+  },
+  {
+   "yaw": 1181.25,
+   "pitch": 30.0,
+   "kind": "cell",
+   "label": "y101.25 p+30",
+   "seg": "SPIRAL DOWN"
+  },
+  {
+   "yaw": 1185.0,
+   "pitch": 30.0,
+   "kind": "transition",
+   "label": "y101.25 p+30 -> y112.5 p+30 t=0.33",
+   "seg": "SPIRAL DOWN"
+  },
+  {
+   "yaw": 1188.75,
+   "pitch": 30.0,
+   "kind": "transition",
+   "label": "y101.25 p+30 -> y112.5 p+30 t=0.67",
+   "seg": "SPIRAL DOWN"
+  },
+  {
+   "yaw": 1192.5,
+   "pitch": 30.0,
+   "kind": "cell",
+   "label": "y112.5 p+30",
+   "seg": "SPIRAL DOWN"
+  },
+  {
+   "yaw": 1196.25,
+   "pitch": 30.0,
+   "kind": "transition",
+   "label": "y112.5 p+30 -> y123.75 p+30 t=0.33",
+   "seg": "SPIRAL DOWN"
+  },
+  {
+   "yaw": 1200.0,
+   "pitch": 30.0,
+   "kind": "transition",
+   "label": "y112.5 p+30 -> y123.75 p+30 t=0.67",
+   "seg": "SPIRAL DOWN"
+  },
+  {
+   "yaw": 1203.75,
+   "pitch": 30.0,
+   "kind": "cell",
+   "label": "y123.75 p+30",
+   "seg": "SPIRAL DOWN"
+  },
+  {
+   "yaw": 1207.5,
+   "pitch": 30.0,
+   "kind": "transition",
+   "label": "y123.75 p+30 -> y135 p+30 t=0.33",
+   "seg": "SPIRAL DOWN"
+  },
+  {
+   "yaw": 1211.25,
+   "pitch": 30.0,
+   "kind": "transition",
+   "label": "y123.75 p+30 -> y135 p+30 t=0.67",
+   "seg": "SPIRAL DOWN"
+  },
+  {
+   "yaw": 1215.0,
+   "pitch": 30.0,
+   "kind": "cell",
+   "label": "y135 p+30",
+   "seg": "SPIRAL DOWN"
+  },
+  {
+   "yaw": 1218.75,
+   "pitch": 30.0,
+   "kind": "transition",
+   "label": "y135 p+30 -> y146.25 p+30 t=0.33",
+   "seg": "SPIRAL DOWN"
+  },
+  {
+   "yaw": 1222.5,
+   "pitch": 30.0,
+   "kind": "transition",
+   "label": "y135 p+30 -> y146.25 p+30 t=0.67",
+   "seg": "SPIRAL DOWN"
+  },
+  {
+   "yaw": 1226.25,
+   "pitch": 30.0,
+   "kind": "cell",
+   "label": "y146.25 p+30",
+   "seg": "SPIRAL DOWN"
+  },
+  {
+   "yaw": 1230.0,
+   "pitch": 30.0,
+   "kind": "transition",
+   "label": "y146.25 p+30 -> y157.5 p+30 t=0.33",
+   "seg": "SPIRAL DOWN"
+  },
+  {
+   "yaw": 1233.75,
+   "pitch": 30.0,
+   "kind": "transition",
+   "label": "y146.25 p+30 -> y157.5 p+30 t=0.67",
+   "seg": "SPIRAL DOWN"
+  },
+  {
+   "yaw": 1237.5,
+   "pitch": 30.0,
+   "kind": "cell",
+   "label": "y157.5 p+30",
+   "seg": "SPIRAL DOWN"
+  },
+  {
+   "yaw": 1241.25,
+   "pitch": 30.0,
+   "kind": "transition",
+   "label": "y157.5 p+30 -> y168.75 p+30 t=0.33",
+   "seg": "SPIRAL DOWN"
+  },
+  {
+   "yaw": 1245.0,
+   "pitch": 30.0,
+   "kind": "transition",
+   "label": "y157.5 p+30 -> y168.75 p+30 t=0.67",
+   "seg": "SPIRAL DOWN"
+  },
+  {
+   "yaw": 1248.75,
+   "pitch": 30.0,
+   "kind": "cell",
+   "label": "y168.75 p+30",
+   "seg": "SPIRAL DOWN"
+  },
+  {
+   "yaw": 1252.5,
+   "pitch": 30.0,
+   "kind": "transition",
+   "label": "y168.75 p+30 -> y180 p+30 t=0.33",
+   "seg": "SPIRAL DOWN"
+  },
+  {
+   "yaw": 1256.25,
+   "pitch": 30.0,
+   "kind": "transition",
+   "label": "y168.75 p+30 -> y180 p+30 t=0.67",
+   "seg": "SPIRAL DOWN"
+  },
+  {
+   "yaw": 1260.0,
+   "pitch": 30.0,
+   "kind": "cell",
+   "label": "y180 p+30",
+   "seg": "SPIRAL DOWN"
+  },
+  {
+   "yaw": 1263.75,
+   "pitch": 30.0,
+   "kind": "transition",
+   "label": "y180 p+30 -> y191.25 p+30 t=0.33",
+   "seg": "SPIRAL DOWN"
+  },
+  {
+   "yaw": 1267.5,
+   "pitch": 30.0,
+   "kind": "transition",
+   "label": "y180 p+30 -> y191.25 p+30 t=0.67",
+   "seg": "SPIRAL DOWN"
+  },
+  {
+   "yaw": 1271.25,
+   "pitch": 30.0,
+   "kind": "cell",
+   "label": "y191.25 p+30",
+   "seg": "SPIRAL DOWN"
+  },
+  {
+   "yaw": 1275.0,
+   "pitch": 30.0,
+   "kind": "transition",
+   "label": "y191.25 p+30 -> y202.5 p+30 t=0.33",
+   "seg": "SPIRAL DOWN"
+  },
+  {
+   "yaw": 1278.75,
+   "pitch": 30.0,
+   "kind": "transition",
+   "label": "y191.25 p+30 -> y202.5 p+30 t=0.67",
+   "seg": "SPIRAL DOWN"
+  },
+  {
+   "yaw": 1282.5,
+   "pitch": 30.0,
+   "kind": "cell",
+   "label": "y202.5 p+30",
+   "seg": "SPIRAL DOWN"
+  },
+  {
+   "yaw": 1286.25,
+   "pitch": 30.0,
+   "kind": "transition",
+   "label": "y202.5 p+30 -> y213.75 p+30 t=0.33",
+   "seg": "SPIRAL DOWN"
+  },
+  {
+   "yaw": 1290.0,
+   "pitch": 30.0,
+   "kind": "transition",
+   "label": "y202.5 p+30 -> y213.75 p+30 t=0.67",
+   "seg": "SPIRAL DOWN"
+  },
+  {
+   "yaw": 1293.75,
+   "pitch": 30.0,
+   "kind": "cell",
+   "label": "y213.75 p+30",
+   "seg": "SPIRAL DOWN"
+  },
+  {
+   "yaw": 1297.5,
+   "pitch": 30.0,
+   "kind": "transition",
+   "label": "y213.75 p+30 -> y225 p+30 t=0.33",
+   "seg": "SPIRAL DOWN"
+  },
+  {
+   "yaw": 1301.25,
+   "pitch": 30.0,
+   "kind": "transition",
+   "label": "y213.75 p+30 -> y225 p+30 t=0.67",
+   "seg": "SPIRAL DOWN"
+  },
+  {
+   "yaw": 1305.0,
+   "pitch": 30.0,
+   "kind": "cell",
+   "label": "y225 p+30",
+   "seg": "SPIRAL DOWN"
+  },
+  {
+   "yaw": 1308.75,
+   "pitch": 30.0,
+   "kind": "transition",
+   "label": "y225 p+30 -> y236.25 p+30 t=0.33",
+   "seg": "SPIRAL DOWN"
+  },
+  {
+   "yaw": 1312.5,
+   "pitch": 30.0,
+   "kind": "transition",
+   "label": "y225 p+30 -> y236.25 p+30 t=0.67",
+   "seg": "SPIRAL DOWN"
+  },
+  {
+   "yaw": 1316.25,
+   "pitch": 30.0,
+   "kind": "cell",
+   "label": "y236.25 p+30",
+   "seg": "SPIRAL DOWN"
+  },
+  {
+   "yaw": 1320.0,
+   "pitch": 30.0,
+   "kind": "transition",
+   "label": "y236.25 p+30 -> y247.5 p+30 t=0.33",
+   "seg": "SPIRAL DOWN"
+  },
+  {
+   "yaw": 1323.75,
+   "pitch": 30.0,
+   "kind": "transition",
+   "label": "y236.25 p+30 -> y247.5 p+30 t=0.67",
+   "seg": "SPIRAL DOWN"
+  },
+  {
+   "yaw": 1327.5,
+   "pitch": 30.0,
+   "kind": "cell",
+   "label": "y247.5 p+30",
+   "seg": "SPIRAL DOWN"
+  },
+  {
+   "yaw": 1331.25,
+   "pitch": 30.0,
+   "kind": "transition",
+   "label": "y247.5 p+30 -> y258.75 p+30 t=0.33",
+   "seg": "SPIRAL DOWN"
+  },
+  {
+   "yaw": 1335.0,
+   "pitch": 30.0,
+   "kind": "transition",
+   "label": "y247.5 p+30 -> y258.75 p+30 t=0.67",
+   "seg": "SPIRAL DOWN"
+  },
+  {
+   "yaw": 1338.75,
+   "pitch": 30.0,
+   "kind": "cell",
+   "label": "y258.75 p+30",
+   "seg": "SPIRAL DOWN"
+  },
+  {
+   "yaw": 1342.5,
+   "pitch": 30.0,
+   "kind": "transition",
+   "label": "y258.75 p+30 -> y270 p+30 t=0.33",
+   "seg": "SPIRAL DOWN"
+  },
+  {
+   "yaw": 1346.25,
+   "pitch": 30.0,
+   "kind": "transition",
+   "label": "y258.75 p+30 -> y270 p+30 t=0.67",
+   "seg": "SPIRAL DOWN"
+  },
+  {
+   "yaw": 1350.0,
+   "pitch": 30.0,
+   "kind": "cell",
+   "label": "y270 p+30",
+   "seg": "SPIRAL DOWN"
+  },
+  {
+   "yaw": 1353.75,
+   "pitch": 30.0,
+   "kind": "transition",
+   "label": "y270 p+30 -> y281.25 p+30 t=0.33",
+   "seg": "SPIRAL DOWN"
+  },
+  {
+   "yaw": 1357.5,
+   "pitch": 30.0,
+   "kind": "transition",
+   "label": "y270 p+30 -> y281.25 p+30 t=0.67",
+   "seg": "SPIRAL DOWN"
+  },
+  {
+   "yaw": 1361.25,
+   "pitch": 30.0,
+   "kind": "cell",
+   "label": "y281.25 p+30",
+   "seg": "SPIRAL DOWN"
+  },
+  {
+   "yaw": 1365.0,
+   "pitch": 30.0,
+   "kind": "transition",
+   "label": "y281.25 p+30 -> y292.5 p+30 t=0.33",
+   "seg": "SPIRAL DOWN"
+  },
+  {
+   "yaw": 1368.75,
+   "pitch": 30.0,
+   "kind": "transition",
+   "label": "y281.25 p+30 -> y292.5 p+30 t=0.67",
+   "seg": "SPIRAL DOWN"
+  },
+  {
+   "yaw": 1372.5,
+   "pitch": 30.0,
+   "kind": "cell",
+   "label": "y292.5 p+30",
+   "seg": "SPIRAL DOWN"
+  },
+  {
+   "yaw": 1376.25,
+   "pitch": 30.0,
+   "kind": "transition",
+   "label": "y292.5 p+30 -> y303.75 p+30 t=0.33",
+   "seg": "SPIRAL DOWN"
+  },
+  {
+   "yaw": 1380.0,
+   "pitch": 30.0,
+   "kind": "transition",
+   "label": "y292.5 p+30 -> y303.75 p+30 t=0.67",
+   "seg": "SPIRAL DOWN"
+  },
+  {
+   "yaw": 1383.75,
+   "pitch": 30.0,
+   "kind": "cell",
+   "label": "y303.75 p+30",
+   "seg": "SPIRAL DOWN"
+  },
+  {
+   "yaw": 1387.5,
+   "pitch": 30.0,
+   "kind": "transition",
+   "label": "y303.75 p+30 -> y315 p+30 t=0.33",
+   "seg": "SPIRAL DOWN"
+  },
+  {
+   "yaw": 1391.25,
+   "pitch": 30.0,
+   "kind": "transition",
+   "label": "y303.75 p+30 -> y315 p+30 t=0.67",
+   "seg": "SPIRAL DOWN"
+  },
+  {
+   "yaw": 1395.0,
+   "pitch": 30.0,
+   "kind": "cell",
+   "label": "y315 p+30",
+   "seg": "SPIRAL DOWN"
+  },
+  {
+   "yaw": 1398.75,
+   "pitch": 30.0,
+   "kind": "transition",
+   "label": "y315 p+30 -> y326.25 p+30 t=0.33",
+   "seg": "SPIRAL DOWN"
+  },
+  {
+   "yaw": 1402.5,
+   "pitch": 30.0,
+   "kind": "transition",
+   "label": "y315 p+30 -> y326.25 p+30 t=0.67",
+   "seg": "SPIRAL DOWN"
+  },
+  {
+   "yaw": 1406.25,
+   "pitch": 30.0,
+   "kind": "cell",
+   "label": "y326.25 p+30",
+   "seg": "SPIRAL DOWN"
+  },
+  {
+   "yaw": 1410.0,
+   "pitch": 30.0,
+   "kind": "transition",
+   "label": "y326.25 p+30 -> y337.5 p+30 t=0.33",
+   "seg": "SPIRAL DOWN"
+  },
+  {
+   "yaw": 1413.75,
+   "pitch": 30.0,
+   "kind": "transition",
+   "label": "y326.25 p+30 -> y337.5 p+30 t=0.67",
+   "seg": "SPIRAL DOWN"
+  },
+  {
+   "yaw": 1417.5,
+   "pitch": 30.0,
+   "kind": "cell",
+   "label": "y337.5 p+30",
+   "seg": "SPIRAL DOWN"
+  },
+  {
+   "yaw": 1421.25,
+   "pitch": 30.0,
+   "kind": "transition",
+   "label": "y337.5 p+30 -> y348.75 p+30 t=0.33",
+   "seg": "SPIRAL DOWN"
+  },
+  {
+   "yaw": 1425.0,
+   "pitch": 30.0,
+   "kind": "transition",
+   "label": "y337.5 p+30 -> y348.75 p+30 t=0.67",
+   "seg": "SPIRAL DOWN"
+  },
+  {
+   "yaw": 1428.75,
+   "pitch": 30.0,
+   "kind": "cell",
+   "label": "y348.75 p+30",
+   "seg": "SPIRAL DOWN"
+  },
+  {
+   "yaw": 1431.0,
+   "pitch": 27.0,
+   "kind": "transition",
+   "label": "y348.75 p+30 -> y0 p+15 t=0.20",
+   "seg": "SPIRAL DOWN"
+  },
+  {
+   "yaw": 1433.25,
+   "pitch": 24.0,
+   "kind": "transition",
+   "label": "y348.75 p+30 -> y0 p+15 t=0.40",
+   "seg": "SPIRAL DOWN"
+  },
+  {
+   "yaw": 1435.5,
+   "pitch": 21.0,
+   "kind": "transition",
+   "label": "y348.75 p+30 -> y0 p+15 t=0.60",
+   "seg": "SPIRAL DOWN"
+  },
+  {
+   "yaw": 1437.75,
+   "pitch": 18.0,
+   "kind": "transition",
+   "label": "y348.75 p+30 -> y0 p+15 t=0.80",
+   "seg": "SPIRAL DOWN"
+  },
+  {
+   "yaw": 1440.0,
+   "pitch": 15.0,
+   "kind": "cell",
+   "label": "y0 p+15",
+   "seg": "SPIRAL DOWN"
+  },
+  {
+   "yaw": 1443.75,
+   "pitch": 15.0,
+   "kind": "transition",
+   "label": "y0 p+15 -> y11.25 p+15 t=0.33",
+   "seg": "SPIRAL DOWN"
+  },
+  {
+   "yaw": 1447.5,
+   "pitch": 15.0,
+   "kind": "transition",
+   "label": "y0 p+15 -> y11.25 p+15 t=0.67",
+   "seg": "SPIRAL DOWN"
+  },
+  {
+   "yaw": 1451.25,
+   "pitch": 15.0,
+   "kind": "cell",
+   "label": "y11.25 p+15",
+   "seg": "SPIRAL DOWN"
+  },
+  {
+   "yaw": 1455.0,
+   "pitch": 15.0,
+   "kind": "transition",
+   "label": "y11.25 p+15 -> y22.5 p+15 t=0.33",
+   "seg": "SPIRAL DOWN"
+  },
+  {
+   "yaw": 1458.75,
+   "pitch": 15.0,
+   "kind": "transition",
+   "label": "y11.25 p+15 -> y22.5 p+15 t=0.67",
+   "seg": "SPIRAL DOWN"
+  },
+  {
+   "yaw": 1462.5,
+   "pitch": 15.0,
+   "kind": "cell",
+   "label": "y22.5 p+15",
+   "seg": "SPIRAL DOWN"
+  },
+  {
+   "yaw": 1466.25,
+   "pitch": 15.0,
+   "kind": "transition",
+   "label": "y22.5 p+15 -> y33.75 p+15 t=0.33",
+   "seg": "SPIRAL DOWN"
+  },
+  {
+   "yaw": 1470.0,
+   "pitch": 15.0,
+   "kind": "transition",
+   "label": "y22.5 p+15 -> y33.75 p+15 t=0.67",
+   "seg": "SPIRAL DOWN"
+  },
+  {
+   "yaw": 1473.75,
+   "pitch": 15.0,
+   "kind": "cell",
+   "label": "y33.75 p+15",
+   "seg": "SPIRAL DOWN"
+  },
+  {
+   "yaw": 1477.5,
+   "pitch": 15.0,
+   "kind": "transition",
+   "label": "y33.75 p+15 -> y45 p+15 t=0.33",
+   "seg": "SPIRAL DOWN"
+  },
+  {
+   "yaw": 1481.25,
+   "pitch": 15.0,
+   "kind": "transition",
+   "label": "y33.75 p+15 -> y45 p+15 t=0.67",
+   "seg": "SPIRAL DOWN"
+  },
+  {
+   "yaw": 1485.0,
+   "pitch": 15.0,
+   "kind": "cell",
+   "label": "y45 p+15",
+   "seg": "SPIRAL DOWN"
+  },
+  {
+   "yaw": 1488.75,
+   "pitch": 15.0,
+   "kind": "transition",
+   "label": "y45 p+15 -> y56.25 p+15 t=0.33",
+   "seg": "SPIRAL DOWN"
+  },
+  {
+   "yaw": 1492.5,
+   "pitch": 15.0,
+   "kind": "transition",
+   "label": "y45 p+15 -> y56.25 p+15 t=0.67",
+   "seg": "SPIRAL DOWN"
+  },
+  {
+   "yaw": 1496.25,
+   "pitch": 15.0,
+   "kind": "cell",
+   "label": "y56.25 p+15",
+   "seg": "SPIRAL DOWN"
+  },
+  {
+   "yaw": 1500.0,
+   "pitch": 15.0,
+   "kind": "transition",
+   "label": "y56.25 p+15 -> y67.5 p+15 t=0.33",
+   "seg": "SPIRAL DOWN"
+  },
+  {
+   "yaw": 1503.75,
+   "pitch": 15.0,
+   "kind": "transition",
+   "label": "y56.25 p+15 -> y67.5 p+15 t=0.67",
+   "seg": "SPIRAL DOWN"
+  },
+  {
+   "yaw": 1507.5,
+   "pitch": 15.0,
+   "kind": "cell",
+   "label": "y67.5 p+15",
+   "seg": "SPIRAL DOWN"
+  },
+  {
+   "yaw": 1511.25,
+   "pitch": 15.0,
+   "kind": "transition",
+   "label": "y67.5 p+15 -> y78.75 p+15 t=0.33",
+   "seg": "SPIRAL DOWN"
+  },
+  {
+   "yaw": 1515.0,
+   "pitch": 15.0,
+   "kind": "transition",
+   "label": "y67.5 p+15 -> y78.75 p+15 t=0.67",
+   "seg": "SPIRAL DOWN"
+  },
+  {
+   "yaw": 1518.75,
+   "pitch": 15.0,
+   "kind": "cell",
+   "label": "y78.75 p+15",
+   "seg": "SPIRAL DOWN"
+  },
+  {
+   "yaw": 1522.5,
+   "pitch": 15.0,
+   "kind": "transition",
+   "label": "y78.75 p+15 -> y90 p+15 t=0.33",
+   "seg": "SPIRAL DOWN"
+  },
+  {
+   "yaw": 1526.25,
+   "pitch": 15.0,
+   "kind": "transition",
+   "label": "y78.75 p+15 -> y90 p+15 t=0.67",
+   "seg": "SPIRAL DOWN"
+  },
+  {
+   "yaw": 1530.0,
+   "pitch": 15.0,
+   "kind": "cell",
+   "label": "y90 p+15",
+   "seg": "SPIRAL DOWN"
+  },
+  {
+   "yaw": 1533.75,
+   "pitch": 15.0,
+   "kind": "transition",
+   "label": "y90 p+15 -> y101.25 p+15 t=0.33",
+   "seg": "SPIRAL DOWN"
+  },
+  {
+   "yaw": 1537.5,
+   "pitch": 15.0,
+   "kind": "transition",
+   "label": "y90 p+15 -> y101.25 p+15 t=0.67",
+   "seg": "SPIRAL DOWN"
+  },
+  {
+   "yaw": 1541.25,
+   "pitch": 15.0,
+   "kind": "cell",
+   "label": "y101.25 p+15",
+   "seg": "SPIRAL DOWN"
+  },
+  {
+   "yaw": 1545.0,
+   "pitch": 15.0,
+   "kind": "transition",
+   "label": "y101.25 p+15 -> y112.5 p+15 t=0.33",
+   "seg": "SPIRAL DOWN"
+  },
+  {
+   "yaw": 1548.75,
+   "pitch": 15.0,
+   "kind": "transition",
+   "label": "y101.25 p+15 -> y112.5 p+15 t=0.67",
+   "seg": "SPIRAL DOWN"
+  },
+  {
+   "yaw": 1552.5,
+   "pitch": 15.0,
+   "kind": "cell",
+   "label": "y112.5 p+15",
+   "seg": "SPIRAL DOWN"
+  },
+  {
+   "yaw": 1556.25,
+   "pitch": 15.0,
+   "kind": "transition",
+   "label": "y112.5 p+15 -> y123.75 p+15 t=0.33",
+   "seg": "SPIRAL DOWN"
+  },
+  {
+   "yaw": 1560.0,
+   "pitch": 15.0,
+   "kind": "transition",
+   "label": "y112.5 p+15 -> y123.75 p+15 t=0.67",
+   "seg": "SPIRAL DOWN"
+  },
+  {
+   "yaw": 1563.75,
+   "pitch": 15.0,
+   "kind": "cell",
+   "label": "y123.75 p+15",
+   "seg": "SPIRAL DOWN"
+  },
+  {
+   "yaw": 1567.5,
+   "pitch": 15.0,
+   "kind": "transition",
+   "label": "y123.75 p+15 -> y135 p+15 t=0.33",
+   "seg": "SPIRAL DOWN"
+  },
+  {
+   "yaw": 1571.25,
+   "pitch": 15.0,
+   "kind": "transition",
+   "label": "y123.75 p+15 -> y135 p+15 t=0.67",
+   "seg": "SPIRAL DOWN"
+  },
+  {
+   "yaw": 1575.0,
+   "pitch": 15.0,
+   "kind": "cell",
+   "label": "y135 p+15",
+   "seg": "SPIRAL DOWN"
+  },
+  {
+   "yaw": 1578.75,
+   "pitch": 15.0,
+   "kind": "transition",
+   "label": "y135 p+15 -> y146.25 p+15 t=0.33",
+   "seg": "SPIRAL DOWN"
+  },
+  {
+   "yaw": 1582.5,
+   "pitch": 15.0,
+   "kind": "transition",
+   "label": "y135 p+15 -> y146.25 p+15 t=0.67",
+   "seg": "SPIRAL DOWN"
+  },
+  {
+   "yaw": 1586.25,
+   "pitch": 15.0,
+   "kind": "cell",
+   "label": "y146.25 p+15",
+   "seg": "SPIRAL DOWN"
+  },
+  {
+   "yaw": 1590.0,
+   "pitch": 15.0,
+   "kind": "transition",
+   "label": "y146.25 p+15 -> y157.5 p+15 t=0.33",
+   "seg": "SPIRAL DOWN"
+  },
+  {
+   "yaw": 1593.75,
+   "pitch": 15.0,
+   "kind": "transition",
+   "label": "y146.25 p+15 -> y157.5 p+15 t=0.67",
+   "seg": "SPIRAL DOWN"
+  },
+  {
+   "yaw": 1597.5,
+   "pitch": 15.0,
+   "kind": "cell",
+   "label": "y157.5 p+15",
+   "seg": "SPIRAL DOWN"
+  },
+  {
+   "yaw": 1601.25,
+   "pitch": 15.0,
+   "kind": "transition",
+   "label": "y157.5 p+15 -> y168.75 p+15 t=0.33",
+   "seg": "SPIRAL DOWN"
+  },
+  {
+   "yaw": 1605.0,
+   "pitch": 15.0,
+   "kind": "transition",
+   "label": "y157.5 p+15 -> y168.75 p+15 t=0.67",
+   "seg": "SPIRAL DOWN"
+  },
+  {
+   "yaw": 1608.75,
+   "pitch": 15.0,
+   "kind": "cell",
+   "label": "y168.75 p+15",
+   "seg": "SPIRAL DOWN"
+  },
+  {
+   "yaw": 1612.5,
+   "pitch": 15.0,
+   "kind": "transition",
+   "label": "y168.75 p+15 -> y180 p+15 t=0.33",
+   "seg": "SPIRAL DOWN"
+  },
+  {
+   "yaw": 1616.25,
+   "pitch": 15.0,
+   "kind": "transition",
+   "label": "y168.75 p+15 -> y180 p+15 t=0.67",
+   "seg": "SPIRAL DOWN"
+  },
+  {
+   "yaw": 1620.0,
+   "pitch": 15.0,
+   "kind": "cell",
+   "label": "y180 p+15",
+   "seg": "SPIRAL DOWN"
+  },
+  {
+   "yaw": 1623.75,
+   "pitch": 15.0,
+   "kind": "transition",
+   "label": "y180 p+15 -> y191.25 p+15 t=0.33",
+   "seg": "SPIRAL DOWN"
+  },
+  {
+   "yaw": 1627.5,
+   "pitch": 15.0,
+   "kind": "transition",
+   "label": "y180 p+15 -> y191.25 p+15 t=0.67",
+   "seg": "SPIRAL DOWN"
+  },
+  {
+   "yaw": 1631.25,
+   "pitch": 15.0,
+   "kind": "cell",
+   "label": "y191.25 p+15",
+   "seg": "SPIRAL DOWN"
+  },
+  {
+   "yaw": 1635.0,
+   "pitch": 15.0,
+   "kind": "transition",
+   "label": "y191.25 p+15 -> y202.5 p+15 t=0.33",
+   "seg": "SPIRAL DOWN"
+  },
+  {
+   "yaw": 1638.75,
+   "pitch": 15.0,
+   "kind": "transition",
+   "label": "y191.25 p+15 -> y202.5 p+15 t=0.67",
+   "seg": "SPIRAL DOWN"
+  },
+  {
+   "yaw": 1642.5,
+   "pitch": 15.0,
+   "kind": "cell",
+   "label": "y202.5 p+15",
+   "seg": "SPIRAL DOWN"
+  },
+  {
+   "yaw": 1646.25,
+   "pitch": 15.0,
+   "kind": "transition",
+   "label": "y202.5 p+15 -> y213.75 p+15 t=0.33",
+   "seg": "SPIRAL DOWN"
+  },
+  {
+   "yaw": 1650.0,
+   "pitch": 15.0,
+   "kind": "transition",
+   "label": "y202.5 p+15 -> y213.75 p+15 t=0.67",
+   "seg": "SPIRAL DOWN"
+  },
+  {
+   "yaw": 1653.75,
+   "pitch": 15.0,
+   "kind": "cell",
+   "label": "y213.75 p+15",
+   "seg": "SPIRAL DOWN"
+  },
+  {
+   "yaw": 1657.5,
+   "pitch": 15.0,
+   "kind": "transition",
+   "label": "y213.75 p+15 -> y225 p+15 t=0.33",
+   "seg": "SPIRAL DOWN"
+  },
+  {
+   "yaw": 1661.25,
+   "pitch": 15.0,
+   "kind": "transition",
+   "label": "y213.75 p+15 -> y225 p+15 t=0.67",
+   "seg": "SPIRAL DOWN"
+  },
+  {
+   "yaw": 1665.0,
+   "pitch": 15.0,
+   "kind": "cell",
+   "label": "y225 p+15",
+   "seg": "SPIRAL DOWN"
+  },
+  {
+   "yaw": 1668.75,
+   "pitch": 15.0,
+   "kind": "transition",
+   "label": "y225 p+15 -> y236.25 p+15 t=0.33",
+   "seg": "SPIRAL DOWN"
+  },
+  {
+   "yaw": 1672.5,
+   "pitch": 15.0,
+   "kind": "transition",
+   "label": "y225 p+15 -> y236.25 p+15 t=0.67",
+   "seg": "SPIRAL DOWN"
+  },
+  {
+   "yaw": 1676.25,
+   "pitch": 15.0,
+   "kind": "cell",
+   "label": "y236.25 p+15",
+   "seg": "SPIRAL DOWN"
+  },
+  {
+   "yaw": 1680.0,
+   "pitch": 15.0,
+   "kind": "transition",
+   "label": "y236.25 p+15 -> y247.5 p+15 t=0.33",
+   "seg": "SPIRAL DOWN"
+  },
+  {
+   "yaw": 1683.75,
+   "pitch": 15.0,
+   "kind": "transition",
+   "label": "y236.25 p+15 -> y247.5 p+15 t=0.67",
+   "seg": "SPIRAL DOWN"
+  },
+  {
+   "yaw": 1687.5,
+   "pitch": 15.0,
+   "kind": "cell",
+   "label": "y247.5 p+15",
+   "seg": "SPIRAL DOWN"
+  },
+  {
+   "yaw": 1691.25,
+   "pitch": 15.0,
+   "kind": "transition",
+   "label": "y247.5 p+15 -> y258.75 p+15 t=0.33",
+   "seg": "SPIRAL DOWN"
+  },
+  {
+   "yaw": 1695.0,
+   "pitch": 15.0,
+   "kind": "transition",
+   "label": "y247.5 p+15 -> y258.75 p+15 t=0.67",
+   "seg": "SPIRAL DOWN"
+  },
+  {
+   "yaw": 1698.75,
+   "pitch": 15.0,
+   "kind": "cell",
+   "label": "y258.75 p+15",
+   "seg": "SPIRAL DOWN"
+  },
+  {
+   "yaw": 1702.5,
+   "pitch": 15.0,
+   "kind": "transition",
+   "label": "y258.75 p+15 -> y270 p+15 t=0.33",
+   "seg": "SPIRAL DOWN"
+  },
+  {
+   "yaw": 1706.25,
+   "pitch": 15.0,
+   "kind": "transition",
+   "label": "y258.75 p+15 -> y270 p+15 t=0.67",
+   "seg": "SPIRAL DOWN"
+  },
+  {
+   "yaw": 1710.0,
+   "pitch": 15.0,
+   "kind": "cell",
+   "label": "y270 p+15",
+   "seg": "SPIRAL DOWN"
+  },
+  {
+   "yaw": 1713.75,
+   "pitch": 15.0,
+   "kind": "transition",
+   "label": "y270 p+15 -> y281.25 p+15 t=0.33",
+   "seg": "SPIRAL DOWN"
+  },
+  {
+   "yaw": 1717.5,
+   "pitch": 15.0,
+   "kind": "transition",
+   "label": "y270 p+15 -> y281.25 p+15 t=0.67",
+   "seg": "SPIRAL DOWN"
+  },
+  {
+   "yaw": 1721.25,
+   "pitch": 15.0,
+   "kind": "cell",
+   "label": "y281.25 p+15",
+   "seg": "SPIRAL DOWN"
+  },
+  {
+   "yaw": 1725.0,
+   "pitch": 15.0,
+   "kind": "transition",
+   "label": "y281.25 p+15 -> y292.5 p+15 t=0.33",
+   "seg": "SPIRAL DOWN"
+  },
+  {
+   "yaw": 1728.75,
+   "pitch": 15.0,
+   "kind": "transition",
+   "label": "y281.25 p+15 -> y292.5 p+15 t=0.67",
+   "seg": "SPIRAL DOWN"
+  },
+  {
+   "yaw": 1732.5,
+   "pitch": 15.0,
+   "kind": "cell",
+   "label": "y292.5 p+15",
+   "seg": "SPIRAL DOWN"
+  },
+  {
+   "yaw": 1736.25,
+   "pitch": 15.0,
+   "kind": "transition",
+   "label": "y292.5 p+15 -> y303.75 p+15 t=0.33",
+   "seg": "SPIRAL DOWN"
+  },
+  {
+   "yaw": 1740.0,
+   "pitch": 15.0,
+   "kind": "transition",
+   "label": "y292.5 p+15 -> y303.75 p+15 t=0.67",
+   "seg": "SPIRAL DOWN"
+  },
+  {
+   "yaw": 1743.75,
+   "pitch": 15.0,
+   "kind": "cell",
+   "label": "y303.75 p+15",
+   "seg": "SPIRAL DOWN"
+  },
+  {
+   "yaw": 1747.5,
+   "pitch": 15.0,
+   "kind": "transition",
+   "label": "y303.75 p+15 -> y315 p+15 t=0.33",
+   "seg": "SPIRAL DOWN"
+  },
+  {
+   "yaw": 1751.25,
+   "pitch": 15.0,
+   "kind": "transition",
+   "label": "y303.75 p+15 -> y315 p+15 t=0.67",
+   "seg": "SPIRAL DOWN"
+  },
+  {
+   "yaw": 1755.0,
+   "pitch": 15.0,
+   "kind": "cell",
+   "label": "y315 p+15",
+   "seg": "SPIRAL DOWN"
+  },
+  {
+   "yaw": 1758.75,
+   "pitch": 15.0,
+   "kind": "transition",
+   "label": "y315 p+15 -> y326.25 p+15 t=0.33",
+   "seg": "SPIRAL DOWN"
+  },
+  {
+   "yaw": 1762.5,
+   "pitch": 15.0,
+   "kind": "transition",
+   "label": "y315 p+15 -> y326.25 p+15 t=0.67",
+   "seg": "SPIRAL DOWN"
+  },
+  {
+   "yaw": 1766.25,
+   "pitch": 15.0,
+   "kind": "cell",
+   "label": "y326.25 p+15",
+   "seg": "SPIRAL DOWN"
+  },
+  {
+   "yaw": 1770.0,
+   "pitch": 15.0,
+   "kind": "transition",
+   "label": "y326.25 p+15 -> y337.5 p+15 t=0.33",
+   "seg": "SPIRAL DOWN"
+  },
+  {
+   "yaw": 1773.75,
+   "pitch": 15.0,
+   "kind": "transition",
+   "label": "y326.25 p+15 -> y337.5 p+15 t=0.67",
+   "seg": "SPIRAL DOWN"
+  },
+  {
+   "yaw": 1777.5,
+   "pitch": 15.0,
+   "kind": "cell",
+   "label": "y337.5 p+15",
+   "seg": "SPIRAL DOWN"
+  },
+  {
+   "yaw": 1781.25,
+   "pitch": 15.0,
+   "kind": "transition",
+   "label": "y337.5 p+15 -> y348.75 p+15 t=0.33",
+   "seg": "SPIRAL DOWN"
+  },
+  {
+   "yaw": 1785.0,
+   "pitch": 15.0,
+   "kind": "transition",
+   "label": "y337.5 p+15 -> y348.75 p+15 t=0.67",
+   "seg": "SPIRAL DOWN"
+  },
+  {
+   "yaw": 1788.75,
+   "pitch": 15.0,
+   "kind": "cell",
+   "label": "y348.75 p+15",
+   "seg": "SPIRAL DOWN"
+  },
+  {
+   "yaw": 1791.0,
+   "pitch": 12.0,
+   "kind": "transition",
+   "label": "y348.75 p+15 -> y0 p+0 t=0.20",
+   "seg": "SPIRAL DOWN"
+  },
+  {
+   "yaw": 1793.25,
+   "pitch": 9.0,
+   "kind": "transition",
+   "label": "y348.75 p+15 -> y0 p+0 t=0.40",
+   "seg": "SPIRAL DOWN"
+  },
+  {
+   "yaw": 1795.5,
+   "pitch": 6.0,
+   "kind": "transition",
+   "label": "y348.75 p+15 -> y0 p+0 t=0.60",
+   "seg": "SPIRAL DOWN"
+  },
+  {
+   "yaw": 1797.75,
+   "pitch": 3.0,
+   "kind": "transition",
+   "label": "y348.75 p+15 -> y0 p+0 t=0.80",
+   "seg": "SPIRAL DOWN"
+  },
+  {
+   "yaw": 1800.0,
+   "pitch": 0.0,
+   "kind": "cell",
+   "label": "y0 p+0",
+   "seg": "LEVEL"
+  },
+  {
+   "yaw": 1803.75,
+   "pitch": 0.0,
+   "kind": "transition",
+   "label": "y0 p+0 -> y11.25 p+0 t=0.33",
+   "seg": "LEVEL"
+  },
+  {
+   "yaw": 1807.5,
+   "pitch": 0.0,
+   "kind": "transition",
+   "label": "y0 p+0 -> y11.25 p+0 t=0.67",
+   "seg": "LEVEL"
+  },
+  {
+   "yaw": 1811.25,
+   "pitch": 0.0,
+   "kind": "cell",
+   "label": "y11.25 p+0",
+   "seg": "LEVEL"
+  },
+  {
+   "yaw": 1815.0,
+   "pitch": 0.0,
+   "kind": "transition",
+   "label": "y11.25 p+0 -> y22.5 p+0 t=0.33",
+   "seg": "LEVEL"
+  },
+  {
+   "yaw": 1818.75,
+   "pitch": 0.0,
+   "kind": "transition",
+   "label": "y11.25 p+0 -> y22.5 p+0 t=0.67",
+   "seg": "LEVEL"
+  },
+  {
+   "yaw": 1822.5,
+   "pitch": 0.0,
+   "kind": "cell",
+   "label": "y22.5 p+0",
+   "seg": "LEVEL"
+  },
+  {
+   "yaw": 1826.25,
+   "pitch": 0.0,
+   "kind": "transition",
+   "label": "y22.5 p+0 -> y33.75 p+0 t=0.33",
+   "seg": "LEVEL"
+  },
+  {
+   "yaw": 1830.0,
+   "pitch": 0.0,
+   "kind": "transition",
+   "label": "y22.5 p+0 -> y33.75 p+0 t=0.67",
+   "seg": "LEVEL"
+  },
+  {
+   "yaw": 1833.75,
+   "pitch": 0.0,
+   "kind": "cell",
+   "label": "y33.75 p+0",
+   "seg": "LEVEL"
+  },
+  {
+   "yaw": 1837.5,
+   "pitch": 0.0,
+   "kind": "transition",
+   "label": "y33.75 p+0 -> y45 p+0 t=0.33",
+   "seg": "LEVEL"
+  },
+  {
+   "yaw": 1841.25,
+   "pitch": 0.0,
+   "kind": "transition",
+   "label": "y33.75 p+0 -> y45 p+0 t=0.67",
+   "seg": "LEVEL"
+  },
+  {
+   "yaw": 1845.0,
+   "pitch": 0.0,
+   "kind": "cell",
+   "label": "y45 p+0",
+   "seg": "LEVEL"
+  },
+  {
+   "yaw": 1848.75,
+   "pitch": 0.0,
+   "kind": "transition",
+   "label": "y45 p+0 -> y56.25 p+0 t=0.33",
+   "seg": "LEVEL"
+  },
+  {
+   "yaw": 1852.5,
+   "pitch": 0.0,
+   "kind": "transition",
+   "label": "y45 p+0 -> y56.25 p+0 t=0.67",
+   "seg": "LEVEL"
+  },
+  {
+   "yaw": 1856.25,
+   "pitch": 0.0,
+   "kind": "cell",
+   "label": "y56.25 p+0",
+   "seg": "LEVEL"
+  },
+  {
+   "yaw": 1860.0,
+   "pitch": 0.0,
+   "kind": "transition",
+   "label": "y56.25 p+0 -> y67.5 p+0 t=0.33",
+   "seg": "LEVEL"
+  },
+  {
+   "yaw": 1863.75,
+   "pitch": 0.0,
+   "kind": "transition",
+   "label": "y56.25 p+0 -> y67.5 p+0 t=0.67",
+   "seg": "LEVEL"
+  },
+  {
+   "yaw": 1867.5,
+   "pitch": 0.0,
+   "kind": "cell",
+   "label": "y67.5 p+0",
+   "seg": "LEVEL"
+  },
+  {
+   "yaw": 1871.25,
+   "pitch": 0.0,
+   "kind": "transition",
+   "label": "y67.5 p+0 -> y78.75 p+0 t=0.33",
+   "seg": "LEVEL"
+  },
+  {
+   "yaw": 1875.0,
+   "pitch": 0.0,
+   "kind": "transition",
+   "label": "y67.5 p+0 -> y78.75 p+0 t=0.67",
+   "seg": "LEVEL"
+  },
+  {
+   "yaw": 1878.75,
+   "pitch": 0.0,
+   "kind": "cell",
+   "label": "y78.75 p+0",
+   "seg": "LEVEL"
+  },
+  {
+   "yaw": 1882.5,
+   "pitch": 0.0,
+   "kind": "transition",
+   "label": "y78.75 p+0 -> y90 p+0 t=0.33",
+   "seg": "LEVEL"
+  },
+  {
+   "yaw": 1886.25,
+   "pitch": 0.0,
+   "kind": "transition",
+   "label": "y78.75 p+0 -> y90 p+0 t=0.67",
+   "seg": "LEVEL"
+  },
+  {
+   "yaw": 1890.0,
+   "pitch": 0.0,
+   "kind": "cell",
+   "label": "y90 p+0",
+   "seg": "LEVEL"
+  },
+  {
+   "yaw": 1893.75,
+   "pitch": 0.0,
+   "kind": "transition",
+   "label": "y90 p+0 -> y101.25 p+0 t=0.33",
+   "seg": "LEVEL"
+  },
+  {
+   "yaw": 1897.5,
+   "pitch": 0.0,
+   "kind": "transition",
+   "label": "y90 p+0 -> y101.25 p+0 t=0.67",
+   "seg": "LEVEL"
+  },
+  {
+   "yaw": 1901.25,
+   "pitch": 0.0,
+   "kind": "cell",
+   "label": "y101.25 p+0",
+   "seg": "LEVEL"
+  },
+  {
+   "yaw": 1905.0,
+   "pitch": 0.0,
+   "kind": "transition",
+   "label": "y101.25 p+0 -> y112.5 p+0 t=0.33",
+   "seg": "LEVEL"
+  },
+  {
+   "yaw": 1908.75,
+   "pitch": 0.0,
+   "kind": "transition",
+   "label": "y101.25 p+0 -> y112.5 p+0 t=0.67",
+   "seg": "LEVEL"
+  },
+  {
+   "yaw": 1912.5,
+   "pitch": 0.0,
+   "kind": "cell",
+   "label": "y112.5 p+0",
+   "seg": "LEVEL"
+  },
+  {
+   "yaw": 1916.25,
+   "pitch": 0.0,
+   "kind": "transition",
+   "label": "y112.5 p+0 -> y123.75 p+0 t=0.33",
+   "seg": "LEVEL"
+  },
+  {
+   "yaw": 1920.0,
+   "pitch": 0.0,
+   "kind": "transition",
+   "label": "y112.5 p+0 -> y123.75 p+0 t=0.67",
+   "seg": "LEVEL"
+  },
+  {
+   "yaw": 1923.75,
+   "pitch": 0.0,
+   "kind": "cell",
+   "label": "y123.75 p+0",
+   "seg": "LEVEL"
+  },
+  {
+   "yaw": 1927.5,
+   "pitch": 0.0,
+   "kind": "transition",
+   "label": "y123.75 p+0 -> y135 p+0 t=0.33",
+   "seg": "LEVEL"
+  },
+  {
+   "yaw": 1931.25,
+   "pitch": 0.0,
+   "kind": "transition",
+   "label": "y123.75 p+0 -> y135 p+0 t=0.67",
+   "seg": "LEVEL"
+  },
+  {
+   "yaw": 1935.0,
+   "pitch": 0.0,
+   "kind": "cell",
+   "label": "y135 p+0",
+   "seg": "LEVEL"
+  },
+  {
+   "yaw": 1938.75,
+   "pitch": 0.0,
+   "kind": "transition",
+   "label": "y135 p+0 -> y146.25 p+0 t=0.33",
+   "seg": "LEVEL"
+  },
+  {
+   "yaw": 1942.5,
+   "pitch": 0.0,
+   "kind": "transition",
+   "label": "y135 p+0 -> y146.25 p+0 t=0.67",
+   "seg": "LEVEL"
+  },
+  {
+   "yaw": 1946.25,
+   "pitch": 0.0,
+   "kind": "cell",
+   "label": "y146.25 p+0",
+   "seg": "LEVEL"
+  },
+  {
+   "yaw": 1950.0,
+   "pitch": 0.0,
+   "kind": "transition",
+   "label": "y146.25 p+0 -> y157.5 p+0 t=0.33",
+   "seg": "LEVEL"
+  },
+  {
+   "yaw": 1953.75,
+   "pitch": 0.0,
+   "kind": "transition",
+   "label": "y146.25 p+0 -> y157.5 p+0 t=0.67",
+   "seg": "LEVEL"
+  },
+  {
+   "yaw": 1957.5,
+   "pitch": 0.0,
+   "kind": "cell",
+   "label": "y157.5 p+0",
+   "seg": "LEVEL"
+  },
+  {
+   "yaw": 1961.25,
+   "pitch": 0.0,
+   "kind": "transition",
+   "label": "y157.5 p+0 -> y168.75 p+0 t=0.33",
+   "seg": "LEVEL"
+  },
+  {
+   "yaw": 1965.0,
+   "pitch": 0.0,
+   "kind": "transition",
+   "label": "y157.5 p+0 -> y168.75 p+0 t=0.67",
+   "seg": "LEVEL"
+  },
+  {
+   "yaw": 1968.75,
+   "pitch": 0.0,
+   "kind": "cell",
+   "label": "y168.75 p+0",
+   "seg": "LEVEL"
+  },
+  {
+   "yaw": 1972.5,
+   "pitch": 0.0,
+   "kind": "transition",
+   "label": "y168.75 p+0 -> y180 p+0 t=0.33",
+   "seg": "LEVEL"
+  },
+  {
+   "yaw": 1976.25,
+   "pitch": 0.0,
+   "kind": "transition",
+   "label": "y168.75 p+0 -> y180 p+0 t=0.67",
+   "seg": "LEVEL"
+  },
+  {
+   "yaw": 1980.0,
+   "pitch": 0.0,
+   "kind": "cell",
+   "label": "y180 p+0",
+   "seg": "LEVEL"
+  },
+  {
+   "yaw": 1983.75,
+   "pitch": 0.0,
+   "kind": "transition",
+   "label": "y180 p+0 -> y191.25 p+0 t=0.33",
+   "seg": "LEVEL"
+  },
+  {
+   "yaw": 1987.5,
+   "pitch": 0.0,
+   "kind": "transition",
+   "label": "y180 p+0 -> y191.25 p+0 t=0.67",
+   "seg": "LEVEL"
+  },
+  {
+   "yaw": 1991.25,
+   "pitch": 0.0,
+   "kind": "cell",
+   "label": "y191.25 p+0",
+   "seg": "LEVEL"
+  },
+  {
+   "yaw": 1995.0,
+   "pitch": 0.0,
+   "kind": "transition",
+   "label": "y191.25 p+0 -> y202.5 p+0 t=0.33",
+   "seg": "LEVEL"
+  },
+  {
+   "yaw": 1998.75,
+   "pitch": 0.0,
+   "kind": "transition",
+   "label": "y191.25 p+0 -> y202.5 p+0 t=0.67",
+   "seg": "LEVEL"
+  },
+  {
+   "yaw": 2002.5,
+   "pitch": 0.0,
+   "kind": "cell",
+   "label": "y202.5 p+0",
+   "seg": "LEVEL"
+  },
+  {
+   "yaw": 2006.25,
+   "pitch": 0.0,
+   "kind": "transition",
+   "label": "y202.5 p+0 -> y213.75 p+0 t=0.33",
+   "seg": "LEVEL"
+  },
+  {
+   "yaw": 2010.0,
+   "pitch": 0.0,
+   "kind": "transition",
+   "label": "y202.5 p+0 -> y213.75 p+0 t=0.67",
+   "seg": "LEVEL"
+  },
+  {
+   "yaw": 2013.75,
+   "pitch": 0.0,
+   "kind": "cell",
+   "label": "y213.75 p+0",
+   "seg": "LEVEL"
+  },
+  {
+   "yaw": 2017.5,
+   "pitch": 0.0,
+   "kind": "transition",
+   "label": "y213.75 p+0 -> y225 p+0 t=0.33",
+   "seg": "LEVEL"
+  },
+  {
+   "yaw": 2021.25,
+   "pitch": 0.0,
+   "kind": "transition",
+   "label": "y213.75 p+0 -> y225 p+0 t=0.67",
+   "seg": "LEVEL"
+  },
+  {
+   "yaw": 2025.0,
+   "pitch": 0.0,
+   "kind": "cell",
+   "label": "y225 p+0",
+   "seg": "LEVEL"
+  },
+  {
+   "yaw": 2028.75,
+   "pitch": 0.0,
+   "kind": "transition",
+   "label": "y225 p+0 -> y236.25 p+0 t=0.33",
+   "seg": "LEVEL"
+  },
+  {
+   "yaw": 2032.5,
+   "pitch": 0.0,
+   "kind": "transition",
+   "label": "y225 p+0 -> y236.25 p+0 t=0.67",
+   "seg": "LEVEL"
+  },
+  {
+   "yaw": 2036.25,
+   "pitch": 0.0,
+   "kind": "cell",
+   "label": "y236.25 p+0",
+   "seg": "LEVEL"
+  },
+  {
+   "yaw": 2040.0,
+   "pitch": 0.0,
+   "kind": "transition",
+   "label": "y236.25 p+0 -> y247.5 p+0 t=0.33",
+   "seg": "LEVEL"
+  },
+  {
+   "yaw": 2043.75,
+   "pitch": 0.0,
+   "kind": "transition",
+   "label": "y236.25 p+0 -> y247.5 p+0 t=0.67",
+   "seg": "LEVEL"
+  },
+  {
+   "yaw": 2047.5,
+   "pitch": 0.0,
+   "kind": "cell",
+   "label": "y247.5 p+0",
+   "seg": "LEVEL"
+  },
+  {
+   "yaw": 2051.25,
+   "pitch": 0.0,
+   "kind": "transition",
+   "label": "y247.5 p+0 -> y258.75 p+0 t=0.33",
+   "seg": "LEVEL"
+  },
+  {
+   "yaw": 2055.0,
+   "pitch": 0.0,
+   "kind": "transition",
+   "label": "y247.5 p+0 -> y258.75 p+0 t=0.67",
+   "seg": "LEVEL"
+  },
+  {
+   "yaw": 2058.75,
+   "pitch": 0.0,
+   "kind": "cell",
+   "label": "y258.75 p+0",
+   "seg": "LEVEL"
+  },
+  {
+   "yaw": 2062.5,
+   "pitch": 0.0,
+   "kind": "transition",
+   "label": "y258.75 p+0 -> y270 p+0 t=0.33",
+   "seg": "LEVEL"
+  },
+  {
+   "yaw": 2066.25,
+   "pitch": 0.0,
+   "kind": "transition",
+   "label": "y258.75 p+0 -> y270 p+0 t=0.67",
+   "seg": "LEVEL"
+  },
+  {
+   "yaw": 2070.0,
+   "pitch": 0.0,
+   "kind": "cell",
+   "label": "y270 p+0",
+   "seg": "LEVEL"
+  },
+  {
+   "yaw": 2073.75,
+   "pitch": 0.0,
+   "kind": "transition",
+   "label": "y270 p+0 -> y281.25 p+0 t=0.33",
+   "seg": "LEVEL"
+  },
+  {
+   "yaw": 2077.5,
+   "pitch": 0.0,
+   "kind": "transition",
+   "label": "y270 p+0 -> y281.25 p+0 t=0.67",
+   "seg": "LEVEL"
+  },
+  {
+   "yaw": 2081.25,
+   "pitch": 0.0,
+   "kind": "cell",
+   "label": "y281.25 p+0",
+   "seg": "LEVEL"
+  },
+  {
+   "yaw": 2085.0,
+   "pitch": 0.0,
+   "kind": "transition",
+   "label": "y281.25 p+0 -> y292.5 p+0 t=0.33",
+   "seg": "LEVEL"
+  },
+  {
+   "yaw": 2088.75,
+   "pitch": 0.0,
+   "kind": "transition",
+   "label": "y281.25 p+0 -> y292.5 p+0 t=0.67",
+   "seg": "LEVEL"
+  },
+  {
+   "yaw": 2092.5,
+   "pitch": 0.0,
+   "kind": "cell",
+   "label": "y292.5 p+0",
+   "seg": "LEVEL"
+  },
+  {
+   "yaw": 2096.25,
+   "pitch": 0.0,
+   "kind": "transition",
+   "label": "y292.5 p+0 -> y303.75 p+0 t=0.33",
+   "seg": "LEVEL"
+  },
+  {
+   "yaw": 2100.0,
+   "pitch": 0.0,
+   "kind": "transition",
+   "label": "y292.5 p+0 -> y303.75 p+0 t=0.67",
+   "seg": "LEVEL"
+  },
+  {
+   "yaw": 2103.75,
+   "pitch": 0.0,
+   "kind": "cell",
+   "label": "y303.75 p+0",
+   "seg": "LEVEL"
+  },
+  {
+   "yaw": 2107.5,
+   "pitch": 0.0,
+   "kind": "transition",
+   "label": "y303.75 p+0 -> y315 p+0 t=0.33",
+   "seg": "LEVEL"
+  },
+  {
+   "yaw": 2111.25,
+   "pitch": 0.0,
+   "kind": "transition",
+   "label": "y303.75 p+0 -> y315 p+0 t=0.67",
+   "seg": "LEVEL"
+  },
+  {
+   "yaw": 2115.0,
+   "pitch": 0.0,
+   "kind": "cell",
+   "label": "y315 p+0",
+   "seg": "LEVEL"
+  },
+  {
+   "yaw": 2118.75,
+   "pitch": 0.0,
+   "kind": "transition",
+   "label": "y315 p+0 -> y326.25 p+0 t=0.33",
+   "seg": "LEVEL"
+  },
+  {
+   "yaw": 2122.5,
+   "pitch": 0.0,
+   "kind": "transition",
+   "label": "y315 p+0 -> y326.25 p+0 t=0.67",
+   "seg": "LEVEL"
+  },
+  {
+   "yaw": 2126.25,
+   "pitch": 0.0,
+   "kind": "cell",
+   "label": "y326.25 p+0",
+   "seg": "LEVEL"
+  },
+  {
+   "yaw": 2130.0,
+   "pitch": 0.0,
+   "kind": "transition",
+   "label": "y326.25 p+0 -> y337.5 p+0 t=0.33",
+   "seg": "LEVEL"
+  },
+  {
+   "yaw": 2133.75,
+   "pitch": 0.0,
+   "kind": "transition",
+   "label": "y326.25 p+0 -> y337.5 p+0 t=0.67",
+   "seg": "LEVEL"
+  },
+  {
+   "yaw": 2137.5,
+   "pitch": 0.0,
+   "kind": "cell",
+   "label": "y337.5 p+0",
+   "seg": "LEVEL"
+  },
+  {
+   "yaw": 2141.25,
+   "pitch": 0.0,
+   "kind": "transition",
+   "label": "y337.5 p+0 -> y348.75 p+0 t=0.33",
+   "seg": "LEVEL"
+  },
+  {
+   "yaw": 2145.0,
+   "pitch": 0.0,
+   "kind": "transition",
+   "label": "y337.5 p+0 -> y348.75 p+0 t=0.67",
+   "seg": "LEVEL"
+  },
+  {
+   "yaw": 2148.75,
+   "pitch": 0.0,
+   "kind": "cell",
+   "label": "y348.75 p+0",
+   "seg": "LEVEL"
+  },
+  {
+   "yaw": 2151.0,
+   "pitch": -3.0,
+   "kind": "transition",
+   "label": "y348.75 p+0 -> y0 p-15 t=0.20",
+   "seg": "LEVEL"
+  },
+  {
+   "yaw": 2153.25,
+   "pitch": -6.0,
+   "kind": "transition",
+   "label": "y348.75 p+0 -> y0 p-15 t=0.40",
+   "seg": "LEVEL"
+  },
+  {
+   "yaw": 2155.5,
+   "pitch": -9.0,
+   "kind": "transition",
+   "label": "y348.75 p+0 -> y0 p-15 t=0.60",
+   "seg": "LEVEL"
+  },
+  {
+   "yaw": 2157.75,
+   "pitch": -12.0,
+   "kind": "transition",
+   "label": "y348.75 p+0 -> y0 p-15 t=0.80",
+   "seg": "LEVEL"
+  },
+  {
+   "yaw": 2160.0,
+   "pitch": -15.0,
+   "kind": "cell",
+   "label": "y0 p-15",
+   "seg": "SPIRAL UNDER"
+  },
+  {
+   "yaw": 2163.75,
+   "pitch": -15.0,
+   "kind": "transition",
+   "label": "y0 p-15 -> y11.25 p-15 t=0.33",
+   "seg": "SPIRAL UNDER"
+  },
+  {
+   "yaw": 2167.5,
+   "pitch": -15.0,
+   "kind": "transition",
+   "label": "y0 p-15 -> y11.25 p-15 t=0.67",
+   "seg": "SPIRAL UNDER"
+  },
+  {
+   "yaw": 2171.25,
+   "pitch": -15.0,
+   "kind": "cell",
+   "label": "y11.25 p-15",
+   "seg": "SPIRAL UNDER"
+  },
+  {
+   "yaw": 2175.0,
+   "pitch": -15.0,
+   "kind": "transition",
+   "label": "y11.25 p-15 -> y22.5 p-15 t=0.33",
+   "seg": "SPIRAL UNDER"
+  },
+  {
+   "yaw": 2178.75,
+   "pitch": -15.0,
+   "kind": "transition",
+   "label": "y11.25 p-15 -> y22.5 p-15 t=0.67",
+   "seg": "SPIRAL UNDER"
+  },
+  {
+   "yaw": 2182.5,
+   "pitch": -15.0,
+   "kind": "cell",
+   "label": "y22.5 p-15",
+   "seg": "SPIRAL UNDER"
+  },
+  {
+   "yaw": 2186.25,
+   "pitch": -15.0,
+   "kind": "transition",
+   "label": "y22.5 p-15 -> y33.75 p-15 t=0.33",
+   "seg": "SPIRAL UNDER"
+  },
+  {
+   "yaw": 2190.0,
+   "pitch": -15.0,
+   "kind": "transition",
+   "label": "y22.5 p-15 -> y33.75 p-15 t=0.67",
+   "seg": "SPIRAL UNDER"
+  },
+  {
+   "yaw": 2193.75,
+   "pitch": -15.0,
+   "kind": "cell",
+   "label": "y33.75 p-15",
+   "seg": "SPIRAL UNDER"
+  },
+  {
+   "yaw": 2197.5,
+   "pitch": -15.0,
+   "kind": "transition",
+   "label": "y33.75 p-15 -> y45 p-15 t=0.33",
+   "seg": "SPIRAL UNDER"
+  },
+  {
+   "yaw": 2201.25,
+   "pitch": -15.0,
+   "kind": "transition",
+   "label": "y33.75 p-15 -> y45 p-15 t=0.67",
+   "seg": "SPIRAL UNDER"
+  },
+  {
+   "yaw": 2205.0,
+   "pitch": -15.0,
+   "kind": "cell",
+   "label": "y45 p-15",
+   "seg": "SPIRAL UNDER"
+  },
+  {
+   "yaw": 2208.75,
+   "pitch": -15.0,
+   "kind": "transition",
+   "label": "y45 p-15 -> y56.25 p-15 t=0.33",
+   "seg": "SPIRAL UNDER"
+  },
+  {
+   "yaw": 2212.5,
+   "pitch": -15.0,
+   "kind": "transition",
+   "label": "y45 p-15 -> y56.25 p-15 t=0.67",
+   "seg": "SPIRAL UNDER"
+  },
+  {
+   "yaw": 2216.25,
+   "pitch": -15.0,
+   "kind": "cell",
+   "label": "y56.25 p-15",
+   "seg": "SPIRAL UNDER"
+  },
+  {
+   "yaw": 2220.0,
+   "pitch": -15.0,
+   "kind": "transition",
+   "label": "y56.25 p-15 -> y67.5 p-15 t=0.33",
+   "seg": "SPIRAL UNDER"
+  },
+  {
+   "yaw": 2223.75,
+   "pitch": -15.0,
+   "kind": "transition",
+   "label": "y56.25 p-15 -> y67.5 p-15 t=0.67",
+   "seg": "SPIRAL UNDER"
+  },
+  {
+   "yaw": 2227.5,
+   "pitch": -15.0,
+   "kind": "cell",
+   "label": "y67.5 p-15",
+   "seg": "SPIRAL UNDER"
+  },
+  {
+   "yaw": 2231.25,
+   "pitch": -15.0,
+   "kind": "transition",
+   "label": "y67.5 p-15 -> y78.75 p-15 t=0.33",
+   "seg": "SPIRAL UNDER"
+  },
+  {
+   "yaw": 2235.0,
+   "pitch": -15.0,
+   "kind": "transition",
+   "label": "y67.5 p-15 -> y78.75 p-15 t=0.67",
+   "seg": "SPIRAL UNDER"
+  },
+  {
+   "yaw": 2238.75,
+   "pitch": -15.0,
+   "kind": "cell",
+   "label": "y78.75 p-15",
+   "seg": "SPIRAL UNDER"
+  },
+  {
+   "yaw": 2242.5,
+   "pitch": -15.0,
+   "kind": "transition",
+   "label": "y78.75 p-15 -> y90 p-15 t=0.33",
+   "seg": "SPIRAL UNDER"
+  },
+  {
+   "yaw": 2246.25,
+   "pitch": -15.0,
+   "kind": "transition",
+   "label": "y78.75 p-15 -> y90 p-15 t=0.67",
+   "seg": "SPIRAL UNDER"
+  },
+  {
+   "yaw": 2250.0,
+   "pitch": -15.0,
+   "kind": "cell",
+   "label": "y90 p-15",
+   "seg": "SPIRAL UNDER"
+  },
+  {
+   "yaw": 2253.75,
+   "pitch": -15.0,
+   "kind": "transition",
+   "label": "y90 p-15 -> y101.25 p-15 t=0.33",
+   "seg": "SPIRAL UNDER"
+  },
+  {
+   "yaw": 2257.5,
+   "pitch": -15.0,
+   "kind": "transition",
+   "label": "y90 p-15 -> y101.25 p-15 t=0.67",
+   "seg": "SPIRAL UNDER"
+  },
+  {
+   "yaw": 2261.25,
+   "pitch": -15.0,
+   "kind": "cell",
+   "label": "y101.25 p-15",
+   "seg": "SPIRAL UNDER"
+  },
+  {
+   "yaw": 2265.0,
+   "pitch": -15.0,
+   "kind": "transition",
+   "label": "y101.25 p-15 -> y112.5 p-15 t=0.33",
+   "seg": "SPIRAL UNDER"
+  },
+  {
+   "yaw": 2268.75,
+   "pitch": -15.0,
+   "kind": "transition",
+   "label": "y101.25 p-15 -> y112.5 p-15 t=0.67",
+   "seg": "SPIRAL UNDER"
+  },
+  {
+   "yaw": 2272.5,
+   "pitch": -15.0,
+   "kind": "cell",
+   "label": "y112.5 p-15",
+   "seg": "SPIRAL UNDER"
+  },
+  {
+   "yaw": 2276.25,
+   "pitch": -15.0,
+   "kind": "transition",
+   "label": "y112.5 p-15 -> y123.75 p-15 t=0.33",
+   "seg": "SPIRAL UNDER"
+  },
+  {
+   "yaw": 2280.0,
+   "pitch": -15.0,
+   "kind": "transition",
+   "label": "y112.5 p-15 -> y123.75 p-15 t=0.67",
+   "seg": "SPIRAL UNDER"
+  },
+  {
+   "yaw": 2283.75,
+   "pitch": -15.0,
+   "kind": "cell",
+   "label": "y123.75 p-15",
+   "seg": "SPIRAL UNDER"
+  },
+  {
+   "yaw": 2287.5,
+   "pitch": -15.0,
+   "kind": "transition",
+   "label": "y123.75 p-15 -> y135 p-15 t=0.33",
+   "seg": "SPIRAL UNDER"
+  },
+  {
+   "yaw": 2291.25,
+   "pitch": -15.0,
+   "kind": "transition",
+   "label": "y123.75 p-15 -> y135 p-15 t=0.67",
+   "seg": "SPIRAL UNDER"
+  },
+  {
+   "yaw": 2295.0,
+   "pitch": -15.0,
+   "kind": "cell",
+   "label": "y135 p-15",
+   "seg": "SPIRAL UNDER"
+  },
+  {
+   "yaw": 2298.75,
+   "pitch": -15.0,
+   "kind": "transition",
+   "label": "y135 p-15 -> y146.25 p-15 t=0.33",
+   "seg": "SPIRAL UNDER"
+  },
+  {
+   "yaw": 2302.5,
+   "pitch": -15.0,
+   "kind": "transition",
+   "label": "y135 p-15 -> y146.25 p-15 t=0.67",
+   "seg": "SPIRAL UNDER"
+  },
+  {
+   "yaw": 2306.25,
+   "pitch": -15.0,
+   "kind": "cell",
+   "label": "y146.25 p-15",
+   "seg": "SPIRAL UNDER"
+  },
+  {
+   "yaw": 2310.0,
+   "pitch": -15.0,
+   "kind": "transition",
+   "label": "y146.25 p-15 -> y157.5 p-15 t=0.33",
+   "seg": "SPIRAL UNDER"
+  },
+  {
+   "yaw": 2313.75,
+   "pitch": -15.0,
+   "kind": "transition",
+   "label": "y146.25 p-15 -> y157.5 p-15 t=0.67",
+   "seg": "SPIRAL UNDER"
+  },
+  {
+   "yaw": 2317.5,
+   "pitch": -15.0,
+   "kind": "cell",
+   "label": "y157.5 p-15",
+   "seg": "SPIRAL UNDER"
+  },
+  {
+   "yaw": 2321.25,
+   "pitch": -15.0,
+   "kind": "transition",
+   "label": "y157.5 p-15 -> y168.75 p-15 t=0.33",
+   "seg": "SPIRAL UNDER"
+  },
+  {
+   "yaw": 2325.0,
+   "pitch": -15.0,
+   "kind": "transition",
+   "label": "y157.5 p-15 -> y168.75 p-15 t=0.67",
+   "seg": "SPIRAL UNDER"
+  },
+  {
+   "yaw": 2328.75,
+   "pitch": -15.0,
+   "kind": "cell",
+   "label": "y168.75 p-15",
+   "seg": "SPIRAL UNDER"
+  },
+  {
+   "yaw": 2332.5,
+   "pitch": -15.0,
+   "kind": "transition",
+   "label": "y168.75 p-15 -> y180 p-15 t=0.33",
+   "seg": "SPIRAL UNDER"
+  },
+  {
+   "yaw": 2336.25,
+   "pitch": -15.0,
+   "kind": "transition",
+   "label": "y168.75 p-15 -> y180 p-15 t=0.67",
+   "seg": "SPIRAL UNDER"
+  },
+  {
+   "yaw": 2340.0,
+   "pitch": -15.0,
+   "kind": "cell",
+   "label": "y180 p-15",
+   "seg": "SPIRAL UNDER"
+  },
+  {
+   "yaw": 2343.75,
+   "pitch": -15.0,
+   "kind": "transition",
+   "label": "y180 p-15 -> y191.25 p-15 t=0.33",
+   "seg": "SPIRAL UNDER"
+  },
+  {
+   "yaw": 2347.5,
+   "pitch": -15.0,
+   "kind": "transition",
+   "label": "y180 p-15 -> y191.25 p-15 t=0.67",
+   "seg": "SPIRAL UNDER"
+  },
+  {
+   "yaw": 2351.25,
+   "pitch": -15.0,
+   "kind": "cell",
+   "label": "y191.25 p-15",
+   "seg": "SPIRAL UNDER"
+  },
+  {
+   "yaw": 2355.0,
+   "pitch": -15.0,
+   "kind": "transition",
+   "label": "y191.25 p-15 -> y202.5 p-15 t=0.33",
+   "seg": "SPIRAL UNDER"
+  },
+  {
+   "yaw": 2358.75,
+   "pitch": -15.0,
+   "kind": "transition",
+   "label": "y191.25 p-15 -> y202.5 p-15 t=0.67",
+   "seg": "SPIRAL UNDER"
+  },
+  {
+   "yaw": 2362.5,
+   "pitch": -15.0,
+   "kind": "cell",
+   "label": "y202.5 p-15",
+   "seg": "SPIRAL UNDER"
+  },
+  {
+   "yaw": 2366.25,
+   "pitch": -15.0,
+   "kind": "transition",
+   "label": "y202.5 p-15 -> y213.75 p-15 t=0.33",
+   "seg": "SPIRAL UNDER"
+  },
+  {
+   "yaw": 2370.0,
+   "pitch": -15.0,
+   "kind": "transition",
+   "label": "y202.5 p-15 -> y213.75 p-15 t=0.67",
+   "seg": "SPIRAL UNDER"
+  },
+  {
+   "yaw": 2373.75,
+   "pitch": -15.0,
+   "kind": "cell",
+   "label": "y213.75 p-15",
+   "seg": "SPIRAL UNDER"
+  },
+  {
+   "yaw": 2377.5,
+   "pitch": -15.0,
+   "kind": "transition",
+   "label": "y213.75 p-15 -> y225 p-15 t=0.33",
+   "seg": "SPIRAL UNDER"
+  },
+  {
+   "yaw": 2381.25,
+   "pitch": -15.0,
+   "kind": "transition",
+   "label": "y213.75 p-15 -> y225 p-15 t=0.67",
+   "seg": "SPIRAL UNDER"
+  },
+  {
+   "yaw": 2385.0,
+   "pitch": -15.0,
+   "kind": "cell",
+   "label": "y225 p-15",
+   "seg": "SPIRAL UNDER"
+  },
+  {
+   "yaw": 2388.75,
+   "pitch": -15.0,
+   "kind": "transition",
+   "label": "y225 p-15 -> y236.25 p-15 t=0.33",
+   "seg": "SPIRAL UNDER"
+  },
+  {
+   "yaw": 2392.5,
+   "pitch": -15.0,
+   "kind": "transition",
+   "label": "y225 p-15 -> y236.25 p-15 t=0.67",
+   "seg": "SPIRAL UNDER"
+  },
+  {
+   "yaw": 2396.25,
+   "pitch": -15.0,
+   "kind": "cell",
+   "label": "y236.25 p-15",
+   "seg": "SPIRAL UNDER"
+  },
+  {
+   "yaw": 2400.0,
+   "pitch": -15.0,
+   "kind": "transition",
+   "label": "y236.25 p-15 -> y247.5 p-15 t=0.33",
+   "seg": "SPIRAL UNDER"
+  },
+  {
+   "yaw": 2403.75,
+   "pitch": -15.0,
+   "kind": "transition",
+   "label": "y236.25 p-15 -> y247.5 p-15 t=0.67",
+   "seg": "SPIRAL UNDER"
+  },
+  {
+   "yaw": 2407.5,
+   "pitch": -15.0,
+   "kind": "cell",
+   "label": "y247.5 p-15",
+   "seg": "SPIRAL UNDER"
+  },
+  {
+   "yaw": 2411.25,
+   "pitch": -15.0,
+   "kind": "transition",
+   "label": "y247.5 p-15 -> y258.75 p-15 t=0.33",
+   "seg": "SPIRAL UNDER"
+  },
+  {
+   "yaw": 2415.0,
+   "pitch": -15.0,
+   "kind": "transition",
+   "label": "y247.5 p-15 -> y258.75 p-15 t=0.67",
+   "seg": "SPIRAL UNDER"
+  },
+  {
+   "yaw": 2418.75,
+   "pitch": -15.0,
+   "kind": "cell",
+   "label": "y258.75 p-15",
+   "seg": "SPIRAL UNDER"
+  },
+  {
+   "yaw": 2422.5,
+   "pitch": -15.0,
+   "kind": "transition",
+   "label": "y258.75 p-15 -> y270 p-15 t=0.33",
+   "seg": "SPIRAL UNDER"
+  },
+  {
+   "yaw": 2426.25,
+   "pitch": -15.0,
+   "kind": "transition",
+   "label": "y258.75 p-15 -> y270 p-15 t=0.67",
+   "seg": "SPIRAL UNDER"
+  },
+  {
+   "yaw": 2430.0,
+   "pitch": -15.0,
+   "kind": "cell",
+   "label": "y270 p-15",
+   "seg": "SPIRAL UNDER"
+  },
+  {
+   "yaw": 2433.75,
+   "pitch": -15.0,
+   "kind": "transition",
+   "label": "y270 p-15 -> y281.25 p-15 t=0.33",
+   "seg": "SPIRAL UNDER"
+  },
+  {
+   "yaw": 2437.5,
+   "pitch": -15.0,
+   "kind": "transition",
+   "label": "y270 p-15 -> y281.25 p-15 t=0.67",
+   "seg": "SPIRAL UNDER"
+  },
+  {
+   "yaw": 2441.25,
+   "pitch": -15.0,
+   "kind": "cell",
+   "label": "y281.25 p-15",
+   "seg": "SPIRAL UNDER"
+  },
+  {
+   "yaw": 2445.0,
+   "pitch": -15.0,
+   "kind": "transition",
+   "label": "y281.25 p-15 -> y292.5 p-15 t=0.33",
+   "seg": "SPIRAL UNDER"
+  },
+  {
+   "yaw": 2448.75,
+   "pitch": -15.0,
+   "kind": "transition",
+   "label": "y281.25 p-15 -> y292.5 p-15 t=0.67",
+   "seg": "SPIRAL UNDER"
+  },
+  {
+   "yaw": 2452.5,
+   "pitch": -15.0,
+   "kind": "cell",
+   "label": "y292.5 p-15",
+   "seg": "SPIRAL UNDER"
+  },
+  {
+   "yaw": 2456.25,
+   "pitch": -15.0,
+   "kind": "transition",
+   "label": "y292.5 p-15 -> y303.75 p-15 t=0.33",
+   "seg": "SPIRAL UNDER"
+  },
+  {
+   "yaw": 2460.0,
+   "pitch": -15.0,
+   "kind": "transition",
+   "label": "y292.5 p-15 -> y303.75 p-15 t=0.67",
+   "seg": "SPIRAL UNDER"
+  },
+  {
+   "yaw": 2463.75,
+   "pitch": -15.0,
+   "kind": "cell",
+   "label": "y303.75 p-15",
+   "seg": "SPIRAL UNDER"
+  },
+  {
+   "yaw": 2467.5,
+   "pitch": -15.0,
+   "kind": "transition",
+   "label": "y303.75 p-15 -> y315 p-15 t=0.33",
+   "seg": "SPIRAL UNDER"
+  },
+  {
+   "yaw": 2471.25,
+   "pitch": -15.0,
+   "kind": "transition",
+   "label": "y303.75 p-15 -> y315 p-15 t=0.67",
+   "seg": "SPIRAL UNDER"
+  },
+  {
+   "yaw": 2475.0,
+   "pitch": -15.0,
+   "kind": "cell",
+   "label": "y315 p-15",
+   "seg": "SPIRAL UNDER"
+  },
+  {
+   "yaw": 2478.75,
+   "pitch": -15.0,
+   "kind": "transition",
+   "label": "y315 p-15 -> y326.25 p-15 t=0.33",
+   "seg": "SPIRAL UNDER"
+  },
+  {
+   "yaw": 2482.5,
+   "pitch": -15.0,
+   "kind": "transition",
+   "label": "y315 p-15 -> y326.25 p-15 t=0.67",
+   "seg": "SPIRAL UNDER"
+  },
+  {
+   "yaw": 2486.25,
+   "pitch": -15.0,
+   "kind": "cell",
+   "label": "y326.25 p-15",
+   "seg": "SPIRAL UNDER"
+  },
+  {
+   "yaw": 2490.0,
+   "pitch": -15.0,
+   "kind": "transition",
+   "label": "y326.25 p-15 -> y337.5 p-15 t=0.33",
+   "seg": "SPIRAL UNDER"
+  },
+  {
+   "yaw": 2493.75,
+   "pitch": -15.0,
+   "kind": "transition",
+   "label": "y326.25 p-15 -> y337.5 p-15 t=0.67",
+   "seg": "SPIRAL UNDER"
+  },
+  {
+   "yaw": 2497.5,
+   "pitch": -15.0,
+   "kind": "cell",
+   "label": "y337.5 p-15",
+   "seg": "SPIRAL UNDER"
+  },
+  {
+   "yaw": 2501.25,
+   "pitch": -15.0,
+   "kind": "transition",
+   "label": "y337.5 p-15 -> y348.75 p-15 t=0.33",
+   "seg": "SPIRAL UNDER"
+  },
+  {
+   "yaw": 2505.0,
+   "pitch": -15.0,
+   "kind": "transition",
+   "label": "y337.5 p-15 -> y348.75 p-15 t=0.67",
+   "seg": "SPIRAL UNDER"
+  },
+  {
+   "yaw": 2508.75,
+   "pitch": -15.0,
+   "kind": "cell",
+   "label": "y348.75 p-15",
+   "seg": "SPIRAL UNDER"
+  },
+  {
+   "yaw": 2511.0,
+   "pitch": -18.0,
+   "kind": "transition",
+   "label": "y348.75 p-15 -> y0 p-30 t=0.20",
+   "seg": "SPIRAL UNDER"
+  },
+  {
+   "yaw": 2513.25,
+   "pitch": -21.0,
+   "kind": "transition",
+   "label": "y348.75 p-15 -> y0 p-30 t=0.40",
+   "seg": "SPIRAL UNDER"
+  },
+  {
+   "yaw": 2515.5,
+   "pitch": -24.0,
+   "kind": "transition",
+   "label": "y348.75 p-15 -> y0 p-30 t=0.60",
+   "seg": "SPIRAL UNDER"
+  },
+  {
+   "yaw": 2517.75,
+   "pitch": -27.0,
+   "kind": "transition",
+   "label": "y348.75 p-15 -> y0 p-30 t=0.80",
+   "seg": "SPIRAL UNDER"
+  },
+  {
+   "yaw": 2520.0,
+   "pitch": -30.0,
+   "kind": "cell",
+   "label": "y0 p-30",
+   "seg": "SPIRAL UNDER"
+  },
+  {
+   "yaw": 2523.75,
+   "pitch": -30.0,
+   "kind": "transition",
+   "label": "y0 p-30 -> y11.25 p-30 t=0.33",
+   "seg": "SPIRAL UNDER"
+  },
+  {
+   "yaw": 2527.5,
+   "pitch": -30.0,
+   "kind": "transition",
+   "label": "y0 p-30 -> y11.25 p-30 t=0.67",
+   "seg": "SPIRAL UNDER"
+  },
+  {
+   "yaw": 2531.25,
+   "pitch": -30.0,
+   "kind": "cell",
+   "label": "y11.25 p-30",
+   "seg": "SPIRAL UNDER"
+  },
+  {
+   "yaw": 2535.0,
+   "pitch": -30.0,
+   "kind": "transition",
+   "label": "y11.25 p-30 -> y22.5 p-30 t=0.33",
+   "seg": "SPIRAL UNDER"
+  },
+  {
+   "yaw": 2538.75,
+   "pitch": -30.0,
+   "kind": "transition",
+   "label": "y11.25 p-30 -> y22.5 p-30 t=0.67",
+   "seg": "SPIRAL UNDER"
+  },
+  {
+   "yaw": 2542.5,
+   "pitch": -30.0,
+   "kind": "cell",
+   "label": "y22.5 p-30",
+   "seg": "SPIRAL UNDER"
+  },
+  {
+   "yaw": 2546.25,
+   "pitch": -30.0,
+   "kind": "transition",
+   "label": "y22.5 p-30 -> y33.75 p-30 t=0.33",
+   "seg": "SPIRAL UNDER"
+  },
+  {
+   "yaw": 2550.0,
+   "pitch": -30.0,
+   "kind": "transition",
+   "label": "y22.5 p-30 -> y33.75 p-30 t=0.67",
+   "seg": "SPIRAL UNDER"
+  },
+  {
+   "yaw": 2553.75,
+   "pitch": -30.0,
+   "kind": "cell",
+   "label": "y33.75 p-30",
+   "seg": "SPIRAL UNDER"
+  },
+  {
+   "yaw": 2557.5,
+   "pitch": -30.0,
+   "kind": "transition",
+   "label": "y33.75 p-30 -> y45 p-30 t=0.33",
+   "seg": "SPIRAL UNDER"
+  },
+  {
+   "yaw": 2561.25,
+   "pitch": -30.0,
+   "kind": "transition",
+   "label": "y33.75 p-30 -> y45 p-30 t=0.67",
+   "seg": "SPIRAL UNDER"
+  },
+  {
+   "yaw": 2565.0,
+   "pitch": -30.0,
+   "kind": "cell",
+   "label": "y45 p-30",
+   "seg": "SPIRAL UNDER"
+  },
+  {
+   "yaw": 2568.75,
+   "pitch": -30.0,
+   "kind": "transition",
+   "label": "y45 p-30 -> y56.25 p-30 t=0.33",
+   "seg": "SPIRAL UNDER"
+  },
+  {
+   "yaw": 2572.5,
+   "pitch": -30.0,
+   "kind": "transition",
+   "label": "y45 p-30 -> y56.25 p-30 t=0.67",
+   "seg": "SPIRAL UNDER"
+  },
+  {
+   "yaw": 2576.25,
+   "pitch": -30.0,
+   "kind": "cell",
+   "label": "y56.25 p-30",
+   "seg": "SPIRAL UNDER"
+  },
+  {
+   "yaw": 2580.0,
+   "pitch": -30.0,
+   "kind": "transition",
+   "label": "y56.25 p-30 -> y67.5 p-30 t=0.33",
+   "seg": "SPIRAL UNDER"
+  },
+  {
+   "yaw": 2583.75,
+   "pitch": -30.0,
+   "kind": "transition",
+   "label": "y56.25 p-30 -> y67.5 p-30 t=0.67",
+   "seg": "SPIRAL UNDER"
+  },
+  {
+   "yaw": 2587.5,
+   "pitch": -30.0,
+   "kind": "cell",
+   "label": "y67.5 p-30",
+   "seg": "SPIRAL UNDER"
+  },
+  {
+   "yaw": 2591.25,
+   "pitch": -30.0,
+   "kind": "transition",
+   "label": "y67.5 p-30 -> y78.75 p-30 t=0.33",
+   "seg": "SPIRAL UNDER"
+  },
+  {
+   "yaw": 2595.0,
+   "pitch": -30.0,
+   "kind": "transition",
+   "label": "y67.5 p-30 -> y78.75 p-30 t=0.67",
+   "seg": "SPIRAL UNDER"
+  },
+  {
+   "yaw": 2598.75,
+   "pitch": -30.0,
+   "kind": "cell",
+   "label": "y78.75 p-30",
+   "seg": "SPIRAL UNDER"
+  },
+  {
+   "yaw": 2602.5,
+   "pitch": -30.0,
+   "kind": "transition",
+   "label": "y78.75 p-30 -> y90 p-30 t=0.33",
+   "seg": "SPIRAL UNDER"
+  },
+  {
+   "yaw": 2606.25,
+   "pitch": -30.0,
+   "kind": "transition",
+   "label": "y78.75 p-30 -> y90 p-30 t=0.67",
+   "seg": "SPIRAL UNDER"
+  },
+  {
+   "yaw": 2610.0,
+   "pitch": -30.0,
+   "kind": "cell",
+   "label": "y90 p-30",
+   "seg": "SPIRAL UNDER"
+  },
+  {
+   "yaw": 2613.75,
+   "pitch": -30.0,
+   "kind": "transition",
+   "label": "y90 p-30 -> y101.25 p-30 t=0.33",
+   "seg": "SPIRAL UNDER"
+  },
+  {
+   "yaw": 2617.5,
+   "pitch": -30.0,
+   "kind": "transition",
+   "label": "y90 p-30 -> y101.25 p-30 t=0.67",
+   "seg": "SPIRAL UNDER"
+  },
+  {
+   "yaw": 2621.25,
+   "pitch": -30.0,
+   "kind": "cell",
+   "label": "y101.25 p-30",
+   "seg": "SPIRAL UNDER"
+  },
+  {
+   "yaw": 2625.0,
+   "pitch": -30.0,
+   "kind": "transition",
+   "label": "y101.25 p-30 -> y112.5 p-30 t=0.33",
+   "seg": "SPIRAL UNDER"
+  },
+  {
+   "yaw": 2628.75,
+   "pitch": -30.0,
+   "kind": "transition",
+   "label": "y101.25 p-30 -> y112.5 p-30 t=0.67",
+   "seg": "SPIRAL UNDER"
+  },
+  {
+   "yaw": 2632.5,
+   "pitch": -30.0,
+   "kind": "cell",
+   "label": "y112.5 p-30",
+   "seg": "SPIRAL UNDER"
+  },
+  {
+   "yaw": 2636.25,
+   "pitch": -30.0,
+   "kind": "transition",
+   "label": "y112.5 p-30 -> y123.75 p-30 t=0.33",
+   "seg": "SPIRAL UNDER"
+  },
+  {
+   "yaw": 2640.0,
+   "pitch": -30.0,
+   "kind": "transition",
+   "label": "y112.5 p-30 -> y123.75 p-30 t=0.67",
+   "seg": "SPIRAL UNDER"
+  },
+  {
+   "yaw": 2643.75,
+   "pitch": -30.0,
+   "kind": "cell",
+   "label": "y123.75 p-30",
+   "seg": "SPIRAL UNDER"
+  },
+  {
+   "yaw": 2647.5,
+   "pitch": -30.0,
+   "kind": "transition",
+   "label": "y123.75 p-30 -> y135 p-30 t=0.33",
+   "seg": "SPIRAL UNDER"
+  },
+  {
+   "yaw": 2651.25,
+   "pitch": -30.0,
+   "kind": "transition",
+   "label": "y123.75 p-30 -> y135 p-30 t=0.67",
+   "seg": "SPIRAL UNDER"
+  },
+  {
+   "yaw": 2655.0,
+   "pitch": -30.0,
+   "kind": "cell",
+   "label": "y135 p-30",
+   "seg": "SPIRAL UNDER"
+  },
+  {
+   "yaw": 2658.75,
+   "pitch": -30.0,
+   "kind": "transition",
+   "label": "y135 p-30 -> y146.25 p-30 t=0.33",
+   "seg": "SPIRAL UNDER"
+  },
+  {
+   "yaw": 2662.5,
+   "pitch": -30.0,
+   "kind": "transition",
+   "label": "y135 p-30 -> y146.25 p-30 t=0.67",
+   "seg": "SPIRAL UNDER"
+  },
+  {
+   "yaw": 2666.25,
+   "pitch": -30.0,
+   "kind": "cell",
+   "label": "y146.25 p-30",
+   "seg": "SPIRAL UNDER"
+  },
+  {
+   "yaw": 2670.0,
+   "pitch": -30.0,
+   "kind": "transition",
+   "label": "y146.25 p-30 -> y157.5 p-30 t=0.33",
+   "seg": "SPIRAL UNDER"
+  },
+  {
+   "yaw": 2673.75,
+   "pitch": -30.0,
+   "kind": "transition",
+   "label": "y146.25 p-30 -> y157.5 p-30 t=0.67",
+   "seg": "SPIRAL UNDER"
+  },
+  {
+   "yaw": 2677.5,
+   "pitch": -30.0,
+   "kind": "cell",
+   "label": "y157.5 p-30",
+   "seg": "SPIRAL UNDER"
+  },
+  {
+   "yaw": 2681.25,
+   "pitch": -30.0,
+   "kind": "transition",
+   "label": "y157.5 p-30 -> y168.75 p-30 t=0.33",
+   "seg": "SPIRAL UNDER"
+  },
+  {
+   "yaw": 2685.0,
+   "pitch": -30.0,
+   "kind": "transition",
+   "label": "y157.5 p-30 -> y168.75 p-30 t=0.67",
+   "seg": "SPIRAL UNDER"
+  },
+  {
+   "yaw": 2688.75,
+   "pitch": -30.0,
+   "kind": "cell",
+   "label": "y168.75 p-30",
+   "seg": "SPIRAL UNDER"
+  },
+  {
+   "yaw": 2692.5,
+   "pitch": -30.0,
+   "kind": "transition",
+   "label": "y168.75 p-30 -> y180 p-30 t=0.33",
+   "seg": "SPIRAL UNDER"
+  },
+  {
+   "yaw": 2696.25,
+   "pitch": -30.0,
+   "kind": "transition",
+   "label": "y168.75 p-30 -> y180 p-30 t=0.67",
+   "seg": "SPIRAL UNDER"
+  },
+  {
+   "yaw": 2700.0,
+   "pitch": -30.0,
+   "kind": "cell",
+   "label": "y180 p-30",
+   "seg": "SPIRAL UNDER"
+  },
+  {
+   "yaw": 2703.75,
+   "pitch": -30.0,
+   "kind": "transition",
+   "label": "y180 p-30 -> y191.25 p-30 t=0.33",
+   "seg": "SPIRAL UNDER"
+  },
+  {
+   "yaw": 2707.5,
+   "pitch": -30.0,
+   "kind": "transition",
+   "label": "y180 p-30 -> y191.25 p-30 t=0.67",
+   "seg": "SPIRAL UNDER"
+  },
+  {
+   "yaw": 2711.25,
+   "pitch": -30.0,
+   "kind": "cell",
+   "label": "y191.25 p-30",
+   "seg": "SPIRAL UNDER"
+  },
+  {
+   "yaw": 2715.0,
+   "pitch": -30.0,
+   "kind": "transition",
+   "label": "y191.25 p-30 -> y202.5 p-30 t=0.33",
+   "seg": "SPIRAL UNDER"
+  },
+  {
+   "yaw": 2718.75,
+   "pitch": -30.0,
+   "kind": "transition",
+   "label": "y191.25 p-30 -> y202.5 p-30 t=0.67",
+   "seg": "SPIRAL UNDER"
+  },
+  {
+   "yaw": 2722.5,
+   "pitch": -30.0,
+   "kind": "cell",
+   "label": "y202.5 p-30",
+   "seg": "SPIRAL UNDER"
+  },
+  {
+   "yaw": 2726.25,
+   "pitch": -30.0,
+   "kind": "transition",
+   "label": "y202.5 p-30 -> y213.75 p-30 t=0.33",
+   "seg": "SPIRAL UNDER"
+  },
+  {
+   "yaw": 2730.0,
+   "pitch": -30.0,
+   "kind": "transition",
+   "label": "y202.5 p-30 -> y213.75 p-30 t=0.67",
+   "seg": "SPIRAL UNDER"
+  },
+  {
+   "yaw": 2733.75,
+   "pitch": -30.0,
+   "kind": "cell",
+   "label": "y213.75 p-30",
+   "seg": "SPIRAL UNDER"
+  },
+  {
+   "yaw": 2737.5,
+   "pitch": -30.0,
+   "kind": "transition",
+   "label": "y213.75 p-30 -> y225 p-30 t=0.33",
+   "seg": "SPIRAL UNDER"
+  },
+  {
+   "yaw": 2741.25,
+   "pitch": -30.0,
+   "kind": "transition",
+   "label": "y213.75 p-30 -> y225 p-30 t=0.67",
+   "seg": "SPIRAL UNDER"
+  },
+  {
+   "yaw": 2745.0,
+   "pitch": -30.0,
+   "kind": "cell",
+   "label": "y225 p-30",
+   "seg": "SPIRAL UNDER"
+  },
+  {
+   "yaw": 2748.75,
+   "pitch": -30.0,
+   "kind": "transition",
+   "label": "y225 p-30 -> y236.25 p-30 t=0.33",
+   "seg": "SPIRAL UNDER"
+  },
+  {
+   "yaw": 2752.5,
+   "pitch": -30.0,
+   "kind": "transition",
+   "label": "y225 p-30 -> y236.25 p-30 t=0.67",
+   "seg": "SPIRAL UNDER"
+  },
+  {
+   "yaw": 2756.25,
+   "pitch": -30.0,
+   "kind": "cell",
+   "label": "y236.25 p-30",
+   "seg": "SPIRAL UNDER"
+  },
+  {
+   "yaw": 2760.0,
+   "pitch": -30.0,
+   "kind": "transition",
+   "label": "y236.25 p-30 -> y247.5 p-30 t=0.33",
+   "seg": "SPIRAL UNDER"
+  },
+  {
+   "yaw": 2763.75,
+   "pitch": -30.0,
+   "kind": "transition",
+   "label": "y236.25 p-30 -> y247.5 p-30 t=0.67",
+   "seg": "SPIRAL UNDER"
+  },
+  {
+   "yaw": 2767.5,
+   "pitch": -30.0,
+   "kind": "cell",
+   "label": "y247.5 p-30",
+   "seg": "SPIRAL UNDER"
+  },
+  {
+   "yaw": 2771.25,
+   "pitch": -30.0,
+   "kind": "transition",
+   "label": "y247.5 p-30 -> y258.75 p-30 t=0.33",
+   "seg": "SPIRAL UNDER"
+  },
+  {
+   "yaw": 2775.0,
+   "pitch": -30.0,
+   "kind": "transition",
+   "label": "y247.5 p-30 -> y258.75 p-30 t=0.67",
+   "seg": "SPIRAL UNDER"
+  },
+  {
+   "yaw": 2778.75,
+   "pitch": -30.0,
+   "kind": "cell",
+   "label": "y258.75 p-30",
+   "seg": "SPIRAL UNDER"
+  },
+  {
+   "yaw": 2782.5,
+   "pitch": -30.0,
+   "kind": "transition",
+   "label": "y258.75 p-30 -> y270 p-30 t=0.33",
+   "seg": "SPIRAL UNDER"
+  },
+  {
+   "yaw": 2786.25,
+   "pitch": -30.0,
+   "kind": "transition",
+   "label": "y258.75 p-30 -> y270 p-30 t=0.67",
+   "seg": "SPIRAL UNDER"
+  },
+  {
+   "yaw": 2790.0,
+   "pitch": -30.0,
+   "kind": "cell",
+   "label": "y270 p-30",
+   "seg": "SPIRAL UNDER"
+  },
+  {
+   "yaw": 2793.75,
+   "pitch": -30.0,
+   "kind": "transition",
+   "label": "y270 p-30 -> y281.25 p-30 t=0.33",
+   "seg": "SPIRAL UNDER"
+  },
+  {
+   "yaw": 2797.5,
+   "pitch": -30.0,
+   "kind": "transition",
+   "label": "y270 p-30 -> y281.25 p-30 t=0.67",
+   "seg": "SPIRAL UNDER"
+  },
+  {
+   "yaw": 2801.25,
+   "pitch": -30.0,
+   "kind": "cell",
+   "label": "y281.25 p-30",
+   "seg": "SPIRAL UNDER"
+  },
+  {
+   "yaw": 2805.0,
+   "pitch": -30.0,
+   "kind": "transition",
+   "label": "y281.25 p-30 -> y292.5 p-30 t=0.33",
+   "seg": "SPIRAL UNDER"
+  },
+  {
+   "yaw": 2808.75,
+   "pitch": -30.0,
+   "kind": "transition",
+   "label": "y281.25 p-30 -> y292.5 p-30 t=0.67",
+   "seg": "SPIRAL UNDER"
+  },
+  {
+   "yaw": 2812.5,
+   "pitch": -30.0,
+   "kind": "cell",
+   "label": "y292.5 p-30",
+   "seg": "SPIRAL UNDER"
+  },
+  {
+   "yaw": 2816.25,
+   "pitch": -30.0,
+   "kind": "transition",
+   "label": "y292.5 p-30 -> y303.75 p-30 t=0.33",
+   "seg": "SPIRAL UNDER"
+  },
+  {
+   "yaw": 2820.0,
+   "pitch": -30.0,
+   "kind": "transition",
+   "label": "y292.5 p-30 -> y303.75 p-30 t=0.67",
+   "seg": "SPIRAL UNDER"
+  },
+  {
+   "yaw": 2823.75,
+   "pitch": -30.0,
+   "kind": "cell",
+   "label": "y303.75 p-30",
+   "seg": "SPIRAL UNDER"
+  },
+  {
+   "yaw": 2827.5,
+   "pitch": -30.0,
+   "kind": "transition",
+   "label": "y303.75 p-30 -> y315 p-30 t=0.33",
+   "seg": "SPIRAL UNDER"
+  },
+  {
+   "yaw": 2831.25,
+   "pitch": -30.0,
+   "kind": "transition",
+   "label": "y303.75 p-30 -> y315 p-30 t=0.67",
+   "seg": "SPIRAL UNDER"
+  },
+  {
+   "yaw": 2835.0,
+   "pitch": -30.0,
+   "kind": "cell",
+   "label": "y315 p-30",
+   "seg": "SPIRAL UNDER"
+  },
+  {
+   "yaw": 2838.75,
+   "pitch": -30.0,
+   "kind": "transition",
+   "label": "y315 p-30 -> y326.25 p-30 t=0.33",
+   "seg": "SPIRAL UNDER"
+  },
+  {
+   "yaw": 2842.5,
+   "pitch": -30.0,
+   "kind": "transition",
+   "label": "y315 p-30 -> y326.25 p-30 t=0.67",
+   "seg": "SPIRAL UNDER"
+  },
+  {
+   "yaw": 2846.25,
+   "pitch": -30.0,
+   "kind": "cell",
+   "label": "y326.25 p-30",
+   "seg": "SPIRAL UNDER"
+  },
+  {
+   "yaw": 2850.0,
+   "pitch": -30.0,
+   "kind": "transition",
+   "label": "y326.25 p-30 -> y337.5 p-30 t=0.33",
+   "seg": "SPIRAL UNDER"
+  },
+  {
+   "yaw": 2853.75,
+   "pitch": -30.0,
+   "kind": "transition",
+   "label": "y326.25 p-30 -> y337.5 p-30 t=0.67",
+   "seg": "SPIRAL UNDER"
+  },
+  {
+   "yaw": 2857.5,
+   "pitch": -30.0,
+   "kind": "cell",
+   "label": "y337.5 p-30",
+   "seg": "SPIRAL UNDER"
+  },
+  {
+   "yaw": 2861.25,
+   "pitch": -30.0,
+   "kind": "transition",
+   "label": "y337.5 p-30 -> y348.75 p-30 t=0.33",
+   "seg": "SPIRAL UNDER"
+  },
+  {
+   "yaw": 2865.0,
+   "pitch": -30.0,
+   "kind": "transition",
+   "label": "y337.5 p-30 -> y348.75 p-30 t=0.67",
+   "seg": "SPIRAL UNDER"
+  },
+  {
+   "yaw": 2868.75,
+   "pitch": -30.0,
+   "kind": "cell",
+   "label": "y348.75 p-30",
+   "seg": "SPIRAL UNDER"
+  },
+  {
+   "yaw": 2871.0,
+   "pitch": -33.0,
+   "kind": "transition",
+   "label": "y348.75 p-30 -> y0 p-45 t=0.20",
+   "seg": "SPIRAL UNDER"
+  },
+  {
+   "yaw": 2873.25,
+   "pitch": -36.0,
+   "kind": "transition",
+   "label": "y348.75 p-30 -> y0 p-45 t=0.40",
+   "seg": "SPIRAL UNDER"
+  },
+  {
+   "yaw": 2875.5,
+   "pitch": -39.0,
+   "kind": "transition",
+   "label": "y348.75 p-30 -> y0 p-45 t=0.60",
+   "seg": "SPIRAL UNDER"
+  },
+  {
+   "yaw": 2877.75,
+   "pitch": -42.0,
+   "kind": "transition",
+   "label": "y348.75 p-30 -> y0 p-45 t=0.80",
+   "seg": "SPIRAL UNDER"
+  },
+  {
+   "yaw": 2880.0,
+   "pitch": -45.0,
+   "kind": "cell",
+   "label": "y0 p-45",
+   "seg": "SPIRAL UNDER"
+  },
+  {
+   "yaw": 2883.75,
+   "pitch": -45.0,
+   "kind": "transition",
+   "label": "y0 p-45 -> y11.25 p-45 t=0.33",
+   "seg": "SPIRAL UNDER"
+  },
+  {
+   "yaw": 2887.5,
+   "pitch": -45.0,
+   "kind": "transition",
+   "label": "y0 p-45 -> y11.25 p-45 t=0.67",
+   "seg": "SPIRAL UNDER"
+  },
+  {
+   "yaw": 2891.25,
+   "pitch": -45.0,
+   "kind": "cell",
+   "label": "y11.25 p-45",
+   "seg": "SPIRAL UNDER"
+  },
+  {
+   "yaw": 2895.0,
+   "pitch": -45.0,
+   "kind": "transition",
+   "label": "y11.25 p-45 -> y22.5 p-45 t=0.33",
+   "seg": "SPIRAL UNDER"
+  },
+  {
+   "yaw": 2898.75,
+   "pitch": -45.0,
+   "kind": "transition",
+   "label": "y11.25 p-45 -> y22.5 p-45 t=0.67",
+   "seg": "SPIRAL UNDER"
+  },
+  {
+   "yaw": 2902.5,
+   "pitch": -45.0,
+   "kind": "cell",
+   "label": "y22.5 p-45",
+   "seg": "SPIRAL UNDER"
+  },
+  {
+   "yaw": 2906.25,
+   "pitch": -45.0,
+   "kind": "transition",
+   "label": "y22.5 p-45 -> y33.75 p-45 t=0.33",
+   "seg": "SPIRAL UNDER"
+  },
+  {
+   "yaw": 2910.0,
+   "pitch": -45.0,
+   "kind": "transition",
+   "label": "y22.5 p-45 -> y33.75 p-45 t=0.67",
+   "seg": "SPIRAL UNDER"
+  },
+  {
+   "yaw": 2913.75,
+   "pitch": -45.0,
+   "kind": "cell",
+   "label": "y33.75 p-45",
+   "seg": "SPIRAL UNDER"
+  },
+  {
+   "yaw": 2917.5,
+   "pitch": -45.0,
+   "kind": "transition",
+   "label": "y33.75 p-45 -> y45 p-45 t=0.33",
+   "seg": "SPIRAL UNDER"
+  },
+  {
+   "yaw": 2921.25,
+   "pitch": -45.0,
+   "kind": "transition",
+   "label": "y33.75 p-45 -> y45 p-45 t=0.67",
+   "seg": "SPIRAL UNDER"
+  },
+  {
+   "yaw": 2925.0,
+   "pitch": -45.0,
+   "kind": "cell",
+   "label": "y45 p-45",
+   "seg": "SPIRAL UNDER"
+  },
+  {
+   "yaw": 2928.75,
+   "pitch": -45.0,
+   "kind": "transition",
+   "label": "y45 p-45 -> y56.25 p-45 t=0.33",
+   "seg": "SPIRAL UNDER"
+  },
+  {
+   "yaw": 2932.5,
+   "pitch": -45.0,
+   "kind": "transition",
+   "label": "y45 p-45 -> y56.25 p-45 t=0.67",
+   "seg": "SPIRAL UNDER"
+  },
+  {
+   "yaw": 2936.25,
+   "pitch": -45.0,
+   "kind": "cell",
+   "label": "y56.25 p-45",
+   "seg": "SPIRAL UNDER"
+  },
+  {
+   "yaw": 2940.0,
+   "pitch": -45.0,
+   "kind": "transition",
+   "label": "y56.25 p-45 -> y67.5 p-45 t=0.33",
+   "seg": "SPIRAL UNDER"
+  },
+  {
+   "yaw": 2943.75,
+   "pitch": -45.0,
+   "kind": "transition",
+   "label": "y56.25 p-45 -> y67.5 p-45 t=0.67",
+   "seg": "SPIRAL UNDER"
+  },
+  {
+   "yaw": 2947.5,
+   "pitch": -45.0,
+   "kind": "cell",
+   "label": "y67.5 p-45",
+   "seg": "SPIRAL UNDER"
+  },
+  {
+   "yaw": 2951.25,
+   "pitch": -45.0,
+   "kind": "transition",
+   "label": "y67.5 p-45 -> y78.75 p-45 t=0.33",
+   "seg": "SPIRAL UNDER"
+  },
+  {
+   "yaw": 2955.0,
+   "pitch": -45.0,
+   "kind": "transition",
+   "label": "y67.5 p-45 -> y78.75 p-45 t=0.67",
+   "seg": "SPIRAL UNDER"
+  },
+  {
+   "yaw": 2958.75,
+   "pitch": -45.0,
+   "kind": "cell",
+   "label": "y78.75 p-45",
+   "seg": "SPIRAL UNDER"
+  },
+  {
+   "yaw": 2962.5,
+   "pitch": -45.0,
+   "kind": "transition",
+   "label": "y78.75 p-45 -> y90 p-45 t=0.33",
+   "seg": "SPIRAL UNDER"
+  },
+  {
+   "yaw": 2966.25,
+   "pitch": -45.0,
+   "kind": "transition",
+   "label": "y78.75 p-45 -> y90 p-45 t=0.67",
+   "seg": "SPIRAL UNDER"
+  },
+  {
+   "yaw": 2970.0,
+   "pitch": -45.0,
+   "kind": "cell",
+   "label": "y90 p-45",
+   "seg": "SPIRAL UNDER"
+  },
+  {
+   "yaw": 2973.75,
+   "pitch": -45.0,
+   "kind": "transition",
+   "label": "y90 p-45 -> y101.25 p-45 t=0.33",
+   "seg": "SPIRAL UNDER"
+  },
+  {
+   "yaw": 2977.5,
+   "pitch": -45.0,
+   "kind": "transition",
+   "label": "y90 p-45 -> y101.25 p-45 t=0.67",
+   "seg": "SPIRAL UNDER"
+  },
+  {
+   "yaw": 2981.25,
+   "pitch": -45.0,
+   "kind": "cell",
+   "label": "y101.25 p-45",
+   "seg": "SPIRAL UNDER"
+  },
+  {
+   "yaw": 2985.0,
+   "pitch": -45.0,
+   "kind": "transition",
+   "label": "y101.25 p-45 -> y112.5 p-45 t=0.33",
+   "seg": "SPIRAL UNDER"
+  },
+  {
+   "yaw": 2988.75,
+   "pitch": -45.0,
+   "kind": "transition",
+   "label": "y101.25 p-45 -> y112.5 p-45 t=0.67",
+   "seg": "SPIRAL UNDER"
+  },
+  {
+   "yaw": 2992.5,
+   "pitch": -45.0,
+   "kind": "cell",
+   "label": "y112.5 p-45",
+   "seg": "SPIRAL UNDER"
+  },
+  {
+   "yaw": 2996.25,
+   "pitch": -45.0,
+   "kind": "transition",
+   "label": "y112.5 p-45 -> y123.75 p-45 t=0.33",
+   "seg": "SPIRAL UNDER"
+  },
+  {
+   "yaw": 3000.0,
+   "pitch": -45.0,
+   "kind": "transition",
+   "label": "y112.5 p-45 -> y123.75 p-45 t=0.67",
+   "seg": "SPIRAL UNDER"
+  },
+  {
+   "yaw": 3003.75,
+   "pitch": -45.0,
+   "kind": "cell",
+   "label": "y123.75 p-45",
+   "seg": "SPIRAL UNDER"
+  },
+  {
+   "yaw": 3007.5,
+   "pitch": -45.0,
+   "kind": "transition",
+   "label": "y123.75 p-45 -> y135 p-45 t=0.33",
+   "seg": "SPIRAL UNDER"
+  },
+  {
+   "yaw": 3011.25,
+   "pitch": -45.0,
+   "kind": "transition",
+   "label": "y123.75 p-45 -> y135 p-45 t=0.67",
+   "seg": "SPIRAL UNDER"
+  },
+  {
+   "yaw": 3015.0,
+   "pitch": -45.0,
+   "kind": "cell",
+   "label": "y135 p-45",
+   "seg": "SPIRAL UNDER"
+  },
+  {
+   "yaw": 3018.75,
+   "pitch": -45.0,
+   "kind": "transition",
+   "label": "y135 p-45 -> y146.25 p-45 t=0.33",
+   "seg": "SPIRAL UNDER"
+  },
+  {
+   "yaw": 3022.5,
+   "pitch": -45.0,
+   "kind": "transition",
+   "label": "y135 p-45 -> y146.25 p-45 t=0.67",
+   "seg": "SPIRAL UNDER"
+  },
+  {
+   "yaw": 3026.25,
+   "pitch": -45.0,
+   "kind": "cell",
+   "label": "y146.25 p-45",
+   "seg": "SPIRAL UNDER"
+  },
+  {
+   "yaw": 3030.0,
+   "pitch": -45.0,
+   "kind": "transition",
+   "label": "y146.25 p-45 -> y157.5 p-45 t=0.33",
+   "seg": "SPIRAL UNDER"
+  },
+  {
+   "yaw": 3033.75,
+   "pitch": -45.0,
+   "kind": "transition",
+   "label": "y146.25 p-45 -> y157.5 p-45 t=0.67",
+   "seg": "SPIRAL UNDER"
+  },
+  {
+   "yaw": 3037.5,
+   "pitch": -45.0,
+   "kind": "cell",
+   "label": "y157.5 p-45",
+   "seg": "SPIRAL UNDER"
+  },
+  {
+   "yaw": 3041.25,
+   "pitch": -45.0,
+   "kind": "transition",
+   "label": "y157.5 p-45 -> y168.75 p-45 t=0.33",
+   "seg": "SPIRAL UNDER"
+  },
+  {
+   "yaw": 3045.0,
+   "pitch": -45.0,
+   "kind": "transition",
+   "label": "y157.5 p-45 -> y168.75 p-45 t=0.67",
+   "seg": "SPIRAL UNDER"
+  },
+  {
+   "yaw": 3048.75,
+   "pitch": -45.0,
+   "kind": "cell",
+   "label": "y168.75 p-45",
+   "seg": "SPIRAL UNDER"
+  },
+  {
+   "yaw": 3052.5,
+   "pitch": -45.0,
+   "kind": "transition",
+   "label": "y168.75 p-45 -> y180 p-45 t=0.33",
+   "seg": "SPIRAL UNDER"
+  },
+  {
+   "yaw": 3056.25,
+   "pitch": -45.0,
+   "kind": "transition",
+   "label": "y168.75 p-45 -> y180 p-45 t=0.67",
+   "seg": "SPIRAL UNDER"
+  },
+  {
+   "yaw": 3060.0,
+   "pitch": -45.0,
+   "kind": "cell",
+   "label": "y180 p-45",
+   "seg": "SPIRAL UNDER"
+  },
+  {
+   "yaw": 3063.75,
+   "pitch": -45.0,
+   "kind": "transition",
+   "label": "y180 p-45 -> y191.25 p-45 t=0.33",
+   "seg": "SPIRAL UNDER"
+  },
+  {
+   "yaw": 3067.5,
+   "pitch": -45.0,
+   "kind": "transition",
+   "label": "y180 p-45 -> y191.25 p-45 t=0.67",
+   "seg": "SPIRAL UNDER"
+  },
+  {
+   "yaw": 3071.25,
+   "pitch": -45.0,
+   "kind": "cell",
+   "label": "y191.25 p-45",
+   "seg": "SPIRAL UNDER"
+  },
+  {
+   "yaw": 3075.0,
+   "pitch": -45.0,
+   "kind": "transition",
+   "label": "y191.25 p-45 -> y202.5 p-45 t=0.33",
+   "seg": "SPIRAL UNDER"
+  },
+  {
+   "yaw": 3078.75,
+   "pitch": -45.0,
+   "kind": "transition",
+   "label": "y191.25 p-45 -> y202.5 p-45 t=0.67",
+   "seg": "SPIRAL UNDER"
+  },
+  {
+   "yaw": 3082.5,
+   "pitch": -45.0,
+   "kind": "cell",
+   "label": "y202.5 p-45",
+   "seg": "SPIRAL UNDER"
+  },
+  {
+   "yaw": 3086.25,
+   "pitch": -45.0,
+   "kind": "transition",
+   "label": "y202.5 p-45 -> y213.75 p-45 t=0.33",
+   "seg": "SPIRAL UNDER"
+  },
+  {
+   "yaw": 3090.0,
+   "pitch": -45.0,
+   "kind": "transition",
+   "label": "y202.5 p-45 -> y213.75 p-45 t=0.67",
+   "seg": "SPIRAL UNDER"
+  },
+  {
+   "yaw": 3093.75,
+   "pitch": -45.0,
+   "kind": "cell",
+   "label": "y213.75 p-45",
+   "seg": "SPIRAL UNDER"
+  },
+  {
+   "yaw": 3097.5,
+   "pitch": -45.0,
+   "kind": "transition",
+   "label": "y213.75 p-45 -> y225 p-45 t=0.33",
+   "seg": "SPIRAL UNDER"
+  },
+  {
+   "yaw": 3101.25,
+   "pitch": -45.0,
+   "kind": "transition",
+   "label": "y213.75 p-45 -> y225 p-45 t=0.67",
+   "seg": "SPIRAL UNDER"
+  },
+  {
+   "yaw": 3105.0,
+   "pitch": -45.0,
+   "kind": "cell",
+   "label": "y225 p-45",
+   "seg": "SPIRAL UNDER"
+  },
+  {
+   "yaw": 3108.75,
+   "pitch": -45.0,
+   "kind": "transition",
+   "label": "y225 p-45 -> y236.25 p-45 t=0.33",
+   "seg": "SPIRAL UNDER"
+  },
+  {
+   "yaw": 3112.5,
+   "pitch": -45.0,
+   "kind": "transition",
+   "label": "y225 p-45 -> y236.25 p-45 t=0.67",
+   "seg": "SPIRAL UNDER"
+  },
+  {
+   "yaw": 3116.25,
+   "pitch": -45.0,
+   "kind": "cell",
+   "label": "y236.25 p-45",
+   "seg": "SPIRAL UNDER"
+  },
+  {
+   "yaw": 3120.0,
+   "pitch": -45.0,
+   "kind": "transition",
+   "label": "y236.25 p-45 -> y247.5 p-45 t=0.33",
+   "seg": "SPIRAL UNDER"
+  },
+  {
+   "yaw": 3123.75,
+   "pitch": -45.0,
+   "kind": "transition",
+   "label": "y236.25 p-45 -> y247.5 p-45 t=0.67",
+   "seg": "SPIRAL UNDER"
+  },
+  {
+   "yaw": 3127.5,
+   "pitch": -45.0,
+   "kind": "cell",
+   "label": "y247.5 p-45",
+   "seg": "SPIRAL UNDER"
+  },
+  {
+   "yaw": 3131.25,
+   "pitch": -45.0,
+   "kind": "transition",
+   "label": "y247.5 p-45 -> y258.75 p-45 t=0.33",
+   "seg": "SPIRAL UNDER"
+  },
+  {
+   "yaw": 3135.0,
+   "pitch": -45.0,
+   "kind": "transition",
+   "label": "y247.5 p-45 -> y258.75 p-45 t=0.67",
+   "seg": "SPIRAL UNDER"
+  },
+  {
+   "yaw": 3138.75,
+   "pitch": -45.0,
+   "kind": "cell",
+   "label": "y258.75 p-45",
+   "seg": "SPIRAL UNDER"
+  },
+  {
+   "yaw": 3142.5,
+   "pitch": -45.0,
+   "kind": "transition",
+   "label": "y258.75 p-45 -> y270 p-45 t=0.33",
+   "seg": "SPIRAL UNDER"
+  },
+  {
+   "yaw": 3146.25,
+   "pitch": -45.0,
+   "kind": "transition",
+   "label": "y258.75 p-45 -> y270 p-45 t=0.67",
+   "seg": "SPIRAL UNDER"
+  },
+  {
+   "yaw": 3150.0,
+   "pitch": -45.0,
+   "kind": "cell",
+   "label": "y270 p-45",
+   "seg": "SPIRAL UNDER"
+  },
+  {
+   "yaw": 3153.75,
+   "pitch": -45.0,
+   "kind": "transition",
+   "label": "y270 p-45 -> y281.25 p-45 t=0.33",
+   "seg": "SPIRAL UNDER"
+  },
+  {
+   "yaw": 3157.5,
+   "pitch": -45.0,
+   "kind": "transition",
+   "label": "y270 p-45 -> y281.25 p-45 t=0.67",
+   "seg": "SPIRAL UNDER"
+  },
+  {
+   "yaw": 3161.25,
+   "pitch": -45.0,
+   "kind": "cell",
+   "label": "y281.25 p-45",
+   "seg": "SPIRAL UNDER"
+  },
+  {
+   "yaw": 3165.0,
+   "pitch": -45.0,
+   "kind": "transition",
+   "label": "y281.25 p-45 -> y292.5 p-45 t=0.33",
+   "seg": "SPIRAL UNDER"
+  },
+  {
+   "yaw": 3168.75,
+   "pitch": -45.0,
+   "kind": "transition",
+   "label": "y281.25 p-45 -> y292.5 p-45 t=0.67",
+   "seg": "SPIRAL UNDER"
+  },
+  {
+   "yaw": 3172.5,
+   "pitch": -45.0,
+   "kind": "cell",
+   "label": "y292.5 p-45",
+   "seg": "SPIRAL UNDER"
+  },
+  {
+   "yaw": 3176.25,
+   "pitch": -45.0,
+   "kind": "transition",
+   "label": "y292.5 p-45 -> y303.75 p-45 t=0.33",
+   "seg": "SPIRAL UNDER"
+  },
+  {
+   "yaw": 3180.0,
+   "pitch": -45.0,
+   "kind": "transition",
+   "label": "y292.5 p-45 -> y303.75 p-45 t=0.67",
+   "seg": "SPIRAL UNDER"
+  },
+  {
+   "yaw": 3183.75,
+   "pitch": -45.0,
+   "kind": "cell",
+   "label": "y303.75 p-45",
+   "seg": "SPIRAL UNDER"
+  },
+  {
+   "yaw": 3187.5,
+   "pitch": -45.0,
+   "kind": "transition",
+   "label": "y303.75 p-45 -> y315 p-45 t=0.33",
+   "seg": "SPIRAL UNDER"
+  },
+  {
+   "yaw": 3191.25,
+   "pitch": -45.0,
+   "kind": "transition",
+   "label": "y303.75 p-45 -> y315 p-45 t=0.67",
+   "seg": "SPIRAL UNDER"
+  },
+  {
+   "yaw": 3195.0,
+   "pitch": -45.0,
+   "kind": "cell",
+   "label": "y315 p-45",
+   "seg": "SPIRAL UNDER"
+  },
+  {
+   "yaw": 3198.75,
+   "pitch": -45.0,
+   "kind": "transition",
+   "label": "y315 p-45 -> y326.25 p-45 t=0.33",
+   "seg": "SPIRAL UNDER"
+  },
+  {
+   "yaw": 3202.5,
+   "pitch": -45.0,
+   "kind": "transition",
+   "label": "y315 p-45 -> y326.25 p-45 t=0.67",
+   "seg": "SPIRAL UNDER"
+  },
+  {
+   "yaw": 3206.25,
+   "pitch": -45.0,
+   "kind": "cell",
+   "label": "y326.25 p-45",
+   "seg": "SPIRAL UNDER"
+  },
+  {
+   "yaw": 3210.0,
+   "pitch": -45.0,
+   "kind": "transition",
+   "label": "y326.25 p-45 -> y337.5 p-45 t=0.33",
+   "seg": "SPIRAL UNDER"
+  },
+  {
+   "yaw": 3213.75,
+   "pitch": -45.0,
+   "kind": "transition",
+   "label": "y326.25 p-45 -> y337.5 p-45 t=0.67",
+   "seg": "SPIRAL UNDER"
+  },
+  {
+   "yaw": 3217.5,
+   "pitch": -45.0,
+   "kind": "cell",
+   "label": "y337.5 p-45",
+   "seg": "SPIRAL UNDER"
+  },
+  {
+   "yaw": 3221.25,
+   "pitch": -45.0,
+   "kind": "transition",
+   "label": "y337.5 p-45 -> y348.75 p-45 t=0.33",
+   "seg": "SPIRAL UNDER"
+  },
+  {
+   "yaw": 3225.0,
+   "pitch": -45.0,
+   "kind": "transition",
+   "label": "y337.5 p-45 -> y348.75 p-45 t=0.67",
+   "seg": "SPIRAL UNDER"
+  },
+  {
+   "yaw": 3228.75,
+   "pitch": -45.0,
+   "kind": "cell",
+   "label": "y348.75 p-45",
+   "seg": "SPIRAL UNDER"
+  },
+  {
+   "yaw": 3231.0,
+   "pitch": -48.0,
+   "kind": "transition",
+   "label": "y348.75 p-45 -> y0 p-60 t=0.20",
+   "seg": "SPIRAL UNDER"
+  },
+  {
+   "yaw": 3233.25,
+   "pitch": -51.0,
+   "kind": "transition",
+   "label": "y348.75 p-45 -> y0 p-60 t=0.40",
+   "seg": "SPIRAL UNDER"
+  },
+  {
+   "yaw": 3235.5,
+   "pitch": -54.0,
+   "kind": "transition",
+   "label": "y348.75 p-45 -> y0 p-60 t=0.60",
+   "seg": "SPIRAL UNDER"
+  },
+  {
+   "yaw": 3237.75,
+   "pitch": -57.0,
+   "kind": "transition",
+   "label": "y348.75 p-45 -> y0 p-60 t=0.80",
+   "seg": "SPIRAL UNDER"
+  },
+  {
+   "yaw": 3240.0,
+   "pitch": -60.0,
+   "kind": "cell",
+   "label": "y0 p-60",
+   "seg": "SPIRAL UNDER"
+  },
+  {
+   "yaw": 3243.75,
+   "pitch": -60.0,
+   "kind": "transition",
+   "label": "y0 p-60 -> y11.25 p-60 t=0.33",
+   "seg": "SPIRAL UNDER"
+  },
+  {
+   "yaw": 3247.5,
+   "pitch": -60.0,
+   "kind": "transition",
+   "label": "y0 p-60 -> y11.25 p-60 t=0.67",
+   "seg": "SPIRAL UNDER"
+  },
+  {
+   "yaw": 3251.25,
+   "pitch": -60.0,
+   "kind": "cell",
+   "label": "y11.25 p-60",
+   "seg": "SPIRAL UNDER"
+  },
+  {
+   "yaw": 3255.0,
+   "pitch": -60.0,
+   "kind": "transition",
+   "label": "y11.25 p-60 -> y22.5 p-60 t=0.33",
+   "seg": "SPIRAL UNDER"
+  },
+  {
+   "yaw": 3258.75,
+   "pitch": -60.0,
+   "kind": "transition",
+   "label": "y11.25 p-60 -> y22.5 p-60 t=0.67",
+   "seg": "SPIRAL UNDER"
+  },
+  {
+   "yaw": 3262.5,
+   "pitch": -60.0,
+   "kind": "cell",
+   "label": "y22.5 p-60",
+   "seg": "SPIRAL UNDER"
+  },
+  {
+   "yaw": 3266.25,
+   "pitch": -60.0,
+   "kind": "transition",
+   "label": "y22.5 p-60 -> y33.75 p-60 t=0.33",
+   "seg": "SPIRAL UNDER"
+  },
+  {
+   "yaw": 3270.0,
+   "pitch": -60.0,
+   "kind": "transition",
+   "label": "y22.5 p-60 -> y33.75 p-60 t=0.67",
+   "seg": "SPIRAL UNDER"
+  },
+  {
+   "yaw": 3273.75,
+   "pitch": -60.0,
+   "kind": "cell",
+   "label": "y33.75 p-60",
+   "seg": "SPIRAL UNDER"
+  },
+  {
+   "yaw": 3277.5,
+   "pitch": -60.0,
+   "kind": "transition",
+   "label": "y33.75 p-60 -> y45 p-60 t=0.33",
+   "seg": "SPIRAL UNDER"
+  },
+  {
+   "yaw": 3281.25,
+   "pitch": -60.0,
+   "kind": "transition",
+   "label": "y33.75 p-60 -> y45 p-60 t=0.67",
+   "seg": "SPIRAL UNDER"
+  },
+  {
+   "yaw": 3285.0,
+   "pitch": -60.0,
+   "kind": "cell",
+   "label": "y45 p-60",
+   "seg": "SPIRAL UNDER"
+  },
+  {
+   "yaw": 3288.75,
+   "pitch": -60.0,
+   "kind": "transition",
+   "label": "y45 p-60 -> y56.25 p-60 t=0.33",
+   "seg": "SPIRAL UNDER"
+  },
+  {
+   "yaw": 3292.5,
+   "pitch": -60.0,
+   "kind": "transition",
+   "label": "y45 p-60 -> y56.25 p-60 t=0.67",
+   "seg": "SPIRAL UNDER"
+  },
+  {
+   "yaw": 3296.25,
+   "pitch": -60.0,
+   "kind": "cell",
+   "label": "y56.25 p-60",
+   "seg": "SPIRAL UNDER"
+  },
+  {
+   "yaw": 3300.0,
+   "pitch": -60.0,
+   "kind": "transition",
+   "label": "y56.25 p-60 -> y67.5 p-60 t=0.33",
+   "seg": "SPIRAL UNDER"
+  },
+  {
+   "yaw": 3303.75,
+   "pitch": -60.0,
+   "kind": "transition",
+   "label": "y56.25 p-60 -> y67.5 p-60 t=0.67",
+   "seg": "SPIRAL UNDER"
+  },
+  {
+   "yaw": 3307.5,
+   "pitch": -60.0,
+   "kind": "cell",
+   "label": "y67.5 p-60",
+   "seg": "SPIRAL UNDER"
+  },
+  {
+   "yaw": 3311.25,
+   "pitch": -60.0,
+   "kind": "transition",
+   "label": "y67.5 p-60 -> y78.75 p-60 t=0.33",
+   "seg": "SPIRAL UNDER"
+  },
+  {
+   "yaw": 3315.0,
+   "pitch": -60.0,
+   "kind": "transition",
+   "label": "y67.5 p-60 -> y78.75 p-60 t=0.67",
+   "seg": "SPIRAL UNDER"
+  },
+  {
+   "yaw": 3318.75,
+   "pitch": -60.0,
+   "kind": "cell",
+   "label": "y78.75 p-60",
+   "seg": "SPIRAL UNDER"
+  },
+  {
+   "yaw": 3322.5,
+   "pitch": -60.0,
+   "kind": "transition",
+   "label": "y78.75 p-60 -> y90 p-60 t=0.33",
+   "seg": "SPIRAL UNDER"
+  },
+  {
+   "yaw": 3326.25,
+   "pitch": -60.0,
+   "kind": "transition",
+   "label": "y78.75 p-60 -> y90 p-60 t=0.67",
+   "seg": "SPIRAL UNDER"
+  },
+  {
+   "yaw": 3330.0,
+   "pitch": -60.0,
+   "kind": "cell",
+   "label": "y90 p-60",
+   "seg": "SPIRAL UNDER"
+  },
+  {
+   "yaw": 3333.75,
+   "pitch": -60.0,
+   "kind": "transition",
+   "label": "y90 p-60 -> y101.25 p-60 t=0.33",
+   "seg": "SPIRAL UNDER"
+  },
+  {
+   "yaw": 3337.5,
+   "pitch": -60.0,
+   "kind": "transition",
+   "label": "y90 p-60 -> y101.25 p-60 t=0.67",
+   "seg": "SPIRAL UNDER"
+  },
+  {
+   "yaw": 3341.25,
+   "pitch": -60.0,
+   "kind": "cell",
+   "label": "y101.25 p-60",
+   "seg": "SPIRAL UNDER"
+  },
+  {
+   "yaw": 3345.0,
+   "pitch": -60.0,
+   "kind": "transition",
+   "label": "y101.25 p-60 -> y112.5 p-60 t=0.33",
+   "seg": "SPIRAL UNDER"
+  },
+  {
+   "yaw": 3348.75,
+   "pitch": -60.0,
+   "kind": "transition",
+   "label": "y101.25 p-60 -> y112.5 p-60 t=0.67",
+   "seg": "SPIRAL UNDER"
+  },
+  {
+   "yaw": 3352.5,
+   "pitch": -60.0,
+   "kind": "cell",
+   "label": "y112.5 p-60",
+   "seg": "SPIRAL UNDER"
+  },
+  {
+   "yaw": 3356.25,
+   "pitch": -60.0,
+   "kind": "transition",
+   "label": "y112.5 p-60 -> y123.75 p-60 t=0.33",
+   "seg": "SPIRAL UNDER"
+  },
+  {
+   "yaw": 3360.0,
+   "pitch": -60.0,
+   "kind": "transition",
+   "label": "y112.5 p-60 -> y123.75 p-60 t=0.67",
+   "seg": "SPIRAL UNDER"
+  },
+  {
+   "yaw": 3363.75,
+   "pitch": -60.0,
+   "kind": "cell",
+   "label": "y123.75 p-60",
+   "seg": "SPIRAL UNDER"
+  },
+  {
+   "yaw": 3367.5,
+   "pitch": -60.0,
+   "kind": "transition",
+   "label": "y123.75 p-60 -> y135 p-60 t=0.33",
+   "seg": "SPIRAL UNDER"
+  },
+  {
+   "yaw": 3371.25,
+   "pitch": -60.0,
+   "kind": "transition",
+   "label": "y123.75 p-60 -> y135 p-60 t=0.67",
+   "seg": "SPIRAL UNDER"
+  },
+  {
+   "yaw": 3375.0,
+   "pitch": -60.0,
+   "kind": "cell",
+   "label": "y135 p-60",
+   "seg": "SPIRAL UNDER"
+  },
+  {
+   "yaw": 3378.75,
+   "pitch": -60.0,
+   "kind": "transition",
+   "label": "y135 p-60 -> y146.25 p-60 t=0.33",
+   "seg": "SPIRAL UNDER"
+  },
+  {
+   "yaw": 3382.5,
+   "pitch": -60.0,
+   "kind": "transition",
+   "label": "y135 p-60 -> y146.25 p-60 t=0.67",
+   "seg": "SPIRAL UNDER"
+  },
+  {
+   "yaw": 3386.25,
+   "pitch": -60.0,
+   "kind": "cell",
+   "label": "y146.25 p-60",
+   "seg": "SPIRAL UNDER"
+  },
+  {
+   "yaw": 3390.0,
+   "pitch": -60.0,
+   "kind": "transition",
+   "label": "y146.25 p-60 -> y157.5 p-60 t=0.33",
+   "seg": "SPIRAL UNDER"
+  },
+  {
+   "yaw": 3393.75,
+   "pitch": -60.0,
+   "kind": "transition",
+   "label": "y146.25 p-60 -> y157.5 p-60 t=0.67",
+   "seg": "SPIRAL UNDER"
+  },
+  {
+   "yaw": 3397.5,
+   "pitch": -60.0,
+   "kind": "cell",
+   "label": "y157.5 p-60",
+   "seg": "SPIRAL UNDER"
+  },
+  {
+   "yaw": 3401.25,
+   "pitch": -60.0,
+   "kind": "transition",
+   "label": "y157.5 p-60 -> y168.75 p-60 t=0.33",
+   "seg": "SPIRAL UNDER"
+  },
+  {
+   "yaw": 3405.0,
+   "pitch": -60.0,
+   "kind": "transition",
+   "label": "y157.5 p-60 -> y168.75 p-60 t=0.67",
+   "seg": "SPIRAL UNDER"
+  },
+  {
+   "yaw": 3408.75,
+   "pitch": -60.0,
+   "kind": "cell",
+   "label": "y168.75 p-60",
+   "seg": "SPIRAL UNDER"
+  },
+  {
+   "yaw": 3412.5,
+   "pitch": -60.0,
+   "kind": "transition",
+   "label": "y168.75 p-60 -> y180 p-60 t=0.33",
+   "seg": "SPIRAL UNDER"
+  },
+  {
+   "yaw": 3416.25,
+   "pitch": -60.0,
+   "kind": "transition",
+   "label": "y168.75 p-60 -> y180 p-60 t=0.67",
+   "seg": "SPIRAL UNDER"
+  },
+  {
+   "yaw": 3420.0,
+   "pitch": -60.0,
+   "kind": "cell",
+   "label": "y180 p-60",
+   "seg": "SPIRAL UNDER"
+  },
+  {
+   "yaw": 3423.75,
+   "pitch": -60.0,
+   "kind": "transition",
+   "label": "y180 p-60 -> y191.25 p-60 t=0.33",
+   "seg": "SPIRAL UNDER"
+  },
+  {
+   "yaw": 3427.5,
+   "pitch": -60.0,
+   "kind": "transition",
+   "label": "y180 p-60 -> y191.25 p-60 t=0.67",
+   "seg": "SPIRAL UNDER"
+  },
+  {
+   "yaw": 3431.25,
+   "pitch": -60.0,
+   "kind": "cell",
+   "label": "y191.25 p-60",
+   "seg": "SPIRAL UNDER"
+  },
+  {
+   "yaw": 3435.0,
+   "pitch": -60.0,
+   "kind": "transition",
+   "label": "y191.25 p-60 -> y202.5 p-60 t=0.33",
+   "seg": "SPIRAL UNDER"
+  },
+  {
+   "yaw": 3438.75,
+   "pitch": -60.0,
+   "kind": "transition",
+   "label": "y191.25 p-60 -> y202.5 p-60 t=0.67",
+   "seg": "SPIRAL UNDER"
+  },
+  {
+   "yaw": 3442.5,
+   "pitch": -60.0,
+   "kind": "cell",
+   "label": "y202.5 p-60",
+   "seg": "SPIRAL UNDER"
+  },
+  {
+   "yaw": 3446.25,
+   "pitch": -60.0,
+   "kind": "transition",
+   "label": "y202.5 p-60 -> y213.75 p-60 t=0.33",
+   "seg": "SPIRAL UNDER"
+  },
+  {
+   "yaw": 3450.0,
+   "pitch": -60.0,
+   "kind": "transition",
+   "label": "y202.5 p-60 -> y213.75 p-60 t=0.67",
+   "seg": "SPIRAL UNDER"
+  },
+  {
+   "yaw": 3453.75,
+   "pitch": -60.0,
+   "kind": "cell",
+   "label": "y213.75 p-60",
+   "seg": "SPIRAL UNDER"
+  },
+  {
+   "yaw": 3457.5,
+   "pitch": -60.0,
+   "kind": "transition",
+   "label": "y213.75 p-60 -> y225 p-60 t=0.33",
+   "seg": "SPIRAL UNDER"
+  },
+  {
+   "yaw": 3461.25,
+   "pitch": -60.0,
+   "kind": "transition",
+   "label": "y213.75 p-60 -> y225 p-60 t=0.67",
+   "seg": "SPIRAL UNDER"
+  },
+  {
+   "yaw": 3465.0,
+   "pitch": -60.0,
+   "kind": "cell",
+   "label": "y225 p-60",
+   "seg": "SPIRAL UNDER"
+  },
+  {
+   "yaw": 3468.75,
+   "pitch": -60.0,
+   "kind": "transition",
+   "label": "y225 p-60 -> y236.25 p-60 t=0.33",
+   "seg": "SPIRAL UNDER"
+  },
+  {
+   "yaw": 3472.5,
+   "pitch": -60.0,
+   "kind": "transition",
+   "label": "y225 p-60 -> y236.25 p-60 t=0.67",
+   "seg": "SPIRAL UNDER"
+  },
+  {
+   "yaw": 3476.25,
+   "pitch": -60.0,
+   "kind": "cell",
+   "label": "y236.25 p-60",
+   "seg": "SPIRAL UNDER"
+  },
+  {
+   "yaw": 3480.0,
+   "pitch": -60.0,
+   "kind": "transition",
+   "label": "y236.25 p-60 -> y247.5 p-60 t=0.33",
+   "seg": "SPIRAL UNDER"
+  },
+  {
+   "yaw": 3483.75,
+   "pitch": -60.0,
+   "kind": "transition",
+   "label": "y236.25 p-60 -> y247.5 p-60 t=0.67",
+   "seg": "SPIRAL UNDER"
+  },
+  {
+   "yaw": 3487.5,
+   "pitch": -60.0,
+   "kind": "cell",
+   "label": "y247.5 p-60",
+   "seg": "SPIRAL UNDER"
+  },
+  {
+   "yaw": 3491.25,
+   "pitch": -60.0,
+   "kind": "transition",
+   "label": "y247.5 p-60 -> y258.75 p-60 t=0.33",
+   "seg": "SPIRAL UNDER"
+  },
+  {
+   "yaw": 3495.0,
+   "pitch": -60.0,
+   "kind": "transition",
+   "label": "y247.5 p-60 -> y258.75 p-60 t=0.67",
+   "seg": "SPIRAL UNDER"
+  },
+  {
+   "yaw": 3498.75,
+   "pitch": -60.0,
+   "kind": "cell",
+   "label": "y258.75 p-60",
+   "seg": "SPIRAL UNDER"
+  },
+  {
+   "yaw": 3502.5,
+   "pitch": -60.0,
+   "kind": "transition",
+   "label": "y258.75 p-60 -> y270 p-60 t=0.33",
+   "seg": "SPIRAL UNDER"
+  },
+  {
+   "yaw": 3506.25,
+   "pitch": -60.0,
+   "kind": "transition",
+   "label": "y258.75 p-60 -> y270 p-60 t=0.67",
+   "seg": "SPIRAL UNDER"
+  },
+  {
+   "yaw": 3510.0,
+   "pitch": -60.0,
+   "kind": "cell",
+   "label": "y270 p-60",
+   "seg": "SPIRAL UNDER"
+  },
+  {
+   "yaw": 3513.75,
+   "pitch": -60.0,
+   "kind": "transition",
+   "label": "y270 p-60 -> y281.25 p-60 t=0.33",
+   "seg": "SPIRAL UNDER"
+  },
+  {
+   "yaw": 3517.5,
+   "pitch": -60.0,
+   "kind": "transition",
+   "label": "y270 p-60 -> y281.25 p-60 t=0.67",
+   "seg": "SPIRAL UNDER"
+  },
+  {
+   "yaw": 3521.25,
+   "pitch": -60.0,
+   "kind": "cell",
+   "label": "y281.25 p-60",
+   "seg": "SPIRAL UNDER"
+  },
+  {
+   "yaw": 3525.0,
+   "pitch": -60.0,
+   "kind": "transition",
+   "label": "y281.25 p-60 -> y292.5 p-60 t=0.33",
+   "seg": "SPIRAL UNDER"
+  },
+  {
+   "yaw": 3528.75,
+   "pitch": -60.0,
+   "kind": "transition",
+   "label": "y281.25 p-60 -> y292.5 p-60 t=0.67",
+   "seg": "SPIRAL UNDER"
+  },
+  {
+   "yaw": 3532.5,
+   "pitch": -60.0,
+   "kind": "cell",
+   "label": "y292.5 p-60",
+   "seg": "SPIRAL UNDER"
+  },
+  {
+   "yaw": 3536.25,
+   "pitch": -60.0,
+   "kind": "transition",
+   "label": "y292.5 p-60 -> y303.75 p-60 t=0.33",
+   "seg": "SPIRAL UNDER"
+  },
+  {
+   "yaw": 3540.0,
+   "pitch": -60.0,
+   "kind": "transition",
+   "label": "y292.5 p-60 -> y303.75 p-60 t=0.67",
+   "seg": "SPIRAL UNDER"
+  },
+  {
+   "yaw": 3543.75,
+   "pitch": -60.0,
+   "kind": "cell",
+   "label": "y303.75 p-60",
+   "seg": "SPIRAL UNDER"
+  },
+  {
+   "yaw": 3547.5,
+   "pitch": -60.0,
+   "kind": "transition",
+   "label": "y303.75 p-60 -> y315 p-60 t=0.33",
+   "seg": "SPIRAL UNDER"
+  },
+  {
+   "yaw": 3551.25,
+   "pitch": -60.0,
+   "kind": "transition",
+   "label": "y303.75 p-60 -> y315 p-60 t=0.67",
+   "seg": "SPIRAL UNDER"
+  },
+  {
+   "yaw": 3555.0,
+   "pitch": -60.0,
+   "kind": "cell",
+   "label": "y315 p-60",
+   "seg": "SPIRAL UNDER"
+  },
+  {
+   "yaw": 3558.75,
+   "pitch": -60.0,
+   "kind": "transition",
+   "label": "y315 p-60 -> y326.25 p-60 t=0.33",
+   "seg": "SPIRAL UNDER"
+  },
+  {
+   "yaw": 3562.5,
+   "pitch": -60.0,
+   "kind": "transition",
+   "label": "y315 p-60 -> y326.25 p-60 t=0.67",
+   "seg": "SPIRAL UNDER"
+  },
+  {
+   "yaw": 3566.25,
+   "pitch": -60.0,
+   "kind": "cell",
+   "label": "y326.25 p-60",
+   "seg": "SPIRAL UNDER"
+  },
+  {
+   "yaw": 3570.0,
+   "pitch": -60.0,
+   "kind": "transition",
+   "label": "y326.25 p-60 -> y337.5 p-60 t=0.33",
+   "seg": "SPIRAL UNDER"
+  },
+  {
+   "yaw": 3573.75,
+   "pitch": -60.0,
+   "kind": "transition",
+   "label": "y326.25 p-60 -> y337.5 p-60 t=0.67",
+   "seg": "SPIRAL UNDER"
+  },
+  {
+   "yaw": 3577.5,
+   "pitch": -60.0,
+   "kind": "cell",
+   "label": "y337.5 p-60",
+   "seg": "SPIRAL UNDER"
+  },
+  {
+   "yaw": 3581.25,
+   "pitch": -60.0,
+   "kind": "transition",
+   "label": "y337.5 p-60 -> y348.75 p-60 t=0.33",
+   "seg": "SPIRAL UNDER"
+  },
+  {
+   "yaw": 3585.0,
+   "pitch": -60.0,
+   "kind": "transition",
+   "label": "y337.5 p-60 -> y348.75 p-60 t=0.67",
+   "seg": "SPIRAL UNDER"
+  },
+  {
+   "yaw": 3588.75,
+   "pitch": -60.0,
+   "kind": "cell",
+   "label": "y348.75 p-60",
+   "seg": "SPIRAL UNDER"
+  },
+  {
+   "yaw": 3590.156,
+   "pitch": -62.812,
+   "kind": "transition",
+   "label": "y348.75 p-60 -> y0 p-82.5 t=0.12",
+   "seg": "SPIRAL UNDER"
+  },
+  {
+   "yaw": 3591.562,
+   "pitch": -65.625,
+   "kind": "transition",
+   "label": "y348.75 p-60 -> y0 p-82.5 t=0.25",
+   "seg": "SPIRAL UNDER"
+  },
+  {
+   "yaw": 3592.969,
+   "pitch": -68.438,
+   "kind": "transition",
+   "label": "y348.75 p-60 -> y0 p-82.5 t=0.38",
+   "seg": "SPIRAL UNDER"
+  },
+  {
+   "yaw": 3594.375,
+   "pitch": -71.25,
+   "kind": "transition",
+   "label": "y348.75 p-60 -> y0 p-82.5 t=0.50",
+   "seg": "SPIRAL UNDER"
+  },
+  {
+   "yaw": 3595.781,
+   "pitch": -74.062,
+   "kind": "transition",
+   "label": "y348.75 p-60 -> y0 p-82.5 t=0.62",
+   "seg": "SPIRAL UNDER"
+  },
+  {
+   "yaw": 3597.188,
+   "pitch": -76.875,
+   "kind": "transition",
+   "label": "y348.75 p-60 -> y0 p-82.5 t=0.75",
+   "seg": "SPIRAL UNDER"
+  },
+  {
+   "yaw": 3598.594,
+   "pitch": -79.688,
+   "kind": "transition",
+   "label": "y348.75 p-60 -> y0 p-82.5 t=0.88",
+   "seg": "SPIRAL UNDER"
+  },
+  {
+   "yaw": 3600.0,
+   "pitch": -82.5,
+   "kind": "cell",
+   "label": "y0 p-82.5",
+   "seg": "SPIRAL UNDER"
+  },
+  {
+   "yaw": 3600.0,
+   "pitch": -80.0,
+   "kind": "transition",
+   "label": "y0 p-82.5 -> y0 p-75 t=0.33",
+   "seg": "SPIRAL UNDER"
+  },
+  {
+   "yaw": 3600.0,
+   "pitch": -77.5,
+   "kind": "transition",
+   "label": "y0 p-82.5 -> y0 p-75 t=0.67",
+   "seg": "SPIRAL UNDER"
+  },
+  {
+   "yaw": 3600.0,
+   "pitch": -75.0,
+   "kind": "cell",
+   "label": "y0 p-75",
+   "seg": "SPIRAL UNDER"
+  },
+  {
+   "yaw": 3603.75,
+   "pitch": -75.0,
+   "kind": "transition",
+   "label": "y0 p-75 -> y11.25 p-75 t=0.33",
+   "seg": "SPIRAL UNDER"
+  },
+  {
+   "yaw": 3607.5,
+   "pitch": -75.0,
+   "kind": "transition",
+   "label": "y0 p-75 -> y11.25 p-75 t=0.67",
+   "seg": "SPIRAL UNDER"
+  },
+  {
+   "yaw": 3611.25,
+   "pitch": -75.0,
+   "kind": "cell",
+   "label": "y11.25 p-75",
+   "seg": "SPIRAL UNDER"
+  },
+  {
+   "yaw": 3615.0,
+   "pitch": -75.0,
+   "kind": "transition",
+   "label": "y11.25 p-75 -> y22.5 p-75 t=0.33",
+   "seg": "SPIRAL UNDER"
+  },
+  {
+   "yaw": 3618.75,
+   "pitch": -75.0,
+   "kind": "transition",
+   "label": "y11.25 p-75 -> y22.5 p-75 t=0.67",
+   "seg": "SPIRAL UNDER"
+  },
+  {
+   "yaw": 3622.5,
+   "pitch": -75.0,
+   "kind": "cell",
+   "label": "y22.5 p-75",
+   "seg": "SPIRAL UNDER"
+  },
+  {
+   "yaw": 3626.25,
+   "pitch": -75.0,
+   "kind": "transition",
+   "label": "y22.5 p-75 -> y33.75 p-75 t=0.33",
+   "seg": "SPIRAL UNDER"
+  },
+  {
+   "yaw": 3630.0,
+   "pitch": -75.0,
+   "kind": "transition",
+   "label": "y22.5 p-75 -> y33.75 p-75 t=0.67",
+   "seg": "SPIRAL UNDER"
+  },
+  {
+   "yaw": 3633.75,
+   "pitch": -75.0,
+   "kind": "cell",
+   "label": "y33.75 p-75",
+   "seg": "SPIRAL UNDER"
+  },
+  {
+   "yaw": 3637.5,
+   "pitch": -75.0,
+   "kind": "transition",
+   "label": "y33.75 p-75 -> y45 p-75 t=0.33",
+   "seg": "SPIRAL UNDER"
+  },
+  {
+   "yaw": 3641.25,
+   "pitch": -75.0,
+   "kind": "transition",
+   "label": "y33.75 p-75 -> y45 p-75 t=0.67",
+   "seg": "SPIRAL UNDER"
+  },
+  {
+   "yaw": 3645.0,
+   "pitch": -75.0,
+   "kind": "cell",
+   "label": "y45 p-75",
+   "seg": "SPIRAL UNDER"
+  },
+  {
+   "yaw": 3648.75,
+   "pitch": -75.0,
+   "kind": "transition",
+   "label": "y45 p-75 -> y56.25 p-75 t=0.33",
+   "seg": "SPIRAL UNDER"
+  },
+  {
+   "yaw": 3652.5,
+   "pitch": -75.0,
+   "kind": "transition",
+   "label": "y45 p-75 -> y56.25 p-75 t=0.67",
+   "seg": "SPIRAL UNDER"
+  },
+  {
+   "yaw": 3656.25,
+   "pitch": -75.0,
+   "kind": "cell",
+   "label": "y56.25 p-75",
+   "seg": "SPIRAL UNDER"
+  },
+  {
+   "yaw": 3660.0,
+   "pitch": -75.0,
+   "kind": "transition",
+   "label": "y56.25 p-75 -> y67.5 p-75 t=0.33",
+   "seg": "SPIRAL UNDER"
+  },
+  {
+   "yaw": 3663.75,
+   "pitch": -75.0,
+   "kind": "transition",
+   "label": "y56.25 p-75 -> y67.5 p-75 t=0.67",
+   "seg": "SPIRAL UNDER"
+  },
+  {
+   "yaw": 3667.5,
+   "pitch": -75.0,
+   "kind": "cell",
+   "label": "y67.5 p-75",
+   "seg": "SPIRAL UNDER"
+  },
+  {
+   "yaw": 3671.25,
+   "pitch": -75.0,
+   "kind": "transition",
+   "label": "y67.5 p-75 -> y78.75 p-75 t=0.33",
+   "seg": "SPIRAL UNDER"
+  },
+  {
+   "yaw": 3675.0,
+   "pitch": -75.0,
+   "kind": "transition",
+   "label": "y67.5 p-75 -> y78.75 p-75 t=0.67",
+   "seg": "SPIRAL UNDER"
+  },
+  {
+   "yaw": 3678.75,
+   "pitch": -75.0,
+   "kind": "cell",
+   "label": "y78.75 p-75",
+   "seg": "SPIRAL UNDER"
+  },
+  {
+   "yaw": 3682.5,
+   "pitch": -75.0,
+   "kind": "transition",
+   "label": "y78.75 p-75 -> y90 p-75 t=0.33",
+   "seg": "SPIRAL UNDER"
+  },
+  {
+   "yaw": 3686.25,
+   "pitch": -75.0,
+   "kind": "transition",
+   "label": "y78.75 p-75 -> y90 p-75 t=0.67",
+   "seg": "SPIRAL UNDER"
+  },
+  {
+   "yaw": 3690.0,
+   "pitch": -75.0,
+   "kind": "cell",
+   "label": "y90 p-75",
+   "seg": "SPIRAL UNDER"
+  },
+  {
+   "yaw": 3693.75,
+   "pitch": -75.0,
+   "kind": "transition",
+   "label": "y90 p-75 -> y101.25 p-75 t=0.33",
+   "seg": "SPIRAL UNDER"
+  },
+  {
+   "yaw": 3697.5,
+   "pitch": -75.0,
+   "kind": "transition",
+   "label": "y90 p-75 -> y101.25 p-75 t=0.67",
+   "seg": "SPIRAL UNDER"
+  },
+  {
+   "yaw": 3701.25,
+   "pitch": -75.0,
+   "kind": "cell",
+   "label": "y101.25 p-75",
+   "seg": "SPIRAL UNDER"
+  },
+  {
+   "yaw": 3705.0,
+   "pitch": -75.0,
+   "kind": "transition",
+   "label": "y101.25 p-75 -> y112.5 p-75 t=0.33",
+   "seg": "SPIRAL UNDER"
+  },
+  {
+   "yaw": 3708.75,
+   "pitch": -75.0,
+   "kind": "transition",
+   "label": "y101.25 p-75 -> y112.5 p-75 t=0.67",
+   "seg": "SPIRAL UNDER"
+  },
+  {
+   "yaw": 3712.5,
+   "pitch": -75.0,
+   "kind": "cell",
+   "label": "y112.5 p-75",
+   "seg": "SPIRAL UNDER"
+  },
+  {
+   "yaw": 3715.0,
+   "pitch": -77.5,
+   "kind": "transition",
+   "label": "y112.5 p-75 -> y120 p-82.5 t=0.33",
+   "seg": "SPIRAL UNDER"
+  },
+  {
+   "yaw": 3717.5,
+   "pitch": -80.0,
+   "kind": "transition",
+   "label": "y112.5 p-75 -> y120 p-82.5 t=0.67",
+   "seg": "SPIRAL UNDER"
+  },
+  {
+   "yaw": 3720.0,
+   "pitch": -82.5,
+   "kind": "cell",
+   "label": "y120 p-82.5",
+   "seg": "SPIRAL UNDER"
+  },
+  {
+   "yaw": 3721.25,
+   "pitch": -80.0,
+   "kind": "transition",
+   "label": "y120 p-82.5 -> y123.75 p-75 t=0.33",
+   "seg": "SPIRAL UNDER"
+  },
+  {
+   "yaw": 3722.5,
+   "pitch": -77.5,
+   "kind": "transition",
+   "label": "y120 p-82.5 -> y123.75 p-75 t=0.67",
+   "seg": "SPIRAL UNDER"
+  },
+  {
+   "yaw": 3723.75,
+   "pitch": -75.0,
+   "kind": "cell",
+   "label": "y123.75 p-75",
+   "seg": "SPIRAL UNDER"
+  },
+  {
+   "yaw": 3727.5,
+   "pitch": -75.0,
+   "kind": "transition",
+   "label": "y123.75 p-75 -> y135 p-75 t=0.33",
+   "seg": "SPIRAL UNDER"
+  },
+  {
+   "yaw": 3731.25,
+   "pitch": -75.0,
+   "kind": "transition",
+   "label": "y123.75 p-75 -> y135 p-75 t=0.67",
+   "seg": "SPIRAL UNDER"
+  },
+  {
+   "yaw": 3735.0,
+   "pitch": -75.0,
+   "kind": "cell",
+   "label": "y135 p-75",
+   "seg": "SPIRAL UNDER"
+  },
+  {
+   "yaw": 3738.75,
+   "pitch": -75.0,
+   "kind": "transition",
+   "label": "y135 p-75 -> y146.25 p-75 t=0.33",
+   "seg": "SPIRAL UNDER"
+  },
+  {
+   "yaw": 3742.5,
+   "pitch": -75.0,
+   "kind": "transition",
+   "label": "y135 p-75 -> y146.25 p-75 t=0.67",
+   "seg": "SPIRAL UNDER"
+  },
+  {
+   "yaw": 3746.25,
+   "pitch": -75.0,
+   "kind": "cell",
+   "label": "y146.25 p-75",
+   "seg": "SPIRAL UNDER"
+  },
+  {
+   "yaw": 3750.0,
+   "pitch": -75.0,
+   "kind": "transition",
+   "label": "y146.25 p-75 -> y157.5 p-75 t=0.33",
+   "seg": "SPIRAL UNDER"
+  },
+  {
+   "yaw": 3753.75,
+   "pitch": -75.0,
+   "kind": "transition",
+   "label": "y146.25 p-75 -> y157.5 p-75 t=0.67",
+   "seg": "SPIRAL UNDER"
+  },
+  {
+   "yaw": 3757.5,
+   "pitch": -75.0,
+   "kind": "cell",
+   "label": "y157.5 p-75",
+   "seg": "SPIRAL UNDER"
+  },
+  {
+   "yaw": 3761.25,
+   "pitch": -75.0,
+   "kind": "transition",
+   "label": "y157.5 p-75 -> y168.75 p-75 t=0.33",
+   "seg": "SPIRAL UNDER"
+  },
+  {
+   "yaw": 3765.0,
+   "pitch": -75.0,
+   "kind": "transition",
+   "label": "y157.5 p-75 -> y168.75 p-75 t=0.67",
+   "seg": "SPIRAL UNDER"
+  },
+  {
+   "yaw": 3768.75,
+   "pitch": -75.0,
+   "kind": "cell",
+   "label": "y168.75 p-75",
+   "seg": "SPIRAL UNDER"
+  },
+  {
+   "yaw": 3772.5,
+   "pitch": -75.0,
+   "kind": "transition",
+   "label": "y168.75 p-75 -> y180 p-75 t=0.33",
+   "seg": "SPIRAL UNDER"
+  },
+  {
+   "yaw": 3776.25,
+   "pitch": -75.0,
+   "kind": "transition",
+   "label": "y168.75 p-75 -> y180 p-75 t=0.67",
+   "seg": "SPIRAL UNDER"
+  },
+  {
+   "yaw": 3780.0,
+   "pitch": -75.0,
+   "kind": "cell",
+   "label": "y180 p-75",
+   "seg": "SPIRAL UNDER"
+  },
+  {
+   "yaw": 3783.75,
+   "pitch": -75.0,
+   "kind": "transition",
+   "label": "y180 p-75 -> y191.25 p-75 t=0.33",
+   "seg": "SPIRAL UNDER"
+  },
+  {
+   "yaw": 3787.5,
+   "pitch": -75.0,
+   "kind": "transition",
+   "label": "y180 p-75 -> y191.25 p-75 t=0.67",
+   "seg": "SPIRAL UNDER"
+  },
+  {
+   "yaw": 3791.25,
+   "pitch": -75.0,
+   "kind": "cell",
+   "label": "y191.25 p-75",
+   "seg": "SPIRAL UNDER"
+  },
+  {
+   "yaw": 3795.0,
+   "pitch": -75.0,
+   "kind": "transition",
+   "label": "y191.25 p-75 -> y202.5 p-75 t=0.33",
+   "seg": "SPIRAL UNDER"
+  },
+  {
+   "yaw": 3798.75,
+   "pitch": -75.0,
+   "kind": "transition",
+   "label": "y191.25 p-75 -> y202.5 p-75 t=0.67",
+   "seg": "SPIRAL UNDER"
+  },
+  {
+   "yaw": 3802.5,
+   "pitch": -75.0,
+   "kind": "cell",
+   "label": "y202.5 p-75",
+   "seg": "SPIRAL UNDER"
+  },
+  {
+   "yaw": 3806.25,
+   "pitch": -75.0,
+   "kind": "transition",
+   "label": "y202.5 p-75 -> y213.75 p-75 t=0.33",
+   "seg": "SPIRAL UNDER"
+  },
+  {
+   "yaw": 3810.0,
+   "pitch": -75.0,
+   "kind": "transition",
+   "label": "y202.5 p-75 -> y213.75 p-75 t=0.67",
+   "seg": "SPIRAL UNDER"
+  },
+  {
+   "yaw": 3813.75,
+   "pitch": -75.0,
+   "kind": "cell",
+   "label": "y213.75 p-75",
+   "seg": "SPIRAL UNDER"
+  },
+  {
+   "yaw": 3817.5,
+   "pitch": -75.0,
+   "kind": "transition",
+   "label": "y213.75 p-75 -> y225 p-75 t=0.33",
+   "seg": "SPIRAL UNDER"
+  },
+  {
+   "yaw": 3821.25,
+   "pitch": -75.0,
+   "kind": "transition",
+   "label": "y213.75 p-75 -> y225 p-75 t=0.67",
+   "seg": "SPIRAL UNDER"
+  },
+  {
+   "yaw": 3825.0,
+   "pitch": -75.0,
+   "kind": "cell",
+   "label": "y225 p-75",
+   "seg": "SPIRAL UNDER"
+  },
+  {
+   "yaw": 3828.75,
+   "pitch": -75.0,
+   "kind": "transition",
+   "label": "y225 p-75 -> y236.25 p-75 t=0.33",
+   "seg": "SPIRAL UNDER"
+  },
+  {
+   "yaw": 3832.5,
+   "pitch": -75.0,
+   "kind": "transition",
+   "label": "y225 p-75 -> y236.25 p-75 t=0.67",
+   "seg": "SPIRAL UNDER"
+  },
+  {
+   "yaw": 3836.25,
+   "pitch": -75.0,
+   "kind": "cell",
+   "label": "y236.25 p-75",
+   "seg": "SPIRAL UNDER"
+  },
+  {
+   "yaw": 3837.5,
+   "pitch": -77.5,
+   "kind": "transition",
+   "label": "y236.25 p-75 -> y240 p-82.5 t=0.33",
+   "seg": "SPIRAL UNDER"
+  },
+  {
+   "yaw": 3838.75,
+   "pitch": -80.0,
+   "kind": "transition",
+   "label": "y236.25 p-75 -> y240 p-82.5 t=0.67",
+   "seg": "SPIRAL UNDER"
+  },
+  {
+   "yaw": 3840.0,
+   "pitch": -82.5,
+   "kind": "cell",
+   "label": "y240 p-82.5",
+   "seg": "SPIRAL UNDER"
+  },
+  {
+   "yaw": 3842.5,
+   "pitch": -80.0,
+   "kind": "transition",
+   "label": "y240 p-82.5 -> y247.5 p-75 t=0.33",
+   "seg": "SPIRAL UNDER"
+  },
+  {
+   "yaw": 3845.0,
+   "pitch": -77.5,
+   "kind": "transition",
+   "label": "y240 p-82.5 -> y247.5 p-75 t=0.67",
+   "seg": "SPIRAL UNDER"
+  },
+  {
+   "yaw": 3847.5,
+   "pitch": -75.0,
+   "kind": "cell",
+   "label": "y247.5 p-75",
+   "seg": "SPIRAL UNDER"
+  },
+  {
+   "yaw": 3851.25,
+   "pitch": -75.0,
+   "kind": "transition",
+   "label": "y247.5 p-75 -> y258.75 p-75 t=0.33",
+   "seg": "SPIRAL UNDER"
+  },
+  {
+   "yaw": 3855.0,
+   "pitch": -75.0,
+   "kind": "transition",
+   "label": "y247.5 p-75 -> y258.75 p-75 t=0.67",
+   "seg": "SPIRAL UNDER"
+  },
+  {
+   "yaw": 3858.75,
+   "pitch": -75.0,
+   "kind": "cell",
+   "label": "y258.75 p-75",
+   "seg": "SPIRAL UNDER"
+  },
+  {
+   "yaw": 3862.5,
+   "pitch": -75.0,
+   "kind": "transition",
+   "label": "y258.75 p-75 -> y270 p-75 t=0.33",
+   "seg": "SPIRAL UNDER"
+  },
+  {
+   "yaw": 3866.25,
+   "pitch": -75.0,
+   "kind": "transition",
+   "label": "y258.75 p-75 -> y270 p-75 t=0.67",
+   "seg": "SPIRAL UNDER"
+  },
+  {
+   "yaw": 3870.0,
+   "pitch": -75.0,
+   "kind": "cell",
+   "label": "y270 p-75",
+   "seg": "SPIRAL UNDER"
+  },
+  {
+   "yaw": 3873.75,
+   "pitch": -75.0,
+   "kind": "transition",
+   "label": "y270 p-75 -> y281.25 p-75 t=0.33",
+   "seg": "SPIRAL UNDER"
+  },
+  {
+   "yaw": 3877.5,
+   "pitch": -75.0,
+   "kind": "transition",
+   "label": "y270 p-75 -> y281.25 p-75 t=0.67",
+   "seg": "SPIRAL UNDER"
+  },
+  {
+   "yaw": 3881.25,
+   "pitch": -75.0,
+   "kind": "cell",
+   "label": "y281.25 p-75",
+   "seg": "SPIRAL UNDER"
+  },
+  {
+   "yaw": 3885.0,
+   "pitch": -75.0,
+   "kind": "transition",
+   "label": "y281.25 p-75 -> y292.5 p-75 t=0.33",
+   "seg": "SPIRAL UNDER"
+  },
+  {
+   "yaw": 3888.75,
+   "pitch": -75.0,
+   "kind": "transition",
+   "label": "y281.25 p-75 -> y292.5 p-75 t=0.67",
+   "seg": "SPIRAL UNDER"
+  },
+  {
+   "yaw": 3892.5,
+   "pitch": -75.0,
+   "kind": "cell",
+   "label": "y292.5 p-75",
+   "seg": "SPIRAL UNDER"
+  },
+  {
+   "yaw": 3896.25,
+   "pitch": -75.0,
+   "kind": "transition",
+   "label": "y292.5 p-75 -> y303.75 p-75 t=0.33",
+   "seg": "SPIRAL UNDER"
+  },
+  {
+   "yaw": 3900.0,
+   "pitch": -75.0,
+   "kind": "transition",
+   "label": "y292.5 p-75 -> y303.75 p-75 t=0.67",
+   "seg": "SPIRAL UNDER"
+  },
+  {
+   "yaw": 3903.75,
+   "pitch": -75.0,
+   "kind": "cell",
+   "label": "y303.75 p-75",
+   "seg": "SPIRAL UNDER"
+  },
+  {
+   "yaw": 3907.5,
+   "pitch": -75.0,
+   "kind": "transition",
+   "label": "y303.75 p-75 -> y315 p-75 t=0.33",
+   "seg": "SPIRAL UNDER"
+  },
+  {
+   "yaw": 3911.25,
+   "pitch": -75.0,
+   "kind": "transition",
+   "label": "y303.75 p-75 -> y315 p-75 t=0.67",
+   "seg": "SPIRAL UNDER"
+  },
+  {
+   "yaw": 3915.0,
+   "pitch": -75.0,
+   "kind": "cell",
+   "label": "y315 p-75",
+   "seg": "SPIRAL UNDER"
+  },
+  {
+   "yaw": 3918.75,
+   "pitch": -75.0,
+   "kind": "transition",
+   "label": "y315 p-75 -> y326.25 p-75 t=0.33",
+   "seg": "SPIRAL UNDER"
+  },
+  {
+   "yaw": 3922.5,
+   "pitch": -75.0,
+   "kind": "transition",
+   "label": "y315 p-75 -> y326.25 p-75 t=0.67",
+   "seg": "SPIRAL UNDER"
+  },
+  {
+   "yaw": 3926.25,
+   "pitch": -75.0,
+   "kind": "cell",
+   "label": "y326.25 p-75",
+   "seg": "SPIRAL UNDER"
+  },
+  {
+   "yaw": 3930.0,
+   "pitch": -75.0,
+   "kind": "transition",
+   "label": "y326.25 p-75 -> y337.5 p-75 t=0.33",
+   "seg": "SPIRAL UNDER"
+  },
+  {
+   "yaw": 3933.75,
+   "pitch": -75.0,
+   "kind": "transition",
+   "label": "y326.25 p-75 -> y337.5 p-75 t=0.67",
+   "seg": "SPIRAL UNDER"
+  },
+  {
+   "yaw": 3937.5,
+   "pitch": -75.0,
+   "kind": "cell",
+   "label": "y337.5 p-75",
+   "seg": "SPIRAL UNDER"
+  },
+  {
+   "yaw": 3941.25,
+   "pitch": -75.0,
+   "kind": "transition",
+   "label": "y337.5 p-75 -> y348.75 p-75 t=0.33",
+   "seg": "SPIRAL UNDER"
+  },
+  {
+   "yaw": 3945.0,
+   "pitch": -75.0,
+   "kind": "transition",
+   "label": "y337.5 p-75 -> y348.75 p-75 t=0.67",
+   "seg": "SPIRAL UNDER"
+  },
+  {
+   "yaw": 3948.75,
+   "pitch": -75.0,
+   "kind": "cell",
+   "label": "y348.75 p-75",
+   "seg": "SPIRAL UNDER"
+  },
+  {
+   "yaw": 3948.75,
+   "pitch": -78.0,
+   "kind": "transition",
+   "label": "y348.75 p-75 -> pole-bottom_p-90 t=0.20",
+   "seg": "SPIRAL UNDER"
+  },
+  {
+   "yaw": 3948.75,
+   "pitch": -81.0,
+   "kind": "transition",
+   "label": "y348.75 p-75 -> pole-bottom_p-90 t=0.40",
+   "seg": "SPIRAL UNDER"
+  },
+  {
+   "yaw": 3948.75,
+   "pitch": -84.0,
+   "kind": "transition",
+   "label": "y348.75 p-75 -> pole-bottom_p-90 t=0.60",
+   "seg": "SPIRAL UNDER"
+  },
+  {
+   "yaw": 3948.75,
+   "pitch": -87.0,
+   "kind": "transition",
+   "label": "y348.75 p-75 -> pole-bottom_p-90 t=0.80",
+   "seg": "SPIRAL UNDER"
+  },
+  {
+   "yaw": 3948.75,
+   "pitch": -90.0,
+   "kind": "cell",
+   "label": "pole-bottom_p-90",
+   "seg": "BOTTOM-UP"
+  },
+  {
+   "yaw": 3952.5,
+   "pitch": -89.973,
+   "kind": "return",
+   "label": "return-spiral t=0.010",
+   "seg": "SPIRAL BACK UP"
+  },
+  {
+   "yaw": 3956.25,
+   "pitch": -89.891,
+   "kind": "return",
+   "label": "return-spiral t=0.020",
+   "seg": "SPIRAL BACK UP"
+  },
+  {
+   "yaw": 3960.0,
+   "pitch": -89.757,
+   "kind": "return",
+   "label": "return-spiral t=0.030",
+   "seg": "SPIRAL BACK UP"
+  },
+  {
+   "yaw": 3963.75,
+   "pitch": -89.571,
+   "kind": "return",
+   "label": "return-spiral t=0.040",
+   "seg": "SPIRAL BACK UP"
+  },
+  {
+   "yaw": 3967.5,
+   "pitch": -89.334,
+   "kind": "return",
+   "label": "return-spiral t=0.051",
+   "seg": "SPIRAL BACK UP"
+  },
+  {
+   "yaw": 3971.25,
+   "pitch": -89.048,
+   "kind": "return",
+   "label": "return-spiral t=0.061",
+   "seg": "SPIRAL BACK UP"
+  },
+  {
+   "yaw": 3975.0,
+   "pitch": -88.714,
+   "kind": "return",
+   "label": "return-spiral t=0.071",
+   "seg": "SPIRAL BACK UP"
+  },
+  {
+   "yaw": 3978.75,
+   "pitch": -88.332,
+   "kind": "return",
+   "label": "return-spiral t=0.081",
+   "seg": "SPIRAL BACK UP"
+  },
+  {
+   "yaw": 3982.5,
+   "pitch": -87.904,
+   "kind": "return",
+   "label": "return-spiral t=0.091",
+   "seg": "SPIRAL BACK UP"
+  },
+  {
+   "yaw": 3986.25,
+   "pitch": -87.431,
+   "kind": "return",
+   "label": "return-spiral t=0.101",
+   "seg": "SPIRAL BACK UP"
+  },
+  {
+   "yaw": 3990.0,
+   "pitch": -86.914,
+   "kind": "return",
+   "label": "return-spiral t=0.111",
+   "seg": "SPIRAL BACK UP"
+  },
+  {
+   "yaw": 3993.75,
+   "pitch": -86.354,
+   "kind": "return",
+   "label": "return-spiral t=0.121",
+   "seg": "SPIRAL BACK UP"
+  },
+  {
+   "yaw": 3997.5,
+   "pitch": -85.752,
+   "kind": "return",
+   "label": "return-spiral t=0.131",
+   "seg": "SPIRAL BACK UP"
+  },
+  {
+   "yaw": 4001.25,
+   "pitch": -85.11,
+   "kind": "return",
+   "label": "return-spiral t=0.141",
+   "seg": "SPIRAL BACK UP"
+  },
+  {
+   "yaw": 4005.0,
+   "pitch": -84.428,
+   "kind": "return",
+   "label": "return-spiral t=0.152",
+   "seg": "SPIRAL BACK UP"
+  },
+  {
+   "yaw": 4008.75,
+   "pitch": -83.708,
+   "kind": "return",
+   "label": "return-spiral t=0.162",
+   "seg": "SPIRAL BACK UP"
+  },
+  {
+   "yaw": 4012.5,
+   "pitch": -82.95,
+   "kind": "return",
+   "label": "return-spiral t=0.172",
+   "seg": "SPIRAL BACK UP"
+  },
+  {
+   "yaw": 4016.25,
+   "pitch": -82.156,
+   "kind": "return",
+   "label": "return-spiral t=0.182",
+   "seg": "SPIRAL BACK UP"
+  },
+  {
+   "yaw": 4020.0,
+   "pitch": -81.328,
+   "kind": "return",
+   "label": "return-spiral t=0.192",
+   "seg": "SPIRAL BACK UP"
+  },
+  {
+   "yaw": 4023.75,
+   "pitch": -80.465,
+   "kind": "return",
+   "label": "return-spiral t=0.202",
+   "seg": "SPIRAL BACK UP"
+  },
+  {
+   "yaw": 4027.5,
+   "pitch": -79.569,
+   "kind": "return",
+   "label": "return-spiral t=0.212",
+   "seg": "SPIRAL BACK UP"
+  },
+  {
+   "yaw": 4031.25,
+   "pitch": -78.642,
+   "kind": "return",
+   "label": "return-spiral t=0.222",
+   "seg": "SPIRAL BACK UP"
+  },
+  {
+   "yaw": 4035.0,
+   "pitch": -77.684,
+   "kind": "return",
+   "label": "return-spiral t=0.232",
+   "seg": "SPIRAL BACK UP"
+  },
+  {
+   "yaw": 4038.75,
+   "pitch": -76.697,
+   "kind": "return",
+   "label": "return-spiral t=0.242",
+   "seg": "SPIRAL BACK UP"
+  },
+  {
+   "yaw": 4042.5,
+   "pitch": -75.681,
+   "kind": "return",
+   "label": "return-spiral t=0.253",
+   "seg": "SPIRAL BACK UP"
+  },
+  {
+   "yaw": 4046.25,
+   "pitch": -74.638,
+   "kind": "return",
+   "label": "return-spiral t=0.263",
+   "seg": "SPIRAL BACK UP"
+  },
+  {
+   "yaw": 4050.0,
+   "pitch": -73.569,
+   "kind": "return",
+   "label": "return-spiral t=0.273",
+   "seg": "SPIRAL BACK UP"
+  },
+  {
+   "yaw": 4053.75,
+   "pitch": -72.475,
+   "kind": "return",
+   "label": "return-spiral t=0.283",
+   "seg": "SPIRAL BACK UP"
+  },
+  {
+   "yaw": 4057.5,
+   "pitch": -71.356,
+   "kind": "return",
+   "label": "return-spiral t=0.293",
+   "seg": "SPIRAL BACK UP"
+  },
+  {
+   "yaw": 4061.25,
+   "pitch": -70.215,
+   "kind": "return",
+   "label": "return-spiral t=0.303",
+   "seg": "SPIRAL BACK UP"
+  },
+  {
+   "yaw": 4065.0,
+   "pitch": -69.053,
+   "kind": "return",
+   "label": "return-spiral t=0.313",
+   "seg": "SPIRAL BACK UP"
+  },
+  {
+   "yaw": 4068.75,
+   "pitch": -67.869,
+   "kind": "return",
+   "label": "return-spiral t=0.323",
+   "seg": "SPIRAL BACK UP"
+  },
+  {
+   "yaw": 4072.5,
+   "pitch": -66.667,
+   "kind": "return",
+   "label": "return-spiral t=0.333",
+   "seg": "SPIRAL BACK UP"
+  },
+  {
+   "yaw": 4076.25,
+   "pitch": -65.446,
+   "kind": "return",
+   "label": "return-spiral t=0.343",
+   "seg": "SPIRAL BACK UP"
+  },
+  {
+   "yaw": 4080.0,
+   "pitch": -64.207,
+   "kind": "return",
+   "label": "return-spiral t=0.354",
+   "seg": "SPIRAL BACK UP"
+  },
+  {
+   "yaw": 4083.75,
+   "pitch": -62.953,
+   "kind": "return",
+   "label": "return-spiral t=0.364",
+   "seg": "SPIRAL BACK UP"
+  },
+  {
+   "yaw": 4087.5,
+   "pitch": -61.683,
+   "kind": "return",
+   "label": "return-spiral t=0.374",
+   "seg": "SPIRAL BACK UP"
+  },
+  {
+   "yaw": 4091.25,
+   "pitch": -60.4,
+   "kind": "return",
+   "label": "return-spiral t=0.384",
+   "seg": "SPIRAL BACK UP"
+  },
+  {
+   "yaw": 4095.0,
+   "pitch": -59.103,
+   "kind": "return",
+   "label": "return-spiral t=0.394",
+   "seg": "SPIRAL BACK UP"
+  },
+  {
+   "yaw": 4098.75,
+   "pitch": -57.795,
+   "kind": "return",
+   "label": "return-spiral t=0.404",
+   "seg": "SPIRAL BACK UP"
+  },
+  {
+   "yaw": 4102.5,
+   "pitch": -56.477,
+   "kind": "return",
+   "label": "return-spiral t=0.414",
+   "seg": "SPIRAL BACK UP"
+  },
+  {
+   "yaw": 4106.25,
+   "pitch": -55.149,
+   "kind": "return",
+   "label": "return-spiral t=0.424",
+   "seg": "SPIRAL BACK UP"
+  },
+  {
+   "yaw": 4110.0,
+   "pitch": -53.813,
+   "kind": "return",
+   "label": "return-spiral t=0.434",
+   "seg": "SPIRAL BACK UP"
+  },
+  {
+   "yaw": 4113.75,
+   "pitch": -52.469,
+   "kind": "return",
+   "label": "return-spiral t=0.444",
+   "seg": "SPIRAL BACK UP"
+  },
+  {
+   "yaw": 4117.5,
+   "pitch": -51.119,
+   "kind": "return",
+   "label": "return-spiral t=0.455",
+   "seg": "SPIRAL BACK UP"
+  },
+  {
+   "yaw": 4121.25,
+   "pitch": -49.765,
+   "kind": "return",
+   "label": "return-spiral t=0.465",
+   "seg": "SPIRAL BACK UP"
+  },
+  {
+   "yaw": 4125.0,
+   "pitch": -48.406,
+   "kind": "return",
+   "label": "return-spiral t=0.475",
+   "seg": "SPIRAL BACK UP"
+  },
+  {
+   "yaw": 4128.75,
+   "pitch": -47.045,
+   "kind": "return",
+   "label": "return-spiral t=0.485",
+   "seg": "SPIRAL BACK UP"
+  },
+  {
+   "yaw": 4132.5,
+   "pitch": -45.682,
+   "kind": "return",
+   "label": "return-spiral t=0.495",
+   "seg": "SPIRAL BACK UP"
+  },
+  {
+   "yaw": 4136.25,
+   "pitch": -44.318,
+   "kind": "return",
+   "label": "return-spiral t=0.505",
+   "seg": "SPIRAL BACK UP"
+  },
+  {
+   "yaw": 4140.0,
+   "pitch": -42.955,
+   "kind": "return",
+   "label": "return-spiral t=0.515",
+   "seg": "SPIRAL BACK UP"
+  },
+  {
+   "yaw": 4143.75,
+   "pitch": -41.594,
+   "kind": "return",
+   "label": "return-spiral t=0.525",
+   "seg": "SPIRAL BACK UP"
+  },
+  {
+   "yaw": 4147.5,
+   "pitch": -40.235,
+   "kind": "return",
+   "label": "return-spiral t=0.535",
+   "seg": "SPIRAL BACK UP"
+  },
+  {
+   "yaw": 4151.25,
+   "pitch": -38.881,
+   "kind": "return",
+   "label": "return-spiral t=0.545",
+   "seg": "SPIRAL BACK UP"
+  },
+  {
+   "yaw": 4155.0,
+   "pitch": -37.531,
+   "kind": "return",
+   "label": "return-spiral t=0.556",
+   "seg": "SPIRAL BACK UP"
+  },
+  {
+   "yaw": 4158.75,
+   "pitch": -36.187,
+   "kind": "return",
+   "label": "return-spiral t=0.566",
+   "seg": "SPIRAL BACK UP"
+  },
+  {
+   "yaw": 4162.5,
+   "pitch": -34.851,
+   "kind": "return",
+   "label": "return-spiral t=0.576",
+   "seg": "SPIRAL BACK UP"
+  },
+  {
+   "yaw": 4166.25,
+   "pitch": -33.523,
+   "kind": "return",
+   "label": "return-spiral t=0.586",
+   "seg": "SPIRAL BACK UP"
+  },
+  {
+   "yaw": 4170.0,
+   "pitch": -32.205,
+   "kind": "return",
+   "label": "return-spiral t=0.596",
+   "seg": "SPIRAL BACK UP"
+  },
+  {
+   "yaw": 4173.75,
+   "pitch": -30.897,
+   "kind": "return",
+   "label": "return-spiral t=0.606",
+   "seg": "SPIRAL BACK UP"
+  },
+  {
+   "yaw": 4177.5,
+   "pitch": -29.6,
+   "kind": "return",
+   "label": "return-spiral t=0.616",
+   "seg": "SPIRAL BACK UP"
+  },
+  {
+   "yaw": 4181.25,
+   "pitch": -28.317,
+   "kind": "return",
+   "label": "return-spiral t=0.626",
+   "seg": "SPIRAL BACK UP"
+  },
+  {
+   "yaw": 4185.0,
+   "pitch": -27.047,
+   "kind": "return",
+   "label": "return-spiral t=0.636",
+   "seg": "SPIRAL BACK UP"
+  },
+  {
+   "yaw": 4188.75,
+   "pitch": -25.793,
+   "kind": "return",
+   "label": "return-spiral t=0.646",
+   "seg": "SPIRAL BACK UP"
+  },
+  {
+   "yaw": 4192.5,
+   "pitch": -24.554,
+   "kind": "return",
+   "label": "return-spiral t=0.657",
+   "seg": "SPIRAL BACK UP"
+  },
+  {
+   "yaw": 4196.25,
+   "pitch": -23.333,
+   "kind": "return",
+   "label": "return-spiral t=0.667",
+   "seg": "SPIRAL BACK UP"
+  },
+  {
+   "yaw": 4200.0,
+   "pitch": -22.131,
+   "kind": "return",
+   "label": "return-spiral t=0.677",
+   "seg": "SPIRAL BACK UP"
+  },
+  {
+   "yaw": 4203.75,
+   "pitch": -20.947,
+   "kind": "return",
+   "label": "return-spiral t=0.687",
+   "seg": "SPIRAL BACK UP"
+  },
+  {
+   "yaw": 4207.5,
+   "pitch": -19.785,
+   "kind": "return",
+   "label": "return-spiral t=0.697",
+   "seg": "SPIRAL BACK UP"
+  },
+  {
+   "yaw": 4211.25,
+   "pitch": -18.644,
+   "kind": "return",
+   "label": "return-spiral t=0.707",
+   "seg": "SPIRAL BACK UP"
+  },
+  {
+   "yaw": 4215.0,
+   "pitch": -17.525,
+   "kind": "return",
+   "label": "return-spiral t=0.717",
+   "seg": "SPIRAL BACK UP"
+  },
+  {
+   "yaw": 4218.75,
+   "pitch": -16.431,
+   "kind": "return",
+   "label": "return-spiral t=0.727",
+   "seg": "SPIRAL BACK UP"
+  },
+  {
+   "yaw": 4222.5,
+   "pitch": -15.362,
+   "kind": "return",
+   "label": "return-spiral t=0.737",
+   "seg": "SPIRAL BACK UP"
+  },
+  {
+   "yaw": 4226.25,
+   "pitch": -14.319,
+   "kind": "return",
+   "label": "return-spiral t=0.747",
+   "seg": "SPIRAL BACK UP"
+  },
+  {
+   "yaw": 4230.0,
+   "pitch": -13.303,
+   "kind": "return",
+   "label": "return-spiral t=0.758",
+   "seg": "SPIRAL BACK UP"
+  },
+  {
+   "yaw": 4233.75,
+   "pitch": -12.316,
+   "kind": "return",
+   "label": "return-spiral t=0.768",
+   "seg": "SPIRAL BACK UP"
+  },
+  {
+   "yaw": 4237.5,
+   "pitch": -11.358,
+   "kind": "return",
+   "label": "return-spiral t=0.778",
+   "seg": "SPIRAL BACK UP"
+  },
+  {
+   "yaw": 4241.25,
+   "pitch": -10.431,
+   "kind": "return",
+   "label": "return-spiral t=0.788",
+   "seg": "SPIRAL BACK UP"
+  },
+  {
+   "yaw": 4245.0,
+   "pitch": -9.535,
+   "kind": "return",
+   "label": "return-spiral t=0.798",
+   "seg": "SPIRAL BACK UP"
+  },
+  {
+   "yaw": 4248.75,
+   "pitch": -8.672,
+   "kind": "return",
+   "label": "return-spiral t=0.808",
+   "seg": "SPIRAL BACK UP"
+  },
+  {
+   "yaw": 4252.5,
+   "pitch": -7.844,
+   "kind": "return",
+   "label": "return-spiral t=0.818",
+   "seg": "SPIRAL BACK UP"
+  },
+  {
+   "yaw": 4256.25,
+   "pitch": -7.05,
+   "kind": "return",
+   "label": "return-spiral t=0.828",
+   "seg": "SPIRAL BACK UP"
+  },
+  {
+   "yaw": 4260.0,
+   "pitch": -6.292,
+   "kind": "return",
+   "label": "return-spiral t=0.838",
+   "seg": "SPIRAL BACK UP"
+  },
+  {
+   "yaw": 4263.75,
+   "pitch": -5.572,
+   "kind": "return",
+   "label": "return-spiral t=0.848",
+   "seg": "SPIRAL BACK UP"
+  },
+  {
+   "yaw": 4267.5,
+   "pitch": -4.89,
+   "kind": "return",
+   "label": "return-spiral t=0.859",
+   "seg": "SPIRAL BACK UP"
+  },
+  {
+   "yaw": 4271.25,
+   "pitch": -4.248,
+   "kind": "return",
+   "label": "return-spiral t=0.869",
+   "seg": "SPIRAL BACK UP"
+  },
+  {
+   "yaw": 4275.0,
+   "pitch": -3.646,
+   "kind": "return",
+   "label": "return-spiral t=0.879",
+   "seg": "SPIRAL BACK UP"
+  },
+  {
+   "yaw": 4278.75,
+   "pitch": -3.086,
+   "kind": "return",
+   "label": "return-spiral t=0.889",
+   "seg": "SPIRAL BACK UP"
+  },
+  {
+   "yaw": 4282.5,
+   "pitch": -2.569,
+   "kind": "return",
+   "label": "return-spiral t=0.899",
+   "seg": "SPIRAL BACK UP"
+  },
+  {
+   "yaw": 4286.25,
+   "pitch": -2.096,
+   "kind": "return",
+   "label": "return-spiral t=0.909",
+   "seg": "SPIRAL BACK UP"
+  },
+  {
+   "yaw": 4290.0,
+   "pitch": -1.668,
+   "kind": "return",
+   "label": "return-spiral t=0.919",
+   "seg": "SPIRAL BACK UP"
+  },
+  {
+   "yaw": 4293.75,
+   "pitch": -1.286,
+   "kind": "return",
+   "label": "return-spiral t=0.929",
+   "seg": "SPIRAL BACK UP"
+  },
+  {
+   "yaw": 4297.5,
+   "pitch": -0.952,
+   "kind": "return",
+   "label": "return-spiral t=0.939",
+   "seg": "SPIRAL BACK UP"
+  },
+  {
+   "yaw": 4301.25,
+   "pitch": -0.666,
+   "kind": "return",
+   "label": "return-spiral t=0.949",
+   "seg": "SPIRAL BACK UP"
+  },
+  {
+   "yaw": 4305.0,
+   "pitch": -0.429,
+   "kind": "return",
+   "label": "return-spiral t=0.960",
+   "seg": "SPIRAL BACK UP"
+  },
+  {
+   "yaw": 4308.75,
+   "pitch": -0.243,
+   "kind": "return",
+   "label": "return-spiral t=0.970",
+   "seg": "SPIRAL BACK UP"
+  },
+  {
+   "yaw": 4312.5,
+   "pitch": -0.109,
+   "kind": "return",
+   "label": "return-spiral t=0.980",
+   "seg": "SPIRAL BACK UP"
+  },
+  {
+   "yaw": 4316.25,
+   "pitch": -0.027,
+   "kind": "return",
+   "label": "return-spiral t=0.990",
+   "seg": "SPIRAL BACK UP"
+  },
+  {
+   "yaw": 4320.0,
+   "pitch": 0.0,
+   "kind": "return",
+   "label": "return-spiral t=1.000",
+   "seg": "SPIRAL BACK UP"
+  }
+ ]
+}
