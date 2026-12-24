@@ -73,7 +73,22 @@ Full studies: `docs/SUPERIOR-TURBINATE-*.md` and `docs/TV-SHOW-METHOD-STUDY.md` 
 
 ---
 
-## 6. ALL FIVE SIDE BY SIDE
+## 5b. Mob Psycho 100 (Bones) — SIXTH INFLUENCE, added by owner 2026-12-24
+
+Owner: the Mob exorcism spiral scene is really close to Cape's goal (full pitch+yaw
+sphere, 2D rig feels 3D while staying 2D) with fewer angles than Cape will have; add
+Mob Psycho to the inspiration list and learn its studio/effects/camera methods.
+Full study: `production/orbit-rig-v3/MOB-PSYCHO-INSPIRATION-DEC24.md`.
+- **[fact]** Bones, dir. Yuzuru Tachikawa (chief S3) / Takahiro Hasui (S3), character
+  design Yoshimichi Kameda, art Ryō Kōno, photography Mayuko Furumoto; no-CG rough-line
+  house style S1, paint-on-glass (Miyo Sato), sand, holographic ghost comp, impact
+  frames/Yutapon cubes (Yutaka Nakamura), star-animator cuts (Hakuyu Go S2 ep.5).
+- **[analogy] Cape Jones takes:** camera swept by the power (spiral/orbit choreography
+  for the all-360 drone path), effects-as-emotion (ragged-line ladder, aura, impact
+  frames, debris), mixed-media cuts that mean something, restraint-vs-eruption timing.
+  Scope limit: camera/effects/timing/mixed-media method only — not design or canon.
+
+## 6. ALL FIVE SIDE BY SIDE (+ Mob Psycho, §5b)
 
 | | Metalocalypse | Aqua Teen | Gumball | JoJo (David Production) | $UPEREGO |
 |---|---|---|---|---|---|

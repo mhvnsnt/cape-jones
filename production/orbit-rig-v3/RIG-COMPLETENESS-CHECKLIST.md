@@ -61,4 +61,11 @@ Status: **DONE** = built+gate-passed · **OWED** = build work remaining · **VER
 - [x] DONE Held-pose/abrupt swap capability (frame labels + snap easing); mixed-media comp spec
 - [ ] OWED Smear/impact frames depth, live-action/photo background comp integration, deliberate off-model extremes library
 
+## I. Mob Psycho 100 influence (owner-added Dec 24 — MOB-PSYCHO-INSPIRATION-DEC24.md)
+- [x] DONE Inspiration study: Bones/staff/methods, spiral-orbit camera, effects, sources; sixth influence in docs/influences/INFLUENCES-STUDY.md §5b
+- [ ] OWED Solidity-under-rotation neighbor-strip criterion explicit in gate docs; spiral-arc foreshortening trick keys; ragged-line emotion overlay ladder (verdict first)
+- [ ] OWED Drone path choreography standard: swept-camera spiral, obstruction/impact beat, all-360 frame manifest (video lane owns current cut)
+- [ ] OWED Effects bank: attachable aura + scribble arcs, impact-frame set, geometric debris cycle, paint-on-glass/sand mixed-media kit, smear depth + restraint/eruption timing preset
+- [ ] OWED Comp: layered-2D parallax zoom preset, holographic spirit preset (comp only, palette lock stands); IS-standard/gate item wording = owner verdict
+
 — Muse Cape
