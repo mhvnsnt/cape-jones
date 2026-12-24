@@ -1,0 +1,74 @@
+{
+ "row": "p-15 front intermediate pitch, y0/y11.25/y22.5",
+ "method": "generated-drawn one at a time, identity-locked same-yaw p0/p-30 neighbors, magenta flood key, palette-locked (90,30,90), uniform registration to interp height/top, NO warp/composite",
+ "presentation": "pitch strip p0->p-15->p-30 per yaw + individual proofs; sheet/manifest left to parent",
+ "cells": [
+  {
+   "id": "y0 p-15",
+   "layman": "straight front, halfway low-angle pitch",
+   "file": "assets/cells354-drawn/pm15-front/cell-y0_0_p-15.png",
+   "neighbors_above_below": [
+    "assets/cells354-spherical/cells/cell-y0_0_p+0.png",
+    "assets/cells354-spherical/cells/cell-y0_0_p-30.png"
+   ],
+   "size": [
+    800,
+    1200
+   ],
+   "sha256": "c296707e80e99bd625d7f0aaa8505dd9e0185478abe39ccb12999192650500e9"
+  },
+  {
+   "id": "y11.25 p-15",
+   "layman": "nearly straight front, slight turn, halfway pitch",
+   "file": "assets/cells354-drawn/pm15-front/cell-y11_25_p-15.png",
+   "neighbors_above_below": [
+    "assets/cells354-drawn/p0-front-right/cell-y11_25_p+0.png",
+    "assets/cells354-drawn/pm30-front-right/cell-y11_25_p-30.png"
+   ],
+   "size": [
+    800,
+    1200
+   ],
+   "sha256": "cc829dfb78877e15c5ceff3789486bc4cb91a34ee045210cdf6bde77418b922b"
+  },
+  {
+   "id": "y22.5 p-15",
+   "layman": "halfway front to front-right, halfway pitch",
+   "file": "assets/cells354-drawn/pm15-front/cell-y22_5_p-15.png",
+   "neighbors_above_below": [
+    "assets/cells354-drawn/p0-front-right/cell-y22_5_p+0.png",
+    "assets/cells354-drawn/pm30-front-right/cell-y22_5_p-30.png"
+   ],
+   "size": [
+    800,
+    1200
+   ],
+   "sha256": "c0ca303ff1dc5591255b53bad561b843f24f83296c79cbdc70307859b24ae00a"
+  }
+ ],
+ "ahash16_pitch_neighbor_dist": {
+  "y0": {
+   "p0_vs_p-15": 41,
+   "p-15_vs_p-30": 27,
+   "p0_vs_p-30": 64
+  },
+  "y11.25": {
+   "p0_vs_p-15": 31,
+   "p-15_vs_p-30": 40,
+   "p0_vs_p-30": 65
+  },
+  "y22.5": {
+   "p0_vs_p-15": 39,
+   "p-15_vs_p-30": 33,
+   "p0_vs_p-30": 52
+  }
+ },
+ "ahash16_yaw_pairwise_dist": {
+  "y0 vs y11.25": 16,
+  "y0 vs y22.5": 27,
+  "y11.25 vs y22.5": 25
+ },
+ "neighbor_identical": 0,
+ "signed": "\u2014 Muse Cape",
+ "generation_note": "Generated ONE AT A TIME serially (8 calls, 3 kept + 5 rejected in raw/rejected/), identity-locked same-yaw p0/p-30 neighbors (y0 spherical anchors; y11.25/y22.5 drawn front-right cells; y11.25/y22.5 kept takes used edit-first-image p0 phrasing). Rejected: y0 2380af12 p-30-like, y11.25 36a22fa1+59bf2cd0 yaw overshoot, y22.5 5345f348 p0-like + b208a89c yaw overshoot. FLAG y22.5 p-30 anchor itself is side-flipped vs p0 anchor (near side viewer-right vs viewer-left); new cell keeps p0 turn direction, owner verdict. No overloads; 3/3 landed, pending owner verdict."
+}
