@@ -179,6 +179,27 @@ def gate_file(path, lane=None):
                   f"semi-transparent purple px={semi} (magenta keyer alpha-eat; anchors 0)")
         else:
             check(f"{name}:palette-lock-cowl", False, "no purple cowl px found")
+    # eye/mask purple blotch (Dec24): drawn in-betweens from generation sheets
+    # had purple blotches across mask/eye line from key+resample+palette
+    # correction amplifying sheet texture (ib median cowl speckle 0.055 vs
+    # keys 0.019). OWNER LAW: generated images/alphas arrive clean; our
+    # post-processing introduces defects — minimal processing, preserve
+    # originals, diff audit per cell, processing altering eyes/mask/alpha
+    # outside its target = FAIL; prefer redraw/re-key over corrective stacks.
+    if decl.get("source") == "drawn-inbetween-sheet":
+        from scipy import ndimage as _ndi
+        r,g,b = rgb[:,:,0],rgb[:,:,1],rgb[:,:,2]
+        purple=(alpha>200)&(r>g+15)&(b>g+15)&(r<180)&(b<180)&(r>40)
+        lab,n=_ndi.label(purple)
+        sp=0.0
+        if n:
+            sizes=_ndi.sum(purple,lab,range(1,n+1)); order=np.argsort(-sizes)+1
+            comp=_ndi.binary_erosion(np.isin(lab,order[:2]),iterations=3)
+            if comp.sum()>=500:
+                rr=r.astype(float); d=np.abs(rr-np.roll(rr,2,axis=1))+np.abs(rr-np.roll(rr,2,axis=0))
+                sp=float((d[comp]>35).mean())
+        check(f"{name}:eye-mask-purple-blotch", sp<=0.06,
+              f"cowl speckle={sp:.4f} (blotch defect >0.06, keys median 0.019, fixed ib ~0.01)")
     # spherical-progression: 354 sheets must declare audit; neighbor repeats FAIL
     if decl.get("spherical_audit"):
         au=load(decl["spherical_audit"])
