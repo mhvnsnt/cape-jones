@@ -1,0 +1,281 @@
+{
+ "row": "p+45 front-left (pitch halfway between same-yaw p+60/p+30)",
+ "method": "generated-drawn one at a time serially, identity-locked to same-yaw p+60/p+30 neighbors, magenta flood key, palette-locked (90,30,90), scale-interp lock, NO warp/composite/transform/sheet/git",
+ "presentation": "strip per yaw p+60|p+45 NEW|p+30 + individual proofs",
+ "cells": [
+  {
+   "id": "y270 p+60",
+   "layman": "same-yaw steep neighbor",
+   "file": "assets/cells354-spherical/cells/cell-y270_0_p+60.png",
+   "size": [
+    800,
+    1200
+   ],
+   "sha256": "356f3e179438f1fb13572cbdafff3d8c026d812d925a571e4467025dabc089fb"
+  },
+  {
+   "id": "y270 p+45 NEW",
+   "layman": "exact left profile facing left, one all-white eye, cape behind right, +45 high angle",
+   "file": "assets/cells354-drawn/p45-front-left/cell-y270_0_p+45.png",
+   "size": [
+    800,
+    1200
+   ],
+   "sha256": "1353afd998b9e29821f62003e049f6d78e9d8a97ff36b71a3081515d1987daac"
+  },
+  {
+   "id": "y270 p+30",
+   "layman": "same-yaw slight neighbor",
+   "file": "assets/cells354-spherical/cells/cell-y270_0_p+30.png",
+   "size": [
+    800,
+    1200
+   ],
+   "sha256": "e5ccb29fb2f3f60e3b3dfb4e96297c88649273371742cfddde4ba6579203958b"
+  },
+  {
+   "id": "y281.25 p+60",
+   "layman": "same-yaw steep neighbor",
+   "file": "assets/cells354-drawn/p60-front-left/cell-y281_25_p+60.png",
+   "size": [
+    800,
+    1200
+   ],
+   "sha256": "82f2be7f11612838bc1ab30ac4a312a8b3e501e8207b02d2eea4bb9c91448a77"
+  },
+  {
+   "id": "y281.25 p+45 NEW",
+   "layman": "just past left profile toward front-left, slight turn to viewer, emblem sliver, +45 high angle",
+   "file": "assets/cells354-drawn/p45-front-left/cell-y281_25_p+45.png",
+   "size": [
+    800,
+    1200
+   ],
+   "sha256": "ddc21fd2719fa3317c146b1312f9b551413f2d0f859d93043ac7b83b107b3d30"
+  },
+  {
+   "id": "y281.25 p+30",
+   "layman": "same-yaw slight neighbor",
+   "file": "assets/cells354-drawn/p30-front-left/cell-y281_25_p+30.png",
+   "size": [
+    800,
+    1200
+   ],
+   "sha256": "8711a02c2a3e10e5d5332a1b4a2c22fe2340bb530419c5ed1510d83e7ddf7504"
+  },
+  {
+   "id": "y292.5 p+60",
+   "layman": "same-yaw steep neighbor",
+   "file": "assets/cells354-drawn/p60-front-left/cell-y292_5_p+60.png",
+   "size": [
+    800,
+    1200
+   ],
+   "sha256": "360163d0aee3bfa5bbfa12c2140951de8124532078952ed61e486e3cc639a5a8"
+  },
+  {
+   "id": "y292.5 p+45 NEW",
+   "layman": "halfway profile to front-left 3/4, chest/emblem widening, far hand shows, +45 high angle",
+   "file": "assets/cells354-drawn/p45-front-left/cell-y292_5_p+45.png",
+   "size": [
+    800,
+    1200
+   ],
+   "sha256": "545d24ce96cf6755c66a169e44e55bea3c3e97cb2e3dbd0b437dcc6d3ae06206"
+  },
+  {
+   "id": "y292.5 p+30",
+   "layman": "same-yaw slight neighbor",
+   "file": "assets/cells354-drawn/p30-front-left/cell-y292_5_p+30.png",
+   "size": [
+    800,
+    1200
+   ],
+   "sha256": "ca913f64fbd9b890f96feb897df030a32bdcaf4605f0bb26f4417976be48911b"
+  }
+ ],
+ "ahash16_pairwise_dist": {
+  "y270 p+60 vs y270 p+45 NEW": 30,
+  "y270 p+60 vs y270 p+30": 36,
+  "y270 p+60 vs y281.25 p+60": 7,
+  "y270 p+60 vs y281.25 p+45 NEW": 30,
+  "y270 p+60 vs y281.25 p+30": 36,
+  "y270 p+60 vs y292.5 p+60": 30,
+  "y270 p+60 vs y292.5 p+45 NEW": 27,
+  "y270 p+60 vs y292.5 p+30": 36,
+  "y270 p+45 NEW vs y270 p+30": 12,
+  "y270 p+45 NEW vs y281.25 p+60": 23,
+  "y270 p+45 NEW vs y281.25 p+45 NEW": 10,
+  "y270 p+45 NEW vs y281.25 p+30": 10,
+  "y270 p+45 NEW vs y292.5 p+60": 44,
+  "y270 p+45 NEW vs y292.5 p+45 NEW": 31,
+  "y270 p+45 NEW vs y292.5 p+30": 16,
+  "y270 p+30 vs y281.25 p+60": 31,
+  "y270 p+30 vs y281.25 p+45 NEW": 20,
+  "y270 p+30 vs y281.25 p+30": 12,
+  "y270 p+30 vs y292.5 p+60": 52,
+  "y270 p+30 vs y292.5 p+45 NEW": 37,
+  "y270 p+30 vs y292.5 p+30": 24,
+  "y281.25 p+60 vs y281.25 p+45 NEW": 23,
+  "y281.25 p+60 vs y281.25 p+30": 31,
+  "y281.25 p+60 vs y292.5 p+60": 27,
+  "y281.25 p+60 vs y292.5 p+45 NEW": 22,
+  "y281.25 p+60 vs y292.5 p+30": 29,
+  "y281.25 p+45 NEW vs y281.25 p+30": 12,
+  "y281.25 p+45 NEW vs y292.5 p+60": 38,
+  "y281.25 p+45 NEW vs y292.5 p+45 NEW": 21,
+  "y281.25 p+45 NEW vs y292.5 p+30": 8,
+  "y281.25 p+30 vs y292.5 p+60": 50,
+  "y281.25 p+30 vs y292.5 p+45 NEW": 33,
+  "y281.25 p+30 vs y292.5 p+30": 16,
+  "y292.5 p+60 vs y292.5 p+45 NEW": 17,
+  "y292.5 p+60 vs y292.5 p+30": 34,
+  "y292.5 p+45 NEW vs y292.5 p+30": 19
+ },
+ "pitch_neighbor_dist": {
+  "y270": {
+   "p+60 vs p+45": 30,
+   "p+45 vs p+30": 12
+  },
+  "y281.25": {
+   "p+60 vs p+45": 23,
+   "p+45 vs p+30": 12
+  },
+  "y292.5": {
+   "p+60 vs p+45": 17,
+   "p+45 vs p+30": 19
+  }
+ },
+ "p45_yaw_neighbor_dist": [
+  10,
+  21
+ ],
+ "neighbor_identical": 0,
+ "palette_correction": {
+  "cell-y270_0_p+45.png": {
+   "target": [
+    90,
+    30,
+    90
+   ],
+   "before_mode": [
+    114.0,
+    27.0,
+    125.0
+   ],
+   "before_mean": [
+    107.9,
+    27.8,
+    117.2
+   ],
+   "after_mode": [
+    90.0,
+    30.0,
+    90.0
+   ],
+   "after_mean": [
+    86.7,
+    30.2,
+    85.9
+   ],
+   "corrected_px": 35490,
+   "semi_transparent_purple_px": 0,
+   "enclosed_magenta_pocket_px_keyed": 528,
+   "alpha_bbox": [
+    246,
+    46,
+    558,
+    1155
+   ],
+   "bbox_h": 1109,
+   "scale_interp_target_h": 1120,
+   "scale_delta_pct": -1.0,
+   "sha256": "1353afd998b9e29821f62003e049f6d78e9d8a97ff36b71a3081515d1987daac",
+   "unsharp": "RGB-only radius2 percent60 x3"
+  },
+  "cell-y281_25_p+45.png": {
+   "target": [
+    90,
+    30,
+    90
+   ],
+   "before_mode": [
+    88.0,
+    31.0,
+    87.0
+   ],
+   "before_mean": [
+    89.2,
+    32.9,
+    86.9
+   ],
+   "after_mode": [
+    90.0,
+    30.0,
+    90.0
+   ],
+   "after_mean": [
+    90.4,
+    30.7,
+    89.7
+   ],
+   "corrected_px": 32299,
+   "semi_transparent_purple_px": 0,
+   "enclosed_magenta_pocket_px_keyed": 70,
+   "alpha_bbox": [
+    239,
+    52,
+    599,
+    1157
+   ],
+   "bbox_h": 1105,
+   "scale_interp_target_h": 1113,
+   "scale_delta_pct": -0.7,
+   "sha256": "ddc21fd2719fa3317c146b1312f9b551413f2d0f859d93043ac7b83b107b3d30",
+   "unsharp": "RGB-only radius2 percent60 x3"
+  },
+  "cell-y292_5_p+45.png": {
+   "target": [
+    90,
+    30,
+    90
+   ],
+   "before_mode": [
+    90.0,
+    28.0,
+    88.0
+   ],
+   "before_mean": [
+    90.5,
+    29.8,
+    88.2
+   ],
+   "after_mode": [
+    90.0,
+    30.0,
+    90.0
+   ],
+   "after_mean": [
+    90.1,
+    30.6,
+    89.8
+   ],
+   "corrected_px": 36477,
+   "semi_transparent_purple_px": 0,
+   "enclosed_magenta_pocket_px_keyed": 177,
+   "alpha_bbox": [
+    160,
+    54,
+    695,
+    1147
+   ],
+   "bbox_h": 1093,
+   "scale_interp_target_h": 1105,
+   "scale_delta_pct": -1.1,
+   "sha256": "545d24ce96cf6755c66a169e44e55bea3c3e97cb2e3dbd0b437dcc6d3ae06206",
+   "unsharp": "RGB-only radius2 percent60 x3"
+  }
+ },
+ "signed": "\u2014 Muse Cape",
+ "generation_note": "3 serial calls, no overload, no redraw: y270 exact left profile, y281.25 just past profile, y292.5 halfway to front-left; pitch reads halfway in strip. y270 neighbors spherical base keys. Owner verdict."
+}
