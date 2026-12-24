@@ -1,0 +1,79 @@
+{
+ "row": "p-75 worm's-eye (camera below looking up 75) front to front-right",
+ "method": "generated-drawn one at a time, identity-locked to both anchors, magenta flood key, palette-locked (90,30,90), NO warp/composite/transform",
+ "presentation": "separate strip between anchors + individual proofs; NO clean sheet/manifest (parent integrates)",
+ "missing": [],
+ "cells": [
+  {
+   "id": "y0 p-75",
+   "layman": "front, extreme worm's-eye camera below looking up 75 (anchor)",
+   "file": "assets/cells354-spherical/cells/cell-y0_0_p-75.png",
+   "size": [
+    800,
+    1200
+   ],
+   "sha256": "b9cc1259bdd6d9ae497e1b30d936ab54843f04a16898328da30c6348515126fb"
+  },
+  {
+   "id": "y11.25 p-75",
+   "layman": "barely turned from front, both eyes nearly equal, both soles broad ovals, viewer-right sole slightly nearer/larger, worm's-eye",
+   "file": "assets/cells354-drawn/pm75-front-right/cell-y11_25_p-75.png",
+   "size": [
+    800,
+    1200
+   ],
+   "sha256": "3b1211955ebac37028fec389f7b799826c0b115b6f7f9ecd6bd85af33e04577a"
+  },
+  {
+   "id": "y22.5 p-75",
+   "layman": "eighth-turn halfway front to front-right, far sole broad oval slight diagonal, both eyes visible, worm's-eye",
+   "file": "assets/cells354-drawn/pm75-front-right/cell-y22_5_p-75.png",
+   "size": [
+    800,
+    1200
+   ],
+   "sha256": "a6357bd53792697c4b8aa83da0cb4b33ad7bca40593fb98437e237786310e15c"
+  },
+  {
+   "id": "y33.75 p-75",
+   "layman": "nearly front-right 3/4, far sole diagonal toward side profile, far eye sliver, worm's-eye",
+   "file": "assets/cells354-drawn/pm75-front-right/cell-y33_75_p-75.png",
+   "size": [
+    800,
+    1200
+   ],
+   "sha256": "35778ac2133a13601e340b652356d28cd6e77f6b67bb44ceadc671e9adbb8544"
+  },
+  {
+   "id": "y45 p-75",
+   "layman": "front-right 3/4, extreme worm's-eye (anchor)",
+   "file": "assets/cells354-spherical/cells/cell-y45_0_p-75.png",
+   "size": [
+    800,
+    1200
+   ],
+   "sha256": "604e2b465746574b2843f56b5670c01ee74c1c512c4945d08733aba524e55316"
+  }
+ ],
+ "ahash16_pairwise_dist": {
+  "y0 p-75 vs y11.25 p-75": 13,
+  "y0 p-75 vs y22.5 p-75": 30,
+  "y0 p-75 vs y33.75 p-75": 37,
+  "y0 p-75 vs y45 p-75": 46,
+  "y11.25 p-75 vs y22.5 p-75": 21,
+  "y11.25 p-75 vs y33.75 p-75": 36,
+  "y11.25 p-75 vs y45 p-75": 43,
+  "y22.5 p-75 vs y33.75 p-75": 15,
+  "y22.5 p-75 vs y45 p-75": 36,
+  "y33.75 p-75 vs y45 p-75": 35
+ },
+ "neighbor_dist_present": [
+  13,
+  21,
+  15,
+  35
+ ],
+ "neighbor_identical": 0,
+ "signed": "\u2014 Muse Cape",
+ "generation_note": "y11.25 retry Dec 23: 1st call edit y0 toward y22.5 overshot (far sole more diagonal than drawn y22.5, h870 equal to y22.5; rejected, archived assets/superseded-do-not-use/pm75-front-right-rejected/), 2nd call edit drawn y22.5 back halfway toward y0 with y45 identity ref assigned y11.25 h819/top199/w687 vs interp h820/top210/w681 (-0.1% h, within 3%, no scale registration, single resize from raw). y22.5: 3 draw calls snapped to y45 pose and/or off-scale (h927 +9.2%, h766 -9.8%, h781 -8.0% vs interp h849; rejected, archived), 4th edit-first-image (y0 anchor, y45 identity ref) assigned y22.5 h870/top182 (+2.5% vs interp h849/top216, within 3%, no scale registration). y33.75: edit drawn y22.5 toward y45 with y0+y45 identity refs, h859/top187 (-2.3% vs interp h879/top221, within 3%, no registration). Anchors y0 h790/top205/bottom994, y45 h908/top226/bottom1133. FLAG: drawn heights non-monotonic at y22.5/y33.75 (870 then 859 vs interp 849 then 879) and their tops ~34px above interp; y11.25 height/top on interp. Near side viewer-right throughout, no side-flip. Owner verdict."
+}
