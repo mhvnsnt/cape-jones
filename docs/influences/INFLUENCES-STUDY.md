@@ -138,3 +138,24 @@ Nothing new was installed for this round: every tool above was already vendored 
 - The A.V. Club — How David Productions finally solved the puzzle of adapting JoJo (special scene coloring, onomatopoeia, Roundabout): https://www.avclub.com/jojos-bizarre-adventure-anime-history-manga-adaptation-davidpro
 - JoJo Wiki — To Be Continued (freeze, colour filter, arrow card, song timing): https://jojowiki.com/To_Be_Continued
 - Metalocalypse / ATHF / $UPEREGO sources: see `docs/TV-SHOW-METHOD-STUDY.md` §6 and the `SUPERIOR-TURBINATE-*` docs.
+
+---
+
+## 8. RANKED INSPIRATION TIERS (owner-confirmed 2026-12-24)
+
+- **TOP:** Mob Psycho 100 (§5b, done).
+- **NEXT:** Dragon Ball Z, Demon Slayer, One Piece.
+- **Secondary:** Paprika, Spider-Verse.
+- **NOT Cape Jones tiers (owner, 2026-12-24):** Hit Monkey, Samurai Jack,
+  Primal — The Bastard's bar (Kee/Fringe lane), excluded here.
+
+Full production-system study (studio, mechanics, rigging, production/post,
+effects, camera/orbit, perspective, foreshortening, timing, compositing;
+held vs not held; adoption queue):
+`production/orbit-rig-v3/INSPIRATION-PRODUCTION-SYSTEM-DEC24.md`.
+Identity lock stands: methods mix in, Cape art style/sole identity/palette/
+approved masters never replaced (AGENTS.md likeness lock: purple cowl, white
+eyes, tan lower face, stern mouth, purple collar, white suit + small purple
+V, white belt, long black cape, white gloves/boots).
+
+— Muse Cape (inspiration tiers lane)
