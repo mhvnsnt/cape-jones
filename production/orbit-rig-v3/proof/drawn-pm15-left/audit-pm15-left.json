@@ -1,0 +1,114 @@
+{
+ "row": "p-15 left (y236.25/247.5/258.75), same-yaw p0/p-30 anchors",
+ "method": "generated-drawn one at a time, identity-locked to same-yaw p0/p-30 anchors, magenta flood key, palette-locked (90,30,90), scale-locked ~92% frame height, NO warp/composite/transform",
+ "presentation": "strip rows=yaw cols=p0/p-15 NEW/p-30 + individual proofs; NO clean sheet/manifest (parent integrates)",
+ "cells": [
+  {
+   "id": "y236.25 p0",
+   "layman": "anchor",
+   "file": "assets/cells354-drawn/p0-left/cell-y236_25_p+0.png",
+   "size": [
+    800,
+    1200
+   ],
+   "sha256": "38e56a8c1b028e15e2866637138aecd181ae5f7a3bdbe0823745fac9d0ce685c"
+  },
+  {
+   "id": "y236.25 p-15",
+   "layman": "back-left 3/4, cape-dominant trailing right, tiny jaw sliver, no eye, slight low-angle looking up 15",
+   "file": "assets/cells354-drawn/pm15-left/cell-y236_25_p-15.png",
+   "size": [
+    800,
+    1200
+   ],
+   "sha256": "d8f26edcca414a12bc2be0a12469a6cbf38fc4a16c3378d65a4f82bbb6d4b93f"
+  },
+  {
+   "id": "y236.25 p-30",
+   "layman": "anchor",
+   "file": "assets/cells354-drawn/pm30-left/cell-y236_25_p-30.png",
+   "size": [
+    800,
+    1200
+   ],
+   "sha256": "874292b897e967b795b1ff7eef729e5baa9a0a67a6006dd0e966ea5a4b5a9895"
+  },
+  {
+   "id": "y247.5 p0",
+   "layman": "anchor",
+   "file": "assets/cells354-drawn/p0-left/cell-y247_5_p+0.png",
+   "size": [
+    800,
+    1200
+   ],
+   "sha256": "6130e4cf7c1dfaff7b5f53631940c34f1967b1ac80395e22fa573425e8e2ea2d"
+  },
+  {
+   "id": "y247.5 p-15",
+   "layman": "back-left turning to side, belt showing, jaw sliver, no eye, slight low-angle looking up 15",
+   "file": "assets/cells354-drawn/pm15-left/cell-y247_5_p-15.png",
+   "size": [
+    800,
+    1200
+   ],
+   "sha256": "64a40c1de015fc7c51a2f06cae4393c3484fbcb3c9f826153ac58b0293e244a4"
+  },
+  {
+   "id": "y247.5 p-30",
+   "layman": "anchor",
+   "file": "assets/cells354-drawn/pm30-left/cell-y247_5_p-30.png",
+   "size": [
+    800,
+    1200
+   ],
+   "sha256": "706219e01c15ca63eb0a336013795835cf8afa2b65d39fa2af62086179a8927a"
+  },
+  {
+   "id": "y258.75 p0",
+   "layman": "anchor",
+   "file": "assets/cells354-drawn/p0-left/cell-y258_75_p+0.png",
+   "size": [
+    800,
+    1200
+   ],
+   "sha256": "f1ea77b85cd36c1ab82c115ef9821a224b0e508b8fb322821536f207a33f7fb1"
+  },
+  {
+   "id": "y258.75 p-15",
+   "layman": "near left profile facing left, one all-white eye no pupil, emblem sliver, slight low-angle looking up 15",
+   "file": "assets/cells354-drawn/pm15-left/cell-y258_75_p-15.png",
+   "size": [
+    800,
+    1200
+   ],
+   "sha256": "694285db5216e2d240b19b4fe10c838d7bfda0ef9a4ed05defd72201265dfc9f"
+  },
+  {
+   "id": "y258.75 p-30",
+   "layman": "anchor",
+   "file": "assets/cells354-drawn/pm30-left/cell-y258_75_p-30.png",
+   "size": [
+    800,
+    1200
+   ],
+   "sha256": "885cb79a26e5350eded5ac0774be9d304976f12a4271f63ee12aff4a26b33117"
+  }
+ ],
+ "ahash16_pairwise_dist": {
+  "y236.25 p0 vs y236.25 p-15": 30,
+  "y236.25 p0 vs y236.25 p-30": 63,
+  "y236.25 p-15 vs y236.25 p-30": 59,
+  "y247.5 p0 vs y247.5 p-15": 22,
+  "y247.5 p0 vs y247.5 p-30": 71,
+  "y247.5 p-15 vs y247.5 p-30": 69,
+  "y258.75 p0 vs y258.75 p-15": 9,
+  "y258.75 p0 vs y258.75 p-30": 49,
+  "y258.75 p-15 vs y258.75 p-30": 48,
+  "y236.25 p-15 vs y247.5 p-15": 17,
+  "y236.25 p-15 vs y258.75 p-15": 50,
+  "y247.5 p-15 vs y258.75 p-15": 37
+ },
+ "neighbor_identical": 0,
+ "signed": "\u2014 Muse Cape",
+ "generation_note": "3 slots one at a time, 0 rejects: y236.25 c4e35b1c, y247.5 561b08a6, y258.75 05c4d93f all kept. p-30 same-yaw anchors are horizontally mirrored vs p0; NEW cells keep p0 facing, p-30 used for pitch strength only. Raw native 800x1200. Owner verdict."
+}
