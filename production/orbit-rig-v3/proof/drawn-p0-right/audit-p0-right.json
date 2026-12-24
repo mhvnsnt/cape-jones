@@ -1,0 +1,78 @@
+{
+ "row": "p+0 front-right to right",
+ "method": "generated-drawn one at a time, identity-locked to both anchors, magenta flood key, palette-locked (90,30,90), NO warp/composite/transform",
+ "presentation": "separate strip between anchors + individual proofs; NO clean sheet/manifest (parent integrates)",
+ "cells": [
+  {
+   "id": "y45 p+0",
+   "layman": "front-right 3/4, eye-level (anchor)",
+   "file": "assets/cells354-spherical/cells/cell-y45_0_p+0.png",
+   "size": [
+    800,
+    1200
+   ],
+   "sha256": "5b5d1b502f5c564c02ef92f894d4e7d975bf31e947bfe1691ebafacc05df851d"
+  },
+  {
+   "id": "y56.25 p+0",
+   "layman": "just past 3/4 toward side, far eye small but visible, eye-level",
+   "file": "assets/cells354-drawn/p0-right/cell-y56_25_p+0.png",
+   "size": [
+    800,
+    1200
+   ],
+   "sha256": "7dbe46a05fc67b712165f3294029f2aa45d5ebedd71b93fb0a6375354beb6dd6"
+  },
+  {
+   "id": "y67.5 p+0",
+   "layman": "halfway 3/4-to-side, narrower torso, far eye tiny sliver, emblem foreshortened, eye-level",
+   "file": "assets/cells354-drawn/p0-right/cell-y67_5_p+0.png",
+   "size": [
+    800,
+    1200
+   ],
+   "sha256": "fe82267c8ec409a40c32e5b0360e8f198d28c0f597f331abe1dd81f1f5d62640"
+  },
+  {
+   "id": "y78.75 p+0",
+   "layman": "nearly side profile, one eye, emblem sliver, eye-level",
+   "file": "assets/cells354-drawn/p0-right/cell-y78_75_p+0.png",
+   "size": [
+    800,
+    1200
+   ],
+   "sha256": "371f4bc7ad5f12f2b9b4e4918c017dbed390179af81a21503ddf2d74724d7f93"
+  },
+  {
+   "id": "y90 p+0",
+   "layman": "right side profile, eye-level (anchor)",
+   "file": "assets/cells354-spherical/cells/cell-y90_0_p+0.png",
+   "size": [
+    800,
+    1200
+   ],
+   "sha256": "f6c9f7d780822acf5566cdfe19e1a45ec339b45a2a194d663f7039dc1c5aaf10"
+  }
+ ],
+ "ahash16_pairwise_dist": {
+  "y45 p+0 vs y56.25 p+0": 10,
+  "y45 p+0 vs y67.5 p+0": 30,
+  "y45 p+0 vs y78.75 p+0": 35,
+  "y45 p+0 vs y90 p+0": 41,
+  "y56.25 p+0 vs y67.5 p+0": 24,
+  "y56.25 p+0 vs y78.75 p+0": 27,
+  "y56.25 p+0 vs y90 p+0": 35,
+  "y67.5 p+0 vs y78.75 p+0": 5,
+  "y67.5 p+0 vs y90 p+0": 13,
+  "y78.75 p+0 vs y90 p+0": 8
+ },
+ "neighbor_dist": [
+  10,
+  24,
+  5,
+  8
+ ],
+ "neighbor_identical": 0,
+ "signed": "\u2014 Muse Cape",
+ "generation_note": "3 slots one at a time + 1 reject redraw: call1 prompted y56.25 overshot (far-eye tiny sliver, narrow torso) assigned y67.5; call2 prompted/read y56.25 (far eye small visible, broad chest); call3 y78.75 REJECTED near-dup of y90 anchor (ahash16 dist 0, raw 2565fe3d unused) redrawn with far fist/knee peeking + emblem wedge, read y78.75. Scale lock vs anchors h1120 dev within 3 pct all, no registration. Two pre-existing raw gens (6085f061, 74a6eed3) unused. Owner verdict."
+}
