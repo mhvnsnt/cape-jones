@@ -1,0 +1,658 @@
+{
+ "name": "cape-jones-baked-rig-directions",
+ "version": "2026-12-25",
+ "approval": "NOT owner-approved: no approved/baked side/back/3Q/sitting rig found; drawn 8dir pieces verdict owed. Baking locks candidate placements/pivots only.",
+ "law": "GOLDEN-RIG-METHOD-LAW + BAND-SLICE BAN; raw alpha; no partition/square/band; no crossfade; default eyes all-white",
+ "canvas": [
+  800,
+  1400
+ ],
+ "rigs": {
+  "side": {
+   "dir": "sideR",
+   "layers": [
+    "cape",
+    "arm_far",
+    "leg_far",
+    "pelvis",
+    "leg_near",
+    "boots",
+    "torso",
+    "arm_near",
+    "hand_far",
+    "hand_near",
+    "face",
+    "head_cowl",
+    "eyes_default"
+   ],
+   "pivots_px": {
+    "shoulder_near": [
+     390,
+     231
+    ],
+    "shoulder_far": [
+     502,
+     266
+    ],
+    "hip_near": [
+     422,
+     672
+    ],
+    "hip_far": [
+     446,
+     665
+    ],
+    "neck": [
+     454,
+     220
+    ],
+    "waist": [
+     390,
+     567
+    ]
+   },
+   "mirror_rule": "cx'=1-cx, piece flipped, pivot x'=800-x, rotation sign flips; layer order unchanged",
+   "pieces": {
+    "arm_far": {
+     "file": "assets/drawn-pieces-8dir/sideR/arm_far.png",
+     "sha256": "5cc8b650ec04494a64ce406c36e03c9068b5c1d9a74d3fe6836680d1d79609dc",
+     "place_cx_top_w": [
+      0.627,
+      0.19,
+      0.1766
+     ]
+    },
+    "leg_far": {
+     "file": "assets/drawn-pieces-8dir/sideR/leg_far.png",
+     "sha256": "1e411c91066382d505d7f058afc71b48e62fe42fe0f158323c92bde3d8539d35",
+     "place_cx_top_w": [
+      0.558,
+      0.475,
+      0.2323
+     ]
+    },
+    "pelvis": {
+     "file": "assets/drawn-pieces-8dir/sideR/pelvis.png",
+     "sha256": "e22ca26d16b6e43192aefb516a6e6767fef599a00514bc29384475d30ee85995",
+     "place_cx_top_w": [
+      0.487,
+      0.405,
+      0.1756
+     ]
+    },
+    "leg_near": {
+     "file": "assets/drawn-pieces-8dir/sideR/leg_near.png",
+     "sha256": "3a2f6bb95e87860162c4723b42e220d59e8bdfbf61aa354497b7400562116dc3",
+     "place_cx_top_w": [
+      0.527,
+      0.48,
+      0.2302
+     ]
+    },
+    "boots": {
+     "file": "assets/drawn-pieces-8dir/sideR/boots.png",
+     "sha256": "bfadb398455a1017d25e47f03051381f7c6f1fb129d61feec10db978d731633d",
+     "place_cx_top_w": [
+      0.55,
+      0.88,
+      0.1824
+     ]
+    },
+    "torso": {
+     "file": "assets/drawn-pieces-8dir/sideR/torso.png",
+     "sha256": "2002bf5ca05df1c7d92d7ed82bf8d45c0132b8a198f2c5baf2d3ef3228d0d97f",
+     "place_cx_top_w": [
+      0.452,
+      0.143,
+      0.2301
+     ]
+    },
+    "arm_near": {
+     "file": "assets/drawn-pieces-8dir/sideR/arm_near.png",
+     "sha256": "a41830607de546f3b4535eac9eebd637b0ca6968e31c6f4fe35068853aee9ae8",
+     "place_cx_top_w": [
+      0.487,
+      0.165,
+      0.1756
+     ]
+    },
+    "hand_far": {
+     "file": "assets/drawn-pieces-8dir/sideR/hand_far.png",
+     "sha256": "bb6fbdb5446648680779e603b3460a493157938f98ebdc4ce30bc2ac50f807c5",
+     "place_cx_top_w": [
+      0.533,
+      0.43,
+      0.1135
+     ]
+    },
+    "hand_near": {
+     "file": "assets/drawn-pieces-8dir/sideR/hand_near.png",
+     "sha256": "b18ce2e530c2b32d477a6568afc8509b3bd59cdf336280451042b18f28264b01",
+     "place_cx_top_w": [
+      0.47,
+      0.435,
+      0.1114
+     ]
+    },
+    "face": {
+     "file": "assets/drawn-pieces-8dir/sideR/face.png",
+     "sha256": "b488a8be19dc4845e1cc0ca5857168c801c32931568d002965bd98b91186ac84",
+     "place_cx_top_w": [
+      0.607,
+      0.095,
+      0.0848
+     ]
+    },
+    "head_cowl": {
+     "file": "assets/drawn-pieces-8dir/sideR/head_cowl.png",
+     "sha256": "5dd709fe434f43e66b06071e66c677af309758726856d5304fcc0072be181df8",
+     "place_cx_top_w": [
+      0.567,
+      0.015,
+      0.2331
+     ]
+    },
+    "eyes_default": {
+     "file": "assets/drawn-pieces-8dir/sideR/eyes_default.png",
+     "sha256": "79da5547411a3e84dcd16b5a9b72e899083f698f13e10fffb0ed8f6993c9383e",
+     "place_cx_top_w": [
+      0.597,
+      0.09,
+      0.0636
+     ]
+    }
+   },
+   "assembly_iou_vs_ref": 0.695,
+   "mirror_diff_mean": 0.0
+  },
+  "back": {
+   "dir": "back",
+   "layers": [
+    "leg_far",
+    "leg_near",
+    "boots",
+    "pelvis",
+    "torso",
+    "cape",
+    "arm_far",
+    "arm_near",
+    "hand_far",
+    "hand_near",
+    "cape_collar",
+    "head_cowl"
+   ],
+   "pivots_px": {
+    "shoulder_near": [
+     230,
+     290
+    ],
+    "shoulder_far": [
+     570,
+     297
+    ],
+    "hip_near": [
+     330,
+     731
+    ],
+    "hip_far": [
+     456,
+     724
+    ],
+    "neck": [
+     400,
+     210
+    ],
+    "waist": [
+     400,
+     567
+    ]
+   },
+   "mirror_rule": "cx'=1-cx, piece flipped, pivot x'=800-x, rotation sign flips; layer order unchanged",
+   "pieces": {
+    "leg_far": {
+     "file": "assets/drawn-pieces-8dir/back/leg_far.png",
+     "sha256": "3cf764f2db128216791effd8ac66eb033e7d3120735af34ccee99e8456c2f511",
+     "place_cx_top_w": [
+      0.57,
+      0.517,
+      0.2666
+     ]
+    },
+    "leg_near": {
+     "file": "assets/drawn-pieces-8dir/back/leg_near.png",
+     "sha256": "fe874716c311477a915f52b09cb8b860761832013cabd887cf23768f077adf0a",
+     "place_cx_top_w": [
+      0.412,
+      0.522,
+      0.2689
+     ]
+    },
+    "boots": {
+     "file": "assets/drawn-pieces-8dir/back/boots.png",
+     "sha256": "c74d5c74ef4295fa207055d3780514d5d3478b5375ab0f4aa04ae216351e63fd",
+     "place_cx_top_w": [
+      0.487,
+      0.858,
+      0.2523
+     ]
+    },
+    "pelvis": {
+     "file": "assets/drawn-pieces-8dir/back/pelvis.png",
+     "sha256": "cbb73179e60532b047574860050d26845b8df9f67eea010a0960596943093508",
+     "place_cx_top_w": [
+      0.5,
+      0.405,
+      0.268
+     ]
+    },
+    "torso": {
+     "file": "assets/drawn-pieces-8dir/back/torso.png",
+     "sha256": "5a606d8b82d5a576454dd2f5843a9d7892d37f67b74dec9392fe80a595139d74",
+     "place_cx_top_w": [
+      0.5,
+      0.15,
+      0.5565
+     ]
+    },
+    "cape": {
+     "file": "assets/drawn-pieces-8dir/back/cape.png",
+     "sha256": "eaf6c1d915c809ed9630787133867f068aaaadcc9e3653a56525ddc324525582",
+     "place_cx_top_w": [
+      0.5,
+      0.092,
+      0.6988
+     ]
+    },
+    "arm_far": {
+     "file": "assets/drawn-pieces-8dir/back/arm_far.png",
+     "sha256": "969043e1d6d938c52e6f91b841419adf48cc02482ab63fba642238bd55b49035",
+     "place_cx_top_w": [
+      0.712,
+      0.212,
+      0.1085
+     ]
+    },
+    "arm_near": {
+     "file": "assets/drawn-pieces-8dir/back/arm_near.png",
+     "sha256": "9fe6609875eb107a585b8d57893b236fcb3d4799607abf9c947a467f92f0ab66",
+     "place_cx_top_w": [
+      0.288,
+      0.207,
+      0.1118
+     ]
+    },
+    "hand_far": {
+     "file": "assets/drawn-pieces-8dir/back/hand_far.png",
+     "sha256": "d2636a6ffd675cae0e7a5e09defcf6b1a1ee6772e0d48deb1001c80928867634",
+     "place_cx_top_w": [
+      0.727,
+      0.378,
+      0.1307
+     ]
+    },
+    "hand_near": {
+     "file": "assets/drawn-pieces-8dir/back/hand_near.png",
+     "sha256": "c3e9bb91ecfa989d89a818b18d5f6a53cfce3b8675f582c0525d87634e03b6a8",
+     "place_cx_top_w": [
+      0.273,
+      0.395,
+      0.1152
+     ]
+    },
+    "cape_collar": {
+     "file": "assets/drawn-pieces-8dir/back/cape_collar.png",
+     "sha256": "11febb6d5d7a3b1c212d04f8d8eb6d85152db879994e5292c7ea8b13a94d6099",
+     "place_cx_top_w": [
+      0.5,
+      0.092,
+      0.3289
+     ]
+    },
+    "head_cowl": {
+     "file": "assets/drawn-pieces-8dir/back/head_cowl.png",
+     "sha256": "427b864ec0c127d997c9b139f3e1b0a508b2c5fda81fdd7e80816ea4fb92410d",
+     "place_cx_top_w": [
+      0.5,
+      0.008,
+      0.1616
+     ]
+    }
+   },
+   "assembly_iou_vs_ref": 0.805,
+   "mirror_diff_mean": 0.0
+  },
+  "3q": {
+   "dir": "3qR",
+   "layers": [
+    "cape",
+    "arm_far",
+    "leg_far",
+    "pelvis",
+    "leg_near",
+    "boots",
+    "torso",
+    "arm_near",
+    "hand_far",
+    "hand_near",
+    "face",
+    "head_cowl",
+    "eyes_default"
+   ],
+   "pivots_px": {
+    "shoulder_near": [
+     258,
+     283
+    ],
+    "shoulder_far": [
+     566,
+     297
+    ],
+    "hip_near": [
+     310,
+     731
+    ],
+    "hip_far": [
+     466,
+     707
+    ],
+    "neck": [
+     438,
+     220
+    ],
+    "waist": [
+     438,
+     567
+    ]
+   },
+   "mirror_rule": "cx'=1-cx, piece flipped, pivot x'=800-x, rotation sign flips; layer order unchanged",
+   "pieces": {
+    "cape": {
+     "file": "assets/drawn-pieces-8dir/3qR/cape.png",
+     "sha256": "c3a83d9e7490cd0c3a4fe09d244c63596edf8388958b603a4cf6871cd9bfffcd",
+     "place_cx_top_w": [
+      0.547,
+      0.092,
+      1.4999
+     ]
+    },
+    "arm_far": {
+     "file": "assets/drawn-pieces-8dir/3qR/arm_far.png",
+     "sha256": "2bb8a826b9851926490c4f7087c9597d13ee31f2acb34202168f0165a870348f",
+     "place_cx_top_w": [
+      0.707,
+      0.212,
+      0.2002
+     ]
+    },
+    "leg_far": {
+     "file": "assets/drawn-pieces-8dir/3qR/leg_far.png",
+     "sha256": "91e0a0c53c3a787ef88538a51e1dd3fdb194b6e3319dd56dfd4562767dee6c47",
+     "place_cx_top_w": [
+      0.583,
+      0.505,
+      0.2734
+     ]
+    },
+    "pelvis": {
+     "file": "assets/drawn-pieces-8dir/3qR/pelvis.png",
+     "sha256": "e31a36e90410c48b388815a22362ba55d9c048c6de70a48d88edc6e9ce384cb1",
+     "place_cx_top_w": [
+      0.547,
+      0.405,
+      0.2526
+     ]
+    },
+    "leg_near": {
+     "file": "assets/drawn-pieces-8dir/3qR/leg_near.png",
+     "sha256": "897100eba4604e315fa3b0c62ca0f9692c18ffece85134d838bcc755a8a84ec1",
+     "place_cx_top_w": [
+      0.388,
+      0.522,
+      0.3139
+     ]
+    },
+    "boots": {
+     "file": "assets/drawn-pieces-8dir/3qR/boots.png",
+     "sha256": "c335c53d21a79fe2252dd7e905b03e18f832e9f8b16a6762c156a541702fc4e4",
+     "place_cx_top_w": [
+      0.483,
+      0.905,
+      0.2141
+     ]
+    },
+    "torso": {
+     "file": "assets/drawn-pieces-8dir/3qR/torso.png",
+     "sha256": "9e6fecf28ac8fceab79d1ef303a25d1809f135503ea4f1ffc309a8c201b4ce90",
+     "place_cx_top_w": [
+      0.547,
+      0.155,
+      0.3743
+     ]
+    },
+    "arm_near": {
+     "file": "assets/drawn-pieces-8dir/3qR/arm_near.png",
+     "sha256": "598a360ae58b149a0bb60676ebdfed2514b08fe9bad2a69c1ad667cc1fbf7de1",
+     "place_cx_top_w": [
+      0.323,
+      0.202,
+      0.1571
+     ]
+    },
+    "hand_far": {
+     "file": "assets/drawn-pieces-8dir/3qR/hand_far.png",
+     "sha256": "ca6fa7493e625ed3313a238c289491d564652bd0b1886bb2a56f06fd9206a80a",
+     "place_cx_top_w": [
+      0.655,
+      0.472,
+      0.1408
+     ]
+    },
+    "hand_near": {
+     "file": "assets/drawn-pieces-8dir/3qR/hand_near.png",
+     "sha256": "686226901b93ab48084d29349a311e40b1cf30be849e8510ee2cbe7a177a78ba",
+     "place_cx_top_w": [
+      0.332,
+      0.455,
+      0.1012
+     ]
+    },
+    "face": {
+     "file": "assets/drawn-pieces-8dir/3qR/face.png",
+     "sha256": "bee3525c4252b7a8cc2b992bf26821be509af15d8e708da7d60cb0b3e1cd63d1",
+     "place_cx_top_w": [
+      0.542,
+      0.118,
+      0.1206
+     ]
+    },
+    "head_cowl": {
+     "file": "assets/drawn-pieces-8dir/3qR/head_cowl.png",
+     "sha256": "826bd58f0da311384879e774cae32fc082631fa6cab9dfb986b799f0b7354a6b",
+     "place_cx_top_w": [
+      0.547,
+      0.015,
+      0.1733
+     ]
+    },
+    "eyes_default": {
+     "file": "assets/drawn-pieces-8dir/3qR/eyes_default.png",
+     "sha256": "ad3d9d9c1d6d4ccc55cd3a6daa95881123aeef1d42b90497a1b1dfdb4414ed30",
+     "place_cx_top_w": [
+      0.547,
+      0.095,
+      0.1816
+     ]
+    }
+   },
+   "assembly_iou_vs_ref": 0.638,
+   "mirror_diff_mean": 0.0
+  },
+  "sitting": {
+   "base": "3q",
+   "pose": "legs -72deg at baked hips, body dy+210, arms +18deg",
+   "approval": "candidate pose only; no approved sitting rig/scene reference found in repo"
+  }
+ },
+ "gate": [
+  {
+   "check": "sideR/arm_far blocklist",
+   "pass": true
+  },
+  {
+   "check": "sideR/leg_far blocklist",
+   "pass": true
+  },
+  {
+   "check": "sideR/pelvis blocklist",
+   "pass": true
+  },
+  {
+   "check": "sideR/leg_near blocklist",
+   "pass": true
+  },
+  {
+   "check": "sideR/boots blocklist",
+   "pass": true
+  },
+  {
+   "check": "sideR/torso blocklist",
+   "pass": true
+  },
+  {
+   "check": "sideR/arm_near blocklist",
+   "pass": true
+  },
+  {
+   "check": "sideR/hand_far blocklist",
+   "pass": true
+  },
+  {
+   "check": "sideR/hand_near blocklist",
+   "pass": true
+  },
+  {
+   "check": "sideR/face blocklist",
+   "pass": true
+  },
+  {
+   "check": "sideR/head_cowl blocklist",
+   "pass": true
+  },
+  {
+   "check": "sideR/eyes_default blocklist",
+   "pass": true
+  },
+  {
+   "check": "side mirror diff<2",
+   "pass": true
+  },
+  {
+   "check": "back/leg_far blocklist",
+   "pass": true
+  },
+  {
+   "check": "back/leg_near blocklist",
+   "pass": true
+  },
+  {
+   "check": "back/boots blocklist",
+   "pass": true
+  },
+  {
+   "check": "back/pelvis blocklist",
+   "pass": true
+  },
+  {
+   "check": "back/torso blocklist",
+   "pass": true
+  },
+  {
+   "check": "back/cape blocklist",
+   "pass": true
+  },
+  {
+   "check": "back/arm_far blocklist",
+   "pass": true
+  },
+  {
+   "check": "back/arm_near blocklist",
+   "pass": true
+  },
+  {
+   "check": "back/hand_far blocklist",
+   "pass": true
+  },
+  {
+   "check": "back/hand_near blocklist",
+   "pass": true
+  },
+  {
+   "check": "back/cape_collar blocklist",
+   "pass": true
+  },
+  {
+   "check": "back/head_cowl blocklist",
+   "pass": true
+  },
+  {
+   "check": "back mirror diff<2",
+   "pass": true
+  },
+  {
+   "check": "3qR/cape blocklist",
+   "pass": true
+  },
+  {
+   "check": "3qR/arm_far blocklist",
+   "pass": true
+  },
+  {
+   "check": "3qR/leg_far blocklist",
+   "pass": true
+  },
+  {
+   "check": "3qR/pelvis blocklist",
+   "pass": true
+  },
+  {
+   "check": "3qR/leg_near blocklist",
+   "pass": true
+  },
+  {
+   "check": "3qR/boots blocklist",
+   "pass": true
+  },
+  {
+   "check": "3qR/torso blocklist",
+   "pass": true
+  },
+  {
+   "check": "3qR/arm_near blocklist",
+   "pass": true
+  },
+  {
+   "check": "3qR/hand_far blocklist",
+   "pass": true
+  },
+  {
+   "check": "3qR/hand_near blocklist",
+   "pass": true
+  },
+  {
+   "check": "3qR/face blocklist",
+   "pass": true
+  },
+  {
+   "check": "3qR/head_cowl blocklist",
+   "pass": true
+  },
+  {
+   "check": "3qR/eyes_default blocklist",
+   "pass": true
+  },
+  {
+   "check": "3q mirror diff<2",
+   "pass": true
+  }
+ ]
+}
