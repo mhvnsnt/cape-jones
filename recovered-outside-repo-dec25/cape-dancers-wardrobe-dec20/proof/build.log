@@ -1,0 +1,243 @@
+render jobs 20
+done b3-velvet-k1.png
+done b3-velvet-k4.png
+done b3-velvet-k3.png
+done b3-velvet-k2.png
+done b3-velvet-k5.png
+done b3-roxie-k1.png
+done b3-roxie-k0.png
+done b3-roxie-k2.png
+done b3-roxie-k3.png
+done b3-roxie-k5.png
+done contact-velvet-spy-catsuit.png
+done b3-roxie-k4.png
+done contact-velvet-detective-trench.png
+done contact-roxie-spy-catsuit.png
+done contact-velvet-evening-gown.png
+done contact-roxie-detective-trench.png
+done contact-roxie-evening-gown.png
+done contact-sable-spy-catsuit.png
+done contact-sable-evening-gown.png
+done contact-sable-detective-trench.png
+contact (1800, 1410)
+{
+ "velvet": {
+  "cold-open": {
+   "outfit_px": 22116,
+   "bbox": [
+    161,
+    314
+   ]
+  },
+  "spy-catsuit": {
+   "outfit_px": 81687,
+   "bbox": [
+    241,
+    672
+   ]
+  },
+  "detective-trench": {
+   "outfit_px": 74424,
+   "bbox": [
+    195,
+    569
+   ]
+  },
+  "disco-dress": {
+   "outfit_px": 58210,
+   "bbox": [
+    245,
+    422
+   ]
+  },
+  "evening-gown": {
+   "outfit_px": 106667,
+   "bbox": [
+    191,
+    750
+   ]
+  },
+  "varsity-cheer": {
+   "outfit_px": 52508,
+   "bbox": [
+    251,
+    409
+   ]
+  },
+  "area_ratio_vs_cold_open": {
+   "cold-open": 1.0,
+   "spy-catsuit": 3.69,
+   "detective-trench": 3.37,
+   "disco-dress": 2.63,
+   "evening-gown": 4.82,
+   "varsity-cheer": 2.37
+  }
+ },
+ "roxie": {
+  "cold-open": {
+   "outfit_px": 20225,
+   "bbox": [
+    251,
+    410
+   ]
+  },
+  "spy-catsuit": {
+   "outfit_px": 89963,
+   "bbox": [
+    252,
+    719
+   ]
+  },
+  "detective-trench": {
+   "outfit_px": 117529,
+   "bbox": [
+    313,
+    623
+   ]
+  },
+  "disco-dress": {
+   "outfit_px": 90839,
+   "bbox": [
+    382,
+    482
+   ]
+  },
+  "evening-gown": {
+   "outfit_px": 168898,
+   "bbox": [
+    308,
+    794
+   ]
+  },
+  "varsity-cheer": {
+   "outfit_px": 73230,
+   "bbox": [
+    345,
+    471
+   ]
+  },
+  "area_ratio_vs_cold_open": {
+   "cold-open": 1.0,
+   "spy-catsuit": 4.45,
+   "detective-trench": 5.81,
+   "disco-dress": 4.49,
+   "evening-gown": 8.35,
+   "varsity-cheer": 3.62
+  }
+ },
+ "sable": {
+  "cold-open": {
+   "outfit_px": 19841,
+   "bbox": [
+    216,
+    369
+   ]
+  },
+  "spy-catsuit": {
+   "outfit_px": 78571,
+   "bbox": [
+    256,
+    666
+   ]
+  },
+  "detective-trench": {
+   "outfit_px": 91931,
+   "bbox": [
+    269,
+    624
+   ]
+  },
+  "disco-dress": {
+   "outfit_px": 61057,
+   "bbox": [
+    340,
+    458
+   ]
+  },
+  "evening-gown": {
+   "outfit_px": 142966,
+   "bbox": [
+    264,
+    826
+   ]
+  },
+  "varsity-cheer": {
+   "outfit_px": 55283,
+   "bbox": [
+    337,
+    444
+   ]
+  },
+  "area_ratio_vs_cold_open": {
+   "cold-open": 1.0,
+   "spy-catsuit": 3.96,
+   "detective-trench": 4.63,
+   "disco-dress": 3.08,
+   "evening-gown": 7.21,
+   "varsity-cheer": 2.79
+  }
+ },
+ "pattern_screen_fixed": {
+  "sable": {
+   "pattern_px": [
+    1659,
+    1464
+   ],
+   "overlap_ratio": 0.615,
+   "body_centroid_shift_px": 19.4
+  },
+  "velvet": {
+   "pattern_px": [
+    1198,
+    1248
+   ],
+   "overlap_ratio": 0.643,
+   "body_centroid_shift_px": 21.0
+  },
+  "roxie": {
+   "pattern_px": [
+    3975,
+    4142
+   ],
+   "overlap_ratio": 0.801,
+   "body_centroid_shift_px": 11.0
+  }
+ },
+ "trope_changes_on_cuts_only": [
+  {
+   "beat": 1,
+   "changed": [
+    "velvet"
+   ],
+   "note": "one changed off camera: Velvet trench"
+  },
+  {
+   "beat": 2,
+   "changed": [
+    "sable",
+    "roxie"
+   ],
+   "note": "two changed off camera: Roxie+Sable disco"
+  },
+  {
+   "beat": 3,
+   "changed": [
+    "sable",
+    "velvet",
+    "roxie"
+   ],
+   "note": "all matching gowns similar colourway"
+  },
+  {
+   "beat": 4,
+   "changed": [
+    "sable",
+    "velvet",
+    "roxie"
+   ],
+   "note": "all cheer, own colours, dance"
+  }
+ ]
+}
+GATE PASS
+/home/hatch/workspace/cape-dancers-wardrobe-dec20/proof/velvet-roxie-sable-wardrobe-trope.mp4 2100564 frames 140

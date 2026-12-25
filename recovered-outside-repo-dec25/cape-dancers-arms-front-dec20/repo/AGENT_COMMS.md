@@ -1,0 +1,161 @@
+# AGENT_COMMS
+<!-- APPROVED-DEFAULT-WALK-2026-12-19 -->
+## 2026-12-19 17:22 CST — PING ALL AGENTS: Cape Jones approved default walk
+
+<!-- APPROVED-DEFAULT-WALK-2026-12-19 -->
+## Cape Jones approved default walk/idle (owner Dec 19, 2026 17:22 CST)
+- APPROVED PERFECT / NEW DEFAULT: frontfix walk/idle in
+  `spawn/quality/walkmasc-capecloth-frontfix/` (landed 69e235a9c1).
+  Owner: "Okay perfect make that the approved new default... he should
+  never regress or do any other different walk unless I say so. Or unless
+  we are planning it for like a scene or something like that or like you
+  just author something new or it's in the animation."
+- Default clips: `walk_default_masc` / `idle_default_masc` (front-fixed:
+  upright unhunched, arms outward never inward, elbows clear of waist,
+  hands outside thighs, feet flat floor-tracked heel-strike/flat/toe-off,
+  cape bone-collider cloth). Actor speed 1.12 m/s.
+- Model: `cape-jones-spawn-walkmasc-capecloth-frontfix.glb`
+  48,276,016 B sha256
+  1674299887f8eb84dd81cdcac9a885766fc2049ba8d326523d9b6e76e9cf4acd
+  (chunks + manifest + reassemble.py in the folder above).
+- NEVER REGRESS: no other walk/idle as Cape Jones default in Spawn, 3D
+  show, game, or proof renders. Campy hunched bent-arm walk is a labelled
+  OPTION only. Exceptions only: owner says so, a planned scene reason, or
+  a newly authored animation with a stated reason. Any different default
+  is a regression and fails the gate before showing.
+- Spawn/Savi: swap this GLB in as the Jones model, default walk/idle clips
+  above, speed 1.12 m/s, campy selectable only; play-test front+side.
+  Full instructions: docs/APPROVED-DEFAULT-WALK.md.
+<!-- /APPROVED-DEFAULT-WALK-2026-12-19 -->
+
+All crews/chats: use this default now; update any lane still on legacy/
+CMU/hunched default. Savi swap instructions in docs/APPROVED-DEFAULT-WALK.md.
+<!-- /APPROVED-DEFAULT-WALK-2026-12-19 -->
+
+## 2026-12-20 12:31 CST — PING ALL AGENTS: pick up Cape Jones work, no new-direction drafts
+Owner: everything pushed to main, nothing held hostage; other agents
+pick up from existing work (cold open v6 + title fade, Sable eye fix
+7c679c8b58 + elbow/forearm-behind-bicep upgrade, storyboard CJ01-CJ30,
+Ep1 Immortal Qombat script/title card, Immortal Kombat correct-cuts
+inventory) instead of making whole new Episode 1 direction drafts.
+Full pickup map: docs/HANDOFF-PICKUP-DEC20.md. Sable elbow joints now
+sensed distal centroids, forearm z19 behind bicep z20, at rig source
+so every scene/clip inherits it. Verdict pending.
+
+## 2026-12-20 12:56 CST - APPROVED RIGS LOCKED: BROTHERMAN v16, AfroBeatz v7, intro v5
+Owner verdict on intro v5: good, all rigs look good, invisible square
+crop window gone, hand scaling good. Save corrected hand scale/pointing
+hand as the new approved rigs; only approved rigs used, never regress
+to broken ones. BROTHERMAN v16 (bae5cf2aa5c8) and AfroBeatz v7
+(1a48af312270) are APPROVED highest; v1-v15 / v1-v6 SUPERSEDED.
+Intro v5 (f5cae500a6d2) APPROVED; intro v1-v4 SUPERSEDED.
+Sable approved only rig Dec 20 12:44 CST. Registry:
+docs/RIG-APPROVAL-STATUS-DEC20.md. Keep working: new scenes on approved
+rigs only, voice-context law, Jerome/Sunset/title-card verdicts next.
+
+## 2026-12-20 12:44 CST — Sable only rig + Chowder attached
+Owner: Sable elbow rig perfect, only rig for her. Chowder clothes texture attached to model always for Sable/Velvet/Roxie in rig SPEC/render, no per-scene attach. Pickup: rigs-golden/{sable,velvet,roxie}/rig.py.
+
+## 2026-12-20 13:07 CST - Chowder exact cold-open pattern identity lock
+Owner: actual cold-open patterns, not random; never change pattern under mask or outfit color unless he orders it. Exact layer restored in rigs-golden/{velvet,roxie,sable}/rig.py: seed19 count300 rx7-16 ry5-11 x0.93, identity_locked, Velvet yellow cheetah / Roxie orange tiger / Sable white snow-leopard unchanged. Dense random x0.80 layer rejected/superseded. Proof scene-dancers-chowder-exact/, NOT APPROVED pending owner verdict.
+
+## 2026-12-20 13:13 CST - PING ALL AGENTS: VERBATIM LOG LAW, every turn
+Owner: document everything he says and everything agents say verbatim
+into the repo, everything past and future, every turn. Log file per chat
+in docs/verbatim-log/, append+check via tools/verbatim_log.py, land on
+main same session batched with the turn's work. Summary is not verbatim.
+Only secret values redacted. Full law docs/verbatim-log/README.md.
+Backfill of "Cape Jones spawn games and repos" chat landed with this ping.
+
+## 2026-12-20 13:12 CST BROTHERMAN vs Pantera rivalry canon + proof
+Ep4/5 rivalry history/match, 2D vs 3D, source-exact 2K26/GTA/Tekken moves, top-level tools only. Canon docs/story/BROTHERMAN-PANTERA-RIVALRY-CANON.md, proof production/scenes/brotherman-vs-pantera-rivalry/ NOT APPROVED pending verdict. Pick up from there, no new-direction draft.
+
+## 2026-12-20 13:04 CST - PING: Sunset Punch Dialogue landed, attach to video
+Owner supplied Sunset Punch dialogue wav and directed: label it
+**Sunset Punch Dialogue**, land in repo main so the agent with the
+Sunset Punch directives can grab it and attach it to the video at
+the start. Landed exact unmodified file:
+`sunset-punch-improved-20261220/dialogue/Sunset-Punch-Dialogue.wav`
+(18,966,528 B, 107.52s, sha256
+ca0f38567d3f88be87b460fb34dc01eb8d2cd2360527197f181ffcbc44a0540a)
+with README/manifest/ASR transcript in the same dialogue/ folder.
+Attaching agent: target
+`sunset-punch-improved-20261220/sunset-punch-improved-rigs-20261220.mp4`
+(90s, dialogue blank); dialogue is longer (107.52s, speech
+1.84-104.61s), align/trim per directives, normalize mix from
+-25.16 LUFS to about -14, master untouched. Context: single-voice
+Cape Jones day-recap monologue ending wrist-rocket malfunction;
+no response lines to unsaid things (voice context law).
+
+## 2026-12-20 13:10 CST — Dancers outfits + side stories
+Owner: Chowder fixed + rigs perfected, upgrade rigs, more outfits/FLA swaps same scale/placement/pegging, linework/shadows kept, texture swap any outfit always; scenes Totally Spies x Aqua Teen x SuperEgo, dancers acting spies/detectives, side stories/missions, Scooby/Totally/Ed Edd/Chowder identity mix. Landed production/dancers-side-stories/: outfit_system.py (slots swap, silhouette-identical gate), spy/detective/disco outfits all girls pieces/, identity pattern default every outfit, IDENTITIES.md, Tip Jar Case scene 12s. NOT APPROVED pending owner verdict. Pickup there, approved rigs only.
+
+## Dec 20 lock-hole close (121ebe2c)
+- CORRECTION to scene-lane note: BROTHERMAN v16 DID land (bae5cf2a) and is APPROVED Dec20 12:56; local v15-based socket v16 would have regressed approved point hand, NOT landed.
+- v17 candidate landed production/2d-parking-lot/brotherman-fla/full-gp-v17/ NOT APPROVED: approved v16 + wrist socket, junction bg 0 all 28 pose/sides dense 0, border 0, dev max 2.71%, min margin 97, pieces hash-identical v16.
+- Jerome v3 sensed gate fields landed art unchanged (junction 0, overlap 52, dev 0%).
+- CI rig-gate NOT ACTIVE: gh token scopes gist/read:org/repo no workflow; GitHub App connector 403 integration. Blocker docs/CI-RIG-GATE.md. Pre-commit fixed+active (afrobeatz v7/jerome v3/brotherman v17), gate PASS proof, regressed fixture FAIL.
+
+## Dec 20 14:50 CST auto-land runner
+- Merged PR #502 "Studio tools manifest+fetch: reassemble from in-repo parts" after Cast CI pass; merge commit 127036f6 verified on origin/main, production/tools/fetch-studio-tools.sh present (2462 bytes).
+- western-heart #1929 studio-tools parts merged by its lane during this run; not touched here.
+- All other core repos 0 open PRs; dream-girl #89/#9 held DO NOT MERGE/review. Active-lane dirty clones (xxxsl-assets, m-endorphin, bannon-*) held untouched, nothing deleted.
+
+## 2026-12-20 14:46 CST - Chowder MOVING pattern on clothes
+Owner: moving Chowder pattern on their clothes, shadows/linework kept; previous x0.93 overlay over baked print missed the mark. Fix in rigs-golden/{velvet,roxie,sable}/rig.py: baked print removed to clean plate (base+shadow+linework), identity print (Velvet yellow cheetah / Roxie orange tiger / Sable white snow-leopard, seed19) laid SCREEN-SPACE masked to outfit, shaded by clean plate. Body moves through pattern. Scenes pass spots=chowder_pattern(final_canvas) slice. Gate pattern layer identical while outfit travels 171-202px, outside-outfit 0. Proof scene-dancers-chowder-moving/, NOT APPROVED pending owner verdict.
+
+- BROTHERMAN angles-fighting Dec20 14:48 CST: side/3-4/back/fighting FLA angle pack + Hogan moveset proof vs Pantera King bank landed production/2d-parking-lot/brotherman-fla/angles-fighting/ NOT APPROVED pending verdict. Approved v16 front unchanged. Source-exact paired 2K26/Endorphin + exact King clips owed, none claimed pulled. Pick up from WHERE-IS-EVERYTHING.md, no new-direction drafts.
+
+## 2026-12-20 15:13 CST - Chowder pattern SCALE cold-open fix
+Owner: pattern too big, must be same scale as cold open, correct for any texture/pattern/colour/outfit. Measured baked cold-open print (Velvet spot ~12px, Roxie stripe ~10px, Sable spot ~8-9px rig units); old absolute-canvas spots 16-34px were 2.5x too big. Fix in rigs-golden/{velvet,roxie,sable}/rig.py: _CHOWDER_SCALE features in rig units x SPEC scale (cheetah step30 rx3.5-7, snow step27 rx3-6, tiger period34 width9), screen-space masked to outfit, shadows/linework over print, identity unchanged. Scenes pass scale=scene_scale. Gate spot med width 11px rig scale / 5px scene, pattern screen-fixed, outside-outfit 0. Proof scene-dancers-chowder-scale/, NOT APPROVED pending owner verdict.
+
+
+## Jerome voice v2 Chatterbox (Dec 20 2026 15:14 CST owner correction)
+v1 Kokoro am_liam pitch-2 REJECTED robot/no prosody, SUPERSEDED do not use. v2 = Wizard Gang Chatterbox weights (Echo/Cipher/Static pipe), owner-voice ref, exaggeration 0.70, chain -1 semitone, sample+scene in production/characters/jerome/voice/, NOT APPROVED pending ear verdict. Weights chunking into weights-chunks/ 32MiB pieces + manifest, reassemble_weights.py, no re-download. wizard-gang-voice-pipe character=jerome wired, PR #11 merged.
+
+## 2026-12-20 14:50 CST - Dancers wardrobe cuts + moving Chowder + outfit trope
+Owner: moving Chowder textures on clothes always, outfit consistent per scene, changes off camera on a cut as a trope (one/two/all change, matching or similar colourway, never random), different cuts/vibes/colours/textures not same cut recolored, texture behind linework and shadows. Landed production/dancers-side-stories/wardrobe/: spy catsuit pants, detective trench coat overlay, disco pleated mini, evening gown long skirt, varsity cheer cropped top, each own + matching colourways. Print applied in FINAL frame coordinates masked to outfit fill (pattern fixed to screen, body dances through it); baking pattern into a moving sprite is banned. Proof contact + 12s trope scene + gate, NOT APPROVED pending owner verdict. Pickup: build side stories on wardrobe.py BEATS state machine.
+
+## 2026-12-20 15:40 CST - Sable Chowder rosette fix + DEFAULT pixel sizing
+Owner: Velvet/Roxie patterns perfect, Sable pattern scale/pattern mismatched cold open, fix hers only; save Chowder method as DEFAULT pixel sizing unless owner says bigger/smaller/different. Measured baked Sable marks ~3px pale mauve-grey rosette dots rgb141,129,130; old solid 11px dark ellipses replaced with pale rosette clusters step40 ring4.4-6.4 dot0.9-1.6 rig units x SPEC scale, screen-space masked to outfit, shadows/linework over print. Velvet/Roxie rigs untouched. Default locked docs/CHOWDER-TEXTURE-DEFAULT.md. Gate dot med 3px rig/2px scene, screen-fixed, outside-outfit 0. Proof scene-sable-chowder-default/, Sable NOT APPROVED pending owner verdict.
+
+## 2026-12-20 15:56 CST - Chowder masking within clothing only
+Owner: patterns/masking has to be behind/within their clothing like Chowder, not covering their rig/body parts. Root cause: outfit mask was union of torso outfit pixels, print stamped after full composite, arms/hands/hair/legs over outfit got spotted. Fix every layer: visible-surface owner map in z-order (outfit fill topmost only), minus dilated ink, detail pixels excluded, scene print per girl before next girl pasted, shrink-only mask resize. Canonical rigs-golden velvet/roxie/sable render_character + wardrobe render_girl/proof_build. Gate proof/gate-mask.json forearms-crossed pattern on/off: 0 px changed outside visible outfit, 0 px on body/hair/hand/ink, old code stamped body measured. Proof mask-before-after.jpg + dancers-chowder-mask-fixed.mp4. NOT APPROVED pending verdict.
+
+## 2026-12-20 15:57 CST - Chowder ZOOM + SLOW proof gate
+Owner: stop worrying about size, zoom in and slow it down to prove the Chowder movement; slow/zoom is proof-only inspection, never finished product. Gate from now on: every Chowder proof ships >=2x screen-fixed outfit zoom crop + <=1/4 speed proof video + measured pattern identity/travel/outside-outfit 0. Proof scene-chowder-zoom-slow-proof/ (Sable 2x, Velvet/Roxie 2.7x, 1/4 speed, 18s, screen-fixed guides proof only). Pattern scale/identity unchanged. NOT APPROVED pending owner verdict.
+
+## 2026-12-20 15:56 CST - Sable Chowder pattern actually moving, visible slide
+Owner: pattern not moving like Chowder. Root cause measured: baked large grey blotches were never removed by median clean plate, so visible print moved WITH body; tiny pale rosettes screen-space on top invisible. Fix Sable rig only (Velvet/Roxie untouched perfect): percentile clean plate removes baked blotches, same-scale blotch clusters step46 rig units rgb130,126,134 seed19 laid screen-fixed final-frame, masked outfit only behind linework/shadows/body. Gate: outfit travel 680px, pattern shift 0, hash identical, Jaccard left/right 0.0, contrast ~90 grey, outside-outfit 0. Proof scene-sable-chowder-moving-visible/. NOT APPROVED pending owner verdict.
+
+## 2026-12-20 16:30 CST - Sable pattern movement APPROVED, walks to improve
+Owner Dec 20 16:30 CST: "Yep that pattern movement is good. You can save that as her pattern scale and pattern movement how we can do when we replace the color or pattern for her cut to her outfits just like how we did with Roxy and Velvet and then that movement that motion was a little weird that might have just been a test motion it was still kind of a little weird we would need to make better walks and that it was a little fast and a little stiff not really a good walk but either way it's good for the test for the movement of the texture and the scale and everything. So it did good on what it did but we need to improve the walks going forward and now we can keep working on the rest of the stuff. This is approved"
+Registry: docs/CHOWDER-TEXTURE-DEFAULT.md + docs/RIG-APPROVAL-STATUS-DEC20.md updated; Sable blotch step46 scale/movement is her default for colour/pattern swaps like Velvet/Roxie. Walk in test clip fast/stiff, NOT approved walk; improve dancer walks going forward, keep working rest.
+
+## 2026-12-20 16:29 CST - Sable straps over shoulders/neck + choker
+Owner: Sable apron straps did not go up over shoulders/around neck like others, fix cleaner, neck choker same outfit colour to connect; pattern behind body/arms good, save that way; show other outfits/cuts corrected; then more scenes, Immortal Kombat episode, everything into repo not hostage, verbatim/conversations/hidden folders pushed. Root cause: trench panel width/top measured from Sable narrow bikini outfit mask, panels hung as apron strips. Fix wardrobe upper_overlay_piece: trench geometry from shoulder/neck joints, straps slope over shoulder line to neck, same-colour choker connector joins both straps; same narrow-mask fix for catsuit/gown panels. Pattern masking law unchanged (visible-surface owner map, behind body). Gate proof/gate-strap.json PASS: pattern on/off 0 px outside visible outfit, 0 px on body/hair/hand/ink all girls. Proof trench-straps-fixed.jpg, zoom-sable-straps-choker.jpg, all-outfits-corrected.jpg (5 cuts x 3 girls). Verbatim owner turn in docs/verbatim-log part 5. NOT APPROVED pending owner verdict.
+
+- BROTHERMAN angles-clean-v2 Dec20 15:32 CST: owner caught v1 angle pack square-crop duplicate cropped arms (rectangular band pieces put static arm art in torso/pelvis). Rebuilt exclusive anatomical bone-capsule segmentation, shaped cuts, socket caps own-pixel fill, gate overlap 0 / torso+pelvis arm px 0. Landed production/2d-parking-lot/brotherman-fla/angles-clean-v2/ NOT APPROVED pending verdict, v1 angles-fighting SUPERSEDED. Approved v16 front unchanged.
+
+## 2026-12-20 15:58 CST - Dancer outfit rigs, Chowder inside outlines
+Owner: patterns/masking behind within clothing like Chowder, not covering rig/body; rigs with all outfits, textures/patterns inside outfit outlines within linework/shadows. Landed production/dancers-side-stories/outfit-rigs/: per-piece fill plate + mask + shadow-linework overlay for Velvet/Roxie/Sable x 6 outfits, registry slot/pivot/z. Renderer layer order fill -> screen-space Chowder pattern inside outline -> shadow/linework -> body z-order. Gate PASS diff outside outfit 0px arms-over pose. Contact + travel + zoom slow proof, NOT APPROVED pending owner verdict. Pickup: scenes render direct final frame with outfit_rigs.render_girl, never pattern after composite/sprite paste.
+
+## 2026-12-20 16:42 CST - Sable exact strap cut restored, choker connector only
+Owner correction: strap thickness/cut was changed, he did not ask to change the cut, only to add something, edit nothing else. Restored wardrobe.py to the exact pre-strap-fix cut (thin Sable straps, Velvet/Roxie/catsuit/gown panels exact) and added ONLY a same-colour neck choker connector joining Sable's two existing trench strap tops at neck base. Gate proof/gate-strap-restore.json PASS add-only: every upper overlay piece pixel-identical to original for all girls/cuts except Sable trench diff confined to the choker band; pattern mask 0 px outside outfit / on body. Proof trench-exact-cut-choker-only.jpg, zoom-sable-exact-straps-choker.jpg. Supersedes the widened-strap c2c860a6 geometry. NOT APPROVED pending owner verdict.
+
+
+## Jerome voice v3 Houston melodic (Dec 20 2026 16:38-16:39 CST owner correction)
+v2 sounded British/enunciated, SUPERSEDED. v3: ref = steady melodic rap segment owner vocal 14-26s (jerome-ref-v3.wav, also updated in wizard-gang-voice-pipe refs/), lines in Houston melodic cadence with ad-libs, original lines only, exaggeration 0.80 cfg 0.35 laid-back, chain tempo 0.96 autotune sheen slap throws reverb -14 LUFS. Sample+scene production/characters/jerome/voice/jerome-voice-v3-sample.mp3 / -scene.mp4, NOT APPROVED pending ear verdict. Weights-chunks unchanged in repo, no re-download. Original character voice, no artist clone claim.
+
+- BROTHERMAN side torso clean Dec20 16:47 CST: owner caught second set of arms down his side in side angle. Replaced side torso FLA piece with complete tank torso arms removed (back strap/chest exact, occluded side panel painted own teal, ink armhole, trap above seam), far arm pairs with near in side poses, gate skin-below-armhole 0 / border 0 / rest IoU 0.9903. Landed angles-clean-v2 pieces/side/torso.png + proof/renders side-torso-clean. NOT APPROVED pending verdict. Honest hole: side pelvis cap hole at hip next fix. Approved v16 front unchanged.
+
+## 2026-12-20 16:55 CST - Dancer outfit rigs APPROVED
+Owner verbatim: "Yep, those are approved and landed and then we can do different textures, different colors and always have them where when they're on screen they have the chowder moving texture effect on them and then we'll make more outfits for them later and more different cuts and styles and things like that but this is enough for now and then for now we'll just swap out different textures and different effects and different things on the little chowder universe like texture moving pattern thing so this is approved so far."
+Outfit rigs production/dancers-side-stories/outfit-rigs/ (4cd3e8436ea7)
+APPROVED. Dancers on screen always carry Chowder moving texture inside
+outfit outlines behind linework/shadows/body. For now swap textures,
+colours, effects on that system; more outfits/cuts/styles later
+owner-ordered. Next scenes: side-story direct final-frame via
+outfit_rigs.render_girl on approved rigs, outfit consistent per scene,
+changes on cuts/off camera as trope. Registry + README + approval status
+updated same commit.
