@@ -1,0 +1,136 @@
+{
+ "lane": "extremes verdict",
+ "date": "2026-12-25",
+ "counts": {
+  "approved-default": 6,
+  "pupil-variant": 1,
+  "white-mask-expression-variant": 1,
+  "approved-default-variant-made": 1
+ },
+ "owed": [
+  "offmodel-terror-take default purple-mask no-pupil variant: image service overloaded, not generated, do not claim",
+  "owner visual verdict on scream pupil/default pair"
+ ],
+ "entries": [
+  {
+   "id": "smear-speed-multiples",
+   "class": "approved-default",
+   "note": "no pupils visible (profile)",
+   "file": "libraries-extremes/extremes/smear-speed-multiples.png",
+   "sha256": "a59315f46207140b0ca57368cb9807bc8a11ced195a929e2261e28b56578732c",
+   "size": [
+    600,
+    295
+   ],
+   "owner_verdict": "approved 2026-12-25 (extremes good; classify by pupils/white-mask)"
+  },
+  {
+   "id": "impact-recoil",
+   "class": "approved-default",
+   "note": "all-white eyes, no pupils",
+   "file": "libraries-extremes/extremes/impact-recoil.png",
+   "sha256": "eba0810e7603eacbbb3171e559768d79264abde02519a0250a5e24c15343b9b3",
+   "size": [
+    487,
+    476
+   ],
+   "owner_verdict": "approved 2026-12-25 (extremes good; classify by pupils/white-mask)"
+  },
+  {
+   "id": "squash-anticipation",
+   "class": "approved-default",
+   "note": "all-white angry eyes, no pupils",
+   "file": "libraries-extremes/extremes/squash-anticipation.png",
+   "sha256": "a1ce6e6b182c27357da935d9dc7ba9fec7b580dad293c36ec409b3706cc2e2c3",
+   "size": [
+    367,
+    329
+   ],
+   "owner_verdict": "approved 2026-12-25 (extremes good; classify by pupils/white-mask)"
+  },
+  {
+   "id": "stretch-leap",
+   "class": "approved-default",
+   "note": "all-white eye, no pupils",
+   "file": "libraries-extremes/extremes/stretch-leap.png",
+   "sha256": "6463c63a31cb679d90f4e21c8312013a6aab25ecefafedf124f620a4b4fbe7a8",
+   "size": [
+    276,
+    549
+   ],
+   "owner_verdict": "approved 2026-12-25 (extremes good; classify by pupils/white-mask)"
+  },
+  {
+   "id": "spin-tornado-smear",
+   "class": "approved-default",
+   "note": "all-white eyes, no pupils",
+   "file": "libraries-extremes/extremes/spin-tornado-smear.png",
+   "sha256": "c39c689df0969b6436b73f4a887e36bf0d835d17f22d134c8e8538c19eda99d5",
+   "size": [
+    487,
+    453
+   ],
+   "owner_verdict": "approved 2026-12-25 (extremes good; classify by pupils/white-mask)"
+  },
+  {
+   "id": "impact-landing-held",
+   "class": "approved-default",
+   "note": "all-white eyes, no pupils",
+   "file": "libraries-extremes/extremes/impact-landing-held.png",
+   "sha256": "bf74d8da1d922ea6e296362bbb708dd38e301a164ab0a7ca2ffde116e16a3d0a",
+   "size": [
+    464,
+    443
+   ],
+   "owner_verdict": "approved 2026-12-25 (extremes good; classify by pupils/white-mask)"
+  },
+  {
+   "id": "offmodel-scream",
+   "class": "pupil-variant",
+   "note": "bulging eyes with pupils; default no-pupil variant made",
+   "file": "libraries-extremes/extremes/offmodel-scream.png",
+   "sha256": "c0863bbc6adf32f15a7bdfbc2f725606363fb8f71154739e0ebdcf54cc68371a",
+   "size": [
+    271,
+    474
+   ],
+   "owner_verdict": "approved 2026-12-25 (extremes good; classify by pupils/white-mask)"
+  },
+  {
+   "id": "offmodel-terror-take",
+   "class": "white-mask-expression-variant",
+   "note": "white mask + pupil eyes; expression variant, not default",
+   "file": "libraries-extremes/extremes/offmodel-terror-take.png",
+   "sha256": "2ada57eac1d06569eaf3abe3aba17bda5347619d79941e212d2f34f0657e9432",
+   "size": [
+    418,
+    427
+   ],
+   "owner_verdict": "approved 2026-12-25 (extremes good; classify by pupils/white-mask)"
+  },
+  {
+   "id": "offmodel-scream-default-nopupils",
+   "class": "approved-default-variant",
+   "note": "drawn eye-swap edit of pupil variant, all-white eyes no pupils, one magenta key, raw alpha; pair with offmodel-scream pupil variant",
+   "file": "libraries-extremes/extremes-verdict/offmodel-scream-default-nopupils.png",
+   "sha256": "e1b6dfe205771ca6e55c8b9dc457ba354fe6a2009b1544549ab55710f2972026",
+   "size": [
+    1072,
+    1928
+   ],
+   "owner_verdict": "made per owner instruction 2026-12-25; visual verdict on pair owed"
+  },
+  {
+   "id": "offmodel-scream-eyes-default-piece",
+   "class": "drawn-eye-piece",
+   "note": "separate clean FLA all-white eye piece generated, one magenta key; not composited (full drawn edit used for default variant)",
+   "file": "libraries-extremes/extremes-verdict/offmodel-scream-eyes-default-piece.png",
+   "sha256": "90717bf208097c77795d6de0e8bef53b1646105b03b07b5034a0e57cd5eb3887",
+   "size": [
+    1041,
+    966
+   ]
+  }
+ ],
+ "signature": "\u2014 Muse Cape (extremes verdict lane)"
+}
