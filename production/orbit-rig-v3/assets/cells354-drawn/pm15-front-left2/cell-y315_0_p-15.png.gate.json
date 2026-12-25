@@ -1,0 +1,15 @@
+{
+ "sources": [
+  "assets/cells354-spherical/cells/cell-y315_0_p+0.png",
+  "assets/cells354-spherical/cells/cell-y315_0_p-30.png"
+ ],
+ "resamples": 1,
+ "signed": "\u2014 Muse Cape",
+ "method": "generated-drawn one at a time, identity-locked same-yaw p0/p-30 neighbors, magenta flood key, uniform scale registration to interp height/top/center (single resample, see palette-correction.json), no warp/composite; measured cowl palette correction to (90,30,90) incl alpha restore (proof/drawn-pm15-front-left2/process_pm15_front_left2.py; raw 1280x1920)",
+ "palette": "cape-current",
+ "cowl_target": [
+  90,
+  30,
+  90
+ ]
+}

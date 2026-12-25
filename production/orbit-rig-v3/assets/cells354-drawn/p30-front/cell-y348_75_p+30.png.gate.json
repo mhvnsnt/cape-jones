@@ -1,0 +1,16 @@
+{
+ "sources": [
+  "assets/cells354-drawn/p30-front/cell-y337_5_p+30.png",
+  "assets/cells354-spherical/cells/cell-y0_0_p+30.png",
+  "assets/cells354-spherical/cells/cell-y0_0_p+0.png"
+ ],
+ "resamples": 1,
+ "signed": "\u2014 Muse Cape",
+ "method": "generated-drawn one at a time (2 takes), identity-locked y337.5 cell + y0 p+30 anchor + y0 p+0 front, nearly straight front slight turn, magenta flood key, no warp/composite/transform; measured cowl palette correction to (90,30,90) incl alpha restore (proof/drawn-p30-front/process_redraw_y348_75.py; raw 1280x1920 resized once to 800x1200); take1 5a5f99df installed, take2 da8b22ae rejected too-turned; ahash dist 32 from y337.5 / 1 from y0, still quantized to front anchor",
+ "palette": "cape-current",
+ "cowl_target": [
+  90,
+  30,
+  90
+ ]
+}

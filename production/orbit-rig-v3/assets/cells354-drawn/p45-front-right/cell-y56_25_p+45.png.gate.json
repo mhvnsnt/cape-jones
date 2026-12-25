@@ -1,0 +1,15 @@
+{
+ "sources": [
+  "assets/cells354-drawn/p60-right/cell-y56_25_p+60.png",
+  "assets/cells354-drawn/p30-right/cell-y56_25_p+30.png"
+ ],
+ "resamples": 1,
+ "signed": "\u2014 Muse Cape",
+ "method": "generated-drawn one at a time serially, identity-locked same-yaw p+60/p+30 neighbors, pitch halfway p+45, magenta flood key incl enclosed pockets (signature mean r>120 g<12), no warp/composite/transform; measured cowl palette correction to (90,30,90) incl alpha restore, scale interp lock height within +-3% of same-yaw p+60/p+30 midpoint, no registration needed, unsharp RGB 60x3 (proof/drawn-p45-front-right/process_p45_front_right.py (adapted drawn-p60-front-right via drawn-pm75-front); raw 1280x1920 resized once to 800x1200)",
+ "palette": "cape-current",
+ "cowl_target": [
+  90,
+  30,
+  90
+ ]
+}

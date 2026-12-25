@@ -1,0 +1,1829 @@
+{
+ "canvas": [
+  450,
+  222
+ ],
+ "head_source": "assets/expressions/nopupils/pieces-nopupils/front/head.png",
+ "eye_socket_white_L": [
+  193,
+  90,
+  224,
+  102
+ ],
+ "eye_socket_white_R": [
+  253,
+  90,
+  283,
+  102
+ ],
+ "eye_socket_pair_white": [
+  190,
+  87,
+  286,
+  105
+ ],
+ "eye_centre": [
+  238,
+  96
+ ],
+ "tan_face_bbox": [
+  194,
+  121,
+  288,
+  203
+ ],
+ "mouth_centre": [
+  239,
+  154
+ ],
+ "stern_mouth_width_px": 52,
+ "method": "per-piece white-bbox affine registration to measured socket; mouth centre/width measured",
+ "pieces": {
+  "eyes-default-blank": {
+   "piece_white_bbox": [
+    13,
+    6,
+    93,
+    21
+   ],
+   "scale": [
+    1.125,
+    0.7826
+   ],
+   "target_socket_white_bbox": [
+    190,
+    87,
+    286,
+    105
+   ],
+   "placed_alpha_bbox": [
+    180,
+    86,
+    295,
+    106
+   ],
+   "placed_white_bbox": [
+    192,
+    91,
+    282,
+    102
+   ]
+  },
+  "eyes-pupils-center": {
+   "piece_white_bbox": [
+    13,
+    6,
+    93,
+    21
+   ],
+   "scale": [
+    1.125,
+    0.7826
+   ],
+   "target_socket_white_bbox": [
+    190,
+    87,
+    286,
+    105
+   ],
+   "placed_alpha_bbox": [
+    180,
+    86,
+    295,
+    106
+   ],
+   "placed_white_bbox": [
+    192,
+    91,
+    282,
+    102
+   ]
+  },
+  "eyes-pupils-audience": {
+   "piece_white_bbox": [
+    13,
+    7,
+    93,
+    22
+   ],
+   "scale": [
+    1.125,
+    0.7826
+   ],
+   "target_socket_white_bbox": [
+    190,
+    87,
+    286,
+    105
+   ],
+   "placed_alpha_bbox": [
+    180,
+    85,
+    295,
+    105
+   ],
+   "placed_white_bbox": [
+    193,
+    90,
+    282,
+    102
+   ]
+  },
+  "eyes-look-left": {
+   "piece_white_bbox": [
+    9,
+    6,
+    89,
+    21
+   ],
+   "scale": [
+    1.125,
+    0.75
+   ],
+   "target_socket_white_bbox": [
+    190,
+    87,
+    286,
+    105
+   ],
+   "placed_alpha_bbox": [
+    185,
+    86,
+    296,
+    106
+   ],
+   "placed_white_bbox": [
+    193,
+    91,
+    283,
+    102
+   ]
+  },
+  "eyes-look-down": {
+   "piece_white_bbox": [
+    12,
+    5,
+    88,
+    20
+   ],
+   "scale": [
+    1.1842,
+    0.7826
+   ],
+   "target_socket_white_bbox": [
+    190,
+    87,
+    286,
+    105
+   ],
+   "placed_alpha_bbox": [
+    179,
+    87,
+    295,
+    107
+   ],
+   "placed_white_bbox": [
+    194,
+    91,
+    283,
+    102
+   ]
+  },
+  "eyes-look-up": {
+   "piece_white_bbox": [
+    14,
+    4,
+    93,
+    26
+   ],
+   "scale": [
+    1.1392,
+    0.6207
+   ],
+   "target_socket_white_bbox": [
+    190,
+    87,
+    286,
+    105
+   ],
+   "placed_alpha_bbox": [
+    179,
+    87,
+    297,
+    107
+   ],
+   "placed_white_bbox": [
+    193,
+    90,
+    283,
+    103
+   ]
+  },
+  "eyes-angry": {
+   "piece_white_bbox": [
+    10,
+    8,
+    89,
+    30
+   ],
+   "scale": [
+    1.1392,
+    0.5143
+   ],
+   "target_socket_white_bbox": [
+    190,
+    87,
+    286,
+    105
+   ],
+   "placed_alpha_bbox": [
+    185,
+    86,
+    295,
+    106
+   ],
+   "placed_white_bbox": [
+    194,
+    90,
+    283,
+    102
+   ]
+  },
+  "eyes-closed": {
+   "piece_white_bbox": [
+    10,
+    4,
+    89,
+    19
+   ],
+   "scale": [
+    1.1392,
+    0.7826
+   ],
+   "target_socket_white_bbox": [
+    190,
+    87,
+    286,
+    105
+   ],
+   "placed_alpha_bbox": [
+    186,
+    87,
+    294,
+    107
+   ],
+   "placed_white_bbox": [
+    194,
+    90,
+    283,
+    102
+   ]
+  },
+  "eyes-sideeye": {
+   "piece_white_bbox": [
+    12,
+    5,
+    90,
+    20
+   ],
+   "scale": [
+    1.1538,
+    0.7826
+   ],
+   "target_socket_white_bbox": [
+    190,
+    87,
+    286,
+    105
+   ],
+   "placed_alpha_bbox": [
+    180,
+    87,
+    294,
+    107
+   ],
+   "placed_white_bbox": [
+    193,
+    91,
+    283,
+    102
+   ]
+  },
+  "eyes-smug-sideeye": {
+   "piece_white_bbox": [
+    16,
+    10,
+    90,
+    20
+   ],
+   "scale": [
+    1.2162,
+    0.6429
+   ],
+   "target_socket_white_bbox": [
+    190,
+    87,
+    286,
+    105
+   ],
+   "placed_alpha_bbox": [
+    174,
+    87,
+    303,
+    107
+   ],
+   "placed_white_bbox": [
+    194,
+    94,
+    283,
+    100
+   ]
+  },
+  "mouths-stern-default": {
+   "centre": [
+    239,
+    154
+   ],
+   "width_px": 52,
+   "piece_px": [
+    201,
+    37
+   ]
+  },
+  "mouths-open": {
+   "centre": [
+    239,
+    154
+   ],
+   "width_px": 46,
+   "piece_px": [
+    244,
+    233
+   ]
+  },
+  "mouths-shout": {
+   "centre": [
+    239,
+    154
+   ],
+   "width_px": 48,
+   "piece_px": [
+    302,
+    428
+   ]
+  },
+  "mouths-smile": {
+   "centre": [
+    239,
+    154
+   ],
+   "width_px": 56,
+   "piece_px": [
+    314,
+    123
+   ]
+  },
+  "mouths-teeth": {
+   "centre": [
+    239,
+    154
+   ],
+   "width_px": 54,
+   "piece_px": [
+    286,
+    131
+   ]
+  },
+  "mouths-halfsmile": {
+   "centre": [
+    239,
+    154
+   ],
+   "width_px": 50,
+   "piece_px": [
+    258,
+    93
+   ]
+  },
+  "mouths-viseme-ee": {
+   "centre": [
+    239,
+    154
+   ],
+   "width_px": 56,
+   "piece_px": [
+    364,
+    186
+   ]
+  },
+  "mouths-viseme-eh": {
+   "centre": [
+    239,
+    154
+   ],
+   "width_px": 54,
+   "piece_px": [
+    258,
+    119
+   ]
+  },
+  "mouths-viseme-ah": {
+   "centre": [
+    239,
+    154
+   ],
+   "width_px": 46,
+   "piece_px": [
+    239,
+    362
+   ]
+  },
+  "mouths-viseme-mbp": {
+   "centre": [
+    239,
+    154
+   ],
+   "width_px": 52,
+   "piece_px": [
+    272,
+    55
+   ]
+  },
+  "mouths-viseme-fv": {
+   "centre": [
+    239,
+    154
+   ],
+   "width_px": 50,
+   "piece_px": [
+    264,
+    129
+   ]
+  },
+  "mouths-viseme-l": {
+   "centre": [
+    239,
+    154
+   ],
+   "width_px": 52,
+   "piece_px": [
+    344,
+    223
+   ]
+  },
+  "mouths-viseme-sz": {
+   "centre": [
+    239,
+    154
+   ],
+   "width_px": 54,
+   "piece_px": [
+    248,
+    69
+   ]
+  },
+  "mouths-viseme-th": {
+   "centre": [
+    239,
+    154
+   ],
+   "width_px": 46,
+   "piece_px": [
+    221,
+    178
+   ]
+  },
+  "mouths-viseme-r": {
+   "centre": [
+    239,
+    154
+   ],
+   "width_px": 44,
+   "piece_px": [
+    201,
+    222
+   ]
+  },
+  "mouths-viseme-gk": {
+   "centre": [
+    239,
+    154
+   ],
+   "width_px": 46,
+   "piece_px": [
+    228,
+    324
+   ]
+  },
+  "mouths-viseme-oh": {
+   "centre": [
+    239,
+    154
+   ],
+   "width_px": 32,
+   "piece_px": [
+    157,
+    167
+   ]
+  },
+  "mouths-viseme-w": {
+   "centre": [
+    239,
+    154
+   ],
+   "width_px": 26,
+   "piece_px": [
+    90,
+    112
+   ]
+  },
+  "mouths-viseme-oo": {
+   "centre": [
+    239,
+    154
+   ],
+   "width_px": 26,
+   "piece_px": [
+    81,
+    102
+   ]
+  },
+  "mouths-stern-drawn": {
+   "centre": [
+    239,
+    154
+   ],
+   "width_px": 52,
+   "piece_px": [
+    261,
+    38
+   ]
+  },
+  "mouths-open-drawn": {
+   "centre": [
+    239,
+    154
+   ],
+   "width_px": 46,
+   "piece_px": [
+    222,
+    235
+   ]
+  },
+  "mouths-shout-drawn": {
+   "centre": [
+    239,
+    154
+   ],
+   "width_px": 46,
+   "piece_px": [
+    290,
+    450
+   ]
+  },
+  "mouths-grin": {
+   "centre": [
+    239,
+    154
+   ],
+   "width_px": 58,
+   "piece_px": [
+    369,
+    187
+   ]
+  },
+  "mouths-frown": {
+   "centre": [
+    239,
+    154
+   ],
+   "width_px": 50,
+   "piece_px": [
+    271,
+    53
+   ]
+  },
+  "mouths-laugh": {
+   "centre": [
+    239,
+    154
+   ],
+   "width_px": 56,
+   "piece_px": [
+    383,
+    294
+   ]
+  },
+  "mouths-worried": {
+   "centre": [
+    239,
+    154
+   ],
+   "width_px": 50,
+   "piece_px": [
+    296,
+    54
+   ]
+  },
+  "mouths-snarl": {
+   "centre": [
+    239,
+    154
+   ],
+   "width_px": 52,
+   "piece_px": [
+    289,
+    166
+   ]
+  },
+  "mouths-surprised": {
+   "centre": [
+    239,
+    154
+   ],
+   "width_px": 34,
+   "piece_px": [
+    170,
+    192
+   ]
+  },
+  "mouths-determined": {
+   "centre": [
+    239,
+    154
+   ],
+   "width_px": 52,
+   "piece_px": [
+    261,
+    36
+   ]
+  },
+  "mouths-smirk": {
+   "centre": [
+    239,
+    154
+   ],
+   "width_px": 52,
+   "piece_px": [
+    314,
+    126
+   ]
+  },
+  "mouths-yawn": {
+   "centre": [
+    239,
+    154
+   ],
+   "width_px": 44,
+   "piece_px": [
+    250,
+    416
+   ]
+  },
+  "mouths-whisper": {
+   "centre": [
+    239,
+    154
+   ],
+   "width_px": 46,
+   "piece_px": [
+    214,
+    94
+   ]
+  },
+  "eyes-deadpan": {
+   "centre": [
+    238,
+    96
+   ],
+   "width_px": 96,
+   "piece_px": [
+    96,
+    17
+   ]
+  },
+  "eyes-determined": {
+   "centre": [
+    238,
+    96
+   ],
+   "width_px": 96,
+   "piece_px": [
+    96,
+    29
+   ]
+  },
+  "eyes-focused": {
+   "centre": [
+    238,
+    96
+   ],
+   "width_px": 96,
+   "piece_px": [
+    96,
+    16
+   ]
+  },
+  "eyes-half-lid": {
+   "centre": [
+    238,
+    96
+   ],
+   "width_px": 96,
+   "piece_px": [
+    96,
+    16
+   ]
+  },
+  "eyes-happy-arc": {
+   "centre": [
+    238,
+    96
+   ],
+   "width_px": 96,
+   "piece_px": [
+    96,
+    18
+   ]
+  },
+  "eyes-heavy-lid": {
+   "centre": [
+    238,
+    96
+   ],
+   "width_px": 96,
+   "piece_px": [
+    96,
+    10
+   ]
+  },
+  "eyes-intrigued": {
+   "centre": [
+    238,
+    96
+   ],
+   "width_px": 96,
+   "piece_px": [
+    96,
+    24
+   ]
+  },
+  "eyes-look-down-left": {
+   "centre": [
+    238,
+    96
+   ],
+   "width_px": 96,
+   "piece_px": [
+    96,
+    16
+   ]
+  },
+  "eyes-look-down-right": {
+   "centre": [
+    238,
+    96
+   ],
+   "width_px": 96,
+   "piece_px": [
+    96,
+    16
+   ]
+  },
+  "eyes-look-right": {
+   "centre": [
+    238,
+    96
+   ],
+   "width_px": 96,
+   "piece_px": [
+    96,
+    22
+   ]
+  },
+  "eyes-look-up-left": {
+   "centre": [
+    238,
+    96
+   ],
+   "width_px": 96,
+   "piece_px": [
+    96,
+    24
+   ]
+  },
+  "eyes-look-up-right": {
+   "centre": [
+    238,
+    96
+   ],
+   "width_px": 96,
+   "piece_px": [
+    96,
+    24
+   ]
+  },
+  "eyes-pupils-down": {
+   "centre": [
+    238,
+    96
+   ],
+   "width_px": 96,
+   "piece_px": [
+    96,
+    19
+   ]
+  },
+  "eyes-pupils-left": {
+   "centre": [
+    238,
+    96
+   ],
+   "width_px": 96,
+   "piece_px": [
+    96,
+    19
+   ]
+  },
+  "eyes-pupils-right": {
+   "centre": [
+    238,
+    96
+   ],
+   "width_px": 96,
+   "piece_px": [
+    96,
+    20
+   ]
+  },
+  "eyes-pupils-up": {
+   "centre": [
+    238,
+    96
+   ],
+   "width_px": 96,
+   "piece_px": [
+    96,
+    20
+   ]
+  },
+  "eyes-questioning": {
+   "centre": [
+    238,
+    96
+   ],
+   "width_px": 96,
+   "piece_px": [
+    96,
+    29
+   ]
+  },
+  "eyes-sad-droop": {
+   "centre": [
+    238,
+    96
+   ],
+   "width_px": 96,
+   "piece_px": [
+    96,
+    22
+   ]
+  },
+  "eyes-sideeye-right": {
+   "centre": [
+    238,
+    96
+   ],
+   "width_px": 96,
+   "piece_px": [
+    96,
+    20
+   ]
+  },
+  "eyes-squint": {
+   "centre": [
+    238,
+    96
+   ],
+   "width_px": 96,
+   "piece_px": [
+    96,
+    10
+   ]
+  },
+  "eyes-straining": {
+   "centre": [
+    238,
+    96
+   ],
+   "width_px": 96,
+   "piece_px": [
+    96,
+    17
+   ]
+  },
+  "eyes-suspicious-narrow": {
+   "centre": [
+    238,
+    96
+   ],
+   "width_px": 96,
+   "piece_px": [
+    96,
+    18
+   ]
+  },
+  "eyes-tired": {
+   "centre": [
+    238,
+    96
+   ],
+   "width_px": 96,
+   "piece_px": [
+    96,
+    13
+   ]
+  },
+  "eyes-wide-fear": {
+   "centre": [
+    238,
+    96
+   ],
+   "width_px": 96,
+   "piece_px": [
+    96,
+    25
+   ]
+  },
+  "eyes-wide-surprised": {
+   "centre": [
+    238,
+    96
+   ],
+   "width_px": 96,
+   "piece_px": [
+    96,
+    26
+   ]
+  },
+  "eyes-wink-left": {
+   "centre": [
+    238,
+    96
+   ],
+   "width_px": 96,
+   "piece_px": [
+    96,
+    19
+   ]
+  },
+  "eyes-wink-right": {
+   "centre": [
+    238,
+    96
+   ],
+   "width_px": 96,
+   "piece_px": [
+    96,
+    19
+   ]
+  },
+  "brows-angry": {
+   "centre": [
+    238,
+    80
+   ],
+   "width_px": 96,
+   "piece_px": [
+    96,
+    25
+   ]
+  },
+  "brows-confused-asym": {
+   "centre": [
+    238,
+    80
+   ],
+   "width_px": 96,
+   "piece_px": [
+    96,
+    27
+   ]
+  },
+  "brows-contempt": {
+   "centre": [
+    238,
+    80
+   ],
+   "width_px": 96,
+   "piece_px": [
+    96,
+    18
+   ]
+  },
+  "brows-determined": {
+   "centre": [
+    238,
+    80
+   ],
+   "width_px": 96,
+   "piece_px": [
+    96,
+    20
+   ]
+  },
+  "brows-fear": {
+   "centre": [
+    238,
+    80
+   ],
+   "width_px": 96,
+   "piece_px": [
+    96,
+    25
+   ]
+  },
+  "brows-focused": {
+   "centre": [
+    238,
+    80
+   ],
+   "width_px": 96,
+   "piece_px": [
+    96,
+    19
+   ]
+  },
+  "brows-furrowed": {
+   "centre": [
+    238,
+    80
+   ],
+   "width_px": 96,
+   "piece_px": [
+    96,
+    21
+   ]
+  },
+  "brows-questioning-one": {
+   "centre": [
+    238,
+    80
+   ],
+   "width_px": 96,
+   "piece_px": [
+    96,
+    29
+   ]
+  },
+  "brows-raised": {
+   "centre": [
+    238,
+    80
+   ],
+   "width_px": 96,
+   "piece_px": [
+    96,
+    16
+   ]
+  },
+  "brows-relaxed": {
+   "centre": [
+    238,
+    80
+   ],
+   "width_px": 96,
+   "piece_px": [
+    96,
+    12
+   ]
+  },
+  "brows-sad": {
+   "centre": [
+    238,
+    80
+   ],
+   "width_px": 96,
+   "piece_px": [
+    96,
+    21
+   ]
+  },
+  "brows-smug": {
+   "centre": [
+    238,
+    80
+   ],
+   "width_px": 96,
+   "piece_px": [
+    96,
+    22
+   ]
+  },
+  "brows-stern": {
+   "centre": [
+    238,
+    80
+   ],
+   "width_px": 96,
+   "piece_px": [
+    96,
+    10
+   ]
+  },
+  "brows-surprised": {
+   "centre": [
+    238,
+    80
+   ],
+   "width_px": 96,
+   "piece_px": [
+    96,
+    24
+   ]
+  },
+  "brows-worried": {
+   "centre": [
+    238,
+    80
+   ],
+   "width_px": 96,
+   "piece_px": [
+    96,
+    25
+   ]
+  },
+  "mouths-bite-lip": {
+   "centre": [
+    239,
+    154
+   ]
+  },
+  "mouths-chew": {
+   "centre": [
+    239,
+    154
+   ]
+  },
+  "mouths-contempt": {
+   "centre": [
+    239,
+    154
+   ]
+  },
+  "mouths-determined-open": {
+   "centre": [
+    239,
+    154
+   ]
+  },
+  "mouths-frown-deep": {
+   "centre": [
+    239,
+    154
+   ]
+  },
+  "mouths-grimace": {
+   "centre": [
+    239,
+    154
+   ]
+  },
+  "mouths-grin-small": {
+   "centre": [
+    239,
+    154
+   ]
+  },
+  "mouths-grin-wide": {
+   "centre": [
+    239,
+    154
+   ]
+  },
+  "mouths-halfsmile-left": {
+   "centre": [
+    239,
+    154
+   ]
+  },
+  "mouths-halfsmile-right": {
+   "centre": [
+    239,
+    154
+   ]
+  },
+  "mouths-laugh-small": {
+   "centre": [
+    239,
+    154
+   ]
+  },
+  "mouths-laugh-wide": {
+   "centre": [
+    239,
+    154
+   ]
+  },
+  "mouths-open-small": {
+   "centre": [
+    239,
+    154
+   ]
+  },
+  "mouths-open-wide": {
+   "centre": [
+    239,
+    154
+   ]
+  },
+  "mouths-pout": {
+   "centre": [
+    239,
+    154
+   ]
+  },
+  "mouths-puff-cheeks": {
+   "centre": [
+    239,
+    154
+   ]
+  },
+  "mouths-shout-wide": {
+   "centre": [
+    239,
+    154
+   ]
+  },
+  "mouths-smile-small": {
+   "centre": [
+    239,
+    154
+   ]
+  },
+  "mouths-smile-wide": {
+   "centre": [
+    239,
+    154
+   ]
+  },
+  "mouths-smirk-left": {
+   "centre": [
+    239,
+    154
+   ]
+  },
+  "mouths-smirk-right": {
+   "centre": [
+    239,
+    154
+   ]
+  },
+  "mouths-snarl-wide": {
+   "centre": [
+    239,
+    154
+   ]
+  },
+  "mouths-stern-soft": {
+   "centre": [
+    239,
+    154
+   ]
+  },
+  "mouths-stern-tight": {
+   "centre": [
+    239,
+    154
+   ]
+  },
+  "mouths-surprised-small": {
+   "centre": [
+    239,
+    154
+   ]
+  },
+  "mouths-surprised-wide": {
+   "centre": [
+    239,
+    154
+   ]
+  },
+  "mouths-talk-1": {
+   "centre": [
+    239,
+    154
+   ]
+  },
+  "mouths-talk-2": {
+   "centre": [
+    239,
+    154
+   ]
+  },
+  "mouths-talk-3": {
+   "centre": [
+    239,
+    154
+   ]
+  },
+  "mouths-talk-4": {
+   "centre": [
+    239,
+    154
+   ]
+  },
+  "mouths-talk-5": {
+   "centre": [
+    239,
+    154
+   ]
+  },
+  "mouths-talk-6": {
+   "centre": [
+    239,
+    154
+   ]
+  },
+  "mouths-teeth-clench": {
+   "centre": [
+    239,
+    154
+   ]
+  },
+  "mouths-teeth-grit": {
+   "centre": [
+    239,
+    154
+   ]
+  },
+  "mouths-tongue-out": {
+   "centre": [
+    239,
+    154
+   ]
+  },
+  "mouths-viseme-ah-small": {
+   "centre": [
+    239,
+    154
+   ]
+  },
+  "mouths-viseme-ah-wide": {
+   "centre": [
+    239,
+    154
+   ]
+  },
+  "mouths-viseme-ee-small": {
+   "centre": [
+    239,
+    154
+   ]
+  },
+  "mouths-viseme-ee-wide": {
+   "centre": [
+    239,
+    154
+   ]
+  },
+  "mouths-viseme-eh-small": {
+   "centre": [
+    239,
+    154
+   ]
+  },
+  "mouths-viseme-eh-wide": {
+   "centre": [
+    239,
+    154
+   ]
+  },
+  "mouths-viseme-fv-bite": {
+   "centre": [
+    239,
+    154
+   ]
+  },
+  "mouths-viseme-fv-small": {
+   "centre": [
+    239,
+    154
+   ]
+  },
+  "mouths-viseme-gk-open": {
+   "centre": [
+    239,
+    154
+   ]
+  },
+  "mouths-viseme-gk-small": {
+   "centre": [
+    239,
+    154
+   ]
+  },
+  "mouths-viseme-l-curl": {
+   "centre": [
+    239,
+    154
+   ]
+  },
+  "mouths-viseme-l-small": {
+   "centre": [
+    239,
+    154
+   ]
+  },
+  "mouths-viseme-mbp-small": {
+   "centre": [
+    239,
+    154
+   ]
+  },
+  "mouths-viseme-mbp-tight": {
+   "centre": [
+    239,
+    154
+   ]
+  },
+  "mouths-viseme-oh-small": {
+   "centre": [
+    239,
+    154
+   ]
+  },
+  "mouths-viseme-oh-wide": {
+   "centre": [
+    239,
+    154
+   ]
+  },
+  "mouths-viseme-oo-small": {
+   "centre": [
+    239,
+    154
+   ]
+  },
+  "mouths-viseme-oo-wide": {
+   "centre": [
+    239,
+    154
+   ]
+  },
+  "mouths-viseme-r-growl": {
+   "centre": [
+    239,
+    154
+   ]
+  },
+  "mouths-viseme-r-small": {
+   "centre": [
+    239,
+    154
+   ]
+  },
+  "mouths-viseme-sz-clench": {
+   "centre": [
+    239,
+    154
+   ]
+  },
+  "mouths-viseme-sz-small": {
+   "centre": [
+    239,
+    154
+   ]
+  },
+  "mouths-viseme-th-bite": {
+   "centre": [
+    239,
+    154
+   ]
+  },
+  "mouths-viseme-th-small": {
+   "centre": [
+    239,
+    154
+   ]
+  },
+  "mouths-viseme-w-pucker": {
+   "centre": [
+    239,
+    154
+   ]
+  },
+  "mouths-viseme-w-small": {
+   "centre": [
+    239,
+    154
+   ]
+  },
+  "mouths-whisper-small": {
+   "centre": [
+    239,
+    154
+   ]
+  },
+  "mouths-worried-open": {
+   "centre": [
+    239,
+    154
+   ]
+  },
+  "mouths-yawn-wide": {
+   "centre": [
+    239,
+    154
+   ]
+  },
+  "mouths-angry-clench": {
+   "centre": [
+    239,
+    154
+   ]
+  },
+  "mouths-angry-open": {
+   "centre": [
+    239,
+    154
+   ]
+  },
+  "mouths-awkward-grin": {
+   "centre": [
+    239,
+    154
+   ]
+  },
+  "mouths-battle-cry": {
+   "centre": [
+    239,
+    154
+   ]
+  },
+  "mouths-blow": {
+   "centre": [
+    239,
+    154
+   ]
+  },
+  "mouths-breath-in": {
+   "centre": [
+    239,
+    154
+   ]
+  },
+  "mouths-breath-out": {
+   "centre": [
+    239,
+    154
+   ]
+  },
+  "mouths-charge-shout": {
+   "centre": [
+    239,
+    154
+   ]
+  },
+  "mouths-confused-mouth": {
+   "centre": [
+    239,
+    154
+   ]
+  },
+  "mouths-cry-open": {
+   "centre": [
+    239,
+    154
+   ]
+  },
+  "mouths-determined-grin": {
+   "centre": [
+    239,
+    154
+   ]
+  },
+  "mouths-determined-shout": {
+   "centre": [
+    239,
+    154
+   ]
+  },
+  "mouths-dizzy-mouth": {
+   "centre": [
+    239,
+    154
+   ]
+  },
+  "mouths-drink-mouth": {
+   "centre": [
+    239,
+    154
+   ]
+  },
+  "mouths-eat-mouth": {
+   "centre": [
+    239,
+    154
+   ]
+  },
+  "mouths-effort-grit": {
+   "centre": [
+    239,
+    154
+   ]
+  },
+  "mouths-effort-shout": {
+   "centre": [
+    239,
+    154
+   ]
+  },
+  "mouths-evil-grin": {
+   "centre": [
+    239,
+    154
+   ]
+  },
+  "mouths-gasp": {
+   "centre": [
+    239,
+    154
+   ]
+  },
+  "mouths-hero-grin": {
+   "centre": [
+    239,
+    154
+   ]
+  },
+  "mouths-hit-reaction": {
+   "centre": [
+    239,
+    154
+   ]
+  },
+  "mouths-hmm": {
+   "centre": [
+    239,
+    154
+   ]
+  },
+  "mouths-impact-grimace": {
+   "centre": [
+    239,
+    154
+   ]
+  },
+  "mouths-knocked-out-mouth": {
+   "centre": [
+    239,
+    154
+   ]
+  },
+  "mouths-laugh-tears": {
+   "centre": [
+    239,
+    154
+   ]
+  },
+  "mouths-nervous-grin": {
+   "centre": [
+    239,
+    154
+   ]
+  },
+  "mouths-no-stern": {
+   "centre": [
+    239,
+    154
+   ]
+  },
+  "mouths-oh-no": {
+   "centre": [
+    239,
+    154
+   ]
+  },
+  "mouths-pain-grit": {
+   "centre": [
+    239,
+    154
+   ]
+  },
+  "mouths-pain-open": {
+   "centre": [
+    239,
+    154
+   ]
+  },
+  "mouths-proud-smile": {
+   "centre": [
+    239,
+    154
+   ]
+  },
+  "mouths-question-mouth": {
+   "centre": [
+    239,
+    154
+   ]
+  },
+  "mouths-relieved-smile": {
+   "centre": [
+    239,
+    154
+   ]
+  },
+  "mouths-sad-open": {
+   "centre": [
+    239,
+    154
+   ]
+  },
+  "mouths-sad-tremble": {
+   "centre": [
+    239,
+    154
+   ]
+  },
+  "mouths-sigh": {
+   "centre": [
+    239,
+    154
+   ]
+  },
+  "mouths-sing-open": {
+   "centre": [
+    239,
+    154
+   ]
+  },
+  "mouths-sing-wide": {
+   "centre": [
+    239,
+    154
+   ]
+  },
+  "mouths-sleepy-mouth": {
+   "centre": [
+    239,
+    154
+   ]
+  },
+  "mouths-smug-grin": {
+   "centre": [
+    239,
+    154
+   ]
+  },
+  "mouths-spit-mouth": {
+   "centre": [
+    239,
+    154
+   ]
+  },
+  "mouths-taunt-grin": {
+   "centre": [
+    239,
+    154
+   ]
+  },
+  "mouths-taunt-open": {
+   "centre": [
+    239,
+    154
+   ]
+  },
+  "mouths-thinking-mouth": {
+   "centre": [
+    239,
+    154
+   ]
+  },
+  "mouths-uh-oh": {
+   "centre": [
+    239,
+    154
+   ]
+  },
+  "mouths-war-shout": {
+   "centre": [
+    239,
+    154
+   ]
+  },
+  "mouths-whistle": {
+   "centre": [
+    239,
+    154
+   ]
+  },
+  "mouths-yeah-grin": {
+   "centre": [
+    239,
+    154
+   ]
+  }
+ }
+}
