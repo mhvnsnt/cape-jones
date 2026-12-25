@@ -1,0 +1,870 @@
+{
+ "doctrine": "Draw every angle (354 key cells) AND use skew where necessary (in-betweens, cycles, extremes) \u2014 skew supplements drawn keys, never replaces them. Separate head/body/arm pivots per direction.",
+ "expressions_generated": [
+  {
+   "id": "neutral-stern",
+   "file": "assets/libraries/expressions/neutral-stern.png",
+   "type": "generated-drawn",
+   "default_eyes": "all-white NO PUPILS"
+  },
+  {
+   "id": "angry",
+   "file": "assets/libraries/expressions/angry.png",
+   "type": "generated-drawn",
+   "default_eyes": "all-white NO PUPILS"
+  },
+  {
+   "id": "shouting",
+   "file": "assets/libraries/expressions/shouting.png",
+   "type": "generated-drawn",
+   "default_eyes": "all-white NO PUPILS"
+  },
+  {
+   "id": "laughing",
+   "file": "assets/libraries/expressions/laughing.png",
+   "type": "generated-drawn",
+   "default_eyes": "all-white NO PUPILS"
+  },
+  {
+   "id": "surprised",
+   "file": "assets/libraries/expressions/surprised.png",
+   "type": "generated-drawn",
+   "default_eyes": "all-white NO PUPILS"
+  },
+  {
+   "id": "worried",
+   "file": "assets/libraries/expressions/worried.png",
+   "type": "generated-drawn",
+   "default_eyes": "all-white NO PUPILS"
+  },
+  {
+   "id": "smirk",
+   "file": "assets/libraries/expressions/smirk.png",
+   "type": "generated-drawn",
+   "default_eyes": "all-white NO PUPILS"
+  },
+  {
+   "id": "determined",
+   "file": "assets/libraries/expressions/determined.png",
+   "type": "generated-drawn",
+   "default_eyes": "all-white NO PUPILS"
+  },
+  {
+   "id": "blink",
+   "file": "assets/libraries/expressions/blink.png",
+   "type": "generated-drawn",
+   "default_eyes": "all-white NO PUPILS"
+  },
+  {
+   "id": "side-eye",
+   "file": "assets/libraries/expressions/side-eye.png",
+   "type": "generated-drawn",
+   "default_eyes": "all-white NO PUPILS"
+  },
+  {
+   "id": "teeth-grit",
+   "file": "assets/libraries/expressions/teeth-grit.png",
+   "type": "generated-drawn",
+   "default_eyes": "all-white NO PUPILS"
+  },
+  {
+   "id": "yawn",
+   "file": "assets/libraries/expressions/yawn.png",
+   "type": "generated-drawn",
+   "default_eyes": "all-white NO PUPILS"
+  }
+ ],
+ "cape_cycle_generated": [
+  {
+   "id": "hang",
+   "file": "assets/libraries/cape-cycle/hang.png",
+   "type": "generated-drawn",
+   "default_eyes": "all-white NO PUPILS"
+  },
+  {
+   "id": "billow",
+   "file": "assets/libraries/cape-cycle/billow.png",
+   "type": "generated-drawn",
+   "default_eyes": "all-white NO PUPILS"
+  },
+  {
+   "id": "sweep-left",
+   "file": "assets/libraries/cape-cycle/sweep-left.png",
+   "type": "generated-drawn",
+   "default_eyes": "all-white NO PUPILS"
+  },
+  {
+   "id": "sweep-right",
+   "file": "assets/libraries/cape-cycle/sweep-right.png",
+   "type": "generated-drawn",
+   "default_eyes": "all-white NO PUPILS"
+  },
+  {
+   "id": "flap-up",
+   "file": "assets/libraries/cape-cycle/flap-up.png",
+   "type": "generated-drawn",
+   "default_eyes": "all-white NO PUPILS"
+  },
+  {
+   "id": "wrap",
+   "file": "assets/libraries/cape-cycle/wrap.png",
+   "type": "generated-drawn",
+   "default_eyes": "all-white NO PUPILS"
+  },
+  {
+   "id": "spread-wide",
+   "file": "assets/libraries/cape-cycle/spread-wide.png",
+   "type": "generated-drawn",
+   "default_eyes": "all-white NO PUPILS"
+  },
+  {
+   "id": "wind-stream",
+   "file": "assets/libraries/cape-cycle/wind-stream.png",
+   "type": "generated-drawn",
+   "default_eyes": "all-white NO PUPILS"
+  }
+ ],
+ "cape_source_pieces": [
+  {
+   "id": "cape-billowing-20261031",
+   "file": "assets/fla-pieces/cape/cape-billowing-20261031.png",
+   "type": "actual-source"
+  },
+  {
+   "id": "cape-draped-20261031",
+   "file": "assets/fla-pieces/cape/cape-draped-20261031.png",
+   "type": "actual-source"
+  },
+  {
+   "id": "cape-lying-flat-20261031",
+   "file": "assets/fla-pieces/cape/cape-lying-flat-20261031.png",
+   "type": "actual-source"
+  },
+  {
+   "id": "cape-swinging-20261031",
+   "file": "assets/fla-pieces/cape/cape-swinging-20261031.png",
+   "type": "actual-source"
+  },
+  {
+   "id": "cape_billow",
+   "file": "assets/fla-pieces/cape/cape_billow.png",
+   "type": "actual-source"
+  },
+  {
+   "id": "cape_billow_pose",
+   "file": "assets/fla-pieces/cape/cape_billow_pose.png",
+   "type": "actual-source"
+  },
+  {
+   "id": "cape_diag",
+   "file": "assets/fla-pieces/cape/cape_diag.png",
+   "type": "actual-source"
+  },
+  {
+   "id": "cape_hang",
+   "file": "assets/fla-pieces/cape/cape_hang.png",
+   "type": "actual-source"
+  },
+  {
+   "id": "cape_settle",
+   "file": "assets/fla-pieces/cape/cape_settle.png",
+   "type": "actual-source"
+  },
+  {
+   "id": "cape_sweep",
+   "file": "assets/fla-pieces/cape/cape_sweep.png",
+   "type": "actual-source"
+  }
+ ],
+ "hands": [
+  {
+   "id": "Hand_1_Fist",
+   "file": "assets/fla-pieces/hands/Hand_1_Fist.png",
+   "type": "actual-source"
+  },
+  {
+   "id": "Hand_2_FistBack",
+   "file": "assets/fla-pieces/hands/Hand_2_FistBack.png",
+   "type": "actual-source"
+  },
+  {
+   "id": "Hand_3_Open",
+   "file": "assets/fla-pieces/hands/Hand_3_Open.png",
+   "type": "actual-source"
+  },
+  {
+   "id": "Hand_4_Point",
+   "file": "assets/fla-pieces/hands/Hand_4_Point.png",
+   "type": "actual-source"
+  },
+  {
+   "id": "Hand_5_Point2",
+   "file": "assets/fla-pieces/hands/Hand_5_Point2.png",
+   "type": "actual-source"
+  },
+  {
+   "id": "Hand_6_Relaxed",
+   "file": "assets/fla-pieces/hands/Hand_6_Relaxed.png",
+   "type": "actual-source"
+  },
+  {
+   "id": "Hand_7_Grip",
+   "file": "assets/fla-pieces/hands/Hand_7_Grip.png",
+   "type": "actual-source"
+  },
+  {
+   "id": "hand_bare_gag",
+   "file": "assets/fla-pieces/hands/hand_bare_gag.png",
+   "type": "actual-source"
+  },
+  {
+   "id": "hand_glove_open_08",
+   "file": "assets/fla-pieces/hands/hand_glove_open_08.png",
+   "type": "actual-source"
+  },
+  {
+   "id": "hand_glove_open_L",
+   "file": "assets/fla-pieces/hands/hand_glove_open_L.png",
+   "type": "actual-source"
+  },
+  {
+   "id": "hand_glove_open_R",
+   "file": "assets/fla-pieces/hands/hand_glove_open_R.png",
+   "type": "actual-source"
+  },
+  {
+   "id": "hand_glove_point",
+   "file": "assets/fla-pieces/hands/hand_glove_point.png",
+   "type": "actual-source"
+  }
+ ],
+ "eyes_source": [
+  {
+   "id": "Eye_White_L",
+   "file": "assets/fla-pieces/eyes/Eye_White_L.png",
+   "type": "actual-source"
+  },
+  {
+   "id": "Eye_White_R",
+   "file": "assets/fla-pieces/eyes/Eye_White_R.png",
+   "type": "actual-source"
+  },
+  {
+   "id": "Eyes_AngryStrip",
+   "file": "assets/fla-pieces/eyes/Eyes_AngryStrip.png",
+   "type": "actual-source"
+  },
+  {
+   "id": "Face_Angry",
+   "file": "assets/fla-pieces/eyes/Face_Angry.png",
+   "type": "actual-source"
+  },
+  {
+   "id": "eye-normal-v4-01-neutral-20261031",
+   "file": "assets/fla-pieces/eyes/eye-normal-v4-01-neutral-20261031.png",
+   "type": "actual-source"
+  },
+  {
+   "id": "eye-normal-v4-02-determined-focused-20261031",
+   "file": "assets/fla-pieces/eyes/eye-normal-v4-02-determined-focused-20261031.png",
+   "type": "actual-source"
+  },
+  {
+   "id": "eye-normal-v4-03-angry-scowling-20261031",
+   "file": "assets/fla-pieces/eyes/eye-normal-v4-03-angry-scowling-20261031.png",
+   "type": "actual-source"
+  },
+  {
+   "id": "eye-normal-v4-04-surprised-alarmed-20261031",
+   "file": "assets/fla-pieces/eyes/eye-normal-v4-04-surprised-alarmed-20261031.png",
+   "type": "actual-source"
+  },
+  {
+   "id": "eye-normal-v4-05-concentrating-20261031",
+   "file": "assets/fla-pieces/eyes/eye-normal-v4-05-concentrating-20261031.png",
+   "type": "actual-source"
+  },
+  {
+   "id": "eye-strip-01-determined-focused-20261031",
+   "file": "assets/fla-pieces/eyes/eye-strip-01-determined-focused-20261031.png",
+   "type": "actual-source"
+  },
+  {
+   "id": "eye-strip-02-angry-scowling-20261031",
+   "file": "assets/fla-pieces/eyes/eye-strip-02-angry-scowling-20261031.png",
+   "type": "actual-source"
+  },
+  {
+   "id": "eye-strip-03-intrigued-questioning-20261031",
+   "file": "assets/fla-pieces/eyes/eye-strip-03-intrigued-questioning-20261031.png",
+   "type": "actual-source"
+  },
+  {
+   "id": "eye-strip-04-squinting-flight-20261031",
+   "file": "assets/fla-pieces/eyes/eye-strip-04-squinting-flight-20261031.png",
+   "type": "actual-source"
+  },
+  {
+   "id": "eye-strip-05-surprised-alarmed-20261031",
+   "file": "assets/fla-pieces/eyes/eye-strip-05-surprised-alarmed-20261031.png",
+   "type": "actual-source"
+  },
+  {
+   "id": "eye-strip-06-straining-grimacing-20261031",
+   "file": "assets/fla-pieces/eyes/eye-strip-06-straining-grimacing-20261031.png",
+   "type": "actual-source"
+  },
+  {
+   "id": "eye-strip-07-concentrating-20261031",
+   "file": "assets/fla-pieces/eyes/eye-strip-07-concentrating-20261031.png",
+   "type": "actual-source"
+  },
+  {
+   "id": "eye-strip-08-unconscious-closed-20261031",
+   "file": "assets/fla-pieces/eyes/eye-strip-08-unconscious-closed-20261031.png",
+   "type": "actual-source"
+  },
+  {
+   "id": "eyes_angry",
+   "file": "assets/fla-pieces/eyes/eyes_angry.png",
+   "type": "actual-source"
+  },
+  {
+   "id": "eyes_closed",
+   "file": "assets/fla-pieces/eyes/eyes_closed.png",
+   "type": "actual-source"
+  },
+  {
+   "id": "eyes_look_down",
+   "file": "assets/fla-pieces/eyes/eyes_look_down.png",
+   "type": "actual-source"
+  },
+  {
+   "id": "eyes_look_left",
+   "file": "assets/fla-pieces/eyes/eyes_look_left.png",
+   "type": "actual-source"
+  },
+  {
+   "id": "eyes_look_up_b",
+   "file": "assets/fla-pieces/eyes/eyes_look_up_b.png",
+   "type": "actual-source"
+  },
+  {
+   "id": "eyes_look_up_c",
+   "file": "assets/fla-pieces/eyes/eyes_look_up_c.png",
+   "type": "actual-source"
+  },
+  {
+   "id": "eyes_pupil_audience",
+   "file": "assets/fla-pieces/eyes/eyes_pupil_audience.png",
+   "type": "actual-source"
+  },
+  {
+   "id": "eyes_pupil_center",
+   "file": "assets/fla-pieces/eyes/eyes_pupil_center.png",
+   "type": "actual-source"
+  },
+  {
+   "id": "eyes_sideeye_a",
+   "file": "assets/fla-pieces/eyes/eyes_sideeye_a.png",
+   "type": "actual-source"
+  },
+  {
+   "id": "eyes_smug_sideeye",
+   "file": "assets/fla-pieces/eyes/eyes_smug_sideeye.png",
+   "type": "actual-source"
+  },
+  {
+   "id": "eyes_white_default",
+   "file": "assets/fla-pieces/eyes/eyes_white_default.png",
+   "type": "actual-source"
+  }
+ ],
+ "gumball_depth_target": {
+  "eyes_labels": 37,
+  "mouths_labels": 133,
+  "eyes_current_bank": 37,
+  "mouths_current_bank": 144,
+  "gap": "eyes/mouths banks to 37/133 via generated-drawn sheets per angle bucket (5 buckets)"
+ },
+ "eye_cycle": [
+  "default-blank",
+  "default-blank",
+  "closed",
+  "default-blank",
+  "look-left",
+  "default-blank",
+  "look-up",
+  "angry",
+  "sideeye",
+  "smug-sideeye"
+ ],
+ "mouth_cycle": [
+  "stern-default",
+  "viseme-mbp",
+  "viseme-ah",
+  "viseme-ee",
+  "viseme-oh",
+  "viseme-oo",
+  "open",
+  "shout",
+  "smile",
+  "teeth"
+ ],
+ "body_cycles": {
+  "idle": {
+   "frames": [
+    "assets/libraries/body-cycles/idle/frame-00.png",
+    "assets/libraries/body-cycles/idle/frame-01.png",
+    "assets/libraries/body-cycles/idle/frame-02.png",
+    "assets/libraries/body-cycles/idle/frame-03.png",
+    "assets/libraries/body-cycles/idle/frame-04.png",
+    "assets/libraries/body-cycles/idle/frame-05.png",
+    "assets/libraries/body-cycles/idle/frame-06.png",
+    "assets/libraries/body-cycles/idle/frame-07.png"
+   ],
+   "type": "transform-derived:cycle (skew/squash where necessary, drawn keys owed)",
+   "count": 8
+  },
+  "walk": {
+   "frames": [
+    "assets/libraries/body-cycles/walk/frame-00.png",
+    "assets/libraries/body-cycles/walk/frame-01.png",
+    "assets/libraries/body-cycles/walk/frame-02.png",
+    "assets/libraries/body-cycles/walk/frame-03.png",
+    "assets/libraries/body-cycles/walk/frame-04.png",
+    "assets/libraries/body-cycles/walk/frame-05.png",
+    "assets/libraries/body-cycles/walk/frame-06.png",
+    "assets/libraries/body-cycles/walk/frame-07.png"
+   ],
+   "type": "transform-derived:cycle (skew/squash where necessary, drawn keys owed)",
+   "count": 8
+  },
+  "fight": {
+   "frames": [
+    "assets/libraries/body-cycles/fight/frame-00.png",
+    "assets/libraries/body-cycles/fight/frame-01.png",
+    "assets/libraries/body-cycles/fight/frame-02.png",
+    "assets/libraries/body-cycles/fight/frame-03.png",
+    "assets/libraries/body-cycles/fight/frame-04.png",
+    "assets/libraries/body-cycles/fight/frame-05.png",
+    "assets/libraries/body-cycles/fight/frame-06.png",
+    "assets/libraries/body-cycles/fight/frame-07.png"
+   ],
+   "type": "transform-derived:cycle (skew/squash where necessary, drawn keys owed)",
+   "count": 8
+  }
+ },
+ "cape_cycle_frames": [
+  "assets/libraries/cape-cycle/hang.png",
+  "assets/libraries/cape-cycle/billow.png",
+  "assets/libraries/cape-cycle/sweep-left.png",
+  "assets/libraries/cape-cycle/sweep-right.png",
+  "assets/libraries/cape-cycle/flap-up.png",
+  "assets/libraries/cape-cycle/wrap.png",
+  "assets/libraries/cape-cycle/spread-wide.png",
+  "assets/libraries/cape-cycle/wind-stream.png"
+ ],
+ "pivots_level_16yaw": {
+  "y0.0_p+0": {
+   "alpha_bbox": [
+    150,
+    48,
+    650,
+    1168
+   ],
+   "body_centroid": [
+    400,
+    608
+   ],
+   "neck_estimate": [
+    400,
+    294
+   ],
+   "shoulder_L_estimate": [
+    290,
+    339
+   ],
+   "shoulder_R_estimate": [
+    510,
+    339
+   ],
+   "method": "measured alpha bbox; joint estimates labelled, front joints exact in pieces-front/body-pivots.json"
+  },
+  "y22.5_p+0": {
+   "alpha_bbox": [
+    172,
+    48,
+    643,
+    1168
+   ],
+   "body_centroid": [
+    407,
+    608
+   ],
+   "neck_estimate": [
+    407,
+    294
+   ],
+   "shoulder_L_estimate": [
+    303,
+    339
+   ],
+   "shoulder_R_estimate": [
+    511,
+    339
+   ],
+   "method": "measured alpha bbox; joint estimates labelled, front joints exact in pieces-front/body-pivots.json"
+  },
+  "y45.0_p+0": {
+   "alpha_bbox": [
+    181,
+    48,
+    619,
+    1168
+   ],
+   "body_centroid": [
+    400,
+    608
+   ],
+   "neck_estimate": [
+    400,
+    294
+   ],
+   "shoulder_L_estimate": [
+    303,
+    339
+   ],
+   "shoulder_R_estimate": [
+    496,
+    339
+   ],
+   "method": "measured alpha bbox; joint estimates labelled, front joints exact in pieces-front/body-pivots.json"
+  },
+  "y67.5_p+0": {
+   "alpha_bbox": [
+    201,
+    48,
+    619,
+    1168
+   ],
+   "body_centroid": [
+    410,
+    608
+   ],
+   "neck_estimate": [
+    410,
+    294
+   ],
+   "shoulder_L_estimate": [
+    318,
+    339
+   ],
+   "shoulder_R_estimate": [
+    501,
+    339
+   ],
+   "method": "measured alpha bbox; joint estimates labelled, front joints exact in pieces-front/body-pivots.json"
+  },
+  "y90.0_p+0": {
+   "alpha_bbox": [
+    261,
+    48,
+    539,
+    1168
+   ],
+   "body_centroid": [
+    400,
+    608
+   ],
+   "neck_estimate": [
+    400,
+    294
+   ],
+   "shoulder_L_estimate": [
+    338,
+    339
+   ],
+   "shoulder_R_estimate": [
+    461,
+    339
+   ],
+   "method": "measured alpha bbox; joint estimates labelled, front joints exact in pieces-front/body-pivots.json"
+  },
+  "y112.5_p+0": {
+   "alpha_bbox": [
+    276,
+    48,
+    550,
+    1168
+   ],
+   "body_centroid": [
+    413,
+    608
+   ],
+   "neck_estimate": [
+    413,
+    294
+   ],
+   "shoulder_L_estimate": [
+    352,
+    339
+   ],
+   "shoulder_R_estimate": [
+    473,
+    339
+   ],
+   "method": "measured alpha bbox; joint estimates labelled, front joints exact in pieces-front/body-pivots.json"
+  },
+  "y135.0_p+0": {
+   "alpha_bbox": [
+    173,
+    48,
+    627,
+    1168
+   ],
+   "body_centroid": [
+    400,
+    608
+   ],
+   "neck_estimate": [
+    400,
+    294
+   ],
+   "shoulder_L_estimate": [
+    300,
+    339
+   ],
+   "shoulder_R_estimate": [
+    499,
+    339
+   ],
+   "method": "measured alpha bbox; joint estimates labelled, front joints exact in pieces-front/body-pivots.json"
+  },
+  "y157.5_p+0": {
+   "alpha_bbox": [
+    195,
+    48,
+    624,
+    1168
+   ],
+   "body_centroid": [
+    409,
+    608
+   ],
+   "neck_estimate": [
+    409,
+    294
+   ],
+   "shoulder_L_estimate": [
+    315,
+    339
+   ],
+   "shoulder_R_estimate": [
+    503,
+    339
+   ],
+   "method": "measured alpha bbox; joint estimates labelled, front joints exact in pieces-front/body-pivots.json"
+  },
+  "y180.0_p+0": {
+   "alpha_bbox": [
+    175,
+    48,
+    625,
+    1168
+   ],
+   "body_centroid": [
+    400,
+    608
+   ],
+   "neck_estimate": [
+    400,
+    294
+   ],
+   "shoulder_L_estimate": [
+    301,
+    339
+   ],
+   "shoulder_R_estimate": [
+    499,
+    339
+   ],
+   "method": "measured alpha bbox; joint estimates labelled, front joints exact in pieces-front/body-pivots.json"
+  },
+  "y202.5_p+0": {
+   "alpha_bbox": [
+    203,
+    48,
+    626,
+    1168
+   ],
+   "body_centroid": [
+    414,
+    608
+   ],
+   "neck_estimate": [
+    414,
+    294
+   ],
+   "shoulder_L_estimate": [
+    321,
+    339
+   ],
+   "shoulder_R_estimate": [
+    507,
+    339
+   ],
+   "method": "measured alpha bbox; joint estimates labelled, front joints exact in pieces-front/body-pivots.json"
+  },
+  "y225.0_p+0": {
+   "alpha_bbox": [
+    173,
+    48,
+    627,
+    1168
+   ],
+   "body_centroid": [
+    400,
+    608
+   ],
+   "neck_estimate": [
+    400,
+    294
+   ],
+   "shoulder_L_estimate": [
+    300,
+    339
+   ],
+   "shoulder_R_estimate": [
+    499,
+    339
+   ],
+   "method": "measured alpha bbox; joint estimates labelled, front joints exact in pieces-front/body-pivots.json"
+  },
+  "y247.5_p+0": {
+   "alpha_bbox": [
+    200,
+    48,
+    621,
+    1168
+   ],
+   "body_centroid": [
+    410,
+    608
+   ],
+   "neck_estimate": [
+    410,
+    294
+   ],
+   "shoulder_L_estimate": [
+    317,
+    339
+   ],
+   "shoulder_R_estimate": [
+    503,
+    339
+   ],
+   "method": "measured alpha bbox; joint estimates labelled, front joints exact in pieces-front/body-pivots.json"
+  },
+  "y270.0_p+0": {
+   "alpha_bbox": [
+    261,
+    48,
+    539,
+    1168
+   ],
+   "body_centroid": [
+    400,
+    608
+   ],
+   "neck_estimate": [
+    400,
+    294
+   ],
+   "shoulder_L_estimate": [
+    338,
+    339
+   ],
+   "shoulder_R_estimate": [
+    461,
+    339
+   ],
+   "method": "measured alpha bbox; joint estimates labelled, front joints exact in pieces-front/body-pivots.json"
+  },
+  "y292.5_p+0": {
+   "alpha_bbox": [
+    277,
+    48,
+    543,
+    1168
+   ],
+   "body_centroid": [
+    410,
+    608
+   ],
+   "neck_estimate": [
+    410,
+    294
+   ],
+   "shoulder_L_estimate": [
+    351,
+    339
+   ],
+   "shoulder_R_estimate": [
+    468,
+    339
+   ],
+   "method": "measured alpha bbox; joint estimates labelled, front joints exact in pieces-front/body-pivots.json"
+  },
+  "y315.0_p+0": {
+   "alpha_bbox": [
+    181,
+    48,
+    619,
+    1168
+   ],
+   "body_centroid": [
+    400,
+    608
+   ],
+   "neck_estimate": [
+    400,
+    294
+   ],
+   "shoulder_L_estimate": [
+    303,
+    339
+   ],
+   "shoulder_R_estimate": [
+    496,
+    339
+   ],
+   "method": "measured alpha bbox; joint estimates labelled, front joints exact in pieces-front/body-pivots.json"
+  },
+  "y337.5_p+0": {
+   "alpha_bbox": [
+    206,
+    48,
+    616,
+    1168
+   ],
+   "body_centroid": [
+    411,
+    608
+   ],
+   "neck_estimate": [
+    411,
+    294
+   ],
+   "shoulder_L_estimate": [
+    320,
+    339
+   ],
+   "shoulder_R_estimate": [
+    501,
+    339
+   ],
+   "method": "measured alpha bbox; joint estimates labelled, front joints exact in pieces-front/body-pivots.json"
+  }
+ }
+}

@@ -1,0 +1,1199 @@
+{
+ "lane": "C mouths-b (48 NEW labels, 3 sheets x 4x4)",
+ "pipeline": "v6: identity-lock head ref assets/expressions/nopupils/pieces-nopupils/front/head.png + drawn generated 4x4 magenta mouth-only sheets (no tan/face/text) -> slice -> magenta key -> fringe decontaminate -> detached-arc removal -> registration centre(239,154) on 450x222",
+ "law": "clean alpha, no black halo/extra outline, drawn generated identity-locked, no procedural",
+ "centre": [
+  239,
+  154
+ ],
+ "canvas": [
+  450,
+  222
+ ],
+ "sheets": {
+  "sheet1": {
+   "raw": "raw/media-generation-production-2d-animation-mouth-0-a092d699-6c8f-4479-af24-00883ddecebf.webp",
+   "size": [
+    2048,
+    2048
+   ],
+   "labels_row_major": [
+    "pain-grit",
+    "pain-open",
+    "effort-grit",
+    "effort-shout",
+    "breath-in",
+    "breath-out",
+    "sigh",
+    "gasp",
+    "hmm",
+    "uh-oh",
+    "oh-no",
+    "yeah-grin",
+    "no-stern",
+    "question-mouth",
+    "confused-mouth",
+    "thinking-mouth"
+   ]
+  },
+  "sheet2": {
+   "raw": "raw/media-generation-production-2d-animation-mouth-0-3a94c509-6a8e-4e54-9f9e-93ccaaf77ba9.webp",
+   "size": [
+    2048,
+    2048
+   ],
+   "labels_row_major": [
+    "smug-grin",
+    "evil-grin",
+    "hero-grin",
+    "determined-grin",
+    "angry-open",
+    "angry-clench",
+    "sad-open",
+    "sad-tremble",
+    "cry-open",
+    "laugh-tears",
+    "awkward-grin",
+    "nervous-grin",
+    "proud-smile",
+    "relieved-smile",
+    "sleepy-mouth",
+    "determined-shout"
+   ]
+  },
+  "sheet3": {
+   "raw": "raw/media-generation-production-2d-animation-mouth-0-ec8c2183-ee31-4a47-b773-a1e2cfe7c45f.webp",
+   "size": [
+    2048,
+    2048
+   ],
+   "labels_row_major": [
+    "battle-cry",
+    "war-shout",
+    "charge-shout",
+    "impact-grimace",
+    "hit-reaction",
+    "dizzy-mouth",
+    "knocked-out-mouth",
+    "taunt-grin",
+    "taunt-open",
+    "whistle",
+    "blow",
+    "spit-mouth",
+    "drink-mouth",
+    "eat-mouth",
+    "sing-open",
+    "sing-wide"
+   ]
+  }
+ },
+ "mouths": {
+  "pain-grit": {
+   "file": "pieces/mouths-pain-grit.png",
+   "sheet": "sheet1",
+   "cell": [
+    0,
+    0
+   ],
+   "width_px": 56,
+   "placed_px": [
+    56,
+    25
+   ],
+   "source_piece_px": [
+    365,
+    160
+   ],
+   "centre": [
+    239,
+    154
+   ],
+   "magenta_residue_px": 0,
+   "provenance": "generated-drawn (image-model drawn sheet, identity-locked head ref, magenta-keyed, decontaminated, detached arcs removed, no black halo)"
+  },
+  "pain-open": {
+   "file": "pieces/mouths-pain-open.png",
+   "sheet": "sheet1",
+   "cell": [
+    1,
+    0
+   ],
+   "width_px": 50,
+   "placed_px": [
+    50,
+    38
+   ],
+   "source_piece_px": [
+    358,
+    273
+   ],
+   "centre": [
+    239,
+    154
+   ],
+   "magenta_residue_px": 5,
+   "provenance": "generated-drawn (image-model drawn sheet, identity-locked head ref, magenta-keyed, decontaminated, detached arcs removed, no black halo)"
+  },
+  "effort-grit": {
+   "file": "pieces/mouths-effort-grit.png",
+   "sheet": "sheet1",
+   "cell": [
+    2,
+    0
+   ],
+   "width_px": 56,
+   "placed_px": [
+    56,
+    25
+   ],
+   "source_piece_px": [
+    373,
+    169
+   ],
+   "centre": [
+    239,
+    154
+   ],
+   "magenta_residue_px": 4,
+   "provenance": "generated-drawn (image-model drawn sheet, identity-locked head ref, magenta-keyed, decontaminated, detached arcs removed, no black halo)"
+  },
+  "effort-shout": {
+   "file": "pieces/mouths-effort-shout.png",
+   "sheet": "sheet1",
+   "cell": [
+    3,
+    0
+   ],
+   "width_px": 48,
+   "placed_px": [
+    48,
+    47
+   ],
+   "source_piece_px": [
+    393,
+    386
+   ],
+   "centre": [
+    239,
+    154
+   ],
+   "magenta_residue_px": 1,
+   "provenance": "generated-drawn (image-model drawn sheet, identity-locked head ref, magenta-keyed, decontaminated, detached arcs removed, no black halo)"
+  },
+  "breath-in": {
+   "file": "pieces/mouths-breath-in.png",
+   "sheet": "sheet1",
+   "cell": [
+    0,
+    1
+   ],
+   "width_px": 30,
+   "placed_px": [
+    30,
+    32
+   ],
+   "source_piece_px": [
+    166,
+    178
+   ],
+   "centre": [
+    239,
+    154
+   ],
+   "magenta_residue_px": 6,
+   "provenance": "generated-drawn (image-model drawn sheet, identity-locked head ref, magenta-keyed, decontaminated, detached arcs removed, no black halo)"
+  },
+  "breath-out": {
+   "file": "pieces/mouths-breath-out.png",
+   "sheet": "sheet1",
+   "cell": [
+    1,
+    1
+   ],
+   "width_px": 40,
+   "placed_px": [
+    40,
+    25
+   ],
+   "source_piece_px": [
+    233,
+    147
+   ],
+   "centre": [
+    239,
+    154
+   ],
+   "magenta_residue_px": 1,
+   "provenance": "generated-drawn (image-model drawn sheet, identity-locked head ref, magenta-keyed, decontaminated, detached arcs removed, no black halo)"
+  },
+  "sigh": {
+   "file": "pieces/mouths-sigh.png",
+   "sheet": "sheet1",
+   "cell": [
+    2,
+    1
+   ],
+   "width_px": 46,
+   "placed_px": [
+    46,
+    13
+   ],
+   "source_piece_px": [
+    260,
+    74
+   ],
+   "centre": [
+    239,
+    154
+   ],
+   "magenta_residue_px": 1,
+   "provenance": "generated-drawn (image-model drawn sheet, identity-locked head ref, magenta-keyed, decontaminated, detached arcs removed, no black halo)"
+  },
+  "gasp": {
+   "file": "pieces/mouths-gasp.png",
+   "sheet": "sheet1",
+   "cell": [
+    3,
+    1
+   ],
+   "width_px": 38,
+   "placed_px": [
+    38,
+    46
+   ],
+   "source_piece_px": [
+    259,
+    316
+   ],
+   "centre": [
+    239,
+    154
+   ],
+   "magenta_residue_px": 0,
+   "provenance": "generated-drawn (image-model drawn sheet, identity-locked head ref, magenta-keyed, decontaminated, detached arcs removed, no black halo)"
+  },
+  "hmm": {
+   "file": "pieces/mouths-hmm.png",
+   "sheet": "sheet1",
+   "cell": [
+    0,
+    2
+   ],
+   "width_px": 52,
+   "placed_px": [
+    52,
+    14
+   ],
+   "source_piece_px": [
+    249,
+    68
+   ],
+   "centre": [
+    239,
+    154
+   ],
+   "magenta_residue_px": 1,
+   "provenance": "generated-drawn (image-model drawn sheet, identity-locked head ref, magenta-keyed, decontaminated, detached arcs removed, no black halo)"
+  },
+  "uh-oh": {
+   "file": "pieces/mouths-uh-oh.png",
+   "sheet": "sheet1",
+   "cell": [
+    1,
+    2
+   ],
+   "width_px": 28,
+   "placed_px": [
+    28,
+    39
+   ],
+   "source_piece_px": [
+    98,
+    135
+   ],
+   "centre": [
+    239,
+    154
+   ],
+   "magenta_residue_px": 6,
+   "provenance": "generated-drawn (image-model drawn sheet, identity-locked head ref, magenta-keyed, decontaminated, detached arcs removed, no black halo)"
+  },
+  "oh-no": {
+   "file": "pieces/mouths-oh-no.png",
+   "sheet": "sheet1",
+   "cell": [
+    2,
+    2
+   ],
+   "width_px": 52,
+   "placed_px": [
+    52,
+    25
+   ],
+   "source_piece_px": [
+    336,
+    163
+   ],
+   "centre": [
+    239,
+    154
+   ],
+   "magenta_residue_px": 0,
+   "provenance": "generated-drawn (image-model drawn sheet, identity-locked head ref, magenta-keyed, decontaminated, detached arcs removed, no black halo)"
+  },
+  "yeah-grin": {
+   "file": "pieces/mouths-yeah-grin.png",
+   "sheet": "sheet1",
+   "cell": [
+    3,
+    2
+   ],
+   "width_px": 58,
+   "placed_px": [
+    58,
+    30
+   ],
+   "source_piece_px": [
+    396,
+    203
+   ],
+   "centre": [
+    239,
+    154
+   ],
+   "magenta_residue_px": 1,
+   "provenance": "generated-drawn (image-model drawn sheet, identity-locked head ref, magenta-keyed, decontaminated, detached arcs removed, no black halo)"
+  },
+  "no-stern": {
+   "file": "pieces/mouths-no-stern.png",
+   "sheet": "sheet1",
+   "cell": [
+    0,
+    3
+   ],
+   "width_px": 52,
+   "placed_px": [
+    52,
+    4
+   ],
+   "source_piece_px": [
+    342,
+    24
+   ],
+   "centre": [
+    239,
+    154
+   ],
+   "magenta_residue_px": 0,
+   "provenance": "generated-drawn (image-model drawn sheet, identity-locked head ref, magenta-keyed, decontaminated, detached arcs removed, no black halo)"
+  },
+  "question-mouth": {
+   "file": "pieces/mouths-question-mouth.png",
+   "sheet": "sheet1",
+   "cell": [
+    1,
+    3
+   ],
+   "width_px": 42,
+   "placed_px": [
+    42,
+    21
+   ],
+   "source_piece_px": [
+    169,
+    86
+   ],
+   "centre": [
+    239,
+    154
+   ],
+   "magenta_residue_px": 7,
+   "provenance": "generated-drawn (image-model drawn sheet, identity-locked head ref, magenta-keyed, decontaminated, detached arcs removed, no black halo)"
+  },
+  "confused-mouth": {
+   "file": "pieces/mouths-confused-mouth.png",
+   "sheet": "sheet1",
+   "cell": [
+    2,
+    3
+   ],
+   "width_px": 52,
+   "placed_px": [
+    52,
+    7
+   ],
+   "source_piece_px": [
+    329,
+    42
+   ],
+   "centre": [
+    239,
+    154
+   ],
+   "magenta_residue_px": 0,
+   "provenance": "generated-drawn (image-model drawn sheet, identity-locked head ref, magenta-keyed, decontaminated, detached arcs removed, no black halo)"
+  },
+  "thinking-mouth": {
+   "file": "pieces/mouths-thinking-mouth.png",
+   "sheet": "sheet1",
+   "cell": [
+    3,
+    3
+   ],
+   "width_px": 52,
+   "placed_px": [
+    52,
+    20
+   ],
+   "source_piece_px": [
+    236,
+    89
+   ],
+   "centre": [
+    239,
+    154
+   ],
+   "magenta_residue_px": 0,
+   "provenance": "generated-drawn (image-model drawn sheet, identity-locked head ref, magenta-keyed, decontaminated, detached arcs removed, no black halo)"
+  },
+  "smug-grin": {
+   "file": "pieces/mouths-smug-grin.png",
+   "sheet": "sheet2",
+   "cell": [
+    0,
+    0
+   ],
+   "width_px": 54,
+   "placed_px": [
+    54,
+    14
+   ],
+   "source_piece_px": [
+    383,
+    100
+   ],
+   "centre": [
+    239,
+    154
+   ],
+   "magenta_residue_px": 0,
+   "provenance": "generated-drawn (image-model drawn sheet, identity-locked head ref, magenta-keyed, decontaminated, detached arcs removed, no black halo)"
+  },
+  "evil-grin": {
+   "file": "pieces/mouths-evil-grin.png",
+   "sheet": "sheet2",
+   "cell": [
+    1,
+    0
+   ],
+   "width_px": 58,
+   "placed_px": [
+    58,
+    28
+   ],
+   "source_piece_px": [
+    442,
+    211
+   ],
+   "centre": [
+    239,
+    154
+   ],
+   "magenta_residue_px": 1,
+   "provenance": "generated-drawn (image-model drawn sheet, identity-locked head ref, magenta-keyed, decontaminated, detached arcs removed, no black halo)"
+  },
+  "hero-grin": {
+   "file": "pieces/mouths-hero-grin.png",
+   "sheet": "sheet2",
+   "cell": [
+    2,
+    0
+   ],
+   "width_px": 58,
+   "placed_px": [
+    58,
+    31
+   ],
+   "source_piece_px": [
+    408,
+    215
+   ],
+   "centre": [
+    239,
+    154
+   ],
+   "magenta_residue_px": 1,
+   "provenance": "generated-drawn (image-model drawn sheet, identity-locked head ref, magenta-keyed, decontaminated, detached arcs removed, no black halo)"
+  },
+  "determined-grin": {
+   "file": "pieces/mouths-determined-grin.png",
+   "sheet": "sheet2",
+   "cell": [
+    3,
+    0
+   ],
+   "width_px": 54,
+   "placed_px": [
+    54,
+    23
+   ],
+   "source_piece_px": [
+    339,
+    142
+   ],
+   "centre": [
+    239,
+    154
+   ],
+   "magenta_residue_px": 0,
+   "provenance": "generated-drawn (image-model drawn sheet, identity-locked head ref, magenta-keyed, decontaminated, detached arcs removed, no black halo)"
+  },
+  "angry-open": {
+   "file": "pieces/mouths-angry-open.png",
+   "sheet": "sheet2",
+   "cell": [
+    0,
+    1
+   ],
+   "width_px": 48,
+   "placed_px": [
+    48,
+    46
+   ],
+   "source_piece_px": [
+    315,
+    301
+   ],
+   "centre": [
+    239,
+    154
+   ],
+   "magenta_residue_px": 3,
+   "provenance": "generated-drawn (image-model drawn sheet, identity-locked head ref, magenta-keyed, decontaminated, detached arcs removed, no black halo)"
+  },
+  "angry-clench": {
+   "file": "pieces/mouths-angry-clench.png",
+   "sheet": "sheet2",
+   "cell": [
+    1,
+    1
+   ],
+   "width_px": 56,
+   "placed_px": [
+    56,
+    23
+   ],
+   "source_piece_px": [
+    400,
+    166
+   ],
+   "centre": [
+    239,
+    154
+   ],
+   "magenta_residue_px": 0,
+   "provenance": "generated-drawn (image-model drawn sheet, identity-locked head ref, magenta-keyed, decontaminated, detached arcs removed, no black halo)"
+  },
+  "sad-open": {
+   "file": "pieces/mouths-sad-open.png",
+   "sheet": "sheet2",
+   "cell": [
+    2,
+    1
+   ],
+   "width_px": 50,
+   "placed_px": [
+    50,
+    27
+   ],
+   "source_piece_px": [
+    317,
+    171
+   ],
+   "centre": [
+    239,
+    154
+   ],
+   "magenta_residue_px": 11,
+   "provenance": "generated-drawn (image-model drawn sheet, identity-locked head ref, magenta-keyed, decontaminated, detached arcs removed, no black halo)"
+  },
+  "sad-tremble": {
+   "file": "pieces/mouths-sad-tremble.png",
+   "sheet": "sheet2",
+   "cell": [
+    3,
+    1
+   ],
+   "width_px": 50,
+   "placed_px": [
+    50,
+    7
+   ],
+   "source_piece_px": [
+    328,
+    46
+   ],
+   "centre": [
+    239,
+    154
+   ],
+   "magenta_residue_px": 1,
+   "provenance": "generated-drawn (image-model drawn sheet, identity-locked head ref, magenta-keyed, decontaminated, detached arcs removed, no black halo)"
+  },
+  "cry-open": {
+   "file": "pieces/mouths-cry-open.png",
+   "sheet": "sheet2",
+   "cell": [
+    0,
+    2
+   ],
+   "width_px": 48,
+   "placed_px": [
+    48,
+    47
+   ],
+   "source_piece_px": [
+    334,
+    326
+   ],
+   "centre": [
+    239,
+    154
+   ],
+   "magenta_residue_px": 2,
+   "provenance": "generated-drawn (image-model drawn sheet, identity-locked head ref, magenta-keyed, decontaminated, detached arcs removed, no black halo)"
+  },
+  "laugh-tears": {
+   "file": "pieces/mouths-laugh-tears.png",
+   "sheet": "sheet2",
+   "cell": [
+    1,
+    2
+   ],
+   "width_px": 58,
+   "placed_px": [
+    58,
+    45
+   ],
+   "source_piece_px": [
+    445,
+    349
+   ],
+   "centre": [
+    239,
+    154
+   ],
+   "magenta_residue_px": 0,
+   "provenance": "generated-drawn (image-model drawn sheet, identity-locked head ref, magenta-keyed, decontaminated, detached arcs removed, no black halo)"
+  },
+  "awkward-grin": {
+   "file": "pieces/mouths-awkward-grin.png",
+   "sheet": "sheet2",
+   "cell": [
+    2,
+    2
+   ],
+   "width_px": 56,
+   "placed_px": [
+    56,
+    18
+   ],
+   "source_piece_px": [
+    366,
+    119
+   ],
+   "centre": [
+    239,
+    154
+   ],
+   "magenta_residue_px": 1,
+   "provenance": "generated-drawn (image-model drawn sheet, identity-locked head ref, magenta-keyed, decontaminated, detached arcs removed, no black halo)"
+  },
+  "nervous-grin": {
+   "file": "pieces/mouths-nervous-grin.png",
+   "sheet": "sheet2",
+   "cell": [
+    3,
+    2
+   ],
+   "width_px": 54,
+   "placed_px": [
+    54,
+    23
+   ],
+   "source_piece_px": [
+    368,
+    156
+   ],
+   "centre": [
+    239,
+    154
+   ],
+   "magenta_residue_px": 0,
+   "provenance": "generated-drawn (image-model drawn sheet, identity-locked head ref, magenta-keyed, decontaminated, detached arcs removed, no black halo)"
+  },
+  "proud-smile": {
+   "file": "pieces/mouths-proud-smile.png",
+   "sheet": "sheet2",
+   "cell": [
+    0,
+    3
+   ],
+   "width_px": 54,
+   "placed_px": [
+    54,
+    13
+   ],
+   "source_piece_px": [
+    397,
+    93
+   ],
+   "centre": [
+    239,
+    154
+   ],
+   "magenta_residue_px": 2,
+   "provenance": "generated-drawn (image-model drawn sheet, identity-locked head ref, magenta-keyed, decontaminated, detached arcs removed, no black halo)"
+  },
+  "relieved-smile": {
+   "file": "pieces/mouths-relieved-smile.png",
+   "sheet": "sheet2",
+   "cell": [
+    1,
+    3
+   ],
+   "width_px": 52,
+   "placed_px": [
+    52,
+    23
+   ],
+   "source_piece_px": [
+    317,
+    141
+   ],
+   "centre": [
+    239,
+    154
+   ],
+   "magenta_residue_px": 2,
+   "provenance": "generated-drawn (image-model drawn sheet, identity-locked head ref, magenta-keyed, decontaminated, detached arcs removed, no black halo)"
+  },
+  "sleepy-mouth": {
+   "file": "pieces/mouths-sleepy-mouth.png",
+   "sheet": "sheet2",
+   "cell": [
+    2,
+    3
+   ],
+   "width_px": 44,
+   "placed_px": [
+    44,
+    18
+   ],
+   "source_piece_px": [
+    225,
+    78
+   ],
+   "centre": [
+    239,
+    154
+   ],
+   "magenta_residue_px": 0,
+   "provenance": "original-generated (owner-approved original cell sheet2 [2,3], properly magenta-keyed Dec22, solid interior, no hand fill, no regen)",
+   "enclosed_holes": 0,
+   "tongue_px": 86,
+   "placement_note": "Restored exact previous registration 44x18 centre (239,154) bbox [217,145,261,163] Dec22 owner correction"
+  },
+  "determined-shout": {
+   "file": "pieces/mouths-determined-shout.png",
+   "sheet": "sheet2",
+   "cell": [
+    3,
+    3
+   ],
+   "width_px": 50,
+   "placed_px": [
+    50,
+    50
+   ],
+   "source_piece_px": [
+    332,
+    335
+   ],
+   "centre": [
+    239,
+    154
+   ],
+   "magenta_residue_px": 2,
+   "provenance": "generated-drawn (image-model drawn sheet, identity-locked head ref, magenta-keyed, decontaminated, detached arcs removed, no black halo)"
+  },
+  "battle-cry": {
+   "file": "pieces/mouths-battle-cry.png",
+   "sheet": "sheet3",
+   "cell": [
+    0,
+    0
+   ],
+   "width_px": 54,
+   "placed_px": [
+    54,
+    41
+   ],
+   "source_piece_px": [
+    419,
+    318
+   ],
+   "centre": [
+    239,
+    154
+   ],
+   "magenta_residue_px": 1,
+   "provenance": "generated-drawn (image-model drawn sheet, identity-locked head ref, magenta-keyed, decontaminated, detached arcs removed, no black halo)"
+  },
+  "war-shout": {
+   "file": "pieces/mouths-war-shout.png",
+   "sheet": "sheet3",
+   "cell": [
+    1,
+    0
+   ],
+   "width_px": 38,
+   "placed_px": [
+    38,
+    58
+   ],
+   "source_piece_px": [
+    258,
+    392
+   ],
+   "centre": [
+    239,
+    154
+   ],
+   "magenta_residue_px": 1,
+   "provenance": "generated-drawn (image-model drawn sheet, identity-locked head ref, magenta-keyed, decontaminated, detached arcs removed, no black halo)"
+  },
+  "charge-shout": {
+   "file": "pieces/mouths-charge-shout.png",
+   "sheet": "sheet3",
+   "cell": [
+    2,
+    0
+   ],
+   "width_px": 52,
+   "placed_px": [
+    52,
+    42
+   ],
+   "source_piece_px": [
+    376,
+    306
+   ],
+   "centre": [
+    239,
+    154
+   ],
+   "magenta_residue_px": 1,
+   "provenance": "generated-drawn (image-model drawn sheet, identity-locked head ref, magenta-keyed, decontaminated, detached arcs removed, no black halo)"
+  },
+  "impact-grimace": {
+   "file": "pieces/mouths-impact-grimace.png",
+   "sheet": "sheet3",
+   "cell": [
+    3,
+    0
+   ],
+   "width_px": 56,
+   "placed_px": [
+    56,
+    24
+   ],
+   "source_piece_px": [
+    346,
+    150
+   ],
+   "centre": [
+    239,
+    154
+   ],
+   "magenta_residue_px": 0,
+   "provenance": "generated-drawn (image-model drawn sheet, identity-locked head ref, magenta-keyed, decontaminated, detached arcs removed, no black halo)"
+  },
+  "hit-reaction": {
+   "file": "pieces/mouths-hit-reaction.png",
+   "sheet": "sheet3",
+   "cell": [
+    0,
+    1
+   ],
+   "width_px": 48,
+   "placed_px": [
+    48,
+    43
+   ],
+   "source_piece_px": [
+    313,
+    282
+   ],
+   "centre": [
+    239,
+    154
+   ],
+   "magenta_residue_px": 2,
+   "provenance": "generated-drawn (image-model drawn sheet, identity-locked head ref, magenta-keyed, decontaminated, detached arcs removed, no black halo)"
+  },
+  "dizzy-mouth": {
+   "file": "pieces/mouths-dizzy-mouth.png",
+   "sheet": "sheet3",
+   "cell": [
+    1,
+    1
+   ],
+   "width_px": 52,
+   "placed_px": [
+    52,
+    39
+   ],
+   "source_piece_px": [
+    348,
+    259
+   ],
+   "centre": [
+    239,
+    154
+   ],
+   "magenta_residue_px": 2,
+   "provenance": "generated-drawn (image-model drawn sheet, identity-locked head ref, magenta-keyed, decontaminated, detached arcs removed, no black halo)"
+  },
+  "knocked-out-mouth": {
+   "file": "pieces/mouths-knocked-out-mouth.png",
+   "sheet": "sheet3",
+   "cell": [
+    2,
+    1
+   ],
+   "width_px": 52,
+   "placed_px": [
+    52,
+    44
+   ],
+   "source_piece_px": [
+    327,
+    278
+   ],
+   "centre": [
+    239,
+    154
+   ],
+   "magenta_residue_px": 4,
+   "provenance": "generated-drawn (image-model drawn sheet, identity-locked head ref, magenta-keyed, decontaminated, detached arcs removed, no black halo)"
+  },
+  "taunt-grin": {
+   "file": "pieces/mouths-taunt-grin.png",
+   "sheet": "sheet3",
+   "cell": [
+    3,
+    1
+   ],
+   "width_px": 58,
+   "placed_px": [
+    58,
+    25
+   ],
+   "source_piece_px": [
+    395,
+    171
+   ],
+   "centre": [
+    239,
+    154
+   ],
+   "magenta_residue_px": 2,
+   "provenance": "generated-drawn (image-model drawn sheet, identity-locked head ref, magenta-keyed, decontaminated, detached arcs removed, no black halo)"
+  },
+  "taunt-open": {
+   "file": "pieces/mouths-taunt-open.png",
+   "sheet": "sheet3",
+   "cell": [
+    0,
+    2
+   ],
+   "width_px": 56,
+   "placed_px": [
+    56,
+    32
+   ],
+   "source_piece_px": [
+    370,
+    214
+   ],
+   "centre": [
+    239,
+    154
+   ],
+   "magenta_residue_px": 3,
+   "provenance": "generated-drawn (image-model drawn sheet, identity-locked head ref, magenta-keyed, decontaminated, detached arcs removed, no black halo)"
+  },
+  "whistle": {
+   "file": "pieces/mouths-whistle.png",
+   "sheet": "sheet3",
+   "cell": [
+    1,
+    2
+   ],
+   "width_px": 28,
+   "placed_px": [
+    28,
+    29
+   ],
+   "source_piece_px": [
+    141,
+    145
+   ],
+   "centre": [
+    239,
+    154
+   ],
+   "magenta_residue_px": 4,
+   "provenance": "generated-drawn (image-model drawn sheet, identity-locked head ref, magenta-keyed, decontaminated, detached arcs removed, no black halo)"
+  },
+  "blow": {
+   "file": "pieces/mouths-blow.png",
+   "sheet": "sheet3",
+   "cell": [
+    2,
+    2
+   ],
+   "width_px": 30,
+   "placed_px": [
+    30,
+    34
+   ],
+   "source_piece_px": [
+    156,
+    176
+   ],
+   "centre": [
+    239,
+    154
+   ],
+   "magenta_residue_px": 2,
+   "provenance": "generated-drawn (image-model drawn sheet, identity-locked head ref, magenta-keyed, decontaminated, detached arcs removed, no black halo)"
+  },
+  "spit-mouth": {
+   "file": "pieces/mouths-spit-mouth.png",
+   "sheet": "sheet3",
+   "cell": [
+    3,
+    2
+   ],
+   "width_px": 48,
+   "placed_px": [
+    48,
+    33
+   ],
+   "source_piece_px": [
+    329,
+    227
+   ],
+   "centre": [
+    239,
+    154
+   ],
+   "magenta_residue_px": 2,
+   "provenance": "generated-drawn (image-model drawn sheet, identity-locked head ref, magenta-keyed, decontaminated, detached arcs removed, no black halo)"
+  },
+  "drink-mouth": {
+   "file": "pieces/mouths-drink-mouth.png",
+   "sheet": "sheet3",
+   "cell": [
+    0,
+    3
+   ],
+   "width_px": 30,
+   "placed_px": [
+    30,
+    33
+   ],
+   "source_piece_px": [
+    157,
+    175
+   ],
+   "centre": [
+    239,
+    154
+   ],
+   "magenta_residue_px": 6,
+   "provenance": "generated-drawn (image-model drawn sheet, identity-locked head ref, magenta-keyed, decontaminated, detached arcs removed, no black halo)"
+  },
+  "eat-mouth": {
+   "file": "pieces/mouths-eat-mouth.png",
+   "sheet": "sheet3",
+   "cell": [
+    1,
+    3
+   ],
+   "width_px": 50,
+   "placed_px": [
+    50,
+    11
+   ],
+   "source_piece_px": [
+    275,
+    63
+   ],
+   "centre": [
+    239,
+    154
+   ],
+   "magenta_residue_px": 1,
+   "provenance": "generated-drawn (image-model drawn sheet, identity-locked head ref, magenta-keyed, decontaminated, detached arcs removed, no black halo)"
+  },
+  "sing-open": {
+   "file": "pieces/mouths-sing-open.png",
+   "sheet": "sheet3",
+   "cell": [
+    2,
+    3
+   ],
+   "width_px": 40,
+   "placed_px": [
+    40,
+    43
+   ],
+   "source_piece_px": [
+    243,
+    263
+   ],
+   "centre": [
+    239,
+    154
+   ],
+   "magenta_residue_px": 2,
+   "provenance": "generated-drawn (image-model drawn sheet, identity-locked head ref, magenta-keyed, decontaminated, detached arcs removed, no black halo)"
+  },
+  "sing-wide": {
+   "file": "pieces/mouths-sing-wide.png",
+   "sheet": "sheet3",
+   "cell": [
+    3,
+    3
+   ],
+   "width_px": 52,
+   "placed_px": [
+    52,
+    44
+   ],
+   "source_piece_px": [
+    394,
+    336
+   ],
+   "centre": [
+    239,
+    154
+   ],
+   "magenta_residue_px": 0,
+   "provenance": "generated-drawn (image-model drawn sheet, identity-locked head ref, magenta-keyed, decontaminated, detached arcs removed, no black halo)"
+  }
+ }
+}
