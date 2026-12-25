@@ -1,0 +1,19 @@
+{
+  "original": "cape-jones-spawn-walkfix.glb",
+  "size": 46366488,
+  "sha256": "ad2a6fa35b041c8d15d48ae439c4d02d86d3621605243c95383fffaccbd9420f",
+  "chunk_bytes": 25000000,
+  "parts": [
+    {
+      "file": "cape-jones-spawn-walkfix.glb.part00",
+      "size": 25000000,
+      "sha256": "fe08dabe4012e5f3740d156d86c9b83482af991e13962401b8ac2c1ffe4db5d8"
+    },
+    {
+      "file": "cape-jones-spawn-walkfix.glb.part01",
+      "size": 21366488,
+      "sha256": "95ddf6d37b0bff1e983999c0950387d4a396ace49d177a72a2ebca9f9a5c38d5"
+    }
+  ],
+  "reassemble": "cat cape-jones-spawn-walkfix.glb.part* > cape-jones-spawn-walkfix.glb"
+}
