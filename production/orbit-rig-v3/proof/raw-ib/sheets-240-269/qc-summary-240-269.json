@@ -1,0 +1,71 @@
+{
+ "range": "240-269",
+ "generated_sheets_attempt1": 10,
+ "generated_panels_attempt1": 30,
+ "accepted_attempt1": 22,
+ "rejected_attempt1": [
+  241,
+  247,
+  252,
+  258,
+  259,
+  260,
+  268,
+  269
+ ],
+ "retry1_sheets": 5,
+ "retry1_targets": 8,
+ "retry1_accepted": [
+  247,
+  252,
+  258,
+  268,
+  269
+ ],
+ "retry2_sheets": 2,
+ "retry2_targets": [
+  241,
+  259,
+  260
+ ],
+ "retry2_accepted": [
+  241,
+  260
+ ],
+ "final_accepted": [
+  240,
+  241,
+  242,
+  243,
+  244,
+  245,
+  246,
+  247,
+  248,
+  249,
+  250,
+  251,
+  252,
+  253,
+  254,
+  255,
+  256,
+  257,
+  258,
+  260,
+  261,
+  262,
+  263,
+  264,
+  265,
+  266,
+  267,
+  268,
+  269
+ ],
+ "final_missing": [
+  259
+ ],
+ "key": "alpha=0 where (R-G>90)&(B-G>70)&(R>140)&(B>100); exact 800px panel crop; no other processing",
+ "qc": "fill<0.90, corners transparent, bbox not touching edge, cowl speckle<0.005, ahash16 alpha distinct from both anchors"
+}

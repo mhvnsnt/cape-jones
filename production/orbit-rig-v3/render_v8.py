@@ -34,12 +34,12 @@ def build_tier(n_yaw,dirname,label):
                 img=warp(base,sx=1-0.004*abs(d),dx=int(d*1.2),skew=0.0015*d)
                 kind=f"transform-derived:yaw-warp-{label}"; source=f"warp {d:+.2f}deg from y{ny} p{pitch:+d} ({src['type']})"
             fn=f"cell-y{yaw:06.2f}_p{pitch:+03d}.png".replace(".","_",1) if False else f"cell-y{str(yaw).replace('.','_')}_p{pitch:+d}.png"
-            img.save(f"{out}/{fn}",optimize=True); counts[kind]=counts.get(kind,0)+1
+            img.save(f"{out}/{fn}",optimize=False); counts[kind]=counts.get(kind,0)+1
             cells.append({"id":f"y{yaw}_p{pitch:+d}","yaw_deg":yaw,"pitch_deg":pitch,"type":kind,
               "file":f"assets/{dirname}/cells/{fn}","default_eyes":"all-white NO PUPILS","source":source})
     for pitch,name in [(90,"pole-top"),(-90,"pole-bottom")]:
         src=by[("pole",pitch)]; img=Image.open(f"{B}/{src['file']}").convert("RGBA")
-        fn=f"cell-{name}_p{pitch:+d}.png"; img.save(f"{out}/{fn}",optimize=True)
+        fn=f"cell-{name}_p{pitch:+d}.png"; img.save(f"{out}/{fn}",optimize=False)
         counts[src["type"]]=counts.get(src["type"],0)+1
         cells.append({"id":f"{name}_p{pitch:+d}","yaw_deg":None,"pitch_deg":pitch,"type":src["type"],
           "file":f"assets/{dirname}/cells/{fn}","default_eyes":"all-white NO PUPILS","source":src["source"]})
@@ -83,7 +83,7 @@ def key(im):
 trick_names=["fist-to-camera","foot-to-camera","wide-lens-hero","smear-multiples"]
 tricks=[]; tout=f"{B}/assets/tricks/pieces"; os.makedirs(tout,exist_ok=True)
 def add_trick(name,kind,img,source):
-    fn=f"trick-{name}.png"; img.save(f"{tout}/{fn}",optimize=True)
+    fn=f"trick-{name}.png"; img.save(f"{tout}/{fn}",optimize=False)
     tricks.append({"id":name,"type":kind,"file":f"assets/tricks/pieces/{fn}",
       "default_eyes":"all-white NO PUPILS","source":source})
 for i,name in enumerate(trick_names):

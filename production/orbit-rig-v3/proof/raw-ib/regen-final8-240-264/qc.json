@@ -1,0 +1,14 @@
+{
+ "round": 8,
+ "ibs": [240, 264],
+ "attempts": {
+  "240": [{"attempt": 1, "result": "service_overloaded, no image produced, not retried"}],
+  "264": [
+   {"attempt": 1, "gate": "PASS", "lap": 2833.3, "cowl_mode": [94,33,85], "cowl_delta": [4,3,5], "speckle": 0.002, "bbox": [65,100,736,1168], "margins_ltrb": [65,100,64,32], "ahash16_dist_a": 1, "ahash16_dist_b": 22, "saved": false, "reason": "ahash A1 <=2, A-copy silhouette", "sha256": "28d79349810e00ad6f905a832666f7abb8bc667a3e5f49e680760a09346d7bd5"},
+   {"attempt": 2, "gate": "PASS", "lap": 1693.0, "cowl_mode": [91,32,86], "cowl_delta": [1,2,4], "speckle": 0.0065, "bbox": [55,100,771,1169], "margins_ltrb": [55,100,29,31], "ahash16_dist_a": 22, "ahash16_dist_b": 37, "saved": true, "asset": "assets/inbetween-raw/ib-264.png", "sha256": "1db44a68140c9a2279c0fdfe901b38c52b2d691b5fdec1aa923421d218148a9b"}
+  ]
+ },
+ "anchors": {"240": {"a_bbox_w": 603, "b_bbox_w": 601}, "264": {"a_bbox": [65,100,737,1168], "b_bbox": [43,52,758,1158]}},
+ "saved": ["ib-264"],
+ "remaining": ["ib-240"]
+}

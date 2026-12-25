@@ -1,0 +1,14 @@
+{
+ "round": 9,
+ "ibs": [240],
+ "target": {"ib": 240, "yaw_mid": 140.625, "pitch_mid": -30.0, "a_label": "y135 p-30", "b_label": "y146.25 p-30"},
+ "anchors": {"240": {"a_bbox": [98,48,701,1168], "a_bbox_w": 603, "b_bbox": [99,50,700,1164], "b_bbox_w": 601}},
+ "attempts": {
+  "240": [
+   {"attempt": 1, "gate": "FAIL palette-lock-cowl only", "lap": 799.7, "cowl_mode": [80,30,74], "cowl_delta": [10,0,16], "speckle": 0.0, "bbox": [98,47,701,1163], "width": 603, "margins_ltrb": [98,47,99,37], "ahash16_dist_a": 16, "ahash16_dist_b": 7, "saved": false, "reason": "cowl blue 74 vs target 90 delta16 > tol12; scale/stance/midway/ink all correct", "sha256": "ea9c20288436e165099f447c9fd3cca6af4eeb0df7d51ca90d414acfb23bf01e"},
+   {"attempt": 2, "result": "service_overloaded, no image produced, not retried"}
+  ]
+ },
+ "saved": [],
+ "remaining": ["ib-240"]
+}

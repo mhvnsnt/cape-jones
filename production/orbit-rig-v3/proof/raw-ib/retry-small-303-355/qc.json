@@ -1,0 +1,556 @@
+{
+ "key": "exact 800x1200 crop; ONE binary magenta key R>140&G<90&B>100 -> alpha0; no other processing",
+ "criteria": "w<=620 h<=880 margins>0 cape/silhouette seam>=70 ahash16>0 vs both anchors centered |cx-400|<=80 + visual identity/midway",
+ "results": [
+  {
+   "ib": 303,
+   "sheet": 1,
+   "panel": 0,
+   "yaw_mid": 129.375,
+   "pitch_mid": -60.0,
+   "a_label": "y123.75 p-60",
+   "b_label": "y135 p-60",
+   "sheet_file": "media-generation-create-one-image-exactly-2400x-0-abaac041-8a5c-42b0-addc-7a6b3e18e3bb.webp",
+   "bbox": [
+    64,
+    162,
+    787,
+    1059
+   ],
+   "width": 723,
+   "height": 897,
+   "margins_ltrb": [
+    64,
+    162,
+    13,
+    141
+   ],
+   "cape_bbox": [
+    64,
+    163,
+    786,
+    1058
+   ],
+   "cape_margins_lr": [
+    64,
+    14
+   ],
+   "center_x": 425.5,
+   "ahash16_dist_a": 35,
+   "ahash16_dist_b": 59,
+   "pass_qc": false,
+   "reasons": [
+    "width 723>620",
+    "height 897>880",
+    "cape seam margin [64, 14]<70",
+    "silhouette seam margin L64 R13<70"
+   ],
+   "saved": false
+  },
+  {
+   "ib": 304,
+   "sheet": 1,
+   "panel": 1,
+   "yaw_mid": 140.625,
+   "pitch_mid": -60.0,
+   "a_label": "y135 p-60",
+   "b_label": "y146.25 p-60",
+   "sheet_file": "media-generation-create-one-image-exactly-2400x-0-abaac041-8a5c-42b0-addc-7a6b3e18e3bb.webp",
+   "bbox": [
+    15,
+    169,
+    800,
+    1032
+   ],
+   "width": 785,
+   "height": 863,
+   "margins_ltrb": [
+    15,
+    169,
+    0,
+    168
+   ],
+   "cape_bbox": [
+    16,
+    170,
+    800,
+    1031
+   ],
+   "cape_margins_lr": [
+    16,
+    0
+   ],
+   "center_x": 407.5,
+   "ahash16_dist_a": 53,
+   "ahash16_dist_b": 46,
+   "pass_qc": false,
+   "reasons": [
+    "width 785>620",
+    "margin [15, 169, 0, 168]<=0",
+    "cape seam margin [16, 0]<70",
+    "silhouette seam margin L15 R0<70"
+   ],
+   "saved": false
+  },
+  {
+   "ib": 305,
+   "sheet": 1,
+   "panel": 2,
+   "yaw_mid": 151.875,
+   "pitch_mid": -60.0,
+   "a_label": "y146.25 p-60",
+   "b_label": "y157.5 p-60",
+   "sheet_file": "media-generation-create-one-image-exactly-2400x-0-abaac041-8a5c-42b0-addc-7a6b3e18e3bb.webp",
+   "bbox": [
+    0,
+    162,
+    771,
+    1043
+   ],
+   "width": 771,
+   "height": 881,
+   "margins_ltrb": [
+    0,
+    162,
+    29,
+    157
+   ],
+   "cape_bbox": [
+    0,
+    163,
+    770,
+    1042
+   ],
+   "cape_margins_lr": [
+    0,
+    30
+   ],
+   "center_x": 385.5,
+   "ahash16_dist_a": 51,
+   "ahash16_dist_b": 45,
+   "pass_qc": false,
+   "reasons": [
+    "width 771>620",
+    "height 881>880",
+    "margin [0, 162, 29, 157]<=0",
+    "cape seam margin [0, 30]<70",
+    "silhouette seam margin L0 R29<70"
+   ],
+   "saved": false
+  },
+  {
+   "ib": 315,
+   "sheet": 2,
+   "panel": 0,
+   "yaw_mid": 264.375,
+   "pitch_mid": -60.0,
+   "a_label": "y258.75 p-60",
+   "b_label": "y270 p-60",
+   "sheet_file": "media-generation-create-one-image-exactly-2400x-0-01b38ddb-da24-4090-9a4e-02bec8df0a90.webp",
+   "bbox": [
+    29,
+    152,
+    724,
+    1075
+   ],
+   "width": 695,
+   "height": 923,
+   "margins_ltrb": [
+    29,
+    152,
+    76,
+    125
+   ],
+   "cape_bbox": [
+    29,
+    152,
+    724,
+    1074
+   ],
+   "cape_margins_lr": [
+    29,
+    76
+   ],
+   "center_x": 376.5,
+   "ahash16_dist_a": 48,
+   "ahash16_dist_b": 48,
+   "pass_qc": false,
+   "reasons": [
+    "width 695>620",
+    "height 923>880",
+    "cape seam margin [29, 76]<70",
+    "silhouette seam margin L29 R76<70"
+   ],
+   "saved": false
+  },
+  {
+   "ib": 316,
+   "sheet": 2,
+   "panel": 1,
+   "yaw_mid": 275.625,
+   "pitch_mid": -60.0,
+   "a_label": "y270 p-60",
+   "b_label": "y281.25 p-60",
+   "sheet_file": "media-generation-create-one-image-exactly-2400x-0-01b38ddb-da24-4090-9a4e-02bec8df0a90.webp",
+   "bbox": [
+    109,
+    147,
+    715,
+    1061
+   ],
+   "width": 606,
+   "height": 914,
+   "margins_ltrb": [
+    109,
+    147,
+    85,
+    139
+   ],
+   "cape_bbox": [
+    109,
+    148,
+    715,
+    1061
+   ],
+   "cape_margins_lr": [
+    109,
+    85
+   ],
+   "center_x": 412.0,
+   "ahash16_dist_a": 43,
+   "ahash16_dist_b": 44,
+   "pass_qc": false,
+   "reasons": [
+    "height 914>880"
+   ],
+   "saved": false
+  },
+  {
+   "ib": 317,
+   "sheet": 2,
+   "panel": 2,
+   "yaw_mid": 286.875,
+   "pitch_mid": -60.0,
+   "a_label": "y281.25 p-60",
+   "b_label": "y292.5 p-60",
+   "sheet_file": "media-generation-create-one-image-exactly-2400x-0-01b38ddb-da24-4090-9a4e-02bec8df0a90.webp",
+   "bbox": [
+    13,
+    125,
+    767,
+    1065
+   ],
+   "width": 754,
+   "height": 940,
+   "margins_ltrb": [
+    13,
+    125,
+    33,
+    135
+   ],
+   "cape_bbox": [
+    13,
+    126,
+    766,
+    1065
+   ],
+   "cape_margins_lr": [
+    13,
+    34
+   ],
+   "center_x": 390.0,
+   "ahash16_dist_a": 49,
+   "ahash16_dist_b": 27,
+   "pass_qc": false,
+   "reasons": [
+    "width 754>620",
+    "height 940>880",
+    "cape seam margin [13, 34]<70",
+    "silhouette seam margin L13 R33<70"
+   ],
+   "saved": false
+  },
+  {
+   "ib": 328,
+   "sheet": 3,
+   "panel": 0,
+   "yaw_mid": 39.375,
+   "pitch_mid": -75.0,
+   "a_label": "y33.75 p-75",
+   "b_label": "y45 p-75",
+   "sheet_file": "media-generation-create-one-image-exactly-2400x-0-6c51aafc-7ca8-4856-acce-9b4dcc5f6e9a.webp",
+   "bbox": [
+    55,
+    246,
+    727,
+    1019
+   ],
+   "width": 672,
+   "height": 773,
+   "margins_ltrb": [
+    55,
+    246,
+    73,
+    181
+   ],
+   "cape_bbox": [
+    56,
+    247,
+    726,
+    1018
+   ],
+   "cape_margins_lr": [
+    56,
+    74
+   ],
+   "center_x": 391.0,
+   "ahash16_dist_a": 13,
+   "ahash16_dist_b": 36,
+   "pass_qc": false,
+   "reasons": [
+    "width 672>620",
+    "cape seam margin [56, 74]<70",
+    "silhouette seam margin L55 R73<70"
+   ],
+   "saved": false
+  },
+  {
+   "ib": 310,
+   "sheet": 3,
+   "panel": 1,
+   "yaw_mid": 208.125,
+   "pitch_mid": -60.0,
+   "a_label": "y202.5 p-60",
+   "b_label": "y213.75 p-60",
+   "sheet_file": "media-generation-create-one-image-exactly-2400x-0-6c51aafc-7ca8-4856-acce-9b4dcc5f6e9a.webp",
+   "bbox": [
+    24,
+    229,
+    754,
+    1013
+   ],
+   "width": 730,
+   "height": 784,
+   "margins_ltrb": [
+    24,
+    229,
+    46,
+    187
+   ],
+   "cape_bbox": [
+    24,
+    230,
+    753,
+    1012
+   ],
+   "cape_margins_lr": [
+    24,
+    47
+   ],
+   "center_x": 389.0,
+   "ahash16_dist_a": 60,
+   "ahash16_dist_b": 46,
+   "pass_qc": false,
+   "reasons": [
+    "width 730>620",
+    "cape seam margin [24, 47]<70",
+    "silhouette seam margin L24 R46<70"
+   ],
+   "saved": false
+  },
+  {
+   "ib": 326,
+   "sheet": 3,
+   "panel": 2,
+   "yaw_mid": 16.875,
+   "pitch_mid": -75.0,
+   "a_label": "y11.25 p-75",
+   "b_label": "y22.5 p-75",
+   "sheet_file": "media-generation-create-one-image-exactly-2400x-0-6c51aafc-7ca8-4856-acce-9b4dcc5f6e9a.webp",
+   "bbox": [
+    27,
+    231,
+    739,
+    1015
+   ],
+   "width": 712,
+   "height": 784,
+   "margins_ltrb": [
+    27,
+    231,
+    61,
+    185
+   ],
+   "cape_bbox": [
+    28,
+    232,
+    738,
+    1015
+   ],
+   "cape_margins_lr": [
+    28,
+    62
+   ],
+   "center_x": 383.0,
+   "ahash16_dist_a": 15,
+   "ahash16_dist_b": 16,
+   "pass_qc": false,
+   "reasons": [
+    "width 712>620",
+    "cape seam margin [28, 62]<70",
+    "silhouette seam margin L27 R61<70"
+   ],
+   "saved": false
+  },
+  {
+   "ib": 353,
+   "sheet": 4,
+   "panel": 0,
+   "yaw_mid": 298.125,
+   "pitch_mid": -75.0,
+   "a_label": "y292.5 p-75",
+   "b_label": "y303.75 p-75",
+   "sheet_file": "media-generation-create-one-image-exactly-2400x-0-97766934-151c-49d9-9bbc-88eb1a5441fe.webp",
+   "bbox": [
+    69,
+    235,
+    760,
+    1119
+   ],
+   "width": 691,
+   "height": 884,
+   "margins_ltrb": [
+    69,
+    235,
+    40,
+    81
+   ],
+   "cape_bbox": [
+    71,
+    237,
+    759,
+    1119
+   ],
+   "cape_margins_lr": [
+    71,
+    41
+   ],
+   "center_x": 414.5,
+   "ahash16_dist_a": 12,
+   "ahash16_dist_b": 23,
+   "pass_qc": false,
+   "reasons": [
+    "width 691>620",
+    "height 884>880",
+    "cape seam margin [71, 41]<70",
+    "silhouette seam margin L69 R40<70"
+   ],
+   "saved": false
+  },
+  {
+   "ib": 354,
+   "sheet": 4,
+   "panel": 1,
+   "yaw_mid": 309.375,
+   "pitch_mid": -75.0,
+   "a_label": "y303.75 p-75",
+   "b_label": "y315 p-75",
+   "sheet_file": "media-generation-create-one-image-exactly-2400x-0-97766934-151c-49d9-9bbc-88eb1a5441fe.webp",
+   "bbox": [
+    42,
+    249,
+    777,
+    1086
+   ],
+   "width": 735,
+   "height": 837,
+   "margins_ltrb": [
+    42,
+    249,
+    23,
+    114
+   ],
+   "cape_bbox": [
+    43,
+    260,
+    776,
+    1085
+   ],
+   "cape_margins_lr": [
+    43,
+    24
+   ],
+   "center_x": 409.5,
+   "ahash16_dist_a": 19,
+   "ahash16_dist_b": 7,
+   "pass_qc": false,
+   "reasons": [
+    "width 735>620",
+    "cape seam margin [43, 24]<70",
+    "silhouette seam margin L42 R23<70"
+   ],
+   "saved": false
+  },
+  {
+   "ib": 355,
+   "sheet": 4,
+   "panel": 2,
+   "yaw_mid": 320.625,
+   "pitch_mid": -75.0,
+   "a_label": "y315 p-75",
+   "b_label": "y326.25 p-75",
+   "sheet_file": "media-generation-create-one-image-exactly-2400x-0-97766934-151c-49d9-9bbc-88eb1a5441fe.webp",
+   "bbox": [
+    32,
+    276,
+    745,
+    1105
+   ],
+   "width": 713,
+   "height": 829,
+   "margins_ltrb": [
+    32,
+    276,
+    55,
+    95
+   ],
+   "cape_bbox": [
+    33,
+    290,
+    744,
+    1104
+   ],
+   "cape_margins_lr": [
+    33,
+    56
+   ],
+   "center_x": 388.5,
+   "ahash16_dist_a": 19,
+   "ahash16_dist_b": 19,
+   "pass_qc": false,
+   "reasons": [
+    "width 713>620",
+    "cape seam margin [33, 56]<70",
+    "silhouette seam margin L32 R55<70"
+   ],
+   "saved": false
+  }
+ ],
+ "accepted": [],
+ "rejected": [
+  303,
+  304,
+  305,
+  315,
+  316,
+  317,
+  328,
+  310,
+  326,
+  353,
+  354,
+  355
+ ],
+ "signed": "\u2014 Muse Cape",
+ "visual": "Identity/cowl90,30,90/tan/white/black cape/white eyes no pupils OK all; distinct midway OK except 317 drawn back-turned instead of front-left midway; ALL fail size/seam caps despite smaller prompt (widths 606-785, heights 773-940). No assets overwritten/saved; pre-existing 310,326,353,354,355 untouched, 303,304,305,315,316,317,328 still missing."
+}

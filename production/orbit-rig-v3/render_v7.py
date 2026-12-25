@@ -42,7 +42,7 @@ YAW=[DIRS[i//2] if i%2==0 else f"diag-{DIRS[i//2]}-to-{DIRS[((i//2)+1)%8]}" for 
 cells=[]; counts={}
 def add(cid,yaw,pitch,name,diag,kind,img,source):
     fn=cid.replace(".","_").replace("y","cell-y",1)+".png" if cid.startswith("y") else f"cell-{cid}.png"
-    img.save(f"{OUT}/{fn}",optimize=True); counts[kind]=counts.get(kind,0)+1
+    img.save(f"{OUT}/{fn}",optimize=False); counts[kind]=counts.get(kind,0)+1
     cells.append({"id":cid,"yaw_deg":yaw,"pitch_deg":pitch,"yaw_name":name,"diagonal":diag,
       "type":kind,"file":f"assets/cells178/cells/{fn}","default_eyes":"all-white NO PUPILS","source":source})
 # existing 144 (copy, keep provenance)

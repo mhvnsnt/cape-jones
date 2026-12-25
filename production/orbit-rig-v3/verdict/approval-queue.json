@@ -1,0 +1,357 @@
+{
+ "date": "2026-12-21",
+ "counts": {
+  "characters/rigs/sheets": 12,
+  "Episode 1/timeline": 5,
+  "scenes": 6,
+  "voices/audio": 3,
+  "studio/research packs": 8
+ },
+ "total_pending": 34,
+ "pending": [
+  {
+   "group": "characters/rigs/sheets",
+   "name": "Jerome locked sheet v3",
+   "filename": "jerome-locked-sheet-v3.png",
+   "status": "NOT APPROVED pending verdict",
+   "why_pending": "Grill reads only in head close-up/detail; front full-body mouth closed. See jerome/JEROME-GRILL-CHECK-DEC21.md. 40-cell chart approval Dec21 23:06 does NOT cover this sheet.",
+   "proof_local": "~/workspace/cape-waves-dec19/laneC/jerome-locked-sheet-v3.png",
+   "repo_path": "production/characters/jerome/ (sheet v3)",
+   "commit": ""
+  },
+  {
+   "group": "characters/rigs/sheets",
+   "name": "Jerome rig v3 no-crop",
+   "filename": "jerome-rig-v3-nocrop-proof.mp4",
+   "status": "NOT APPROVED pending verdict",
+   "why_pending": "Wrists flush standard praised Dec20; grill only via mouth swap in talk/laugh/raise, closed otherwise; diamond facet lost at full-body size.",
+   "proof_local": "~/workspace/cape-jerome-rig-v3-dec20/proof/poses-v3-nocrop.jpg",
+   "repo_path": "production/characters/jerome/rig-v3/",
+   "commit": "9a22561a62ee"
+  },
+  {
+   "group": "characters/rigs/sheets",
+   "name": "Spherical 40-cell cast (other characters)",
+   "filename": "jerome-40cell-chart.jpg + cast charts",
+   "status": "NOT APPROVED pending verdict (Jerome chart APPROVED Dec21 23:06, chart only)",
+   "why_pending": "320/320 cells; defects: wrong-yaw backs Jerome/Pantera, Pantera +30 truncated thighs, pitch softer, band-cut pieces. Jerome chart removed from pending per owner approval.",
+   "proof_local": "~/workspace/cape-spherical-all-dec20/cast2/jerome/proof/jerome-40cell-chart.jpg",
+   "repo_path": "production/universal-rig-8dir/spherical-all-characters-dec20/",
+   "commit": ""
+  },
+  {
+   "group": "characters/rigs/sheets",
+   "name": "Clean-alpha FLA rebuild",
+   "filename": "clean-alpha-fla-dec20/ (4817 pieces)",
+   "status": "NOT APPROVED pending verdict",
+   "why_pending": "Owed pieces: Cape 15, Velvet 7, Roxie 1; coverage 0.954-0.999.",
+   "proof_local": "~/workspace/cape-clean-alpha-dec20/proof/jerome-cell17-level-front-exploded.jpg",
+   "repo_path": "production/universal-rig-8dir/clean-alpha-fla-dec20/",
+   "commit": ""
+  },
+  {
+   "group": "characters/rigs/sheets",
+   "name": "Clean-FLA giga pieces",
+   "filename": "pieces/<character>/ (5108/5120)",
+   "status": "NOT APPROVED pending verdict",
+   "why_pending": "12 pieces owed (Cape 1, Roxie 1, Sable 10); landing rate windows noted.",
+   "proof_local": "~/workspace/cape-clean-fla-giga-dec20/proof/jerome-exploded-level-front.jpg",
+   "repo_path": "production/universal-rig-8dir/ (clean-FLA giga)",
+   "commit": ""
+  },
+  {
+   "group": "characters/rigs/sheets",
+   "name": "Cape white-eyes default + Velvet default",
+   "filename": "default-attire-fix-dec20/",
+   "status": "NOT APPROVED pending verdict",
+   "why_pending": "White eyes 40/40 (29->0 pupil-dark px), Velvet yellow cheetah 40/40 verified; pupils expression-only.",
+   "proof_local": "~/workspace/cape-default-attire-fix-dec20/cape-jones/proof/",
+   "repo_path": "production/universal-rig-8dir/default-attire-fix-dec20/",
+   "commit": "acdf873cfd159"
+  },
+  {
+   "group": "characters/rigs/sheets",
+   "name": "Cape Jones no-pupils articulated 8-dir rig",
+   "filename": "cape-jones-nopupils-rig-walk-fight-8dir.mp4",
+   "status": "NOT APPROVED pending verdict",
+   "why_pending": "Pupils turntable APPROVED PERFECT as expression variant; no-pupils rig itself pending.",
+   "proof_local": "~/workspace/cape-jones-nopupils-rig-dec20/proof/contact-walk-8dir-nopupils.jpg",
+   "repo_path": "production/universal-rig-8dir/cape-jones-nopupils-rig-dec20/",
+   "commit": ""
+  },
+  {
+   "group": "characters/rigs/sheets",
+   "name": "Roxie/Sable catsuit swap + default 1/40",
+   "filename": "roxie-default-40cell-chart.jpg / sable-default-40cell-chart.jpg",
+   "status": "NOT APPROVED, INCOMPLETE",
+   "why_pending": "Catsuit cells are SWAP not default; default attire 1/40 each, 39/40 owed each.",
+   "proof_local": "~/workspace/cape-roxie-sable-default40-dec21/proof/roxie-default-40cell-chart.jpg",
+   "repo_path": "production/universal-rig-8dir/roxie-sable-default40-dec21/",
+   "commit": "cd302862b543a"
+  },
+  {
+   "group": "characters/rigs/sheets",
+   "name": "Roxie/Sable Flow/Gemini sheets",
+   "filename": "REPORT-FLOW-V2-EYE-GATE-DEC21.md",
+   "status": "GATE FAIL, reference only, NOT APPROVED",
+   "why_pending": "Photoreal/wrong outfits/eyes visible/angles off-spec; FLA blocked; default still 1/40.",
+   "proof_local": "~/workspace/cape-flow-roxie-sable-dec21/REPORT-FLOW-V2-EYE-GATE-DEC21.md",
+   "repo_path": "production/universal-rig-8dir/roxie-sable-flow-dec21/v2-eye-gate-dec21/",
+   "commit": ""
+  },
+  {
+   "group": "characters/rigs/sheets",
+   "name": "BROTHERMAN belt restore (all angles)",
+   "filename": "brotherman-all-angles-turntable.mp4",
+   "status": "NOT APPROVED pending verdict",
+   "why_pending": "Full belt front plate side both directions + back, gate PASS; approved v16 front/v8 side unchanged.",
+   "proof_local": "~/workspace/cape-brotherman-belt-restore-dec20/proof/belt-restore-both-sides.jpg",
+   "repo_path": "production/2d-parking-lot/brotherman-fla/belt-restore-dec20/",
+   "commit": "bf1c31da29f1f"
+  },
+  {
+   "group": "characters/rigs/sheets",
+   "name": "BROTHERMAN universal 8-dir v2 (new dirs)",
+   "filename": "brotherman-8dir-v2-sheet.jpg",
+   "status": "NOT APPROVED pending verdict (front v16 + side-right v8 APPROVED)",
+   "why_pending": "3Q/back new dirs + baked mirrors pending; v1 rejected/superseded.",
+   "proof_local": "~/workspace/cape-universal-8dir-v2-dec20/",
+   "repo_path": "production/2d-parking-lot/brotherman-fla/universal-8dir-v2/",
+   "commit": ""
+  },
+  {
+   "group": "characters/rigs/sheets",
+   "name": "Cape Jones 8-dir rig v2 + head 360",
+   "filename": "cape-jones-v2/ turntable + head-turn video",
+   "status": "NOT APPROVED pending verdict",
+   "why_pending": "Cowl purple corrected, cape-top 3Q-back; previous pack superseded.",
+   "proof_local": "~/workspace/cape-jones-8dir-v2-dec20/",
+   "repo_path": "production/universal-rig-8dir/cape-jones-v2/",
+   "commit": ""
+  },
+  {
+   "group": "Episode 1/timeline",
+   "name": "Multi-project timeline system",
+   "filename": "timeline-projects/projects.json + timeline.blend x4",
+   "status": "NOT APPROVED pending verdict",
+   "why_pending": "CapCut/FL-style saved projects, media referenced not packed.",
+   "proof_local": "~/workspace/cape-timeline-projects-dec21/proof/timeline-projects-proof.jpg",
+   "repo_path": "timeline-projects/",
+   "commit": "157ad397232d"
+  },
+  {
+   "group": "Episode 1/timeline",
+   "name": "All-cuts labeled timeline (18 projects)",
+   "filename": "proof-all-cuts-labeled.jpg / projects.json",
+   "status": "NOT APPROVED pending verdict",
+   "why_pending": "Every cut actual filename+role; 2D fight-v2 reference only, not Ep1.",
+   "proof_local": "~/workspace/cape-timeline-all-dec21/timeline-projects/proof-all-cuts-labeled.jpg",
+   "repo_path": "timeline-projects/",
+   "commit": "b32c371e016c"
+  },
+  {
+   "group": "Episode 1/timeline",
+   "name": "EP01 V18 timeline + builder",
+   "filename": "EP01-V18-timeline.blend",
+   "status": "NOT APPROVED pending verdict",
+   "why_pending": "Edit timeline only; arena .blend + v18/v19/v20 builders owed; media referenced.",
+   "proof_local": "~/workspace/cape-ep1-timeline-audit-dec21/proof/v18-fight-contact.jpg",
+   "repo_path": "production/ep01-immortal-qombat/timeline-dec21/",
+   "commit": "9ac3bf5bb927"
+  },
+  {
+   "group": "Episode 1/timeline",
+   "name": "EP01 official working cut V18",
+   "filename": "EP01-PARTIAL-scenes-V18-full.mp4",
+   "status": "NOT APPROVED pending verdict (official working cut)",
+   "why_pending": "Both-3D Cape vs Pantera temple arena health bars IS Episode 1 (Dec21 correction); 134.88s.",
+   "proof_local": "~/workspace/cape-ep1-v18-show-dec21/EP01-PARTIAL-scenes-V18-full.mp4",
+   "repo_path": "timeline-projects/projects/ep01-immortal-qombat/ + landing-v18/",
+   "commit": ""
+  },
+  {
+   "group": "Episode 1/timeline",
+   "name": "Fight upgrade (before/after)",
+   "filename": "fight-upgrade-proof.mp4",
+   "status": "NOT APPROVED pending verdict",
+   "why_pending": "Upgrade proof vs before cut; owner verdict on improvement.",
+   "proof_local": "~/workspace/cape-fight-upgrade-dec21/proof/fight-upgrade-contact.jpg",
+   "repo_path": "production/ep01-immortal-qombat/ (fight upgrade)",
+   "commit": "9f4d3cd64d11"
+  },
+  {
+   "group": "scenes",
+   "name": "Cold-open title-card fade cut",
+   "filename": "scene-titlecard-fade/ (chunked mp4)",
+   "status": "NOT APPROVED pending verdict",
+   "why_pending": "Fade cut on APPROVED v6 base; v6 itself approved, fade pending.",
+   "proof_local": "~/workspace/cape-coldopen-correct-dec20/contact-title.jpg",
+   "repo_path": "production/cold-open-pensive-window/scene-titlecard-fade/",
+   "commit": "860dda38a29c"
+  },
+  {
+   "group": "scenes",
+   "name": "Dancers wardrobe cuts/trope",
+   "filename": "velvet-roxie-sable-wardrobe-trope.mp4",
+   "status": "NOT APPROVED pending verdict",
+   "why_pending": "Wardrobe/trope scene; outfit rigs themselves APPROVED Dec20 16:55.",
+   "proof_local": "~/workspace/cape-dancers-wardrobe-dec20/proof/wardrobe-contact.jpg",
+   "repo_path": "production/dancers-side-stories/wardrobe/",
+   "commit": ""
+  },
+  {
+   "group": "scenes",
+   "name": "Tip Jar Case scene (12s)",
+   "filename": "production/dancers-side-stories/ Tip Jar scene",
+   "status": "NOT APPROVED pending verdict",
+   "why_pending": "Spy/detective side-story scene on approved rigs.",
+   "proof_local": "~/workspace/cape-dancers-outfits-dec20/proof/",
+   "repo_path": "production/dancers-side-stories/",
+   "commit": ""
+  },
+  {
+   "group": "scenes",
+   "name": "BROTHERMAN vs Pantera rivalry Ep4/5",
+   "filename": "brotherman-vs-pantera-rivalry-proof.mp4",
+   "status": "NOT APPROVED pending verdict",
+   "why_pending": "Canon + proof; source-exact moves owed, none claimed pulled.",
+   "proof_local": "~/workspace/cape-brotherman-pantera-rivalry-dec20/proof/contact-sheet.jpg",
+   "repo_path": "production/scenes/brotherman-vs-pantera-rivalry/",
+   "commit": ""
+  },
+  {
+   "group": "scenes",
+   "name": "Sunset Punch improved rigs/cards 90s",
+   "filename": "sunset-punch-improved-20261220/ (90s mp4)",
+   "status": "NOT APPROVED pending verdict",
+   "why_pending": "Dialogue wav landed for attach; attach/verdict pending.",
+   "proof_local": "~/workspace/cape-sunset-dialogue-dec20/SUNSET-README.md",
+   "repo_path": "sunset-punch-improved-20261220/",
+   "commit": "d78ab1d2754e"
+  },
+  {
+   "group": "scenes",
+   "name": "BROTHERMAN v8 gated fight",
+   "filename": "brotherman-v8-gated-fight-proof.mp4",
+   "status": "NOT APPROVED pending verdict",
+   "why_pending": "First build gated before render (guard/jab/flex).",
+   "proof_local": "~/workspace/cape-brotherman-gated-fight-dec20/proof/gated-fight-poses.jpg",
+   "repo_path": "production/universal-rig-8dir/brotherman-v8-gated-fight-dec20/",
+   "commit": "2ed7e87b516b"
+  },
+  {
+   "group": "voices/audio",
+   "name": "EP01 echo vocal mixed/mastered",
+   "filename": "EP01-Cape-Jones-ECHO-VOICE-MIXED-MASTERED-echo-from-2m02s-starts-at-title-card.mp3",
+   "status": "NOT APPROVED pending owner ear verdict",
+   "why_pending": "Dry to 2:02 then echo to end; vocal t=0 at title fade 27.0s.",
+   "proof_local": "~/workspace/cape-ep1-vocal-echo-dec21/EP01-Cape-Jones-ECHO-VOICE-MIXED-MASTERED-echo-from-2m02s-starts-at-title-card.mp3",
+   "repo_path": "production/ep01-immortal-qombat/owner-vocal-echo-dec21/",
+   "commit": "390618d4c2db"
+  },
+  {
+   "group": "voices/audio",
+   "name": "EP01 default voice master",
+   "filename": "EP01-Cape-Jones-DEFAULT-VOICE-MIXED-MASTERED-starts-at-title-card.mp3",
+   "status": "NOT APPROVED pending owner ear verdict",
+   "why_pending": "Space Ghost/Batman chain, not internal monologue; superseded for V19/V20 by echo master if echo approved.",
+   "proof_local": "~/workspace/cape-ep1-vocal-default-dec21/EP01-Cape-Jones-DEFAULT-VOICE-MIXED-MASTERED-starts-at-title-card.mp3",
+   "repo_path": "production/ep01-immortal-qombat/owner-vocal-v18-dec21/",
+   "commit": ""
+  },
+  {
+   "group": "voices/audio",
+   "name": "Jerome voice v3",
+   "filename": "jerome-voice-v3-sample.mp3",
+   "status": "NOT APPROVED pending ear verdict",
+   "why_pending": "v1 rejected, v2 superseded; 40-cell chart approval does NOT cover voice.",
+   "proof_local": "~/workspace/cape-jerome-voice-v3-dec20/audio/jerome-voice-v3-sample.mp3",
+   "repo_path": "production/characters/jerome/ (voice v3)",
+   "commit": ""
+  },
+  {
+   "group": "studio/research packs",
+   "name": "Xbox/Steam/Tekken 7 inventory",
+   "filename": "XBOX-STEAM-TEKKEN7-INVENTORY-DEC21.md",
+   "status": "NOT APPROVED pending verdict",
+   "why_pending": "Held banks inventoried; dnc-on-Pantera proof video.",
+   "proof_local": "~/workspace/cape-xbox-steam-tekken7-dec21/proof/tekken7-held-bank-stills-sheet.png",
+   "repo_path": "docs/XBOX-STEAM-TEKKEN7-INVENTORY-DEC21.md + production/tekken7-xbox-steam-dec21/",
+   "commit": "d8070ded8110"
+  },
+  {
+   "group": "studio/research packs",
+   "name": "Pre-render gate",
+   "filename": "tools/rig/pre_render_gate.py + proof-sheet.jpg",
+   "status": "NOT APPROVED pending verdict",
+   "why_pending": "Repeated rules block builder before render; fixtures pass/fail.",
+   "proof_local": "~/workspace/cape-pre-render-gate-dec20/proof/proof-sheet.jpg",
+   "repo_path": "docs/PRE-RENDER-GATE-LAW.md + production/universal-rig-8dir/pre-render-gate-dec20/",
+   "commit": "1cf37618170e"
+  },
+  {
+   "group": "studio/research packs",
+   "name": "Studio system + Giga internals",
+   "filename": "studio/ + STUDIO-LIST-AND-BUILD-DEC21.md",
+   "status": "NOT APPROVED pending verdict",
+   "why_pending": "Library 28 entries (17 approved), Ep01 layout pack v018, naming gate PASS.",
+   "proof_local": "~/workspace/cape-studio-system-dec21/proof/studio-system-proof.jpg",
+   "repo_path": "studio/ + docs/studio-dec21/",
+   "commit": "3a9fd56e4331"
+  },
+  {
+   "group": "studio/research packs",
+   "name": "Production study Gumball/Foster's/Smiling Friends",
+   "filename": "PRODUCTION-STUDY-GUMBALL-FOSTERS-SMILING-FRIENDS.md",
+   "status": "NOT APPROVED pending verdict",
+   "why_pending": "Flash/Animate symbol core findings; unstudied gaps named.",
+   "proof_local": "~/workspace/cape-production-study-dec21/report/",
+   "repo_path": "docs/production-study-dec21/",
+   "commit": "44556ba24926"
+  },
+  {
+   "group": "studio/research packs",
+   "name": "Source rig room",
+   "filename": "cape-rig-room-dec21.blend + rig-360-manifest.json",
+   "status": "NOT APPROVED pending verdict",
+   "why_pending": "360 drawing-substitution dial, swap banks spec, room plate stack.",
+   "proof_local": "~/workspace/cape-source-rig-room-dec21/proof/source-rig-room-proof.jpg",
+   "repo_path": "studio/rig-room/ + docs/source-rig-room-dec21/",
+   "commit": "95dc833f867f"
+  },
+  {
+   "group": "studio/research packs",
+   "name": "Full rig all characters + Giga reverse engineering",
+   "filename": "character-rig-inventory.md / full-rig-manifest.json",
+   "status": "NOT APPROVED pending verdict",
+   "why_pending": "320/320 cells, 5108 pieces; Roxie/Sable default + grill visibility defects named.",
+   "proof_local": "~/workspace/cape-full-rig-dec21/proof/all-characters-dial-level-row.jpg",
+   "repo_path": "production/universal-rig-8dir/full-rig-dec21/",
+   "commit": "b6a5f959c8bb"
+  },
+  {
+   "group": "studio/research packs",
+   "name": "Generation model + art style answer",
+   "filename": "GENERATION-MODEL-AND-ART-STYLE-ANSWER-DEC21.md",
+   "status": "NOT APPROVED pending verdict",
+   "why_pending": "Which model/style route; ready-before-credits applies.",
+   "proof_local": "~/workspace/cape-generation-answer-dec21/GENERATION-MODEL-AND-ART-STYLE-ANSWER-DEC21.md",
+   "repo_path": "docs/generation-model-answer-dec21/",
+   "commit": "5e3fe9f17d3f"
+  },
+  {
+   "group": "studio/research packs",
+   "name": "Google Flow route Roxie/Sable",
+   "filename": "GOOGLE-FLOW-ROUTE-DEC21.md + flow-prompts.json",
+   "status": "NOT APPROVED pending verdict",
+   "why_pending": "Nano Banana 3 / Veo route + prompts; sheets gate-failed so far (see characters).",
+   "proof_local": "~/workspace/cape-flow-route-dec21/proof/flow-route-proof.jpg",
+   "repo_path": "docs/google-flow-route-dec21/",
+   "commit": "c04d0ec1f222"
+  }
+ ],
+ "approved_highest_brief": [
+  "Jerome 40-cell chart (jerome-40cell-chart.jpg) APPROVED Dec21 23:06 CST owner: 'Yeah I approve that.' CHART ONLY - sheet v3, rig v3, grill fix, voice v3 remain pending, no separate verdicts on record.",
+  "BROTHERMAN rig v16, AfroBeatz rig v7 + face v5, intro v5, Sable golden (only rig), Velvet/Roxie golden PERFECT, Cape 2D approved rig, cold-open v6 base, dancer outfit rigs + arms-front, Sable Chowder pattern, Ep01 fight pose PERFECT, BROTHERMAN side v8 PERFECT, Cape pupils turntable PERFECT (expression), Pantera exact pants/classic-purple 8-dir PERFECT, cast 8-dir packs Dec20 20:49, BROTHERMAN 'this used to be me' scene+voice, Cape masculine walk PERFECT."
+ ]
+}

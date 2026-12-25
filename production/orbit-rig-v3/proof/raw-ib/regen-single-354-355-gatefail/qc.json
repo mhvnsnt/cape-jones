@@ -1,0 +1,145 @@
+{
+ "task": "GATE-FAIL regen ib 354,355 single-panel attempts 800x1200 keep first PASS each",
+ "key": "ONE binary magenta key R>140 & G<90 & B>100 -> alpha 0; no palette/smooth/resample/warp/flood/crossfade/handfill",
+ "attempts": [
+  {
+   "ib": 354,
+   "attempt": 1,
+   "gen": "media-generation-create-one-single-panel-image-0-4d7a438f-e093-4d8e-9824-6bfb042ad818.webp",
+   "bbox": [
+    23,
+    252,
+    778,
+    1085
+   ],
+   "margins_ltrb": [
+    23,
+    252,
+    22,
+    115
+   ],
+   "center": [
+    400.5,
+    668.5
+   ],
+   "ahash16_dist_a": 19,
+   "ahash16_dist_b": 23,
+   "cowl_mode": [
+    88,
+    28,
+    87
+   ],
+   "gate": "PASS",
+   "verdict": "REJECT margin<40"
+  },
+  {
+   "ib": 355,
+   "attempt": 1,
+   "gen": "media-generation-create-one-single-panel-image-0-f3c222a7-c456-4cbe-9c72-2a0c5655fb07.webp",
+   "bbox": [
+    22,
+    318,
+    778,
+    1049
+   ],
+   "margins_ltrb": [
+    22,
+    318,
+    22,
+    151
+   ],
+   "center": [
+    400.0,
+    683.5
+   ],
+   "ahash16_dist_a": 32,
+   "ahash16_dist_b": 36,
+   "cowl_mode": [
+    95,
+    28,
+    89
+   ],
+   "speckle": 0.0,
+   "gate": "PASS",
+   "verdict": "REJECT margin<40"
+  },
+  {
+   "ib": 354,
+   "attempt": 2,
+   "gen": "media-generation-create-one-single-panel-image-0-17b4ea49-09b3-48e9-be2a-d2f30bb7b3eb.webp",
+   "bbox": [
+    50,
+    218,
+    751,
+    983
+   ],
+   "margins_ltrb": [
+    50,
+    218,
+    49,
+    217
+   ],
+   "center": [
+    400.5,
+    600.5
+   ],
+   "ahash16_dist_a": 29,
+   "ahash16_dist_b": 41,
+   "cowl_mode": [
+    85,
+    37,
+    76
+   ],
+   "cowl_delta": [
+    5,
+    7,
+    14
+   ],
+   "speckle": 0.0,
+   "gate": "FAIL palette-lock-cowl blue delta 14>12",
+   "verdict": "REJECT gate fail, NOT saved"
+  },
+  {
+   "ib": 355,
+   "attempt": 2,
+   "gen": "media-generation-create-one-single-panel-image-0-9cb13465-42fa-40e4-88b5-35b3558aaef4.webp",
+   "bbox": [
+    75,
+    236,
+    725,
+    978
+   ],
+   "margins_ltrb": [
+    75,
+    236,
+    75,
+    222
+   ],
+   "center": [
+    400.0,
+    607.0
+   ],
+   "ahash16_dist_a": 34,
+   "ahash16_dist_b": 42,
+   "cowl_mode": [
+    85,
+    34,
+    81
+   ],
+   "cowl_delta": [
+    5,
+    4,
+    9
+   ],
+   "speckle": 0.0,
+   "gate": "PASS",
+   "verdict": "KEEP saved assets/inbetween-raw/ib-355.png",
+   "sha256": "e312bcb8432cb4e68131f127939c6e64effed403418247ff8f2bc2477e3043dc"
+  }
+ ],
+ "saved": [
+  "assets/inbetween-raw/ib-355.png"
+ ],
+ "not_saved": "ib-354 no attempt met gate PASS + margin>=40 together; existing assets/inbetween-raw/ib-354.png left untouched (still gate FAIL cowl mode 97,27,109 delta blue 19)",
+ "signed": "\u2014 Muse Cape (raw-alpha gate-fail regen 354-355 lane)"
+}

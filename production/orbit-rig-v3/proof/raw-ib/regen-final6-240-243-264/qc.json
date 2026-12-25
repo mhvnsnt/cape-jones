@@ -1,0 +1,154 @@
+{
+ "240-att1": {
+  "ib": 240,
+  "bbox": [
+   98,
+   50,
+   702,
+   1164
+  ],
+  "margins_ltrb": [
+   98,
+   50,
+   98,
+   36
+  ],
+  "ahash16_dist_a": 17,
+  "ahash16_dist_b": 2,
+  "lap": 635.3,
+  "cowl_mode": [
+   83,
+   35,
+   83
+  ],
+  "cowl_delta": [
+   7,
+   5,
+   7
+  ],
+  "speckle": 0.002,
+  "sha256": "3de73c3017837635685fcc7dad7b150e00cc98edcbad649b1f390173aa4fa236",
+  "yaw_mid": 140.625,
+  "pitch_mid": -30.0,
+  "a_label": "y135 p-30",
+  "b_label": "y146.25 p-30",
+  "attempt": 1,
+  "gen": "gen/media-generation-single-panel-image-exactly-800-0-22a31168-25ab-4a6c-8959-d04157dfd3d9.webp",
+  "verdict": "REJECT: GATE PASS but ahash16 B=2 (need >2)",
+  "saved": false
+ },
+ "240-att2": {
+  "ib": 240,
+  "bbox": [
+   104,
+   50,
+   697,
+   1153
+  ],
+  "margins_ltrb": [
+   104,
+   50,
+   103,
+   47
+  ],
+  "ahash16_dist_a": 12,
+  "ahash16_dist_b": 15,
+  "lap": 598.0,
+  "cowl_mode": [
+   73,
+   23,
+   77
+  ],
+  "cowl_delta": [
+   17,
+   7,
+   13
+  ],
+  "speckle": 0.0625,
+  "sha256": "28a5443e3baeb031dc30e1b08f5451ec6d84990c1810386586f59f28739e2b1f",
+  "yaw_mid": 140.625,
+  "pitch_mid": -30.0,
+  "a_label": "y135 p-30",
+  "b_label": "y146.25 p-30",
+  "attempt": 2,
+  "gen": "gen/media-generation-single-panel-image-exactly-800-0-0e386307-23f6-42ea-afad-017f42caba18.webp",
+  "verdict": "REJECT: GATE FAIL palette-lock-cowl delta[17,7,13] + speckle 0.0625",
+  "saved": false
+ },
+ "243-att1": {
+  "ib": 243,
+  "bbox": [
+   111,
+   49,
+   695,
+   1167
+  ],
+  "margins_ltrb": [
+   111,
+   49,
+   105,
+   33
+  ],
+  "ahash16_dist_a": 16,
+  "ahash16_dist_b": 2,
+  "lap": 363.5,
+  "cowl_mode": [
+   88,
+   33,
+   88
+  ],
+  "cowl_delta": [
+   2,
+   3,
+   2
+  ],
+  "speckle": 0.0084,
+  "sha256": "a5da4aa9deb5dae37b43dc76207122fc4b3b83f93087bb8bfe769b327998b639",
+  "yaw_mid": 174.375,
+  "pitch_mid": -30.0,
+  "a_label": "y168.75 p-30",
+  "b_label": "y180 p-30",
+  "attempt": 1,
+  "gen": "gen/media-generation-single-panel-image-exactly-800-0-d5cef8e5-97a0-467f-8b44-be884127f122.webp",
+  "verdict": "REJECT: GATE FAIL sharpness lap363.5 + ahash16 B=2",
+  "saved": false
+ },
+ "264-att1": {
+  "ib": 264,
+  "bbox": [
+   42,
+   52,
+   757,
+   1158
+  ],
+  "margins_ltrb": [
+   42,
+   52,
+   43,
+   42
+  ],
+  "ahash16_dist_a": 22,
+  "ahash16_dist_b": 3,
+  "lap": 2257.6,
+  "cowl_mode": [
+   87,
+   39,
+   82
+  ],
+  "cowl_delta": [
+   3,
+   9,
+   8
+  ],
+  "speckle": 0.0004,
+  "sha256": "766066aeeb2c104d696f9af014919fe3ed5fe0918fe86fc7527548a38e1506c8",
+  "yaw_mid": 50.625,
+  "pitch_mid": -45.0,
+  "a_label": "y45 p-45",
+  "b_label": "y56.25 p-45",
+  "attempt": 1,
+  "gen": "gen/media-generation-single-panel-image-exactly-800-0-7578f431-d787-4ad0-8567-f16d1552d82e.webp",
+  "verdict": "REJECT: GATE PASS + ahash>2 but NOT visually midway: head turned past B, tan face nearly hidden (both anchors show full tan face)",
+  "saved": false
+ }
+}

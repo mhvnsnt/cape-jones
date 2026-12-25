@@ -1,0 +1,174 @@
+[
+ {
+  "ib": 291,
+  "attempt": 1,
+  "ref_order": "B,A (swapped)",
+  "gate": "PASS",
+  "speckle": 0.0096,
+  "cowl_mode": [
+   89,
+   32,
+   90
+  ],
+  "cowl_delta": [
+   1,
+   2,
+   0
+  ],
+  "bbox": [
+   38,
+   155,
+   734,
+   1163
+  ],
+  "height": 1008,
+  "anchor_heights": [
+   1014,
+   932
+  ],
+  "anchor_tops": [
+   143,
+   236
+  ],
+  "margins_ltrb": [
+   38,
+   155,
+   66,
+   37
+  ],
+  "ahash16_dist": [
+   21,
+   29
+  ],
+  "saved": false,
+  "sha256": "f709cf2f18879d90477617e42ac4188f62ebd5e0093a2c3ae159522bbda9de45",
+  "visual": "reject registration not midway: head top y155 (mid ~190, A143/B236), height 1008 ~A; boots/head-size/torso intermediate but overshot toward A (round2 overshot to B)"
+ },
+ {
+  "ib": 292,
+  "attempt": 1,
+  "ref_order": "A,B",
+  "gate": "PASS",
+  "speckle": 0.02,
+  "cowl_mode": [
+   90,
+   30,
+   89
+  ],
+  "cowl_delta": [
+   0,
+   0,
+   1
+  ],
+  "bbox": [
+   50,
+   228,
+   756,
+   1148
+  ],
+  "height": 920,
+  "anchor_heights": [
+   932,
+   963
+  ],
+  "anchor_tops": [
+   236,
+   198
+  ],
+  "margins_ltrb": [
+   50,
+   228,
+   44,
+   52
+  ],
+  "ahash16_dist": [
+   12,
+   18
+  ],
+  "saved": true,
+  "sha256": "a603584b6b7e6eecbb5e1921455d5268f161b2ef18ce749b52da29759a8c3ee1",
+  "visual": "midway torso twist/boot angles, purple V not star, flat cowl; saved to assets/inbetween-raw/ib-292.png, gate re-verified PASS on asset"
+ },
+ {
+  "ib": 300,
+  "attempt": 1,
+  "ref_order": "B,A (swapped)",
+  "gate": "PASS",
+  "speckle": 0.0008,
+  "cowl_mode": [
+   88,
+   33,
+   88
+  ],
+  "cowl_delta": [
+   2,
+   3,
+   2
+  ],
+  "bbox": [
+   82,
+   46,
+   706,
+   1162
+  ],
+  "height": 1116,
+  "anchor_heights": [
+   1120,
+   1117
+  ],
+  "margins_ltrb": [
+   82,
+   46,
+   94,
+   38
+  ],
+  "ahash16_dist": [
+   22,
+   0
+  ],
+  "saved": false,
+  "sha256": "fae91bb143664d57937ff031a4f8c06335e80a08bff82ad326c123f18362f6a9",
+  "visual": "reject anchor-B copy again despite ref-order swap, ahash dist to B=0, bbox = B"
+ },
+ {
+  "ib": 300,
+  "attempt": 2,
+  "ref_order": "A,B A-dominant geometry",
+  "gate": "PASS",
+  "speckle": 0.0031,
+  "cowl_mode": [
+   88,
+   38,
+   92
+  ],
+  "cowl_delta": [
+   2,
+   8,
+   2
+  ],
+  "bbox": [
+   86,
+   44,
+   704,
+   1164
+  ],
+  "height": 1120,
+  "anchor_heights": [
+   1120,
+   1117
+  ],
+  "margins_ltrb": [
+   86,
+   44,
+   96,
+   36
+  ],
+  "ahash16_dist": [
+   3,
+   23
+  ],
+  "saved": false,
+  "sha256": "b4423823cb010326b69b5927d86d68e0c06898deb87dadad8d6ddd8866c2588a",
+  "visual": "reject A-side copy-ish: flat slipper sole/narrow cape ~1/4 toward B, not visually midway despite ahash A=3>2"
+ }
+]

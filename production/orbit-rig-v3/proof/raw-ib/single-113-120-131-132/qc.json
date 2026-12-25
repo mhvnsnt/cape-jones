@@ -1,0 +1,182 @@
+[
+ {
+  "ib": 113,
+  "yaw_mid": 151.875,
+  "pitch_mid": 30.0,
+  "a_label": "y146.25 p+30",
+  "b_label": "y157.5 p+30",
+  "gen": "proof/raw-ib/single-113-120-131-132/gen/media-generation-create-one-single-panel-image-0-b130728a-3342-4685-9b68-a28aee227e49.webp",
+  "staging": "proof/raw-ib/single-113-120-131-132/staging/ib-113.png",
+  "size": [
+   800,
+   1200
+  ],
+  "bbox": [
+   164,
+   53,
+   657,
+   1148
+  ],
+  "margins_ltrb": [
+   164,
+   53,
+   143,
+   52
+  ],
+  "center": [
+   410.5,
+   600.5
+  ],
+  "ahash16_dist_a": 15,
+  "ahash16_dist_b": 0,
+  "sha256": "796678e29e30dee583ce3e79ec59b83f04959e9e0db08a5645b4b4eb9bc5a4c9",
+  "gate": {
+   "result": "GATE PASS",
+   "sharpness": 598.3,
+   "cowl_mode": [
+    90,
+    28,
+    90
+   ],
+   "speckle": 0.0001
+  },
+  "verdict": "FAIL spec distinct-midway: ahash16_dist_b=0 and bbox exactly equals anchor B bbox [164,53,657,1148]; near-copy of B. NOT saved.",
+  "saved": null,
+  "existing_asset_sha256": "27f39528ac11a5767e156e746aa04d717cc592a17300f58590ec468d05a80e5e"
+ },
+ {
+  "ib": 120,
+  "yaw_mid": 230.625,
+  "pitch_mid": 30.0,
+  "a_label": "y225 p+30",
+  "b_label": "y236.25 p+30",
+  "gen": "proof/raw-ib/single-113-120-131-132/gen/media-generation-create-one-single-panel-image-0-94cc0c8e-04aa-4e45-8bef-1d92ecf6a34f.webp",
+  "staging": "proof/raw-ib/single-113-120-131-132/staging/ib-120.png",
+  "size": [
+   800,
+   1200
+  ],
+  "bbox": [
+   181,
+   56,
+   614,
+   1157
+  ],
+  "margins_ltrb": [
+   181,
+   56,
+   186,
+   43
+  ],
+  "center": [
+   397.5,
+   606.5
+  ],
+  "ahash16_dist_a": 13,
+  "ahash16_dist_b": 19,
+  "sha256": "e0d2b04c590889a28d3c3c0e645fd731d2c63aef3a08fdf724f40a296ede8207",
+  "gate": {
+   "result": "GATE PASS",
+   "sharpness": 558.9,
+   "cowl_mode": [
+    91,
+    27,
+    99
+   ],
+   "speckle": 0.0026
+  },
+  "verdict": "FAIL spec midway: generated straight-on back view, anchors/neighbors are side-back three-quarter with profile head and one prominent arm. NOT saved.",
+  "saved": null,
+  "existing_asset_sha256": "eee585c420122cb77eef8b66a4fdf38e8c519ebcfe3cbc611863dffb7d2c3026"
+ },
+ {
+  "ib": 131,
+  "yaw_mid": 354.375,
+  "pitch_mid": 22.5,
+  "a_label": "y348.75 p+30",
+  "b_label": "y0 p+15",
+  "gen": "proof/raw-ib/single-113-120-131-132/gen/media-generation-create-one-single-panel-image-0-1e7d1ffb-1c57-4aa9-80b1-fa1650ebf8e9.webp",
+  "staging": "proof/raw-ib/single-113-120-131-132/staging/ib-131.png",
+  "size": [
+   800,
+   1200
+  ],
+  "bbox": [
+   149,
+   53,
+   641,
+   1164
+  ],
+  "margins_ltrb": [
+   149,
+   53,
+   159,
+   36
+  ],
+  "center": [
+   395.0,
+   608.5
+  ],
+  "ahash16_dist_a": 22,
+  "ahash16_dist_b": 12,
+  "sha256": "619c9ebcb612236b1b9c03de78c57bb015e05f3bc62d1674a1af733805c65f37",
+  "gate": {
+   "result": "GATE PASS",
+   "sharpness": 2178.4,
+   "cowl_mode": [
+    92,
+    27,
+    90
+   ],
+   "speckle": 0.0106
+  },
+  "verdict": "FAIL spec margin: bottom margin 36 < 40 (gate PASS, ahash distinct). NOT saved.",
+  "saved": null,
+  "existing_asset_sha256": "9aefb4ea9ab96bc7ab22dddefa237e1ac0718d66a3ab88051ad580eb0b75eee0"
+ },
+ {
+  "ib": 132,
+  "yaw_mid": 5.625,
+  "pitch_mid": 15.0,
+  "a_label": "y0 p+15",
+  "b_label": "y11.25 p+15",
+  "gen": "proof/raw-ib/single-113-120-131-132/gen/media-generation-create-one-single-panel-image-0-14b043e6-02cd-4c04-bea5-f3ece163b38a.webp",
+  "staging": "proof/raw-ib/single-113-120-131-132/staging/ib-132.png",
+  "size": [
+   800,
+   1200
+  ],
+  "bbox": [
+   162,
+   47,
+   630,
+   1167
+  ],
+  "margins_ltrb": [
+   162,
+   47,
+   170,
+   33
+  ],
+  "center": [
+   396.0,
+   607.0
+  ],
+  "ahash16_dist_a": 16,
+  "ahash16_dist_b": 16,
+  "sha256": "4a14a1782c0851fd581813935fb96fc844b0559b99dc1641ffe251f3c5b544e1",
+  "gate": {
+   "result": "GATE PASS",
+   "sharpness": 2170.6,
+   "cowl_mode": [
+    87,
+    30,
+    86
+   ],
+   "speckle": 0.0138
+  },
+  "verdict": "FAIL spec margin: bottom margin 33 < 40 (gate PASS, ahash distinct). NOT saved.",
+  "saved": null,
+  "existing_asset_sha256": "a01156a91e72047562f89d921f68a4c418f63f44e21de31bdec8d99785b6c408"
+ }
+]

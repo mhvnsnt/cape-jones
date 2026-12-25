@@ -1,0 +1,152 @@
+# Mouth verdict packet
+
+144 mouths individual in verdict/mouths/ (numbered). Lip-color group A: 79; rest B: 65.
+Detect: pink/red px within 3px of alpha boundary (outer lip ring) >=40; tan face ~(233,171,130), stern lip = dark line only.
+
+## A lip-color
+- 002 open edge_px=133 avg=(200, 88, 89)
+- 003 shout edge_px=169 avg=(180, 77, 80)
+- 004 smile edge_px=68 avg=(200, 87, 88)
+- 008 viseme-eh edge_px=94 avg=(197, 91, 88)
+- 009 viseme-ah edge_px=169 avg=(180, 78, 81)
+- 014 viseme-l edge_px=153 avg=(197, 87, 86)
+- 016 viseme-th edge_px=139 avg=(202, 87, 87)
+- 018 viseme-w edge_px=177 avg=(216, 114, 101)
+- 019 viseme-gk edge_px=58 avg=(202, 92, 91)
+- 021 open-drawn edge_px=153 avg=(183, 79, 81)
+- 022 shout-drawn edge_px=173 avg=(174, 76, 78)
+- 025 laugh edge_px=125 avg=(206, 86, 88)
+- 028 surprised edge_px=55 avg=(200, 83, 85)
+- 031 yawn edge_px=314 avg=(202, 86, 89)
+- 032 whisper edge_px=64 avg=(199, 89, 88)
+- 033 bite-lip edge_px=175 avg=(201, 89, 102)
+- 034 chew edge_px=153 avg=(214, 99, 109)
+- 035 contempt edge_px=79 avg=(214, 94, 106)
+- 038 grimace edge_px=93 avg=(187, 102, 110)
+- 043 laugh-small edge_px=127 avg=(201, 89, 106)
+- 044 laugh-wide edge_px=155 avg=(202, 92, 110)
+- 045 open-small edge_px=71 avg=(201, 86, 99)
+- 046 open-wide edge_px=140 avg=(197, 89, 99)
+- 047 pout edge_px=279 avg=(208, 96, 103)
+- 048 puff-cheeks edge_px=191 avg=(219, 104, 113)
+- 049 shout-wide edge_px=196 avg=(195, 86, 96)
+- 051 smile-wide edge_px=82 avg=(203, 88, 107)
+- 054 snarl-wide edge_px=57 avg=(178, 86, 99)
+- 055 stern-soft edge_px=138 avg=(211, 94, 106)
+- 057 surprised-small edge_px=53 avg=(198, 87, 97)
+- 058 surprised-wide edge_px=80 avg=(206, 93, 103)
+- 059 talk-1 edge_px=184 avg=(208, 108, 99)
+- 060 talk-2 edge_px=261 avg=(208, 106, 99)
+- 061 talk-3 edge_px=187 avg=(201, 104, 93)
+- 062 talk-4 edge_px=204 avg=(205, 105, 96)
+- 063 talk-5 edge_px=103 avg=(201, 103, 95)
+- 064 talk-6 edge_px=231 avg=(201, 100, 92)
+- 067 tongue-out edge_px=192 avg=(198, 88, 99)
+- 068 viseme-ah-small edge_px=100 avg=(209, 100, 105)
+- 069 viseme-ah-wide edge_px=158 avg=(204, 90, 97)
+- 072 viseme-eh-small edge_px=44 avg=(192, 94, 96)
+- 073 viseme-eh-wide edge_px=128 avg=(206, 100, 104)
+- 074 viseme-fv-bite edge_px=211 avg=(196, 102, 94)
+- 075 viseme-fv-small edge_px=99 avg=(200, 97, 100)
+- 076 viseme-gk-open edge_px=260 avg=(202, 100, 94)
+- 078 viseme-l-curl edge_px=194 avg=(190, 88, 82)
+- 079 viseme-l-small edge_px=62 avg=(196, 86, 93)
+- 081 viseme-mbp-tight edge_px=89 avg=(192, 96, 89)
+- 083 viseme-oh-wide edge_px=237 avg=(203, 100, 94)
+- 084 viseme-oo-small edge_px=163 avg=(196, 100, 98)
+- 085 viseme-oo-wide edge_px=316 avg=(195, 98, 88)
+- 086 viseme-r-growl edge_px=283 avg=(206, 105, 98)
+- 087 viseme-r-small edge_px=79 avg=(202, 94, 99)
+- 088 viseme-sz-clench edge_px=157 avg=(197, 103, 96)
+- 090 viseme-th-bite edge_px=133 avg=(200, 106, 98)
+- 092 viseme-w-pucker edge_px=306 avg=(213, 114, 105)
+- 093 viseme-w-small edge_px=147 avg=(195, 108, 101)
+- 094 whisper-small edge_px=175 avg=(213, 102, 109)
+- 096 yawn-wide edge_px=160 avg=(196, 83, 94)
+- 098 angry-open edge_px=93 avg=(206, 81, 88)
+- 104 charge-shout edge_px=80 avg=(215, 69, 84)
+- 106 cry-open edge_px=145 avg=(206, 78, 84)
+- 108 determined-shout edge_px=89 avg=(211, 83, 88)
+- 109 dizzy-mouth edge_px=176 avg=(223, 66, 84)
+- 113 effort-shout edge_px=158 avg=(240, 83, 94)
+- 115 gasp edge_px=74 avg=(235, 78, 89)
+- 116 hero-grin edge_px=44 avg=(224, 88, 96)
+- 117 hit-reaction edge_px=145 avg=(223, 66, 83)
+- 120 knocked-out-mouth edge_px=230 avg=(223, 66, 84)
+- 121 laugh-tears edge_px=146 avg=(210, 79, 85)
+- 126 pain-open edge_px=132 avg=(242, 86, 97)
+- 128 question-mouth edge_px=67 avg=(214, 65, 76)
+- 129 relieved-smile edge_px=48 avg=(217, 86, 94)
+- 130 sad-open edge_px=67 avg=(215, 83, 93)
+- 133 sing-open edge_px=108 avg=(223, 67, 82)
+- 135 sleepy-mouth edge_px=98 avg=(199, 84, 93)
+- 137 spit-mouth edge_px=140 avg=(225, 67, 83)
+- 139 taunt-open edge_px=128 avg=(222, 68, 84)
+- 142 war-shout edge_px=145 avg=(220, 65, 82)
+
+## B rest
+- 001 stern-default edge_px=0
+- 005 teeth edge_px=3
+- 006 halfsmile edge_px=0
+- 007 viseme-ee edge_px=13
+- 010 viseme-oh edge_px=0
+- 011 viseme-oo edge_px=0
+- 012 viseme-mbp edge_px=0
+- 013 viseme-fv edge_px=8
+- 015 viseme-sz edge_px=0
+- 017 viseme-r edge_px=34
+- 020 stern-drawn edge_px=0
+- 023 grin edge_px=26
+- 024 frown edge_px=0
+- 026 worried edge_px=0
+- 027 snarl edge_px=14
+- 029 determined edge_px=0
+- 030 smirk edge_px=0
+- 036 determined-open edge_px=27
+- 037 frown-deep edge_px=0
+- 039 grin-small edge_px=2
+- 040 grin-wide edge_px=38
+- 041 halfsmile-left edge_px=0
+- 042 halfsmile-right edge_px=0
+- 050 smile-small edge_px=0
+- 052 smirk-left edge_px=0
+- 053 smirk-right edge_px=0
+- 056 stern-tight edge_px=0
+- 065 teeth-clench edge_px=9
+- 066 teeth-grit edge_px=0
+- 070 viseme-ee-small edge_px=12
+- 071 viseme-ee-wide edge_px=30
+- 077 viseme-gk-small edge_px=6
+- 080 viseme-mbp-small edge_px=0
+- 082 viseme-oh-small edge_px=0
+- 089 viseme-sz-small edge_px=1
+- 091 viseme-th-small edge_px=9
+- 095 worried-open edge_px=0
+- 097 angry-clench edge_px=0
+- 099 awkward-grin edge_px=0
+- 100 battle-cry edge_px=5
+- 101 blow edge_px=0
+- 102 breath-in edge_px=0
+- 103 breath-out edge_px=0
+- 105 confused-mouth edge_px=0
+- 107 determined-grin edge_px=0
+- 110 drink-mouth edge_px=0
+- 111 eat-mouth edge_px=0
+- 112 effort-grit edge_px=17
+- 114 evil-grin edge_px=0
+- 118 hmm edge_px=0
+- 119 impact-grimace edge_px=5
+- 122 nervous-grin edge_px=0
+- 123 no-stern edge_px=0
+- 124 oh-no edge_px=0
+- 125 pain-grit edge_px=3
+- 127 proud-smile edge_px=0
+- 131 sad-tremble edge_px=0
+- 132 sigh edge_px=0
+- 134 sing-wide edge_px=0
+- 136 smug-grin edge_px=0
+- 138 taunt-grin edge_px=37
+- 140 thinking-mouth edge_px=0
+- 141 uh-oh edge_px=0
+- 143 whistle edge_px=0
+- 144 yeah-grin edge_px=3

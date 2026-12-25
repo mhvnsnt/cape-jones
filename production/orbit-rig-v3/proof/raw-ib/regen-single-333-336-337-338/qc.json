@@ -1,0 +1,13 @@
+{
+ "method": "SINGLE-PANEL 800x1200 anchor-referenced generation on solid magenta, ONE magenta key only (r-g>90 & b-g>70 & r>140 & b>100), raw alpha untouched, no palette/smooth/resample/warp/crossfade",
+ "saved_pass": [
+  {"ib":333,"attempt":"att6","file":"assets/inbetween-raw/ib-333.png","sha256":"af4b9bdfd5f323273d860069207fd80b2e00e9f78e691835bace0f9d845ef19f","bbox":[181,132,671,1128],"margins_ltrb":[181,132,128,71],"ahash16_dist_AB":[32,27],"cowl_mode":[91,34,87],"speckle":0.0263,"sharpness":1194.7,"gate":"PASS"},
+  {"ib":336,"attempt":"att1","file":"assets/inbetween-raw/ib-336.png","sha256":"d31ae50ab166ccd950a826ca7fdc33a6cfcbbc8de470cab1ff591356460ca8cc","bbox":[124,164,668,1066],"margins_ltrb":[124,164,131,133],"ahash16_dist_AB":[17,21],"cowl_mode":[93,29,96],"speckle":0.0219,"sharpness":592.7,"gate":"PASS"},
+  {"ib":337,"attempt":"att7","file":"assets/inbetween-raw/ib-337.png","sha256":"9fe5aa0210f59d125b93d5036128edc3f2b01bd3f301cf2568c29bb7a25a9dc5","bbox":[92,122,683,1131],"margins_ltrb":[92,122,116,68],"ahash16_dist_AB":[7,54],"cowl_mode":[96,36,93],"speckle":0.0305,"sharpness":814.0,"gate":"PASS"}
+ ],
+ "not_saved": [
+  {"ib":338,"reason":"att1 gate FAIL speckle 0.0970 + right margin 37<40; att2 generation returned service_overloaded and was not repeated; existing assets/inbetween-raw/ib-338.png left untouched, still gate FAIL (edge x2, speckle 0.1283)","gate":"FAIL"}
+ ],
+ "rejected_attempts_note": "333 att4 gate PASS but ahash dist to anchor B = 2 (near-copy) rejected for distinctness; other attempts failed palette-lock or speckle, staging only, not saved",
+ "signed": "— Muse Cape (raw-alpha in-betweens lane)"
+}

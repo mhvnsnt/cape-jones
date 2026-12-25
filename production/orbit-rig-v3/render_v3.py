@@ -31,7 +31,7 @@ MASKS["torso"]=[(138,322),(235,215),(410,215),(507,322),(462,652),(183,652)]
 MASKS["pelvis"]=[(183,628),(462,628),(462,778),(183,778)]
 
 def piece(name,masked=False):
-    im=Image.open(f"{B}/assets/expressions/nopupils/pieces-nopupils/front/head.png" if name=="head" else f"{B}/assets/pieces-front/{name}.png").convert("RGBA")
+    im=Image.open(f"{B}/assets/banks/base-head-clean-nopupils.png" if name=="head" else f"{B}/assets/pieces-front/{name}.png").convert("RGBA")
     if masked and name=="cape":
         ox,oy=OFFSETS[name]
         m=Image.new("L",im.size,255); d=ImageDraw.Draw(m)

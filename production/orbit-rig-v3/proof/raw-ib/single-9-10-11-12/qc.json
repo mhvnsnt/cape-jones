@@ -1,0 +1,79 @@
+{
+ "lane": "single-9-10-11-12",
+ "method": "SINGLE-PANEL 800x1200 each, anchor refs on solid magenta, midway identity, cowl FLAT SOLID RGB(90,30,90) no speckle/splotch/texture, tan, white suit purple V, black cape, white eyes no pupils, sharp clean line, centered margin>=40, distinct midway; ONE magenta key only (R>140 & G<90 & B>100 -> alpha0 else 255), no other processing",
+ "results": [
+  {
+   "ib": 9,
+   "yaw_mid": 84.375,
+   "pitch_mid": 75.0,
+   "between": [
+    "y78.75 p+75",
+    "y90 p+75"
+   ],
+   "status": "NOT GENERATED - image_gen rate_limited on parallel call; existing asset unchanged, prior gate FAIL sharpness lap=350.9<400"
+  },
+  {
+   "ib": 10,
+   "yaw_mid": 95.625,
+   "pitch_mid": 75.0,
+   "between": [
+    "y90 p+75",
+    "y101.25 p+75"
+   ],
+   "status": "GATE PASS - saved assets/inbetween-raw/ib-010.png",
+   "gen": "proof/raw-ib/single-9-10-11-12/gen/media-generation-create-one-single-panel-full-b-0-805c60b1-41f7-4ec2-82b4-c395603f122c.webp",
+   "size": [
+    800,
+    1200
+   ],
+   "bbox": [
+    78,
+    78,
+    686,
+    1118
+   ],
+   "margins_ltrb": [
+    78,
+    78,
+    114,
+    82
+   ],
+   "center": [
+    382.0,
+    598.0
+   ],
+   "cowl_mode": [
+    90,
+    30,
+    89
+   ],
+   "speckle": 0.0032,
+   "sharpness_lap": 478.6,
+   "ahash16_dist_a": 30,
+   "ahash16_dist_b": 14,
+   "sha256": "2bfb32e0e8dae56e414cd888046da74e0e6aeb361d69fa9937a6e93b49c0cc86",
+   "visual_flag": "tan face sliver reads narrower than anchor B (angle may read past midway toward back-right); gate PASS, owner/parent verdict on angle"
+  },
+  {
+   "ib": 11,
+   "yaw_mid": 106.875,
+   "pitch_mid": 75.0,
+   "between": [
+    "y101.25 p+75",
+    "y112.5 p+75"
+   ],
+   "status": "NOT GENERATED - image_gen rate_limited on parallel call; existing asset unchanged, prior gate FAIL sharpness lap=399.3<400"
+  },
+  {
+   "ib": 12,
+   "yaw_mid": 116.25,
+   "pitch_mid": 78.75,
+   "between": [
+    "y112.5 p+75",
+    "y120 p+82.5"
+   ],
+   "status": "NOT GENERATED - image_gen rate_limited on parallel call; existing asset unchanged, prior gate FAIL sharpness lap=348.1<400"
+  }
+ ],
+ "signed": "\u2014 Muse Cape (raw-alpha GATE-FAIL regen ib 9,10,11,12 lane)"
+}

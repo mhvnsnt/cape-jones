@@ -55,7 +55,7 @@ for p in PITCHES:
         yaw=yi*22.5
         img,kind=cell_image(yi,p)
         fn="cell-y"+f"{yaw:05.1f}".replace(".","_")+f"-p{p:+03d}.png"
-        img.save(f"{OUT}/{fn}",optimize=True)
+        img.save(f"{OUT}/{fn}",optimize=False)
         counts[kind]=counts.get(kind,0)+1
         cells.append({"id":f"y{yaw:.1f}_p{p:+d}","yaw_deg":yaw,"pitch_deg":p,
           "yaw_name":YAW_NAMES[yi],"diagonal":yi%2==1,"type":kind,
