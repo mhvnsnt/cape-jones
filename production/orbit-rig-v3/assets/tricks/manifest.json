@@ -1,0 +1,541 @@
+{
+ "tricks": [
+  {
+   "id": "fist-to-camera-front",
+   "type": "generated-drawn-key",
+   "file": "assets/tricks/pieces/trick-fist-to-camera-front.png",
+   "default_eyes": "all-white NO PUPILS",
+   "source": "image-model trick sheet, identity-locked, magenta-keyed"
+  },
+  {
+   "id": "foot-to-camera-front",
+   "type": "generated-drawn-key",
+   "file": "assets/tricks/pieces/trick-foot-to-camera-front.png",
+   "default_eyes": "all-white NO PUPILS",
+   "source": "image-model trick sheet, identity-locked, magenta-keyed"
+  },
+  {
+   "id": "wide-lens-hero-front",
+   "type": "generated-drawn-key",
+   "file": "assets/tricks/pieces/trick-wide-lens-hero-front.png",
+   "default_eyes": "all-white NO PUPILS",
+   "source": "image-model trick sheet, identity-locked, magenta-keyed"
+  },
+  {
+   "id": "smear-multiples-front",
+   "type": "generated-drawn-key",
+   "file": "assets/tricks/pieces/trick-smear-multiples-front.png",
+   "default_eyes": "all-white NO PUPILS",
+   "source": "image-model trick sheet, identity-locked, magenta-keyed"
+  },
+  {
+   "id": "smear-y0-p+0",
+   "type": "transform-derived:trick",
+   "file": "assets/tricks/pieces/trick-smear-y0-p+0.png",
+   "default_eyes": "all-white NO PUPILS",
+   "source": "smear transform of hero cell y0 p+0"
+  },
+  {
+   "id": "squash-y0-p+0",
+   "type": "transform-derived:trick",
+   "file": "assets/tricks/pieces/trick-squash-y0-p+0.png",
+   "default_eyes": "all-white NO PUPILS",
+   "source": "squash transform of hero cell y0 p+0"
+  },
+  {
+   "id": "stretch-y0-p+0",
+   "type": "transform-derived:trick",
+   "file": "assets/tricks/pieces/trick-stretch-y0-p+0.png",
+   "default_eyes": "all-white NO PUPILS",
+   "source": "stretch transform of hero cell y0 p+0"
+  },
+  {
+   "id": "wide-lens-y0-p+0",
+   "type": "transform-derived:trick",
+   "file": "assets/tricks/pieces/trick-wide-lens-y0-p+0.png",
+   "default_eyes": "all-white NO PUPILS",
+   "source": "wide-lens transform of hero cell y0 p+0"
+  },
+  {
+   "id": "tele-lens-y0-p+0",
+   "type": "transform-derived:trick",
+   "file": "assets/tricks/pieces/trick-tele-lens-y0-p+0.png",
+   "default_eyes": "all-white NO PUPILS",
+   "source": "tele-lens transform of hero cell y0 p+0"
+  },
+  {
+   "id": "multiples-y0-p+0",
+   "type": "transform-derived:trick",
+   "file": "assets/tricks/pieces/trick-multiples-y0-p+0.png",
+   "default_eyes": "all-white NO PUPILS",
+   "source": "multiples transform of hero cell y0 p+0"
+  },
+  {
+   "id": "foreshorten-fist-scale-y0-p+0",
+   "type": "transform-derived:trick",
+   "file": "assets/tricks/pieces/trick-foreshorten-fist-scale-y0-p+0.png",
+   "default_eyes": "all-white NO PUPILS",
+   "source": "foreshorten-fist-scale transform of hero cell y0 p+0"
+  },
+  {
+   "id": "cape-billow-scale-y0-p+0",
+   "type": "transform-derived:trick",
+   "file": "assets/tricks/pieces/trick-cape-billow-scale-y0-p+0.png",
+   "default_eyes": "all-white NO PUPILS",
+   "source": "cape-billow-scale transform of hero cell y0 p+0"
+  },
+  {
+   "id": "smear-y0-p+30",
+   "type": "transform-derived:trick",
+   "file": "assets/tricks/pieces/trick-smear-y0-p+30.png",
+   "default_eyes": "all-white NO PUPILS",
+   "source": "smear transform of hero cell y0 p+30"
+  },
+  {
+   "id": "squash-y0-p+30",
+   "type": "transform-derived:trick",
+   "file": "assets/tricks/pieces/trick-squash-y0-p+30.png",
+   "default_eyes": "all-white NO PUPILS",
+   "source": "squash transform of hero cell y0 p+30"
+  },
+  {
+   "id": "stretch-y0-p+30",
+   "type": "transform-derived:trick",
+   "file": "assets/tricks/pieces/trick-stretch-y0-p+30.png",
+   "default_eyes": "all-white NO PUPILS",
+   "source": "stretch transform of hero cell y0 p+30"
+  },
+  {
+   "id": "wide-lens-y0-p+30",
+   "type": "transform-derived:trick",
+   "file": "assets/tricks/pieces/trick-wide-lens-y0-p+30.png",
+   "default_eyes": "all-white NO PUPILS",
+   "source": "wide-lens transform of hero cell y0 p+30"
+  },
+  {
+   "id": "tele-lens-y0-p+30",
+   "type": "transform-derived:trick",
+   "file": "assets/tricks/pieces/trick-tele-lens-y0-p+30.png",
+   "default_eyes": "all-white NO PUPILS",
+   "source": "tele-lens transform of hero cell y0 p+30"
+  },
+  {
+   "id": "multiples-y0-p+30",
+   "type": "transform-derived:trick",
+   "file": "assets/tricks/pieces/trick-multiples-y0-p+30.png",
+   "default_eyes": "all-white NO PUPILS",
+   "source": "multiples transform of hero cell y0 p+30"
+  },
+  {
+   "id": "foreshorten-fist-scale-y0-p+30",
+   "type": "transform-derived:trick",
+   "file": "assets/tricks/pieces/trick-foreshorten-fist-scale-y0-p+30.png",
+   "default_eyes": "all-white NO PUPILS",
+   "source": "foreshorten-fist-scale transform of hero cell y0 p+30"
+  },
+  {
+   "id": "cape-billow-scale-y0-p+30",
+   "type": "transform-derived:trick",
+   "file": "assets/tricks/pieces/trick-cape-billow-scale-y0-p+30.png",
+   "default_eyes": "all-white NO PUPILS",
+   "source": "cape-billow-scale transform of hero cell y0 p+30"
+  },
+  {
+   "id": "smear-y0-p-30",
+   "type": "transform-derived:trick",
+   "file": "assets/tricks/pieces/trick-smear-y0-p-30.png",
+   "default_eyes": "all-white NO PUPILS",
+   "source": "smear transform of hero cell y0 p-30"
+  },
+  {
+   "id": "squash-y0-p-30",
+   "type": "transform-derived:trick",
+   "file": "assets/tricks/pieces/trick-squash-y0-p-30.png",
+   "default_eyes": "all-white NO PUPILS",
+   "source": "squash transform of hero cell y0 p-30"
+  },
+  {
+   "id": "stretch-y0-p-30",
+   "type": "transform-derived:trick",
+   "file": "assets/tricks/pieces/trick-stretch-y0-p-30.png",
+   "default_eyes": "all-white NO PUPILS",
+   "source": "stretch transform of hero cell y0 p-30"
+  },
+  {
+   "id": "wide-lens-y0-p-30",
+   "type": "transform-derived:trick",
+   "file": "assets/tricks/pieces/trick-wide-lens-y0-p-30.png",
+   "default_eyes": "all-white NO PUPILS",
+   "source": "wide-lens transform of hero cell y0 p-30"
+  },
+  {
+   "id": "tele-lens-y0-p-30",
+   "type": "transform-derived:trick",
+   "file": "assets/tricks/pieces/trick-tele-lens-y0-p-30.png",
+   "default_eyes": "all-white NO PUPILS",
+   "source": "tele-lens transform of hero cell y0 p-30"
+  },
+  {
+   "id": "multiples-y0-p-30",
+   "type": "transform-derived:trick",
+   "file": "assets/tricks/pieces/trick-multiples-y0-p-30.png",
+   "default_eyes": "all-white NO PUPILS",
+   "source": "multiples transform of hero cell y0 p-30"
+  },
+  {
+   "id": "foreshorten-fist-scale-y0-p-30",
+   "type": "transform-derived:trick",
+   "file": "assets/tricks/pieces/trick-foreshorten-fist-scale-y0-p-30.png",
+   "default_eyes": "all-white NO PUPILS",
+   "source": "foreshorten-fist-scale transform of hero cell y0 p-30"
+  },
+  {
+   "id": "cape-billow-scale-y0-p-30",
+   "type": "transform-derived:trick",
+   "file": "assets/tricks/pieces/trick-cape-billow-scale-y0-p-30.png",
+   "default_eyes": "all-white NO PUPILS",
+   "source": "cape-billow-scale transform of hero cell y0 p-30"
+  },
+  {
+   "id": "smear-y45-p+0",
+   "type": "transform-derived:trick",
+   "file": "assets/tricks/pieces/trick-smear-y45-p+0.png",
+   "default_eyes": "all-white NO PUPILS",
+   "source": "smear transform of hero cell y45 p+0"
+  },
+  {
+   "id": "squash-y45-p+0",
+   "type": "transform-derived:trick",
+   "file": "assets/tricks/pieces/trick-squash-y45-p+0.png",
+   "default_eyes": "all-white NO PUPILS",
+   "source": "squash transform of hero cell y45 p+0"
+  },
+  {
+   "id": "stretch-y45-p+0",
+   "type": "transform-derived:trick",
+   "file": "assets/tricks/pieces/trick-stretch-y45-p+0.png",
+   "default_eyes": "all-white NO PUPILS",
+   "source": "stretch transform of hero cell y45 p+0"
+  },
+  {
+   "id": "wide-lens-y45-p+0",
+   "type": "transform-derived:trick",
+   "file": "assets/tricks/pieces/trick-wide-lens-y45-p+0.png",
+   "default_eyes": "all-white NO PUPILS",
+   "source": "wide-lens transform of hero cell y45 p+0"
+  },
+  {
+   "id": "tele-lens-y45-p+0",
+   "type": "transform-derived:trick",
+   "file": "assets/tricks/pieces/trick-tele-lens-y45-p+0.png",
+   "default_eyes": "all-white NO PUPILS",
+   "source": "tele-lens transform of hero cell y45 p+0"
+  },
+  {
+   "id": "multiples-y45-p+0",
+   "type": "transform-derived:trick",
+   "file": "assets/tricks/pieces/trick-multiples-y45-p+0.png",
+   "default_eyes": "all-white NO PUPILS",
+   "source": "multiples transform of hero cell y45 p+0"
+  },
+  {
+   "id": "foreshorten-fist-scale-y45-p+0",
+   "type": "transform-derived:trick",
+   "file": "assets/tricks/pieces/trick-foreshorten-fist-scale-y45-p+0.png",
+   "default_eyes": "all-white NO PUPILS",
+   "source": "foreshorten-fist-scale transform of hero cell y45 p+0"
+  },
+  {
+   "id": "cape-billow-scale-y45-p+0",
+   "type": "transform-derived:trick",
+   "file": "assets/tricks/pieces/trick-cape-billow-scale-y45-p+0.png",
+   "default_eyes": "all-white NO PUPILS",
+   "source": "cape-billow-scale transform of hero cell y45 p+0"
+  },
+  {
+   "id": "smear-y45-p+30",
+   "type": "transform-derived:trick",
+   "file": "assets/tricks/pieces/trick-smear-y45-p+30.png",
+   "default_eyes": "all-white NO PUPILS",
+   "source": "smear transform of hero cell y45 p+30"
+  },
+  {
+   "id": "squash-y45-p+30",
+   "type": "transform-derived:trick",
+   "file": "assets/tricks/pieces/trick-squash-y45-p+30.png",
+   "default_eyes": "all-white NO PUPILS",
+   "source": "squash transform of hero cell y45 p+30"
+  },
+  {
+   "id": "stretch-y45-p+30",
+   "type": "transform-derived:trick",
+   "file": "assets/tricks/pieces/trick-stretch-y45-p+30.png",
+   "default_eyes": "all-white NO PUPILS",
+   "source": "stretch transform of hero cell y45 p+30"
+  },
+  {
+   "id": "wide-lens-y45-p+30",
+   "type": "transform-derived:trick",
+   "file": "assets/tricks/pieces/trick-wide-lens-y45-p+30.png",
+   "default_eyes": "all-white NO PUPILS",
+   "source": "wide-lens transform of hero cell y45 p+30"
+  },
+  {
+   "id": "tele-lens-y45-p+30",
+   "type": "transform-derived:trick",
+   "file": "assets/tricks/pieces/trick-tele-lens-y45-p+30.png",
+   "default_eyes": "all-white NO PUPILS",
+   "source": "tele-lens transform of hero cell y45 p+30"
+  },
+  {
+   "id": "multiples-y45-p+30",
+   "type": "transform-derived:trick",
+   "file": "assets/tricks/pieces/trick-multiples-y45-p+30.png",
+   "default_eyes": "all-white NO PUPILS",
+   "source": "multiples transform of hero cell y45 p+30"
+  },
+  {
+   "id": "foreshorten-fist-scale-y45-p+30",
+   "type": "transform-derived:trick",
+   "file": "assets/tricks/pieces/trick-foreshorten-fist-scale-y45-p+30.png",
+   "default_eyes": "all-white NO PUPILS",
+   "source": "foreshorten-fist-scale transform of hero cell y45 p+30"
+  },
+  {
+   "id": "cape-billow-scale-y45-p+30",
+   "type": "transform-derived:trick",
+   "file": "assets/tricks/pieces/trick-cape-billow-scale-y45-p+30.png",
+   "default_eyes": "all-white NO PUPILS",
+   "source": "cape-billow-scale transform of hero cell y45 p+30"
+  },
+  {
+   "id": "smear-y45-p-30",
+   "type": "transform-derived:trick",
+   "file": "assets/tricks/pieces/trick-smear-y45-p-30.png",
+   "default_eyes": "all-white NO PUPILS",
+   "source": "smear transform of hero cell y45 p-30"
+  },
+  {
+   "id": "squash-y45-p-30",
+   "type": "transform-derived:trick",
+   "file": "assets/tricks/pieces/trick-squash-y45-p-30.png",
+   "default_eyes": "all-white NO PUPILS",
+   "source": "squash transform of hero cell y45 p-30"
+  },
+  {
+   "id": "stretch-y45-p-30",
+   "type": "transform-derived:trick",
+   "file": "assets/tricks/pieces/trick-stretch-y45-p-30.png",
+   "default_eyes": "all-white NO PUPILS",
+   "source": "stretch transform of hero cell y45 p-30"
+  },
+  {
+   "id": "wide-lens-y45-p-30",
+   "type": "transform-derived:trick",
+   "file": "assets/tricks/pieces/trick-wide-lens-y45-p-30.png",
+   "default_eyes": "all-white NO PUPILS",
+   "source": "wide-lens transform of hero cell y45 p-30"
+  },
+  {
+   "id": "tele-lens-y45-p-30",
+   "type": "transform-derived:trick",
+   "file": "assets/tricks/pieces/trick-tele-lens-y45-p-30.png",
+   "default_eyes": "all-white NO PUPILS",
+   "source": "tele-lens transform of hero cell y45 p-30"
+  },
+  {
+   "id": "multiples-y45-p-30",
+   "type": "transform-derived:trick",
+   "file": "assets/tricks/pieces/trick-multiples-y45-p-30.png",
+   "default_eyes": "all-white NO PUPILS",
+   "source": "multiples transform of hero cell y45 p-30"
+  },
+  {
+   "id": "foreshorten-fist-scale-y45-p-30",
+   "type": "transform-derived:trick",
+   "file": "assets/tricks/pieces/trick-foreshorten-fist-scale-y45-p-30.png",
+   "default_eyes": "all-white NO PUPILS",
+   "source": "foreshorten-fist-scale transform of hero cell y45 p-30"
+  },
+  {
+   "id": "cape-billow-scale-y45-p-30",
+   "type": "transform-derived:trick",
+   "file": "assets/tricks/pieces/trick-cape-billow-scale-y45-p-30.png",
+   "default_eyes": "all-white NO PUPILS",
+   "source": "cape-billow-scale transform of hero cell y45 p-30"
+  },
+  {
+   "id": "smear-y90-p+0",
+   "type": "transform-derived:trick",
+   "file": "assets/tricks/pieces/trick-smear-y90-p+0.png",
+   "default_eyes": "all-white NO PUPILS",
+   "source": "smear transform of hero cell y90 p+0"
+  },
+  {
+   "id": "squash-y90-p+0",
+   "type": "transform-derived:trick",
+   "file": "assets/tricks/pieces/trick-squash-y90-p+0.png",
+   "default_eyes": "all-white NO PUPILS",
+   "source": "squash transform of hero cell y90 p+0"
+  },
+  {
+   "id": "stretch-y90-p+0",
+   "type": "transform-derived:trick",
+   "file": "assets/tricks/pieces/trick-stretch-y90-p+0.png",
+   "default_eyes": "all-white NO PUPILS",
+   "source": "stretch transform of hero cell y90 p+0"
+  },
+  {
+   "id": "wide-lens-y90-p+0",
+   "type": "transform-derived:trick",
+   "file": "assets/tricks/pieces/trick-wide-lens-y90-p+0.png",
+   "default_eyes": "all-white NO PUPILS",
+   "source": "wide-lens transform of hero cell y90 p+0"
+  },
+  {
+   "id": "tele-lens-y90-p+0",
+   "type": "transform-derived:trick",
+   "file": "assets/tricks/pieces/trick-tele-lens-y90-p+0.png",
+   "default_eyes": "all-white NO PUPILS",
+   "source": "tele-lens transform of hero cell y90 p+0"
+  },
+  {
+   "id": "multiples-y90-p+0",
+   "type": "transform-derived:trick",
+   "file": "assets/tricks/pieces/trick-multiples-y90-p+0.png",
+   "default_eyes": "all-white NO PUPILS",
+   "source": "multiples transform of hero cell y90 p+0"
+  },
+  {
+   "id": "foreshorten-fist-scale-y90-p+0",
+   "type": "transform-derived:trick",
+   "file": "assets/tricks/pieces/trick-foreshorten-fist-scale-y90-p+0.png",
+   "default_eyes": "all-white NO PUPILS",
+   "source": "foreshorten-fist-scale transform of hero cell y90 p+0"
+  },
+  {
+   "id": "cape-billow-scale-y90-p+0",
+   "type": "transform-derived:trick",
+   "file": "assets/tricks/pieces/trick-cape-billow-scale-y90-p+0.png",
+   "default_eyes": "all-white NO PUPILS",
+   "source": "cape-billow-scale transform of hero cell y90 p+0"
+  },
+  {
+   "id": "smear-y90-p+30",
+   "type": "transform-derived:trick",
+   "file": "assets/tricks/pieces/trick-smear-y90-p+30.png",
+   "default_eyes": "all-white NO PUPILS",
+   "source": "smear transform of hero cell y90 p+30"
+  },
+  {
+   "id": "squash-y90-p+30",
+   "type": "transform-derived:trick",
+   "file": "assets/tricks/pieces/trick-squash-y90-p+30.png",
+   "default_eyes": "all-white NO PUPILS",
+   "source": "squash transform of hero cell y90 p+30"
+  },
+  {
+   "id": "stretch-y90-p+30",
+   "type": "transform-derived:trick",
+   "file": "assets/tricks/pieces/trick-stretch-y90-p+30.png",
+   "default_eyes": "all-white NO PUPILS",
+   "source": "stretch transform of hero cell y90 p+30"
+  },
+  {
+   "id": "wide-lens-y90-p+30",
+   "type": "transform-derived:trick",
+   "file": "assets/tricks/pieces/trick-wide-lens-y90-p+30.png",
+   "default_eyes": "all-white NO PUPILS",
+   "source": "wide-lens transform of hero cell y90 p+30"
+  },
+  {
+   "id": "tele-lens-y90-p+30",
+   "type": "transform-derived:trick",
+   "file": "assets/tricks/pieces/trick-tele-lens-y90-p+30.png",
+   "default_eyes": "all-white NO PUPILS",
+   "source": "tele-lens transform of hero cell y90 p+30"
+  },
+  {
+   "id": "multiples-y90-p+30",
+   "type": "transform-derived:trick",
+   "file": "assets/tricks/pieces/trick-multiples-y90-p+30.png",
+   "default_eyes": "all-white NO PUPILS",
+   "source": "multiples transform of hero cell y90 p+30"
+  },
+  {
+   "id": "foreshorten-fist-scale-y90-p+30",
+   "type": "transform-derived:trick",
+   "file": "assets/tricks/pieces/trick-foreshorten-fist-scale-y90-p+30.png",
+   "default_eyes": "all-white NO PUPILS",
+   "source": "foreshorten-fist-scale transform of hero cell y90 p+30"
+  },
+  {
+   "id": "cape-billow-scale-y90-p+30",
+   "type": "transform-derived:trick",
+   "file": "assets/tricks/pieces/trick-cape-billow-scale-y90-p+30.png",
+   "default_eyes": "all-white NO PUPILS",
+   "source": "cape-billow-scale transform of hero cell y90 p+30"
+  },
+  {
+   "id": "smear-y90-p-30",
+   "type": "transform-derived:trick",
+   "file": "assets/tricks/pieces/trick-smear-y90-p-30.png",
+   "default_eyes": "all-white NO PUPILS",
+   "source": "smear transform of hero cell y90 p-30"
+  },
+  {
+   "id": "squash-y90-p-30",
+   "type": "transform-derived:trick",
+   "file": "assets/tricks/pieces/trick-squash-y90-p-30.png",
+   "default_eyes": "all-white NO PUPILS",
+   "source": "squash transform of hero cell y90 p-30"
+  },
+  {
+   "id": "stretch-y90-p-30",
+   "type": "transform-derived:trick",
+   "file": "assets/tricks/pieces/trick-stretch-y90-p-30.png",
+   "default_eyes": "all-white NO PUPILS",
+   "source": "stretch transform of hero cell y90 p-30"
+  },
+  {
+   "id": "wide-lens-y90-p-30",
+   "type": "transform-derived:trick",
+   "file": "assets/tricks/pieces/trick-wide-lens-y90-p-30.png",
+   "default_eyes": "all-white NO PUPILS",
+   "source": "wide-lens transform of hero cell y90 p-30"
+  },
+  {
+   "id": "tele-lens-y90-p-30",
+   "type": "transform-derived:trick",
+   "file": "assets/tricks/pieces/trick-tele-lens-y90-p-30.png",
+   "default_eyes": "all-white NO PUPILS",
+   "source": "tele-lens transform of hero cell y90 p-30"
+  },
+  {
+   "id": "multiples-y90-p-30",
+   "type": "transform-derived:trick",
+   "file": "assets/tricks/pieces/trick-multiples-y90-p-30.png",
+   "default_eyes": "all-white NO PUPILS",
+   "source": "multiples transform of hero cell y90 p-30"
+  },
+  {
+   "id": "foreshorten-fist-scale-y90-p-30",
+   "type": "transform-derived:trick",
+   "file": "assets/tricks/pieces/trick-foreshorten-fist-scale-y90-p-30.png",
+   "default_eyes": "all-white NO PUPILS",
+   "source": "foreshorten-fist-scale transform of hero cell y90 p-30"
+  },
+  {
+   "id": "cape-billow-scale-y90-p-30",
+   "type": "transform-derived:trick",
+   "file": "assets/tricks/pieces/trick-cape-billow-scale-y90-p-30.png",
+   "default_eyes": "all-white NO PUPILS",
+   "source": "cape-billow-scale transform of hero cell y90 p-30"
+  }
+ ],
+ "total": 76,
+ "counts": {
+  "transform-derived:trick": 72,
+  "generated-drawn-key": 4
+ }
+}
