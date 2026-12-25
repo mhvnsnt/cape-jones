@@ -1,0 +1,19 @@
+{
+  "original": "cape-jones-spawn-walkmasc-frontfix.glb",
+  "size": 47357444,
+  "sha256": "5f6355c90e55f7997bbebfcfee2bd0dce98cb7232fb6adfcbf0096e61c2f5195",
+  "chunk_bytes": 25000000,
+  "parts": [
+    {
+      "file": "cape-jones-spawn-walkmasc-frontfix.glb.part00",
+      "size": 25000000,
+      "sha256": "7792390a50e7e206bbfca2ade5f2c8011c2bab12d05dc6a707d16288c474e111"
+    },
+    {
+      "file": "cape-jones-spawn-walkmasc-frontfix.glb.part01",
+      "size": 22357444,
+      "sha256": "b4291ec4234a84c1ad1fb82c254a4d7ebf25dbfc17f5ad55a974049d64153427"
+    }
+  ],
+  "reassemble": "cat cape-jones-spawn-walkmasc-frontfix.glb.part* > cape-jones-spawn-walkmasc-frontfix.glb"
+}
