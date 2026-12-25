@@ -1,0 +1,4 @@
+[gd_scene load_steps=2 format=3 uid="uid://capejoneslanec"]
+[ext_resource type="Script" path="res://rig_proof.gd" id="1"]
+[node name="CharacterRoot" type="Node2D"]
+script = ExtResource("1")

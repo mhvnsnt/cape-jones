@@ -1,0 +1,11 @@
+; Cape Jones existing-rig proof harness (Lane C) Godot 4 $0
+config_version=5
+[application]
+config/name="Cape Jones Rig Proof Lane C"
+run/main_scene="res://main.tscn"
+[display]
+window/size/viewport_width=1288
+window/size/viewport_height=1416
+[rendering]
+renderer/rendering_method="gl_compatibility"
+environment/defaults/default_clear_color=Color(0.09,0.09,0.13,1)

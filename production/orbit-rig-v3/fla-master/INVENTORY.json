@@ -1,0 +1,131 @@
+{
+ "existing_reused": {
+  "fla": "master/fla/cape-jones-master.fla",
+  "xfl": "master/fla/cape-jones-master/ (DOMDocument.xml, LIBRARY, META-INF)",
+  "canvas": [
+   "644",
+   "1416"
+  ],
+  "symbols_original_16": {
+   "01-head/brows": {
+    "frames": 16,
+    "labels": 16,
+    "first_label": "neutral"
+   },
+   "01-head/eyes": {
+    "frames": 37,
+    "labels": 37,
+    "first_label": "default-blank"
+   },
+   "01-head/mouths": {
+    "frames": 144,
+    "labels": 144,
+    "first_label": "stern-default"
+   },
+   "02-body/cape": {
+    "frames": 1,
+    "labels": 1,
+    "first_label": "cape"
+   },
+   "02-body/forearm_hand_L": {
+    "frames": 1,
+    "labels": 1,
+    "first_label": "forearm_hand_L"
+   },
+   "02-body/forearm_hand_R": {
+    "frames": 1,
+    "labels": 1,
+    "first_label": "forearm_hand_R"
+   },
+   "02-body/head": {
+    "frames": 1,
+    "labels": 1,
+    "first_label": "head"
+   },
+   "02-body/pelvis": {
+    "frames": 1,
+    "labels": 1,
+    "first_label": "pelvis"
+   },
+   "02-body/shin_boot_L": {
+    "frames": 1,
+    "labels": 1,
+    "first_label": "shin_boot_L"
+   },
+   "02-body/shin_boot_R": {
+    "frames": 1,
+    "labels": 1,
+    "first_label": "shin_boot_R"
+   },
+   "02-body/thigh_L": {
+    "frames": 1,
+    "labels": 1,
+    "first_label": "thigh_L"
+   },
+   "02-body/thigh_R": {
+    "frames": 1,
+    "labels": 1,
+    "first_label": "thigh_R"
+   },
+   "02-body/torso": {
+    "frames": 1,
+    "labels": 1,
+    "first_label": "torso"
+   },
+   "02-body/upper_arm_L": {
+    "frames": 1,
+    "labels": 1,
+    "first_label": "upper_arm_L"
+   },
+   "02-body/upper_arm_R": {
+    "frames": 1,
+    "labels": 1,
+    "first_label": "upper_arm_R"
+   },
+   "03-cape/cape-cycle": {
+    "frames": 12,
+    "labels": 12,
+    "first_label": "cape-01"
+   }
+  },
+  "symbols_lane_c_added": [
+   "00-root/BodyRig",
+   "00-root/CharacterRoot",
+   "00-root/FaceMask",
+   "00-root/HeadRoot"
+  ],
+  "media_count": 221,
+  "body_pieces": "assets/pieces-limb-isolated/ (12, manifest draw_order_rest, joint_fig pivots)",
+  "banks": {
+   "eyes": 37,
+   "mouths": 144,
+   "brows": 16,
+   "cape_cycle": 12
+  },
+  "pivots_front": "assets/pivots/cape-jones-pivots.json (front measured, 8 directions derived-labelled)",
+  "godot_existing": "godot/orbit_face.gd + godot/proof/*.png (procedural orbit, captures exist)",
+  "hires_existing": "master-hires/head-front-hires-candidate.png + REGISTRATION.md + gate sidecar",
+  "drawn_pieces_front": "assets/drawn-pieces-front/ exists but is another lane's verdict-owed work and changed during this lane (pelvis/head_cowl removed); NOT duplicated or used as FLA source here"
+ },
+ "missing_built_by_lane_c": [
+  "nested 00-root/CharacterRoot>BodyRig/HeadRoot>FaceMask symbols in existing XFL (was flat CharacterRoot timeline; banks not placed in head)",
+  "DOMBitmapItem media declarations in DOMDocument.xml (were absent)",
+  "complete JSFL builder (existing build_cape_jones.jsfl was trace-only stub)",
+  "fla-master/pivots-all-cells.json (360 cells)",
+  "fla-master/spine/ interchange export + import-verify",
+  "fla-master/godot/ in-engine rig proof harness reusing existing art",
+  "proof/export/ validation, hires gate re-verify, landing audit"
+ ],
+ "not_duplicated": [
+  "no second .fla/.xfl rig (duplicate started this lane was deleted on owner correction)",
+  "no copied body/bank art for Godot/hires (harness loads existing files; Spine atlas is the interchange format itself)",
+  "existing symbols/media/pivots/labels unchanged except nested containers + media declarations"
+ ],
+ "still_owed_not_lane_c": [
+  "Adobe Animate open/verify (no Animate on VM)",
+  "owner verdict on drawn-pieces-front + rollout; per-angle expressions",
+  "Spine editor open/verify (no Spine on VM)",
+  "hires candidate owner verdict before any master promotion"
+ ],
+ "sign": "\u2014 Muse Cape (complete rig lane C)"
+}

@@ -1,0 +1,1502 @@
+{
+ "skeleton": {
+  "hash": "cape-jones-existing-fla-lane-c",
+  "spine": "4.2",
+  "x": -322,
+  "y": 0,
+  "width": 644,
+  "height": 1416,
+  "images": "./"
+ },
+ "bones": [
+  {
+   "name": "root"
+  },
+  {
+   "name": "waist",
+   "parent": "root",
+   "x": 0,
+   "y": 776
+  },
+  {
+   "name": "torso",
+   "parent": "waist",
+   "x": 0,
+   "y": 0
+  },
+  {
+   "name": "neck",
+   "parent": "torso",
+   "x": 0,
+   "y": 405
+  },
+  {
+   "name": "head",
+   "parent": "neck",
+   "x": 0,
+   "y": 0
+  },
+  {
+   "name": "cape",
+   "parent": "neck",
+   "x": 0,
+   "y": 0
+  },
+  {
+   "name": "upper_arm_L",
+   "parent": "torso",
+   "x": -182,
+   "y": 300
+  },
+  {
+   "name": "forearm_hand_L",
+   "parent": "upper_arm_L",
+   "x": -15,
+   "y": -185
+  },
+  {
+   "name": "upper_arm_R",
+   "parent": "torso",
+   "x": 183,
+   "y": 300
+  },
+  {
+   "name": "forearm_hand_R",
+   "parent": "upper_arm_R",
+   "x": 15,
+   "y": -185
+  },
+  {
+   "name": "thigh_L",
+   "parent": "waist",
+   "x": -72,
+   "y": -90
+  },
+  {
+   "name": "shin_boot_L",
+   "parent": "thigh_L",
+   "x": -10,
+   "y": -270
+  },
+  {
+   "name": "thigh_R",
+   "parent": "waist",
+   "x": 78,
+   "y": -90
+  },
+  {
+   "name": "shin_boot_R",
+   "parent": "thigh_R",
+   "x": 10,
+   "y": -270
+  }
+ ],
+ "slots": [
+  {
+   "name": "cape",
+   "bone": "cape",
+   "attachment": "cape"
+  },
+  {
+   "name": "forearm_hand_R",
+   "bone": "forearm_hand_R",
+   "attachment": "forearm_hand_R"
+  },
+  {
+   "name": "upper_arm_R",
+   "bone": "upper_arm_R",
+   "attachment": "upper_arm_R"
+  },
+  {
+   "name": "shin_boot_R",
+   "bone": "shin_boot_R",
+   "attachment": "shin_boot_R"
+  },
+  {
+   "name": "thigh_R",
+   "bone": "thigh_R",
+   "attachment": "thigh_R"
+  },
+  {
+   "name": "pelvis",
+   "bone": "waist",
+   "attachment": "pelvis"
+  },
+  {
+   "name": "torso",
+   "bone": "torso",
+   "attachment": "torso"
+  },
+  {
+   "name": "shin_boot_L",
+   "bone": "shin_boot_L",
+   "attachment": "shin_boot_L"
+  },
+  {
+   "name": "thigh_L",
+   "bone": "thigh_L",
+   "attachment": "thigh_L"
+  },
+  {
+   "name": "head",
+   "bone": "head",
+   "attachment": "head"
+  },
+  {
+   "name": "forearm_hand_L",
+   "bone": "forearm_hand_L",
+   "attachment": "forearm_hand_L"
+  },
+  {
+   "name": "upper_arm_L",
+   "bone": "upper_arm_L",
+   "attachment": "upper_arm_L"
+  },
+  {
+   "name": "eyes",
+   "bone": "head",
+   "attachment": "eyes-default-blank"
+  },
+  {
+   "name": "mouths",
+   "bone": "head",
+   "attachment": "mouths-stern-default"
+  },
+  {
+   "name": "brows",
+   "bone": "head",
+   "attachment": "brows-neutral"
+  }
+ ],
+ "skins": [
+  {
+   "name": "default",
+   "attachments": {
+    "cape": {
+     "cape": {
+      "x": 0.0,
+      "y": -577.5,
+      "width": 632,
+      "height": 1199
+     }
+    },
+    "forearm_hand_R": {
+     "forearm_hand_R": {
+      "x": -50.5,
+      "y": -137.5,
+      "width": 281,
+      "height": 379
+     }
+    },
+    "upper_arm_R": {
+     "upper_arm_R": {
+      "x": -47.5,
+      "y": -70.5,
+      "width": 257,
+      "height": 281
+     }
+    },
+    "shin_boot_R": {
+     "shin_boot_R": {
+      "x": 79.5,
+      "y": -177.0,
+      "width": 297,
+      "height": 460
+     }
+    },
+    "thigh_R": {
+     "thigh_R": {
+      "x": 76.5,
+      "y": -103.5,
+      "width": 295,
+      "height": 331
+     }
+    },
+    "pelvis": {
+     "pelvis": {
+      "x": 5.0,
+      "y": -61.0,
+      "width": 564,
+      "height": 148
+     }
+    },
+    "torso": {
+     "torso": {
+      "x": 11.5,
+      "y": 212.0,
+      "width": 553,
+      "height": 442
+     }
+    },
+    "shin_boot_L": {
+     "shin_boot_L": {
+      "x": -79.0,
+      "y": -178.5,
+      "width": 308,
+      "height": 463
+     }
+    },
+    "thigh_L": {
+     "thigh_L": {
+      "x": -74.0,
+      "y": -103.5,
+      "width": 322,
+      "height": 331
+     }
+    },
+    "head": {
+     "head": {
+      "x": 0.0,
+      "y": 117.0,
+      "width": 450,
+      "height": 222
+     }
+    },
+    "forearm_hand_L": {
+     "forearm_hand_L": {
+      "x": 58.0,
+      "y": -137.5,
+      "width": 308,
+      "height": 379
+     }
+    },
+    "upper_arm_L": {
+     "upper_arm_L": {
+      "x": 65.5,
+      "y": -70.5,
+      "width": 263,
+      "height": 281
+     }
+    },
+    "eyes": {
+     "eyes-default-blank": {
+      "x": 0,
+      "y": 117,
+      "width": 450,
+      "height": 222
+     },
+     "eyes-pupils-center": {
+      "x": 0,
+      "y": 117,
+      "width": 450,
+      "height": 222
+     },
+     "eyes-pupils-audience": {
+      "x": 0,
+      "y": 117,
+      "width": 450,
+      "height": 222
+     },
+     "eyes-look-left": {
+      "x": 0,
+      "y": 117,
+      "width": 450,
+      "height": 222
+     },
+     "eyes-look-down": {
+      "x": 0,
+      "y": 117,
+      "width": 450,
+      "height": 222
+     },
+     "eyes-look-up": {
+      "x": 0,
+      "y": 117,
+      "width": 450,
+      "height": 222
+     },
+     "eyes-angry": {
+      "x": 0,
+      "y": 117,
+      "width": 450,
+      "height": 222
+     },
+     "eyes-closed": {
+      "x": 0,
+      "y": 117,
+      "width": 450,
+      "height": 222
+     },
+     "eyes-sideeye": {
+      "x": 0,
+      "y": 117,
+      "width": 450,
+      "height": 222
+     },
+     "eyes-smug-sideeye": {
+      "x": 0,
+      "y": 117,
+      "width": 450,
+      "height": 222
+     },
+     "eyes-deadpan": {
+      "x": 0,
+      "y": 117,
+      "width": 450,
+      "height": 222
+     },
+     "eyes-determined": {
+      "x": 0,
+      "y": 117,
+      "width": 450,
+      "height": 222
+     },
+     "eyes-focused": {
+      "x": 0,
+      "y": 117,
+      "width": 450,
+      "height": 222
+     },
+     "eyes-half-lid": {
+      "x": 0,
+      "y": 117,
+      "width": 450,
+      "height": 222
+     },
+     "eyes-happy-arc": {
+      "x": 0,
+      "y": 117,
+      "width": 450,
+      "height": 222
+     },
+     "eyes-heavy-lid": {
+      "x": 0,
+      "y": 117,
+      "width": 450,
+      "height": 222
+     },
+     "eyes-intrigued": {
+      "x": 0,
+      "y": 117,
+      "width": 450,
+      "height": 222
+     },
+     "eyes-look-down-left": {
+      "x": 0,
+      "y": 117,
+      "width": 450,
+      "height": 222
+     },
+     "eyes-look-down-right": {
+      "x": 0,
+      "y": 117,
+      "width": 450,
+      "height": 222
+     },
+     "eyes-look-right": {
+      "x": 0,
+      "y": 117,
+      "width": 450,
+      "height": 222
+     },
+     "eyes-look-up-left": {
+      "x": 0,
+      "y": 117,
+      "width": 450,
+      "height": 222
+     },
+     "eyes-look-up-right": {
+      "x": 0,
+      "y": 117,
+      "width": 450,
+      "height": 222
+     },
+     "eyes-pupils-down": {
+      "x": 0,
+      "y": 117,
+      "width": 450,
+      "height": 222
+     },
+     "eyes-pupils-left": {
+      "x": 0,
+      "y": 117,
+      "width": 450,
+      "height": 222
+     },
+     "eyes-pupils-right": {
+      "x": 0,
+      "y": 117,
+      "width": 450,
+      "height": 222
+     },
+     "eyes-pupils-up": {
+      "x": 0,
+      "y": 117,
+      "width": 450,
+      "height": 222
+     },
+     "eyes-questioning": {
+      "x": 0,
+      "y": 117,
+      "width": 450,
+      "height": 222
+     },
+     "eyes-sad-droop": {
+      "x": 0,
+      "y": 117,
+      "width": 450,
+      "height": 222
+     },
+     "eyes-sideeye-right": {
+      "x": 0,
+      "y": 117,
+      "width": 450,
+      "height": 222
+     },
+     "eyes-squint": {
+      "x": 0,
+      "y": 117,
+      "width": 450,
+      "height": 222
+     },
+     "eyes-straining": {
+      "x": 0,
+      "y": 117,
+      "width": 450,
+      "height": 222
+     },
+     "eyes-suspicious-narrow": {
+      "x": 0,
+      "y": 117,
+      "width": 450,
+      "height": 222
+     },
+     "eyes-tired": {
+      "x": 0,
+      "y": 117,
+      "width": 450,
+      "height": 222
+     },
+     "eyes-wide-fear": {
+      "x": 0,
+      "y": 117,
+      "width": 450,
+      "height": 222
+     },
+     "eyes-wide-surprised": {
+      "x": 0,
+      "y": 117,
+      "width": 450,
+      "height": 222
+     },
+     "eyes-wink-left": {
+      "x": 0,
+      "y": 117,
+      "width": 450,
+      "height": 222
+     },
+     "eyes-wink-right": {
+      "x": 0,
+      "y": 117,
+      "width": 450,
+      "height": 222
+     }
+    },
+    "mouths": {
+     "mouths-stern-default": {
+      "x": 0,
+      "y": 117,
+      "width": 450,
+      "height": 222
+     },
+     "mouths-open": {
+      "x": 0,
+      "y": 117,
+      "width": 450,
+      "height": 222
+     },
+     "mouths-shout": {
+      "x": 0,
+      "y": 117,
+      "width": 450,
+      "height": 222
+     },
+     "mouths-smile": {
+      "x": 0,
+      "y": 117,
+      "width": 450,
+      "height": 222
+     },
+     "mouths-teeth": {
+      "x": 0,
+      "y": 117,
+      "width": 450,
+      "height": 222
+     },
+     "mouths-halfsmile": {
+      "x": 0,
+      "y": 117,
+      "width": 450,
+      "height": 222
+     },
+     "mouths-viseme-ee": {
+      "x": 0,
+      "y": 117,
+      "width": 450,
+      "height": 222
+     },
+     "mouths-viseme-eh": {
+      "x": 0,
+      "y": 117,
+      "width": 450,
+      "height": 222
+     },
+     "mouths-viseme-ah": {
+      "x": 0,
+      "y": 117,
+      "width": 450,
+      "height": 222
+     },
+     "mouths-viseme-oh": {
+      "x": 0,
+      "y": 117,
+      "width": 450,
+      "height": 222
+     },
+     "mouths-viseme-oo": {
+      "x": 0,
+      "y": 117,
+      "width": 450,
+      "height": 222
+     },
+     "mouths-viseme-mbp": {
+      "x": 0,
+      "y": 117,
+      "width": 450,
+      "height": 222
+     },
+     "mouths-viseme-fv": {
+      "x": 0,
+      "y": 117,
+      "width": 450,
+      "height": 222
+     },
+     "mouths-viseme-l": {
+      "x": 0,
+      "y": 117,
+      "width": 450,
+      "height": 222
+     },
+     "mouths-viseme-sz": {
+      "x": 0,
+      "y": 117,
+      "width": 450,
+      "height": 222
+     },
+     "mouths-viseme-th": {
+      "x": 0,
+      "y": 117,
+      "width": 450,
+      "height": 222
+     },
+     "mouths-viseme-r": {
+      "x": 0,
+      "y": 117,
+      "width": 450,
+      "height": 222
+     },
+     "mouths-viseme-w": {
+      "x": 0,
+      "y": 117,
+      "width": 450,
+      "height": 222
+     },
+     "mouths-viseme-gk": {
+      "x": 0,
+      "y": 117,
+      "width": 450,
+      "height": 222
+     },
+     "mouths-stern-drawn": {
+      "x": 0,
+      "y": 117,
+      "width": 450,
+      "height": 222
+     },
+     "mouths-open-drawn": {
+      "x": 0,
+      "y": 117,
+      "width": 450,
+      "height": 222
+     },
+     "mouths-shout-drawn": {
+      "x": 0,
+      "y": 117,
+      "width": 450,
+      "height": 222
+     },
+     "mouths-grin": {
+      "x": 0,
+      "y": 117,
+      "width": 450,
+      "height": 222
+     },
+     "mouths-frown": {
+      "x": 0,
+      "y": 117,
+      "width": 450,
+      "height": 222
+     },
+     "mouths-laugh": {
+      "x": 0,
+      "y": 117,
+      "width": 450,
+      "height": 222
+     },
+     "mouths-worried": {
+      "x": 0,
+      "y": 117,
+      "width": 450,
+      "height": 222
+     },
+     "mouths-snarl": {
+      "x": 0,
+      "y": 117,
+      "width": 450,
+      "height": 222
+     },
+     "mouths-surprised": {
+      "x": 0,
+      "y": 117,
+      "width": 450,
+      "height": 222
+     },
+     "mouths-determined": {
+      "x": 0,
+      "y": 117,
+      "width": 450,
+      "height": 222
+     },
+     "mouths-smirk": {
+      "x": 0,
+      "y": 117,
+      "width": 450,
+      "height": 222
+     },
+     "mouths-yawn": {
+      "x": 0,
+      "y": 117,
+      "width": 450,
+      "height": 222
+     },
+     "mouths-whisper": {
+      "x": 0,
+      "y": 117,
+      "width": 450,
+      "height": 222
+     },
+     "mouths-bite-lip": {
+      "x": 0,
+      "y": 117,
+      "width": 450,
+      "height": 222
+     },
+     "mouths-chew": {
+      "x": 0,
+      "y": 117,
+      "width": 450,
+      "height": 222
+     },
+     "mouths-contempt": {
+      "x": 0,
+      "y": 117,
+      "width": 450,
+      "height": 222
+     },
+     "mouths-determined-open": {
+      "x": 0,
+      "y": 117,
+      "width": 450,
+      "height": 222
+     },
+     "mouths-frown-deep": {
+      "x": 0,
+      "y": 117,
+      "width": 450,
+      "height": 222
+     },
+     "mouths-grimace": {
+      "x": 0,
+      "y": 117,
+      "width": 450,
+      "height": 222
+     },
+     "mouths-grin-small": {
+      "x": 0,
+      "y": 117,
+      "width": 450,
+      "height": 222
+     },
+     "mouths-grin-wide": {
+      "x": 0,
+      "y": 117,
+      "width": 450,
+      "height": 222
+     },
+     "mouths-halfsmile-left": {
+      "x": 0,
+      "y": 117,
+      "width": 450,
+      "height": 222
+     },
+     "mouths-halfsmile-right": {
+      "x": 0,
+      "y": 117,
+      "width": 450,
+      "height": 222
+     },
+     "mouths-laugh-small": {
+      "x": 0,
+      "y": 117,
+      "width": 450,
+      "height": 222
+     },
+     "mouths-laugh-wide": {
+      "x": 0,
+      "y": 117,
+      "width": 450,
+      "height": 222
+     },
+     "mouths-open-small": {
+      "x": 0,
+      "y": 117,
+      "width": 450,
+      "height": 222
+     },
+     "mouths-open-wide": {
+      "x": 0,
+      "y": 117,
+      "width": 450,
+      "height": 222
+     },
+     "mouths-pout": {
+      "x": 0,
+      "y": 117,
+      "width": 450,
+      "height": 222
+     },
+     "mouths-puff-cheeks": {
+      "x": 0,
+      "y": 117,
+      "width": 450,
+      "height": 222
+     },
+     "mouths-shout-wide": {
+      "x": 0,
+      "y": 117,
+      "width": 450,
+      "height": 222
+     },
+     "mouths-smile-small": {
+      "x": 0,
+      "y": 117,
+      "width": 450,
+      "height": 222
+     },
+     "mouths-smile-wide": {
+      "x": 0,
+      "y": 117,
+      "width": 450,
+      "height": 222
+     },
+     "mouths-smirk-left": {
+      "x": 0,
+      "y": 117,
+      "width": 450,
+      "height": 222
+     },
+     "mouths-smirk-right": {
+      "x": 0,
+      "y": 117,
+      "width": 450,
+      "height": 222
+     },
+     "mouths-snarl-wide": {
+      "x": 0,
+      "y": 117,
+      "width": 450,
+      "height": 222
+     },
+     "mouths-stern-soft": {
+      "x": 0,
+      "y": 117,
+      "width": 450,
+      "height": 222
+     },
+     "mouths-stern-tight": {
+      "x": 0,
+      "y": 117,
+      "width": 450,
+      "height": 222
+     },
+     "mouths-surprised-small": {
+      "x": 0,
+      "y": 117,
+      "width": 450,
+      "height": 222
+     },
+     "mouths-surprised-wide": {
+      "x": 0,
+      "y": 117,
+      "width": 450,
+      "height": 222
+     },
+     "mouths-talk-1": {
+      "x": 0,
+      "y": 117,
+      "width": 450,
+      "height": 222
+     },
+     "mouths-talk-2": {
+      "x": 0,
+      "y": 117,
+      "width": 450,
+      "height": 222
+     },
+     "mouths-talk-3": {
+      "x": 0,
+      "y": 117,
+      "width": 450,
+      "height": 222
+     },
+     "mouths-talk-4": {
+      "x": 0,
+      "y": 117,
+      "width": 450,
+      "height": 222
+     },
+     "mouths-talk-5": {
+      "x": 0,
+      "y": 117,
+      "width": 450,
+      "height": 222
+     },
+     "mouths-talk-6": {
+      "x": 0,
+      "y": 117,
+      "width": 450,
+      "height": 222
+     },
+     "mouths-teeth-clench": {
+      "x": 0,
+      "y": 117,
+      "width": 450,
+      "height": 222
+     },
+     "mouths-teeth-grit": {
+      "x": 0,
+      "y": 117,
+      "width": 450,
+      "height": 222
+     },
+     "mouths-tongue-out": {
+      "x": 0,
+      "y": 117,
+      "width": 450,
+      "height": 222
+     },
+     "mouths-viseme-ah-small": {
+      "x": 0,
+      "y": 117,
+      "width": 450,
+      "height": 222
+     },
+     "mouths-viseme-ah-wide": {
+      "x": 0,
+      "y": 117,
+      "width": 450,
+      "height": 222
+     },
+     "mouths-viseme-ee-small": {
+      "x": 0,
+      "y": 117,
+      "width": 450,
+      "height": 222
+     },
+     "mouths-viseme-ee-wide": {
+      "x": 0,
+      "y": 117,
+      "width": 450,
+      "height": 222
+     },
+     "mouths-viseme-eh-small": {
+      "x": 0,
+      "y": 117,
+      "width": 450,
+      "height": 222
+     },
+     "mouths-viseme-eh-wide": {
+      "x": 0,
+      "y": 117,
+      "width": 450,
+      "height": 222
+     },
+     "mouths-viseme-fv-bite": {
+      "x": 0,
+      "y": 117,
+      "width": 450,
+      "height": 222
+     },
+     "mouths-viseme-fv-small": {
+      "x": 0,
+      "y": 117,
+      "width": 450,
+      "height": 222
+     },
+     "mouths-viseme-gk-open": {
+      "x": 0,
+      "y": 117,
+      "width": 450,
+      "height": 222
+     },
+     "mouths-viseme-gk-small": {
+      "x": 0,
+      "y": 117,
+      "width": 450,
+      "height": 222
+     },
+     "mouths-viseme-l-curl": {
+      "x": 0,
+      "y": 117,
+      "width": 450,
+      "height": 222
+     },
+     "mouths-viseme-l-small": {
+      "x": 0,
+      "y": 117,
+      "width": 450,
+      "height": 222
+     },
+     "mouths-viseme-mbp-small": {
+      "x": 0,
+      "y": 117,
+      "width": 450,
+      "height": 222
+     },
+     "mouths-viseme-mbp-tight": {
+      "x": 0,
+      "y": 117,
+      "width": 450,
+      "height": 222
+     },
+     "mouths-viseme-oh-small": {
+      "x": 0,
+      "y": 117,
+      "width": 450,
+      "height": 222
+     },
+     "mouths-viseme-oh-wide": {
+      "x": 0,
+      "y": 117,
+      "width": 450,
+      "height": 222
+     },
+     "mouths-viseme-oo-small": {
+      "x": 0,
+      "y": 117,
+      "width": 450,
+      "height": 222
+     },
+     "mouths-viseme-oo-wide": {
+      "x": 0,
+      "y": 117,
+      "width": 450,
+      "height": 222
+     },
+     "mouths-viseme-r-growl": {
+      "x": 0,
+      "y": 117,
+      "width": 450,
+      "height": 222
+     },
+     "mouths-viseme-r-small": {
+      "x": 0,
+      "y": 117,
+      "width": 450,
+      "height": 222
+     },
+     "mouths-viseme-sz-clench": {
+      "x": 0,
+      "y": 117,
+      "width": 450,
+      "height": 222
+     },
+     "mouths-viseme-sz-small": {
+      "x": 0,
+      "y": 117,
+      "width": 450,
+      "height": 222
+     },
+     "mouths-viseme-th-bite": {
+      "x": 0,
+      "y": 117,
+      "width": 450,
+      "height": 222
+     },
+     "mouths-viseme-th-small": {
+      "x": 0,
+      "y": 117,
+      "width": 450,
+      "height": 222
+     },
+     "mouths-viseme-w-pucker": {
+      "x": 0,
+      "y": 117,
+      "width": 450,
+      "height": 222
+     },
+     "mouths-viseme-w-small": {
+      "x": 0,
+      "y": 117,
+      "width": 450,
+      "height": 222
+     },
+     "mouths-whisper-small": {
+      "x": 0,
+      "y": 117,
+      "width": 450,
+      "height": 222
+     },
+     "mouths-worried-open": {
+      "x": 0,
+      "y": 117,
+      "width": 450,
+      "height": 222
+     },
+     "mouths-yawn-wide": {
+      "x": 0,
+      "y": 117,
+      "width": 450,
+      "height": 222
+     },
+     "mouths-angry-clench": {
+      "x": 0,
+      "y": 117,
+      "width": 450,
+      "height": 222
+     },
+     "mouths-angry-open": {
+      "x": 0,
+      "y": 117,
+      "width": 450,
+      "height": 222
+     },
+     "mouths-awkward-grin": {
+      "x": 0,
+      "y": 117,
+      "width": 450,
+      "height": 222
+     },
+     "mouths-battle-cry": {
+      "x": 0,
+      "y": 117,
+      "width": 450,
+      "height": 222
+     },
+     "mouths-blow": {
+      "x": 0,
+      "y": 117,
+      "width": 450,
+      "height": 222
+     },
+     "mouths-breath-in": {
+      "x": 0,
+      "y": 117,
+      "width": 450,
+      "height": 222
+     },
+     "mouths-breath-out": {
+      "x": 0,
+      "y": 117,
+      "width": 450,
+      "height": 222
+     },
+     "mouths-charge-shout": {
+      "x": 0,
+      "y": 117,
+      "width": 450,
+      "height": 222
+     },
+     "mouths-confused-mouth": {
+      "x": 0,
+      "y": 117,
+      "width": 450,
+      "height": 222
+     },
+     "mouths-cry-open": {
+      "x": 0,
+      "y": 117,
+      "width": 450,
+      "height": 222
+     },
+     "mouths-determined-grin": {
+      "x": 0,
+      "y": 117,
+      "width": 450,
+      "height": 222
+     },
+     "mouths-determined-shout": {
+      "x": 0,
+      "y": 117,
+      "width": 450,
+      "height": 222
+     },
+     "mouths-dizzy-mouth": {
+      "x": 0,
+      "y": 117,
+      "width": 450,
+      "height": 222
+     },
+     "mouths-drink-mouth": {
+      "x": 0,
+      "y": 117,
+      "width": 450,
+      "height": 222
+     },
+     "mouths-eat-mouth": {
+      "x": 0,
+      "y": 117,
+      "width": 450,
+      "height": 222
+     },
+     "mouths-effort-grit": {
+      "x": 0,
+      "y": 117,
+      "width": 450,
+      "height": 222
+     },
+     "mouths-effort-shout": {
+      "x": 0,
+      "y": 117,
+      "width": 450,
+      "height": 222
+     },
+     "mouths-evil-grin": {
+      "x": 0,
+      "y": 117,
+      "width": 450,
+      "height": 222
+     },
+     "mouths-gasp": {
+      "x": 0,
+      "y": 117,
+      "width": 450,
+      "height": 222
+     },
+     "mouths-hero-grin": {
+      "x": 0,
+      "y": 117,
+      "width": 450,
+      "height": 222
+     },
+     "mouths-hit-reaction": {
+      "x": 0,
+      "y": 117,
+      "width": 450,
+      "height": 222
+     },
+     "mouths-hmm": {
+      "x": 0,
+      "y": 117,
+      "width": 450,
+      "height": 222
+     },
+     "mouths-impact-grimace": {
+      "x": 0,
+      "y": 117,
+      "width": 450,
+      "height": 222
+     },
+     "mouths-knocked-out-mouth": {
+      "x": 0,
+      "y": 117,
+      "width": 450,
+      "height": 222
+     },
+     "mouths-laugh-tears": {
+      "x": 0,
+      "y": 117,
+      "width": 450,
+      "height": 222
+     },
+     "mouths-nervous-grin": {
+      "x": 0,
+      "y": 117,
+      "width": 450,
+      "height": 222
+     },
+     "mouths-no-stern": {
+      "x": 0,
+      "y": 117,
+      "width": 450,
+      "height": 222
+     },
+     "mouths-oh-no": {
+      "x": 0,
+      "y": 117,
+      "width": 450,
+      "height": 222
+     },
+     "mouths-pain-grit": {
+      "x": 0,
+      "y": 117,
+      "width": 450,
+      "height": 222
+     },
+     "mouths-pain-open": {
+      "x": 0,
+      "y": 117,
+      "width": 450,
+      "height": 222
+     },
+     "mouths-proud-smile": {
+      "x": 0,
+      "y": 117,
+      "width": 450,
+      "height": 222
+     },
+     "mouths-question-mouth": {
+      "x": 0,
+      "y": 117,
+      "width": 450,
+      "height": 222
+     },
+     "mouths-relieved-smile": {
+      "x": 0,
+      "y": 117,
+      "width": 450,
+      "height": 222
+     },
+     "mouths-sad-open": {
+      "x": 0,
+      "y": 117,
+      "width": 450,
+      "height": 222
+     },
+     "mouths-sad-tremble": {
+      "x": 0,
+      "y": 117,
+      "width": 450,
+      "height": 222
+     },
+     "mouths-sigh": {
+      "x": 0,
+      "y": 117,
+      "width": 450,
+      "height": 222
+     },
+     "mouths-sing-open": {
+      "x": 0,
+      "y": 117,
+      "width": 450,
+      "height": 222
+     },
+     "mouths-sing-wide": {
+      "x": 0,
+      "y": 117,
+      "width": 450,
+      "height": 222
+     },
+     "mouths-sleepy-mouth": {
+      "x": 0,
+      "y": 117,
+      "width": 450,
+      "height": 222
+     },
+     "mouths-smug-grin": {
+      "x": 0,
+      "y": 117,
+      "width": 450,
+      "height": 222
+     },
+     "mouths-spit-mouth": {
+      "x": 0,
+      "y": 117,
+      "width": 450,
+      "height": 222
+     },
+     "mouths-taunt-grin": {
+      "x": 0,
+      "y": 117,
+      "width": 450,
+      "height": 222
+     },
+     "mouths-taunt-open": {
+      "x": 0,
+      "y": 117,
+      "width": 450,
+      "height": 222
+     },
+     "mouths-thinking-mouth": {
+      "x": 0,
+      "y": 117,
+      "width": 450,
+      "height": 222
+     },
+     "mouths-uh-oh": {
+      "x": 0,
+      "y": 117,
+      "width": 450,
+      "height": 222
+     },
+     "mouths-war-shout": {
+      "x": 0,
+      "y": 117,
+      "width": 450,
+      "height": 222
+     },
+     "mouths-whistle": {
+      "x": 0,
+      "y": 117,
+      "width": 450,
+      "height": 222
+     },
+     "mouths-yeah-grin": {
+      "x": 0,
+      "y": 117,
+      "width": 450,
+      "height": 222
+     }
+    },
+    "brows": {
+     "brows-neutral": {
+      "x": 0,
+      "y": 117,
+      "width": 450,
+      "height": 222
+     },
+     "brows-angry": {
+      "x": 0,
+      "y": 117,
+      "width": 450,
+      "height": 222
+     },
+     "brows-confused-asym": {
+      "x": 0,
+      "y": 117,
+      "width": 450,
+      "height": 222
+     },
+     "brows-contempt": {
+      "x": 0,
+      "y": 117,
+      "width": 450,
+      "height": 222
+     },
+     "brows-determined": {
+      "x": 0,
+      "y": 117,
+      "width": 450,
+      "height": 222
+     },
+     "brows-fear": {
+      "x": 0,
+      "y": 117,
+      "width": 450,
+      "height": 222
+     },
+     "brows-focused": {
+      "x": 0,
+      "y": 117,
+      "width": 450,
+      "height": 222
+     },
+     "brows-furrowed": {
+      "x": 0,
+      "y": 117,
+      "width": 450,
+      "height": 222
+     },
+     "brows-questioning-one": {
+      "x": 0,
+      "y": 117,
+      "width": 450,
+      "height": 222
+     },
+     "brows-raised": {
+      "x": 0,
+      "y": 117,
+      "width": 450,
+      "height": 222
+     },
+     "brows-relaxed": {
+      "x": 0,
+      "y": 117,
+      "width": 450,
+      "height": 222
+     },
+     "brows-sad": {
+      "x": 0,
+      "y": 117,
+      "width": 450,
+      "height": 222
+     },
+     "brows-smug": {
+      "x": 0,
+      "y": 117,
+      "width": 450,
+      "height": 222
+     },
+     "brows-stern": {
+      "x": 0,
+      "y": 117,
+      "width": 450,
+      "height": 222
+     },
+     "brows-surprised": {
+      "x": 0,
+      "y": 117,
+      "width": 450,
+      "height": 222
+     },
+     "brows-worried": {
+      "x": 0,
+      "y": 117,
+      "width": 450,
+      "height": 222
+     }
+    }
+   }
+  }
+ ],
+ "animations": {
+  "idle": {
+   "bones": {
+    "upper_arm_L": {
+     "rotate": [
+      {
+       "time": 0,
+       "value": 0
+      },
+      {
+       "time": 0.5,
+       "value": -6
+      },
+      {
+       "time": 1,
+       "value": 0
+      }
+     ]
+    }
+   },
+   "slots": {
+    "eyes": {
+     "attachment": [
+      {
+       "time": 0,
+       "name": "eyes-default-blank"
+      },
+      {
+       "time": 0.9,
+       "name": "eyes-closed"
+      },
+      {
+       "time": 1,
+       "name": "eyes-default-blank"
+      }
+     ]
+    }
+   }
+  }
+ }
+}

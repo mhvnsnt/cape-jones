@@ -1,0 +1,38 @@
+{
+ "pass": true,
+ "checks_pass": 5,
+ "checks_total": 5,
+ "checks": [
+  {
+   "check": "bone_parents_resolve",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "slot_bones_resolve",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "attachments_in_atlas",
+   "pass": true,
+   "detail": "209 attachments 221 regions"
+  },
+  {
+   "check": "slot_defaults_in_skin",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "atlas_regions_pixel_identical_to_existing_fla_media",
+   "pass": true,
+   "detail": "209 checked bad=[]"
+  },
+  {
+   "check": "spine_editor_available",
+   "pass": false,
+   "detail": "no Spine editor/runtime on VM; re-parse/reference/pixel verify only"
+  }
+ ],
+ "sign": "\u2014 Muse Cape (complete rig lane C)"
+}

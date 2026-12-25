@@ -1,0 +1,262 @@
+{
+ "inventory_existing_symbols": 20,
+ "inventory_existing_media": 221,
+ "upgrade": {
+  "nested_added": [
+   "00-root/BodyRig",
+   "00-root/CharacterRoot",
+   "00-root/FaceMask",
+   "00-root/HeadRoot"
+  ],
+  "symbols_total": 20,
+  "media_declared": 221,
+  "fla_entries": 243,
+  "fla_bytes": 2276731,
+  "fla_sha256": "9bbba58ee5da8a2df8b49137e5f1d3a57b2fd7582834d6b1ad27d384ff82cc45"
+ },
+ "jsfl": {
+  "jsfl": "master/fla/build_cape_jones.jsfl (completed, was stub)",
+  "bytes": 8003
+ },
+ "pivots": {
+  "cells": 360,
+  "poles_flagged": 8
+ },
+ "spine": {
+  "regions": 221,
+  "atlas_size": [
+   8192,
+   3851
+  ],
+  "bones": 14,
+  "slots": 15
+ },
+ "spine_verify": {
+  "pass": true,
+  "checks_pass": 5,
+  "checks_total": 5,
+  "checks": [
+   {
+    "check": "bone_parents_resolve",
+    "pass": true,
+    "detail": ""
+   },
+   {
+    "check": "slot_bones_resolve",
+    "pass": true,
+    "detail": ""
+   },
+   {
+    "check": "attachments_in_atlas",
+    "pass": true,
+    "detail": "209 attachments 221 regions"
+   },
+   {
+    "check": "slot_defaults_in_skin",
+    "pass": true,
+    "detail": ""
+   },
+   {
+    "check": "atlas_regions_pixel_identical_to_existing_fla_media",
+    "pass": true,
+    "detail": "209 checked bad=[]"
+   },
+   {
+    "check": "spine_editor_available",
+    "pass": false,
+    "detail": "no Spine editor/runtime on VM; re-parse/reference/pixel verify only"
+   }
+  ],
+  "sign": "\u2014 Muse Cape (complete rig lane C)"
+ },
+ "godot": {
+  "harness": "fla-master/godot/ (loads existing art, no copies)"
+ },
+ "hires_gate": {
+  "candidate_existing": "master-hires/head-front-hires-candidate.png (reused, not copied, NOT promoted)",
+  "master": {
+   "size": [
+    450,
+    222
+   ],
+   "alpha_bbox": [
+    4,
+    4,
+    446,
+    218
+   ],
+   "eye_white_L": [
+    206.4,
+    95.6
+   ],
+   "eye_white_R": [
+    267.3,
+    95.7
+   ],
+   "laplacian_variance": 519.2,
+   "sha256": "a4bd5d4e2006fa214921fa83b0f3345088bc41bf877957b696af2d146cbce3a7"
+  },
+  "candidate": {
+   "size": [
+    1800,
+    888
+   ],
+   "alpha_bbox": [
+    16,
+    16,
+    1784,
+    872
+   ],
+   "eye_white_L": [
+    793.4,
+    385.5
+   ],
+   "eye_white_R": [
+    1053.0,
+    384.9
+   ],
+   "laplacian_variance": 1789.1,
+   "sha256": "e59788e627c5a36496dcaea25503a75095e6ab637df27ec67325ac00879a3576"
+  },
+  "drift_native_px": {
+   "L": [
+    -8.05,
+    0.78
+   ],
+   "R": [
+    -4.05,
+    0.52
+   ]
+  },
+  "checks": [
+   {
+    "check": "candidate_4x_native_1800x888_vs_450x222",
+    "pass": true
+   },
+   {
+    "check": "candidate_not_blocklisted",
+    "pass": true
+   },
+   {
+    "check": "sharper_than_native",
+    "pass": true,
+    "detail": "1789.1 vs 519.2"
+   },
+   {
+    "check": "eye_centroid_drift_le_10px_native",
+    "pass": true,
+    "detail": "{'L': [-8.05, 0.78], 'R': [-4.05, 0.52]}"
+   },
+   {
+    "check": "master_hash_unchanged",
+    "pass": true
+   }
+  ],
+  "gate_pass": true,
+  "honest": "gate PASS != owner approval; verdict owed",
+  "sign": "\u2014 Muse Cape (complete rig lane C)"
+ },
+ "xfl_validation": {
+  "animate_verified": false,
+  "note": "XFL schema-structure/zip/hash validation only; never claim Animate-verified from this.",
+  "structural_pass": true,
+  "checks_pass": 14,
+  "checks_total": 14,
+  "checks": [
+   {
+    "check": "adobe_animate_available",
+    "pass": false,
+    "detail": "which animate -> None; Linux VM. NOT Animate-verified; first Animate open owed (golden law 13)."
+   },
+   {
+    "check": "domdocument_ns_canvas",
+    "pass": true,
+    "detail": ""
+   },
+   {
+    "check": "includes_exist",
+    "pass": true,
+    "detail": "20"
+   },
+   {
+    "check": "symbol_refs_resolve",
+    "pass": true,
+    "detail": "18 refs unresolved=[]"
+   },
+   {
+    "check": "bitmap_refs_declared_and_exist",
+    "pass": true,
+    "detail": "221 refs 221 declared"
+   },
+   {
+    "check": "eyes_37_default_blank_first",
+    "pass": true,
+    "detail": "['default-blank', 'pupils-center']"
+   },
+   {
+    "check": "mouths_144",
+    "pass": true,
+    "detail": "['stern-default', 'open']"
+   },
+   {
+    "check": "brows_16_neutral_first",
+    "pass": true,
+    "detail": ""
+   },
+   {
+    "check": "cape_cycle_12",
+    "pass": true,
+    "detail": ""
+   },
+   {
+    "check": "nested:00-root/CharacterRoot",
+    "pass": true,
+    "detail": ""
+   },
+   {
+    "check": "nested:00-root/BodyRig",
+    "pass": true,
+    "detail": ""
+   },
+   {
+    "check": "nested:00-root/HeadRoot",
+    "pass": true,
+    "detail": ""
+   },
+   {
+    "check": "nested:00-root/FaceMask",
+    "pass": true,
+    "detail": ""
+   },
+   {
+    "check": "media_none_blocklisted",
+    "pass": true,
+    "detail": "221 media"
+   },
+   {
+    "check": "fla_zip_crc_and_entries_equal_xfl",
+    "pass": true,
+    "detail": "zip=243 xfl=243 bad=None"
+   }
+  ],
+  "sign": "\u2014 Muse Cape (complete rig lane C)"
+ },
+ "proof": {
+  "recomposite": "proof/export/fla-recomposite-proof.png",
+  "pivots_sample": [
+   "pole-top_p+90",
+   "y326.25 p+75",
+   "y303.75 p+60",
+   "y281.25 p+45",
+   "y258.75 p+30",
+   "y236.25 p+15",
+   "y213.75 p+0",
+   "y191.25 p-15",
+   "y168.75 p-30",
+   "y146.25 p-45",
+   "y123.75 p-60",
+   "y101.25 p-75"
+  ]
+ },
+ "sign": "\u2014 Muse Cape (complete rig lane C)"
+}

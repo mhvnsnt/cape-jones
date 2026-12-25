@@ -1,0 +1,85 @@
+{
+ "animate_verified": false,
+ "note": "XFL schema-structure/zip/hash validation only; never claim Animate-verified from this.",
+ "structural_pass": true,
+ "checks_pass": 14,
+ "checks_total": 14,
+ "checks": [
+  {
+   "check": "adobe_animate_available",
+   "pass": false,
+   "detail": "which animate -> None; Linux VM. NOT Animate-verified; first Animate open owed (golden law 13)."
+  },
+  {
+   "check": "domdocument_ns_canvas",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "includes_exist",
+   "pass": true,
+   "detail": "20"
+  },
+  {
+   "check": "symbol_refs_resolve",
+   "pass": true,
+   "detail": "18 refs unresolved=[]"
+  },
+  {
+   "check": "bitmap_refs_declared_and_exist",
+   "pass": true,
+   "detail": "221 refs 221 declared"
+  },
+  {
+   "check": "eyes_37_default_blank_first",
+   "pass": true,
+   "detail": "['default-blank', 'pupils-center']"
+  },
+  {
+   "check": "mouths_144",
+   "pass": true,
+   "detail": "['stern-default', 'open']"
+  },
+  {
+   "check": "brows_16_neutral_first",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "cape_cycle_12",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "nested:00-root/CharacterRoot",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "nested:00-root/BodyRig",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "nested:00-root/HeadRoot",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "nested:00-root/FaceMask",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "media_none_blocklisted",
+   "pass": true,
+   "detail": "221 media"
+  },
+  {
+   "check": "fla_zip_crc_and_entries_equal_xfl",
+   "pass": true,
+   "detail": "zip=243 xfl=243 bad=None"
+  }
+ ],
+ "sign": "\u2014 Muse Cape (complete rig lane C)"
+}

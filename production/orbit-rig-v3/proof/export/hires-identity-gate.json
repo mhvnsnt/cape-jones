@@ -1,0 +1,84 @@
+{
+ "candidate_existing": "master-hires/head-front-hires-candidate.png (reused, not copied, NOT promoted)",
+ "master": {
+  "size": [
+   450,
+   222
+  ],
+  "alpha_bbox": [
+   4,
+   4,
+   446,
+   218
+  ],
+  "eye_white_L": [
+   206.4,
+   95.6
+  ],
+  "eye_white_R": [
+   267.3,
+   95.7
+  ],
+  "laplacian_variance": 519.2,
+  "sha256": "a4bd5d4e2006fa214921fa83b0f3345088bc41bf877957b696af2d146cbce3a7"
+ },
+ "candidate": {
+  "size": [
+   1800,
+   888
+  ],
+  "alpha_bbox": [
+   16,
+   16,
+   1784,
+   872
+  ],
+  "eye_white_L": [
+   793.4,
+   385.5
+  ],
+  "eye_white_R": [
+   1053.0,
+   384.9
+  ],
+  "laplacian_variance": 1789.1,
+  "sha256": "e59788e627c5a36496dcaea25503a75095e6ab637df27ec67325ac00879a3576"
+ },
+ "drift_native_px": {
+  "L": [
+   -8.05,
+   0.78
+  ],
+  "R": [
+   -4.05,
+   0.52
+  ]
+ },
+ "checks": [
+  {
+   "check": "candidate_4x_native_1800x888_vs_450x222",
+   "pass": true
+  },
+  {
+   "check": "candidate_not_blocklisted",
+   "pass": true
+  },
+  {
+   "check": "sharper_than_native",
+   "pass": true,
+   "detail": "1789.1 vs 519.2"
+  },
+  {
+   "check": "eye_centroid_drift_le_10px_native",
+   "pass": true,
+   "detail": "{'L': [-8.05, 0.78], 'R': [-4.05, 0.52]}"
+  },
+  {
+   "check": "master_hash_unchanged",
+   "pass": true
+  }
+ ],
+ "gate_pass": true,
+ "honest": "gate PASS != owner approval; verdict owed",
+ "sign": "\u2014 Muse Cape (complete rig lane C)"
+}

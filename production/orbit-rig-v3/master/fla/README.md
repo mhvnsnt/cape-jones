@@ -13,4 +13,9 @@ CharacterRoot timeline layers = draw_order_rest with LAYERING-LAWS depths in nam
 assets/pieces-limb-isolated + assets/banks if the XFL needs regeneration.
 Cycles/IK/cape/lip-sync data: assets/puppet-systems/cycles.json,
 assets/puppet/{ik,cape-deformer,cycles,lipsync}.js, godot/ik_cape.gd.
-— Muse Cape
+Lane C Dec 25 (reuse existing, missing only): nested
+00-root/CharacterRoot>BodyRig/HeadRoot>FaceMask>eyes/mouths/brows added,
+DOMBitmapItem media declarations added, .fla rezipped, JSFL builder
+completed. Adobe Animate still not available on VM — NOT Animate-verified.
+Inventory/validation: fla-master/INVENTORY.json, proof/export/.
+— Muse Cape (complete rig lane C)
