@@ -1,0 +1,33 @@
+{
+ "pupil_px_filled_per_direction": {
+  "front": 48,
+  "3q-front-right": 12,
+  "side-right": "edge-fill patch applied",
+  "3q-back-right": 0,
+  "back": 0,
+  "3q-back-left": 0,
+  "side-left": "edge-fill patch applied",
+  "3q-front-left": 12
+ },
+ "frames": 480,
+ "fps": 24,
+ "directions": [
+  "front",
+  "3q-front-right",
+  "side-right",
+  "3q-back-right",
+  "back",
+  "3q-back-left",
+  "side-left",
+  "3q-front-left"
+ ],
+ "actions_per_direction": [
+  "idle",
+  "walk",
+  "fight punch/kick"
+ ],
+ "rig": "articulated FK pieces, sensed prox/dist pivots (rig-pivots.json), arms-front z, cape top on back dirs",
+ "border_alpha": 0,
+ "status": "no-pupils NOT APPROVED pending verdict; pupils version APPROVED perfect owner Dec20 20:23 CST",
+ "cape_ghost_stripped_from_limb_pieces": true
+}
