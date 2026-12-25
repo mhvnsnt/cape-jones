@@ -1,0 +1,15 @@
+BROTHERMAN Rig Jones 3 round 4: flex arms, open hands, grab hands
+
+Flex upper-arm/forearm swaps both sides warped from the accepted cut
+pieces in the double-bicep pose (bicep peak, forearm belly, concept ink),
+open/grab hand swaps both sides (brotheman-v2 reference shapes, fist
+concept skin/ink), same pivots/parents/planes. No source drawing exists
+for these in the concepts; built from the cut pieces, labelled as such.
+
+Gate floors raised (check_rig_v3.py + APPROVED-FLOOR.json round 4): each
+swap one solid clean-alpha shape, 0 border alpha (no square crop/window),
+alpha covers its pivot, open reach 227px, grab 177px, assembled flex
+pose 0px loose bits (unswapped 238px).
+
+Proof: renders/brotherman-rj3-flex-laugh-grab.mp4 (6.5s assembled flex ->
+laugh open hands -> grab claw -> flex) + proof sheet, eye-checked.

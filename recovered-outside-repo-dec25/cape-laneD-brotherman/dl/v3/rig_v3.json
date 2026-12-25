@@ -1,0 +1,527 @@
+{
+ "source": "../brotherman/brotherman-v3-exact-bald-top.webp",
+ "source_sha256": "8879ad707b12abbe50135083e3892388878bc4835a5686d2d4885139c12c4c04",
+ "source_fixes": [
+  {
+   "name": "horseshoe mustache plate repainted as hair",
+   "module": "mustache_v3.py",
+   "pixels": 6245,
+   "mask": "work/mustache_region.png",
+   "owner": "2026-12-18 11:23 CT"
+  }
+ ],
+ "canvas": [
+  1120,
+  2240
+ ],
+ "units": "concept px",
+ "joints": {
+  "neck": [
+   542,
+   548
+  ],
+  "shoulder_R": [
+   265,
+   645
+  ],
+  "shoulder_L": [
+   850,
+   640
+  ],
+  "elbow_R": [
+   165,
+   862
+  ],
+  "elbow_L": [
+   960,
+   858
+  ],
+  "wrist_R": [
+   262,
+   1035
+  ],
+  "wrist_L": [
+   858,
+   1030
+  ],
+  "waist": [
+   545,
+   1010
+  ],
+  "hip_R": [
+   418,
+   1195
+  ],
+  "hip_L": [
+   660,
+   1190
+  ],
+  "knee_R": [
+   420,
+   1592
+  ],
+  "knee_L": [
+   718,
+   1572
+  ],
+  "ankle_R": [
+   432,
+   1975
+  ],
+  "ankle_L": [
+   768,
+   1995
+  ]
+ },
+ "ball_radius": {
+  "shoulder": 92,
+  "elbow": 84,
+  "hip": 108,
+  "knee": 64,
+  "ankle": 62
+ },
+ "pieces": {
+  "ThighR": {
+   "file": "parts/ThighR.png",
+   "offset": [
+    310,
+    1102
+   ],
+   "pivot": [
+    418,
+    1195
+   ],
+   "parent": "Pelvis",
+   "z": 0,
+   "own_pixels": 82228
+  },
+  "ShinR": {
+   "file": "parts/ShinR.png",
+   "offset": [
+    301,
+    1528
+   ],
+   "pivot": [
+    420,
+    1592
+   ],
+   "parent": "ThighR",
+   "z": 1,
+   "own_pixels": 58229
+  },
+  "FootR": {
+   "file": "parts/FootR.png",
+   "offset": [
+    205,
+    1913
+   ],
+   "pivot": [
+    432,
+    1975
+   ],
+   "parent": "ShinR",
+   "z": 2,
+   "own_pixels": 31012
+  },
+  "ThighL": {
+   "file": "parts/ThighL.png",
+   "offset": [
+    528,
+    1099
+   ],
+   "pivot": [
+    660,
+    1190
+   ],
+   "parent": "Pelvis",
+   "z": 3,
+   "own_pixels": 92433
+  },
+  "ShinL": {
+   "file": "parts/ShinL.png",
+   "offset": [
+    653,
+    1508
+   ],
+   "pivot": [
+    718,
+    1572
+   ],
+   "parent": "ThighL",
+   "z": 4,
+   "own_pixels": 64382
+  },
+  "FootL": {
+   "file": "parts/FootL.png",
+   "offset": [
+    733,
+    1933
+   ],
+   "pivot": [
+    768,
+    1995
+   ],
+   "parent": "ShinL",
+   "z": 5,
+   "own_pixels": 28071
+  },
+  "Torso": {
+   "file": "parts/Torso.png",
+   "offset": [
+    286,
+    455
+   ],
+   "pivot": [
+    545,
+    1010
+   ],
+   "parent": "Pelvis",
+   "z": 6,
+   "own_pixels": 186497
+  },
+  "Pelvis": {
+   "file": "parts/Pelvis.png",
+   "offset": [
+    318,
+    993
+   ],
+   "pivot": [
+    545,
+    1010
+   ],
+   "parent": null,
+   "z": 7,
+   "own_pixels": 41174
+  },
+  "UpperArmR": {
+   "file": "parts/UpperArmR.png",
+   "offset": [
+    125,
+    563
+   ],
+   "pivot": [
+    265,
+    645
+   ],
+   "parent": "Torso",
+   "z": 8,
+   "own_pixels": 32083
+  },
+  "ForearmR": {
+   "file": "parts/ForearmR.png",
+   "offset": [
+    80,
+    778
+   ],
+   "pivot": [
+    165,
+    862
+   ],
+   "parent": "UpperArmR",
+   "z": 9,
+   "own_pixels": 40135
+  },
+  "HandR": {
+   "file": "parts/HandR.png",
+   "offset": [
+    241,
+    994
+   ],
+   "pivot": [
+    262,
+    1035
+   ],
+   "parent": "ForearmR",
+   "z": 10,
+   "own_pixels": 14184
+  },
+  "UpperArmL": {
+   "file": "parts/UpperArmL.png",
+   "offset": [
+    715,
+    541
+   ],
+   "pivot": [
+    850,
+    640
+   ],
+   "parent": "Torso",
+   "z": 11,
+   "own_pixels": 57450
+  },
+  "ForearmL": {
+   "file": "parts/ForearmL.png",
+   "offset": [
+    719,
+    774
+   ],
+   "pivot": [
+    960,
+    858
+   ],
+   "parent": "UpperArmL",
+   "z": 12,
+   "own_pixels": 49162
+  },
+  "HandL": {
+   "file": "parts/HandL.png",
+   "offset": [
+    670,
+    993
+   ],
+   "pivot": [
+    858,
+    1030
+   ],
+   "parent": "ForearmL",
+   "z": 13,
+   "own_pixels": 18908
+  },
+  "Head": {
+   "file": "parts/Head.png",
+   "offset": [
+    388,
+    194
+   ],
+   "pivot": [
+    542,
+    548
+   ],
+   "parent": "Torso",
+   "z": 14,
+   "own_pixels": 115163
+  }
+ },
+ "underlap": {
+  "Torso": [
+   {
+    "name": "torso under deltoid R",
+    "pixels": 4367
+   },
+   {
+    "name": "tank side under fist R",
+    "pixels": 1945
+   },
+   {
+    "name": "torso under deltoid L",
+    "pixels": 12281
+   },
+   {
+    "name": "tank side under fist L",
+    "pixels": 2424
+   },
+   {
+    "name": "tank under belt",
+    "pixels": 14295
+   },
+   {
+    "name": "neck behind jaw",
+    "pixels": 15732
+   }
+  ],
+  "Pelvis": [
+   {
+    "name": "belt end under fist R",
+    "pixels": 3242
+   },
+   {
+    "name": "belt end under fist L",
+    "pixels": 9841
+   },
+   {
+    "name": "hip under fist R",
+    "pixels": 2085
+   },
+   {
+    "name": "hip under fist L",
+    "pixels": 4081
+   }
+  ],
+  "ThighR": [
+   {
+    "name": "thigh top under pelvis R",
+    "pixels": 5241
+   }
+  ],
+  "ThighL": [
+   {
+    "name": "thigh top under pelvis L",
+    "pixels": 10372
+   }
+  ],
+  "UpperArmR": [
+   {
+    "name": "inked inner arm edge R",
+    "pixels": 179
+   }
+  ],
+  "UpperArmL": [
+   {
+    "name": "inked inner arm edge L",
+    "pixels": 199
+   }
+  ]
+ },
+ "swaps": {
+  "HandL_point": {
+   "piece": "HandL",
+   "file": "swaps/HandL_point.png",
+   "offset": [
+    743,
+    1014
+   ],
+   "source": "../brotherman/brotherman-v4-cape-jones-correct.webp",
+   "source_sha256": "1d181cfb2b033b3ce66a140be361592a7f890ea487905327402bbce2bd2210b3",
+   "turn_deg": 142.2,
+   "scale": 1.42
+  },
+  "Head_fullhair": {
+   "piece": "Head",
+   "file": "swaps/Head_fullhair.png",
+   "offset": [
+    358,
+    163
+   ],
+   "source": "../brotherman/brotherman-v3-no-bandana-full-hair.webp",
+   "source_sha256": "7f33c58726ead15a8cbcad7566b323c51b555c9d99bf44db46bec6c5837f8540",
+   "scale": 1.0065,
+   "turn_deg": 0.9,
+   "landmarks": {
+    "irises+teeth src": [
+     [
+      493.3999938964844,
+      350.29998779296875
+     ],
+     [
+      580.0,
+      339.79998779296875
+     ],
+     [
+      546.0,
+      431.0
+     ]
+    ],
+    "rig": [
+     [
+      492.70001220703125,
+      347.20001220703125
+     ],
+     [
+      580.0,
+      338.0
+     ],
+     [
+      543.0,
+      431.0
+     ]
+    ]
+   }
+  },
+  "Head_bandana": {
+   "piece": "Head",
+   "file": "swaps/Head_bandana.png",
+   "offset": [
+    324,
+    172
+   ],
+   "kind": "accessory over the rig head",
+   "source": "../brotherman/brotherman-v3-pink-bandana.webp",
+   "source_sha256": "c79d50e5e1e9655ff479472d772ef6f789fde8b4fc0d0f0b40fdae3bbff52822",
+   "fit": {
+    "scale": 1.12,
+    "dx": 42,
+    "dy": -18,
+    "turn": -8.0
+   },
+   "cloth_px": 26064
+  },
+  "UpperArmL_flex": {
+   "piece": "UpperArmL",
+   "file": "swaps/UpperArmL_flex.png",
+   "offset": [
+    714,
+    538
+   ],
+   "source": "parts/UpperArmL.png warped in the flex pose (make_flex_swaps_v3.py), no flex drawing in the concepts",
+   "flex_pose_deg": -82,
+   "turn_deg": -55.2
+  },
+  "ForearmL_flex": {
+   "piece": "ForearmL",
+   "file": "swaps/ForearmL_flex.png",
+   "offset": [
+    783,
+    770
+   ],
+   "source": "parts/ForearmL.png warped in the flex pose (make_flex_swaps_v3.py), no flex drawing in the concepts",
+   "flex_pose_deg": 165,
+   "turn_deg": 134.3
+  },
+  "HandL_open": {
+   "piece": "HandL",
+   "file": "swaps/HandL_open.png",
+   "offset": [
+    706,
+    978
+   ],
+   "source": "brotheman-v2 Hand_Open reference shape; skin/ink from parts/HandL.png (make_flex_swaps_v3.py)",
+   "turn_deg": 210.7,
+   "scale": 0.6
+  },
+  "HandL_grab": {
+   "piece": "HandL",
+   "file": "swaps/HandL_grab.png",
+   "offset": [
+    720,
+    977
+   ],
+   "source": "brotheman-v2 Hand_Open reference shape; skin/ink from parts/HandL.png (make_flex_swaps_v3.py)",
+   "turn_deg": 210.7,
+   "scale": 0.6
+  },
+  "UpperArmR_flex": {
+   "piece": "UpperArmR",
+   "file": "swaps/UpperArmR_flex.png",
+   "offset": [
+    96,
+    559
+   ],
+   "source": "parts/UpperArmR.png warped in the flex pose (make_flex_swaps_v3.py), no flex drawing in the concepts",
+   "flex_pose_deg": 82,
+   "turn_deg": 57.3
+  },
+  "ForearmR_flex": {
+   "piece": "ForearmR",
+   "file": "swaps/ForearmR_flex.png",
+   "offset": [
+    74,
+    774
+   ],
+   "source": "parts/ForearmR.png warped in the flex pose (make_flex_swaps_v3.py), no flex drawing in the concepts",
+   "flex_pose_deg": -165,
+   "turn_deg": -135.7
+  },
+  "HandR_open": {
+   "piece": "HandR",
+   "file": "swaps/HandR_open.png",
+   "offset": [
+    210,
+    984
+   ],
+   "source": "brotheman-v2 Hand_Open reference shape; skin/ink from parts/HandR.png (make_flex_swaps_v3.py)",
+   "turn_deg": 150.7,
+   "scale": 0.6
+  },
+  "HandR_grab": {
+   "piece": "HandR",
+   "file": "swaps/HandR_grab.png",
+   "offset": [
+    207,
+    982
+   ],
+   "source": "brotheman-v2 Hand_Open reference shape; skin/ink from parts/HandR.png (make_flex_swaps_v3.py)",
+   "turn_deg": 150.7,
+   "scale": 0.6
+  }
+ }
+}

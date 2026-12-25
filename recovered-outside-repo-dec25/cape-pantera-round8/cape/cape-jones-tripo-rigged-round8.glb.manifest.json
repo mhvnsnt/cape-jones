@@ -1,0 +1,19 @@
+{
+  "original": "cape-jones-tripo-rigged-round8.glb",
+  "size": 46112968,
+  "sha256": "50271e7655b09fb690c4ab9ad4ee7cf1e958d5ec917fd6376e40872acc9f32ce",
+  "chunk_bytes": 25000000,
+  "parts": [
+    {
+      "file": "cape-jones-tripo-rigged-round8.glb.part00",
+      "size": 25000000,
+      "sha256": "282c699ffa927346794760ff03f1731ce7659180ab19c0dc4a53be1dcac190b7"
+    },
+    {
+      "file": "cape-jones-tripo-rigged-round8.glb.part01",
+      "size": 21112968,
+      "sha256": "88d23e3bbd8f99bff6596b75cf94c125ee6b22787eac14b612f779150b40c5ed"
+    }
+  ],
+  "reassemble": "cat cape-jones-tripo-rigged-round8.glb.part* > cape-jones-tripo-rigged-round8.glb"
+}
