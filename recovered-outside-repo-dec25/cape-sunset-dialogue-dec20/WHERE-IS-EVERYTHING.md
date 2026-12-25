@@ -1,0 +1,72 @@
+# WHERE IS EVERYTHING — Cape Jones repo index (verified 2026-12-20)
+
+Owner Dec 20 12:43 CST: agents keep saying the work is not in the repo.
+It IS in the repo, on `main` of `mhvnsnt/cape-jones`. Verified path by path
+via the GitHub contents/commits API on 2026-12-20 ~18:45 UTC, main head at
+verification `c4cde47d416b` (head moves as lanes land; paths below are stable).
+
+## Why agents could not find it
+1. The repo tree is huge: a recursive tree listing truncates at 53,973
+   entries, so "list everything and grep" silently misses paths.
+   Use the exact paths below with the contents API, not a full-tree scan.
+2. Big videos are chunked: `*.mp4.part-aa`, `*.mp4.part-ab`.
+   Reassemble: `cat file.mp4.part-* > file.mp4` then play. Searching for
+   `.mp4` alone misses the cold open.
+3. Naming: the episode is **Immortal Qombat** (Q), not Mortal Kombat.
+   BROTHERMAN rig lives under `production/2d-parking-lot/`, dancers under
+   the cold-open folder, AfroBeatz/Jerome under `production/characters/`.
+
+## Cuts and scenes (exact paths on main)
+| Work | Path | Status | Last-touch commit |
+|---|---|---|---|
+| Cold open approved base v6 (chunked mp4 + PROCESS/README/SHA256) | `production/cold-open-pensive-window/scene-upgraded-v6/` | APPROVED base | `802c514e314f` |
+| Cold open title-card fade cut (chunked mp4) | `production/cold-open-pensive-window/scene-titlecard-fade/` | pending verdict | `860dda38a29c` |
+| Cold open scene/rigs/tools root | `production/cold-open-pensive-window/` (SCENE.md, tools/render_cold_open.py, tools/cj_sit_rig.py) | — | — |
+| Ep1 Immortal Qombat shooting script | `docs/story/EP01-IMMORTAL-QOMBAT-SHOOTING-SCRIPT.md` | — | `16b8188d3b50` |
+| Ep1 title card (4k png + anim mp4 + maker) | `docs/story/ep01-title-card/` | — | `16b8188d3b50` |
+| Immortal Kombat correct-cuts inventory + disapproved v4 label | `production/immortal-kombat-correct-cuts-20261220/` | inventory | `2dbd839db916` |
+| Ep1 2D rough cut v1 + report | `production/ep01-2d/` | rough | — |
+| Sunset Punch improved rigs/cards (90s mp4, CJ-01..30 cards) | `sunset-punch-improved-20261220/` | pending verdict | `d78ab1d2754e` |
+| BROTHERMAN introduces AfroBeatz v5 (mp4) | `production/scenes/afrobeatz-intro-v5/` | APPROVED Dec 20 12:56 CST | `f5cae500a6d2` |
+| BROTHERMAN introduces AfroBeatz v4 (mp4, test clip) | `production/scenes/afrobeatz-intro-v4/` | SUPERSEDED by v5 | `f52fbf6d5980` |
+| BROTHERMAN "this used to be me" scene + locked voice weights chunks | `production/2d-parking-lot/brotherman-fla/photo-gag-this-used-to-be-me/` | APPROVED scene+voice | `c985eb60d7e7` |
+
+## Rigs (exact paths on main)
+| Character | Path | Status | Last-touch commit |
+|---|---|---|---|
+| BROTHERMAN v16 | `production/2d-parking-lot/brotherman-fla/full-gp-v16/` | APPROVED Dec 20 12:56 CST, use only | `bae5cf2aa5c8` |
+| BROTHERMAN v15 | `production/2d-parking-lot/brotherman-fla/full-gp-v15/` | SUPERSEDED by v16 | `d4977f54a1e4` |
+| AfroBeatz v7 (wrist-flush; face v5 form exact) | `production/characters/afrobeatz/rig-v7/` | APPROVED Dec 20 12:56 CST, use only | `1a48af312270` |
+| AfroBeatz v5 (approved clean form, face APPROVED PERFECT) | `production/characters/afrobeatz/rig-v5/` | APPROVED face/form | `4e5bb3c1e39d` |
+| Jerome v3 no-crop (wrist standard) | `production/characters/jerome/rig-v3/` | pending verdict | `9a22561a62ee` |
+| Sable (eye fix + elbow/forearm-behind-bicep at rig source) | `production/cold-open-pensive-window/rigs-golden/sable/rig.py` | APPROVED only rig Dec 20 12:44 CST | `c4cde47d416b` |
+| Velvet golden | `production/cold-open-pensive-window/rigs-golden/velvet/` | APPROVED PERFECT | `c4072011a6c6` |
+| Roxie golden | `production/cold-open-pensive-window/rigs-golden/roxie/` | APPROVED PERFECT | `ef41a98a03eb` |
+| Jones 2D sitting rig | `production/cold-open-pensive-window/tools/cj_sit_rig.py` | APPROVED rig | — |
+| Pantera 3D show rig rounds | `characters/pantera/show-rig/` | round8 | — |
+
+## Music / voice
+| Work | Path | Status | Last-touch commit |
+|---|---|---|---|
+| Took All My Hoes mixes + voice registry (draft kept; Pop Smoke/RZA zones REJECTED) | `production/music/took-all-my-hoes/` | draft kept | `35cb0145f5ad` |
+| Three Girls Dancing (cold-open track) | `production/music/three-girls-dancing/` | saved | `b67240dbaa45` |
+
+## Standards, gates, handoffs
+- `AGENT-PING.md` (last-touch `bcc4736ba4e5`), `docs/HANDOFF-PICKUP-DEC20.md`
+  (`c4cde47d416b`): pick up existing work, no new-direction drafts.
+- `docs/RIG-APPROVAL-STATUS-DEC20.md`, `docs/UNIVERSAL-RIG-GATE.md`,
+  `docs/PERMANENT-LOCK-METHOD.md`, `tools/rig/permanent_lock_gate.py`,
+  `docs/NO-CROP-WINDOW-LAW.md`, `docs/PERFECT-FIRST-VERSION-RIG-STANDARD.md`
+  (also inside BROTHERMAN v15/v16 folders).
+
+## Genuinely missing / in flight at verification (honest list)
+- `build_scene_v6.py` / `build_scene_v8.py`: referenced in
+  `scene-upgraded-v6/PROCESS.md` and `scene-upgraded-v8/` docs but NOT in
+  repo. Cold-open v6 frames cannot regenerate exact until the builder is
+  landed or rebuilt. The v6 video itself IS in repo (chunked, above).
+- Everything else named by the owner Dec 20 12:43 CST — cold open, Mortal/
+  Immortal Kombat episode material, Jerome, BROTHERMAN, AfroBeatz rigs,
+  cuts and little scenes — verified present on `main` at the paths above.
+
+Rule: before saying work is missing, check the exact path above via the
+contents API. A truncated tree listing is not proof of absence.

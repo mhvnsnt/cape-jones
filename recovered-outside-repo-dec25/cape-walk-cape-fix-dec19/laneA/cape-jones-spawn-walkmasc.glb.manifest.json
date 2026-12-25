@@ -1,0 +1,19 @@
+{
+  "original": "cape-jones-spawn-walkmasc.glb",
+  "size": 47357248,
+  "sha256": "aad6064e575fb0f5a827be30482c7a7adcbc227738fadcc7871376b009e981f5",
+  "chunk_bytes": 25000000,
+  "parts": [
+    {
+      "file": "cape-jones-spawn-walkmasc.glb.part00",
+      "size": 25000000,
+      "sha256": "7a5d2bb87f5906d87fcb3e14a603873934c0fce54742185acad75ef45e71cbc5"
+    },
+    {
+      "file": "cape-jones-spawn-walkmasc.glb.part01",
+      "size": 22357248,
+      "sha256": "d39e72e98dbf4e9394d732446580e163300c4aa6ba5ca699de41397eab0d5d4b"
+    }
+  ],
+  "reassemble": "cat cape-jones-spawn-walkmasc.glb.part* > cape-jones-spawn-walkmasc.glb"
+}

@@ -1,0 +1,9 @@
+Wave 2b: next Tekken cast bank dncrotsm.arc + decoded move data + Pantera proof
+
+Next cast bank after Pantera/King (kin+common); asa already held in
+fight/alisa-source. dnc = dance/idol movement for the dancers, byte-exact
+from held game-reverse-engineering extraction (sha256 59fabb27...).
+Move decode: 2,183/2,183 resolved, 0 errors (own 514/common 1,527/inline 142;
+attacks 389/389); own-bank census 715 clips (592 0x64 + 123 0xC8).
+Proof: clips 129/586/34 baked onto Pantera classic V6 GLB, eye-checked video
+in production/animation/banks/proof-dnc/. Manifest with sha256 per file.

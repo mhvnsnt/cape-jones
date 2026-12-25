@@ -1,0 +1,22 @@
+{
+ "glb": "cape-jones-spawn-walkmasc.glb",
+ "bytes": 47357248,
+ "sha256": "aad6064e575fb0f5a827be30482c7a7adcbc227738fadcc7871376b009e981f5",
+ "source_glb": "cape-spawn-walk-fix-dec19/out/cape-jones-spawn-walkfix.glb",
+ "new_clips": [
+  "walk_default_masc",
+  "idle_default_masc"
+ ],
+ "aliases_repointed": {
+  "walk": "walk_default_masc",
+  "idle": "idle_default_masc"
+ },
+ "kept": [
+  "campy_hunched_walk",
+  "campy_walk",
+  "walk_default_ik",
+  "idle_default_ik"
+ ],
+ "gate": "gate_results.json PASS",
+ "landed_to_github": false
+}

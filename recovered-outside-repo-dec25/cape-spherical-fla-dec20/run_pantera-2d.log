@@ -1,0 +1,48 @@
+load /home/hatch/.cache/rtmlib/hub/checkpoints/yolox_tiny_8xb8-300e_humanart-6f3252f9.onnx with onnxruntime backend
+[0;93m2026-12-21 03:34:24.011326594 [W:onnxruntime:, graph.cc:5809 CleanUnusedInitializersAndNodeArgs] Removing initializer '1462'. It is not used by any node and should be removed from the model.[m
+[0;93m2026-12-21 03:34:24.011471812 [W:onnxruntime:, graph.cc:5809 CleanUnusedInitializersAndNodeArgs] Removing initializer '1470'. It is not used by any node and should be removed from the model.[m
+[0;93m2026-12-21 03:34:24.011502708 [W:onnxruntime:, graph.cc:5809 CleanUnusedInitializersAndNodeArgs] Removing initializer '1467'. It is not used by any node and should be removed from the model.[m
+load /home/hatch/.cache/rtmlib/hub/checkpoints/rtmw-dw-l-m_simcc-cocktail14_270e-256x192_20231122.onnx with onnxruntime backend
+pantera-2d cell04-top-down-back-right-corner OK 0 pieces 15 registered 6 /40
+pantera-2d cell05-top-down-back OK 0 pieces 15 registered 7 /40
+pantera-2d cell06-top-down-back-left-corner OK 0 pieces 15 registered 8 /40
+pantera-2d cell07-top-down-left-side OK 0 pieces 15 registered 9 /40
+pantera-2d cell08-top-down-front-left-corner OK 0 pieces 15 registered 10 /40
+pantera-2d cell09-high-front FAIL reassembly 28 pieces 14 registered 11 /40
+pantera-2d cell10-high-front-right-corner OK 0 pieces 15 registered 12 /40
+pantera-2d cell11-high-right-side OK 0 pieces 15 registered 13 /40
+pantera-2d cell12-high-back-right-corner OK 0 pieces 15 registered 14 /40
+pantera-2d cell13-high-back OK 0 pieces 15 registered 15 /40
+pantera-2d cell14-high-back-left-corner OK 0 pieces 15 registered 16 /40
+pantera-2d cell15-high-left-side OK 0 pieces 15 registered 17 /40
+pantera-2d cell16-high-front-left-corner OK 0 pieces 15 registered 18 /40
+pantera-2d cell18-level-front-right-corner OK 0 pieces 15 registered 19 /40
+pantera-2d cell20-level-back-right-corner OK 0 pieces 15 registered 20 /40
+pantera-2d cell21-level-back OK 0 pieces 15 registered 21 /40
+pantera-2d cell22-level-back-left-corner OK 0 pieces 15 registered 22 /40
+pantera-2d cell23-level-left-side OK 0 pieces 15 registered 23 /40
+pantera-2d cell24-level-front-left-corner OK 0 pieces 15 registered 24 /40
+object repr     : OSError(122, 'Disk quota exceeded')
+lost sys.stderr
+load /home/hatch/.cache/rtmlib/hub/checkpoints/yolox_tiny_8xb8-300e_humanart-6f3252f9.onnx with onnxruntime backend
+[0;93m2026-12-21 03:53:55.399222876 [W:onnxruntime:, graph.cc:5809 CleanUnusedInitializersAndNodeArgs] Removing initializer '1462'. It is not used by any node and should be removed from the model.[m
+[0;93m2026-12-21 03:53:55.399319501 [W:onnxruntime:, graph.cc:5809 CleanUnusedInitializersAndNodeArgs] Removing initializer '1470'. It is not used by any node and should be removed from the model.[m
+[0;93m2026-12-21 03:53:55.399341605 [W:onnxruntime:, graph.cc:5809 CleanUnusedInitializersAndNodeArgs] Removing initializer '1467'. It is not used by any node and should be removed from the model.[m
+load /home/hatch/.cache/rtmlib/hub/checkpoints/rtmw-dw-l-m_simcc-cocktail14_270e-256x192_20231122.onnx with onnxruntime backend
+pantera-2d cell25-low-front OK 0 pieces 15 registered 25 /40
+pantera-2d cell26-low-front-right-corner OK 0 pieces 15 registered 26 /40
+pantera-2d cell27-low-right-side OK 0 pieces 15 registered 27 /40
+pantera-2d cell28-low-back-right-corner OK 0 pieces 15 registered 28 /40
+pantera-2d cell29-low-back OK 0 pieces 15 registered 29 /40
+pantera-2d cell30-low-back-left-corner OK 0 pieces 15 registered 30 /40
+pantera-2d cell31-low-left-side OK 0 pieces 15 registered 31 /40
+pantera-2d cell32-low-front-left-corner OK 0 pieces 15 registered 32 /40
+pantera-2d cell33-bottom-up-front OK 0 pieces 15 registered 33 /40
+pantera-2d cell34-bottom-up-front-right-corner OK 0 pieces 15 registered 34 /40
+pantera-2d cell35-bottom-up-right-side OK 0 pieces 15 registered 35 /40
+pantera-2d cell36-bottom-up-back-right-corner OK 0 pieces 15 registered 36 /40
+pantera-2d cell37-bottom-up-back OK 0 pieces 15 registered 37 /40
+pantera-2d cell38-bottom-up-back-left-corner OK 0 pieces 15 registered 38 /40
+pantera-2d cell39-bottom-up-left-side OK 0 pieces 15 registered 39 /40
+pantera-2d cell40-bottom-up-front-left-corner OK 0 pieces 15 registered 40 /40
+ALL REGISTERED

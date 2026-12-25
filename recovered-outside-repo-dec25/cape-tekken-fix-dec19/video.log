@@ -1,0 +1,20 @@
+05:06:39 | INFO: Data are loaded, start creating Blender stuff
+05:06:39 | INFO: glTF import finished in 0.31s
+ARM Character bones ['Hips', 'LeftUpLeg', 'LeftLeg', 'LeftFoot', 'LeftToeBase', 'RightUpLeg', 'RightLeg', 'RightFoot', 'RightToeBase', 'Spine', 'Spine1', 'Spine2', 'cape_00_0', 'cape_00_1', 'cape_00_2', 'cape_00_3', 'cape_00_4', 'cape_00_5', 'cape_00_6', 'cape_00_7', 'cape_01_0', 'cape_01_1', 'cape_01_2', 'cape_01_3', 'cape_01_4', 'cape_01_5', 'cape_01_6', 'cape_01_7', 'cape_02_0', 'cape_02_1', 'cape_02_2', 'cape_02_3', 'cape_02_4', 'cape_02_5', 'cape_02_6', 'cape_02_7', 'cape_03_0', 'cape_03_1', 'cape_03_2', 'cape_03_3', 'cape_03_4', 'cape_03_5', 'cape_03_6', 'cape_03_7', 'cape_04_0', 'cape_04_1', 'cape_04_2', 'cape_04_3', 'cape_04_4', 'cape_04_5', 'cape_04_6', 'cape_04_7', 'cape_05_0', 'cape_05_1', 'cape_05_2', 'cape_05_3', 'cape_05_4', 'cape_05_5', 'cape_05_6', 'cape_05_7', 'cape_06_0', 'cape_06_1', 'cape_06_2', 'cape_06_3', 'cape_06_4', 'cape_06_5', 'cape_06_6', 'cape_06_7', 'cape_07_0', 'cape_07_1', 'cape_07_2', 'cape_07_3', 'cape_07_4', 'cape_07_5', 'cape_07_6', 'cape_07_7', 'cape_08_0', 'cape_08_1', 'cape_08_2', 'cape_08_3', 'cape_08_4', 'cape_08_5', 'cape_08_6', 'cape_08_7', 'cape_09_0', 'cape_09_1', 'cape_09_2', 'cape_09_3', 'cape_09_4', 'cape_09_5', 'cape_09_6', 'cape_09_7', 'cape_10_0', 'cape_10_1', 'cape_10_2', 'cape_10_3', 'cape_10_4', 'cape_10_5', 'cape_10_6', 'cape_10_7', 'LeftShoulder', 'LeftArm', 'LeftForeArm', 'LeftHand', 'LeftHandIndex1', 'LeftHandIndex2', 'LeftHandIndex3', 'LeftHandMiddle1', 'LeftHandMiddle2', 'LeftHandMiddle3', 'LeftHandPinky1', 'LeftHandPinky2', 'LeftHandRing1', 'LeftHandRing2', 'LeftHandRing3', 'LeftHandThumb1', 'LeftHandThumb2', 'LeftShoulderHelper', 'Neck', 'Head', 'Jaw', 'RightShoulder', 'RightArm', 'RightForeArm', 'RightHand', 'RightHandIndex1', 'RightHandIndex2', 'RightHandIndex3', 'RightHandMiddle1', 'RightHandMiddle2', 'RightHandMiddle3', 'RightHandPinky1', 'RightHandPinky2', 'RightHandRing1', 'RightHandRing2', 'RightHandRing3', 'RightHandThumb1', 'RightHandThumb2', 'RightHandThumb3', 'RightShoulderHelper']
+hips_rest [-0.0003800000122282654, 0.03905000165104866, 1.061310052871704] foot_z 0.1322202980518341
+RANGES {'dnc_kamae_stance': (1, 60), 'dnc_direct': (61, 122), 'dnc_intro': (123, 167)} total 167
+INFO Draco is available, use library at /home/hatch/workspace/tools/blender-5.3.1-linux-x64/lib/libbf_intern_draco_bridge.so
+INFO MeshOptimizer is available, use library at /home/hatch/workspace/tools/blender-5.3.1-linux-x64/lib/libbf_intern_meshopt_bridge.so
+05:06:47 | INFO: Starting glTF 2.0 export
+05:06:47 | INFO: Extracting primitive: Plane
+05:06:48 | INFO: Primitives created: 1
+05:07:11 | INFO: Finished glTF 2.0 export in 23.2881281375885 s
+Traceback (most recent call last):
+  File "/home/hatch/workspace/cape-tekken-fix-dec19/bake_cape.py", line 147, in <module>
+    scene.render.image_settings.file_format='FFMPEG'
+    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+TypeError: bpy_struct: item.attr = val: enum "FFMPEG" not found in ('AVIF', 'JPEG', 'OPEN_EXR', 'PNG', 'WEBP', 'BMP', 'CINEON', 'DPX', 'IRIS', 'JPEG2000', 'HDR', 'TARGA', 'TARGA_RAW', 'TIFF')
+
+Blender 5.3.1 (hash 6dba84d904e6 built 2026-12-08 01:31:17)
+
+Blender quit

@@ -1,0 +1,41 @@
+{
+  "name": "BROTHERMAN Introduces AfroBeatz v5",
+  "slug": "brotherman-introduces-afrobeatz",
+  "status": "approved",
+  "fps": 24,
+  "resolution": [
+    960,
+    1200
+  ],
+  "duration_s": 15.92,
+  "strips": [
+    {
+      "name": "Intro v5 approved",
+      "kind": "movie",
+      "channel": 2,
+      "start_s": 0,
+      "duration_s": 15.92,
+      "media": {
+        "repo_path": "production/scenes/afrobeatz-intro-v5/",
+        "local_hint": "~/workspace/cape-scene-afrobeatz-intro-v5-dec20/brotherman-introduces-afrobeatz-v5.mp4"
+      }
+    }
+  ],
+  "markers": [],
+  "rigs": [
+    {
+      "character": "BROTHERMAN",
+      "kind": "2d",
+      "repo_path": "production/2d-parking-lot/brotherman-fla/full-gp-v16/",
+      "notes": "v16 APPROVED; side v8 back-of-fist APPROVED; locked funny voice"
+    },
+    {
+      "character": "AfroBeatz",
+      "kind": "2d",
+      "repo_path": "production/characters/afrobeatz/rig-v7/",
+      "notes": "v7 APPROVED; katana chain consistency law"
+    }
+  ],
+  "notes": "Intro v5 APPROVED Dec 20 12:56. Saved as its own project so agents never mix it into Ep1.",
+  "verdict": "APPROVED (owner Dec 20 12:56 CST)"
+}

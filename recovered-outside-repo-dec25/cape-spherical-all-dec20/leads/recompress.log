@@ -1,0 +1,65 @@
+0 / 620
+50 / 620
+100 / 620
+150 / 620
+200 / 620
+250 / 620
+0 / 626
+50 / 626
+100 / 626
+150 / 626
+200 / 626
+250 / 626
+300 / 626
+350 / 626
+400 / 626
+450 / 626
+concurrent.futures.process._RemoteTraceback: 
+"""
+Traceback (most recent call last):
+  File "/usr/lib/python3.12/concurrent/futures/process.py", line 263, in _process_worker
+    r = call_item.fn(*call_item.args, **call_item.kwargs)
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/concurrent/futures/process.py", line 212, in _process_chunk
+    return [fn(*args) for args in chunk]
+            ^^^^^^^^^
+  File "/home/hatch/workspace/cape-spherical-all-dec20/leads/recompress.py", line 10, in job
+    if os.path.getsize(p)<400000: return p
+       ^^^^^^^^^^^^^^^^^^
+  File "<frozen genericpath>", line 62, in getsize
+FileNotFoundError: [Errno 2] No such file or directory: 'pieces/cape-jones/p30-high__3q-back-left__arm_left.png.tmp.png'
+"""
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "/home/hatch/workspace/cape-spherical-all-dec20/leads/recompress.py", line 17, in <module>
+    for i,_ in enumerate(ex.map(job,files,chunksize=4)):
+  File "/usr/lib/python3.12/concurrent/futures/process.py", line 642, in _chain_from_iterable_of_lists
+    for element in iterable:
+  File "/usr/lib/python3.12/concurrent/futures/_base.py", line 619, in result_iterator
+    yield _result_or_cancel(fs.pop())
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/concurrent/futures/_base.py", line 317, in _result_or_cancel
+    return fut.result(timeout)
+           ^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/concurrent/futures/_base.py", line 449, in result
+    return self.__get_result()
+           ^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/concurrent/futures/_base.py", line 401, in __get_result
+    raise self._exception
+FileNotFoundError: [Errno 2] No such file or directory: 'pieces/cape-jones/p30-high__3q-back-left__arm_left.png.tmp.png'
+0 / 620
+50 / 620
+100 / 620
+150 / 620
+200 / 620
+250 / 620
+300 / 620
+350 / 620
+400 / 620
+450 / 620
+500 / 620
+550 / 620
+600 / 620
+done 620
