@@ -1,0 +1,386 @@
+{
+ "name": "cape-jones-baked-rig",
+ "version": "2026-12-25",
+ "owner_approved_base": "Motorcycle Version 1 locked dance (2026-12-20) + approved-pieces production shot 2026-12-25",
+ "law": "GOLDEN-RIG-METHOD-LAW + BAND-SLICE BAN: drawn/bank clean-alpha pieces only; no partition/square/band-sliced pieces; raw alpha untouched; no crossfade; default eyes all-white no pupils",
+ "canvas": [
+  1100,
+  1500
+ ],
+ "scale": 0.95,
+ "centre_x": 550,
+ "baked": {
+  "pieces": {
+   "Arm_Back_Cap.png": {
+    "file": "pieces/Arm_Back_Cap.png",
+    "sha256": "c3487792eda7aa2cd3e257b154406aae73a36b05677e4f0d4248db584ed32dac",
+    "size": [
+     66,
+     66
+    ],
+    "mode": "RGBA"
+   },
+   "Arm_Back_Lower.png": {
+    "file": "pieces/Arm_Back_Lower.png",
+    "sha256": "3c5879cbb11353aab5e6f91ff4fea791e88b4f0c76f99a230dfba7733b10730e",
+    "size": [
+     158,
+     288
+    ],
+    "mode": "RGBA"
+   },
+   "Arm_Back_Upper.png": {
+    "file": "pieces/Arm_Back_Upper.png",
+    "sha256": "c2a21f32ef7d9c832a26b0522a6552d4ca01f000b53774d5e0a096fe1a2a67c3",
+    "size": [
+     158,
+     320
+    ],
+    "mode": "RGBA"
+   },
+   "Arm_Front_Cap.png": {
+    "file": "pieces/Arm_Front_Cap.png",
+    "sha256": "dbf8c99b38f6b6329796235c7ae02530da85e6907368ba86ccb8985d4a42ac68",
+    "size": [
+     66,
+     66
+    ],
+    "mode": "RGBA"
+   },
+   "Arm_Front_Lower.png": {
+    "file": "pieces/Arm_Front_Lower.png",
+    "sha256": "edfbd32179488d0635fd5b7ad5976cdde6fa921f4cfb1972ffdf06238ceb46ce",
+    "size": [
+     153,
+     289
+    ],
+    "mode": "RGBA"
+   },
+   "Arm_Front_Upper.png": {
+    "file": "pieces/Arm_Front_Upper.png",
+    "sha256": "891eb858ba0d2f5c57208d6a491f36d6bace937376494d0a1839beebd1f3c65c",
+    "size": [
+     153,
+     320
+    ],
+    "mode": "RGBA"
+   },
+   "Belt_Overlay.png": {
+    "file": "pieces/Belt_Overlay.png",
+    "sha256": "a3572bef558076d38f0797f992405d80028a4835d23fb9eaec5e7e122db54524",
+    "size": [
+     215,
+     78
+    ],
+    "mode": "RGBA"
+   },
+   "Cape_Back_Main.png": {
+    "file": "pieces/Cape_Back_Main.png",
+    "sha256": "09cade965d73cbbfba2f856a69bbec357cbe67f5b724894aa7a75632d99e3d2e",
+    "size": [
+     490,
+     833
+    ],
+    "mode": "RGBA"
+   },
+   "Cape_Collar.png": {
+    "file": "pieces/Cape_Collar.png",
+    "sha256": "961ac88186186c1dd2dccddecb61e2aecaea00c99a849cfda4a31f99fce84946",
+    "size": [
+     360,
+     185
+    ],
+    "mode": "RGBA"
+   },
+   "Head_Front.png": {
+    "file": "pieces/Head_Front.png",
+    "sha256": "071b0dc7ad9b2cb2ea14f0c5b74ee3f57e3b8ccebe3b9ac40052630e3fe47353",
+    "size": [
+     119,
+     172
+    ],
+    "mode": "RGBA"
+   },
+   "Leg_Back_Cap.png": {
+    "file": "pieces/Leg_Back_Cap.png",
+    "sha256": "e8584b6b4b96f7bf9f62acfdf72c1af24166cdbf586199c5ff2c524aeb553b62",
+    "size": [
+     58,
+     58
+    ],
+    "mode": "RGBA"
+   },
+   "Leg_Back_Lower.png": {
+    "file": "pieces/Leg_Back_Lower.png",
+    "sha256": "b076df5b760395d5e8657b0a53c6d2804a1eb8f38789d9b3d0a3771213a6660b",
+    "size": [
+     228,
+     323
+    ],
+    "mode": "RGBA"
+   },
+   "Leg_Back_Upper.png": {
+    "file": "pieces/Leg_Back_Upper.png",
+    "sha256": "f83d372143330a347a7a37de082dd74a69b3adac2c3f121ee36c2bbc2ca29da7",
+    "size": [
+     168,
+     360
+    ],
+    "mode": "RGBA"
+   },
+   "Leg_Front_Cap.png": {
+    "file": "pieces/Leg_Front_Cap.png",
+    "sha256": "a86cd61548e9b0862d70f9d1cdefef5f1e7ecca5fca6fd92a61b3e32cf120ca5",
+    "size": [
+     58,
+     58
+    ],
+    "mode": "RGBA"
+   },
+   "Leg_Front_Lower.png": {
+    "file": "pieces/Leg_Front_Lower.png",
+    "sha256": "9d57f9e111ef6ffc73a47169d9a6a7873e7e13840d17975539aa26fb05d928af",
+    "size": [
+     155,
+     323
+    ],
+    "mode": "RGBA"
+   },
+   "Leg_Front_Upper.png": {
+    "file": "pieces/Leg_Front_Upper.png",
+    "sha256": "f0fb3320fbbf67ce70c04eff522477a27a1f51204d7555040591a630fce33ca1",
+    "size": [
+     155,
+     360
+    ],
+    "mode": "RGBA"
+   },
+   "Mouth_Closed_Clean.png": {
+    "file": "pieces/Mouth_Closed_Clean.png",
+    "sha256": "6a47468011de93ab8a3ee92c13aa69f8ba07f5a82d049ed107a65722f528a234",
+    "size": [
+     66,
+     21
+    ],
+    "mode": "RGBA"
+   },
+   "Mouth_Open_Clean.png": {
+    "file": "pieces/Mouth_Open_Clean.png",
+    "sha256": "f0dcfc55d0dfa2d18f72ca3188683346cc002a7a62eac2f917c9c6c5a2b10a84",
+    "size": [
+     37,
+     25
+    ],
+    "mode": "RGBA"
+   },
+   "Mouth_Shout_Clean.png": {
+    "file": "pieces/Mouth_Shout_Clean.png",
+    "sha256": "269fb29deeb44fd85c4bcfac4456109d828ca84090bf014eb625aba474c8025f",
+    "size": [
+     52,
+     58
+    ],
+    "mode": "RGBA"
+   },
+   "Mouth_Smile_Clean.png": {
+    "file": "pieces/Mouth_Smile_Clean.png",
+    "sha256": "5a5b0b4ff6da847842dcc22982cae026c963eea773588215f72493be5f673df7",
+    "size": [
+     80,
+     37
+    ],
+    "mode": "RGBA"
+   },
+   "Mouth_Teeth_Clean.png": {
+    "file": "pieces/Mouth_Teeth_Clean.png",
+    "sha256": "279ae9bb51d5137419113c67d8db19989423587406609c805ececb03ac263831",
+    "size": [
+     72,
+     29
+    ],
+    "mode": "RGBA"
+   },
+   "Neck.png": {
+    "file": "pieces/Neck.png",
+    "sha256": "786107bf220c857101006168e439506e2a5007d88e0a161936e734cb92e22cb0",
+    "size": [
+     104,
+     83
+    ],
+    "mode": "RGBA"
+   },
+   "Pelvis.png": {
+    "file": "pieces/Pelvis.png",
+    "sha256": "f79a0fe0992826a21bf9641e3c0ba10142945dc55a4b079eea96c23afe0d3b13",
+    "size": [
+     230,
+     130
+    ],
+    "mode": "RGBA"
+   },
+   "Torso_Chest.png": {
+    "file": "pieces/Torso_Chest.png",
+    "sha256": "3fe3bc825a6fb51ff4e2252b28b3d53c62839747a464ac22c54a9980c5b5ccfa",
+    "size": [
+     315,
+     319
+    ],
+    "mode": "RGBA"
+   }
+  },
+  "joints": {
+   "shoulder_L": [
+    430,
+    445
+   ],
+   "shoulder_R": [
+    670,
+    445
+   ],
+   "hip_L": [
+    470,
+    740
+   ],
+   "hip_R": [
+    615,
+    740
+   ]
+  },
+  "anchors": {
+   "arm_L": {
+    "ball": [
+     60,
+     222
+    ],
+    "upper_anchor": [
+     76,
+     30
+    ],
+    "lower_anchor": [
+     60,
+     0
+    ]
+   },
+   "arm_R": {
+    "ball": [
+     99,
+     222
+    ],
+    "upper_anchor": [
+     76,
+     30
+    ],
+    "lower_anchor": [
+     99,
+     0
+    ]
+   },
+   "leg_L": {
+    "ball": [
+     95,
+     314
+    ],
+    "upper_anchor": [
+     77,
+     40
+    ],
+    "lower_anchor": [
+     95,
+     0
+    ]
+   },
+   "leg_R": {
+    "ball": [
+     100,
+     314
+    ],
+    "upper_anchor": [
+     84,
+     40
+    ],
+    "lower_anchor": [
+     100,
+     0
+    ]
+   }
+  },
+  "limb_pieces": {
+   "arm_L": [
+    "Arm_Front_Upper.png",
+    "Arm_Front_Lower.png",
+    "Arm_Front_Cap.png"
+   ],
+   "arm_R": [
+    "Arm_Back_Upper.png",
+    "Arm_Back_Lower.png",
+    "Arm_Back_Cap.png"
+   ],
+   "leg_L": [
+    "Leg_Front_Upper.png",
+    "Leg_Front_Lower.png",
+    "Leg_Front_Cap.png"
+   ],
+   "leg_R": [
+    "Leg_Back_Upper.png",
+    "Leg_Back_Lower.png",
+    "Leg_Back_Cap.png"
+   ]
+  },
+  "body_pieces_top_y": {
+   "Cape_Back_Main.png": 410,
+   "Pelvis.png": 680,
+   "Cape_Collar.png": 370,
+   "Torso_Chest.png": 400,
+   "Belt_Overlay.png": 670,
+   "Neck.png": 360,
+   "Head_Front.png": 250
+  },
+  "neck_scale": 1.05,
+  "peg_order": [
+   "Cape_Back_Main",
+   "legs upper/lower/cap",
+   "upper arms",
+   "Pelvis",
+   "Cape_Collar",
+   "Torso_Chest",
+   "Belt_Overlay",
+   "lower arms + elbow caps",
+   "Neck",
+   "Head_Front",
+   "mouth swap"
+  ],
+  "joint_rule": "lower joint = parent joint + rot(ball-anchor, upper_angle)*scale; cap centred on joint; same rot_vec upper/lower; gap 0 by construction",
+  "mouth": {
+   "centre": [
+    550,
+    370
+   ],
+   "widths": {
+    "Mouth_Closed_Clean.png": 42,
+    "Mouth_Smile_Clean.png": 48,
+    "Mouth_Open_Clean.png": 26,
+    "Mouth_Teeth_Clean.png": 46,
+    "Mouth_Shout_Clean.png": 34
+   },
+   "skin_cover": {
+    "centre": [
+     550,
+     352
+    ],
+    "size": [
+     76,
+     44
+    ],
+    "note": "feathered skin tone, no outline (mouth rule 2026-12-20)"
+   }
+  }
+ },
+ "runtime": {
+  "pose_angles": "arm_upper/arm_lower/leg_upper/leg_lower degrees per side",
+  "bob_px": "whole-rig vertical offset",
+  "mouth_label": "one of baked mouth pieces",
+  "preset": "Motorcycle Version 1 pose() 24f beat, sway twist, held accent, mouth swap/12f"
+ },
+ "regression_gate": "gate_baked_rig.py: hashes, blocklist, banned paths, joint gap 0 across angle sweep, cap coverage, peg order, single-arm torso check",
+ "signature": "\u2014 Muse Cape (bake rig lane)"
+}
