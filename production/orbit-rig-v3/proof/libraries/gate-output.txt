@@ -1,0 +1,36 @@
+
+== proof/libraries/verdict-extremes.png ==
+
+== proof/libraries/verdict-hand-depth.png ==
+
+== proof/libraries/verdict-liveaction-photo-comp.png ==
+
+--- GATE REPORT ---
+PASS  frozen-masters-hash  master_head hash ok; master_figure hash ok; master_head_2x_frozen hash ok
+PASS  placement:sleepy-mouth-239,154  bank record must carry centre (239,154) 44x18
+PASS  verdict-extremes.png:unused-blocklist  not blocklisted (5537 hashes)
+PASS  verdict-extremes.png:lane-ownership  owner=unclaimed lane=None
+PASS  verdict-extremes.png:proofs-never-inputs  sources=['libraries-extremes/extremes/impact-landing-held.png', 'libraries-extremes/extremes/impact-recoil.png', 'libraries-extremes/extremes/offmodel-scream.png', 'libraries-extremes/extremes/offmodel-terror-take.png', 'libraries-extremes/extremes/smear-speed-multiples.png', 'libraries-extremes/extremes/spin-tornado-smear.png', 'libraries-extremes/extremes/squash-anticipation.png', 'libraries-extremes/extremes/stretch-leap.png']
+FAIL  verdict-extremes.png:source-is-master  sources must declare master/ layered source in .gate.json, got ['libraries-extremes/extremes/impact-landing-held.png', 'libraries-extremes/extremes/impact-recoil.png', 'libraries-extremes/extremes/offmodel-scream.png', 'libraries-extremes/extremes/offmodel-terror-take.png', 'libraries-extremes/extremes/smear-speed-multiples.png', 'libraries-extremes/extremes/spin-tornado-smear.png', 'libraries-extremes/extremes/squash-anticipation.png', 'libraries-extremes/extremes/stretch-leap.png']
+PASS  verdict-extremes.png:one-resample  resamples=1 nearest=False
+PASS  verdict-extremes.png:sharpness-floor  lap=1816.0 floor=400.0 (approved 517.3)
+PASS  verdict-extremes.png:flat-fill-audit  known flat-fill px=0
+PASS  verdict-extremes.png:clean-alpha-no-black-halo  halo px=0 (0.00% of opaque)
+PASS  verdict-hand-depth.png:unused-blocklist  not blocklisted (5537 hashes)
+PASS  verdict-hand-depth.png:lane-ownership  owner=unclaimed lane=None
+PASS  verdict-hand-depth.png:proofs-never-inputs  sources=['libraries-extremes/hand-depth/hand-back3q-raised.png', 'libraries-extremes/hand-depth/hand-behind-head.png', 'libraries-extremes/hand-depth/hand-behind-torso-peek.png', 'libraries-extremes/hand-depth/hand-front-face-reach.png', 'libraries-extremes/hand-depth/hand-front-fist-camera.png', 'libraries-extremes/hand-depth/hand-front-torso-palm.png', 'libraries-extremes/hand-depth/hand-profile-reach.png', 'libraries-extremes/hand-depth/hand-topdown-reach.png']
+FAIL  verdict-hand-depth.png:source-is-master  sources must declare master/ layered source in .gate.json, got ['libraries-extremes/hand-depth/hand-back3q-raised.png', 'libraries-extremes/hand-depth/hand-behind-head.png', 'libraries-extremes/hand-depth/hand-behind-torso-peek.png', 'libraries-extremes/hand-depth/hand-front-face-reach.png', 'libraries-extremes/hand-depth/hand-front-fist-camera.png', 'libraries-extremes/hand-depth/hand-front-torso-palm.png', 'libraries-extremes/hand-depth/hand-profile-reach.png', 'libraries-extremes/hand-depth/hand-topdown-reach.png']
+PASS  verdict-hand-depth.png:one-resample  resamples=1 nearest=False
+PASS  verdict-hand-depth.png:sharpness-floor  lap=1655.4 floor=400.0 (approved 517.3)
+PASS  verdict-hand-depth.png:flat-fill-audit  known flat-fill px=0
+PASS  verdict-hand-depth.png:clean-alpha-no-black-halo  halo px=0 (0.00% of opaque)
+PASS  verdict-liveaction-photo-comp.png:unused-blocklist  not blocklisted (5537 hashes)
+PASS  verdict-liveaction-photo-comp.png:lane-ownership  owner=unclaimed lane=None
+PASS  verdict-liveaction-photo-comp.png:proofs-never-inputs  sources=['assets/directions/cape-jones-front.png']
+FAIL  verdict-liveaction-photo-comp.png:source-is-master  sources must declare master/ layered source in .gate.json, got ['assets/directions/cape-jones-front.png']
+PASS  verdict-liveaction-photo-comp.png:one-resample  resamples=1 nearest=False
+PASS  verdict-liveaction-photo-comp.png:sharpness-floor  lap=702.2 floor=400.0 (approved 517.3)
+PASS  verdict-liveaction-photo-comp.png:flat-fill-audit  known flat-fill px=0
+PASS  verdict-liveaction-photo-comp.png:clean-alpha-no-black-halo  halo px=0 (0.00% of opaque)
+
+GATE FAIL — 3 check(s), BLOCKED, do not ship

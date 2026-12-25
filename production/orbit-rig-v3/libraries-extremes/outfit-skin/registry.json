@@ -1,0 +1,143 @@
+{
+ "system": "outfit/skin swap: same slot => identical pivot(normalized), scale, z; validator FAILS any swap that drifts. Clean alpha only, no square crop/window, no crossfade, UNUSED blocklist enforced at gate.",
+ "character": "cape-jones",
+ "angle": "front",
+ "missing_slots": [
+  "pelvis",
+  "head_cowl (not in current drawn-pieces-front set; genuinely missing, other lane)"
+ ],
+ "base_status": "drawn-pieces-front = CANDIDATE (drawn pieces lane, owner verdict owed); swap system is prep, not an approved outfit",
+ "slots": {
+  "cape": {
+   "default_file": "assets/drawn-pieces-front/cape.png",
+   "pivot": [
+    0.5,
+    0.08
+   ],
+   "scale": 1.0,
+   "z": 10,
+   "swaps": []
+  },
+  "leg_L": {
+   "default_file": "assets/drawn-pieces-front/leg_L.png",
+   "pivot": [
+    0.5,
+    0.05
+   ],
+   "scale": 1.0,
+   "z": 20,
+   "swaps": []
+  },
+  "leg_R": {
+   "default_file": "assets/drawn-pieces-front/leg_R.png",
+   "pivot": [
+    0.5,
+    0.05
+   ],
+   "scale": 1.0,
+   "z": 20,
+   "swaps": []
+  },
+  "boots": {
+   "default_file": "assets/drawn-pieces-front/boots.png",
+   "pivot": [
+    0.5,
+    0.05
+   ],
+   "scale": 1.0,
+   "z": 25,
+   "swaps": []
+  },
+  "torso": {
+   "default_file": "assets/drawn-pieces-front/torso.png",
+   "pivot": [
+    0.5,
+    0.92
+   ],
+   "scale": 1.0,
+   "z": 40,
+   "swaps": []
+  },
+  "arm_L": {
+   "default_file": "assets/drawn-pieces-front/arm_L.png",
+   "pivot": [
+    0.5,
+    0.06
+   ],
+   "scale": 1.0,
+   "z": 50,
+   "swaps": []
+  },
+  "arm_R": {
+   "default_file": "assets/drawn-pieces-front/arm_R.png",
+   "pivot": [
+    0.5,
+    0.06
+   ],
+   "scale": 1.0,
+   "z": 50,
+   "swaps": []
+  },
+  "hand_L": {
+   "default_file": "assets/drawn-pieces-front/hand_L.png",
+   "pivot": [
+    0.5,
+    0.05
+   ],
+   "scale": 1.0,
+   "z": 60,
+   "swaps": []
+  },
+  "hand_R": {
+   "default_file": "assets/drawn-pieces-front/hand_R.png",
+   "pivot": [
+    0.5,
+    0.05
+   ],
+   "scale": 1.0,
+   "z": 60,
+   "swaps": []
+  },
+  "face": {
+   "default_file": "assets/drawn-pieces-front/face.png",
+   "pivot": [
+    0.5,
+    0.5
+   ],
+   "scale": 1.0,
+   "z": 70,
+   "swaps": []
+  },
+  "eyes": {
+   "default_file": "assets/drawn-pieces-front/eyes.png",
+   "pivot": [
+    0.5,
+    0.5
+   ],
+   "scale": 1.0,
+   "z": 80,
+   "swaps": []
+  },
+  "mouth": {
+   "default_file": "assets/drawn-pieces-front/mouth.png",
+   "pivot": [
+    0.5,
+    0.5
+   ],
+   "scale": 1.0,
+   "z": 85,
+   "swaps": []
+  }
+ },
+ "sable_roxie": {
+  "audit": "Sable/Roxie default outfit: 39 cells each MISSING (RIG-COMPLETENESS-CHECKLIST D; pivots gaps). Golden rig parts exist in repo (production/cold-open-pensive-window/rigs-golden/: sable 33 part files, roxie 29) but canonical40 gate-FAILED (RIG-TEMPLATE-CAST-ROLLOUT) => NO approved base to generate from.",
+  "action": "VERDICT FLAG: generation NOT done. Owner call: approve a Sable/Roxie identity-locked base first, then generate default40 + outfit swaps on this same pivot/scale/z contract.",
+  "generated": 0
+ },
+ "validator": {
+  "result": "PASS",
+  "errors": [],
+  "swaps_registered": 0,
+  "note": "0 alternate outfits registered yet -- system ready, art owed"
+ }
+}

@@ -1,0 +1,236 @@
+{
+ "existing_libraries": {
+  "tricks_pieces": 76,
+  "tricks_note": "76 = 4 generated-drawn keys + 72 transform-derived (manifest); transforms NEVER counted as drawn extremes",
+  "hands": "28 (12 FLA + 16 generated)",
+  "cape_cycle": "12-frame + parts",
+  "expressions_generated": 12,
+  "lane_d_new_candidates": {
+   "extremes": 8,
+   "hand_depth": 8,
+   "status": "CANDIDATE awaiting owner verdict"
+  }
+ },
+ "cast": {
+  "cape-jones": {
+   "pivot_directions": 8,
+   "joints_per_direction": {
+    "front": 16,
+    "3q-front-right": 16,
+    "side-right": 16,
+    "3q-back-right": 16,
+    "back": 16,
+    "3q-back-left": 16,
+    "side-left": 16,
+    "3q-front-left": 16
+   },
+   "pivot_method": "measured 8-dir",
+   "banks": {
+    "eyes": 37,
+    "mouths": 144,
+    "brows": 16,
+    "hands": 28,
+    "cape": 26
+   },
+   "approved_cells": "1 + 8 pupil-variant",
+   "repo_path_hits": null,
+   "gaps": [
+    "per-angle expressions",
+    "FLA/Animate verify",
+    "production shot proof"
+   ],
+   "status": "NOT COMPLETE"
+  },
+  "brotherman": {
+   "pivot_directions": 1,
+   "joints_per_direction": {
+    "front": 14
+   },
+   "pivot_method": "TEMPLATE-DERIVED front only (not measured)",
+   "banks": {
+    "eyes": 0,
+    "mouths": 0,
+    "brows": 0,
+    "hands": 0,
+    "cape": 0,
+    "note": "no banks in orbit-rig-v3; owed per template"
+   },
+   "approved_cells": 2,
+   "repo_path_hits": 1895,
+   "gaps": [
+    "piece pack not local: pivots template-derived, must re-measure from FLA pieces per direction",
+    "7 directions + pitch rows owed",
+    "joint caps owed",
+    "caps/cycles owed"
+   ],
+   "status": "NOT COMPLETE"
+  },
+  "afrobeatz": {
+   "pivot_directions": 1,
+   "joints_per_direction": {
+    "front": 14
+   },
+   "pivot_method": "TEMPLATE-DERIVED front only (not measured)",
+   "banks": {
+    "eyes": 0,
+    "mouths": 0,
+    "brows": 0,
+    "hands": 0,
+    "cape": 0,
+    "note": "no banks in orbit-rig-v3; owed per template"
+   },
+   "approved_cells": 1,
+   "repo_path_hits": 351,
+   "gaps": [
+    "piece pack not local: pivots template-derived, must re-measure from FLA pieces per direction",
+    "7 directions + pitch rows owed",
+    "joint caps owed",
+    "caps/cycles owed"
+   ],
+   "status": "NOT COMPLETE"
+  },
+  "sable": {
+   "pivot_directions": 1,
+   "joints_per_direction": {
+    "front": 14
+   },
+   "pivot_method": "TEMPLATE-DERIVED front only (not measured)",
+   "banks": {
+    "eyes": 0,
+    "mouths": 0,
+    "brows": 0,
+    "hands": 0,
+    "cape": 0,
+    "note": "no banks in orbit-rig-v3; owed per template"
+   },
+   "approved_cells": 1,
+   "repo_path_hits": 267,
+   "gaps": [
+    "piece pack not local: pivots template-derived, must re-measure from FLA pieces per direction",
+    "7 directions + pitch rows owed",
+    "joint caps owed",
+    "Sable/Roxie default outfit 39 cells owed"
+   ],
+   "status": "NOT COMPLETE"
+  },
+  "velvet": {
+   "pivot_directions": 1,
+   "joints_per_direction": {
+    "front": 14
+   },
+   "pivot_method": "TEMPLATE-DERIVED front only (not measured)",
+   "banks": {
+    "eyes": 0,
+    "mouths": 0,
+    "brows": 0,
+    "hands": 0,
+    "cape": 0,
+    "note": "no banks in orbit-rig-v3; owed per template"
+   },
+   "approved_cells": 1,
+   "repo_path_hits": 241,
+   "gaps": [
+    "piece pack not local: pivots template-derived, must re-measure from FLA pieces per direction",
+    "7 directions + pitch rows owed",
+    "joint caps owed",
+    "caps/cycles owed"
+   ],
+   "status": "NOT COMPLETE"
+  },
+  "roxie": {
+   "pivot_directions": 1,
+   "joints_per_direction": {
+    "front": 14
+   },
+   "pivot_method": "TEMPLATE-DERIVED front only (not measured)",
+   "banks": {
+    "eyes": 0,
+    "mouths": 0,
+    "brows": 0,
+    "hands": 0,
+    "cape": 0,
+    "note": "no banks in orbit-rig-v3; owed per template"
+   },
+   "approved_cells": 1,
+   "repo_path_hits": 228,
+   "gaps": [
+    "piece pack not local: pivots template-derived, must re-measure from FLA pieces per direction",
+    "7 directions + pitch rows owed",
+    "joint caps owed",
+    "Sable/Roxie default outfit 39 cells owed"
+   ],
+   "status": "NOT COMPLETE"
+  },
+  "pantera": {
+   "pivot_directions": 1,
+   "joints_per_direction": {
+    "front": 14
+   },
+   "pivot_method": "TEMPLATE-DERIVED front only (not measured)",
+   "banks": {
+    "eyes": 0,
+    "mouths": 0,
+    "brows": 0,
+    "hands": 0,
+    "cape": 0,
+    "note": "no banks in orbit-rig-v3; owed per template"
+   },
+   "approved_cells": 1,
+   "repo_path_hits": 106,
+   "gaps": [
+    "piece pack not local: pivots template-derived, must re-measure from FLA pieces per direction",
+    "7 directions + pitch rows owed",
+    "joint caps owed",
+    "caps/cycles owed"
+   ],
+   "status": "NOT COMPLETE"
+  },
+  "jerome": {
+   "pivot_directions": 1,
+   "joints_per_direction": {
+    "front": 14
+   },
+   "pivot_method": "TEMPLATE-DERIVED front only (not measured)",
+   "banks": {
+    "eyes": 0,
+    "mouths": 0,
+    "brows": 0,
+    "hands": 0,
+    "cape": 0,
+    "note": "no banks in orbit-rig-v3; owed per template"
+   },
+   "approved_cells": 1,
+   "repo_path_hits": 252,
+   "gaps": [
+    "piece pack not local: pivots template-derived, must re-measure from FLA pieces per direction",
+    "7 directions + pitch rows owed",
+    "joint caps owed",
+    "caps/cycles owed"
+   ],
+   "status": "NOT COMPLETE"
+  },
+  "chowder": {
+   "pivot_directions": 0,
+   "banks": {
+    "eyes": 0,
+    "mouths": 0,
+    "brows": 0,
+    "hands": 0
+   },
+   "approved_cells": 0,
+   "repo_path_hits": 57,
+   "gaps": [
+    "no 40-sheet yet",
+    "no pivots",
+    "no banks"
+   ],
+   "status": "NOT COMPLETE"
+  }
+ },
+ "verdict_flags": [
+  "Sable/Roxie: no approved base (canonical40 gate-failed, 39 default cells each missing) -- generation withheld, owner verdict needed",
+  "Extremes/hand-depth candidates: owner verdict per sheet before any lock",
+  "Cast: nobody complete; BROTHERMAN next per template queue after Cape verdict"
+ ],
+ "sign": "\u2014 Muse Cape (complete rig lane D)"
+}
