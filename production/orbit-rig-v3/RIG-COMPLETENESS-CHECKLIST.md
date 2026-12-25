@@ -62,3 +62,13 @@ Status: **DONE** = built+gate-passed · **OWED** = build work remaining · **VER
 - [ ] OWED Smear/impact frames depth, live-action/photo background comp integration, deliberate off-model extremes library
 
 — Muse Cape
+
+## I. GOLDEN RIG METHOD LAW (owner, 2026-12-25 — see GOLDEN-RIG-METHOD-LAW.md)
+- [x] DONE Law logged: approved master/palette lock; pieces drawn separate complete occluded shapes clean alpha; never partition/square cut/crop/window; nested symbols measured pivots; swap libraries per-angle expressions; pose+skew redraw extremes; 360 angle reference; cycles sync; hand depth + cape deform; lip-sync exposure timing ones/twos/threes; animator controls; FLA/XFL verified in Animate; comp shadow/rim/grain/parallax; raw alpha/no crossfade/UNUSED blocklist; gate+owner verdict; production shot proof
+- [x] DONE Square-cut partition piece-out deleted + blocklisted (4,944 files, main f80dc268, blocklist 5,531 hashes)
+- [ ] OWED Drawn complete piece set w/ occluded completions (front proof, then rollout)
+- [ ] OWED Per-angle expression pieces (banks front-placement only)
+- [ ] OWED FLA/XFL opened+verified in Adobe Animate
+- [ ] OWED Animator controls/cycles/lip-sync/hand-depth/cape/comp proven in production shot
+
+— Muse Cape (golden method lane)
