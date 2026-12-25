@@ -1,0 +1,87 @@
+{
+ "targeted": [
+  {
+   "index": 33,
+   "label": "bite-lip"
+  },
+  {
+   "index": 34,
+   "label": "chew"
+  },
+  {
+   "index": 47,
+   "label": "pout"
+  },
+  {
+   "index": 48,
+   "label": "puff-cheeks"
+  },
+  {
+   "index": 54,
+   "label": "snarl-wide"
+  },
+  {
+   "index": 55,
+   "label": "stern-soft"
+  },
+  {
+   "index": 59,
+   "label": "talk-1"
+  },
+  {
+   "index": 84,
+   "label": "viseme-oo-small"
+  },
+  {
+   "index": 85,
+   "label": "viseme-oo-wide"
+  },
+  {
+   "index": 86,
+   "label": "viseme-r-growl"
+  },
+  {
+   "index": 88,
+   "label": "viseme-sz-clench"
+  },
+  {
+   "index": 90,
+   "label": "viseme-th-bite"
+  },
+  {
+   "index": 92,
+   "label": "viseme-w-pucker"
+  },
+  {
+   "index": 93,
+   "label": "viseme-w-small"
+  },
+  {
+   "index": 94,
+   "label": "whisper-small"
+  },
+  {
+   "index": 135,
+   "label": "sleepy-mouth"
+  }
+ ],
+ "count": 16,
+ "removed_approved": [
+  35,
+  38,
+  62,
+  63,
+  64,
+  74,
+  76,
+  78,
+  18,
+  60,
+  61,
+  81,
+  83
+ ],
+ "base": "assets/banks/base-head-clean-nopupils.png",
+ "render": "native crop 180x182, 3x NEAREST integer scale (proof quality, no LANCZOS grain)",
+ "eye_interior_dark_px": 61
+}
