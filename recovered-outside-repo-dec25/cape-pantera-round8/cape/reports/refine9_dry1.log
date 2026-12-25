@@ -1,0 +1,10 @@
+== walk_clean_r6_clothsim nf=17 phases 3->6 cfg={'phases': 6, 'alpha': 2.2, 'wp': 5.0, 'wf': 0.15, 'float_lim': 32, 'target': 8, 'focal': 18, 'bwp': 6.0, 'blam': 0.6, 'bmu': 0.02, 'bhi': 1.3, 'btarget': 6} t=4
+  before pen 2.76 worst 3.45 edge 1.592 gap40 0.89 score 2.76
+  walk_clean_r6_clothsim r9 ph0/6 round0 loss 731.97 nit 250 pen 1.89 worst 2.13 collarpen 2.84 gap40 0.0 edgep95 1.521
+  walk_clean_r6_clothsim r9 ph0/6 round1 loss 196.40 nit 250 pen 2.08 worst 2.41 collarpen 3.4 gap40 0.02 edgep95 1.521
+  walk_clean_r6_clothsim r9 ph0/6 round2 loss 79.61 nit 250 pen 1.74 worst 2.07 collarpen 2.66 gap40 0.04 edgep95 1.523
+  walk_clean_r6_clothsim r9 ph0/6 round3 loss 57.10 nit 250 pen 1.92 worst 2.57 collarpen 3.02 gap40 0.02 edgep95 1.525
+  walk_clean_r6_clothsim r9 ph0/6 round4 loss 32.13 nit 250 pen 1.88 worst 2.19 collarpen 2.91 gap40 0.06 edgep95 1.52
+  walk_clean_r6_clothsim r9 ph0/6 round5 loss 40.85 nit 250 pen 2.25 worst 2.77 collarpen 3.63 gap40 0.01 edgep95 1.526
+  walk_clean_r6_clothsim r9 ph0/6 round6 loss 177.25 nit 250 pen 1.64 worst 1.92 collarpen 2.62 gap40 0.04 edgep95 1.521
+  walk_clean_r6_clothsim r9 ph0/6 round7 loss 120.28 nit 250 pen 2.08 worst 2.97 collarpen 3.24 gap40 0.03 edgep95 1.521

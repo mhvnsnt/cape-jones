@@ -1,0 +1,24 @@
+{
+  "original": "solution.npz",
+  "size": 65693686,
+  "sha256": "58cb8c5a578151eb59d2223889b625817ba8ee8d9ed1f7a7f0b44e96692bc620",
+  "chunk_bytes": 25000000,
+  "parts": [
+    {
+      "file": "solution.npz.part00",
+      "size": 25000000,
+      "sha256": "10f990d48bd73f3b5c2572aa00c690d90a8231a72b039781ded93423036a939e"
+    },
+    {
+      "file": "solution.npz.part01",
+      "size": 25000000,
+      "sha256": "094c3b4805c56c6aa53ae1fc4bbe3c04a052698f345abbdbec4983a2e91267b7"
+    },
+    {
+      "file": "solution.npz.part02",
+      "size": 15693686,
+      "sha256": "2c123425741f4477bdb58425f0ab04dbff995a6f93c0c8d00dd8259aaee95418"
+    }
+  ],
+  "reassemble": "cat solution.npz.part* > solution.npz"
+}

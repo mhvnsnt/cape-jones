@@ -1,0 +1,235 @@
+== walk_clean_r6_clothsim nf=17 phases 3->6 cfg={'phases': 6, 'alpha': 2.2, 'wp': 5.0, 'wf': 0.15, 'float_lim': 32, 'target': 8, 'focal': 18, 'bwp': 6.0, 'blam': 0.6, 'bmu': 0.02, 'bhi': 1.3, 'btarget': 6} t=64
+  before pen 2.76 worst 3.45 edge 1.592 gap40 0.89 score 2.76
+  walk_clean_r6_clothsim r9 ph0/6 round0 loss 253.96 nit 100 pen 1.84 worst 1.88 collarpen 2.87 gap40 0.0 edgep95 1.478
+  walk_clean_r6_clothsim r9 ph0/6 round1 loss 67.23 nit 100 pen 1.88 worst 1.99 collarpen 3.22 gap40 0.03 edgep95 1.456
+  walk_clean_r6_clothsim r9 ph0/6 round2 loss 53.93 nit 100 pen 1.78 worst 1.95 collarpen 3.01 gap40 0.02 edgep95 1.453
+  walk_clean_r6_clothsim r9 ph1/6 round0 loss 219.72 nit 100 pen 1.9 worst 2.07 collarpen 3.3 gap40 0.01 edgep95 1.49
+  walk_clean_r6_clothsim r9 ph1/6 round1 loss 44.42 nit 100 pen 1.8 worst 1.9 collarpen 2.83 gap40 0.04 edgep95 1.464
+  walk_clean_r6_clothsim r9 ph1/6 round2 loss 16.81 nit 100 pen 2.01 worst 2.09 collarpen 3.39 gap40 0.06 edgep95 1.463
+  walk_clean_r6_clothsim r9 ph2/6 round0 loss 232.65 nit 100 pen 1.69 worst 1.84 collarpen 2.87 gap40 0.05 edgep95 1.503
+  walk_clean_r6_clothsim r9 ph2/6 round1 loss 47.14 nit 100 pen 1.2 worst 1.36 collarpen 1.74 gap40 0.12 edgep95 1.473
+  walk_clean_r6_clothsim r9 ph2/6 round2 loss 21.49 nit 100 pen 1.59 worst 1.78 collarpen 2.78 gap40 0.06 edgep95 1.464
+  walk_clean_r6_clothsim r9 ph3/6 round0 loss 288.51 nit 100 pen 1.89 worst 2.11 collarpen 2.7 gap40 0.1 edgep95 1.499
+  walk_clean_r6_clothsim r9 ph3/6 round1 loss 94.89 nit 100 pen 1.88 worst 2.07 collarpen 2.95 gap40 0.07 edgep95 1.479
+  walk_clean_r6_clothsim r9 ph3/6 round2 loss 48.94 nit 100 pen 1.73 worst 1.86 collarpen 2.75 gap40 0.12 edgep95 1.486
+  walk_clean_r6_clothsim r9 ph4/6 round0 loss 264.15 nit 100 pen 1.56 worst 1.74 collarpen 2.5 gap40 0.09 edgep95 1.478
+  walk_clean_r6_clothsim r9 ph4/6 round1 loss 72.18 nit 100 pen 1.66 worst 1.78 collarpen 2.78 gap40 0.02 edgep95 1.453
+  walk_clean_r6_clothsim r9 ph4/6 round2 loss 43.81 nit 100 pen 1.12 worst 1.28 collarpen 1.78 gap40 0.08 edgep95 1.453
+  walk_clean_r6_clothsim r9 ph5/6 round0 loss 300.80 nit 100 pen 1.66 worst 1.93 collarpen 2.48 gap40 0.06 edgep95 1.5
+  walk_clean_r6_clothsim r9 ph5/6 round1 loss 78.36 nit 100 pen 1.84 worst 1.9 collarpen 2.79 gap40 0.03 edgep95 1.479
+  walk_clean_r6_clothsim r9 ph5/6 round2 loss 52.04 nit 100 pen 1.49 worst 1.6 collarpen 2.12 gap40 0.04 edgep95 1.467
+REFINE9 walk_clean_r6_clothsim pen 2.76 -> 1.18 worst 3.45 -> 1.66 edge 1.592 -> 1.515 gap40 0.89 -> 0.26 collarpen 4.46 -> 1.89 score 2.76 -> 1.18 bwjump 0.52 t 246
+  KEPT walk_clean_r6_clothsim
+== campy walk nf=17 phases 3->6 cfg={'phases': 6, 'alpha': 2.2, 'wp': 5.0, 'wf': 0.15, 'float_lim': 32, 'target': 8, 'focal': 18, 'bwp': 6.0, 'blam': 0.6, 'bmu': 0.02, 'bhi': 1.3, 'btarget': 6} t=248
+  before pen 2.63 worst 3.17 edge 1.586 gap40 0.82 score 2.63
+  campy walk r9 ph0/6 round0 loss 309.91 nit 100 pen 1.7 worst 1.78 collarpen 2.67 gap40 0.05 edgep95 1.464
+  campy walk r9 ph0/6 round1 loss 89.01 nit 100 pen 2.01 worst 2.17 collarpen 3.49 gap40 0.02 edgep95 1.453
+  campy walk r9 ph0/6 round2 loss 50.05 nit 100 pen 1.41 worst 1.52 collarpen 2.35 gap40 0.03 edgep95 1.442
+  campy walk r9 ph1/6 round0 loss 214.30 nit 100 pen 1.49 worst 1.62 collarpen 2.44 gap40 0.01 edgep95 1.473
+  campy walk r9 ph1/6 round1 loss 46.64 nit 100 pen 1.75 worst 1.93 collarpen 2.83 gap40 0.06 edgep95 1.46
+  campy walk r9 ph1/6 round2 loss 18.98 nit 100 pen 1.47 worst 1.6 collarpen 2.2 gap40 0.08 edgep95 1.454
+  campy walk r9 ph2/6 round0 loss 241.82 nit 100 pen 1.68 worst 1.88 collarpen 2.72 gap40 0.06 edgep95 1.492
+  campy walk r9 ph2/6 round1 loss 55.08 nit 100 pen 1.51 worst 1.68 collarpen 2.61 gap40 0.12 edgep95 1.451
+  campy walk r9 ph2/6 round2 loss 22.00 nit 100 pen 1.43 worst 1.52 collarpen 2.48 gap40 0.11 edgep95 1.445
+  campy walk r9 ph3/6 round0 loss 332.73 nit 100 pen 1.55 worst 1.76 collarpen 2.52 gap40 0.13 edgep95 1.475
+  campy walk r9 ph3/6 round1 loss 82.33 nit 100 pen 1.84 worst 2.15 collarpen 3.34 gap40 0.06 edgep95 1.451
+  campy walk r9 ph3/6 round2 loss 48.57 nit 100 pen 1.21 worst 1.46 collarpen 2.04 gap40 0.09 edgep95 1.446
+  campy walk r9 ph4/6 round0 loss 307.04 nit 100 pen 1.5 worst 1.62 collarpen 2.37 gap40 0.05 edgep95 1.466
+  campy walk r9 ph4/6 round1 loss 80.08 nit 100 pen 1.57 worst 1.88 collarpen 2.65 gap40 0.05 edgep95 1.447
+  campy walk r9 ph4/6 round2 loss 73.70 nit 100 pen 1.3 worst 1.54 collarpen 2.11 gap40 0.07 edgep95 1.448
+  campy walk r9 ph5/6 round0 loss 367.11 nit 100 pen 1.61 worst 1.76 collarpen 2.17 gap40 0.04 edgep95 1.494
+  campy walk r9 ph5/6 round1 loss 101.08 nit 100 pen 1.37 worst 1.46 collarpen 1.91 gap40 0.03 edgep95 1.467
+  campy walk r9 ph5/6 round2 loss 101.95 nit 100 pen 1.41 worst 1.6 collarpen 2.08 gap40 0.07 edgep95 1.47
+REFINE9 campy walk pen 2.63 -> 1.06 worst 3.17 -> 1.56 edge 1.586 -> 1.495 gap40 0.82 -> 0.24 collarpen 4.35 -> 1.83 score 2.63 -> 1.06 bwjump 0.48 t 447
+  KEPT campy walk
+== campy walk_r7 nf=17 phases 3->6 cfg={'phases': 6, 'alpha': 2.2, 'wp': 5.0, 'wf': 0.15, 'float_lim': 32, 'target': 8, 'focal': 18, 'bwp': 6.0, 'blam': 0.6, 'bmu': 0.02, 'bhi': 1.3, 'btarget': 6} t=448
+  before pen 2.46 worst 2.85 edge 1.613 gap40 0.95 score 2.564
+  campy walk_r7 r9 ph0/6 round0 loss 186.76 nit 100 pen 1.68 worst 1.8 collarpen 2.34 gap40 0.06 edgep95 1.492
+  campy walk_r7 r9 ph0/6 round1 loss 88.19 nit 100 pen 1.94 worst 2.33 collarpen 3.17 gap40 0.07 edgep95 1.478
+  campy walk_r7 r9 ph0/6 round2 loss 29.41 nit 100 pen 1.27 worst 1.38 collarpen 2.02 gap40 0.1 edgep95 1.47
+  campy walk_r7 r9 ph1/6 round0 loss 202.61 nit 100 pen 2.01 worst 2.37 collarpen 2.33 gap40 0.09 edgep95 1.506
+  campy walk_r7 r9 ph1/6 round1 loss 57.15 nit 100 pen 1.76 worst 1.99 collarpen 2.12 gap40 0.07 edgep95 1.502
+  campy walk_r7 r9 ph1/6 round2 loss 24.68 nit 100 pen 1.33 worst 1.62 collarpen 1.79 gap40 0.06 edgep95 1.481
+  campy walk_r7 r9 ph2/6 round0 loss 234.40 nit 100 pen 2.18 worst 2.79 collarpen 2.68 gap40 0.18 edgep95 1.51
+  campy walk_r7 r9 ph2/6 round1 loss 65.40 nit 100 pen 1.66 worst 2.01 collarpen 2.13 gap40 0.16 edgep95 1.514
+  campy walk_r7 r9 ph2/6 round2 loss 49.76 nit 100 pen 1.68 worst 1.84 collarpen 2.44 gap40 0.03 edgep95 1.501
+  campy walk_r7 r9 ph3/6 round0 loss 310.67 nit 100 pen 1.45 worst 1.72 collarpen 2.14 gap40 0.09 edgep95 1.492
+  campy walk_r7 r9 ph3/6 round1 loss 100.17 nit 100 pen 1.71 worst 1.9 collarpen 2.77 gap40 0.06 edgep95 1.47
+  campy walk_r7 r9 ph3/6 round2 loss 41.52 nit 100 pen 1.19 worst 1.3 collarpen 1.9 gap40 0.08 edgep95 1.474
+  campy walk_r7 r9 ph4/6 round0 loss 281.50 nit 100 pen 1.56 worst 1.64 collarpen 2.13 gap40 0.05 edgep95 1.491
+  campy walk_r7 r9 ph4/6 round1 loss 73.60 nit 100 pen 1.64 worst 2.07 collarpen 2.61 gap40 0.01 edgep95 1.478
+  campy walk_r7 r9 ph4/6 round2 loss 26.60 nit 100 pen 1.21 worst 1.4 collarpen 1.98 gap40 0.0 edgep95 1.48
+  campy walk_r7 r9 ph5/6 round0 loss 258.06 nit 100 pen 1.8 worst 1.92 collarpen 2.63 gap40 0.13 edgep95 1.51
+  campy walk_r7 r9 ph5/6 round1 loss 105.38 nit 100 pen 1.86 worst 2.03 collarpen 3.22 gap40 0.02 edgep95 1.495
+  campy walk_r7 r9 ph5/6 round2 loss 51.38 nit 100 pen 1.46 worst 1.68 collarpen 2.43 gap40 0.0 edgep95 1.49
+REFINE9 campy walk_r7 pen 2.46 -> 1.12 worst 2.85 -> 1.58 edge 1.613 -> 1.543 gap40 0.95 -> 0.17 collarpen 3.82 -> 1.8 score 2.564 -> 1.12 bwjump 0.54 t 681
+  KEPT campy walk_r7
+== run_r6_clothsim nf=12 phases 3->6 cfg={'phases': 6, 'alpha': 2.6, 'wp': 5.0, 'wf': 1.2, 'float_lim': 26, 'target': 8, 'focal': 18, 'bwp': 6.0, 'blam': 0.6, 'bmu': 0.02, 'bhi': 1.3, 'btarget': 6} t=686
+  before pen 2.37 worst 3.09 edge 1.64 gap40 1.43 score 2.786
+  run_r6_clothsim r9 ph0/6 round0 loss 270.32 nit 100 pen 1.94 worst 2.13 collarpen 3.1 gap40 0.05 edgep95 1.5
+  run_r6_clothsim r9 ph0/6 round1 loss 92.26 nit 100 pen 1.52 worst 1.6 collarpen 2.59 gap40 0.09 edgep95 1.47
+  run_r6_clothsim r9 ph0/6 round2 loss 24.77 nit 100 pen 1.58 worst 1.7 collarpen 2.68 gap40 0.04 edgep95 1.462
+  run_r6_clothsim r9 ph1/6 round0 loss 232.00 nit 100 pen 3.03 worst 3.85 collarpen 4.71 gap40 1.08 edgep95 1.653
+  run_r6_clothsim r9 ph1/6 round1 loss 69.94 nit 100 pen 2.33 worst 3.23 collarpen 3.48 gap40 0.75 edgep95 1.634
+  run_r6_clothsim r9 ph1/6 round2 loss 34.94 nit 100 pen 2.33 worst 2.97 collarpen 3.37 gap40 0.68 edgep95 1.641
+  run_r6_clothsim r9 ph2/6 round0 loss 207.49 nit 100 pen 1.4 worst 1.76 collarpen 1.85 gap40 0.13 edgep95 1.474
+  run_r6_clothsim r9 ph2/6 round1 loss 77.92 nit 100 pen 1.37 worst 1.6 collarpen 2.03 gap40 0.04 edgep95 1.47
+  run_r6_clothsim r9 ph2/6 round2 loss 25.15 nit 100 pen 1.32 worst 1.54 collarpen 1.62 gap40 0.04 edgep95 1.472
+  run_r6_clothsim r9 ph3/6 round0 loss 229.35 nit 100 pen 2.36 worst 2.89 collarpen 2.21 gap40 0.11 edgep95 1.524
+  run_r6_clothsim r9 ph3/6 round1 loss 102.58 nit 100 pen 1.91 worst 2.25 collarpen 2.53 gap40 0.01 edgep95 1.542
+  run_r6_clothsim r9 ph3/6 round2 loss 30.88 nit 100 pen 1.8 worst 2.17 collarpen 2.22 gap40 0.0 edgep95 1.528
+  run_r6_clothsim r9 ph4/6 round0 loss 288.13 nit 100 pen 3.55 worst 4.91 collarpen 4.95 gap40 0.49 edgep95 1.763
+  run_r6_clothsim r9 ph4/6 round1 loss 104.79 nit 100 pen 2.59 worst 3.35 collarpen 3.88 gap40 0.68 edgep95 1.753
+  run_r6_clothsim r9 ph4/6 round2 loss 35.33 nit 100 pen 2.13 worst 3.19 collarpen 3.49 gap40 0.62 edgep95 1.735
+  run_r6_clothsim r9 ph5/6 round0 loss 263.62 nit 100 pen 1.64 worst 1.72 collarpen 2.58 gap40 0.01 edgep95 1.553
+  run_r6_clothsim r9 ph5/6 round1 loss 75.83 nit 100 pen 2.01 worst 2.25 collarpen 3.31 gap40 0.02 edgep95 1.509
+  run_r6_clothsim r9 ph5/6 round2 loss 22.49 nit 100 pen 1.66 worst 1.8 collarpen 2.73 gap40 0.03 edgep95 1.511
+REFINE9 run_r6_clothsim pen 2.37 -> 1.18 worst 3.09 -> 1.6 edge 1.64 -> 1.682 gap40 1.43 -> 0.33 collarpen 4.08 -> 1.88 score 2.786 -> 1.836 bwjump 0.53 t 820
+  KEPT run_r6_clothsim
+== talk_gesture_r6_clothsim nf=40 phases 4->8 cfg={'phases': 8, 'alpha': 5.0, 'wp': 5.0, 'wf': 0.2, 'float_lim': 32, 'target': 8, 'focal': 20, 'bwp': 6.0, 'blam': 0.6, 'bmu': 0.02, 'bhi': 1.3, 'btarget': 6} t=823
+  before pen 2.85 worst 4.95 edge 1.641 gap40 1.96 score 3.32
+  talk_gesture_r6_clothsim r9 ph0/8 round0 loss 301.62 nit 100 pen 2.17 worst 2.47 collarpen 2.01 gap40 5.89 edgep95 1.571
+  talk_gesture_r6_clothsim r9 ph0/8 round1 loss 127.47 nit 100 pen 1.93 worst 2.47 collarpen 1.84 gap40 6.58 edgep95 1.589
+  talk_gesture_r6_clothsim r9 ph0/8 round2 loss 89.47 nit 100 pen 1.94 worst 2.57 collarpen 1.5 gap40 5.74 edgep95 1.589
+  talk_gesture_r6_clothsim r9 ph1/8 round0 loss 386.75 nit 100 pen 2.76 worst 3.67 collarpen 1.77 gap40 0.06 edgep95 1.564
+  talk_gesture_r6_clothsim r9 ph1/8 round1 loss 188.94 nit 100 pen 2.31 worst 3.09 collarpen 1.31 gap40 0.11 edgep95 1.567
+  talk_gesture_r6_clothsim r9 ph1/8 round2 loss 76.08 nit 100 pen 2.1 worst 3.29 collarpen 0.7 gap40 0.44 edgep95 1.572
+  talk_gesture_r6_clothsim r9 ph2/8 round0 loss 289.16 nit 100 pen 2.56 worst 3.73 collarpen 3.16 gap40 5.02 edgep95 1.546
+  talk_gesture_r6_clothsim r9 ph2/8 round1 loss 146.39 nit 100 pen 2.0 worst 2.49 collarpen 2.15 gap40 5.63 edgep95 1.545
+  talk_gesture_r6_clothsim r9 ph2/8 round2 loss 63.24 nit 100 pen 1.74 worst 2.43 collarpen 1.89 gap40 5.27 edgep95 1.538
+  talk_gesture_r6_clothsim r9 ph3/8 round0 loss 427.82 nit 100 pen 2.1 worst 3.13 collarpen 1.93 gap40 0.21 edgep95 1.465
+  talk_gesture_r6_clothsim r9 ph3/8 round1 loss 227.58 nit 100 pen 1.77 worst 2.73 collarpen 1.48 gap40 0.04 edgep95 1.428
+  talk_gesture_r6_clothsim r9 ph3/8 round2 loss 187.49 nit 100 pen 1.91 worst 2.47 collarpen 1.95 gap40 0.01 edgep95 1.423
+  talk_gesture_r6_clothsim r9 ph4/8 round0 loss 286.63 nit 100 pen 1.78 worst 2.41 collarpen 1.59 gap40 0.2 edgep95 1.387
+  talk_gesture_r6_clothsim r9 ph4/8 round1 loss 109.42 nit 100 pen 1.64 worst 2.87 collarpen 1.51 gap40 0.14 edgep95 1.381
+  talk_gesture_r6_clothsim r9 ph4/8 round2 loss 34.52 nit 100 pen 1.59 worst 2.15 collarpen 1.66 gap40 0.09 edgep95 1.357
+  talk_gesture_r6_clothsim r9 ph5/8 round0 loss 351.35 nit 100 pen 2.09 worst 2.73 collarpen 1.82 gap40 0.87 edgep95 1.483
+  talk_gesture_r6_clothsim r9 ph5/8 round1 loss 128.34 nit 100 pen 1.57 worst 1.92 collarpen 1.48 gap40 1.24 edgep95 1.495
+  talk_gesture_r6_clothsim r9 ph5/8 round2 loss 78.99 nit 100 pen 1.3 worst 1.95 collarpen 1.28 gap40 0.98 edgep95 1.488
+  talk_gesture_r6_clothsim r9 ph6/8 round0 loss 275.03 nit 100 pen 1.92 worst 2.57 collarpen 1.57 gap40 0.73 edgep95 1.471
+  talk_gesture_r6_clothsim r9 ph6/8 round1 loss 78.24 nit 100 pen 1.48 worst 1.7 collarpen 1.21 gap40 0.66 edgep95 1.486
+  talk_gesture_r6_clothsim r9 ph6/8 round2 loss 51.30 nit 100 pen 1.03 worst 1.52 collarpen 0.78 gap40 0.61 edgep95 1.456
+  talk_gesture_r6_clothsim r9 ph7/8 round0 loss 307.47 nit 100 pen 2.18 worst 2.75 collarpen 1.42 gap40 0.22 edgep95 1.407
+  talk_gesture_r6_clothsim r9 ph7/8 round1 loss 171.40 nit 100 pen 1.81 worst 2.23 collarpen 1.99 gap40 0.09 edgep95 1.403
+  talk_gesture_r6_clothsim r9 ph7/8 round2 loss 139.07 nit 100 pen 1.68 worst 2.11 collarpen 1.32 gap40 0.05 edgep95 1.394
+REFINE9 talk_gesture_r6_clothsim pen 2.85 -> 1.31 worst 4.95 -> 2.89 edge 1.641 -> 1.63 gap40 1.96 -> 0.75 collarpen 3.31 -> 1.42 score 3.32 -> 1.55 bwjump 1.02 t 1130
+  KEPT talk_gesture_r6_clothsim
+== wave_r7 nf=40 phases 8->8 cfg={'phases': 8, 'alpha': 10.0, 'wp': 5.0, 'wf': 0.3, 'float_lim': 32, 'target': 8, 'focal': 20, 'bwp': 5.0, 'blam': 1.5, 'bmu': 0.05, 'bhi': 1.0, 'btarget': 6} t=1132
+  before pen 2.58 worst 10.17 edge 1.927 gap40 3.46 score 6.259
+  wave_r7 r9 ph0/8 round0 loss 202.45 nit 100 pen 1.02 worst 1.36 collarpen 1.19 gap40 0.83 edgep95 1.338
+  wave_r7 r9 ph0/8 round1 loss 88.55 nit 100 pen 0.96 worst 1.52 collarpen 0.94 gap40 0.82 edgep95 1.321
+  wave_r7 r9 ph0/8 round2 loss 36.57 nit 100 pen 0.76 worst 1.26 collarpen 0.64 gap40 0.96 edgep95 1.313
+  wave_r7 r9 ph1/8 round0 loss 179.60 nit 100 pen 0.84 worst 1.14 collarpen 0.93 gap40 1.56 edgep95 1.395
+  wave_r7 r9 ph1/8 round1 loss 72.93 nit 100 pen 0.84 worst 1.1 collarpen 0.9 gap40 1.08 edgep95 1.379
+  wave_r7 r9 ph1/8 round2 loss 38.44 nit 100 pen 0.58 worst 0.92 collarpen 0.74 gap40 1.32 edgep95 1.364
+  wave_r7 r9 ph2/8 round0 loss 257.14 nit 100 pen 1.08 worst 1.38 collarpen 1.0 gap40 3.43 edgep95 1.497
+  wave_r7 r9 ph2/8 round1 loss 119.90 nit 100 pen 1.15 worst 1.7 collarpen 0.82 gap40 3.38 edgep95 1.495
+  wave_r7 r9 ph2/8 round2 loss 56.45 nit 100 pen 0.83 worst 1.26 collarpen 0.59 gap40 3.52 edgep95 1.48
+  wave_r7 r9 ph3/8 round0 loss 351.43 nit 100 pen 1.5 worst 2.05 collarpen 1.28 gap40 8.36 edgep95 1.674
+  wave_r7 r9 ph3/8 round1 loss 153.21 nit 100 pen 1.51 worst 2.27 collarpen 0.91 gap40 8.63 edgep95 1.616
+  wave_r7 r9 ph3/8 round2 loss 140.58 nit 100 pen 0.96 worst 1.32 collarpen 0.69 gap40 8.09 edgep95 1.668
+  wave_r7 r9 ph4/8 round0 loss 456.26 nit 100 pen 2.21 worst 2.85 collarpen 1.54 gap40 7.8 edgep95 1.775
+  wave_r7 r9 ph4/8 round1 loss 220.32 nit 100 pen 1.78 worst 2.27 collarpen 1.33 gap40 7.63 edgep95 1.752
+  wave_r7 r9 ph4/8 round2 loss 165.00 nit 100 pen 1.55 worst 2.15 collarpen 1.3 gap40 7.51 edgep95 1.708
+  wave_r7 r9 ph5/8 round0 loss 581.81 nit 100 pen 2.55 worst 3.37 collarpen 2.43 gap40 7.19 edgep95 1.872
+  wave_r7 r9 ph5/8 round1 loss 330.08 nit 100 pen 2.18 worst 3.27 collarpen 2.33 gap40 7.04 edgep95 1.859
+  wave_r7 r9 ph5/8 round2 loss 313.74 nit 100 pen 2.09 worst 3.23 collarpen 2.06 gap40 7.09 edgep95 1.825
+  wave_r7 r9 ph6/8 round0 loss 341.49 nit 100 pen 1.68 worst 1.92 collarpen 1.09 gap40 5.89 edgep95 1.698
+  wave_r7 r9 ph6/8 round1 loss 206.02 nit 100 pen 1.42 worst 1.72 collarpen 0.88 gap40 4.8 edgep95 1.675
+  wave_r7 r9 ph6/8 round2 loss 147.04 nit 100 pen 0.92 worst 1.38 collarpen 0.53 gap40 5.39 edgep95 1.65
+  wave_r7 r9 ph7/8 round0 loss 253.88 nit 100 pen 1.42 worst 1.84 collarpen 1.58 gap40 2.77 edgep95 1.463
+  wave_r7 r9 ph7/8 round1 loss 117.67 nit 100 pen 1.56 worst 1.93 collarpen 1.34 gap40 2.69 edgep95 1.456
+  wave_r7 r9 ph7/8 round2 loss 88.01 nit 100 pen 1.11 worst 1.32 collarpen 0.97 gap40 2.66 edgep95 1.44
+REFINE9 wave_r7 pen 2.58 -> 1.55 worst 10.17 -> 6.84 edge 1.927 -> 1.842 gap40 3.46 -> 3.84 collarpen 2.76 -> 1.6 score 6.259 -> 4.164 bwjump 0.92 t 1316
+  KEPT wave_r7
+== stance_heroic_hands_on_hips_r7 nf=40 phases 1->4 cfg={'phases': 4, 'alpha': 2.6, 'wp': 5.0, 'wf': 0.2, 'float_lim': 32, 'target': 8, 'focal': 18, 'bwp': 6.0, 'blam': 0.6, 'bmu': 0.02, 'bhi': 1.3, 'btarget': 6} t=1319
+  before pen 2.26 worst 3.09 edge 1.568 gap40 0.63 score 2.26
+  stance_heroic_hands_on_hips_r7 r9 ph0/4 round0 loss 249.37 nit 100 pen 1.44 worst 1.56 collarpen 1.92 gap40 0.09 edgep95 1.45
+  stance_heroic_hands_on_hips_r7 r9 ph0/4 round1 loss 105.53 nit 100 pen 1.97 worst 2.07 collarpen 2.37 gap40 0.0 edgep95 1.423
+  stance_heroic_hands_on_hips_r7 r9 ph0/4 round2 loss 50.63 nit 100 pen 1.41 worst 1.6 collarpen 1.99 gap40 0.08 edgep95 1.413
+  stance_heroic_hands_on_hips_r7 r9 ph1/4 round0 loss 248.12 nit 100 pen 1.43 worst 2.29 collarpen 1.48 gap40 0.12 edgep95 1.463
+  stance_heroic_hands_on_hips_r7 r9 ph1/4 round1 loss 103.70 nit 100 pen 1.61 worst 1.84 collarpen 1.81 gap40 0.03 edgep95 1.434
+  stance_heroic_hands_on_hips_r7 r9 ph1/4 round2 loss 43.25 nit 100 pen 1.43 worst 1.92 collarpen 1.88 gap40 0.04 edgep95 1.416
+  stance_heroic_hands_on_hips_r7 r9 ph2/4 round0 loss 202.27 nit 100 pen 1.72 worst 3.15 collarpen 1.42 gap40 0.1 edgep95 1.444
+  stance_heroic_hands_on_hips_r7 r9 ph2/4 round1 loss 98.26 nit 100 pen 1.72 worst 2.43 collarpen 1.62 gap40 0.07 edgep95 1.434
+  stance_heroic_hands_on_hips_r7 r9 ph2/4 round2 loss 55.98 nit 100 pen 1.51 worst 2.29 collarpen 1.27 gap40 0.05 edgep95 1.421
+  stance_heroic_hands_on_hips_r7 r9 ph3/4 round0 loss 259.05 nit 100 pen 1.42 worst 1.82 collarpen 1.7 gap40 0.08 edgep95 1.462
+  stance_heroic_hands_on_hips_r7 r9 ph3/4 round1 loss 90.55 nit 100 pen 1.7 worst 2.13 collarpen 1.7 gap40 0.03 edgep95 1.438
+  stance_heroic_hands_on_hips_r7 r9 ph3/4 round2 loss 38.44 nit 100 pen 1.18 worst 1.44 collarpen 1.56 gap40 0.05 edgep95 1.421
+REFINE9 stance_heroic_hands_on_hips_r7 pen 2.26 -> 1.11 worst 3.09 -> 1.62 edge 1.568 -> 1.504 gap40 0.63 -> 0.04 collarpen 3.04 -> 1.72 score 2.26 -> 1.11 bwjump 0.56 t 1479
+  KEPT stance_heroic_hands_on_hips_r7
+== walk_default_r7 nf=17 phases 1->3 cfg={'phases': 3, 'alpha': 4.5, 'wp': 4.0, 'wf': 0.2, 'float_lim': 32, 'target': 7, 'focal': 14, 'bwp': 5.0, 'blam': 0.8, 'bmu': 0.03, 'bhi': 1.1, 'btarget': 5} t=1480
+  before pen 1.74 worst 2.11 edge 1.623 gap40 1.1 score 1.924
+  walk_default_r7 r9 ph0/3 round0 loss 143.37 nit 100 pen 1.23 worst 1.34 collarpen 1.71 gap40 0.04 edgep95 1.431
+  walk_default_r7 r9 ph0/3 round1 loss 35.06 nit 100 pen 1.33 worst 1.62 collarpen 1.72 gap40 0.06 edgep95 1.407
+  walk_default_r7 r9 ph0/3 round2 loss 12.82 nit 100 pen 1.0 worst 1.1 collarpen 1.56 gap40 0.12 edgep95 1.395
+  walk_default_r7 r9 ph1/3 round0 loss 152.27 nit 100 pen 1.14 worst 1.28 collarpen 1.54 gap40 0.11 edgep95 1.438
+  walk_default_r7 r9 ph1/3 round1 loss 54.45 nit 100 pen 1.09 worst 1.26 collarpen 1.31 gap40 0.05 edgep95 1.408
+  walk_default_r7 r9 ph1/3 round2 loss 15.66 nit 100 pen 0.89 worst 1.02 collarpen 1.36 gap40 0.01 edgep95 1.403
+  walk_default_r7 r9 ph2/3 round0 loss 137.41 nit 100 pen 1.01 worst 1.08 collarpen 1.42 gap40 0.07 edgep95 1.439
+  walk_default_r7 r9 ph2/3 round1 loss 45.64 nit 100 pen 0.74 worst 0.94 collarpen 1.14 gap40 0.07 edgep95 1.397
+  walk_default_r7 r9 ph2/3 round2 loss 29.00 nit 100 pen 0.85 worst 1.0 collarpen 1.32 gap40 0.05 edgep95 1.38
+REFINE9 walk_default_r7 pen 1.74 -> 0.77 worst 2.11 -> 1.08 edge 1.623 -> 1.442 gap40 1.1 -> 0.08 collarpen 2.65 -> 1.29 score 1.924 -> 0.77 bwjump 0.36 t 1533
+  KEPT walk_default_r7
+== stance_jojo_leanback_armsfolded_r7 nf=40 phases 1->4 cfg={'phases': 4, 'alpha': 5.0, 'wp': 4.0, 'wf': 0.2, 'float_lim': 32, 'target': 7, 'focal': 14, 'bwp': 5.0, 'blam': 0.8, 'bmu': 0.03, 'bhi': 1.1, 'btarget': 5} t=1535
+  before pen 1.62 worst 2.11 edge 1.641 gap40 0.47 score 1.948
+  stance_jojo_leanback_armsfolded_r7 r9 ph0/4 round0 loss 197.26 nit 100 pen 1.67 worst 1.78 collarpen 2.03 gap40 0.04 edgep95 1.431
+  stance_jojo_leanback_armsfolded_r7 r9 ph0/4 round1 loss 77.53 nit 100 pen 1.43 worst 1.58 collarpen 1.89 gap40 0.06 edgep95 1.403
+  stance_jojo_leanback_armsfolded_r7 r9 ph0/4 round2 loss 36.02 nit 100 pen 1.57 worst 1.74 collarpen 1.82 gap40 0.07 edgep95 1.399
+  stance_jojo_leanback_armsfolded_r7 r9 ph1/4 round0 loss 212.94 nit 100 pen 1.32 worst 1.6 collarpen 1.72 gap40 0.06 edgep95 1.44
+  stance_jojo_leanback_armsfolded_r7 r9 ph1/4 round1 loss 74.84 nit 100 pen 1.33 worst 2.31 collarpen 1.45 gap40 0.15 edgep95 1.41
+  stance_jojo_leanback_armsfolded_r7 r9 ph1/4 round2 loss 29.38 nit 100 pen 1.06 worst 1.6 collarpen 1.28 gap40 0.01 edgep95 1.402
+  stance_jojo_leanback_armsfolded_r7 r9 ph2/4 round0 loss 171.02 nit 100 pen 1.22 worst 1.36 collarpen 1.31 gap40 0.02 edgep95 1.436
+  stance_jojo_leanback_armsfolded_r7 r9 ph2/4 round1 loss 85.90 nit 100 pen 1.48 worst 2.13 collarpen 2.01 gap40 0.0 edgep95 1.405
+  stance_jojo_leanback_armsfolded_r7 r9 ph2/4 round2 loss 28.20 nit 100 pen 1.13 worst 1.52 collarpen 1.29 gap40 0.02 edgep95 1.404
+  stance_jojo_leanback_armsfolded_r7 r9 ph3/4 round0 loss 198.12 nit 100 pen 1.39 worst 1.58 collarpen 1.71 gap40 0.01 edgep95 1.457
+  stance_jojo_leanback_armsfolded_r7 r9 ph3/4 round1 loss 88.64 nit 100 pen 1.48 worst 1.7 collarpen 1.81 gap40 0.04 edgep95 1.429
+  stance_jojo_leanback_armsfolded_r7 r9 ph3/4 round2 loss 39.47 nit 100 pen 1.04 worst 1.34 collarpen 1.39 gap40 0.02 edgep95 1.409
+REFINE9 stance_jojo_leanback_armsfolded_r7 pen 1.62 -> 1.06 worst 2.11 -> 1.58 edge 1.641 -> 1.446 gap40 0.47 -> 0.05 collarpen 2.18 -> 1.53 score 1.948 -> 1.06 bwjump 0.93 t 1630
+  KEPT stance_jojo_leanback_armsfolded_r7
+== react_laugh_r7 nf=40 phases 4->8 cfg={'phases': 8, 'alpha': 6.0, 'wp': 4.0, 'wf': 0.5, 'float_lim': 28, 'target': 7, 'focal': 14, 'bwp': 5.0, 'blam': 0.8, 'bmu': 0.03, 'bhi': 1.1, 'btarget': 5} t=1642
+  before pen 2.27 worst 4.57 edge 1.614 gap40 3.52 score 2.624
+  react_laugh_r7 r9 ph0/8 round0 loss 221.73 nit 100 pen 1.02 worst 1.18 collarpen 1.59 gap40 0.57 edgep95 1.464
+  react_laugh_r7 r9 ph0/8 round1 loss 82.10 nit 100 pen 0.86 worst 1.32 collarpen 0.84 gap40 0.58 edgep95 1.438
+  react_laugh_r7 r9 ph0/8 round2 loss 43.84 nit 100 pen 0.99 worst 1.24 collarpen 0.87 gap40 0.64 edgep95 1.43
+  react_laugh_r7 r9 ph1/8 round0 loss 339.53 nit 100 pen 3.07 worst 5.77 collarpen 3.19 gap40 1.68 edgep95 1.593
+  react_laugh_r7 r9 ph1/8 round1 loss 147.77 nit 100 pen 1.72 worst 3.77 collarpen 1.65 gap40 1.63 edgep95 1.619
+  react_laugh_r7 r9 ph1/8 round2 loss 101.56 nit 100 pen 1.81 worst 3.33 collarpen 1.45 gap40 1.52 edgep95 1.619
+  react_laugh_r7 r9 ph2/8 round0 loss 186.35 nit 100 pen 1.66 worst 1.93 collarpen 2.16 gap40 1.67 edgep95 1.48
+  react_laugh_r7 r9 ph2/8 round1 loss 82.66 nit 100 pen 1.23 worst 1.48 collarpen 1.49 gap40 0.37 edgep95 1.452
+  react_laugh_r7 r9 ph2/8 round2 loss 34.38 nit 100 pen 1.04 worst 1.44 collarpen 1.12 gap40 0.29 edgep95 1.445
+  react_laugh_r7 r9 ph3/8 round0 loss 283.07 nit 100 pen 1.96 worst 2.63 collarpen 2.09 gap40 0.43 edgep95 1.546
+  react_laugh_r7 r9 ph3/8 round1 loss 120.06 nit 100 pen 1.36 worst 2.33 collarpen 1.29 gap40 0.74 edgep95 1.527
+  react_laugh_r7 r9 ph3/8 round2 loss 76.42 nit 100 pen 1.06 worst 1.86 collarpen 0.85 gap40 0.65 edgep95 1.516
+  react_laugh_r7 r9 ph4/8 round0 loss 279.63 nit 100 pen 2.58 worst 4.07 collarpen 1.59 gap40 0.77 edgep95 1.583
+  react_laugh_r7 r9 ph4/8 round1 loss 121.63 nit 100 pen 2.42 worst 3.79 collarpen 0.85 gap40 0.85 edgep95 1.596
+  react_laugh_r7 r9 ph4/8 round2 loss 95.81 nit 100 pen 2.54 worst 4.07 collarpen 0.63 gap40 0.85 edgep95 1.61
+  react_laugh_r7 r9 ph5/8 round0 loss 197.18 nit 100 pen 1.71 worst 2.17 collarpen 3.05 gap40 0.94 edgep95 1.453
+  react_laugh_r7 r9 ph5/8 round1 loss 65.85 nit 100 pen 1.19 worst 1.6 collarpen 1.86 gap40 0.89 edgep95 1.419
+  react_laugh_r7 r9 ph5/8 round2 loss 34.33 nit 100 pen 1.0 worst 1.24 collarpen 1.63 gap40 0.57 edgep95 1.424
+  react_laugh_r7 r9 ph6/8 round0 loss 249.62 nit 100 pen 1.48 worst 1.7 collarpen 2.02 gap40 0.86 edgep95 1.424
+  react_laugh_r7 r9 ph6/8 round1 loss 134.11 nit 100 pen 1.1 worst 1.44 collarpen 1.42 gap40 0.57 edgep95 1.397
+  react_laugh_r7 r9 ph6/8 round2 loss 61.44 nit 100 pen 1.02 worst 1.3 collarpen 1.48 gap40 0.44 edgep95 1.388
+  react_laugh_r7 r9 ph7/8 round0 loss 210.25 nit 100 pen 1.17 worst 2.15 collarpen 1.66 gap40 0.69 edgep95 1.361
+  react_laugh_r7 r9 ph7/8 round1 loss 98.03 nit 100 pen 0.95 worst 1.4 collarpen 1.21 gap40 0.78 edgep95 1.35
+  react_laugh_r7 r9 ph7/8 round2 loss 61.57 nit 100 pen 1.0 worst 1.99 collarpen 1.43 gap40 0.65 edgep95 1.336
+REFINE9 react_laugh_r7 pen 2.27 -> 1.18 worst 4.57 -> 3.49 edge 1.614 -> 1.64 gap40 3.52 -> 0.85 collarpen 3.35 -> 1.7 score 2.624 -> 1.5 bwjump 1.2 t 1896
+  KEPT react_laugh_r7
+== idle_default_r7 nf=40 phases 1->4 cfg={'phases': 4, 'alpha': 3.5, 'wp': 4.0, 'wf': 0.2, 'float_lim': 32, 'target': 7, 'focal': 14, 'bwp': 5.0, 'blam': 0.8, 'bmu': 0.03, 'bhi': 1.1, 'btarget': 5} t=1911
+  before pen 1.88 worst 2.37 edge 1.606 gap40 0.95 score 1.928
+  idle_default_r7 r9 ph0/4 round0 loss 156.99 nit 100 pen 1.68 worst 1.82 collarpen 2.05 gap40 0.0 edgep95 1.427
+  idle_default_r7 r9 ph0/4 round1 loss 62.90 nit 100 pen 1.52 worst 1.66 collarpen 2.23 gap40 0.09 edgep95 1.395
+  idle_default_r7 r9 ph0/4 round2 loss 36.12 nit 100 pen 1.41 worst 1.58 collarpen 1.73 gap40 0.11 edgep95 1.387
+  idle_default_r7 r9 ph1/4 round0 loss 159.14 nit 100 pen 1.19 worst 1.6 collarpen 1.52 gap40 0.06 edgep95 1.422
+  idle_default_r7 r9 ph1/4 round1 loss 66.21 nit 100 pen 1.43 worst 1.8 collarpen 1.67 gap40 0.25 edgep95 1.393
+  idle_default_r7 r9 ph1/4 round2 loss 40.26 nit 100 pen 1.13 worst 1.4 collarpen 1.51 gap40 0.14 edgep95 1.383
+  idle_default_r7 r9 ph2/4 round0 loss 149.66 nit 100 pen 1.25 worst 1.6 collarpen 1.44 gap40 0.03 edgep95 1.435
+  idle_default_r7 r9 ph2/4 round1 loss 74.64 nit 100 pen 1.26 worst 1.42 collarpen 1.54 gap40 0.15 edgep95 1.401
+  idle_default_r7 r9 ph2/4 round2 loss 34.75 nit 100 pen 1.0 worst 1.42 collarpen 1.35 gap40 0.14 edgep95 1.39
+  idle_default_r7 r9 ph3/4 round0 loss 168.34 nit 100 pen 1.35 worst 1.72 collarpen 1.68 gap40 0.02 edgep95 1.439
+  idle_default_r7 r9 ph3/4 round1 loss 70.41 nit 100 pen 1.36 worst 1.62 collarpen 1.65 gap40 0.11 edgep95 1.404
+  idle_default_r7 r9 ph3/4 round2 loss 34.13 nit 100 pen 1.19 worst 1.48 collarpen 1.67 gap40 0.13 edgep95 1.394
+REFINE9 idle_default_r7 pen 1.88 -> 1.08 worst 2.37 -> 1.44 edge 1.606 -> 1.432 gap40 0.95 -> 0.11 collarpen 2.5 -> 1.65 score 1.928 -> 1.08 bwjump 0.4 t 2025
+  KEPT idle_default_r7
+shared edge {'p50': 1.0, 'p90': 1.069, 'p95': 1.335, 'p99': 2.205, 'max': 111.72}
+DONE 2026
