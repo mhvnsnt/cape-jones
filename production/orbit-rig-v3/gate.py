@@ -80,6 +80,14 @@ def gate_file(path, lane=None):
     if not os.path.exists(path): return check(f"{name}:exists",False,"missing")
     # RAW ALPHA LAW (owner Dec24): disapproved/likeness-drift UNUSED hash
     # blocklist — a blocklisted hash can never ship in render/sheet/proof.
+    # BAND-SLICE BAN (owner 2026-12-25): band-sliced/square-cropped pieces
+    # BANNED FOREVER unless owner explicitly says slice that way (he never
+    # does). Banned piece dirs/sources FAIL even if hash is new.
+    BANNED=("assets/pieces-front","assets/pieces-back","assets/pieces-side",
+            "assets/pieces-3q","assets/pieces-head","assets/pieces-limb-isolated",
+            "assets/head360","pieces-nopupils","band-slice","band_slice")
+    check(f"{name}:band-slice-ban", not any(b in rel for b in BANNED),
+          "BAND-SLICED/SQUARE-CROP PIECE BANNED FOREVER (owner 2026-12-25)" if any(b in rel for b in BANNED) else "not a band-sliced piece path")
     check(f"{name}:unused-blocklist", sha(path) not in BLOCKLIST,
           f"sha in UNUSED-BLOCKLIST ({len(BLOCKLIST)} hashes) = DISAPPROVED, blocked" if sha(path) in BLOCKLIST else f"not blocklisted ({len(BLOCKLIST)} hashes)")
     # lane ownership
@@ -90,7 +98,7 @@ def gate_file(path, lane=None):
     side=path+".gate.json"
     decl=json.load(open(side)) if os.path.exists(side) else {}
     srcs=decl.get("sources",[])
-    bad=[s for s in srcs if "/proof/" in s or s.startswith("proof/") or "/verdict/" in s or "hires" in s]
+    bad=[s for s in srcs if "/proof/" in s or s.startswith("proof/") or "/verdict/" in s or "hires" in s or "pieces-front" in s or "pieces-limb" in s or "pieces-3q" in s or "pieces-back" in s or "pieces-side" in s or "pieces-head" in s or "pieces-nopupils" in s]
     check(f"{name}:proofs-never-inputs",not bad,f"bad sources {bad}" if bad else f"sources={srcs}")
     check(f"{name}:source-is-master",bool(srcs) and all(s.startswith(("master/","assets/master/","assets/banks/","assets/pieces","assets/cells","assets/puppet","assets/libraries","assets/tricks")) for s in srcs),f"sources must declare master/ layered source in .gate.json, got {srcs or 'UNDECLARED'}")
     check(f"{name}:one-resample",decl.get("resamples",1)<=1 and not decl.get("nearest"),

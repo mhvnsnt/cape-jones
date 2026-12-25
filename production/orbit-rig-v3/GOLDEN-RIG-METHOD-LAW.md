@@ -91,3 +91,11 @@ FLA/XFL verification in Animate, animator controls + cycles + lip-sync +
 hand-depth/cape proven in a production shot, comp finish in shot.
 
 — Muse Cape (golden method lane)
+
+## BAND-SLICE BAN (owner, 2026-12-25)
+Band-sliced / square-cropped pieces are BANNED FOREVER unless owner explicitly
+says to slice that way (he never does). Never make or use them again. All band
+piece dirs deleted + hash-blocklisted UNUSED (see BAND-SLICE-BAN-DEC25.md);
+gate.py `band-slice-ban` FAILs banned paths/sources. Sheets stay labelled
+sheets, never pieces. Approved drawn/bank/dance pieces only.
+— Muse Cape (band-slice ban lane)
