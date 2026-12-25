@@ -1,0 +1,200 @@
+{
+ "verified_at_cst": "2026-12-20 (run in this session)",
+ "gate": "/home/hatch/workspace/cape-permanent-lock-dec20/permanent_lock_gate.py",
+ "thresholds": {
+  "hand_scale_deviation_max_pct": 3.0,
+  "wrist_overlap_min_src_px": 8.0,
+  "junction_bg_max": 0,
+  "border_alpha_max": 0
+ },
+ "per_rig": {
+  "afrobeatz_v7": {
+   "exit_code": 0,
+   "stdout": "PERMANENT LOCK GATE PASS ['/home/hatch/workspace/cape-afrobeatz-rig-v7-dec20/proof/gate-v7.json']",
+   "stderr": "",
+   "verdict": "PASS",
+   "schema_audit": {
+    "path": "/home/hatch/workspace/cape-afrobeatz-rig-v7-dec20/proof/gate-v7.json",
+    "exists": true,
+    "top_level_keys": [
+     "arm_body_light_edge_speckle_px",
+     "arm_gap_samples",
+     "arm_samples",
+     "blade_gold_px_chain_off",
+     "blade_gold_px_chain_on",
+     "border_alpha_max",
+     "canonical_ink_w_src_px",
+     "chain_swing_gold",
+     "chain_swing_gold_min",
+     "fk",
+     "fore_sense",
+     "gold_px_chain_off",
+     "gold_px_chain_on",
+     "hand_sense",
+     "hand_standard",
+     "joint_limits",
+     "mouth_white_corner_bright_px",
+     "native_eye_feature_covered_frac",
+     "native_mouth_feature_covered_frac",
+     "neck_chain_gold_px_chain_on",
+     "nose_roi_max_diff_all_swaps",
+     "pass",
+     "pieces",
+     "pose_joint_limit_violations",
+     "poses",
+     "white_fringe_dark_pieces",
+     "white_fringe_total",
+     "wrist_attachment"
+    ],
+    "has_border_alpha_max_top": true,
+    "border_alpha_max_top": 0,
+    "has_hand_standard": true,
+    "has_wrist_attachment": true,
+    "pass_field": true,
+    "hand_deviation_pct_max_abs": 0.0,
+    "wrist_junction_bg_max": 0,
+    "wrist_overlap_src_px_min": 13.5
+   },
+   "honest_assessment": "LEGITIMATE PASS: canonical schema present (border_alpha_max=0, hand_standard deviations 0.0, wrist_attachment junction_bg=0 overlap>=13.5)"
+  },
+  "brotherman_v15_newest": {
+   "exit_code": 0,
+   "stdout": "PERMANENT LOCK GATE PASS ['/home/hatch/workspace/cape-brotherman-gp-v15-dec20/proof/gate-v15.json']",
+   "stderr": "",
+   "verdict": "PASS",
+   "schema_audit": {
+    "path": "/home/hatch/workspace/cape-brotherman-gp-v15-dec20/proof/gate-v15.json",
+    "exists": true,
+    "top_level_keys": [
+     "border_alpha_max",
+     "hands",
+     "junction_bg",
+     "pass"
+    ],
+    "has_border_alpha_max_top": true,
+    "border_alpha_max_top": 0,
+    "has_hand_standard": false,
+    "has_wrist_attachment": false,
+    "pass_field": true,
+    "alt_hands_deviation_pct": {
+     "fist_R": 0.0,
+     "fist_L": 0.0,
+     "open_R": 0.0,
+     "open_L": 0.0,
+     "grab_R": 0.0,
+     "grab_L": 0.0,
+     "point_R": 0.0,
+     "point_L": 0.0,
+     "fla_thumbsup": 0.0,
+     "fla_peace": 0.0,
+     "fla_rockon": 0.0,
+     "fla_chop": 0.0,
+     "fla_relaxed": 0.0,
+     "fla_beckon": 0.0,
+     "fla_fistpump": 0.0,
+     "fla_point2": 0.0
+    },
+    "alt_junction_bg_samples_nonzero": {
+     "trap_stress_R": 1,
+     "head_turn_R": 2
+    }
+   },
+   "honest_assessment": "GATE PASS BUT FALSE/VACUOUS for hands+wrists: gate ignores alt schema hands/junction_bg; alt data shows junction bg_samples trap_stress_R=1, head_turn_R=2 (>0 registry max) which gate did not catch; no overlap field checked. Border_alpha_max=0 and pass=true were checked."
+  },
+  "jerome_v2": {
+   "exit_code": 0,
+   "stdout": "PERMANENT LOCK GATE PASS ['/home/hatch/workspace/cape-jerome-rig-v2-dec20/proof/gate-v2.json']",
+   "stderr": "",
+   "verdict": "PASS",
+   "schema_audit": {
+    "path": "/home/hatch/workspace/cape-jerome-rig-v2-dec20/proof/gate-v2.json",
+    "exists": true,
+    "top_level_keys": [
+     "arm_check",
+     "arm_outer_clip_max_px",
+     "baked_LR",
+     "border_alpha_max",
+     "canonical",
+     "dual_gp_overlays",
+     "hand_under_forearm",
+     "idle_feet",
+     "method",
+     "navy_fringe_px",
+     "pass",
+     "pieces",
+     "pivot_dots_on_art",
+     "poses",
+     "rest_recomposite_iou",
+     "single_axis_euler_fk",
+     "status",
+     "walk"
+    ],
+    "has_border_alpha_max_top": true,
+    "border_alpha_max_top": 0,
+    "has_hand_standard": false,
+    "has_wrist_attachment": false,
+    "pass_field": true
+   },
+   "honest_assessment": "GATE PASS BUT VACUOUS for hands+wrists: no hand_standard/wrist_attachment fields to check; only border_alpha_max=0 and pass=true checked."
+  },
+  "jerome_v3_nocrop": {
+   "exit_code": 0,
+   "stdout": "PERMANENT LOCK GATE PASS ['/home/hatch/workspace/cape-jerome-rig-v3-dec20/proof/gate-v3-nocrop.json']",
+   "stderr": "",
+   "verdict": "PASS",
+   "schema_audit": {
+    "path": "/home/hatch/workspace/cape-jerome-rig-v3-dec20/proof/gate-v3-nocrop.json",
+    "exists": true,
+    "top_level_keys": [
+     "no_crop_window",
+     "owner_dec20_1014",
+     "pass",
+     "status",
+     "wrist_standard"
+    ],
+    "has_border_alpha_max_top": false,
+    "border_alpha_max_top": null,
+    "has_hand_standard": false,
+    "has_wrist_attachment": false,
+    "pass_field": true,
+    "nested_no_crop_border_alpha_max": 0
+   },
+   "honest_assessment": "GATE PASS BUT VACUOUS: no top-level border_alpha_max (nested no_crop_window.border_alpha_max=0 ignored, defaults 0), no hand_standard/wrist_attachment; only pass=true checked."
+  }
+ },
+ "combined_all_rigs": {
+  "exit_code": 0,
+  "stdout": "PERMANENT LOCK GATE PASS ['/home/hatch/workspace/cape-afrobeatz-rig-v7-dec20/proof/gate-v7.json', '/home/hatch/workspace/cape-brotherman-gp-v15-dec20/proof/gate-v15.json', '/home/hatch/workspace/cape-jerome-rig-v2-dec20/proof/gate-v2.json', '/home/hatch/workspace/cape-jerome-rig-v3-dec20/proof/gate-v3-nocrop.json']",
+  "stderr": "",
+  "verdict": "PASS"
+ },
+ "regressed_fixture": {
+  "fixture": {
+   "border_alpha_max": 255,
+   "pass": true,
+   "hand_standard": {
+    "baby_hand": {
+     "deviation_pct": -48.0
+    }
+   },
+   "wrist_attachment": {
+    "idle_r": {
+     "junction_bg": 17,
+     "overlap_src_px": 2.0
+    }
+   }
+  },
+  "fixture_path_tmp": "/tmp/tmp7ecwvhic-regressed-fixture.json",
+  "expected": "FAIL exit 1 on all three: border alpha, baby hands -48%, junction bg (and overlap)",
+  "result": {
+   "exit_code": 1,
+   "stdout": "PERMANENT LOCK GATE FAIL\n - tmp7ecwvhic-regressed-fixture.json: border_alpha 255 crop/clip\n - tmp7ecwvhic-regressed-fixture.json: hand baby_hand scale deviation -48.0% baby/oversize hands\n - tmp7ecwvhic-regressed-fixture.json: wrist idle_r junction bg 17 not flush\n - tmp7ecwvhic-regressed-fixture.json: wrist idle_r overlap 2.0 pinwheel pivot",
+   "stderr": "",
+   "verdict": "FAIL"
+  },
+  "proven_fail": true
+ },
+ "overall_honest_verdict": "Gate correctly PASSes canonical-schema AfroBeatz v7 and correctly FAILs regressed canonical fixture, BUT does NOT enforce hand/wrist/border rules on BROTHERMAN v15 or Jerome v2/v3 schemas (missing/alt field names default to pass). BROTHERMAN v15 alt junction data (1 and 2 bg samples) violates junction_bg_max=0 yet gate PASSes. Fix required before relying on it: fail-closed on missing canonical fields and/or normalize alt schemas (hands->hand_standard, junction_bg.bg_samples, nested no_crop_window.border_alpha_max).",
+ "not_landed": true,
+ "scene_render_touched": false
+}

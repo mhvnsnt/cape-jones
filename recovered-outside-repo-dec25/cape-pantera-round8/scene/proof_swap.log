@@ -1,0 +1,78 @@
+swap 12 classic intro 0.71
+swap 36 classic intro 1.73
+swap 60 classic neutral 0.52
+swap 74 leo heavy 0.07
+swap 80 leo heavy 0.27
+swap 92 leo heavy 0.69
+swap 104 leopard win 0.95
+swap 116 leopard win 1.47
+swap 128 snow block 0.35
+swap 140 snow block 0.87
+swap 152 crimson medium (pre-twist window) 0.2
+swap 158 crimson medium (pre-twist window) 0.35
+swap 164 bronze intro 1.1
+swap 172 bronze intro 1.45
+swap 184 bronze intro 1.97
+swap 196 classic win 0.94
+swap 204 classic win 1.28
+swap 216 classic win 1.79
+swap 228 classic win 2.3
+{
+ "fight neutral": {
+  "mean": -0.901,
+  "toward_jones": true
+ },
+ "fight medium": {
+  "mean": -0.879,
+  "toward_jones": true
+ },
+ "fight heavy": {
+  "mean": -0.854,
+  "toward_jones": true
+ },
+ "fight block": {
+  "mean": -0.776,
+  "toward_jones": true
+ },
+ "fight light": {
+  "mean": -0.891,
+  "toward_jones": true
+ },
+ "fight win": {
+  "mean": -0.605,
+  "toward_jones": true
+ },
+ "swap classic intro": {
+  "mean": -0.735,
+  "toward_jones": true
+ },
+ "swap classic neutral": {
+  "mean": -0.902,
+  "toward_jones": true
+ },
+ "swap leo heavy": {
+  "mean": -0.802,
+  "toward_jones": true
+ },
+ "swap leopard win": {
+  "mean": -0.574,
+  "toward_jones": true
+ },
+ "swap snow block": {
+  "mean": -0.798,
+  "toward_jones": true
+ },
+ "swap crimson medium (pre-twist window)": {
+  "mean": -0.906,
+  "toward_jones": true
+ },
+ "swap bronze intro": {
+  "mean": -0.954,
+  "toward_jones": true
+ },
+ "swap classic win": {
+  "mean": -0.829,
+  "toward_jones": true
+ }
+}
+{}
