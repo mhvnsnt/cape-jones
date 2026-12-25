@@ -1,0 +1,699 @@
+{
+ "3qR": {
+  "place": {
+   "cape": [
+    0.547,
+    0.092,
+    1.4999
+   ],
+   "arm_far": [
+    0.707,
+    0.212,
+    0.2002
+   ],
+   "leg_far": [
+    0.583,
+    0.505,
+    0.2734
+   ],
+   "pelvis": [
+    0.547,
+    0.405,
+    0.2526
+   ],
+   "leg_near": [
+    0.388,
+    0.522,
+    0.3139
+   ],
+   "boots": [
+    0.483,
+    0.905,
+    0.2141
+   ],
+   "torso": [
+    0.547,
+    0.155,
+    0.3743
+   ],
+   "arm_near": [
+    0.323,
+    0.202,
+    0.1571
+   ],
+   "hand_far": [
+    0.655,
+    0.472,
+    0.1408
+   ],
+   "hand_near": [
+    0.332,
+    0.455,
+    0.1012
+   ],
+   "face": [
+    0.542,
+    0.118,
+    0.1206
+   ],
+   "head_cowl": [
+    0.547,
+    0.015,
+    0.1733
+   ],
+   "eyes_default": [
+    0.547,
+    0.095,
+    0.1816
+   ]
+  },
+  "score": 119.5,
+  "alpha_iou": 0.638,
+  "mean_rgb_diff": 61.6,
+  "layers": [
+   "cape",
+   "arm_far",
+   "leg_far",
+   "pelvis",
+   "leg_near",
+   "boots",
+   "torso",
+   "arm_near",
+   "hand_far",
+   "hand_near",
+   "face",
+   "head_cowl",
+   "eyes_default"
+  ],
+  "pieces_used": [
+   "cape",
+   "arm_far",
+   "leg_far",
+   "pelvis",
+   "leg_near",
+   "boots",
+   "torso",
+   "arm_near",
+   "hand_far",
+   "hand_near",
+   "face",
+   "head_cowl",
+   "eyes_default"
+  ]
+ },
+ "sideR": {
+  "place": {
+   "cape": [
+    0.42,
+    0.06,
+    0.3
+   ],
+   "arm_far": [
+    0.627,
+    0.19,
+    0.1766
+   ],
+   "leg_far": [
+    0.558,
+    0.475,
+    0.2323
+   ],
+   "pelvis": [
+    0.487,
+    0.405,
+    0.1756
+   ],
+   "leg_near": [
+    0.527,
+    0.48,
+    0.2302
+   ],
+   "boots": [
+    0.55,
+    0.88,
+    0.1824
+   ],
+   "torso": [
+    0.452,
+    0.143,
+    0.2301
+   ],
+   "arm_near": [
+    0.487,
+    0.165,
+    0.1756
+   ],
+   "hand_far": [
+    0.533,
+    0.43,
+    0.1135
+   ],
+   "hand_near": [
+    0.47,
+    0.435,
+    0.1114
+   ],
+   "face": [
+    0.607,
+    0.095,
+    0.0848
+   ],
+   "head_cowl": [
+    0.567,
+    0.015,
+    0.2331
+   ],
+   "eyes_default": [
+    0.597,
+    0.09,
+    0.0636
+   ]
+  },
+  "score": 97.4,
+  "alpha_iou": 0.695,
+  "mean_rgb_diff": 48.7,
+  "layers": [
+   "cape",
+   "arm_far",
+   "leg_far",
+   "pelvis",
+   "leg_near",
+   "boots",
+   "torso",
+   "arm_near",
+   "hand_far",
+   "hand_near",
+   "face",
+   "head_cowl",
+   "eyes_default"
+  ],
+  "pieces_used": [
+   "arm_far",
+   "leg_far",
+   "pelvis",
+   "leg_near",
+   "boots",
+   "torso",
+   "arm_near",
+   "hand_far",
+   "hand_near",
+   "face",
+   "head_cowl",
+   "eyes_default"
+  ]
+ },
+ "3qBR": {
+  "place": {
+   "leg_far": [
+    0.625,
+    0.462,
+    0.2392
+   ],
+   "leg_near": [
+    0.398,
+    0.462,
+    0.2377
+   ],
+   "boots": [
+    0.547,
+    0.905,
+    0.2313
+   ],
+   "pelvis": [
+    0.542,
+    0.417,
+    0.2411
+   ],
+   "torso": [
+    0.547,
+    0.155,
+    0.4396
+   ],
+   "cape": [
+    0.458,
+    0.087,
+    0.7452
+   ],
+   "arm_far": [
+    0.712,
+    0.123,
+    0.2243
+   ],
+   "arm_near": [
+    0.288,
+    0.212,
+    0.1938
+   ],
+   "hand_far": [
+    0.727,
+    0.425,
+    0.1441
+   ],
+   "hand_near": [
+    0.333,
+    0.383,
+    0.1141
+   ],
+   "cape_collar": [
+    0.512,
+    0.092,
+    0.1771
+   ],
+   "head_cowl": [
+    0.547,
+    0.008,
+    0.2022
+   ]
+  },
+  "score": 83.5,
+  "alpha_iou": 0.796,
+  "mean_rgb_diff": 50.9,
+  "layers": [
+   "leg_far",
+   "leg_near",
+   "boots",
+   "pelvis",
+   "torso",
+   "cape",
+   "arm_far",
+   "arm_near",
+   "hand_far",
+   "hand_near",
+   "cape_collar",
+   "head_cowl"
+  ],
+  "pieces_used": [
+   "leg_far",
+   "leg_near",
+   "boots",
+   "pelvis",
+   "torso",
+   "cape",
+   "arm_far",
+   "arm_near",
+   "hand_far",
+   "hand_near",
+   "cape_collar",
+   "head_cowl"
+  ]
+ },
+ "back": {
+  "place": {
+   "leg_far": [
+    0.57,
+    0.517,
+    0.2666
+   ],
+   "leg_near": [
+    0.412,
+    0.522,
+    0.2689
+   ],
+   "boots": [
+    0.487,
+    0.858,
+    0.2523
+   ],
+   "pelvis": [
+    0.5,
+    0.405,
+    0.268
+   ],
+   "torso": [
+    0.5,
+    0.15,
+    0.5565
+   ],
+   "cape": [
+    0.5,
+    0.092,
+    0.6988
+   ],
+   "arm_far": [
+    0.712,
+    0.212,
+    0.1085
+   ],
+   "arm_near": [
+    0.288,
+    0.207,
+    0.1118
+   ],
+   "hand_far": [
+    0.727,
+    0.378,
+    0.1307
+   ],
+   "hand_near": [
+    0.273,
+    0.395,
+    0.1152
+   ],
+   "cape_collar": [
+    0.5,
+    0.092,
+    0.3289
+   ],
+   "head_cowl": [
+    0.5,
+    0.008,
+    0.1616
+   ]
+  },
+  "score": 68.8,
+  "alpha_iou": 0.805,
+  "mean_rgb_diff": 37.7,
+  "layers": [
+   "leg_far",
+   "leg_near",
+   "boots",
+   "pelvis",
+   "torso",
+   "cape",
+   "arm_far",
+   "arm_near",
+   "hand_far",
+   "hand_near",
+   "cape_collar",
+   "head_cowl"
+  ],
+  "pieces_used": [
+   "leg_far",
+   "leg_near",
+   "boots",
+   "pelvis",
+   "torso",
+   "cape",
+   "arm_far",
+   "arm_near",
+   "hand_far",
+   "hand_near",
+   "cape_collar",
+   "head_cowl"
+  ]
+ },
+ "3qBL": {
+  "place": {
+   "leg_far": [
+    0.405,
+    0.475,
+    0.1962
+   ],
+   "leg_near": [
+    0.62,
+    0.512,
+    0.2299
+   ],
+   "boots": [
+    0.547,
+    0.857,
+    0.2088
+   ],
+   "pelvis": [
+    0.5,
+    0.405,
+    0.2184
+   ],
+   "torso": [
+    0.453,
+    0.167,
+    0.3789
+   ],
+   "cape": [
+    0.547,
+    0.058,
+    1.3202
+   ],
+   "arm_far": [
+    0.34,
+    0.182,
+    0.2804
+   ],
+   "arm_near": [
+    0.682,
+    0.212,
+    0.2004
+   ],
+   "hand_far": [
+    0.35,
+    0.425,
+    0.1398
+   ],
+   "hand_near": [
+    0.727,
+    0.408,
+    0.1343
+   ],
+   "cape_collar": [
+    0.547,
+    0.14,
+    0.2351
+   ],
+   "head_cowl": [
+    0.453,
+    0.013,
+    0.1935
+   ]
+  },
+  "score": 116.2,
+  "alpha_iou": 0.701,
+  "mean_rgb_diff": 68.4,
+  "layers": [
+   "leg_far",
+   "leg_near",
+   "boots",
+   "pelvis",
+   "torso",
+   "cape",
+   "arm_far",
+   "arm_near",
+   "hand_far",
+   "hand_near",
+   "cape_collar",
+   "head_cowl"
+  ],
+  "pieces_used": [
+   "leg_far",
+   "leg_near",
+   "boots",
+   "pelvis",
+   "torso",
+   "cape",
+   "arm_far",
+   "arm_near",
+   "hand_far",
+   "hand_near",
+   "cape_collar",
+   "head_cowl"
+  ]
+ },
+ "sideL": {
+  "place": {
+   "cape": [
+    0.42,
+    0.06,
+    0.3
+   ],
+   "arm_far": [
+    0.423,
+    0.177,
+    0.174
+   ],
+   "leg_far": [
+    0.457,
+    0.458,
+    0.2594
+   ],
+   "pelvis": [
+    0.505,
+    0.387,
+    0.1824
+   ],
+   "leg_near": [
+    0.617,
+    0.428,
+    0.2001
+   ],
+   "boots": [
+    0.473,
+    0.887,
+    0.1746
+   ],
+   "torso": [
+    0.512,
+    0.157,
+    0.2077
+   ],
+   "arm_near": [
+    0.533,
+    0.158,
+    0.1685
+   ],
+   "hand_far": [
+    0.488,
+    0.442,
+    0.1398
+   ],
+   "hand_near": [
+    0.627,
+    0.447,
+    0.1237
+   ],
+   "face": [
+    0.555,
+    0.125,
+    0.0711
+   ],
+   "head_cowl": [
+    0.473,
+    0.027,
+    0.2304
+   ],
+   "eyes_default": [
+    0.52,
+    0.077,
+    0.0645
+   ]
+  },
+  "score": 116.8,
+  "alpha_iou": 0.728,
+  "mean_rgb_diff": 73.4,
+  "layers": [
+   "cape",
+   "arm_far",
+   "leg_far",
+   "pelvis",
+   "leg_near",
+   "boots",
+   "torso",
+   "arm_near",
+   "hand_far",
+   "hand_near",
+   "face",
+   "head_cowl",
+   "eyes_default"
+  ],
+  "pieces_used": [
+   "arm_far",
+   "leg_far",
+   "pelvis",
+   "leg_near",
+   "boots",
+   "torso",
+   "arm_near",
+   "hand_far",
+   "hand_near",
+   "face",
+   "head_cowl",
+   "eyes_default"
+  ]
+ },
+ "3qFL": {
+  "place": {
+   "cape": [
+    0.453,
+    0.092,
+    1.5045
+   ],
+   "arm_far": [
+    0.335,
+    0.188,
+    0.1991
+   ],
+   "leg_far": [
+    0.358,
+    0.487,
+    0.2916
+   ],
+   "pelvis": [
+    0.458,
+    0.452,
+    0.2526
+   ],
+   "leg_near": [
+    0.548,
+    0.522,
+    0.2844
+   ],
+   "boots": [
+    0.547,
+    0.91,
+    0.1837
+   ],
+   "torso": [
+    0.458,
+    0.155,
+    0.4334
+   ],
+   "arm_near": [
+    0.683,
+    0.207,
+    0.16
+   ],
+   "hand_far": [
+    0.273,
+    0.437,
+    0.1225
+   ],
+   "hand_near": [
+    0.685,
+    0.408,
+    0.1408
+   ],
+   "face": [
+    0.453,
+    0.088,
+    0.1517
+   ],
+   "head_cowl": [
+    0.453,
+    0.02,
+    0.1737
+   ],
+   "eyes_default": [
+    0.453,
+    0.1,
+    0.1651
+   ]
+  },
+  "score": 113.8,
+  "alpha_iou": 0.629,
+  "mean_rgb_diff": 54.4,
+  "layers": [
+   "cape",
+   "arm_far",
+   "leg_far",
+   "pelvis",
+   "leg_near",
+   "boots",
+   "torso",
+   "arm_near",
+   "hand_far",
+   "hand_near",
+   "face",
+   "head_cowl",
+   "eyes_default"
+  ],
+  "pieces_used": [
+   "cape",
+   "arm_far",
+   "leg_far",
+   "pelvis",
+   "leg_near",
+   "boots",
+   "torso",
+   "arm_near",
+   "hand_far",
+   "hand_near",
+   "face",
+   "head_cowl",
+   "eyes_default"
+  ]
+ },
+ "front": {
+  "existing_rig_reused": true,
+  "new_front_pieces_built": 0,
+  "alpha_iou": 0.9999,
+  "mean_rgb_diff_union": 0.0
+ }
+}

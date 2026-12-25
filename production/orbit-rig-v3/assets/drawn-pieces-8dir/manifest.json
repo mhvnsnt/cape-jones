@@ -1,0 +1,2691 @@
+{
+ "lane": "A drawn pieces 8dir",
+ "sheets": {
+  "sheet1-3qfront": "gen/media-generation-draw-a-production-animation-ri-0-0adbcb8d-73a9-43fb-9fdc-bc7d0d34d7fc.webp",
+  "sheet2-side": "gen/media-generation-draw-a-production-animation-ri-0-3dd2bbf4-3dbd-4d8e-a003-90437eeeb2f7.webp",
+  "sheet3-3qback": "gen/media-generation-draw-a-production-animation-ri-0-349bc4ee-121f-497f-88c5-c7d9f62e355e.webp",
+  "sheet4-back-frontfix": "gen/media-generation-draw-a-production-animation-ri-0-ce5b9f57-65d3-4981-812b-3fd86fb0cd87.webp"
+ },
+ "directions": {
+  "3qR": {
+   "cape": {
+    "size": [
+     322,
+     349
+    ],
+    "components": 1
+   },
+   "head_cowl": {
+    "size": [
+     152,
+     237
+    ],
+    "components": 1
+   },
+   "face": {
+    "size": [
+     120,
+     95
+    ],
+    "components": 1
+   },
+   "torso": {
+    "size": [
+     320,
+     408
+    ],
+    "components": 1
+   },
+   "arm_near": {
+    "size": [
+     158,
+     480
+    ],
+    "components": 1
+   },
+   "arm_far": {
+    "size": [
+     157,
+     478
+    ],
+    "components": 1
+   },
+   "hand_near": {
+    "size": [
+     101,
+     127
+    ],
+    "components": 1
+   },
+   "hand_far": {
+    "size": [
+     117,
+     128
+    ],
+    "components": 1
+   },
+   "pelvis": {
+    "size": [
+     254,
+     235
+    ],
+    "components": 1
+   },
+   "leg_near": {
+    "size": [
+     205,
+     528
+    ],
+    "components": 1
+   },
+   "leg_far": {
+    "size": [
+     186,
+     550
+    ],
+    "components": 1
+   },
+   "boots": {
+    "size": [
+     295,
+     252
+    ],
+    "components": 2
+   },
+   "eyes_default": {
+    "size": [
+     192,
+     57
+    ],
+    "components": 2
+   },
+   "mouth_neutral": {
+    "size": [
+     141,
+     71
+    ],
+    "components": 1
+   },
+   "brows_neutral": {
+    "size": [
+     234,
+     37
+    ],
+    "components": 2
+   },
+   "eyes_angry": {
+    "size": [
+     190,
+     79
+    ],
+    "components": 2
+   },
+   "mouth_shout": {
+    "size": [
+     116,
+     138
+    ],
+    "components": 1
+   },
+   "brows_angry": {
+    "size": [
+     228,
+     71
+    ],
+    "components": 2
+   },
+   "eyes_closed": {
+    "size": [
+     187,
+     74
+    ],
+    "components": 4
+   },
+   "mouth_smile": {
+    "size": [
+     154,
+     90
+    ],
+    "components": 1
+   },
+   "brows_raised": {
+    "size": [
+     180,
+     45
+    ],
+    "components": 2
+   }
+  },
+  "3qFL": {
+   "cape": {
+    "size": [
+     323,
+     349
+    ],
+    "components": 1
+   },
+   "head_cowl": {
+    "size": [
+     151,
+     235
+    ],
+    "components": 1
+   },
+   "face": {
+    "size": [
+     120,
+     95
+    ],
+    "components": 1
+   },
+   "torso": {
+    "size": [
+     320,
+     410
+    ],
+    "components": 1
+   },
+   "arm_near": {
+    "size": [
+     183,
+     464
+    ],
+    "components": 1
+   },
+   "arm_far": {
+    "size": [
+     157,
+     480
+    ],
+    "components": 1
+   },
+   "hand_near": {
+    "size": [
+     101,
+     127
+    ],
+    "components": 1
+   },
+   "hand_far": {
+    "size": [
+     117,
+     128
+    ],
+    "components": 1
+   },
+   "pelvis": {
+    "size": [
+     254,
+     235
+    ],
+    "components": 1
+   },
+   "leg_near": {
+    "size": [
+     206,
+     527
+    ],
+    "components": 1
+   },
+   "leg_far": {
+    "size": [
+     186,
+     550
+    ],
+    "components": 1
+   },
+   "boots": {
+    "size": [
+     294,
+     252
+    ],
+    "components": 2
+   },
+   "eyes_default": {
+    "size": [
+     192,
+     57
+    ],
+    "components": 2
+   },
+   "mouth_neutral": {
+    "size": [
+     140,
+     69
+    ],
+    "components": 1
+   },
+   "brows_neutral": {
+    "size": [
+     234,
+     37
+    ],
+    "components": 2
+   },
+   "eyes_angry": {
+    "size": [
+     191,
+     78
+    ],
+    "components": 2
+   },
+   "mouth_shout": {
+    "size": [
+     116,
+     138
+    ],
+    "components": 1
+   },
+   "brows_angry": {
+    "size": [
+     229,
+     72
+    ],
+    "components": 2
+   },
+   "eyes_closed": {
+    "size": [
+     187,
+     74
+    ],
+    "components": 4
+   },
+   "mouth_smile": {
+    "size": [
+     155,
+     91
+    ],
+    "components": 1
+   },
+   "brows_raised": {
+    "size": [
+     180,
+     45
+    ],
+    "components": 2
+   }
+  },
+  "sideR": {
+   "cape": null,
+   "head_cowl": {
+    "size": [
+     163,
+     189
+    ],
+    "components": 1
+   },
+   "face": {
+    "size": [
+     76,
+     102
+    ],
+    "components": 1
+   },
+   "torso": {
+    "size": [
+     295,
+     770
+    ],
+    "components": 2
+   },
+   "arm_near": {
+    "size": [
+     124,
+     424
+    ],
+    "components": 1
+   },
+   "arm_far": {
+    "size": [
+     125,
+     425
+    ],
+    "components": 1
+   },
+   "hand_near": {
+    "size": [
+     105,
+     120
+    ],
+    "components": 1
+   },
+   "hand_far": {
+    "size": [
+     107,
+     120
+    ],
+    "components": 1
+   },
+   "pelvis": {
+    "size": [
+     188,
+     237
+    ],
+    "components": 1
+   },
+   "leg_near": {
+    "size": [
+     181,
+     578
+    ],
+    "components": 1
+   },
+   "leg_far": {
+    "size": [
+     180,
+     578
+    ],
+    "components": 1
+   },
+   "boots": {
+    "size": [
+     233,
+     243
+    ],
+    "components": 1
+   },
+   "eyes_default": {
+    "size": [
+     110,
+     77
+    ],
+    "components": 1
+   },
+   "mouth_neutral": {
+    "size": [
+     113,
+     178
+    ],
+    "components": 1
+   },
+   "brows_neutral": {
+    "size": [
+     92,
+     38
+    ],
+    "components": 1
+   },
+   "eyes_angry": {
+    "size": [
+     122,
+     84
+    ],
+    "components": 1
+   },
+   "mouth_shout": {
+    "size": [
+     139,
+     207
+    ],
+    "components": 1
+   },
+   "brows_angry": {
+    "size": [
+     114,
+     64
+    ],
+    "components": 1
+   },
+   "eyes_closed": {
+    "size": [
+     77,
+     27
+    ],
+    "components": 1
+   },
+   "mouth_smile": {
+    "size": [
+     114,
+     179
+    ],
+    "components": 1
+   },
+   "brows_raised": {
+    "size": [
+     65,
+     30
+    ],
+    "components": 1
+   }
+  },
+  "sideL": {
+   "cape": null,
+   "head_cowl": {
+    "size": [
+     162,
+     190
+    ],
+    "components": 1
+   },
+   "face": {
+    "size": [
+     76,
+     102
+    ],
+    "components": 1
+   },
+   "torso": {
+    "size": [
+     262,
+     769
+    ],
+    "components": 1
+   },
+   "arm_near": {
+    "size": [
+     125,
+     425
+    ],
+    "components": 1
+   },
+   "arm_far": {
+    "size": [
+     124,
+     425
+    ],
+    "components": 1
+   },
+   "hand_near": {
+    "size": [
+     108,
+     119
+    ],
+    "components": 1
+   },
+   "hand_far": {
+    "size": [
+     106,
+     120
+    ],
+    "components": 1
+   },
+   "pelvis": {
+    "size": [
+     187,
+     236
+    ],
+    "components": 1
+   },
+   "leg_near": {
+    "size": [
+     181,
+     578
+    ],
+    "components": 1
+   },
+   "leg_far": {
+    "size": [
+     180,
+     578
+    ],
+    "components": 1
+   },
+   "boots": {
+    "size": [
+     232,
+     243
+    ],
+    "components": 1
+   },
+   "eyes_default": {
+    "size": [
+     110,
+     76
+    ],
+    "components": 1
+   },
+   "mouth_neutral": {
+    "size": [
+     114,
+     178
+    ],
+    "components": 1
+   },
+   "brows_neutral": null,
+   "eyes_angry": {
+    "size": [
+     122,
+     84
+    ],
+    "components": 1
+   },
+   "mouth_shout": {
+    "size": [
+     139,
+     224
+    ],
+    "components": 1
+   },
+   "brows_angry": null,
+   "eyes_closed": {
+    "size": [
+     76,
+     27
+    ],
+    "components": 1
+   },
+   "mouth_smile": {
+    "size": [
+     114,
+     188
+    ],
+    "components": 1
+   },
+   "brows_raised": null
+  },
+  "3qBR": {
+   "cape": {
+    "size": [
+     260,
+     509
+    ],
+    "components": 1
+   },
+   "head_cowl": {
+    "size": [
+     132,
+     158
+    ],
+    "components": 1
+   },
+   "cape_collar": {
+    "size": [
+     310,
+     181
+    ],
+    "components": 1
+   },
+   "torso": {
+    "size": [
+     212,
+     294
+    ],
+    "components": 1
+   },
+   "arm_near": {
+    "size": [
+     156,
+     364
+    ],
+    "components": 1
+   },
+   "arm_far": {
+    "size": [
+     124,
+     332
+    ],
+    "components": 1
+   },
+   "hand_near": {
+    "size": [
+     124,
+     133
+    ],
+    "components": 1
+   },
+   "hand_far": {
+    "size": [
+     116,
+     124
+    ],
+    "components": 1
+   },
+   "pelvis": {
+    "size": [
+     196,
+     180
+    ],
+    "components": 1
+   },
+   "leg_near": {
+    "size": [
+     212,
+     692
+    ],
+    "components": 2
+   },
+   "leg_far": {
+    "size": [
+     132,
+     429
+    ],
+    "components": 1
+   },
+   "boots": {
+    "size": [
+     268,
+     188
+    ],
+    "components": 1
+   },
+   "hand_open_near": {
+    "size": [
+     176,
+     148
+    ],
+    "components": 1
+   },
+   "hand_open_far": {
+    "size": [
+     100,
+     190
+    ],
+    "components": 3
+   },
+   "cape_billow": null,
+   "hand_point_near": null,
+   "hand_point_far": null,
+   "cape_swept": null,
+   "hand_grip_near": {
+    "size": [
+     156,
+     181
+    ],
+    "components": 1
+   },
+   "hand_grip_far": null,
+   "cape_wrapped": null
+  },
+  "3qBL": {
+   "cape": {
+    "size": [
+     422,
+     485
+    ],
+    "components": 1
+   },
+   "head_cowl": {
+    "size": [
+     126,
+     160
+    ],
+    "components": 1
+   },
+   "cape_collar": {
+    "size": [
+     309,
+     171
+    ],
+    "components": 1
+   },
+   "torso": {
+    "size": [
+     204,
+     294
+    ],
+    "components": 1
+   },
+   "arm_near": {
+    "size": [
+     172,
+     374
+    ],
+    "components": 1
+   },
+   "arm_far": {
+    "size": [
+     117,
+     329
+    ],
+    "components": 1
+   },
+   "hand_near": {
+    "size": [
+     117,
+     134
+    ],
+    "components": 1
+   },
+   "hand_far": {
+    "size": [
+     109,
+     125
+    ],
+    "components": 1
+   },
+   "pelvis": {
+    "size": [
+     204,
+     188
+    ],
+    "components": 1
+   },
+   "leg_near": {
+    "size": [
+     189,
+     708
+    ],
+    "components": 2
+   },
+   "leg_far": {
+    "size": [
+     132,
+     422
+    ],
+    "components": 1
+   },
+   "boots": {
+    "size": [
+     260,
+     181
+    ],
+    "components": 1
+   },
+   "hand_open_near": {
+    "size": [
+     180,
+     141
+    ],
+    "components": 1
+   },
+   "hand_open_far": null,
+   "cape_billow": null,
+   "hand_point_near": null,
+   "hand_point_far": null,
+   "cape_swept": null,
+   "hand_grip_near": {
+    "size": [
+     133,
+     181
+    ],
+    "components": 1
+   },
+   "hand_grip_far": {
+    "size": [
+     141,
+     174
+    ],
+    "components": 1
+   },
+   "cape_wrapped": {
+    "size": [
+     334,
+     356
+    ],
+    "components": 1
+   }
+  },
+  "back": {
+   "cape": {
+    "size": [
+     262,
+     547
+    ],
+    "components": 1
+   },
+   "head_cowl": {
+    "size": [
+     113,
+     189
+    ],
+    "components": 1
+   },
+   "cape_collar": {
+    "size": [
+     347,
+     120
+    ],
+    "components": 1
+   },
+   "torso": {
+    "size": [
+     283,
+     267
+    ],
+    "components": 1
+   },
+   "arm_near": {
+    "size": [
+     112,
+     478
+    ],
+    "components": 1
+   },
+   "arm_far": {
+    "size": [
+     113,
+     478
+    ],
+    "components": 1
+   },
+   "hand_near": {
+    "size": [
+     102,
+     119
+    ],
+    "components": 1
+   },
+   "hand_far": {
+    "size": [
+     101,
+     119
+    ],
+    "components": 1
+   },
+   "pelvis": {
+    "size": [
+     269,
+     202
+    ],
+    "components": 1
+   },
+   "leg_near": {
+    "size": [
+     118,
+     369
+    ],
+    "components": 1
+   },
+   "leg_far": {
+    "size": [
+     117,
+     369
+    ],
+    "components": 1
+   },
+   "boots": {
+    "size": [
+     260,
+     196
+    ],
+    "components": 2
+   },
+   "hand_open_near": {
+    "size": [
+     166,
+     182
+    ],
+    "components": 1
+   },
+   "hand_open_far": {
+    "size": [
+     165,
+     181
+    ],
+    "components": 1
+   },
+   "cape_billow": {
+    "size": [
+     445,
+     340
+    ],
+    "components": 1
+   },
+   "hand_point_near": {
+    "size": [
+     170,
+     86
+    ],
+    "components": 1
+   },
+   "hand_point_far": {
+    "size": [
+     170,
+     86
+    ],
+    "components": 1
+   },
+   "cape_swept": {
+    "size": [
+     509,
+     321
+    ],
+    "components": 1
+   },
+   "hand_grip_near": {
+    "size": [
+     149,
+     115
+    ],
+    "components": 1
+   },
+   "hand_grip_far": {
+    "size": [
+     150,
+     115
+    ],
+    "components": 1
+   },
+   "cape_wrapped": {
+    "size": [
+     224,
+     291
+    ],
+    "components": 1
+   }
+  },
+  "front": {
+   "existing_rig_reused": true,
+   "pieces": "assets/pieces-front (12) + assets/pieces-front-masked (11)",
+   "pivots": "assets/pieces-front/body-pivots.json + assets/pivots/cape-jones-pivots.json",
+   "banks": "assets/banks eyes37/mouths144/brows16",
+   "fla_pieces": "assets/fla-pieces cape10/eyes28/hands12/mouths12/visemes14",
+   "master": "master/rig.json + master/fla/cape-jones-master.fla",
+   "index": "index.html",
+   "new_front_pieces_built": 0
+  }
+ },
+ "notes": [
+  "3qFL torso/arm_near sheet positions swapped, corrected by shape",
+  "sideR/torso is cape+torso drawn merged (cape not separate)",
+  "sideL/torso is cape+torso drawn merged (cape not separate)",
+  "3qBR/leg_near tall leg+boot combined shape",
+  "3qBR/cape_billow contaminated/merged component removed, missing",
+  "3qBR/hand_grip_far contaminated/merged component removed, missing",
+  "3qBL/leg_near tall leg+boot combined shape",
+  "sideL brows x3 not drawn on sheet (missing)",
+  "mouth pieces include tan skin patch (mouth-on-face swap)",
+  "back/3q-back expression pieces N/A (face not visible); hand/cape variants drawn instead",
+  "front banks eyes37/mouths144/brows16 angle-correct for front, referenced not duplicated"
+ ],
+ "gate": {
+  "pieces": 131,
+  "pass": 131,
+  "fail": [],
+  "detail": {
+   "3qBL/arm_far.png": {
+    "sha256": "7356d3a13464df65879adb030c3e955504afdc7d796fa9e453b1954c68723cb6",
+    "fill": 0.557,
+    "corners": [
+     0,
+     0,
+     0,
+     0
+    ],
+    "magenta_fringe_px": 0,
+    "blocklisted": false,
+    "pass": true
+   },
+   "3qBL/arm_near.png": {
+    "sha256": "1cf540a41643dad15b9a91f20ecfd0703f4ff09cb5a095e8e65d553642fb1eb0",
+    "fill": 0.486,
+    "corners": [
+     0,
+     0,
+     0,
+     0
+    ],
+    "magenta_fringe_px": 0,
+    "blocklisted": false,
+    "pass": true
+   },
+   "3qBL/boots.png": {
+    "sha256": "8544c2be9193f434638534cf881b248e72fdc56888cf6d4ac50c277765c98d38",
+    "fill": 0.652,
+    "corners": [
+     0,
+     0,
+     0,
+     0
+    ],
+    "magenta_fringe_px": 0,
+    "blocklisted": false,
+    "pass": true
+   },
+   "3qBL/cape.png": {
+    "sha256": "2ecba97273fb11d2da3af77e9db10f00476c2acc7f99e7c8ced6026beefd6a75",
+    "fill": 0.401,
+    "corners": [
+     0,
+     0,
+     0,
+     0
+    ],
+    "magenta_fringe_px": 0,
+    "blocklisted": false,
+    "pass": true
+   },
+   "3qBL/cape_collar.png": {
+    "sha256": "e02285ecd691458f0991c84f1857652e77644fb44f3d354bdb167350045297b0",
+    "fill": 0.608,
+    "corners": [
+     0,
+     0,
+     0,
+     0
+    ],
+    "magenta_fringe_px": 0,
+    "blocklisted": false,
+    "pass": true
+   },
+   "3qBL/cape_wrapped.png": {
+    "sha256": "32657fbad359250d8459ea9482a9aeb2842d302a9acc7fa49dfa63f41997fef3",
+    "fill": 0.513,
+    "corners": [
+     0,
+     0,
+     0,
+     0
+    ],
+    "magenta_fringe_px": 0,
+    "blocklisted": false,
+    "pass": true
+   },
+   "3qBL/hand_far.png": {
+    "sha256": "44b2d25de0fa618afe30e39af6d5ccbd3d9fbdde29ec004fa38e807c377285c9",
+    "fill": 0.614,
+    "corners": [
+     0,
+     0,
+     0,
+     0
+    ],
+    "magenta_fringe_px": 0,
+    "blocklisted": false,
+    "pass": true
+   },
+   "3qBL/hand_grip_far.png": {
+    "sha256": "e437a64df2f35c1c3add77ad59b2ac292414dc25dce19380b3b93d4a372fe9f7",
+    "fill": 0.589,
+    "corners": [
+     0,
+     0,
+     0,
+     0
+    ],
+    "magenta_fringe_px": 0,
+    "blocklisted": false,
+    "pass": true
+   },
+   "3qBL/hand_grip_near.png": {
+    "sha256": "7951b38e01fd4f9f80ce303dff69fa973bf8ce716464a9f601a016b4907fe636",
+    "fill": 0.616,
+    "corners": [
+     0,
+     0,
+     0,
+     0
+    ],
+    "magenta_fringe_px": 0,
+    "blocklisted": false,
+    "pass": true
+   },
+   "3qBL/hand_near.png": {
+    "sha256": "374e35fca29004cbd534b7967559814437bddd75d81a61fe9d47134dabf6a959",
+    "fill": 0.669,
+    "corners": [
+     0,
+     0,
+     0,
+     0
+    ],
+    "magenta_fringe_px": 0,
+    "blocklisted": false,
+    "pass": true
+   },
+   "3qBL/hand_open_near.png": {
+    "sha256": "1a33864d075b9f55306150f6cfbb797886a542a5324f0ba4a9483079bfdabd9c",
+    "fill": 0.491,
+    "corners": [
+     0,
+     0,
+     0,
+     0
+    ],
+    "magenta_fringe_px": 0,
+    "blocklisted": false,
+    "pass": true
+   },
+   "3qBL/head_cowl.png": {
+    "sha256": "6890bb54d4c647e788adb3e2d1cdfb197be3e0aa4aaf122f1abfdfbd85828668",
+    "fill": 0.745,
+    "corners": [
+     0,
+     0,
+     0,
+     0
+    ],
+    "magenta_fringe_px": 0,
+    "blocklisted": false,
+    "pass": true
+   },
+   "3qBL/leg_far.png": {
+    "sha256": "06597650610d99cd119ad31f72821e178f8f90a13d41b500fb2df34425c36b99",
+    "fill": 0.613,
+    "corners": [
+     0,
+     0,
+     0,
+     0
+    ],
+    "magenta_fringe_px": 0,
+    "blocklisted": false,
+    "pass": true
+   },
+   "3qBL/leg_near.png": {
+    "sha256": "2deb5967d7b65fb23a2a4f37fb81a605f11cfd2e2c8f38b4a06d5400088a144a",
+    "fill": 0.459,
+    "corners": [
+     0,
+     0,
+     0,
+     0
+    ],
+    "magenta_fringe_px": 0,
+    "blocklisted": false,
+    "pass": true
+   },
+   "3qBL/pelvis.png": {
+    "sha256": "8bf521bae3c61fffe8fe616a135e3a25f9a772016bb18d5f189b7dffa4490a56",
+    "fill": 0.634,
+    "corners": [
+     0,
+     0,
+     0,
+     0
+    ],
+    "magenta_fringe_px": 0,
+    "blocklisted": false,
+    "pass": true
+   },
+   "3qBL/torso.png": {
+    "sha256": "d9446f7f687a1ab6ee41809dff337586613827b4e131f53046d830c108d9e952",
+    "fill": 0.764,
+    "corners": [
+     0,
+     0,
+     0,
+     0
+    ],
+    "magenta_fringe_px": 0,
+    "blocklisted": false,
+    "pass": true
+   },
+   "3qBR/arm_far.png": {
+    "sha256": "b63abc52c505fc4f9c4ce4658eb68a5c60481001d9bb85666f7df108a7eb8465",
+    "fill": 0.505,
+    "corners": [
+     0,
+     0,
+     0,
+     0
+    ],
+    "magenta_fringe_px": 0,
+    "blocklisted": false,
+    "pass": true
+   },
+   "3qBR/arm_near.png": {
+    "sha256": "fb850613105ea07d52ae030ce70898fd74dc1e54daba139bf2c0901598e951a0",
+    "fill": 0.536,
+    "corners": [
+     0,
+     0,
+     0,
+     0
+    ],
+    "magenta_fringe_px": 0,
+    "blocklisted": false,
+    "pass": true
+   },
+   "3qBR/boots.png": {
+    "sha256": "c25cc94ce4474771d11ef6e4d4ac80a01880a7e2764022acd1908e9eb3cb916f",
+    "fill": 0.662,
+    "corners": [
+     0,
+     0,
+     0,
+     0
+    ],
+    "magenta_fringe_px": 0,
+    "blocklisted": false,
+    "pass": true
+   },
+   "3qBR/cape.png": {
+    "sha256": "c45f3990f896c9c74cbf3d73c7fc92ecbe7f3f3cd7932e94903c271ed05c50eb",
+    "fill": 0.518,
+    "corners": [
+     0,
+     0,
+     0,
+     0
+    ],
+    "magenta_fringe_px": 0,
+    "blocklisted": false,
+    "pass": true
+   },
+   "3qBR/cape_collar.png": {
+    "sha256": "8ef40c6994669398054566d1cc68a0f18dc38bcc61fada61c65c92eee15e213f",
+    "fill": 0.6,
+    "corners": [
+     0,
+     0,
+     0,
+     0
+    ],
+    "magenta_fringe_px": 0,
+    "blocklisted": false,
+    "pass": true
+   },
+   "3qBR/hand_far.png": {
+    "sha256": "30bfe9403e0c21603192de9c30d162f8f160c26c37515bf3776aff47956f94c2",
+    "fill": 0.573,
+    "corners": [
+     0,
+     0,
+     0,
+     0
+    ],
+    "magenta_fringe_px": 0,
+    "blocklisted": false,
+    "pass": true
+   },
+   "3qBR/hand_grip_near.png": {
+    "sha256": "ef5068a6d050c03054d283b38b4d02a17fe1fcf9ba60945176831d562d58c755",
+    "fill": 0.546,
+    "corners": [
+     0,
+     0,
+     0,
+     0
+    ],
+    "magenta_fringe_px": 0,
+    "blocklisted": false,
+    "pass": true
+   },
+   "3qBR/hand_near.png": {
+    "sha256": "5857e257feb4b7af24471d84c12f4423ee33e6379a864a9dbde90772c5ac1ebb",
+    "fill": 0.644,
+    "corners": [
+     0,
+     0,
+     0,
+     0
+    ],
+    "magenta_fringe_px": 0,
+    "blocklisted": false,
+    "pass": true
+   },
+   "3qBR/hand_open_far.png": {
+    "sha256": "4f4c013d4234c39e4d0e7d7185e5d1d58c3049d16fe84ec08ee114a5dfba6898",
+    "fill": 0.082,
+    "corners": [
+     0,
+     0,
+     0,
+     0
+    ],
+    "magenta_fringe_px": 0,
+    "blocklisted": false,
+    "pass": true
+   },
+   "3qBR/hand_open_near.png": {
+    "sha256": "b30577c9b701b74c99fa04c2ec909a753f1306c9f65923f6bcc9633e25d2d1ec",
+    "fill": 0.473,
+    "corners": [
+     0,
+     0,
+     0,
+     0
+    ],
+    "magenta_fringe_px": 0,
+    "blocklisted": false,
+    "pass": true
+   },
+   "3qBR/head_cowl.png": {
+    "sha256": "8356703f6dbb9a613f82dd487497c7c4cc742f211e3c195e10c43b83acbd1cea",
+    "fill": 0.706,
+    "corners": [
+     0,
+     0,
+     0,
+     0
+    ],
+    "magenta_fringe_px": 0,
+    "blocklisted": false,
+    "pass": true
+   },
+   "3qBR/leg_far.png": {
+    "sha256": "584dd3b96c61d69f1f671b36bd77543fe13ac8daeed1527069f072cc1f6f46ab",
+    "fill": 0.614,
+    "corners": [
+     0,
+     0,
+     0,
+     0
+    ],
+    "magenta_fringe_px": 0,
+    "blocklisted": false,
+    "pass": true
+   },
+   "3qBR/leg_near.png": {
+    "sha256": "4f910116958dc222e3f908898c3e888db366ced444374d8b6333601c8fffd903",
+    "fill": 0.424,
+    "corners": [
+     0,
+     0,
+     0,
+     0
+    ],
+    "magenta_fringe_px": 0,
+    "blocklisted": false,
+    "pass": true
+   },
+   "3qBR/pelvis.png": {
+    "sha256": "5d44529bf56404d8d87dc4ff4b2c9b7677a994f01a4a65e010b18f43809c7aa2",
+    "fill": 0.754,
+    "corners": [
+     0,
+     0,
+     0,
+     0
+    ],
+    "magenta_fringe_px": 0,
+    "blocklisted": false,
+    "pass": true
+   },
+   "3qBR/torso.png": {
+    "sha256": "f651219c87c10aac2e74210cb9cacf35a754ee96a5a910d74a8b0ffad8e4bef8",
+    "fill": 0.753,
+    "corners": [
+     0,
+     0,
+     0,
+     0
+    ],
+    "magenta_fringe_px": 0,
+    "blocklisted": false,
+    "pass": true
+   },
+   "3qFL/arm_far.png": {
+    "sha256": "da6b12b571f8f39598a8be6579540275499a13d0c41ce7246e6dcf7b77f44483",
+    "fill": 0.63,
+    "corners": [
+     0,
+     0,
+     0,
+     0
+    ],
+    "magenta_fringe_px": 0,
+    "blocklisted": false,
+    "pass": true
+   },
+   "3qFL/arm_near.png": {
+    "sha256": "30dd0005f3db5004e623f6f51c6c3d3498158f01c7f15f92c3805fc4ea2ed039",
+    "fill": 0.526,
+    "corners": [
+     0,
+     0,
+     0,
+     0
+    ],
+    "magenta_fringe_px": 0,
+    "blocklisted": false,
+    "pass": true
+   },
+   "3qFL/boots.png": {
+    "sha256": "ef177313ae75830e9eeebff1dc4a145344886dbc9764af79c840abfc92911435",
+    "fill": 0.539,
+    "corners": [
+     0,
+     0,
+     0,
+     0
+    ],
+    "magenta_fringe_px": 0,
+    "blocklisted": false,
+    "pass": true
+   },
+   "3qFL/brows_angry.png": {
+    "sha256": "34ee1b9cd7c0a34bc57571cb739178eb2265ae5419f4fa56181e087cc34e0e05",
+    "fill": 0.287,
+    "corners": [
+     0,
+     0,
+     0,
+     0
+    ],
+    "magenta_fringe_px": 0,
+    "blocklisted": false,
+    "pass": true
+   },
+   "3qFL/brows_neutral.png": {
+    "sha256": "67a4ab77c10740dd12dabb1ed7196263355493f726c8782889d11dfc98677dde",
+    "fill": 0.382,
+    "corners": [
+     0,
+     0,
+     0,
+     0
+    ],
+    "magenta_fringe_px": 0,
+    "blocklisted": false,
+    "pass": true
+   },
+   "3qFL/brows_raised.png": {
+    "sha256": "103b379a2a0d8edefe867a663d99211a9991697a8891a85006bb67a976649760",
+    "fill": 0.25,
+    "corners": [
+     0,
+     0,
+     0,
+     0
+    ],
+    "magenta_fringe_px": 0,
+    "blocklisted": false,
+    "pass": true
+   },
+   "3qFL/cape.png": {
+    "sha256": "fe4d11a6f592f2d3270ba8ca1ea828ead37cd9fe201eddb5c4872e5760d96fe3",
+    "fill": 0.419,
+    "corners": [
+     0,
+     0,
+     0,
+     0
+    ],
+    "magenta_fringe_px": 0,
+    "blocklisted": false,
+    "pass": true
+   },
+   "3qFL/eyes_angry.png": {
+    "sha256": "0858cdc9053117accd9f6fd10e138b54f63c0ed9a28e00826d61f1f304ba77a5",
+    "fill": 0.372,
+    "corners": [
+     0,
+     0,
+     0,
+     0
+    ],
+    "magenta_fringe_px": 0,
+    "blocklisted": false,
+    "pass": true
+   },
+   "3qFL/eyes_closed.png": {
+    "sha256": "a1a5050d287bfa6a67a2f1642f455f8af449a6e328bdd4dbc2ab4b8cf3b2e3a4",
+    "fill": 0.205,
+    "corners": [
+     0,
+     0,
+     0,
+     0
+    ],
+    "magenta_fringe_px": 0,
+    "blocklisted": false,
+    "pass": true
+   },
+   "3qFL/eyes_default.png": {
+    "sha256": "2933fc8b10923641c35dc19471112fecfc0036bff2b1e7c2d86fce0b5dff2e5c",
+    "fill": 0.475,
+    "corners": [
+     0,
+     0,
+     0,
+     0
+    ],
+    "magenta_fringe_px": 0,
+    "blocklisted": false,
+    "pass": true
+   },
+   "3qFL/face.png": {
+    "sha256": "e9c65487744d4093fe9e1956d3afe5bf12f60c46ef4d351fcfcd2dbac79b53f6",
+    "fill": 0.655,
+    "corners": [
+     0,
+     0,
+     0,
+     0
+    ],
+    "magenta_fringe_px": 0,
+    "blocklisted": false,
+    "pass": true
+   },
+   "3qFL/hand_far.png": {
+    "sha256": "012c1b5d373bcc09dddbbb2ddd5a4e7692c3e0d0c10785734d7492b3a2511199",
+    "fill": 0.699,
+    "corners": [
+     0,
+     0,
+     0,
+     0
+    ],
+    "magenta_fringe_px": 0,
+    "blocklisted": false,
+    "pass": true
+   },
+   "3qFL/hand_near.png": {
+    "sha256": "816dcd9240a6f74435831cf9e9b5ea13cfa91173bd238e91ac6d15ea2ec89655",
+    "fill": 0.688,
+    "corners": [
+     0,
+     0,
+     0,
+     0
+    ],
+    "magenta_fringe_px": 0,
+    "blocklisted": false,
+    "pass": true
+   },
+   "3qFL/head_cowl.png": {
+    "sha256": "f689545142baab7e51e2f4b89baff5300082b2dcb21ba87ce032149967fb4dc1",
+    "fill": 0.674,
+    "corners": [
+     0,
+     0,
+     0,
+     0
+    ],
+    "magenta_fringe_px": 0,
+    "blocklisted": false,
+    "pass": true
+   },
+   "3qFL/leg_far.png": {
+    "sha256": "2c3b707435b48099068f9f7375ff8f0b76dc3479f0c97379b3014ade2b843409",
+    "fill": 0.53,
+    "corners": [
+     0,
+     0,
+     0,
+     0
+    ],
+    "magenta_fringe_px": 0,
+    "blocklisted": false,
+    "pass": true
+   },
+   "3qFL/leg_near.png": {
+    "sha256": "eb1674e908b8243e8f69c5ea4a931183b442560fdad837ab88e80709e092fb45",
+    "fill": 0.512,
+    "corners": [
+     0,
+     0,
+     0,
+     0
+    ],
+    "magenta_fringe_px": 0,
+    "blocklisted": false,
+    "pass": true
+   },
+   "3qFL/mouth_neutral.png": {
+    "sha256": "a91c46e272b84aca80738dfb61528241af2e76c16463b207b04db4c79eab22ba",
+    "fill": 0.75,
+    "corners": [
+     0,
+     0,
+     0,
+     0
+    ],
+    "magenta_fringe_px": 0,
+    "blocklisted": false,
+    "pass": true
+   },
+   "3qFL/mouth_shout.png": {
+    "sha256": "47c712c85d869e13060ddfedc463378753640733cfb33acd1fea1c672d8ac854",
+    "fill": 0.757,
+    "corners": [
+     0,
+     0,
+     0,
+     0
+    ],
+    "magenta_fringe_px": 0,
+    "blocklisted": false,
+    "pass": true
+   },
+   "3qFL/mouth_smile.png": {
+    "sha256": "7ad40ceec3550cb31bbb898e83a74508354ba65a5e448cb1ab3b960ff74e54bc",
+    "fill": 0.598,
+    "corners": [
+     0,
+     0,
+     0,
+     0
+    ],
+    "magenta_fringe_px": 0,
+    "blocklisted": false,
+    "pass": true
+   },
+   "3qFL/pelvis.png": {
+    "sha256": "8aa276a54df70b0d3070b37c26d2942c9bca439fb72ddc11cbf063aaf787fb06",
+    "fill": 0.776,
+    "corners": [
+     0,
+     0,
+     0,
+     0
+    ],
+    "magenta_fringe_px": 0,
+    "blocklisted": false,
+    "pass": true
+   },
+   "3qFL/torso.png": {
+    "sha256": "a6bc1c9c74edfd5ff1fe9677f2d57e30d53e9e4441bb339ea39e1316350e0b2a",
+    "fill": 0.719,
+    "corners": [
+     0,
+     0,
+     0,
+     0
+    ],
+    "magenta_fringe_px": 0,
+    "blocklisted": false,
+    "pass": true
+   },
+   "3qR/arm_far.png": {
+    "sha256": "2bb8a826b9851926490c4f7087c9597d13ee31f2acb34202168f0165a870348f",
+    "fill": 0.626,
+    "corners": [
+     0,
+     0,
+     0,
+     0
+    ],
+    "magenta_fringe_px": 0,
+    "blocklisted": false,
+    "pass": true
+   },
+   "3qR/arm_near.png": {
+    "sha256": "598a360ae58b149a0bb60676ebdfed2514b08fe9bad2a69c1ad667cc1fbf7de1",
+    "fill": 0.626,
+    "corners": [
+     0,
+     0,
+     0,
+     0
+    ],
+    "magenta_fringe_px": 0,
+    "blocklisted": false,
+    "pass": true
+   },
+   "3qR/boots.png": {
+    "sha256": "c335c53d21a79fe2252dd7e905b03e18f832e9f8b16a6762c156a541702fc4e4",
+    "fill": 0.538,
+    "corners": [
+     0,
+     0,
+     0,
+     0
+    ],
+    "magenta_fringe_px": 0,
+    "blocklisted": false,
+    "pass": true
+   },
+   "3qR/brows_angry.png": {
+    "sha256": "46468a635dc06125275728744736c72d534c9ca70702c3c8761e6a6f6b3870cb",
+    "fill": 0.292,
+    "corners": [
+     0,
+     0,
+     0,
+     0
+    ],
+    "magenta_fringe_px": 0,
+    "blocklisted": false,
+    "pass": true
+   },
+   "3qR/brows_neutral.png": {
+    "sha256": "e73f5828328416266a4d7de967e5734fb5ef26b0b24f9930269959c080b4e2f0",
+    "fill": 0.383,
+    "corners": [
+     0,
+     0,
+     0,
+     0
+    ],
+    "magenta_fringe_px": 0,
+    "blocklisted": false,
+    "pass": true
+   },
+   "3qR/brows_raised.png": {
+    "sha256": "b4875c31b22243ec18241699dcf080cdb71c1c3e04fe16a400ef35926b5f4441",
+    "fill": 0.253,
+    "corners": [
+     0,
+     0,
+     0,
+     0
+    ],
+    "magenta_fringe_px": 0,
+    "blocklisted": false,
+    "pass": true
+   },
+   "3qR/cape.png": {
+    "sha256": "c3a83d9e7490cd0c3a4fe09d244c63596edf8388958b603a4cf6871cd9bfffcd",
+    "fill": 0.42,
+    "corners": [
+     0,
+     0,
+     0,
+     0
+    ],
+    "magenta_fringe_px": 0,
+    "blocklisted": false,
+    "pass": true
+   },
+   "3qR/eyes_angry.png": {
+    "sha256": "87db7f648fb7d9358098e7535bbe800f9babdc1101a0e413759f9b96052c5eb6",
+    "fill": 0.369,
+    "corners": [
+     0,
+     0,
+     0,
+     0
+    ],
+    "magenta_fringe_px": 0,
+    "blocklisted": false,
+    "pass": true
+   },
+   "3qR/eyes_closed.png": {
+    "sha256": "0a3b543baf100826aeefac288918013633c47c22e9a5f892dd6aad4397606c7c",
+    "fill": 0.207,
+    "corners": [
+     0,
+     0,
+     0,
+     0
+    ],
+    "magenta_fringe_px": 0,
+    "blocklisted": false,
+    "pass": true
+   },
+   "3qR/eyes_default.png": {
+    "sha256": "ad3d9d9c1d6d4ccc55cd3a6daa95881123aeef1d42b90497a1b1dfdb4414ed30",
+    "fill": 0.478,
+    "corners": [
+     0,
+     0,
+     0,
+     0
+    ],
+    "magenta_fringe_px": 0,
+    "blocklisted": false,
+    "pass": true
+   },
+   "3qR/face.png": {
+    "sha256": "bee3525c4252b7a8cc2b992bf26821be509af15d8e708da7d60cb0b3e1cd63d1",
+    "fill": 0.666,
+    "corners": [
+     0,
+     0,
+     0,
+     0
+    ],
+    "magenta_fringe_px": 0,
+    "blocklisted": false,
+    "pass": true
+   },
+   "3qR/hand_far.png": {
+    "sha256": "ca6fa7493e625ed3313a238c289491d564652bd0b1886bb2a56f06fd9206a80a",
+    "fill": 0.702,
+    "corners": [
+     0,
+     0,
+     0,
+     0
+    ],
+    "magenta_fringe_px": 0,
+    "blocklisted": false,
+    "pass": true
+   },
+   "3qR/hand_near.png": {
+    "sha256": "686226901b93ab48084d29349a311e40b1cf30be849e8510ee2cbe7a177a78ba",
+    "fill": 0.689,
+    "corners": [
+     0,
+     0,
+     0,
+     0
+    ],
+    "magenta_fringe_px": 0,
+    "blocklisted": false,
+    "pass": true
+   },
+   "3qR/head_cowl.png": {
+    "sha256": "826bd58f0da311384879e774cae32fc082631fa6cab9dfb986b799f0b7354a6b",
+    "fill": 0.672,
+    "corners": [
+     0,
+     0,
+     0,
+     0
+    ],
+    "magenta_fringe_px": 0,
+    "blocklisted": false,
+    "pass": true
+   },
+   "3qR/leg_far.png": {
+    "sha256": "91e0a0c53c3a787ef88538a51e1dd3fdb194b6e3319dd56dfd4562767dee6c47",
+    "fill": 0.529,
+    "corners": [
+     0,
+     0,
+     0,
+     0
+    ],
+    "magenta_fringe_px": 0,
+    "blocklisted": false,
+    "pass": true
+   },
+   "3qR/leg_near.png": {
+    "sha256": "897100eba4604e315fa3b0c62ca0f9692c18ffece85134d838bcc755a8a84ec1",
+    "fill": 0.513,
+    "corners": [
+     0,
+     0,
+     0,
+     0
+    ],
+    "magenta_fringe_px": 0,
+    "blocklisted": false,
+    "pass": true
+   },
+   "3qR/mouth_neutral.png": {
+    "sha256": "f58b6b9b6ed9ba841671a7f5557c214bd972728f55ec259ee81a09f4aa456b95",
+    "fill": 0.841,
+    "corners": [
+     0,
+     0,
+     0,
+     0
+    ],
+    "magenta_fringe_px": 0,
+    "blocklisted": false,
+    "pass": true
+   },
+   "3qR/mouth_shout.png": {
+    "sha256": "2c1df913d18b81eab651bee7bdd3eef0f9aff8d8f9bd2f0dfbda15f191ce866c",
+    "fill": 0.756,
+    "corners": [
+     0,
+     0,
+     0,
+     0
+    ],
+    "magenta_fringe_px": 0,
+    "blocklisted": false,
+    "pass": true
+   },
+   "3qR/mouth_smile.png": {
+    "sha256": "9001d74143b64086bdce3908c8681cf1638f91ce73d19b8591e23fedec7cca8d",
+    "fill": 0.61,
+    "corners": [
+     0,
+     0,
+     0,
+     0
+    ],
+    "magenta_fringe_px": 0,
+    "blocklisted": false,
+    "pass": true
+   },
+   "3qR/pelvis.png": {
+    "sha256": "e31a36e90410c48b388815a22362ba55d9c048c6de70a48d88edc6e9ce384cb1",
+    "fill": 0.777,
+    "corners": [
+     0,
+     0,
+     0,
+     0
+    ],
+    "magenta_fringe_px": 0,
+    "blocklisted": false,
+    "pass": true
+   },
+   "3qR/torso.png": {
+    "sha256": "9e6fecf28ac8fceab79d1ef303a25d1809f135503ea4f1ffc309a8c201b4ce90",
+    "fill": 0.719,
+    "corners": [
+     0,
+     0,
+     0,
+     0
+    ],
+    "magenta_fringe_px": 0,
+    "blocklisted": false,
+    "pass": true
+   },
+   "back/arm_far.png": {
+    "sha256": "969043e1d6d938c52e6f91b841419adf48cc02482ab63fba642238bd55b49035",
+    "fill": 0.614,
+    "corners": [
+     0,
+     0,
+     0,
+     0
+    ],
+    "magenta_fringe_px": 0,
+    "blocklisted": false,
+    "pass": true
+   },
+   "back/arm_near.png": {
+    "sha256": "9fe6609875eb107a585b8d57893b236fcb3d4799607abf9c947a467f92f0ab66",
+    "fill": 0.621,
+    "corners": [
+     0,
+     0,
+     0,
+     0
+    ],
+    "magenta_fringe_px": 0,
+    "blocklisted": false,
+    "pass": true
+   },
+   "back/boots.png": {
+    "sha256": "c74d5c74ef4295fa207055d3780514d5d3478b5375ab0f4aa04ae216351e63fd",
+    "fill": 0.534,
+    "corners": [
+     0,
+     0,
+     0,
+     0
+    ],
+    "magenta_fringe_px": 0,
+    "blocklisted": false,
+    "pass": true
+   },
+   "back/cape.png": {
+    "sha256": "eaf6c1d915c809ed9630787133867f068aaaadcc9e3653a56525ddc324525582",
+    "fill": 0.812,
+    "corners": [
+     0,
+     0,
+     0,
+     0
+    ],
+    "magenta_fringe_px": 0,
+    "blocklisted": false,
+    "pass": true
+   },
+   "back/cape_billow.png": {
+    "sha256": "db870525550046687bc681a0adabfaccd35f0324b2b53773a4bca3d8e1391a4d",
+    "fill": 0.578,
+    "corners": [
+     0,
+     0,
+     0,
+     0
+    ],
+    "magenta_fringe_px": 0,
+    "blocklisted": false,
+    "pass": true
+   },
+   "back/cape_collar.png": {
+    "sha256": "11febb6d5d7a3b1c212d04f8d8eb6d85152db879994e5292c7ea8b13a94d6099",
+    "fill": 0.672,
+    "corners": [
+     0,
+     0,
+     0,
+     0
+    ],
+    "magenta_fringe_px": 0,
+    "blocklisted": false,
+    "pass": true
+   },
+   "back/cape_swept.png": {
+    "sha256": "e4561ce07ad9e03fc51015c0fc7ec7c55a3019a2aad7e60a162efde0d4f73c83",
+    "fill": 0.365,
+    "corners": [
+     0,
+     0,
+     0,
+     0
+    ],
+    "magenta_fringe_px": 0,
+    "blocklisted": false,
+    "pass": true
+   },
+   "back/cape_wrapped.png": {
+    "sha256": "716ca61da816c190504253613b4d29e7ec8526861d6734223119e83d19855a29",
+    "fill": 0.831,
+    "corners": [
+     0,
+     0,
+     0,
+     0
+    ],
+    "magenta_fringe_px": 0,
+    "blocklisted": false,
+    "pass": true
+   },
+   "back/hand_far.png": {
+    "sha256": "d2636a6ffd675cae0e7a5e09defcf6b1a1ee6772e0d48deb1001c80928867634",
+    "fill": 0.74,
+    "corners": [
+     0,
+     0,
+     0,
+     0
+    ],
+    "magenta_fringe_px": 0,
+    "blocklisted": false,
+    "pass": true
+   },
+   "back/hand_grip_far.png": {
+    "sha256": "b98d7a31c6a42a20d8e4b958fbd56986f8318d7eb50b37cd2e0a966e8fc2f30c",
+    "fill": 0.608,
+    "corners": [
+     0,
+     0,
+     0,
+     0
+    ],
+    "magenta_fringe_px": 0,
+    "blocklisted": false,
+    "pass": true
+   },
+   "back/hand_grip_near.png": {
+    "sha256": "1987271ca2ab10340517417a7641cc45dd4e9f3acfc98fd42d98975ad1bee8ae",
+    "fill": 0.612,
+    "corners": [
+     0,
+     0,
+     0,
+     0
+    ],
+    "magenta_fringe_px": 0,
+    "blocklisted": false,
+    "pass": true
+   },
+   "back/hand_near.png": {
+    "sha256": "c3e9bb91ecfa989d89a818b18d5f6a53cfce3b8675f582c0525d87634e03b6a8",
+    "fill": 0.734,
+    "corners": [
+     0,
+     0,
+     0,
+     0
+    ],
+    "magenta_fringe_px": 0,
+    "blocklisted": false,
+    "pass": true
+   },
+   "back/hand_open_far.png": {
+    "sha256": "0704f67c53b560603eecc045c82ce0fc2fff26d4eba6d6fbe510a1236f4c9003",
+    "fill": 0.488,
+    "corners": [
+     0,
+     0,
+     0,
+     0
+    ],
+    "magenta_fringe_px": 0,
+    "blocklisted": false,
+    "pass": true
+   },
+   "back/hand_open_near.png": {
+    "sha256": "bfef7d33c64b0982518faadae7a9407bafe9b6d5c38b83e9003f3ebccae64975",
+    "fill": 0.484,
+    "corners": [
+     0,
+     0,
+     0,
+     0
+    ],
+    "magenta_fringe_px": 0,
+    "blocklisted": false,
+    "pass": true
+   },
+   "back/hand_point_far.png": {
+    "sha256": "f9fa51b724f1d4f386eaaf4c8eda4afb34db19e086b0e8800eecbeb6eec4c6df",
+    "fill": 0.596,
+    "corners": [
+     0,
+     0,
+     0,
+     0
+    ],
+    "magenta_fringe_px": 0,
+    "blocklisted": false,
+    "pass": true
+   },
+   "back/hand_point_near.png": {
+    "sha256": "1abe8e77739f98a799ef1db294fe93531db2a645825a0f20001d8937dbe99426",
+    "fill": 0.596,
+    "corners": [
+     0,
+     0,
+     0,
+     0
+    ],
+    "magenta_fringe_px": 0,
+    "blocklisted": false,
+    "pass": true
+   },
+   "back/head_cowl.png": {
+    "sha256": "427b864ec0c127d997c9b139f3e1b0a508b2c5fda81fdd7e80816ea4fb92410d",
+    "fill": 0.808,
+    "corners": [
+     0,
+     0,
+     0,
+     0
+    ],
+    "magenta_fringe_px": 0,
+    "blocklisted": false,
+    "pass": true
+   },
+   "back/leg_far.png": {
+    "sha256": "3cf764f2db128216791effd8ac66eb033e7d3120735af34ccee99e8456c2f511",
+    "fill": 0.643,
+    "corners": [
+     0,
+     0,
+     0,
+     0
+    ],
+    "magenta_fringe_px": 0,
+    "blocklisted": false,
+    "pass": true
+   },
+   "back/leg_near.png": {
+    "sha256": "fe874716c311477a915f52b09cb8b860761832013cabd887cf23768f077adf0a",
+    "fill": 0.639,
+    "corners": [
+     0,
+     0,
+     0,
+     0
+    ],
+    "magenta_fringe_px": 0,
+    "blocklisted": false,
+    "pass": true
+   },
+   "back/pelvis.png": {
+    "sha256": "cbb73179e60532b047574860050d26845b8df9f67eea010a0960596943093508",
+    "fill": 0.795,
+    "corners": [
+     0,
+     0,
+     0,
+     0
+    ],
+    "magenta_fringe_px": 0,
+    "blocklisted": false,
+    "pass": true
+   },
+   "back/torso.png": {
+    "sha256": "5a606d8b82d5a576454dd2f5843a9d7892d37f67b74dec9392fe80a595139d74",
+    "fill": 0.747,
+    "corners": [
+     0,
+     0,
+     0,
+     0
+    ],
+    "magenta_fringe_px": 0,
+    "blocklisted": false,
+    "pass": true
+   },
+   "sideL/arm_far.png": {
+    "sha256": "025ea06ccd9e773e4b37a151ee4431718c1448708208acaaecfa7e0deee10064",
+    "fill": 0.732,
+    "corners": [
+     0,
+     0,
+     0,
+     0
+    ],
+    "magenta_fringe_px": 0,
+    "blocklisted": false,
+    "pass": true
+   },
+   "sideL/arm_near.png": {
+    "sha256": "be8cdfd988fbef78396ba17cae16635d6d4c4d9544c10c6efcdcdd8d070b7a98",
+    "fill": 0.728,
+    "corners": [
+     0,
+     0,
+     0,
+     0
+    ],
+    "magenta_fringe_px": 0,
+    "blocklisted": false,
+    "pass": true
+   },
+   "sideL/boots.png": {
+    "sha256": "26950b0f06973399aff1e3087f9b25e1c81f75de46d46fd32cc58176d8429613",
+    "fill": 0.547,
+    "corners": [
+     0,
+     0,
+     0,
+     0
+    ],
+    "magenta_fringe_px": 0,
+    "blocklisted": false,
+    "pass": true
+   },
+   "sideL/eyes_angry.png": {
+    "sha256": "ebc0fcff5236b5a8e6592b2826e635c08110d5b4b3b6a803ff1a372a3e57d0df",
+    "fill": 0.435,
+    "corners": [
+     0,
+     0,
+     0,
+     0
+    ],
+    "magenta_fringe_px": 0,
+    "blocklisted": false,
+    "pass": true
+   },
+   "sideL/eyes_closed.png": {
+    "sha256": "bb2016790ce83d19430cbfb3015bb7d29c17c0faa74a792be9b6e40e2fd432d0",
+    "fill": 0.309,
+    "corners": [
+     0,
+     0,
+     0,
+     0
+    ],
+    "magenta_fringe_px": 0,
+    "blocklisted": false,
+    "pass": true
+   },
+   "sideL/eyes_default.png": {
+    "sha256": "f373dae8457715dc7d1197f48dcd35340449e56e637086b09d7296fa041bb5dc",
+    "fill": 0.526,
+    "corners": [
+     0,
+     0,
+     0,
+     0
+    ],
+    "magenta_fringe_px": 0,
+    "blocklisted": false,
+    "pass": true
+   },
+   "sideL/face.png": {
+    "sha256": "506341a0e4fc271593908eaf78541f6fbb8ba599110e6e7caceaf4673c9f8836",
+    "fill": 0.694,
+    "corners": [
+     0,
+     0,
+     0,
+     0
+    ],
+    "magenta_fringe_px": 0,
+    "blocklisted": false,
+    "pass": true
+   },
+   "sideL/hand_far.png": {
+    "sha256": "5808999ff11138603006fa33a7447662d3eb6759102df02cec48d20e1afe5ca4",
+    "fill": 0.734,
+    "corners": [
+     0,
+     0,
+     0,
+     0
+    ],
+    "magenta_fringe_px": 0,
+    "blocklisted": false,
+    "pass": true
+   },
+   "sideL/hand_near.png": {
+    "sha256": "972366ef72ac0566a38110409c36ed91bede2b553314642d267c928a4508b5e1",
+    "fill": 0.733,
+    "corners": [
+     0,
+     0,
+     0,
+     0
+    ],
+    "magenta_fringe_px": 0,
+    "blocklisted": false,
+    "pass": true
+   },
+   "sideL/head_cowl.png": {
+    "sha256": "843615e816fdf54040caaa31bdd430752e071913944836301334d5e1e9b3a781",
+    "fill": 0.701,
+    "corners": [
+     0,
+     0,
+     0,
+     0
+    ],
+    "magenta_fringe_px": 0,
+    "blocklisted": false,
+    "pass": true
+   },
+   "sideL/leg_far.png": {
+    "sha256": "7afe81cb8f9e6303f6889fdeadc306d830e02f26c74fa1aaa44e259fb947d0bd",
+    "fill": 0.593,
+    "corners": [
+     0,
+     0,
+     0,
+     0
+    ],
+    "magenta_fringe_px": 0,
+    "blocklisted": false,
+    "pass": true
+   },
+   "sideL/leg_near.png": {
+    "sha256": "30c5b116ed0afc6bb0c11bf24fb523d0e59c9ddfb532e2f41330c6e33ec2d61f",
+    "fill": 0.591,
+    "corners": [
+     0,
+     0,
+     0,
+     0
+    ],
+    "magenta_fringe_px": 0,
+    "blocklisted": false,
+    "pass": true
+   },
+   "sideL/mouth_neutral.png": {
+    "sha256": "101a778829294ed6fb470a5c4f3ed56a2beb1a4eec65d2b873bbc53ba8bb097b",
+    "fill": 0.721,
+    "corners": [
+     0,
+     0,
+     0,
+     0
+    ],
+    "magenta_fringe_px": 0,
+    "blocklisted": false,
+    "pass": true
+   },
+   "sideL/mouth_shout.png": {
+    "sha256": "45075fc53e8ddf138c727678b48033a933295a4db49e82cfb1a108ca9dc2c8ce",
+    "fill": 0.579,
+    "corners": [
+     0,
+     0,
+     0,
+     0
+    ],
+    "magenta_fringe_px": 0,
+    "blocklisted": false,
+    "pass": true
+   },
+   "sideL/mouth_smile.png": {
+    "sha256": "a51fa9f96931f7725cf167fa39c0d30544a78db5e49d959f5cb3548714fd9a41",
+    "fill": 0.702,
+    "corners": [
+     0,
+     0,
+     0,
+     0
+    ],
+    "magenta_fringe_px": 0,
+    "blocklisted": false,
+    "pass": true
+   },
+   "sideL/pelvis.png": {
+    "sha256": "27b031fef48bc2bb29a88a778758bd2545a80bdb491b1d1398ac0f5a5d671349",
+    "fill": 0.842,
+    "corners": [
+     0,
+     0,
+     0,
+     0
+    ],
+    "magenta_fringe_px": 0,
+    "blocklisted": false,
+    "pass": true
+   },
+   "sideL/torso.png": {
+    "sha256": "d463b7cdb15f206d53b216ed115ac33fd8394abca64915e7eb99c6312869f794",
+    "fill": 0.473,
+    "corners": [
+     0,
+     0,
+     0,
+     0
+    ],
+    "magenta_fringe_px": 0,
+    "blocklisted": false,
+    "pass": true
+   },
+   "sideR/arm_far.png": {
+    "sha256": "5cc8b650ec04494a64ce406c36e03c9068b5c1d9a74d3fe6836680d1d79609dc",
+    "fill": 0.728,
+    "corners": [
+     0,
+     0,
+     0,
+     0
+    ],
+    "magenta_fringe_px": 0,
+    "blocklisted": false,
+    "pass": true
+   },
+   "sideR/arm_near.png": {
+    "sha256": "a41830607de546f3b4535eac9eebd637b0ca6968e31c6f4fe35068853aee9ae8",
+    "fill": 0.733,
+    "corners": [
+     0,
+     0,
+     0,
+     0
+    ],
+    "magenta_fringe_px": 0,
+    "blocklisted": false,
+    "pass": true
+   },
+   "sideR/boots.png": {
+    "sha256": "bfadb398455a1017d25e47f03051381f7c6f1fb129d61feec10db978d731633d",
+    "fill": 0.545,
+    "corners": [
+     0,
+     0,
+     0,
+     0
+    ],
+    "magenta_fringe_px": 0,
+    "blocklisted": false,
+    "pass": true
+   },
+   "sideR/brows_angry.png": {
+    "sha256": "3339e9f1c19c111ee3228e7283e7c17faee4b9e35ebe1ed58f8a6d9e61709070",
+    "fill": 0.328,
+    "corners": [
+     0,
+     0,
+     0,
+     0
+    ],
+    "magenta_fringe_px": 0,
+    "blocklisted": false,
+    "pass": true
+   },
+   "sideR/brows_neutral.png": {
+    "sha256": "97e7f38239b5d132c952c5b013c9a97297390e4c4b7a9efa5e16aaada4eae17b",
+    "fill": 0.495,
+    "corners": [
+     0,
+     0,
+     0,
+     0
+    ],
+    "magenta_fringe_px": 0,
+    "blocklisted": false,
+    "pass": true
+   },
+   "sideR/brows_raised.png": {
+    "sha256": "cbfcc57ee592969a27327fa563ab4306ac6937e860a18c23c90b9c24f80b4a78",
+    "fill": 0.345,
+    "corners": [
+     0,
+     0,
+     0,
+     0
+    ],
+    "magenta_fringe_px": 0,
+    "blocklisted": false,
+    "pass": true
+   },
+   "sideR/eyes_angry.png": {
+    "sha256": "2b54761e983144e091f4c602cd1113a42af8799521598eb92e0bc901bdad73fc",
+    "fill": 0.437,
+    "corners": [
+     0,
+     0,
+     0,
+     0
+    ],
+    "magenta_fringe_px": 0,
+    "blocklisted": false,
+    "pass": true
+   },
+   "sideR/eyes_closed.png": {
+    "sha256": "7ea3e8d2360f280495635f9455e2b7e274c76868be0c1630beebb6ffd33c5006",
+    "fill": 0.303,
+    "corners": [
+     0,
+     0,
+     0,
+     0
+    ],
+    "magenta_fringe_px": 0,
+    "blocklisted": false,
+    "pass": true
+   },
+   "sideR/eyes_default.png": {
+    "sha256": "79da5547411a3e84dcd16b5a9b72e899083f698f13e10fffb0ed8f6993c9383e",
+    "fill": 0.516,
+    "corners": [
+     0,
+     0,
+     0,
+     0
+    ],
+    "magenta_fringe_px": 0,
+    "blocklisted": false,
+    "pass": true
+   },
+   "sideR/face.png": {
+    "sha256": "b488a8be19dc4845e1cc0ca5857168c801c32931568d002965bd98b91186ac84",
+    "fill": 0.696,
+    "corners": [
+     0,
+     0,
+     0,
+     0
+    ],
+    "magenta_fringe_px": 0,
+    "blocklisted": false,
+    "pass": true
+   },
+   "sideR/hand_far.png": {
+    "sha256": "bb6fbdb5446648680779e603b3460a493157938f98ebdc4ce30bc2ac50f807c5",
+    "fill": 0.732,
+    "corners": [
+     0,
+     0,
+     0,
+     0
+    ],
+    "magenta_fringe_px": 0,
+    "blocklisted": false,
+    "pass": true
+   },
+   "sideR/hand_near.png": {
+    "sha256": "b18ce2e530c2b32d477a6568afc8509b3bd59cdf336280451042b18f28264b01",
+    "fill": 0.734,
+    "corners": [
+     0,
+     0,
+     0,
+     0
+    ],
+    "magenta_fringe_px": 0,
+    "blocklisted": false,
+    "pass": true
+   },
+   "sideR/head_cowl.png": {
+    "sha256": "5dd709fe434f43e66b06071e66c677af309758726856d5304fcc0072be181df8",
+    "fill": 0.614,
+    "corners": [
+     0,
+     0,
+     0,
+     0
+    ],
+    "magenta_fringe_px": 0,
+    "blocklisted": false,
+    "pass": true
+   },
+   "sideR/leg_far.png": {
+    "sha256": "1e411c91066382d505d7f058afc71b48e62fe42fe0f158323c92bde3d8539d35",
+    "fill": 0.594,
+    "corners": [
+     0,
+     0,
+     0,
+     0
+    ],
+    "magenta_fringe_px": 0,
+    "blocklisted": false,
+    "pass": true
+   },
+   "sideR/leg_near.png": {
+    "sha256": "3a2f6bb95e87860162c4723b42e220d59e8bdfbf61aa354497b7400562116dc3",
+    "fill": 0.591,
+    "corners": [
+     0,
+     0,
+     0,
+     0
+    ],
+    "magenta_fringe_px": 0,
+    "blocklisted": false,
+    "pass": true
+   },
+   "sideR/mouth_neutral.png": {
+    "sha256": "0066d89a7bbbb72cc4f17a3ace4d7ea32f6e8688d2f78eba0ff6a256970d6c33",
+    "fill": 0.726,
+    "corners": [
+     0,
+     0,
+     0,
+     0
+    ],
+    "magenta_fringe_px": 0,
+    "blocklisted": false,
+    "pass": true
+   },
+   "sideR/mouth_shout.png": {
+    "sha256": "c9ab9bd7a3d367b20c88649c732ef1894c9f324b9e7c4d2a2e700d32124b98b7",
+    "fill": 0.606,
+    "corners": [
+     0,
+     0,
+     0,
+     0
+    ],
+    "magenta_fringe_px": 0,
+    "blocklisted": false,
+    "pass": true
+   },
+   "sideR/mouth_smile.png": {
+    "sha256": "9668201c40e7ab6e786f50448e4b6dcf744f9eaf5cac4c4ebeb62e64018ef9dc",
+    "fill": 0.714,
+    "corners": [
+     0,
+     0,
+     0,
+     0
+    ],
+    "magenta_fringe_px": 0,
+    "blocklisted": false,
+    "pass": true
+   },
+   "sideR/pelvis.png": {
+    "sha256": "e22ca26d16b6e43192aefb516a6e6767fef599a00514bc29384475d30ee85995",
+    "fill": 0.834,
+    "corners": [
+     0,
+     0,
+     0,
+     0
+    ],
+    "magenta_fringe_px": 0,
+    "blocklisted": false,
+    "pass": true
+   },
+   "sideR/torso.png": {
+    "sha256": "2002bf5ca05df1c7d92d7ed82bf8d45c0132b8a198f2c5baf2d3ef3228d0d97f",
+    "fill": 0.424,
+    "corners": [
+     0,
+     0,
+     0,
+     0
+    ],
+    "magenta_fringe_px": 0,
+    "blocklisted": false,
+    "pass": true
+   }
+  }
+ }
+}

@@ -1,0 +1,441 @@
+{
+ "3qR": {
+  "arm_near": {
+   "size": [
+    158,
+    480
+   ],
+   "fill": 0.626,
+   "max_bbox_edge_alpha_frac": 0.0,
+   "complete_shape_no_partition_edge": true
+  },
+  "arm_far": {
+   "size": [
+    157,
+    478
+   ],
+   "fill": 0.626,
+   "max_bbox_edge_alpha_frac": 0.0,
+   "complete_shape_no_partition_edge": true
+  },
+  "leg_near": {
+   "size": [
+    205,
+    528
+   ],
+   "fill": 0.513,
+   "max_bbox_edge_alpha_frac": 0.0,
+   "complete_shape_no_partition_edge": true
+  },
+  "leg_far": {
+   "size": [
+    186,
+    550
+   ],
+   "fill": 0.529,
+   "max_bbox_edge_alpha_frac": 0.0,
+   "complete_shape_no_partition_edge": true
+  },
+  "cape": {
+   "size": [
+    322,
+    349
+   ],
+   "fill": 0.42,
+   "max_bbox_edge_alpha_frac": 0.0,
+   "complete_shape_no_partition_edge": true
+  },
+  "torso": {
+   "size": [
+    320,
+    408
+   ],
+   "fill": 0.719,
+   "max_bbox_edge_alpha_frac": 0.0,
+   "complete_shape_no_partition_edge": true
+  },
+  "pelvis": {
+   "size": [
+    254,
+    235
+   ],
+   "fill": 0.777,
+   "max_bbox_edge_alpha_frac": 0.0,
+   "complete_shape_no_partition_edge": true
+  }
+ },
+ "sideR": {
+  "arm_near": {
+   "size": [
+    124,
+    424
+   ],
+   "fill": 0.733,
+   "max_bbox_edge_alpha_frac": 0.0,
+   "complete_shape_no_partition_edge": true
+  },
+  "arm_far": {
+   "size": [
+    125,
+    425
+   ],
+   "fill": 0.728,
+   "max_bbox_edge_alpha_frac": 0.0,
+   "complete_shape_no_partition_edge": true
+  },
+  "leg_near": {
+   "size": [
+    181,
+    578
+   ],
+   "fill": 0.591,
+   "max_bbox_edge_alpha_frac": 0.0,
+   "complete_shape_no_partition_edge": true
+  },
+  "leg_far": {
+   "size": [
+    180,
+    578
+   ],
+   "fill": 0.594,
+   "max_bbox_edge_alpha_frac": 0.0,
+   "complete_shape_no_partition_edge": true
+  },
+  "cape": "missing",
+  "torso": {
+   "size": [
+    295,
+    770
+   ],
+   "fill": 0.424,
+   "max_bbox_edge_alpha_frac": 0.0,
+   "complete_shape_no_partition_edge": true
+  },
+  "pelvis": {
+   "size": [
+    188,
+    237
+   ],
+   "fill": 0.834,
+   "max_bbox_edge_alpha_frac": 0.0,
+   "complete_shape_no_partition_edge": true
+  }
+ },
+ "3qBR": {
+  "arm_near": {
+   "size": [
+    156,
+    364
+   ],
+   "fill": 0.536,
+   "max_bbox_edge_alpha_frac": 0.0,
+   "complete_shape_no_partition_edge": true
+  },
+  "arm_far": {
+   "size": [
+    124,
+    332
+   ],
+   "fill": 0.505,
+   "max_bbox_edge_alpha_frac": 0.0,
+   "complete_shape_no_partition_edge": true
+  },
+  "leg_near": {
+   "size": [
+    212,
+    692
+   ],
+   "fill": 0.424,
+   "max_bbox_edge_alpha_frac": 0.0,
+   "complete_shape_no_partition_edge": true
+  },
+  "leg_far": {
+   "size": [
+    132,
+    429
+   ],
+   "fill": 0.614,
+   "max_bbox_edge_alpha_frac": 0.0,
+   "complete_shape_no_partition_edge": true
+  },
+  "cape": {
+   "size": [
+    260,
+    509
+   ],
+   "fill": 0.518,
+   "max_bbox_edge_alpha_frac": 0.0,
+   "complete_shape_no_partition_edge": true
+  },
+  "torso": {
+   "size": [
+    212,
+    294
+   ],
+   "fill": 0.753,
+   "max_bbox_edge_alpha_frac": 0.0,
+   "complete_shape_no_partition_edge": true
+  },
+  "pelvis": {
+   "size": [
+    196,
+    180
+   ],
+   "fill": 0.754,
+   "max_bbox_edge_alpha_frac": 0.0,
+   "complete_shape_no_partition_edge": true
+  }
+ },
+ "back": {
+  "arm_near": {
+   "size": [
+    112,
+    478
+   ],
+   "fill": 0.621,
+   "max_bbox_edge_alpha_frac": 0.0,
+   "complete_shape_no_partition_edge": true
+  },
+  "arm_far": {
+   "size": [
+    113,
+    478
+   ],
+   "fill": 0.614,
+   "max_bbox_edge_alpha_frac": 0.0,
+   "complete_shape_no_partition_edge": true
+  },
+  "leg_near": {
+   "size": [
+    118,
+    369
+   ],
+   "fill": 0.639,
+   "max_bbox_edge_alpha_frac": 0.0,
+   "complete_shape_no_partition_edge": true
+  },
+  "leg_far": {
+   "size": [
+    117,
+    369
+   ],
+   "fill": 0.643,
+   "max_bbox_edge_alpha_frac": 0.0,
+   "complete_shape_no_partition_edge": true
+  },
+  "cape": {
+   "size": [
+    262,
+    547
+   ],
+   "fill": 0.812,
+   "max_bbox_edge_alpha_frac": 0.0,
+   "complete_shape_no_partition_edge": true
+  },
+  "torso": {
+   "size": [
+    283,
+    267
+   ],
+   "fill": 0.747,
+   "max_bbox_edge_alpha_frac": 0.0,
+   "complete_shape_no_partition_edge": true
+  },
+  "pelvis": {
+   "size": [
+    269,
+    202
+   ],
+   "fill": 0.795,
+   "max_bbox_edge_alpha_frac": 0.0,
+   "complete_shape_no_partition_edge": true
+  }
+ },
+ "3qBL": {
+  "arm_near": {
+   "size": [
+    172,
+    374
+   ],
+   "fill": 0.486,
+   "max_bbox_edge_alpha_frac": 0.0,
+   "complete_shape_no_partition_edge": true
+  },
+  "arm_far": {
+   "size": [
+    117,
+    329
+   ],
+   "fill": 0.557,
+   "max_bbox_edge_alpha_frac": 0.0,
+   "complete_shape_no_partition_edge": true
+  },
+  "leg_near": {
+   "size": [
+    189,
+    708
+   ],
+   "fill": 0.459,
+   "max_bbox_edge_alpha_frac": 0.0,
+   "complete_shape_no_partition_edge": true
+  },
+  "leg_far": {
+   "size": [
+    132,
+    422
+   ],
+   "fill": 0.613,
+   "max_bbox_edge_alpha_frac": 0.0,
+   "complete_shape_no_partition_edge": true
+  },
+  "cape": {
+   "size": [
+    422,
+    485
+   ],
+   "fill": 0.401,
+   "max_bbox_edge_alpha_frac": 0.0,
+   "complete_shape_no_partition_edge": true
+  },
+  "torso": {
+   "size": [
+    204,
+    294
+   ],
+   "fill": 0.764,
+   "max_bbox_edge_alpha_frac": 0.0,
+   "complete_shape_no_partition_edge": true
+  },
+  "pelvis": {
+   "size": [
+    204,
+    188
+   ],
+   "fill": 0.634,
+   "max_bbox_edge_alpha_frac": 0.0,
+   "complete_shape_no_partition_edge": true
+  }
+ },
+ "sideL": {
+  "arm_near": {
+   "size": [
+    125,
+    425
+   ],
+   "fill": 0.728,
+   "max_bbox_edge_alpha_frac": 0.0,
+   "complete_shape_no_partition_edge": true
+  },
+  "arm_far": {
+   "size": [
+    124,
+    425
+   ],
+   "fill": 0.732,
+   "max_bbox_edge_alpha_frac": 0.0,
+   "complete_shape_no_partition_edge": true
+  },
+  "leg_near": {
+   "size": [
+    181,
+    578
+   ],
+   "fill": 0.591,
+   "max_bbox_edge_alpha_frac": 0.0,
+   "complete_shape_no_partition_edge": true
+  },
+  "leg_far": {
+   "size": [
+    180,
+    578
+   ],
+   "fill": 0.593,
+   "max_bbox_edge_alpha_frac": 0.0,
+   "complete_shape_no_partition_edge": true
+  },
+  "cape": "missing",
+  "torso": {
+   "size": [
+    262,
+    769
+   ],
+   "fill": 0.473,
+   "max_bbox_edge_alpha_frac": 0.0,
+   "complete_shape_no_partition_edge": true
+  },
+  "pelvis": {
+   "size": [
+    187,
+    236
+   ],
+   "fill": 0.842,
+   "max_bbox_edge_alpha_frac": 0.0,
+   "complete_shape_no_partition_edge": true
+  }
+ },
+ "3qFL": {
+  "arm_near": {
+   "size": [
+    183,
+    464
+   ],
+   "fill": 0.526,
+   "max_bbox_edge_alpha_frac": 0.0,
+   "complete_shape_no_partition_edge": true
+  },
+  "arm_far": {
+   "size": [
+    157,
+    480
+   ],
+   "fill": 0.63,
+   "max_bbox_edge_alpha_frac": 0.0,
+   "complete_shape_no_partition_edge": true
+  },
+  "leg_near": {
+   "size": [
+    206,
+    527
+   ],
+   "fill": 0.512,
+   "max_bbox_edge_alpha_frac": 0.0,
+   "complete_shape_no_partition_edge": true
+  },
+  "leg_far": {
+   "size": [
+    186,
+    550
+   ],
+   "fill": 0.53,
+   "max_bbox_edge_alpha_frac": 0.0,
+   "complete_shape_no_partition_edge": true
+  },
+  "cape": {
+   "size": [
+    323,
+    349
+   ],
+   "fill": 0.419,
+   "max_bbox_edge_alpha_frac": 0.0,
+   "complete_shape_no_partition_edge": true
+  },
+  "torso": {
+   "size": [
+    320,
+    410
+   ],
+   "fill": 0.719,
+   "max_bbox_edge_alpha_frac": 0.0,
+   "complete_shape_no_partition_edge": true
+  },
+  "pelvis": {
+   "size": [
+    254,
+    235
+   ],
+   "fill": 0.776,
+   "max_bbox_edge_alpha_frac": 0.0,
+   "complete_shape_no_partition_edge": true
+  }
+ }
+}
