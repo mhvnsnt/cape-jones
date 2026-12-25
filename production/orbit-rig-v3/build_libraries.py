@@ -7,7 +7,7 @@ B=os.path.expanduser("~/workspace/cape-jones-rig"); L=f"{B}/assets/libraries"
 def key_np(im):
     a=np.array(im.convert("RGBA")).astype(int)
     r,g,b=a[:,:,0],a[:,:,1],a[:,:,2]
-    mask=(r>180)&(g<110)&(b>180); a[mask]=[0,0,0,0]
+    mask=(r>180)&(g<110)&(b>120); a[mask]=[0,0,0,0]
     fringe=(r>140)&(b>140)&(g<140)&~mask
     a[fringe,0]=np.minimum(a[fringe,0],120); a[fringe,2]=np.minimum(a[fringe,2],120)
     return Image.fromarray(a.astype('uint8'))
@@ -25,7 +25,7 @@ expr=slice_grid(f"{L}/generated/media-generation-production-animation-expressio-
  4,3,["neutral-stern","angry","shouting","laughing","surprised","worried","smirk","determined","blink","side-eye","teeth-grit","yawn"],
  f"{L}/expressions")
 cape=slice_grid(f"{L}/generated/media-generation-production-animation-cape-cycl-0-0b9d4211-4e20-4edc-8a5f-abbb76833fe2.webp",
- 2,4,["hang","billow","sweep-left","sweep-right","flap-up","wrap","spread-wide","wind-stream"],f"{L}/cape-cycle")
+ 4,2,["hang","billow","sweep-left","sweep-right","flap-up","wrap","spread-wide","wind-stream"],f"{L}/cape-cycle")
 # existing inventories
 def inv(pattern):
     return [{"id":os.path.splitext(os.path.basename(f))[0],"file":f.replace(B+"/",""),"type":"actual-source"}

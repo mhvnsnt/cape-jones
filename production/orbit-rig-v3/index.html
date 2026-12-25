@@ -4,7 +4,7 @@
 canvas{height:76vh;background:#181820}input{width:340px}label{display:block;margin:4px}</style>
 <h2>Cape Jones Rig v8 PUPPET DEPTH 354-CELL FULL GRID (178 standard subset) — DEFAULT NO PUPILS (pupils = expression only) + eye/mouth/brow banks + FK</h2>
 <div class=wrap>
-<div><div style="position:relative;display:inline-block"><img id=fig src="assets/expressions/nopupils/directions-nopupils/cape-jones-front-nopupils.png"><div class=facemask style="position:absolute;inset:0;clip-path:ellipse(14% 30% at 53% 64%);pointer-events:none"><img id=ovB style="position:absolute;left:15.06%;top:0.49%;width:69.88%;height:auto;pointer-events:none"><img id=ovE style="position:absolute;left:15.06%;top:0.49%;width:69.88%;height:auto;pointer-events:none"><img id=ovM style="position:absolute;left:15.06%;top:0.49%;width:69.88%;height:auto;pointer-events:none"></div></div>
+<div><div style="position:relative;display:inline-block"><img id=fig src="assets/banks/base-figure-front-clean-nopupils.png"><div class=facemask style="position:absolute;inset:0;clip-path:ellipse(14% 30% at 53% 64%);pointer-events:none"><img id=ovB style="position:absolute;left:15.06%;top:0.49%;width:69.88%;height:auto;pointer-events:none"><img id=ovE style="position:absolute;left:15.06%;top:0.49%;width:69.88%;height:auto;pointer-events:none"><img id=ovM style="position:absolute;left:15.06%;top:0.49%;width:69.88%;height:auto;pointer-events:none"></div></div>
 <label>Yaw 0-360 (11.25 steps, 32 yaw) <input id=yaw type=range min=0 max=348.75 step=11.25 value=0></label>
 <label>Pitch -90..90 (15 steps, poles at +-90) <input id=pitch type=range min=-90 max=90 step=15 value=0></label>
 <label><input id=pupils type=checkbox style="width:auto"> EXPRESSION: pupils (default OFF = no pupils, character law)</label>
@@ -32,7 +32,7 @@ const fig=document.getElementById('fig'),yaw=document.getElementById('yaw'),pitc
 lab=document.getElementById('lab'),pup=document.getElementById('pupils');let drag=null;
 function upd(){let y=+yaw.value,p=+pitch.value;let i=Math.round(y/45)%8;
 const cell=Math.abs(p)==90?`assets/cells178/cells/cell-pole-${p>0?'top':'bottom'}_p${p>0?'+90':'-90'}.png`:(Math.abs(p)==75?`assets/cells178/cells/cell-y${y.toFixed(1).replace('.','_')}_p${p>0?'+75':'-75'}.png`:`assets/cells178/cells/cell-y${y.toFixed(1).padStart(5,'0').replace('.','_')}-p${p>=0?'+':''}${String(p).padStart(3,'0')}.png`);
-fig.src=pup.checked?`assets/directions/cape-jones-${D[i]}.png`:cell;
+fig.src=pup.checked?`assets/directions/cape-jones-${D[i]}.png`:(y==0&&p==0?'assets/banks/base-figure-front-clean-nopupils.png':cell);
 fig.style.transform='';
 const front=i===0;for(const [id,kind] of [['ovE','eyes'],['ovM','mouths'],['ovB','brows']]){const el=document.getElementById(id),sel=document.getElementById(kind==='eyes'?'eyes':kind==='mouths'?'mouth':'brows');el.src=`assets/banks/${kind}-${sel.value}.png`;el.style.display=front&&!pup.checked?'block':'none';}
 lab.textContent=`354-cell y${y} p${p} ${y%45?'DIAGONAL ':''}${(y%45==0&&[60,30,0,-30,-60].includes(p))?'SOURCE-ART':'TRANSFORM-DERIVED'} · ${pup.checked?'PUPILS EXPRESSION':'NO-PUPILS DEFAULT'}`;}
@@ -49,7 +49,7 @@ const ORDER=["cape","shin_boot_L","shin_boot_R","thigh_L","thigh_R","pelvis","to
 const MASKED=new Set(["cape","torso","pelvis","upper_arm_L","upper_arm_R","forearm_hand_L","forearm_hand_R","thigh_L","thigh_R","shin_boot_L","shin_boot_R"]);
 const imgs={};let loaded=0;
 for(const n of ORDER){const im=new Image();
-im.src=n==='head'?'assets/expressions/nopupils/pieces-nopupils/front/head.png':MASKED.has(n)?`assets/pieces-front-masked/${n}.png`:`assets/pieces-front/${n}.png`;
+im.src=n==='head'?'assets/banks/base-head-clean-nopupils.png':MASKED.has(n)?`assets/pieces-front-masked/${n}.png`:`assets/pieces-front/${n}.png`;
 im.onload=()=>{if(++loaded===ORDER.length)draw();};imgs[n]=im;}
 const cv=document.getElementById('cv'),ctx=cv.getContext('2d');
 const val=id=>+document.getElementById(id).value, rad=d=>d*Math.PI/180;

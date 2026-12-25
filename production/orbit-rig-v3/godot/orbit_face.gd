@@ -45,9 +45,14 @@ func _unhandled_input(e):
 		t_pitch = clampf(drag_pose.y - (e.position.y-drag_from.y)*.4, -90, 90)
 	if e is InputEventKey and e.pressed:
 		match e.keycode:
-			KEY_A: auto = !auto
-			KEY_1: eye_set = "default-blank"; KEY_2: eye_set = "blink"; KEY_3: eye_set = "angry"; KEY_4: eye_set = "pupils-center" # expression only
-			KEY_Q: mouth_set = "stern-default"; KEY_W: mouth_set = "grin"; KEY_E: mouth_set = "talk-o"
+			Key.KEY_A: auto = !auto
+			Key.KEY_1: eye_set = "default-blank"
+			Key.KEY_2: eye_set = "blink"
+			Key.KEY_3: eye_set = "angry"
+			Key.KEY_4: eye_set = "pupils-center" # expression only
+			Key.KEY_Q: mouth_set = "stern-default"
+			Key.KEY_W: mouth_set = "grin"
+			Key.KEY_E: mouth_set = "talk-o"
 
 func ellipse(c: Vector2, rx: float, ry: float, col: Color):
 	var pts := PackedVector2Array()
@@ -56,15 +61,15 @@ func ellipse(c: Vector2, rx: float, ry: float, col: Color):
 
 func _draw():
 	draw_colored_polygon(PackedVector2Array([C+Vector2(-R*.95,R*1.25),C+Vector2(R*.95,R*1.25),
-		C+Vector2(R*.8,R*1.45),C+Vector2(-R*.8,R*1.45)]), Color(.91,.91,.93)) # cape/shoulders
+		C+Vector2(R*.8,R*1.45),C+Vector2(-R*.8,R*1.45)]), Color(.08,.07,.09)) # cape/shoulders (master near-black)
 	for s in [-1., 1.]:
-		var e := orbit(s*80., 3.)
-		if e.z > -.25: ellipse(C+Vector2(e.x*R, -e.y*R), R*.13*e.fore, R*.2, Color(.87,.87,.9))
-	ellipse(C, R*.88, R*1.1, Color(.94,.94,.96)) # white hood, static sphere silhouette
+		var e: Dictionary = orbit(s*80., 3.)
+		if e.z > -.25: ellipse(C+Vector2(e.x*R, -e.y*R), R*.13*e.fore, R*.2, Color(.30,.14,.42))
+	ellipse(C, R*.88, R*1.1, Color(.353,.153,.447)) # purple hood sampled from master (90,39,114), static silhouette
 	var fv := maxf(0., cos(deg_to_rad(yaw)))
 	if fv > .03:
 		var f := Vector2(sin(deg_to_rad(yaw))*R*.34, sin(deg_to_rad(pitch))*R*.3)
-		ellipse(C+f, R*.58*maxf(.18,fv), R*.68, Color(.02,.02,.04)) # black void (clip region)
+		ellipse(C+f, R*.58*maxf(.18,fv), R*.68, Color(.914,.671,.510)) # tan face (233,171,130 lip-standard skin), clip region
 		var feats := []
 		for k in ANCHORS: if not k.begins_with("ear"): feats.append([k, orbit(ANCHORS[k].x, ANCHORS[k].y)])
 		feats.sort_custom(func(a,b): return a[1].z < b[1].z)
@@ -72,19 +77,22 @@ func _draw():
 			var o: Dictionary = pair[1]
 			if o.z <= .02: continue # depth-hide behind sphere
 			var p := C + Vector2(o.x*R*.82 + f.x*.25, -o.y*R*.92 + f.y*.55)
-			var w := o.fore # foreshorten; skew applied via x-offset on strokes below
+			var w: float = o.fore # foreshorten; skew applied via x-offset on strokes below
+			var fc := C + f; var fr := Vector2(R*.58*maxf(.18,fv), R*.68)
+			var q := (p - fc) / fr
+			if q.length_squared() > .92: continue # clip features inside face ellipse
 			match pair[0]:
 				"eyeL","eyeR":
 					if eye_set == "blink": draw_line(p-Vector2(32*w,0), p+Vector2(32*w,0), Color.WHITE, 8)
 					else:
 						ellipse(p, 32*w, 35, Color.WHITE) # blank white = DEFAULT, no pupils
 						if eye_set.begins_with("pupils"): ellipse(p, 9*w, 12, Color(.06,.05,.08)) # expression only
-				"browL","browR": draw_line(p+Vector2(-34*w, o.skew*34), p+Vector2(34*w, -o.skew*34), Color.WHITE, 9)
-				"nose": draw_polyline(PackedVector2Array([p+Vector2(0,-22), p+Vector2(12*w,17), p+Vector2(-7,22)]), Color.WHITE, 7)
+				"browL","browR": draw_line(p+Vector2(-34*w, o.skew*34), p+Vector2(34*w, -o.skew*34), Color(.05,.04,.06), 9)
+				"nose": draw_polyline(PackedVector2Array([p+Vector2(0,-22), p+Vector2(12*w,17), p+Vector2(-7,22)]), Color(.05,.04,.06), 7)
 				"mouth":
 					if mouth_set == "O": ellipse(p, 24*w, 34, Color.WHITE)
 					elif mouth_set == "wide": ellipse(p, 62*w, 31, Color.WHITE)
-					else: draw_arc(p+Vector2(0,-17), 50*w, .15*PI, .85*PI, 24, Color.WHITE, 9)
+					else: draw_arc(p+Vector2(0,-17), 50*w, .15*PI, .85*PI, 24, Color(.05,.04,.06), 9)
 	else:
 		draw_line(C+Vector2(0,-R), C+Vector2(0,R*.95), Color(.77,.77,.82), 7) # back seam
 	draw_string(ThemeDB.fallback_font, Vector2(24,40),
@@ -116,3 +124,22 @@ func layer_depth(piece: String, pose: String = "neutral", yaw_deg: float = 0.0) 
 		"hand-behind-head": if piece == "forearm_hand_near": d = 55
 		"cape-wrap": if piece == "cape": d = 95
 	return d
+
+# --- Lane godot-hires Dec22: headless/Xvfb verification capture ---
+# Usage: godot --path . -- --capture=/abs/out.png --yaw=35 --pitch=10
+var _cap_path := ""; var _cap_frames := 0
+func _ready() -> void:
+	for a in OS.get_cmdline_user_args():
+		if a.begins_with("--capture="): _cap_path = a.trim_prefix("--capture=")
+		elif a.begins_with("--yaw="): yaw = a.trim_prefix("--yaw=").to_float(); t_yaw = yaw
+		elif a.begins_with("--pitch="): pitch = a.trim_prefix("--pitch=").to_float(); t_pitch = pitch
+	if _cap_path != "": print("CAPTURE yaw=", yaw, " pitch=", pitch, " bucket=", bucket(), " cell=", cell_id())
+func _notification(what: int) -> void:
+	if what == NOTIFICATION_PROCESS and _cap_path != "":
+		_cap_frames += 1
+		if _cap_frames == 12:
+			await RenderingServer.frame_post_draw
+			var img := get_viewport().get_texture().get_image()
+			var err := img.save_png(_cap_path)
+			print("CAPTURE saved ", _cap_path, " size=", img.get_size(), " err=", err)
+			get_tree().quit(0 if err == OK else 1)

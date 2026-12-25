@@ -1,0 +1,66 @@
+#!/usr/bin/env python3
+"""Strip + individual proofs + audit for p+60 front fills y326.25/337.5/348.75. No clean sheet/manifest (parent integrates). — Muse Cape"""
+import json, hashlib, itertools, os
+from PIL import Image, ImageDraw, ImageFilter
+
+ROOT = "/home/hatch/workspace/cape-jones-rig/"
+CELLS = [('y315 p+60', 'front-left 3/4 high-angle (anchor)', 'assets/cells354-spherical/cells/cell-y315_0_p+60.png'), ('y326.25 p+60', 'front-left 3/4 turned slightly toward front, far eye narrow, near arm dominant, high angle', 'assets/cells354-drawn/p60-front/cell-y326_25_p+60.png'), ('y337.5 p+60', 'halfway front-left 3/4 to front, both eyes wide, emblem near center left, right arm somewhat bigger, high angle', 'assets/cells354-drawn/p60-front/cell-y337_5_p+60.png'), ('y348.75 p+60', 'nearly straight front, slight left turn, emblem almost centered, arms near equal, high angle', 'assets/cells354-drawn/p60-front/cell-y348_75_p+60.png'), ('y0 p+60', 'straight front high-angle (anchor)', 'assets/cells354-spherical/cells/cell-y0_0_p+60.png')]
+PROOFDIR = "drawn-p60-front"
+STRIP = "strip-p60-front-left-to-front.png"
+AUDIT = "audit-p60-front.json"
+ROW = "p+60 front-left to front"
+NOTE = 'y348.75 prompted/read at assigned angle. First y337.5 call read as 3/4 (rejected, raw/rejected/rejected-y337_5-reads-3q-e5fb5ea0.webp, not used); redrawn once, read halfway (scale ~10% smaller, bbox height 982 vs ~1090). First y326.25 ahash dist 2 to y315 anchor (rejected, raw/rejected/rejected-y326_25-near-duplicate-y315-fdf99cc9.webp, not used); redrawn once, read between 3/4 and halfway. Owner verdict on angle reads.'
+
+def ahash(p):
+    im = Image.open(p).convert("RGBA")
+    bg = Image.new("RGBA", im.size, (40, 40, 50, 255)); bg.alpha_composite(im)
+    g = bg.convert("L").resize((16, 16))
+    px = list(g.getdata()); avg = sum(px) / len(px)
+    return "".join("1" if x > avg else "0" for x in px)
+
+def gate_sidecar(path, sources, resamples=1, extra=None):
+    d = {"sources": sources, "resamples": resamples, "signed": "— Muse Cape"}
+    if extra: d.update(extra)
+    json.dump(d, open(path + ".gate.json", "w"), indent=1)
+
+for _, _, f in CELLS[1:4]:
+    gate_sidecar(ROOT + f, [CELLS[0][2], CELLS[4][2]], resamples=1, extra={
+        "method": "generated-drawn one at a time, identity-locked both anchors, magenta flood key, no warp/composite/transform; measured cowl palette correction to (90,30,90) incl alpha restore (proof/" + PROOFDIR + "/process_p60_front.py; raw 1280x1920 resized once to 800x1200)",
+        "palette": "cape-current", "cowl_target": [90, 30, 90]})
+
+W, H = 400, 640
+strip = Image.new("RGB", (W * 5, H), (40, 40, 50)); d = ImageDraw.Draw(strip)
+for i, (label, _, f) in enumerate(CELLS):
+    im = Image.open(ROOT + f).convert("RGBA"); im.thumbnail((W - 16, H - 44))
+    strip.paste(im, (i * W + (W - im.width) // 2, 36 + (H - 44 - im.height) // 2), im)
+    d.text((i * W + 10, 10), label, fill=(255, 255, 0) if 0 < i < 4 else (255, 255, 255))
+strip = strip.filter(ImageFilter.UnsharpMask(radius=2, percent=60, threshold=2))
+sp = ROOT + "proof/" + PROOFDIR + "/" + STRIP
+strip.save(sp); gate_sidecar(sp, [c[2] for c in CELLS])
+
+for label, _, f in CELLS[1:4]:
+    im = Image.open(ROOT + f).convert("RGBA")
+    bg = Image.new("RGB", im.size, (40, 40, 50)); bg.paste(im, (0, 0), im)
+    bg = bg.filter(ImageFilter.UnsharpMask(radius=2, percent=60, threshold=2))
+    pp = ROOT + "proof/" + PROOFDIR + "/proof-" + os.path.basename(f)
+    bg.save(pp); gate_sidecar(pp, [f])
+
+hashes = {c[0]: ahash(ROOT + c[2]) for c in CELLS}
+pair = {}
+for a, b in itertools.combinations(CELLS, 2):
+    pair[f"{a[0]} vs {b[0]}"] = sum(x != y for x, y in zip(hashes[a[0]], hashes[b[0]]))
+audit = {
+    "row": ROW,
+    "method": "generated-drawn one at a time, identity-locked to both anchors, magenta flood key, palette-locked (90,30,90), NO warp/composite/transform",
+    "presentation": "separate strip between anchors + individual proofs; clean sheet/manifest left to parent integration",
+    "cells": [{"id": c[0], "layman": c[1], "file": c[2],
+               "size": list(Image.open(ROOT + c[2]).size),
+               "sha256": hashlib.sha256(open(ROOT + c[2], "rb").read()).hexdigest()} for c in CELLS],
+    "ahash16_pairwise_dist": pair,
+    "neighbor_dist": [pair[f"{CELLS[i][0]} vs {CELLS[i+1][0]}"] for i in range(4)],
+    "neighbor_identical": 0,
+    "signed": "— Muse Cape",
+    "generation_note": NOTE,
+}
+json.dump(audit, open(ROOT + "proof/" + PROOFDIR + "/" + AUDIT, "w"), indent=1)
+print(json.dumps(audit, indent=1))

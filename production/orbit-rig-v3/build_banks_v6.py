@@ -62,7 +62,7 @@ bank["generation_pipeline_v6"]="identity-lock head ref + drawn sheet 4x4 magenta
 json.dump(bank,open(f"{OUT}/bank.json","w"),indent=1)
 json.dump(placement,open(f"{OUT}/placement.json","w"),indent=1)
 # proof: head composite, erase default mouth with tan sample, overlay drawn pieces
-head=Image.open(f"{B}/assets/expressions/nopupils/pieces-nopupils/front/head.png").convert("RGBA")
+head=Image.open(f"{B}/assets/banks/base-head-clean-nopupils.png").convert("RGBA")
 tan=head.getpixel((239,140))[:3]
 def blank_interp(im, head, box):
     """Blank feature by vertical interpolation of exact sampled pixels above/below

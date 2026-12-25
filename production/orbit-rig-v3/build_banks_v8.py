@@ -95,12 +95,19 @@ const CYCLES := {{"cape": 12, "idle": 24, "walk": 16, "fight": 16}}
 '''
     open(f"{B}/godot/orbit_face.gd","w").write(gd)
 # proofs: eyes/brows/mouths sample composites
-head=Image.open(f"{B}/assets/expressions/nopupils/pieces-nopupils/front/head.png").convert("RGBA")
+head=Image.open(f"{B}/assets/banks/base-head-clean-nopupils.png").convert("RGBA")
 tan=head.getpixel((239,140))[:3]
 def comp(kind,label):
-    im=head.copy(); d=ImageDraw.Draw(im)
-    if kind=="mouths": d.rectangle([205,138,274,172],fill=tan+(255,))
-    if kind=="eyes": d.rectangle([185,84,292,108],fill=(90,40,140,255))
+    im=head.copy()
+    # blank original feature by vertical interpolation of exact sampled pixels
+    # above/below per column (mask purple / tan shading preserved, no flat fill)
+    box={"mouths":(205,138,274,172),"eyes":(183,82,294,110)}.get(kind)
+    if box:
+        x0,y0,x1,y1=box
+        for x in range(x0,x1+1):
+            top=head.getpixel((x,y0-2)); bot=head.getpixel((x,y1+2))
+            for y in range(y0,y1+1):
+                t=(y-y0)/(y1-y0); im.putpixel((x,y),tuple(round(top[i]*(1-t)+bot[i]*t) for i in range(3))+(255,))
     im.alpha_composite(Image.open(f"{OUT}/{kind}-{label}.png"))
     return im.crop((150,40,330,222)).resize((270,273),Image.LANCZOS)
 for kind in ("eyes","brows","mouths"):

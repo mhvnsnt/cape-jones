@@ -1,0 +1,68 @@
+{
+ "standard": "comp template lane puppet-systems; comp in post, never baked into rig pieces",
+ "order": [
+  "background",
+  "contact_shadow",
+  "character",
+  "rim_light",
+  "grain",
+  "vignette",
+  "color"
+ ],
+ "shadow": {
+  "type": "alpha silhouette",
+  "offset_px": [
+   26,
+   34
+  ],
+  "blur_px": 18,
+  "opacity": 0.42,
+  "color": [
+   8,
+   6,
+   18
+  ],
+  "contact_darkening": 0.25
+ },
+ "rim": {
+  "type": "alpha edge (alpha minus eroded alpha)",
+  "width_px": 2,
+  "color": [
+   150,
+   190,
+   255
+  ],
+  "opacity": 0.35,
+  "side": "key-light upper-left"
+ },
+ "grain": {
+  "type": "deterministic mono noise",
+  "amount": 6,
+  "seed": 22,
+  "animated": true
+ },
+ "vignette": {
+  "strength": 0.32,
+  "radius": 0.85
+ },
+ "color": {
+  "lift": [
+   4,
+   2,
+   8
+  ],
+  "gain": [
+   1.03,
+   1.01,
+   1.05
+  ],
+  "note": "cool shadows, warm highlights"
+ },
+ "dof": {
+  "fg_blur_px": 0,
+  "bg_blur_px": 6,
+  "note": "bg only; character stays sharp (gate sharpness floor)"
+ },
+ "renderer": "master/comp/render_comp.py",
+ "sign": "\u2014 Muse Cape"
+}

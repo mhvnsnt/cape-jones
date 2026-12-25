@@ -1991,5 +1991,14 @@
  "exports": {
   "canonical_exporter": "render_master_proofs.py",
   "gate": "python3 gate.py <export> --lane NAME (source must declare master/)"
+ },
+ "drawn_keys_dec22": {
+  "lane": "drawn-keys",
+  "unique_keys_installed": 22,
+  "cells354": "26 generated-drawn-key (was 4), 40 source-art, 288 transform-derived (was 310)",
+  "detail": "DRAWN-KEYS-DEC22.md",
+  "sheet": "proof/drawn-keys-dec22-sheet.png",
+  "gate": "PASS --lane drawn-keys",
+  "owed": "y67.5 p0 (rejected eye lens), pitch-75 main yaw x7 (gen overload), remaining transform cells"
  }
 }

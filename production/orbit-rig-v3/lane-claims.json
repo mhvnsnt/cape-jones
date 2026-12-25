@@ -1,1 +1,245 @@
-{"claims":{}}
+{
+ "claims": {
+  "proof/puppet-systems-limb-caps.png": "puppet-systems",
+  "proof/puppet-systems-ik-cape.png": "puppet-systems",
+  "proof/puppet-systems-cycles-lipsync.png": "puppet-systems",
+  "proof/puppet-systems-comp.png": "puppet-systems",
+  "assets/cells354/manifest.json": "drawn-keys",
+  "assets/cells266/manifest.json": "drawn-keys",
+  "assets/cells178/manifest.json": "drawn-keys",
+  "assets/cells144/manifest.json": "drawn-keys",
+  "proof/drawn-keys-dec22-sheet.png": "drawn-keys",
+  "proof/drawn-keys-dec22-sheet.png.gate.json": "drawn-keys",
+  "assets/generated-drawn/drawn-keys-dec22/": "drawn-keys",
+  "assets/superseded-do-not-use/transform-cells-dec22/": "drawn-keys",
+  "DRAWN-KEYS-DEC22.md": "drawn-keys",
+  "godot/orbit_face.gd": "godot-hires",
+  "godot/proof/orbit-front.png": "godot-hires",
+  "godot/proof/orbit-3q.png": "godot-hires",
+  "godot/proof/orbit-yaw-60.png": "godot-hires",
+  "master-hires/head-front-hires-candidate.png": "godot-hires",
+  "master-hires/head-front-hires-candidate.png.gate.json": "godot-hires",
+  "master-hires/REGISTRATION.md": "godot-hires",
+  "master-hires/godot-run.log": "godot-hires",
+  "assets/generated-drawn/unique-rows-top/": "unique-rows-top",
+  "proof/sheets354-unique/": "unique-rows-top",
+  "assets/superseded-do-not-use/transform-cells-unique-rows-top/": "unique-rows-top",
+  "proof/sheets354-unique/row-p+30.png": "unique-final",
+  "proof/sheets354-unique/row-p+15.png": "unique-final",
+  "proof/sheets354-unique/row-p+0.png": "unique-final",
+  "assets/generated-drawn/unique-rows-midtop/": "unique-rows-midtop",
+  "assets/superseded-do-not-use/unique-rows-midtop-replaced/": "unique-rows-midtop",
+  "UNIQUE-ROWS-MIDTOP-DEC22.md": "unique-rows-midtop",
+  "proof/sheets354-unique/row-p-15.png": "unique-final",
+  "proof/sheets354-unique/row-p-30.png": "unique-rows-midbot",
+  "proof/sheets354-unique/row-p-45.png": "unique-final",
+  "assets/generated-drawn/unique-rows-midbot/": "unique-rows-midbot",
+  "proof/sheets354-unique/p-60.png": "unique-rows-bottom",
+  "proof/sheets354-unique/p-75.png": "unique-rows-bottom",
+  "proof/sheets354-unique/poles.png": "unique-rows-bottom",
+  "assets/generated-drawn/unique-finish-rest/": "unique-finish-rest",
+  "proof/sheets354-unique/finish-rest.png": "unique-finish-rest",
+  "UNIQUE-FINISH-REST-DEC22.md": "unique-finish-rest",
+  "proof/sheets354-unique/p+45.png": "unique-final",
+  "proof/sheets354-unique/p+45.png.gate.json": "unique-final",
+  "proof/sheets354-unique/p+60.png": "unique-finish-top",
+  "proof/sheets354-unique/p+60.png.gate.json": "unique-finish-top",
+  "assets/generated-drawn/unique-finish-top/": "unique-finish-top",
+  "assets/superseded-do-not-use/transform-cells-unique-finish-top/": "unique-finish-top",
+  "UNIQUE-FINISH-TOP-DEC22.md": "unique-finish-top",
+  "proof/sheets354-unique/row-p+30.png.gate.json": "unique-final",
+  "proof/sheets354-unique/row-p+15.png.gate.json": "unique-final",
+  "proof/sheets354-unique/row-p+0.png.gate.json": "unique-final",
+  "proof/sheets354-unique/row-p-15.png.gate.json": "unique-final",
+  "proof/sheets354-unique/row-p-45.png.gate.json": "unique-final",
+  "assets/generated-drawn/unique-final/": "unique-final",
+  "assets/superseded-do-not-use/unique-final/": "unique-final",
+  "UNIQUE-FINAL-DEC22.md": "unique-final",
+  "proof/sheets354-unique/final-16.png": "unique-final",
+  "proof/drawn-p15-right/": "drawn-p15-right",
+  "assets/cells354-drawn/p15-right/": "drawn-p15-right",
+  "DRAWN-P15-RIGHT-DEC23.md": "drawn-p15-right",
+  "proof/drawn-p15-front-left/": "drawn-p15-front-left",
+  "assets/cells354-drawn/p15-front-left/": "drawn-p15-front-left",
+  "DRAWN-P15-FRONT-LEFT-DEC23.md": "drawn-p15-front-left",
+  "proof/drawn-p15-back-left2/": "drawn-p15-back-left2",
+  "assets/cells354-drawn/p15-back-left2/": "drawn-p15-back-left2",
+  "DRAWN-P15-BACK-LEFT2-DEC23.md": "drawn-p15-back-left2"
+ },
+ "lanes": {
+  "puppet-systems": {
+   "owner": "Muse Cape lane B",
+   "scope": [
+    "assets/puppet-systems/",
+    "assets/pieces-limb-isolated/",
+    "master/fla/",
+    "master/comp/",
+    "assets/puppet/ik.js",
+    "assets/puppet/cape-deformer.js",
+    "assets/puppet/cycles.js",
+    "assets/puppet/lipsync.js",
+    "godot/ik_cape.gd",
+    "proof/puppet-systems-*.png"
+   ],
+   "avoid": [
+    "assets/cells354/"
+   ]
+  },
+  "godot-hires": {
+   "owner": "Muse Cape lane C",
+   "scope": [
+    "godot/orbit_face.gd",
+    "godot/proof/",
+    "master-hires/"
+   ],
+   "avoid": [
+    "assets/cells*/",
+    "assets/master/ (frozen, read-only)"
+   ]
+  },
+  "drawn-keys": {
+   "owner": "Muse Cape lane A",
+   "scope": [
+    "assets/cells354/manifest.json",
+    "assets/cells266/manifest.json",
+    "assets/cells178/manifest.json",
+    "assets/cells144/manifest.json",
+    "assets/generated-drawn/drawn-keys-dec22/",
+    "assets/superseded-do-not-use/transform-cells-dec22/",
+    "proof/drawn-keys-dec22-sheet.png",
+    "DRAWN-KEYS-DEC22.md"
+   ],
+   "avoid": [
+    "index.html",
+    "godot/",
+    "assets/puppet/"
+   ]
+  },
+  "unique-rows-top": {
+   "owner": "Muse Cape lane unique-rows-top",
+   "scope": [
+    "assets/cells354/cells/ pitch +75/+60/+45 transform cells only",
+    "assets/cells354/manifest.json (rows +75/+60/+45)",
+    "assets/generated-drawn/unique-rows-top/",
+    "proof/sheets354-unique/",
+    "assets/superseded-do-not-use/transform-cells-unique-rows-top/"
+   ],
+   "avoid": [
+    "other pitch rows",
+    "assets/master/ frozen"
+   ]
+  },
+  "unique-rows-midtop": {
+   "owner": "Muse Cape lane unique-rows-midtop (batch 2)",
+   "scope": [
+    "assets/cells354/cells/cell-y*_p+30.png",
+    "assets/cells354/cells/cell-y*_p+15.png",
+    "assets/cells354/cells/cell-y*_p+0.png",
+    "assets/cells354/manifest.json (pitch +30/+15/0 rows only)",
+    "assets/generated-drawn/unique-rows-midtop/",
+    "assets/superseded-do-not-use/unique-rows-midtop-replaced/",
+    "proof/sheets354-unique/row-p+30.png",
+    "proof/sheets354-unique/row-p+15.png",
+    "proof/sheets354-unique/row-p+0.png",
+    "UNIQUE-ROWS-MIDTOP-DEC22.md"
+   ],
+   "avoid": [
+    "all other pitch rows in cells354",
+    "assets/cells266/",
+    "assets/cells178/",
+    "assets/cells144/",
+    "assets/master/ (frozen, read-only)"
+   ]
+  },
+  "unique-rows-bottom": {
+   "owner": "Muse Cape batch4",
+   "scope": [
+    "assets/cells354/cells/*_p-60.png",
+    "assets/cells354/cells/*_p-75.png",
+    "assets/cells354/manifest.json (rows p-60/p-75 + poles verify only)",
+    "proof/sheets354-unique/p-60.png",
+    "proof/sheets354-unique/p-75.png",
+    "proof/sheets354-unique/poles.png",
+    "assets/generated-drawn/unique-rows-bottom/",
+    "assets/superseded-do-not-use/transform-cells-unique-rows-bottom/"
+   ],
+   "avoid": [
+    "all other pitch rows",
+    "assets/master/ (frozen)"
+   ]
+  },
+  "unique-rows-midbot": {
+   "owner": "Muse Cape",
+   "scope": [
+    "assets/cells354/cells/cell-*_p-15.png",
+    "assets/cells354/cells/cell-*_p-30.png",
+    "assets/cells354/cells/cell-*_p-45.png",
+    "assets/cells354/manifest.json (pitch -15/-30/-45 entries only)",
+    "assets/generated-drawn/unique-rows-midbot/",
+    "proof/sheets354-unique/row-p-15.png",
+    "proof/sheets354-unique/row-p-30.png",
+    "proof/sheets354-unique/row-p-45.png"
+   ],
+   "avoid": [
+    "all other pitch rows",
+    "assets/cells266/",
+    "assets/cells178/",
+    "assets/cells144/"
+   ]
+  },
+  "unique-finish-rest": {
+   "owner": "Muse Cape lane unique-finish-rest",
+   "scope": [
+    "assets/cells354/cells/ transform cells pitch +75/+30/+15/0/-15/-30/-45 only (26)",
+    "assets/cells354/manifest.json (those 26)",
+    "assets/generated-drawn/unique-finish-rest/",
+    "proof/sheets354-unique/finish-rest-*.png",
+    "assets/superseded-do-not-use/unique-finish-rest/",
+    "UNIQUE-FINISH-REST-DEC22.md"
+   ],
+   "avoid": [
+    "pitch +60/+45 (batch1)",
+    "assets/master/ frozen",
+    "other pitch rows"
+   ]
+  },
+  "unique-finish-top": {
+   "owner": "Muse Cape lane unique-finish-top",
+   "scope": [
+    "assets/cells354/cells/ pitch +45 (28 transform) + pitch +60 (16 transform) only",
+    "assets/cells354/manifest.json (pitch +45/+60 transform entries only)",
+    "assets/generated-drawn/unique-finish-top/",
+    "proof/sheets354-unique/p+45.png",
+    "proof/sheets354-unique/p+60.png",
+    "assets/superseded-do-not-use/transform-cells-unique-finish-top/",
+    "UNIQUE-FINISH-TOP-DEC22.md"
+   ],
+   "avoid": [
+    "all other pitch rows",
+    "pre-existing source-art/generated-drawn-key/generated-drawn-unique cells in +45/+60",
+    "assets/master/ frozen"
+   ]
+  },
+  "unique-final": {
+   "owner": "Muse Cape lane unique-final",
+   "scope": [
+    "assets/cells354/cells/ remaining 16 transform cells only (p+45:1 p+30:1 p+15:3 p0:2 p-15:2 p-45:7)",
+    "assets/cells354/manifest.json (those 16 entries only)",
+    "assets/generated-drawn/unique-final/",
+    "assets/superseded-do-not-use/unique-final/",
+    "proof/sheets354-unique/p+45.png",
+    "proof/sheets354-unique/row-p+30.png",
+    "proof/sheets354-unique/row-p+15.png",
+    "proof/sheets354-unique/row-p+0.png",
+    "proof/sheets354-unique/row-p-15.png",
+    "proof/sheets354-unique/row-p-45.png",
+    "UNIQUE-FINAL-DEC22.md"
+   ],
+   "avoid": [
+    "all other cells",
+    "assets/master/ frozen",
+    "cells266/178/144"
+   ]
+  }
+ }
+}
