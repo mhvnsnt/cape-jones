@@ -1,0 +1,241 @@
+{
+ "cycleQA": {
+  "idle": {
+   "frames": 24,
+   "fps": 12,
+   "loopDelta": 1.035,
+   "medianStep": 0.965,
+   "loopClosed": true,
+   "contacts": [],
+   "hasCape": true,
+   "eyesDefault": false
+  },
+  "walk": {
+   "frames": 16,
+   "fps": 12,
+   "loopDelta": 11.481,
+   "medianStep": 9.733,
+   "loopClosed": true,
+   "contacts": [
+    0,
+    1,
+    8,
+    9
+   ],
+   "hasCape": true,
+   "eyesDefault": true
+  },
+  "fight": {
+   "frames": 16,
+   "fps": 12,
+   "loopDelta": 30,
+   "medianStep": 36,
+   "loopClosed": true,
+   "contacts": [
+    3,
+    4,
+    8,
+    9,
+    14
+   ],
+   "hasCape": true,
+   "eyesDefault": false
+  },
+  "cape": {
+   "frames": 12,
+   "fps": 12,
+   "drawnFiles": 12,
+   "hasDeformer": true,
+   "loopDelta": null,
+   "loopClosed": null,
+   "contacts": []
+  }
+ },
+ "exposure": {
+  "fps": 24,
+  "hold": 2,
+  "totalFrames": 20,
+  "frames": [
+   "viseme-gk",
+   "viseme-gk",
+   "viseme-ah",
+   "viseme-mbp",
+   "viseme-mbp",
+   "viseme-mbp",
+   "viseme-eh",
+   "viseme-eh",
+   "viseme-sz",
+   "viseme-sz",
+   "viseme-oh",
+   "viseme-oh",
+   "viseme-l",
+   "viseme-l",
+   "viseme-eh",
+   "viseme-eh",
+   "viseme-eh",
+   "viseme-eh",
+   "stern-default",
+   "stern-default"
+  ],
+  "cues": [
+   {
+    "frame": 0,
+    "time": 0,
+    "label": "viseme-gk"
+   },
+   {
+    "frame": 2,
+    "time": 0.08333333333333333,
+    "label": "viseme-ah"
+   },
+   {
+    "frame": 3,
+    "time": 0.125,
+    "label": "viseme-mbp"
+   },
+   {
+    "frame": 6,
+    "time": 0.25,
+    "label": "viseme-eh"
+   },
+   {
+    "frame": 8,
+    "time": 0.3333333333333333,
+    "label": "viseme-sz"
+   },
+   {
+    "frame": 10,
+    "time": 0.4166666666666667,
+    "label": "viseme-oh"
+   },
+   {
+    "frame": 12,
+    "time": 0.5,
+    "label": "viseme-l"
+   },
+   {
+    "frame": 14,
+    "time": 0.5833333333333334,
+    "label": "viseme-eh"
+   },
+   {
+    "frame": 18,
+    "time": 0.75,
+    "label": "stern-default"
+   }
+  ],
+  "drawings": 8
+ },
+ "compStack": [
+  {
+   "stage": "parallax",
+   "layer": "bg-far",
+   "offset": [
+    9,
+    0
+   ],
+   "blur": 4.2
+  },
+  {
+   "stage": "parallax",
+   "layer": "bg-mid",
+   "offset": [
+    24,
+    0
+   ],
+   "blur": 1.2
+  },
+  {
+   "stage": "grounding-shadow",
+   "rx": 150,
+   "ry": 26,
+   "opacity": 0.42,
+   "blur": 18,
+   "offsetY": 6,
+   "contact": true
+  },
+  {
+   "stage": "character",
+   "note": "exact drawn frame, raw alpha, no crossfade"
+  },
+  {
+   "stage": "rim",
+   "color": "#ffd9a0",
+   "width": 3,
+   "opacity": 0.55,
+   "side": "left",
+   "canvas": {
+    "shadowColor": "#ffd9a0",
+    "shadowBlur": 6,
+    "shadowOffsetX": -3,
+    "shadowOffsetY": -1.5,
+    "globalAlpha": 0.55
+   }
+  },
+  {
+   "stage": "parallax-fg",
+   "layer": "fg",
+   "offset": [
+    75,
+    0
+   ],
+   "blur": 9
+  },
+  {
+   "stage": "grain",
+   "amount": 0.05,
+   "size": 1,
+   "seed": 11
+  },
+  {
+   "stage": "vignette",
+   "amount": 0.28
+  }
+ ],
+ "spacing": [
+  0,
+  0.0156,
+  0.0625,
+  0.1406,
+  0.25,
+  0.3906,
+  0.5625,
+  0.7656,
+  1
+ ],
+ "onion": [
+  {
+   "frame": 3,
+   "offset": -2,
+   "tint": "#ff4040",
+   "opacity": 0.225
+  },
+  {
+   "frame": 4,
+   "offset": -1,
+   "tint": "#ff4040",
+   "opacity": 0.45
+  },
+  {
+   "frame": 6,
+   "offset": 1,
+   "tint": "#40ff70",
+   "opacity": 0.45
+  },
+  {
+   "frame": 7,
+   "offset": 2,
+   "tint": "#40ff70",
+   "opacity": 0.225
+  }
+ ],
+ "clock": {
+  "t": 2.5,
+  "idle": 6,
+  "walk": 14,
+  "fight": 14,
+  "cape": 6,
+  "blink": 2,
+  "eyes": "default-blank"
+ }
+}

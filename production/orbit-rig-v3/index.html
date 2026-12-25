@@ -86,3 +86,6 @@ setInterval(()=>{const c=document.getElementById('cycleSel').value;if(c==='none'
  const cc=document.getElementById('capeCyc');cc.style.display=c==='cape'?'block':'none';
  if(c==='cape')cc.src=capeFrames[Math.floor(t*12)%12];draw();},83);
 </script>
+<!-- Lane B systems panel (appended, Lane A markup untouched) -->
+<div id="systems-panel" style="max-width:520px;margin:16px auto;text-align:left"></div>
+<script type="module" src="systems/controls-ui.js"></script>

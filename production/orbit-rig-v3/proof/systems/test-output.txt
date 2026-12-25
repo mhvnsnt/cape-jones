@@ -1,0 +1,45 @@
+PASS ikfk no-pop first frame
+PASS ikfk blend reaches 1
+PASS ikfk back to FK
+PASS leg IK solves finite
+PASS squash volume preserved
+PASS bend moves point
+PASS envelope centre
+PASS cape spring hem moves, collar pinned
+PASS cape mesh verts
+PASS phoneme MBP closure
+PASS IPA map
+PASS grapheme digraph
+PASS exposure sheet frames
+PASS held != drawings
+PASS word timings cover span
+PASS rhubarb import
+PASS amplitude envelope
+PASS onion exact neighbours
+PASS onion loop wrap
+PASS spacing slow-in favours key1
+PASS pose-to-pose twos held
+PASS exposure summary
+PASS timing svg
+PASS slider snap+clamp
+PASS dial detent
+PASS orbit dial cell
+PASS label search
+PASS label cycle wrap
+PASS pose presets
+PASS cycle idle QA frames=24 loopDelta=1.035
+PASS cycle walk QA frames=16 loopDelta=11.481
+PASS cycle fight QA frames=16 loopDelta=30
+PASS cycle cape QA frames=12 loopDelta=null
+PASS master clock sync
+PASS blink deterministic
+PASS accent anticipation dip
+PASS shot reuse versioned+hashed
+PASS shot diff
+PASS shadow grounds + lifts
+PASS comp stack order
+PASS parallax fg>bg
+PASS dof blur
+PASS grain deterministic
+
+ALL 43 TESTS PASS — Muse Cape (complete rig lane B)
