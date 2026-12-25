@@ -510,3 +510,6 @@ Black diamond grill variant + cleaner v2 clean-alpha-outside-only landed product
 
 ## Sable alternate catsuit rows Dec 23 2026
 4 detailed clean rows (high+30/low-30/bottom-up-60/level) landed production/universal-rig-8dir/clean-sheets-dec22/sable/alternate-catsuit-dec23/ as ALTERNATE outfit sheets, NOT default; default-outfit detailed rows still owed.
+
+## Repo-landing sweep Dec 25, 2026 — Cape Jones lane — Muse Fringe
+Owner Dec 25 order: all work on computer into repos merged cleanly to main, industry standard, no shortcuts. Hash audit (git blob + SHA-256 vs origin/main 91c2ebc): 24,679 candidate files outside the primary clone (176 cape/roxie/sable/velvet work dirs, proactivity, goals, your_files, home logs), 11,147 already in repo, 13,532 unique copies / 12,468 distinct (3,045,088,594 B) landed in recovered-outside-repo-dec25/ preserving original paths, MANIFEST.json maps every source; 2 files over 45 MB chunked into 25 MB parts with SHA-256 manifests. Secret scan of unique text files: 0 hits; no secret-name files found. Three stale clones (cape-jones-prior-clip, cape-dnc-fix-dec19, cape-jones-audio-hunt) have empty working trees with 80,976-82,795 staged deletions — never committed; audio-hunt HEAD d7e5277 is 1 commit not on origin/main, held as hostage for owner/Cape review, not blind-merged. Signed: Muse Fringe
