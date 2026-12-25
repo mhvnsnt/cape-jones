@@ -1,0 +1,59 @@
+{
+ "id": "cape-jones-immortal-qombat",
+ "show": "Cape Jones",
+ "replaces": "Concrete Dragon promo slot (owner 2026-12-18)",
+ "title": "CAPE JONES",
+ "tag": "IMMORTAL QOMBAT. CAPE VS PANTERA.",
+ "card_s": 3,
+ "never_on_screen": [
+  "Western Heart",
+  "Alisa",
+  "Tekken"
+ ],
+ "shots": [
+  {
+   "src": "production/TRIPPEDD_EP01/breaks/sources/cape-jones/dance-scene-V1-EN-FINAL-20261101.mp4",
+   "t": 1.0,
+   "d": 1.5
+  },
+  {
+   "src": "production/TRIPPEDD_EP01/breaks/sources/cape-jones/cape-jones-hallway-parody-20261102.mp4",
+   "t": 2.0,
+   "d": 1.4
+  },
+  {
+   "src": "production/TRIPPEDD_EP01/breaks/sources/cape-jones/portal/cape_tv_portal_transform.mp4",
+   "t": 0.3,
+   "d": 6.4
+  },
+  {
+   "src": "production/TRIPPEDD_EP01/breaks/sources/cape-jones/immortal-qombat-title-card-anim.mp4",
+   "t": 0.6,
+   "d": 1.8,
+   "flash": true
+  },
+  {
+   "src": "production/TRIPPEDD_EP01/breaks/sources/cape-jones/portal/cape_vs_pantera_ingame.mp4",
+   "t": 3.4,
+   "d": 2.4
+  },
+  {
+   "src": "production/TRIPPEDD_EP01/breaks/sources/cape-jones/pantera-2plus4-throw-20261118.mp4",
+   "t": 0.8,
+   "d": 1.4,
+   "speed": 0.7,
+   "flash": true
+  },
+  {
+   "src": "production/TRIPPEDD_EP01/breaks/sources/cape-jones/dance-scene-V1-EN-FINAL-20261101.mp4",
+   "t": 40.0,
+   "d": 1.4
+  }
+ ],
+ "music": {
+  "src": "production/TRIPPEDD_EP01/breaks/sources/cape-jones/dance-scene-V1-EN-FINAL-20261101.mp4",
+  "t": 0,
+  "vol": 0.8
+ },
+ "law": "2D world shots come from his 2D rig (portal/portal_2d.py, layer order per cape-jones-rig/2D-RIG-LAYER-ORDER.md); after he flies into the TV he is 3D, captured in engine (portal/capture_wh_fight.mjs). Never the clay chain proof."
+}

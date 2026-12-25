@@ -1,0 +1,29 @@
+{
+  "id": "EP01-THE-WALK-broadcast",
+  "note": "Broadcast clock for EP01 The Walk: network ID, four acts, three break pods, terminal tag. Act cut points measured by scene detection on the FIXED review cut (2026-12-18). The old 950.5-971.5 pod (WBRB card + old Goodville promo) is replaced by pod 3.",
+  "episode": "../finished-cut/EP01-THE-WALK-finished-review-FIXED.mp4",
+  "removed_from_episode": [[950.5, 971.533, "old pod: card-well-be-right-back + goodville-promo-15s_SMART, rebuilt as pod 3"]],
+  "w": 854, "h": 480, "fps": 30,
+  "units": [
+    {"kind": "ID",       "src": "../cards/card-trippedd-network.mp4", "label": "TRIPPEDD NETWORK ID"},
+    {"kind": "ACT",      "from": 0.0,     "to": 205.533, "label": "Act 1: Cold Open to Luck of the Irish and its fake commercial"},
+    {"kind": "BUMP_OUT", "src": "../cards/card-black-wbrb.mp4", "pod": 1},
+    {"kind": "PROMO",    "src": "../breaks/out/cape-jones-immortal-qombat-promo.mp4", "pod": 1, "promo_id": "cape-jones-immortal-qombat"},
+    {"kind": "PROMO",    "src": "../breaks/out/wizard-gang-promo.mp4", "pod": 1, "promo_id": "wizard-gang"},
+    {"kind": "BUMP_IN",  "src": "../cards/card-black-still-stay.mp4", "pod": 1},
+    {"kind": "ACT",      "from": 205.533, "to": 710.467, "label": "Act 2: Cigars / The Walk"},
+    {"kind": "BUMP_OUT", "src": "../cards/card-well-be-right-back.mp4", "pod": 2},
+    {"kind": "PROMO",    "src": "../breaks/out/damn-shits-wild-promo.mp4", "pod": 2, "promo_id": "damn-shits-wild"},
+    {"kind": "PROMO",    "src": "../breaks/out/god-molecule-promo.mp4", "pod": 2, "promo_id": "god-molecule"},
+    {"kind": "BUMP_IN",  "src": "../cards/card-stay-trippedd.mp4", "pod": 2},
+    {"kind": "ACT",      "from": 710.467, "to": 950.5, "label": "Act 3: Bag Sequence"},
+    {"kind": "BUMP_OUT", "src": "../cards/card-black-wbrb.mp4", "pod": 3},
+    {"kind": "PROMO",    "src": "../goodville/segment-dino-story/out/segment.mp4", "pod": 3, "promo_id": "goodville", "gate": "../goodville/segment-dino-story/gate_report.json"},
+    {"kind": "PROMO",    "src": "../breaks/out/in-the-bushes-promo.mp4", "pod": 3, "promo_id": "in-the-bushes"},
+    {"kind": "PROMO",    "src": "../breaks/out/smoke-and-mirrors-promo.mp4", "pod": 3, "promo_id": "smoke-and-mirrors"},
+    {"kind": "BUMP_IN",  "src": "../cards/card-black-stay-trippedd.mp4", "pod": 3},
+    {"kind": "ACT",      "from": 971.533, "to": null,  "label": "Act 4: Joe, TV, Clothed and Confused, Smoking, STAY TRIPPEDD card"},
+    {"kind": "TAG",      "src": "../breaks/out/the-bastard-promo.mp4", "promo_id": "the-bastard", "label": "terminal tag"},
+    {"kind": "ID",       "src": "../cards/card-black-still-trippedd.mp4", "label": "network outro"}
+  ]
+}
