@@ -1,0 +1,102 @@
+{
+ "set": "drawn-pieces-front y0 p0",
+ "owner_verdict_date": "2026-12-25",
+ "owner_verdict": "All pieces approved/keepable as FLA pieces EXCEPT crotch/pelvis UNAPPROVED and mask/cowl (head_cowl) UNAPPROVED \u2014 deleted, hashes UNUSED blocklisted. Mouth with skin tone approved.",
+ "kept_owner_approved_count": 12,
+ "kept_owner_approved": [
+  {
+   "piece": "arm_L",
+   "file": "arm_L.png",
+   "sha256": "502d663b088cc97a906e7752d5c6a3bfb9450d2aed95f59f4d3d6558a6e6fe60",
+   "status": "owner-approved 2026-12-25, keepable FLA piece"
+  },
+  {
+   "piece": "arm_R",
+   "file": "arm_R.png",
+   "sha256": "ed6f36dd561629ac0f1769e707be5fa43e6f034c20e1fb151cc5958af64ec177",
+   "status": "owner-approved 2026-12-25, keepable FLA piece"
+  },
+  {
+   "piece": "boots",
+   "file": "boots.png",
+   "sha256": "ccfb6851574622b8e5214195a9985aff677fb188152417870a2caa1587c6d3e3",
+   "status": "owner-approved 2026-12-25, keepable FLA piece"
+  },
+  {
+   "piece": "cape",
+   "file": "cape.png",
+   "sha256": "4869aa9996989784db80cb68f6fdddaea40b083d64679819dd6cfceb706dfb78",
+   "status": "owner-approved 2026-12-25, keepable FLA piece"
+  },
+  {
+   "piece": "eyes",
+   "file": "eyes.png",
+   "sha256": "80c019044d9b5c931b02ea5ecfbcb0c792126686e78c413255eabbecf747de93",
+   "status": "owner-approved 2026-12-25, keepable FLA piece"
+  },
+  {
+   "piece": "face",
+   "file": "face.png",
+   "sha256": "3b3163e97d31f490e0fb03d42f0ae0680e5ef9352c93c7d3faff0552267b8679",
+   "status": "owner-approved 2026-12-25, keepable FLA piece"
+  },
+  {
+   "piece": "hand_L",
+   "file": "hand_L.png",
+   "sha256": "b3de4e691eb6286ce29a3d90da4f7f1a155a6f707a2100734d3fc5731a336f83",
+   "status": "owner-approved 2026-12-25, keepable FLA piece"
+  },
+  {
+   "piece": "hand_R",
+   "file": "hand_R.png",
+   "sha256": "7abc6336f8b92d5bb88e0976878b9e8c101efc69113dc0a44ccdbd8982a08dcc",
+   "status": "owner-approved 2026-12-25, keepable FLA piece"
+  },
+  {
+   "piece": "leg_L",
+   "file": "leg_L.png",
+   "sha256": "651154fb3fe756259f189c5cc0061de904ba34fab09dc2848baa6baee96bae9c",
+   "status": "owner-approved 2026-12-25, keepable FLA piece"
+  },
+  {
+   "piece": "leg_R",
+   "file": "leg_R.png",
+   "sha256": "7a8789c04a52d6448edafe8fabd3b89ba9c31aca277e4e6fa6f55e27f42aecd8",
+   "status": "owner-approved 2026-12-25, keepable FLA piece"
+  },
+  {
+   "piece": "mouth",
+   "file": "mouth.png",
+   "sha256": "a06c0348441be6f4072554f5deb83905c3388c351079278b4f262559aa63cf63",
+   "status": "owner-approved 2026-12-25, keepable FLA piece"
+  },
+  {
+   "piece": "torso",
+   "file": "torso.png",
+   "sha256": "f1644f6f064f3fc8f1c192948b27c194cc6fd46b6820bebe8be25b8cbda53140",
+   "status": "owner-approved 2026-12-25, keepable FLA piece"
+  }
+ ],
+ "deleted_unapproved_count": 2,
+ "deleted_unapproved": [
+  {
+   "piece": "pelvis (crotch)",
+   "files": [
+    "pelvis.png",
+    "gen/pelvis-gen.png",
+    "gen/pelvis-gen2.png"
+   ],
+   "status": "UNAPPROVED owner 2026-12-25, deleted, UNUSED blocklisted"
+  },
+  {
+   "piece": "head_cowl (mask/cowl face)",
+   "files": [
+    "head_cowl.png",
+    "gen/head_cowl-gen.png",
+    "gen/head_cowl-gen2.png"
+   ],
+   "status": "UNAPPROVED owner 2026-12-25, deleted, UNUSED blocklisted"
+  }
+ ],
+ "signed": "\u2014 Muse Cape (piece verdict lane)"
+}

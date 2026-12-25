@@ -34,3 +34,14 @@ Rollout drawn pieces to remaining 359 keys (14 x 360), per-angle
 expression pieces, registration refinement, FLA symbols from drawn pieces.
 
 — Muse Cape (drawn pieces lane)
+
+## Owner verdict 2026-12-25
+All pieces approved/keepable as FLA pieces EXCEPT crotch/pelvis piece
+UNAPPROVED and mask/cowl (head_cowl) piece UNAPPROVED — both deleted
+(incl. gen variants, 6 files), hashes UNUSED blocklisted
+(5,531 -> 5,537 unique). Mouth with skin tone approved.
+Kept 12 owner-approved pieces labelled in
+assets/drawn-pieces-front/MANIFEST.json. Assembly proof above predates
+verdict and includes deleted pieces; do not use as rig source.
+
+— Muse Cape (piece verdict lane)
