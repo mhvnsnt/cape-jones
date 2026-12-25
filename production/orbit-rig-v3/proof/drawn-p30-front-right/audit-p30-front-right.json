@@ -1,0 +1,78 @@
+{
+ "row": "p+30 front to front-right",
+ "method": "generated-drawn one at a time, identity-locked to both anchors, magenta flood key, palette-locked (90,30,90), NO warp/composite/transform",
+ "presentation": "separate strip between anchors + individual proofs; NO clean sheet/manifest (parent integrates)",
+ "cells": [
+  {
+   "id": "y0 p+30",
+   "layman": "front, moderate high-angle looking down 30 (anchor)",
+   "file": "assets/cells354-spherical/cells/cell-y0_0_p+30.png",
+   "size": [
+    800,
+    1200
+   ],
+   "sha256": "4f860089137adbe5b5cc12f24e5107e9d22c94760cd046ab5a71b669407cec98"
+  },
+  {
+   "id": "y11.25 p+30",
+   "layman": "slightly turned right, nearly front, both eyes equal, moderate high-angle looking down 30",
+   "file": "assets/cells354-drawn/p30-front-right/cell-y11_25_p+30.png",
+   "size": [
+    800,
+    1200
+   ],
+   "sha256": "f9c69ce718dded24facd93e11ea3299ff76be9e0dac6a3d346e0256e3ebb94cb"
+  },
+  {
+   "id": "y22.5 p+30",
+   "layman": "halfway front to front-right, both eyes visible far eye smaller, moderate high-angle looking down 30",
+   "file": "assets/cells354-drawn/p30-front-right/cell-y22_5_p+30.png",
+   "size": [
+    800,
+    1200
+   ],
+   "sha256": "6ca9cb73601ec46180872449e980700e69b154760f444ba706f39d78ad0a5615"
+  },
+  {
+   "id": "y33.75 p+30",
+   "layman": "nearly front-right 3/4, far eye small, moderate high-angle looking down 30",
+   "file": "assets/cells354-drawn/p30-front-right/cell-y33_75_p+30.png",
+   "size": [
+    800,
+    1200
+   ],
+   "sha256": "9fa289fb01c432cf1f58da93f6bd57acf5b989432a520c4ed25005706d575daa"
+  },
+  {
+   "id": "y45 p+30",
+   "layman": "front-right 3/4, moderate high-angle looking down 30 (anchor)",
+   "file": "assets/cells354-spherical/cells/cell-y45_0_p+30.png",
+   "size": [
+    800,
+    1200
+   ],
+   "sha256": "d010d7756d2bec6f80ac61564228549e2f8c276e875fcf9366b83d2b94aaf952"
+  }
+ ],
+ "ahash16_pairwise_dist": {
+  "y0 p+30 vs y11.25 p+30": 1,
+  "y0 p+30 vs y22.5 p+30": 22,
+  "y0 p+30 vs y33.75 p+30": 38,
+  "y0 p+30 vs y45 p+30": 40,
+  "y11.25 p+30 vs y22.5 p+30": 23,
+  "y11.25 p+30 vs y33.75 p+30": 39,
+  "y11.25 p+30 vs y45 p+30": 39,
+  "y22.5 p+30 vs y33.75 p+30": 34,
+  "y22.5 p+30 vs y45 p+30": 36,
+  "y33.75 p+30 vs y45 p+30": 4
+ },
+ "neighbor_dist": [
+  1,
+  23,
+  34,
+  4
+ ],
+ "neighbor_identical": 0,
+ "signed": "\u2014 Muse Cape",
+ "generation_note": "3 calls, one at a time: call1 prompted y11.25 read ~y22.5 and assigned y22.5; call2 prompted near-front y11.25 read y11.25 (close to front anchor); call3 prompted y22.5 read ~y33.75 and assigned y33.75. Monotonic strip; owner verdict on angle reads/quantization."
+}

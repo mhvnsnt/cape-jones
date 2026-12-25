@@ -1,0 +1,159 @@
+{
+ "row": "p+15 back-left (pitch halfway p+0 to p+30, same-yaw anchors)",
+ "method": "generated-drawn one at a time, identity-locked to same-yaw p+0 + p+30 anchors, magenta flood key, palette-locked (90,30,90), scale lock vs anchor bbox heights, NO warp/composite/transform",
+ "presentation": "separate pitch strip (per yaw p+0/p+15/p+30) + individual proofs (no sheet/git per parent direction this lane)",
+ "cells": [
+  {
+   "id": "y168.75 p+15",
+   "layman": "nearly straight back, tiny tan cheek sliver at cowl edge, left arm a touch more prominent, cape near symmetric, very slightly high angle",
+   "file": "assets/cells354-drawn/p15-back-left/cell-y168_75_p+15.png",
+   "size": [
+    800,
+    1200
+   ],
+   "alpha_bbox": [
+    181,
+    52,
+    596,
+    1157
+   ],
+   "bbox_height": 1106,
+   "anchor_heights": {
+    "p+0": 1104,
+    "p+30": 1111
+   },
+   "scale_deviation_pct_vs_anchor_mean": 0.14,
+   "sha256": "21dcf0da61ab8ddbe5b3f95482d7843e8050a536b8991f9175e2ba8d82262ead"
+  },
+  {
+   "id": "y180 p+15",
+   "layman": "straight back, symmetric, no face, both arms equal, cape symmetric, very slightly high angle",
+   "file": "assets/cells354-drawn/p15-back-left/cell-y180_0_p+15.png",
+   "size": [
+    800,
+    1200
+   ],
+   "alpha_bbox": [
+    172,
+    58,
+    626,
+    1152
+   ],
+   "bbox_height": 1095,
+   "anchor_heights": {
+    "p+0": 1120,
+    "p+30": 1120
+   },
+   "scale_deviation_pct_vs_anchor_mean": 2.23,
+   "sha256": "6162ddfb8c279ba2c930df24cc67abe13bb1936eb0092c2b98f9dcf123bf090e"
+  },
+  {
+   "id": "y191.25 p+15",
+   "layman": "nearly straight back turned slightly to his left, no face, frame-left arm more prominent, cape hem asymmetric, very slightly high angle",
+   "file": "assets/cells354-drawn/p15-back-left/cell-y191_25_p+15.png",
+   "size": [
+    800,
+    1200
+   ],
+   "alpha_bbox": [
+    162,
+    55,
+    628,
+    1158
+   ],
+   "bbox_height": 1104,
+   "anchor_heights": {
+    "p+0": 1105,
+    "p+30": 1100
+   },
+   "scale_deviation_pct_vs_anchor_mean": 0.14,
+   "sha256": "6561c92b69ed985f9149d66f26939ef2157b672f0e7b3b92e7d5a6ae922376e1"
+  }
+ ],
+ "ahash16_pairwise_dist": {
+  "y168.75 p+0 vs y168.75 p+15": 12,
+  "y168.75 p+0 vs y168.75 p+30": 20,
+  "y168.75 p+0 vs y180 p+0": 19,
+  "y168.75 p+0 vs y180 p+15": 18,
+  "y168.75 p+0 vs y180 p+30": 23,
+  "y168.75 p+0 vs y191.25 p+0": 21,
+  "y168.75 p+0 vs y191.25 p+15": 26,
+  "y168.75 p+0 vs y191.25 p+30": 9,
+  "y168.75 p+15 vs y168.75 p+30": 16,
+  "y168.75 p+15 vs y180 p+0": 19,
+  "y168.75 p+15 vs y180 p+15": 22,
+  "y168.75 p+15 vs y180 p+30": 25,
+  "y168.75 p+15 vs y191.25 p+0": 21,
+  "y168.75 p+15 vs y191.25 p+15": 26,
+  "y168.75 p+15 vs y191.25 p+30": 15,
+  "y168.75 p+30 vs y180 p+0": 13,
+  "y168.75 p+30 vs y180 p+15": 16,
+  "y168.75 p+30 vs y180 p+30": 21,
+  "y168.75 p+30 vs y191.25 p+0": 13,
+  "y168.75 p+30 vs y191.25 p+15": 14,
+  "y168.75 p+30 vs y191.25 p+30": 17,
+  "y180 p+0 vs y180 p+15": 5,
+  "y180 p+0 vs y180 p+30": 10,
+  "y180 p+0 vs y191.25 p+0": 2,
+  "y180 p+0 vs y191.25 p+15": 9,
+  "y180 p+0 vs y191.25 p+30": 16,
+  "y180 p+15 vs y180 p+30": 7,
+  "y180 p+15 vs y191.25 p+0": 7,
+  "y180 p+15 vs y191.25 p+15": 10,
+  "y180 p+15 vs y191.25 p+30": 13,
+  "y180 p+30 vs y191.25 p+0": 12,
+  "y180 p+30 vs y191.25 p+15": 11,
+  "y180 p+30 vs y191.25 p+30": 14,
+  "y191.25 p+0 vs y191.25 p+15": 9,
+  "y191.25 p+0 vs y191.25 p+30": 18,
+  "y191.25 p+15 vs y191.25 p+30": 21
+ },
+ "pitch_neighbor_dist_per_yaw": {
+  "y168.75": [
+   12,
+   16
+  ],
+  "y180": [
+   5,
+   7
+  ],
+  "y191.25": [
+   9,
+   21
+  ]
+ },
+ "yaw_neighbor_dist_p15": [
+  22,
+  10
+ ],
+ "identical_pairs": 0,
+ "pixel_diff_vs_anchors": {
+  "y168_75 p+15 vs p+0": {
+   "opaque_union_diff_pct": 18.01,
+   "alpha_iou": 0.9142
+  },
+  "y168_75 p+15 vs p+30": {
+   "opaque_union_diff_pct": 26.34,
+   "alpha_iou": 0.8698
+  },
+  "y180_0 p+15 vs p+0": {
+   "opaque_union_diff_pct": 18.32,
+   "alpha_iou": 0.946
+  },
+  "y180_0 p+15 vs p+30": {
+   "opaque_union_diff_pct": 23.97,
+   "alpha_iou": 0.8983
+  },
+  "y191_25 p+15 vs p+0": {
+   "opaque_union_diff_pct": 21.04,
+   "alpha_iou": 0.8907
+  },
+  "y191_25 p+15 vs p+30": {
+   "opaque_union_diff_pct": 30.48,
+   "alpha_iou": 0.8487
+  }
+ },
+ "generation_note": "3 sequential calls, each prompted at its assigned yaw with pitch halfway between same-yaw p+0/p+30 anchors; all three read at assigned yaw, no redraws, no reassignment.",
+ "signed": "\u2014 Muse Cape",
+ "ahash_zero_pairs": []
+}
