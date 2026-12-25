@@ -1,0 +1,92 @@
+=== ib-018 ===
+
+== proof/raw-ib/regen-18-21-gate/staging/ib-018.png ==
+
+--- GATE REPORT ---
+PASS  frozen-masters-hash  master_head hash ok; master_figure hash ok; master_head_2x_frozen hash ok
+PASS  placement:sleepy-mouth-239,154  bank record must carry centre (239,154) 44x18
+PASS  ib-018.png:unused-blocklist  not blocklisted (712 hashes)
+PASS  ib-018.png:lane-ownership  owner=unclaimed lane=None
+PASS  ib-018.png:proofs-never-inputs  sources=['assets/cells354-drawn/p75-back/cell-y168_75_p+75.png', 'assets/cells354-spherical/cells/cell-y180_0_p+75.png']
+PASS  ib-018.png:source-is-master  sources must declare master/ layered source in .gate.json, got ['assets/cells354-drawn/p75-back/cell-y168_75_p+75.png', 'assets/cells354-spherical/cells/cell-y180_0_p+75.png']
+PASS  ib-018.png:one-resample  resamples=0 nearest=False
+PASS  ib-018.png:sharpness-floor  lap=564.5 floor=400.0 (approved 517.3)
+PASS  ib-018.png:flat-fill-audit  known flat-fill px=0
+PASS  ib-018.png:clean-alpha-no-black-halo  halo px=0 (0.00% of opaque)
+PASS  ib-018.png:weird-crop-edge  alpha bbox x89-708 y91-1049 canvas (800, 1200) (edge-touch = cropped)
+PASS  ib-018.png:clean-alpha-no-rectangle  alpha bbox fill=0.687 (figure <0.76, unkeyed bg rectangle >0.90)
+PASS  ib-018.png:palette-lock-cowl  cowl mode (89, 27, 87) target (90, 30, 90) delta [1, 3, 3] tol 12
+PASS  ib-018.png:cowl-alpha-interior  semi-transparent purple px=0 (magenta keyer alpha-eat; anchors 0)
+PASS  ib-018.png:eye-mask-purple-blotch  cowl speckle=0.0012 (splotch defect >0.035, keys median 0.019; quarantine, never smooth-fix)
+
+GATE PASS — ship
+EXIT:0
+=== ib-019 ===
+
+== proof/raw-ib/regen-18-21-gate/staging/ib-019.png ==
+
+--- GATE REPORT ---
+PASS  frozen-masters-hash  master_head hash ok; master_figure hash ok; master_head_2x_frozen hash ok
+PASS  placement:sleepy-mouth-239,154  bank record must carry centre (239,154) 44x18
+PASS  ib-019.png:unused-blocklist  not blocklisted (712 hashes)
+PASS  ib-019.png:lane-ownership  owner=unclaimed lane=None
+PASS  ib-019.png:proofs-never-inputs  sources=['assets/cells354-spherical/cells/cell-y180_0_p+75.png', 'assets/cells354-drawn/p75-back-left/cell-y191_25_p+75.png']
+PASS  ib-019.png:source-is-master  sources must declare master/ layered source in .gate.json, got ['assets/cells354-spherical/cells/cell-y180_0_p+75.png', 'assets/cells354-drawn/p75-back-left/cell-y191_25_p+75.png']
+PASS  ib-019.png:one-resample  resamples=0 nearest=False
+PASS  ib-019.png:sharpness-floor  lap=425.5 floor=400.0 (approved 517.3)
+PASS  ib-019.png:flat-fill-audit  known flat-fill px=0
+PASS  ib-019.png:clean-alpha-no-black-halo  halo px=0 (0.00% of opaque)
+PASS  ib-019.png:weird-crop-edge  alpha bbox x112-680 y140-1037 canvas (800, 1200) (edge-touch = cropped)
+PASS  ib-019.png:clean-alpha-no-rectangle  alpha bbox fill=0.646 (figure <0.76, unkeyed bg rectangle >0.90)
+PASS  ib-019.png:palette-lock-cowl  cowl mode (86, 20, 92) target (90, 30, 90) delta [4, 10, 2] tol 12
+PASS  ib-019.png:cowl-alpha-interior  semi-transparent purple px=0 (magenta keyer alpha-eat; anchors 0)
+PASS  ib-019.png:eye-mask-purple-blotch  cowl speckle=0.0098 (splotch defect >0.035, keys median 0.019; quarantine, never smooth-fix)
+
+GATE PASS — ship
+EXIT:0
+=== ib-020 ===
+
+== proof/raw-ib/regen-18-21-gate/staging/ib-020.png ==
+
+--- GATE REPORT ---
+PASS  frozen-masters-hash  master_head hash ok; master_figure hash ok; master_head_2x_frozen hash ok
+PASS  placement:sleepy-mouth-239,154  bank record must carry centre (239,154) 44x18
+PASS  ib-020.png:unused-blocklist  not blocklisted (712 hashes)
+PASS  ib-020.png:lane-ownership  owner=unclaimed lane=None
+PASS  ib-020.png:proofs-never-inputs  sources=['assets/cells354-drawn/p75-back-left/cell-y191_25_p+75.png', 'assets/cells354-drawn/p75-back-left/cell-y202_5_p+75.png']
+PASS  ib-020.png:source-is-master  sources must declare master/ layered source in .gate.json, got ['assets/cells354-drawn/p75-back-left/cell-y191_25_p+75.png', 'assets/cells354-drawn/p75-back-left/cell-y202_5_p+75.png']
+PASS  ib-020.png:one-resample  resamples=0 nearest=False
+PASS  ib-020.png:sharpness-floor  lap=496.4 floor=400.0 (approved 517.3)
+PASS  ib-020.png:flat-fill-audit  known flat-fill px=0
+PASS  ib-020.png:clean-alpha-no-black-halo  halo px=0 (0.00% of opaque)
+PASS  ib-020.png:weird-crop-edge  alpha bbox x111-735 y80-1080 canvas (800, 1200) (edge-touch = cropped)
+PASS  ib-020.png:clean-alpha-no-rectangle  alpha bbox fill=0.548 (figure <0.76, unkeyed bg rectangle >0.90)
+PASS  ib-020.png:palette-lock-cowl  cowl mode (84, 24, 98) target (90, 30, 90) delta [6, 6, 8] tol 12
+PASS  ib-020.png:cowl-alpha-interior  semi-transparent purple px=0 (magenta keyer alpha-eat; anchors 0)
+PASS  ib-020.png:eye-mask-purple-blotch  cowl speckle=0.0043 (splotch defect >0.035, keys median 0.019; quarantine, never smooth-fix)
+
+GATE PASS — ship
+EXIT:0
+=== ib-021 ===
+
+== proof/raw-ib/regen-18-21-gate/staging/ib-021.png ==
+
+--- GATE REPORT ---
+PASS  frozen-masters-hash  master_head hash ok; master_figure hash ok; master_head_2x_frozen hash ok
+PASS  placement:sleepy-mouth-239,154  bank record must carry centre (239,154) 44x18
+PASS  ib-021.png:unused-blocklist  not blocklisted (712 hashes)
+PASS  ib-021.png:lane-ownership  owner=unclaimed lane=None
+PASS  ib-021.png:proofs-never-inputs  sources=['assets/cells354-drawn/p75-back-left/cell-y202_5_p+75.png', 'assets/cells354-drawn/p75-back-left/cell-y213_75_p+75.png']
+PASS  ib-021.png:source-is-master  sources must declare master/ layered source in .gate.json, got ['assets/cells354-drawn/p75-back-left/cell-y202_5_p+75.png', 'assets/cells354-drawn/p75-back-left/cell-y213_75_p+75.png']
+PASS  ib-021.png:one-resample  resamples=0 nearest=False
+PASS  ib-021.png:sharpness-floor  lap=638.3 floor=400.0 (approved 517.3)
+PASS  ib-021.png:flat-fill-audit  known flat-fill px=0
+PASS  ib-021.png:clean-alpha-no-black-halo  halo px=0 (0.00% of opaque)
+PASS  ib-021.png:weird-crop-edge  alpha bbox x135-744 y116-1060 canvas (800, 1200) (edge-touch = cropped)
+PASS  ib-021.png:clean-alpha-no-rectangle  alpha bbox fill=0.520 (figure <0.76, unkeyed bg rectangle >0.90)
+PASS  ib-021.png:palette-lock-cowl  cowl mode (89, 27, 89) target (90, 30, 90) delta [1, 3, 1] tol 12
+PASS  ib-021.png:cowl-alpha-interior  semi-transparent purple px=0 (magenta keyer alpha-eat; anchors 0)
+PASS  ib-021.png:eye-mask-purple-blotch  cowl speckle=0.0048 (splotch defect >0.035, keys median 0.019; quarantine, never smooth-fix)
+
+GATE PASS — ship
+EXIT:0

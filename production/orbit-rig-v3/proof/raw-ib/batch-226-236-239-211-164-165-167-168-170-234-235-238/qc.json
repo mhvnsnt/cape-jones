@@ -1,0 +1,394 @@
+{
+ "key": "exact 800x1200 crop from 2400x1200 sheet + ONE binary magenta key R>140 & G<90 & B>100 -> alpha 0; no palette/smooth/resample/warp/flood/crossfade/handfill/other processing",
+ "qc_rule": "min margin >10, ahash16 alpha >0 to both anchors, fill<0.9, visual midway identity",
+ "pass": [
+  226,
+  211,
+  164,
+  168,
+  170,
+  234,
+  235,
+  238
+ ],
+ "fail": [
+  236,
+  239,
+  165,
+  167
+ ],
+ "results": [
+  {
+   "ib": 226,
+   "yaw_mid": 343.125,
+   "pitch_mid": -15.0,
+   "a_label": "y337.5 p-15",
+   "b_label": "y348.75 p-15",
+   "sheet": "proof/raw-ib/batch-226-236-239-211-164-165-167-168-170-234-235-238/media-generation-create-one-image-exactly-2400x-0-6c52b6bd-88b5-45e8-988c-4a917eb46b34.webp",
+   "panel": 0,
+   "bbox": [
+    111,
+    51,
+    743,
+    1159
+   ],
+   "margins_ltrb": [
+    111,
+    51,
+    57,
+    41
+   ],
+   "width": 632,
+   "height": 1108,
+   "center_x": 427.0,
+   "fill": 0.4117,
+   "ahash16_a": 20,
+   "ahash16_b": 19,
+   "sha": "f5db414d25d1",
+   "pass_qc": true,
+   "saved": "assets/inbetween-raw/ib-226.png",
+   "exists_after": true
+  },
+  {
+   "ib": 236,
+   "yaw_mid": 95.625,
+   "pitch_mid": -30.0,
+   "a_label": "y90 p-30",
+   "b_label": "y101.25 p-30",
+   "sheet": "proof/raw-ib/batch-226-236-239-211-164-165-167-168-170-234-235-238/media-generation-create-one-image-exactly-2400x-0-6c52b6bd-88b5-45e8-988c-4a917eb46b34.webp",
+   "panel": 1,
+   "bbox": [
+    192,
+    52,
+    800,
+    1161
+   ],
+   "margins_ltrb": [
+    192,
+    52,
+    0,
+    39
+   ],
+   "width": 608,
+   "height": 1109,
+   "center_x": 496.0,
+   "fill": 0.2711,
+   "ahash16_a": 10,
+   "ahash16_b": 2,
+   "sha": "cf1c809f9385",
+   "pass_qc": false,
+   "saved": null,
+   "exists_after": false
+  },
+  {
+   "ib": 239,
+   "yaw_mid": 129.375,
+   "pitch_mid": -30.0,
+   "a_label": "y123.75 p-30",
+   "b_label": "y135 p-30",
+   "sheet": "proof/raw-ib/batch-226-236-239-211-164-165-167-168-170-234-235-238/media-generation-create-one-image-exactly-2400x-0-6c52b6bd-88b5-45e8-988c-4a917eb46b34.webp",
+   "panel": 2,
+   "bbox": [
+    0,
+    47,
+    714,
+    1163
+   ],
+   "margins_ltrb": [
+    0,
+    47,
+    86,
+    37
+   ],
+   "width": 714,
+   "height": 1116,
+   "center_x": 357.0,
+   "fill": 0.3744,
+   "ahash16_a": 12,
+   "ahash16_b": 17,
+   "sha": "9aea8812bf90",
+   "pass_qc": false,
+   "saved": null,
+   "exists_after": false
+  },
+  {
+   "ib": 211,
+   "yaw_mid": 174.375,
+   "pitch_mid": -15.0,
+   "a_label": "y168.75 p-15",
+   "b_label": "y180 p-15",
+   "sheet": "proof/raw-ib/batch-226-236-239-211-164-165-167-168-170-234-235-238/media-generation-create-one-image-exactly-2400x-0-e9d8f92f-c672-483c-a47f-dd3d4cbd1e48.webp",
+   "panel": 0,
+   "bbox": [
+    104,
+    51,
+    678,
+    1152
+   ],
+   "margins_ltrb": [
+    104,
+    51,
+    122,
+    48
+   ],
+   "width": 574,
+   "height": 1101,
+   "center_x": 391.0,
+   "fill": 0.4011,
+   "ahash16_a": 14,
+   "ahash16_b": 8,
+   "sha": "4509059749c7",
+   "pass_qc": true,
+   "saved": "assets/inbetween-raw/ib-211.png",
+   "exists_after": true
+  },
+  {
+   "ib": 164,
+   "yaw_mid": 5.625,
+   "pitch_mid": 0.0,
+   "a_label": "y0 p+0",
+   "b_label": "y11.25 p+0",
+   "sheet": "proof/raw-ib/batch-226-236-239-211-164-165-167-168-170-234-235-238/media-generation-create-one-image-exactly-2400x-0-e9d8f92f-c672-483c-a47f-dd3d4cbd1e48.webp",
+   "panel": 1,
+   "bbox": [
+    151,
+    48,
+    650,
+    1163
+   ],
+   "margins_ltrb": [
+    151,
+    48,
+    150,
+    37
+   ],
+   "width": 499,
+   "height": 1115,
+   "center_x": 400.5,
+   "fill": 0.4043,
+   "ahash16_a": 4,
+   "ahash16_b": 9,
+   "sha": "eb74f630a56e",
+   "pass_qc": true,
+   "saved": "assets/inbetween-raw/ib-164.png",
+   "exists_after": true
+  },
+  {
+   "ib": 165,
+   "yaw_mid": 16.875,
+   "pitch_mid": 0.0,
+   "a_label": "y11.25 p+0",
+   "b_label": "y22.5 p+0",
+   "sheet": "proof/raw-ib/batch-226-236-239-211-164-165-167-168-170-234-235-238/media-generation-create-one-image-exactly-2400x-0-e9d8f92f-c672-483c-a47f-dd3d4cbd1e48.webp",
+   "panel": 2,
+   "bbox": [
+    158,
+    49,
+    604,
+    1162
+   ],
+   "margins_ltrb": [
+    158,
+    49,
+    196,
+    38
+   ],
+   "width": 446,
+   "height": 1113,
+   "center_x": 381.0,
+   "fill": 0.3497,
+   "ahash16_a": 13,
+   "ahash16_b": 0,
+   "sha": "31825b7cb77b",
+   "pass_qc": false,
+   "saved": null,
+   "exists_after": false
+  },
+  {
+   "ib": 167,
+   "yaw_mid": 39.375,
+   "pitch_mid": 0.0,
+   "a_label": "y33.75 p+0",
+   "b_label": "y45 p+0",
+   "sheet": "proof/raw-ib/batch-226-236-239-211-164-165-167-168-170-234-235-238/media-generation-create-one-image-exactly-2400x-0-7991296c-341e-4291-beda-820257496c0a.webp",
+   "panel": 0,
+   "bbox": [
+    182,
+    50,
+    620,
+    1168
+   ],
+   "margins_ltrb": [
+    182,
+    50,
+    180,
+    32
+   ],
+   "width": 438,
+   "height": 1118,
+   "center_x": 401.0,
+   "fill": 0.3355,
+   "ahash16_a": 1,
+   "ahash16_b": 0,
+   "sha": "7d8cf2dd03b0",
+   "pass_qc": false,
+   "saved": null,
+   "exists_after": false
+  },
+  {
+   "ib": 168,
+   "yaw_mid": 50.625,
+   "pitch_mid": 0.0,
+   "a_label": "y45 p+0",
+   "b_label": "y56.25 p+0",
+   "sheet": "proof/raw-ib/batch-226-236-239-211-164-165-167-168-170-234-235-238/media-generation-create-one-image-exactly-2400x-0-7991296c-341e-4291-beda-820257496c0a.webp",
+   "panel": 1,
+   "bbox": [
+    220,
+    50,
+    577,
+    1168
+   ],
+   "margins_ltrb": [
+    220,
+    50,
+    223,
+    32
+   ],
+   "width": 357,
+   "height": 1118,
+   "center_x": 398.5,
+   "fill": 0.2771,
+   "ahash16_a": 11,
+   "ahash16_b": 7,
+   "sha": "c9df3002a6e1",
+   "pass_qc": true,
+   "saved": "assets/inbetween-raw/ib-168.png",
+   "exists_after": true
+  },
+  {
+   "ib": 170,
+   "yaw_mid": 73.125,
+   "pitch_mid": 0.0,
+   "a_label": "y67.5 p+0",
+   "b_label": "y78.75 p+0",
+   "sheet": "proof/raw-ib/batch-226-236-239-211-164-165-167-168-170-234-235-238/media-generation-create-one-image-exactly-2400x-0-7991296c-341e-4291-beda-820257496c0a.webp",
+   "panel": 2,
+   "bbox": [
+    225,
+    50,
+    538,
+    1166
+   ],
+   "margins_ltrb": [
+    225,
+    50,
+    262,
+    34
+   ],
+   "width": 313,
+   "height": 1116,
+   "center_x": 381.5,
+   "fill": 0.2394,
+   "ahash16_a": 9,
+   "ahash16_b": 12,
+   "sha": "eca9ad7e7394",
+   "pass_qc": true,
+   "saved": "assets/inbetween-raw/ib-170.png",
+   "exists_after": true
+  },
+  {
+   "ib": 234,
+   "yaw_mid": 73.125,
+   "pitch_mid": -30.0,
+   "a_label": "y67.5 p-30",
+   "b_label": "y78.75 p-30",
+   "sheet": "proof/raw-ib/batch-226-236-239-211-164-165-167-168-170-234-235-238/media-generation-create-one-image-exactly-2400x-0-f3c1588d-723a-4336-9da9-ce06fa29bfb2.webp",
+   "panel": 0,
+   "bbox": [
+    233,
+    54,
+    648,
+    1158
+   ],
+   "margins_ltrb": [
+    233,
+    54,
+    152,
+    42
+   ],
+   "width": 415,
+   "height": 1104,
+   "center_x": 440.5,
+   "fill": 0.2654,
+   "ahash16_a": 32,
+   "ahash16_b": 28,
+   "sha": "43d62d118bb8",
+   "pass_qc": true,
+   "saved": "assets/inbetween-raw/ib-234.png",
+   "exists_after": true
+  },
+  {
+   "ib": 235,
+   "yaw_mid": 84.375,
+   "pitch_mid": -30.0,
+   "a_label": "y78.75 p-30",
+   "b_label": "y90 p-30",
+   "sheet": "proof/raw-ib/batch-226-236-239-211-164-165-167-168-170-234-235-238/media-generation-create-one-image-exactly-2400x-0-f3c1588d-723a-4336-9da9-ce06fa29bfb2.webp",
+   "panel": 1,
+   "bbox": [
+    180,
+    53,
+    590,
+    1158
+   ],
+   "margins_ltrb": [
+    180,
+    53,
+    210,
+    42
+   ],
+   "width": 410,
+   "height": 1105,
+   "center_x": 385.0,
+   "fill": 0.2648,
+   "ahash16_a": 7,
+   "ahash16_b": 9,
+   "sha": "ebcace33ba9b",
+   "pass_qc": true,
+   "saved": "assets/inbetween-raw/ib-235.png",
+   "exists_after": true
+  },
+  {
+   "ib": 238,
+   "yaw_mid": 118.125,
+   "pitch_mid": -30.0,
+   "a_label": "y112.5 p-30",
+   "b_label": "y123.75 p-30",
+   "sheet": "proof/raw-ib/batch-226-236-239-211-164-165-167-168-170-234-235-238/media-generation-create-one-image-exactly-2400x-0-f3c1588d-723a-4336-9da9-ce06fa29bfb2.webp",
+   "panel": 2,
+   "bbox": [
+    75,
+    54,
+    648,
+    1156
+   ],
+   "margins_ltrb": [
+    75,
+    54,
+    152,
+    44
+   ],
+   "width": 573,
+   "height": 1102,
+   "center_x": 361.5,
+   "fill": 0.3303,
+   "ahash16_a": 28,
+   "ahash16_b": 38,
+   "sha": "d07da520bc2e",
+   "pass_qc": true,
+   "saved": "assets/inbetween-raw/ib-238.png",
+   "exists_after": true
+  }
+ ]
+}

@@ -1,0 +1,503 @@
+{
+ "key": "ONE binary magenta key: R>140 & G<90 & B>100 -> alpha 0; exact 800x1200 crop from 2400x1200 sheet; no palette/smooth/resample/warp/flood/crossfade/handfill (contact/resize is proof only)",
+ "qc_rule": "pass requires: visual identity (purple cowl ~90,30,90, tan face, white suit, black cape, white eyes no pupils), distinct midway angle, centered, same scale, no seam crossing, cape/silhouette >=80px from vertical seams",
+ "visual": "All 9 generated panels: identity/colors/no-pupils OK, distinct progressive angles OK, but figures drawn too large for panels; 7 cross seams, remaining 2 inside seams but <80px clearance.",
+ "results": [
+  {
+   "ib": 315,
+   "sheet_no": 2,
+   "panel": 0,
+   "yaw_mid": 264.375,
+   "pitch_mid": -60.0,
+   "a_label": "y258.75 p-60",
+   "b_label": "y270 p-60",
+   "sheet": "proof/raw-ib/batch-303-305-315-317-328-310-326-353-355/media-generation-create-one-image-exactly-2400x-0-3ff3066f-cee6-40bc-a3ad-1463f795be03.webp",
+   "size": [
+    800,
+    1200
+   ],
+   "fill": 0.5146,
+   "bbox": [
+    8,
+    46,
+    800,
+    1159
+   ],
+   "margins_ltrb": [
+    8,
+    46,
+    0,
+    41
+   ],
+   "cape_bbox": [
+    9,
+    46,
+    800,
+    1158
+   ],
+   "cape_margins_lr": [
+    9,
+    0
+   ],
+   "center_x": 404.0,
+   "edge_touch": true,
+   "ahash16_dist_to_a": 28,
+   "ahash16_dist_to_b": 52,
+   "near_magenta_opaque_px": 83,
+   "seam_col_opaque_px": {
+    "left": 0,
+    "right": 70
+   },
+   "reasons": [
+    "seam_crossing/edge_touch bbox=[8, 46, 800, 1159] seam_col_px={'left': 0, 'right': 70}",
+    "cape/silhouette seam margin <80px (L=8,R=0)"
+   ],
+   "pass": false
+  },
+  {
+   "ib": 316,
+   "sheet_no": 2,
+   "panel": 1,
+   "yaw_mid": 275.625,
+   "pitch_mid": -60.0,
+   "a_label": "y270 p-60",
+   "b_label": "y281.25 p-60",
+   "sheet": "proof/raw-ib/batch-303-305-315-317-328-310-326-353-355/media-generation-create-one-image-exactly-2400x-0-3ff3066f-cee6-40bc-a3ad-1463f795be03.webp",
+   "size": [
+    800,
+    1200
+   ],
+   "fill": 0.4596,
+   "bbox": [
+    0,
+    48,
+    800,
+    1160
+   ],
+   "margins_ltrb": [
+    0,
+    48,
+    0,
+    40
+   ],
+   "cape_bbox": [
+    0,
+    49,
+    800,
+    1160
+   ],
+   "cape_margins_lr": [
+    0,
+    0
+   ],
+   "center_x": 400.0,
+   "edge_touch": true,
+   "ahash16_dist_to_a": 44,
+   "ahash16_dist_to_b": 49,
+   "near_magenta_opaque_px": 48,
+   "seam_col_opaque_px": {
+    "left": 64,
+    "right": 141
+   },
+   "reasons": [
+    "seam_crossing/edge_touch bbox=[0, 48, 800, 1160] seam_col_px={'left': 64, 'right': 141}",
+    "cape/silhouette seam margin <80px (L=0,R=0)"
+   ],
+   "pass": false
+  },
+  {
+   "ib": 317,
+   "sheet_no": 2,
+   "panel": 2,
+   "yaw_mid": 286.875,
+   "pitch_mid": -60.0,
+   "a_label": "y281.25 p-60",
+   "b_label": "y292.5 p-60",
+   "sheet": "proof/raw-ib/batch-303-305-315-317-328-310-326-353-355/media-generation-create-one-image-exactly-2400x-0-3ff3066f-cee6-40bc-a3ad-1463f795be03.webp",
+   "size": [
+    800,
+    1200
+   ],
+   "fill": 0.5353,
+   "bbox": [
+    0,
+    46,
+    698,
+    1163
+   ],
+   "margins_ltrb": [
+    0,
+    46,
+    102,
+    37
+   ],
+   "cape_bbox": [
+    0,
+    47,
+    697,
+    1162
+   ],
+   "cape_margins_lr": [
+    0,
+    103
+   ],
+   "center_x": 349.0,
+   "edge_touch": true,
+   "ahash16_dist_to_a": 67,
+   "ahash16_dist_to_b": 53,
+   "near_magenta_opaque_px": 62,
+   "seam_col_opaque_px": {
+    "left": 147,
+    "right": 0
+   },
+   "reasons": [
+    "seam_crossing/edge_touch bbox=[0, 46, 698, 1163] seam_col_px={'left': 147, 'right': 0}",
+    "cape/silhouette seam margin <80px (L=0,R=102)"
+   ],
+   "pass": false
+  },
+  {
+   "ib": 328,
+   "sheet_no": 3,
+   "panel": 0,
+   "yaw_mid": 39.375,
+   "pitch_mid": -75.0,
+   "a_label": "y33.75 p-75",
+   "b_label": "y45 p-75",
+   "sheet": "proof/raw-ib/batch-303-305-315-317-328-310-326-353-355/media-generation-create-one-image-exactly-2400x-0-ff312ae3-c41f-4785-81cb-5c9a030860a9.webp",
+   "size": [
+    800,
+    1200
+   ],
+   "fill": 0.3852,
+   "bbox": [
+    40,
+    164,
+    786,
+    1066
+   ],
+   "margins_ltrb": [
+    40,
+    164,
+    14,
+    134
+   ],
+   "cape_bbox": [
+    40,
+    165,
+    786,
+    1065
+   ],
+   "cape_margins_lr": [
+    40,
+    14
+   ],
+   "center_x": 413.0,
+   "edge_touch": false,
+   "ahash16_dist_to_a": 9,
+   "ahash16_dist_to_b": 32,
+   "near_magenta_opaque_px": 82,
+   "seam_col_opaque_px": {
+    "left": 0,
+    "right": 0
+   },
+   "reasons": [
+    "cape/silhouette seam margin <80px (L=40,R=14)"
+   ],
+   "pass": false
+  },
+  {
+   "ib": 310,
+   "sheet_no": 3,
+   "panel": 1,
+   "yaw_mid": 208.125,
+   "pitch_mid": -60.0,
+   "a_label": "y202.5 p-60",
+   "b_label": "y213.75 p-60",
+   "sheet": "proof/raw-ib/batch-303-305-315-317-328-310-326-353-355/media-generation-create-one-image-exactly-2400x-0-ff312ae3-c41f-4785-81cb-5c9a030860a9.webp",
+   "size": [
+    800,
+    1200
+   ],
+   "fill": 0.3721,
+   "bbox": [
+    46,
+    115,
+    800,
+    1106
+   ],
+   "margins_ltrb": [
+    46,
+    115,
+    0,
+    94
+   ],
+   "cape_bbox": [
+    46,
+    116,
+    800,
+    1105
+   ],
+   "cape_margins_lr": [
+    46,
+    0
+   ],
+   "center_x": 423.0,
+   "edge_touch": true,
+   "ahash16_dist_to_a": 25,
+   "ahash16_dist_to_b": 31,
+   "near_magenta_opaque_px": 87,
+   "seam_col_opaque_px": {
+    "left": 0,
+    "right": 77
+   },
+   "reasons": [
+    "seam_crossing/edge_touch bbox=[46, 115, 800, 1106] seam_col_px={'left': 0, 'right': 77}",
+    "cape/silhouette seam margin <80px (L=46,R=0)"
+   ],
+   "pass": false
+  },
+  {
+   "ib": 326,
+   "sheet_no": 3,
+   "panel": 2,
+   "yaw_mid": 16.875,
+   "pitch_mid": -75.0,
+   "a_label": "y11.25 p-75",
+   "b_label": "y22.5 p-75",
+   "sheet": "proof/raw-ib/batch-303-305-315-317-328-310-326-353-355/media-generation-create-one-image-exactly-2400x-0-ff312ae3-c41f-4785-81cb-5c9a030860a9.webp",
+   "size": [
+    800,
+    1200
+   ],
+   "fill": 0.4131,
+   "bbox": [
+    0,
+    147,
+    744,
+    1050
+   ],
+   "margins_ltrb": [
+    0,
+    147,
+    56,
+    150
+   ],
+   "cape_bbox": [
+    0,
+    148,
+    744,
+    1049
+   ],
+   "cape_margins_lr": [
+    0,
+    56
+   ],
+   "center_x": 372.0,
+   "edge_touch": true,
+   "ahash16_dist_to_a": 17,
+   "ahash16_dist_to_b": 24,
+   "near_magenta_opaque_px": 190,
+   "seam_col_opaque_px": {
+    "left": 85,
+    "right": 0
+   },
+   "reasons": [
+    "seam_crossing/edge_touch bbox=[0, 147, 744, 1050] seam_col_px={'left': 85, 'right': 0}",
+    "cape/silhouette seam margin <80px (L=0,R=56)"
+   ],
+   "pass": false
+  },
+  {
+   "ib": 353,
+   "sheet_no": 4,
+   "panel": 0,
+   "yaw_mid": 298.125,
+   "pitch_mid": -75.0,
+   "a_label": "y292.5 p-75",
+   "b_label": "y303.75 p-75",
+   "sheet": "proof/raw-ib/batch-303-305-315-317-328-310-326-353-355/media-generation-create-one-image-exactly-2400x-0-971aeb0d-b1ce-4d7b-90fe-3a4dc0d2b014.webp",
+   "size": [
+    800,
+    1200
+   ],
+   "fill": 0.4161,
+   "bbox": [
+    26,
+    181,
+    770,
+    1133
+   ],
+   "margins_ltrb": [
+    26,
+    181,
+    30,
+    67
+   ],
+   "cape_bbox": [
+    27,
+    183,
+    770,
+    1133
+   ],
+   "cape_margins_lr": [
+    27,
+    30
+   ],
+   "center_x": 398.0,
+   "edge_touch": false,
+   "ahash16_dist_to_a": 0,
+   "ahash16_dist_to_b": 23,
+   "near_magenta_opaque_px": 347,
+   "seam_col_opaque_px": {
+    "left": 0,
+    "right": 0
+   },
+   "reasons": [
+    "cape/silhouette seam margin <80px (L=26,R=30)",
+    "ahash16_dist_to_a=0 not distinct from anchor a"
+   ],
+   "pass": false
+  },
+  {
+   "ib": 354,
+   "sheet_no": 4,
+   "panel": 1,
+   "yaw_mid": 309.375,
+   "pitch_mid": -75.0,
+   "a_label": "y303.75 p-75",
+   "b_label": "y315 p-75",
+   "sheet": "proof/raw-ib/batch-303-305-315-317-328-310-326-353-355/media-generation-create-one-image-exactly-2400x-0-971aeb0d-b1ce-4d7b-90fe-3a4dc0d2b014.webp",
+   "size": [
+    800,
+    1200
+   ],
+   "fill": 0.4219,
+   "bbox": [
+    44,
+    168,
+    800,
+    1129
+   ],
+   "margins_ltrb": [
+    44,
+    168,
+    0,
+    71
+   ],
+   "cape_bbox": [
+    45,
+    171,
+    800,
+    1129
+   ],
+   "cape_margins_lr": [
+    45,
+    0
+   ],
+   "center_x": 422.0,
+   "edge_touch": true,
+   "ahash16_dist_to_a": 12,
+   "ahash16_dist_to_b": 18,
+   "near_magenta_opaque_px": 347,
+   "seam_col_opaque_px": {
+    "left": 0,
+    "right": 134
+   },
+   "reasons": [
+    "seam_crossing/edge_touch bbox=[44, 168, 800, 1129] seam_col_px={'left': 0, 'right': 134}",
+    "cape/silhouette seam margin <80px (L=44,R=0)"
+   ],
+   "pass": false
+  },
+  {
+   "ib": 355,
+   "sheet_no": 4,
+   "panel": 2,
+   "yaw_mid": 320.625,
+   "pitch_mid": -75.0,
+   "a_label": "y315 p-75",
+   "b_label": "y326.25 p-75",
+   "sheet": "proof/raw-ib/batch-303-305-315-317-328-310-326-353-355/media-generation-create-one-image-exactly-2400x-0-971aeb0d-b1ce-4d7b-90fe-3a4dc0d2b014.webp",
+   "size": [
+    800,
+    1200
+   ],
+   "fill": 0.4359,
+   "bbox": [
+    0,
+    173,
+    775,
+    1130
+   ],
+   "margins_ltrb": [
+    0,
+    173,
+    25,
+    70
+   ],
+   "cape_bbox": [
+    0,
+    186,
+    774,
+    1130
+   ],
+   "cape_margins_lr": [
+    0,
+    26
+   ],
+   "center_x": 387.5,
+   "edge_touch": true,
+   "ahash16_dist_to_a": 40,
+   "ahash16_dist_to_b": 30,
+   "near_magenta_opaque_px": 390,
+   "seam_col_opaque_px": {
+    "left": 141,
+    "right": 0
+   },
+   "reasons": [
+    "seam_crossing/edge_touch bbox=[0, 173, 775, 1130] seam_col_px={'left': 141, 'right': 0}",
+    "cape/silhouette seam margin <80px (L=0,R=25)"
+   ],
+   "pass": false
+  }
+ ],
+ "accepted": [],
+ "rejected": [
+  315,
+  316,
+  317,
+  328,
+  310,
+  326,
+  353,
+  354,
+  355
+ ],
+ "not_generated": {
+  "ibs": [
+   303,
+   304,
+   305
+  ],
+  "reason": "media.image_gen service_overloaded on sheet 1 (303-305); request not repeated per instruction"
+ },
+ "assets_saved": [],
+ "existing_assets_untouched": [
+  310,
+  326,
+  353,
+  354,
+  355
+ ],
+ "still_missing": [
+  303,
+  304,
+  305,
+  315,
+  316,
+  317,
+  328
+ ],
+ "signed": "\u2014 Muse Cape"
+}

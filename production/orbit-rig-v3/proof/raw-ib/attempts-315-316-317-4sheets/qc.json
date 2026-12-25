@@ -1,0 +1,484 @@
+{
+ "task": "Cape raw-alpha ib list 315,316,317 x4 (4 attempt sheets, keep first pass)",
+ "targets": {
+  "315": {
+   "yaw_mid": 264.375,
+   "pitch_mid": -60.0,
+   "a_label": "y258.75 p-60",
+   "b_label": "y270 p-60"
+  },
+  "316": {
+   "yaw_mid": 275.625,
+   "pitch_mid": -60.0,
+   "a_label": "y270 p-60",
+   "b_label": "y281.25 p-60"
+  },
+  "317": {
+   "yaw_mid": 286.875,
+   "pitch_mid": -60.0,
+   "a_label": "y281.25 p-60",
+   "b_label": "y292.5 p-60"
+  }
+ },
+ "law": "exact 800x1200 crop from 2400x1200 sheet + ONE binary magenta key R>140&G<90&B>100 -> alpha0; no resample/recolor/repair/flood/despill/other processing (contact/refs proof-only)",
+ "qc_gate": "visual midway identity (cowl~90,30,90, tan face, white suit, purple V only if chest shows it - not visible in anchors/panels at p-60 side angles, black cape, white eyes no pupils) + width<=520 + margins>=70 + centered |cx-400|<=70 + distinct ahash16>0 vs both anchors",
+ "sheets_generated": 4,
+ "attempts": 12,
+ "pass_count": 0,
+ "first_pass_kept": null,
+ "saved": [],
+ "assets_absent_after": {
+  "ib-315.png": true,
+  "ib-316.png": true,
+  "ib-317.png": true
+ },
+ "note": "Model drew anchor-scale figures (673-800 wide) despite <=520/>=140px-margin prompt on all 4 sheets; visual identity/midway/distinct generally good (attempt2 cleanest progression, attempt4-315 closest at w673 margins87/80/40/126) but every panel fails width<=520 and margin>=70, several cross panel seams. Nothing saved; requeue needs stronger small-figure framing.",
+ "contact": "proof/raw-ib/attempts-315-316-317-4sheets/contact-all12.jpg",
+ "results": [
+  {
+   "ib": 315,
+   "attempt": 1,
+   "panel": 0,
+   "sheet": "media-generation-create-one-image-exactly-2400x-0-102e128d-0d74-4736-b5dd-8b3efd680a29.webp",
+   "yaw_mid": 264.375,
+   "pitch_mid": -60.0,
+   "a_label": "y258.75 p-60",
+   "b_label": "y270 p-60",
+   "staging": "proof/raw-ib/attempts-315-316-317-4sheets/staging/attempt1-ib-315.png",
+   "bbox": [
+    46,
+    70,
+    800,
+    1106
+   ],
+   "width": 754,
+   "height": 1036,
+   "margins_ltrb": [
+    46,
+    70,
+    0,
+    94
+   ],
+   "center": [
+    423.0,
+    588.0
+   ],
+   "fill": 0.434,
+   "ahash16_dist_a": 38,
+   "ahash16_dist_b": 48,
+   "magenta_fringe_opaque_px": 1098,
+   "metric_pass": false,
+   "visual": "identity/midway/distinct ok; FAIL width754, R margin0 (boot/cape to seam)",
+   "qc_pass": false,
+   "saved": false
+  },
+  {
+   "ib": 316,
+   "attempt": 1,
+   "panel": 1,
+   "sheet": "media-generation-create-one-image-exactly-2400x-0-102e128d-0d74-4736-b5dd-8b3efd680a29.webp",
+   "yaw_mid": 275.625,
+   "pitch_mid": -60.0,
+   "a_label": "y270 p-60",
+   "b_label": "y281.25 p-60",
+   "staging": "proof/raw-ib/attempts-315-316-317-4sheets/staging/attempt1-ib-316.png",
+   "bbox": [
+    0,
+    70,
+    800,
+    1122
+   ],
+   "width": 800,
+   "height": 1052,
+   "margins_ltrb": [
+    0,
+    70,
+    0,
+    78
+   ],
+   "center": [
+    400.0,
+    596.0
+   ],
+   "fill": 0.3606,
+   "ahash16_dist_a": 28,
+   "ahash16_dist_b": 30,
+   "magenta_fringe_opaque_px": 1344,
+   "metric_pass": false,
+   "visual": "identity/midway ok; FAIL width800, L/R margin0, seam cape fragments both sides",
+   "qc_pass": false,
+   "saved": false
+  },
+  {
+   "ib": 317,
+   "attempt": 1,
+   "panel": 2,
+   "sheet": "media-generation-create-one-image-exactly-2400x-0-102e128d-0d74-4736-b5dd-8b3efd680a29.webp",
+   "yaw_mid": 286.875,
+   "pitch_mid": -60.0,
+   "a_label": "y281.25 p-60",
+   "b_label": "y292.5 p-60",
+   "staging": "proof/raw-ib/attempts-315-316-317-4sheets/staging/attempt1-ib-317.png",
+   "bbox": [
+    0,
+    65,
+    740,
+    1126
+   ],
+   "width": 740,
+   "height": 1061,
+   "margins_ltrb": [
+    0,
+    65,
+    60,
+    74
+   ],
+   "center": [
+    370.0,
+    595.5
+   ],
+   "fill": 0.4561,
+   "ahash16_dist_a": 62,
+   "ahash16_dist_b": 42,
+   "magenta_fringe_opaque_px": 1387,
+   "metric_pass": false,
+   "visual": "identity/midway ok, white eye no pupil; FAIL width740, L margin0 cape cut at seam",
+   "qc_pass": false,
+   "saved": false
+  },
+  {
+   "ib": 315,
+   "attempt": 2,
+   "panel": 0,
+   "sheet": "media-generation-create-one-image-exactly-2400x-0-9e293f89-afb8-4f6e-9421-62b375be94ad.webp",
+   "yaw_mid": 264.375,
+   "pitch_mid": -60.0,
+   "a_label": "y258.75 p-60",
+   "b_label": "y270 p-60",
+   "staging": "proof/raw-ib/attempts-315-316-317-4sheets/staging/attempt2-ib-315.png",
+   "bbox": [
+    44,
+    53,
+    758,
+    1158
+   ],
+   "width": 714,
+   "height": 1105,
+   "margins_ltrb": [
+    44,
+    53,
+    42,
+    42
+   ],
+   "center": [
+    401.0,
+    605.5
+   ],
+   "fill": 0.4512,
+   "ahash16_dist_a": 23,
+   "ahash16_dist_b": 41,
+   "magenta_fringe_opaque_px": 1057,
+   "metric_pass": false,
+   "visual": "identity/midway/distinct ok, contained; FAIL width714, L/R margins44/42",
+   "qc_pass": false,
+   "saved": false
+  },
+  {
+   "ib": 316,
+   "attempt": 2,
+   "panel": 1,
+   "sheet": "media-generation-create-one-image-exactly-2400x-0-9e293f89-afb8-4f6e-9421-62b375be94ad.webp",
+   "yaw_mid": 275.625,
+   "pitch_mid": -60.0,
+   "a_label": "y270 p-60",
+   "b_label": "y281.25 p-60",
+   "staging": "proof/raw-ib/attempts-315-316-317-4sheets/staging/attempt2-ib-316.png",
+   "bbox": [
+    84,
+    56,
+    800,
+    1156
+   ],
+   "width": 716,
+   "height": 1100,
+   "margins_ltrb": [
+    84,
+    56,
+    0,
+    44
+   ],
+   "center": [
+    442.0,
+    606.0
+   ],
+   "fill": 0.3582,
+   "ahash16_dist_a": 11,
+   "ahash16_dist_b": 13,
+   "magenta_fringe_opaque_px": 1352,
+   "metric_pass": false,
+   "visual": "identity/midway/distinct ok; FAIL width716, R margin0 (seam sliver)",
+   "qc_pass": false,
+   "saved": false
+  },
+  {
+   "ib": 317,
+   "attempt": 2,
+   "panel": 2,
+   "sheet": "media-generation-create-one-image-exactly-2400x-0-9e293f89-afb8-4f6e-9421-62b375be94ad.webp",
+   "yaw_mid": 286.875,
+   "pitch_mid": -60.0,
+   "a_label": "y281.25 p-60",
+   "b_label": "y292.5 p-60",
+   "staging": "proof/raw-ib/attempts-315-316-317-4sheets/staging/attempt2-ib-317.png",
+   "bbox": [
+    0,
+    90,
+    761,
+    1166
+   ],
+   "width": 761,
+   "height": 1076,
+   "margins_ltrb": [
+    0,
+    90,
+    39,
+    34
+   ],
+   "center": [
+    380.5,
+    628.0
+   ],
+   "fill": 0.463,
+   "ahash16_dist_a": 55,
+   "ahash16_dist_b": 11,
+   "magenta_fringe_opaque_px": 1556,
+   "metric_pass": false,
+   "visual": "identity/midway/distinct ok, white eye no pupil, tan face; FAIL width761, L margin0",
+   "qc_pass": false,
+   "saved": false
+  },
+  {
+   "ib": 315,
+   "attempt": 3,
+   "panel": 0,
+   "sheet": "media-generation-create-one-image-exactly-2400x-0-cc5f7bc8-f30e-45a7-b9c8-c4debed0a855.webp",
+   "yaw_mid": 264.375,
+   "pitch_mid": -60.0,
+   "a_label": "y258.75 p-60",
+   "b_label": "y270 p-60",
+   "staging": "proof/raw-ib/attempts-315-316-317-4sheets/staging/attempt3-ib-315.png",
+   "bbox": [
+    33,
+    77,
+    800,
+    1134
+   ],
+   "width": 767,
+   "height": 1057,
+   "margins_ltrb": [
+    33,
+    77,
+    0,
+    66
+   ],
+   "center": [
+    416.5,
+    605.5
+   ],
+   "fill": 0.4314,
+   "ahash16_dist_a": 56,
+   "ahash16_dist_b": 54,
+   "magenta_fringe_opaque_px": 989,
+   "metric_pass": false,
+   "visual": "identity/midway ok; FAIL width767, R margin0 boot cut at seam",
+   "qc_pass": false,
+   "saved": false
+  },
+  {
+   "ib": 316,
+   "attempt": 3,
+   "panel": 1,
+   "sheet": "media-generation-create-one-image-exactly-2400x-0-cc5f7bc8-f30e-45a7-b9c8-c4debed0a855.webp",
+   "yaw_mid": 275.625,
+   "pitch_mid": -60.0,
+   "a_label": "y270 p-60",
+   "b_label": "y281.25 p-60",
+   "staging": "proof/raw-ib/attempts-315-316-317-4sheets/staging/attempt3-ib-316.png",
+   "bbox": [
+    0,
+    83,
+    800,
+    1139
+   ],
+   "width": 800,
+   "height": 1056,
+   "margins_ltrb": [
+    0,
+    83,
+    0,
+    61
+   ],
+   "center": [
+    400.0,
+    611.0
+   ],
+   "fill": 0.3703,
+   "ahash16_dist_a": 29,
+   "ahash16_dist_b": 31,
+   "magenta_fringe_opaque_px": 1153,
+   "metric_pass": false,
+   "visual": "identity/midway ok; FAIL width800, L/R margin0, seam fragments",
+   "qc_pass": false,
+   "saved": false
+  },
+  {
+   "ib": 317,
+   "attempt": 3,
+   "panel": 2,
+   "sheet": "media-generation-create-one-image-exactly-2400x-0-cc5f7bc8-f30e-45a7-b9c8-c4debed0a855.webp",
+   "yaw_mid": 286.875,
+   "pitch_mid": -60.0,
+   "a_label": "y281.25 p-60",
+   "b_label": "y292.5 p-60",
+   "staging": "proof/raw-ib/attempts-315-316-317-4sheets/staging/attempt3-ib-317.png",
+   "bbox": [
+    0,
+    98,
+    760,
+    1134
+   ],
+   "width": 760,
+   "height": 1036,
+   "margins_ltrb": [
+    0,
+    98,
+    40,
+    66
+   ],
+   "center": [
+    380.0,
+    616.0
+   ],
+   "fill": 0.4373,
+   "ahash16_dist_a": 74,
+   "ahash16_dist_b": 40,
+   "magenta_fringe_opaque_px": 1129,
+   "metric_pass": false,
+   "visual": "identity/midway ok; FAIL width760, L margin0 cape cut at seam",
+   "qc_pass": false,
+   "saved": false
+  },
+  {
+   "ib": 315,
+   "attempt": 4,
+   "panel": 0,
+   "sheet": "media-generation-create-one-image-exactly-2400x-0-489b76f8-11aa-42ec-ab53-701bd0ae0a1f.webp",
+   "yaw_mid": 264.375,
+   "pitch_mid": -60.0,
+   "a_label": "y258.75 p-60",
+   "b_label": "y270 p-60",
+   "staging": "proof/raw-ib/attempts-315-316-317-4sheets/staging/attempt4-ib-315.png",
+   "bbox": [
+    87,
+    80,
+    760,
+    1074
+   ],
+   "width": 673,
+   "height": 994,
+   "margins_ltrb": [
+    87,
+    80,
+    40,
+    126
+   ],
+   "center": [
+    423.5,
+    577.0
+   ],
+   "fill": 0.4033,
+   "ahash16_dist_a": 29,
+   "ahash16_dist_b": 45,
+   "magenta_fringe_opaque_px": 899,
+   "metric_pass": false,
+   "visual": "identity/midway/distinct ok, contained, closest; FAIL width673, R margin40",
+   "qc_pass": false,
+   "saved": false
+  },
+  {
+   "ib": 316,
+   "attempt": 4,
+   "panel": 1,
+   "sheet": "media-generation-create-one-image-exactly-2400x-0-489b76f8-11aa-42ec-ab53-701bd0ae0a1f.webp",
+   "yaw_mid": 275.625,
+   "pitch_mid": -60.0,
+   "a_label": "y270 p-60",
+   "b_label": "y281.25 p-60",
+   "staging": "proof/raw-ib/attempts-315-316-317-4sheets/staging/attempt4-ib-316.png",
+   "bbox": [
+    105,
+    84,
+    800,
+    1119
+   ],
+   "width": 695,
+   "height": 1035,
+   "margins_ltrb": [
+    105,
+    84,
+    0,
+    81
+   ],
+   "center": [
+    452.5,
+    601.5
+   ],
+   "fill": 0.3237,
+   "ahash16_dist_a": 48,
+   "ahash16_dist_b": 52,
+   "magenta_fringe_opaque_px": 1074,
+   "metric_pass": false,
+   "visual": "identity/midway ok; FAIL width695, R margin0 (317 cape fragment in panel)",
+   "qc_pass": false,
+   "saved": false
+  },
+  {
+   "ib": 317,
+   "attempt": 4,
+   "panel": 2,
+   "sheet": "media-generation-create-one-image-exactly-2400x-0-489b76f8-11aa-42ec-ab53-701bd0ae0a1f.webp",
+   "yaw_mid": 286.875,
+   "pitch_mid": -60.0,
+   "a_label": "y281.25 p-60",
+   "b_label": "y292.5 p-60",
+   "staging": "proof/raw-ib/attempts-315-316-317-4sheets/staging/attempt4-ib-317.png",
+   "bbox": [
+    0,
+    102,
+    761,
+    1097
+   ],
+   "width": 761,
+   "height": 995,
+   "margins_ltrb": [
+    0,
+    102,
+    39,
+    103
+   ],
+   "center": [
+    380.5,
+    599.5
+   ],
+   "fill": 0.4136,
+   "ahash16_dist_a": 74,
+   "ahash16_dist_b": 52,
+   "magenta_fringe_opaque_px": 1005,
+   "metric_pass": false,
+   "visual": "identity/midway ok, white eye no pupil; FAIL width761, L margin0 cape cut at seam",
+   "qc_pass": false,
+   "saved": false
+  }
+ ],
+ "signature": "\u2014 Muse Cape"
+}

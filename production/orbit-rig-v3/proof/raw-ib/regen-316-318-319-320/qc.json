@@ -1,0 +1,143 @@
+{
+ "task": "Cape raw-alpha GATE-FAIL regen ib 316,318,319,320 SINGLE-PANEL 800x1200",
+ "law": "anchor refs on solid magenta; midway; cowl FLAT SOLID RGB(90,30,90) no speckle; tan/white/purpleV/black cape/white eyes no pupils; sharp centered distinct; ONE magenta key R>140&G<90&B>100 only; no crop/resize/palette/smooth/warp/flood/crossfade/despill; save ONLY gate PASS",
+ "prior_fails": {
+  "316": "sharpness lap295.4<400",
+  "318": "speckle 0.0614>0.035",
+  "319": "palette mode(35,26,38)+speckle 0.1132",
+  "320": "palette mode(76,24,78)+speckle 0.0746"
+ },
+ "note": "y315 anchor cowl mode (104,40,125) off-target contaminates 319/320; winning prompts copy cowl from on-target anchor only (319:first, 320:second).",
+ "attempts": {
+  "316": 1,
+  "318": 1,
+  "319": 6,
+  "320": 10
+ },
+ "rejects": "319 att1-5 palette/speckle; 320 att1 palette, att2 gate-pass but ahash16 dist_b=0+face away, att3 speckle, att4-5 palette, att6 gate-pass but back-of-head visual reject, att7-8 palette/speckle, att9 gate-pass but ahash16 dist_b=0 B-copy visual reject",
+ "saved": [
+  {
+   "ib": 316,
+   "yaw_mid": 275.625,
+   "pitch_mid": -60,
+   "between": [
+    "y270 p-60",
+    "y281.25 p-60"
+   ],
+   "attempt": 1,
+   "file": "assets/inbetween-raw/ib-316.png",
+   "sha256": "fc8cdeda4c9ef9a254392d49419f2128e328a356e178f86f7382b75d027da950",
+   "bbox": [
+    117,
+    74,
+    699,
+    1168
+   ],
+   "margins_ltrb": [
+    117,
+    74,
+    101,
+    32
+   ],
+   "ahash16_dist": [
+    12,
+    6
+   ],
+   "gate": "PASS lap729.7 cowl(90,29,93) speckle0.0213",
+   "visual": "midway bottom-up side, distinct"
+  },
+  {
+   "ib": 318,
+   "yaw_mid": 298.125,
+   "pitch_mid": -60,
+   "between": [
+    "y292.5 p-60",
+    "y303.75 p-60"
+   ],
+   "attempt": 1,
+   "file": "assets/inbetween-raw/ib-318.png",
+   "sha256": "e03d173c8812a30b1404d2b7611cf6f66fdf879a3b89b5523057fa350b80e4a3",
+   "bbox": [
+    55,
+    136,
+    744,
+    1168
+   ],
+   "margins_ltrb": [
+    55,
+    136,
+    56,
+    32
+   ],
+   "ahash16_dist": [
+    20,
+    15
+   ],
+   "gate": "PASS lap2135.4 cowl(96,26,95) speckle0.0129",
+   "visual": "midway, distinct"
+  },
+  {
+   "ib": 319,
+   "yaw_mid": 309.375,
+   "pitch_mid": -60,
+   "between": [
+    "y303.75 p-60",
+    "y315 p-60"
+   ],
+   "attempt": 6,
+   "file": "assets/inbetween-raw/ib-319.png",
+   "sha256": "a9a94d27a8e67f4cb03da8aa33a9ef9bb6babf30d4d1173fb25427fd8336c14d",
+   "bbox": [
+    57,
+    131,
+    742,
+    1167
+   ],
+   "margins_ltrb": [
+    57,
+    131,
+    58,
+    33
+   ],
+   "ahash16_dist": [
+    9,
+    21
+   ],
+   "gate": "PASS lap1647.5 cowl(93,28,91) speckle0.0270",
+   "visual": "midway, tan face sliver, distinct"
+  },
+  {
+   "ib": 320,
+   "yaw_mid": 320.625,
+   "pitch_mid": -60,
+   "between": [
+    "y315 p-60",
+    "y326.25 p-60"
+   ],
+   "attempt": 10,
+   "file": "assets/inbetween-raw/ib-320.png",
+   "sha256": "c61901ae77e2ae4486c371dcbe092286c554051dac7f4f0e6721853ee1cd510a",
+   "bbox": [
+    27,
+    151,
+    774,
+    1162
+   ],
+   "margins_ltrb": [
+    27,
+    151,
+    26,
+    38
+   ],
+   "ahash16_dist": [
+    38,
+    32
+   ],
+   "gate": "PASS lap1269.0 cowl(89,32,92) speckle0.0241",
+   "visual": "midway boot-sole tilt/cape width, tan face visible, distinct"
+  }
+ ],
+ "margin_flag": "HONEST: margin>=40 aim NOT met on all sides (316 bottom32, 318 bottom32, 319 bottom33, 320 L27/R26/B38) at anchor scale; all >0, no edge touch, gate PASS. Shrinking to force >=40 would break anchor scale lock.",
+ "final_gate": "python3 gate.py assets/inbetween-raw/ib-316.png ib-318 ib-319 ib-320 -> GATE PASS exit0 all checks",
+ "signed": "\u2014 Muse Cape (raw-alpha regen 316/318/319/320 lane)"
+}

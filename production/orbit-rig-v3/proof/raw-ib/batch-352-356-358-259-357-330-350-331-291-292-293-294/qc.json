@@ -1,0 +1,587 @@
+{
+ "key": "exact 800x1200 crop from 2400x1200 sheet + ONE binary magenta key R>140 & G<90 & B>100 -> alpha 0; no palette/smooth/resample/warp/flood/crossfade/handfill/erase on assets",
+ "qc_gate": "pass requires seam margins L>=80 and R>=80, no edge_touch, ahash16 distinct from anchors (dist>1), identity visual (purple cowl ~90,30,90 / tan / white suit / purple V where visible / black cape / white slit eyes no pupils), centered, same scale, distinct midway",
+ "results": [
+  {
+   "ib": 352,
+   "yaw_mid": 286.875,
+   "pitch_mid": -75.0,
+   "a_label": "y281.25 p-75",
+   "b_label": "y292.5 p-75",
+   "sheet": "proof/raw-ib/batch-352-356-358-259-357-330-350-331-291-292-293-294/media-generation-create-one-image-exactly-2400x-0-2856b76b-930d-4f5a-b210-a9033cb6e8ee.webp",
+   "panel": 0,
+   "size": [
+    800,
+    1200
+   ],
+   "fill": 0.3765,
+   "corners_alpha": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "edge_touch": false,
+   "bbox": [
+    75,
+    202,
+    762,
+    1126
+   ],
+   "margins_ltrb": [
+    75,
+    202,
+    38,
+    74
+   ],
+   "bbox_w_h": [
+    687,
+    924
+   ],
+   "center_x": 418.5,
+   "ahash16_dist_to_a": 32,
+   "ahash16_dist_to_b": 8,
+   "reasons": [
+    "seam margin <80 L=75 R=38 (cape/figure tips too close to seam/edge)"
+   ],
+   "pass": false,
+   "reject_saved": "proof/raw-ib/batch-352-356-358-259-357-330-350-331-291-292-293-294/reject-ib-352.png",
+   "existing_asset_untouched": false
+  },
+  {
+   "ib": 356,
+   "yaw_mid": 331.875,
+   "pitch_mid": -75.0,
+   "a_label": "y326.25 p-75",
+   "b_label": "y337.5 p-75",
+   "sheet": "proof/raw-ib/batch-352-356-358-259-357-330-350-331-291-292-293-294/media-generation-create-one-image-exactly-2400x-0-2856b76b-930d-4f5a-b210-a9033cb6e8ee.webp",
+   "panel": 1,
+   "size": [
+    800,
+    1200
+   ],
+   "fill": 0.3617,
+   "corners_alpha": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "edge_touch": true,
+   "bbox": [
+    21,
+    230,
+    800,
+    1056
+   ],
+   "margins_ltrb": [
+    21,
+    230,
+    0,
+    144
+   ],
+   "bbox_w_h": [
+    779,
+    826
+   ],
+   "center_x": 410.5,
+   "ahash16_dist_to_a": 16,
+   "ahash16_dist_to_b": 8,
+   "reasons": [
+    "seam margin <80 L=21 R=0 (cape/figure tips too close to seam/edge)",
+    "edge_touch bbox=(21, 230, 800, 1056)"
+   ],
+   "pass": false,
+   "reject_saved": "proof/raw-ib/batch-352-356-358-259-357-330-350-331-291-292-293-294/reject-ib-356.png",
+   "existing_asset_untouched": false
+  },
+  {
+   "ib": 358,
+   "yaw_mid": 348.75,
+   "pitch_mid": -82.5,
+   "a_label": "y348.75 p-75",
+   "b_label": "pole-bottom_p-90",
+   "sheet": "proof/raw-ib/batch-352-356-358-259-357-330-350-331-291-292-293-294/media-generation-create-one-image-exactly-2400x-0-2856b76b-930d-4f5a-b210-a9033cb6e8ee.webp",
+   "panel": 2,
+   "size": [
+    800,
+    1200
+   ],
+   "fill": 0.3351,
+   "corners_alpha": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "edge_touch": true,
+   "bbox": [
+    0,
+    314,
+    783,
+    1052
+   ],
+   "margins_ltrb": [
+    0,
+    314,
+    17,
+    148
+   ],
+   "bbox_w_h": [
+    783,
+    738
+   ],
+   "center_x": 391.5,
+   "ahash16_dist_to_a": 23,
+   "ahash16_dist_to_b": 32,
+   "reasons": [
+    "seam margin <80 L=0 R=17 (cape/figure tips too close to seam/edge)",
+    "edge_touch bbox=(0, 314, 783, 1052)"
+   ],
+   "pass": false,
+   "reject_saved": "proof/raw-ib/batch-352-356-358-259-357-330-350-331-291-292-293-294/reject-ib-358.png",
+   "existing_asset_untouched": false
+  },
+  {
+   "ib": 259,
+   "yaw_mid": 354.375,
+   "pitch_mid": -37.5,
+   "a_label": "y348.75 p-30",
+   "b_label": "y0 p-45",
+   "sheet": "proof/raw-ib/batch-352-356-358-259-357-330-350-331-291-292-293-294/media-generation-create-one-image-exactly-2400x-0-650fabf9-eec2-4495-a35a-e37f4f10c16b.webp",
+   "panel": 0,
+   "size": [
+    800,
+    1200
+   ],
+   "fill": 0.356,
+   "corners_alpha": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "edge_touch": false,
+   "bbox": [
+    54,
+    141,
+    748,
+    1036
+   ],
+   "margins_ltrb": [
+    54,
+    141,
+    52,
+    164
+   ],
+   "bbox_w_h": [
+    694,
+    895
+   ],
+   "center_x": 401.0,
+   "ahash16_dist_to_a": 40,
+   "ahash16_dist_to_b": 41,
+   "reasons": [
+    "seam margin <80 L=54 R=52 (cape/figure tips too close to seam/edge)"
+   ],
+   "pass": false,
+   "reject_saved": "proof/raw-ib/batch-352-356-358-259-357-330-350-331-291-292-293-294/reject-ib-259.png",
+   "existing_asset_untouched": false
+  },
+  {
+   "ib": 357,
+   "yaw_mid": 343.125,
+   "pitch_mid": -75.0,
+   "a_label": "y337.5 p-75",
+   "b_label": "y348.75 p-75",
+   "sheet": "proof/raw-ib/batch-352-356-358-259-357-330-350-331-291-292-293-294/media-generation-create-one-image-exactly-2400x-0-650fabf9-eec2-4495-a35a-e37f4f10c16b.webp",
+   "panel": 1,
+   "size": [
+    800,
+    1200
+   ],
+   "fill": 0.3722,
+   "corners_alpha": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "edge_touch": false,
+   "bbox": [
+    45,
+    204,
+    753,
+    1059
+   ],
+   "margins_ltrb": [
+    45,
+    204,
+    47,
+    141
+   ],
+   "bbox_w_h": [
+    708,
+    855
+   ],
+   "center_x": 399.0,
+   "ahash16_dist_to_a": 4,
+   "ahash16_dist_to_b": 27,
+   "reasons": [
+    "seam margin <80 L=45 R=47 (cape/figure tips too close to seam/edge)"
+   ],
+   "pass": false,
+   "reject_saved": "proof/raw-ib/batch-352-356-358-259-357-330-350-331-291-292-293-294/reject-ib-357.png",
+   "existing_asset_untouched": true
+  },
+  {
+   "ib": 330,
+   "yaw_mid": 61.875,
+   "pitch_mid": -75.0,
+   "a_label": "y56.25 p-75",
+   "b_label": "y67.5 p-75",
+   "sheet": "proof/raw-ib/batch-352-356-358-259-357-330-350-331-291-292-293-294/media-generation-create-one-image-exactly-2400x-0-650fabf9-eec2-4495-a35a-e37f4f10c16b.webp",
+   "panel": 2,
+   "size": [
+    800,
+    1200
+   ],
+   "fill": 0.4176,
+   "corners_alpha": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "edge_touch": false,
+   "bbox": [
+    6,
+    175,
+    784,
+    1042
+   ],
+   "margins_ltrb": [
+    6,
+    175,
+    16,
+    158
+   ],
+   "bbox_w_h": [
+    778,
+    867
+   ],
+   "center_x": 395.0,
+   "ahash16_dist_to_a": 43,
+   "ahash16_dist_to_b": 41,
+   "reasons": [
+    "seam margin <80 L=6 R=16 (cape/figure tips too close to seam/edge)"
+   ],
+   "pass": false,
+   "reject_saved": "proof/raw-ib/batch-352-356-358-259-357-330-350-331-291-292-293-294/reject-ib-330.png",
+   "existing_asset_untouched": true
+  },
+  {
+   "ib": 350,
+   "yaw_mid": 264.375,
+   "pitch_mid": -75.0,
+   "a_label": "y258.75 p-75",
+   "b_label": "y270 p-75",
+   "sheet": "proof/raw-ib/batch-352-356-358-259-357-330-350-331-291-292-293-294/media-generation-create-one-image-exactly-2400x-0-82f8f362-6c45-43f8-9db7-d9558193c00d.webp",
+   "panel": 0,
+   "size": [
+    800,
+    1200
+   ],
+   "fill": 0.3685,
+   "corners_alpha": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "edge_touch": false,
+   "bbox": [
+    43,
+    130,
+    764,
+    1122
+   ],
+   "margins_ltrb": [
+    43,
+    130,
+    36,
+    78
+   ],
+   "bbox_w_h": [
+    721,
+    992
+   ],
+   "center_x": 403.5,
+   "ahash16_dist_to_a": 1,
+   "ahash16_dist_to_b": 43,
+   "reasons": [
+    "seam margin <80 L=43 R=36 (cape/figure tips too close to seam/edge)",
+    "near-anchor ahash16 dist 1"
+   ],
+   "pass": false,
+   "reject_saved": "proof/raw-ib/batch-352-356-358-259-357-330-350-331-291-292-293-294/reject-ib-350.png",
+   "existing_asset_untouched": true
+  },
+  {
+   "ib": 331,
+   "yaw_mid": 73.125,
+   "pitch_mid": -75.0,
+   "a_label": "y67.5 p-75",
+   "b_label": "y78.75 p-75",
+   "sheet": "proof/raw-ib/batch-352-356-358-259-357-330-350-331-291-292-293-294/media-generation-create-one-image-exactly-2400x-0-82f8f362-6c45-43f8-9db7-d9558193c00d.webp",
+   "panel": 1,
+   "size": [
+    800,
+    1200
+   ],
+   "fill": 0.4176,
+   "corners_alpha": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "edge_touch": true,
+   "bbox": [
+    66,
+    145,
+    800,
+    1118
+   ],
+   "margins_ltrb": [
+    66,
+    145,
+    0,
+    82
+   ],
+   "bbox_w_h": [
+    734,
+    973
+   ],
+   "center_x": 433.0,
+   "ahash16_dist_to_a": 7,
+   "ahash16_dist_to_b": 29,
+   "reasons": [
+    "seam margin <80 L=66 R=0 (cape/figure tips too close to seam/edge)",
+    "edge_touch bbox=(66, 145, 800, 1118)"
+   ],
+   "pass": false,
+   "reject_saved": "proof/raw-ib/batch-352-356-358-259-357-330-350-331-291-292-293-294/reject-ib-331.png",
+   "existing_asset_untouched": true
+  },
+  {
+   "ib": 291,
+   "yaw_mid": 354.375,
+   "pitch_mid": -52.5,
+   "a_label": "y348.75 p-45",
+   "b_label": "y0 p-60",
+   "sheet": "proof/raw-ib/batch-352-356-358-259-357-330-350-331-291-292-293-294/media-generation-create-one-image-exactly-2400x-0-82f8f362-6c45-43f8-9db7-d9558193c00d.webp",
+   "panel": 2,
+   "size": [
+    800,
+    1200
+   ],
+   "fill": 0.4526,
+   "corners_alpha": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "edge_touch": true,
+   "bbox": [
+    0,
+    139,
+    765,
+    1119
+   ],
+   "margins_ltrb": [
+    0,
+    139,
+    35,
+    81
+   ],
+   "bbox_w_h": [
+    765,
+    980
+   ],
+   "center_x": 382.5,
+   "ahash16_dist_to_a": 25,
+   "ahash16_dist_to_b": 27,
+   "reasons": [
+    "seam margin <80 L=0 R=35 (cape/figure tips too close to seam/edge)",
+    "edge_touch bbox=(0, 139, 765, 1119)"
+   ],
+   "pass": false,
+   "reject_saved": "proof/raw-ib/batch-352-356-358-259-357-330-350-331-291-292-293-294/reject-ib-291.png",
+   "existing_asset_untouched": true
+  },
+  {
+   "ib": 292,
+   "yaw_mid": 5.625,
+   "pitch_mid": -60.0,
+   "a_label": "y0 p-60",
+   "b_label": "y11.25 p-60",
+   "sheet": "proof/raw-ib/batch-352-356-358-259-357-330-350-331-291-292-293-294/media-generation-create-one-image-exactly-2400x-0-39d6df9b-85c8-4450-b089-211bc1ab7838.webp",
+   "panel": 0,
+   "size": [
+    800,
+    1200
+   ],
+   "fill": 0.426,
+   "corners_alpha": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "edge_touch": false,
+   "bbox": [
+    40,
+    205,
+    760,
+    1161
+   ],
+   "margins_ltrb": [
+    40,
+    205,
+    40,
+    39
+   ],
+   "bbox_w_h": [
+    720,
+    956
+   ],
+   "center_x": 400.0,
+   "ahash16_dist_to_a": 15,
+   "ahash16_dist_to_b": 3,
+   "reasons": [
+    "seam margin <80 L=40 R=40 (cape/figure tips too close to seam/edge)"
+   ],
+   "pass": false,
+   "reject_saved": "proof/raw-ib/batch-352-356-358-259-357-330-350-331-291-292-293-294/reject-ib-292.png",
+   "existing_asset_untouched": true
+  },
+  {
+   "ib": 293,
+   "yaw_mid": 16.875,
+   "pitch_mid": -60.0,
+   "a_label": "y11.25 p-60",
+   "b_label": "y22.5 p-60",
+   "sheet": "proof/raw-ib/batch-352-356-358-259-357-330-350-331-291-292-293-294/media-generation-create-one-image-exactly-2400x-0-39d6df9b-85c8-4450-b089-211bc1ab7838.webp",
+   "panel": 1,
+   "size": [
+    800,
+    1200
+   ],
+   "fill": 0.4026,
+   "corners_alpha": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "edge_touch": true,
+   "bbox": [
+    2,
+    206,
+    800,
+    1162
+   ],
+   "margins_ltrb": [
+    2,
+    206,
+    0,
+    38
+   ],
+   "bbox_w_h": [
+    798,
+    956
+   ],
+   "center_x": 401.0,
+   "ahash16_dist_to_a": 21,
+   "ahash16_dist_to_b": 18,
+   "reasons": [
+    "seam margin <80 L=2 R=0 (cape/figure tips too close to seam/edge)",
+    "edge_touch bbox=(2, 206, 800, 1162)"
+   ],
+   "pass": false,
+   "reject_saved": "proof/raw-ib/batch-352-356-358-259-357-330-350-331-291-292-293-294/reject-ib-293.png",
+   "existing_asset_untouched": true
+  },
+  {
+   "ib": 294,
+   "yaw_mid": 28.125,
+   "pitch_mid": -60.0,
+   "a_label": "y22.5 p-60",
+   "b_label": "y33.75 p-60",
+   "sheet": "proof/raw-ib/batch-352-356-358-259-357-330-350-331-291-292-293-294/media-generation-create-one-image-exactly-2400x-0-39d6df9b-85c8-4450-b089-211bc1ab7838.webp",
+   "panel": 2,
+   "size": [
+    800,
+    1200
+   ],
+   "fill": 0.4239,
+   "corners_alpha": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "edge_touch": true,
+   "bbox": [
+    0,
+    204,
+    772,
+    1163
+   ],
+   "margins_ltrb": [
+    0,
+    204,
+    28,
+    37
+   ],
+   "bbox_w_h": [
+    772,
+    959
+   ],
+   "center_x": 386.0,
+   "ahash16_dist_to_a": 26,
+   "ahash16_dist_to_b": 24,
+   "reasons": [
+    "seam margin <80 L=0 R=28 (cape/figure tips too close to seam/edge)",
+    "edge_touch bbox=(0, 204, 772, 1163)"
+   ],
+   "pass": false,
+   "reject_saved": "proof/raw-ib/batch-352-356-358-259-357-330-350-331-291-292-293-294/reject-ib-294.png",
+   "existing_asset_untouched": true
+  }
+ ],
+ "passed": [],
+ "failed": [
+  352,
+  356,
+  358,
+  259,
+  357,
+  330,
+  350,
+  331,
+  291,
+  292,
+  293,
+  294
+ ],
+ "visual_notes": {
+  "identity": "all 12 read Cape Jones: purple cowl, tan lower face, white suit/belt/knee pads, black cape, white slit eyes, no pupils; purple V visible on front-facing 259/291/292/293/294, small/hidden at extreme side/low angles",
+  "distinct": "ahash16 min dist: 350=1 near-anchor A (fail), 292=3 to B, 357=4 to A, others >=8",
+  "scale": "S4 heights 956/956/959 same scale; S3 992/973/980; S2 895/855/867; S1 924/826/738 (358 pitch -82.5 foreshortening)",
+  "seam": "0/12 meet L>=80+R>=80; generator ignored 80px gutter despite explicit x-ranges; 356/358/331/291/293/294 edge-touch incl neighbor cape slivers",
+  "assets": "no asset overwritten/saved this batch; pre-existing ib-357/330/350/331/291/292/293/294 untouched, ib-352/356/358/259 still missing"
+ }
+}

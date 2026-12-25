@@ -1,0 +1,154 @@
+{
+ "task": "Cape raw-alpha GATE-FAIL regen ib 259,260,261,262 SINGLE-PANEL 800x1200",
+ "law": "solid magenta anchor refs, midway, cowl FLAT SOLID RGB(90,30,90) no speckle, tan/white/purpleV/black cape/white eyes no pupils, sharp centered margin>=40 distinct; ONE magenta key R>140&G<90&B>100 only; no crop/resize/palette/smooth/warp/flood/crossfade",
+ "old_gate_fail_speckle": {
+  "259": 0.0539,
+  "260": 0.0685,
+  "261": 0.051,
+  "262": 0.0693
+ },
+ "results": [
+  {
+   "ib": 259,
+   "yaw_mid": 354.375,
+   "pitch_mid": -37.5,
+   "between": [
+    "y348.75 p-30",
+    "y0 p-45"
+   ],
+   "gate": "PASS",
+   "speckle": 0.0244,
+   "cowl_mode": [
+    91,
+    31,
+    90
+   ],
+   "margins_ltrb": [
+    60,
+    59,
+    60,
+    53
+   ],
+   "center": [
+    400,
+    603
+   ],
+   "ahash16": [
+    23,
+    28
+   ],
+   "visual": "PASS midway, distinct",
+   "saved": "assets/inbetween-raw/ib-259.png",
+   "sha256": "ae9bd2479bd10dc5ba139500dae7a1e9483afa2fe8c222265a5bd6ab7e6fc29f"
+  },
+  {
+   "ib": 260,
+   "yaw_mid": 5.625,
+   "pitch_mid": -45,
+   "between": [
+    "y0 p-45",
+    "y11.25 p-45"
+   ],
+   "gate": "FAIL eye-mask-purple-blotch",
+   "speckle": 0.0542,
+   "cowl_mode": [
+    83,
+    29,
+    84
+   ],
+   "margins_ltrb": [
+    32,
+    138,
+    32,
+    44
+   ],
+   "center": [
+    400,
+    647
+   ],
+   "ahash16": [
+    14,
+    14
+   ],
+   "visual": "midway but speckle+margin fail",
+   "saved": null,
+   "staging_sha256": "dfa52dd026ee7860af49b52bcffd382e6de662b77bbb8b853a3a023abdfcdeef"
+  },
+  {
+   "ib": 261,
+   "yaw_mid": 16.875,
+   "pitch_mid": -45,
+   "between": [
+    "y11.25 p-45",
+    "y22.5 p-45"
+   ],
+   "gate": "PASS (gate.py only)",
+   "speckle": 0.0206,
+   "cowl_mode": [
+    89,
+    27,
+    87
+   ],
+   "margins_ltrb": [
+    27,
+    126,
+    25,
+    38
+   ],
+   "center": [
+    401,
+    644
+   ],
+   "ahash16": [
+    21,
+    0
+   ],
+   "visual": "FAIL near-copy of B anchor, margin<40, ahash-to-B=0 distinct fail",
+   "saved": null,
+   "staging_sha256": "cfa4028425fad9ad119f61ab44a93141b3be3d0886b78b44c03d5f50aca2e846"
+  },
+  {
+   "ib": 262,
+   "yaw_mid": 28.125,
+   "pitch_mid": -45,
+   "between": [
+    "y22.5 p-45",
+    "y33.75 p-45"
+   ],
+   "gate": "PASS",
+   "speckle": 0.0232,
+   "cowl_mode": [
+    90,
+    31,
+    87
+   ],
+   "margins_ltrb": [
+    47,
+    136,
+    48,
+    56
+   ],
+   "center": [
+    399.5,
+    640
+   ],
+   "ahash16": [
+    20,
+    23
+   ],
+   "visual": "PASS midway, distinct",
+   "saved": "assets/inbetween-raw/ib-262.png",
+   "sha256": "ad2b5a7ef809c5672fad4a540ee5360cc5c0143395bd9a946832261d20e66a71"
+  }
+ ],
+ "saved": [
+  "assets/inbetween-raw/ib-259.png",
+  "assets/inbetween-raw/ib-262.png"
+ ],
+ "not_saved_gate_fail_or_criteria_fail": [
+  260,
+  261
+ ],
+ "note": "260/261 assets left untouched (still old gate-fail files); regen needed. Gate PASS != owner approval.",
+ "signed": "\u2014 Muse Cape (raw-alpha regen 259-262 lane)"
+}

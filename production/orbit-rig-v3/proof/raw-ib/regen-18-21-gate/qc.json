@@ -1,0 +1,285 @@
+{
+ "task": "Cape raw-alpha GATE-FAIL regen ib 18,19,20,21 SINGLE-PANEL 800x1200",
+ "law": "solid-magenta anchor refs; ONE binary magenta key R>140&G<90&B>100 -> alpha0 only; no crop/resize/palette/smooth/warp/flood/other processing",
+ "prior_gate_fail": "all 4 sharpness only: 18 lap209.5, 19 lap238.3, 20 lap307.0, 21 lap260.8 (floor400)",
+ "generations": 4,
+ "results": [
+  {
+   "ib": 18,
+   "yaw_mid": 174.375,
+   "pitch_mid": 75.0,
+   "a_label": "y168.75 p+75",
+   "b_label": "y180 p+75",
+   "gen": "proof/raw-ib/regen-18-21-gate/gen/media-generation-create-one-single-panel-image-0-ffbc7db2-a542-4e35-87d1-e568fa946b86.webp",
+   "staging": "proof/raw-ib/regen-18-21-gate/staging/ib-018.png",
+   "size": [
+    800,
+    1200
+   ],
+   "bbox": [
+    89,
+    91,
+    709,
+    1050
+   ],
+   "margins_ltrb": [
+    89,
+    91,
+    91,
+    150
+   ],
+   "center": [
+    399.0,
+    570.5
+   ],
+   "ahash16_dist_a": 6,
+   "ahash16_dist_b": 5,
+   "corners_rgb": [
+    [
+     255,
+     4,
+     248
+    ],
+    [
+     255,
+     4,
+     248
+    ],
+    [
+     253,
+     2,
+     246
+    ],
+    [
+     255,
+     4,
+     248
+    ]
+   ],
+   "sha256": "fb7e97088097c1620615e94cafeb9cb0395543cf81d3a49fff118181e3c44b75",
+   "metric_pass": true,
+   "gate": {
+    "result": "PASS",
+    "sharpness_lap": 564.5,
+    "cowl_mode": [
+     89,
+     27,
+     87
+    ],
+    "speckle": 0.0012
+   },
+   "visual": "PASS distinct midway: hem flare intermediate A/B, near-direct back, both arms symmetric",
+   "saved": "assets/inbetween-raw/ib-018.png"
+  },
+  {
+   "ib": 19,
+   "yaw_mid": 185.625,
+   "pitch_mid": 75.0,
+   "a_label": "y180 p+75",
+   "b_label": "y191.25 p+75",
+   "gen": "proof/raw-ib/regen-18-21-gate/gen/media-generation-create-one-single-panel-image-0-e6fb58a4-6f29-47c2-97ef-9dd3b7183727.webp",
+   "staging": "proof/raw-ib/regen-18-21-gate/staging/ib-019.png",
+   "size": [
+    800,
+    1200
+   ],
+   "bbox": [
+    112,
+    140,
+    681,
+    1038
+   ],
+   "margins_ltrb": [
+    112,
+    140,
+    119,
+    162
+   ],
+   "center": [
+    396.5,
+    589.0
+   ],
+   "ahash16_dist_a": 24,
+   "ahash16_dist_b": 4,
+   "corners_rgb": [
+    [
+     255,
+     4,
+     248
+    ],
+    [
+     255,
+     5,
+     252
+    ],
+    [
+     252,
+     1,
+     245
+    ],
+    [
+     255,
+     4,
+     248
+    ]
+   ],
+   "sha256": "c59dc847837f52a3124d0f5157c153a9485b2f18dad1582d7809a83300c88976",
+   "metric_pass": true,
+   "gate": {
+    "result": "PASS",
+    "sharpness_lap": 425.5,
+    "cowl_mode": [
+     86,
+     20,
+     92
+    ],
+    "speckle": 0.0098
+   },
+   "visual": "FAIL visual midway (gate PASS, NOT saved): pose/bbox near-copy of B y191.25, right arm already hidden; not halfway from direct back",
+   "saved": null
+  },
+  {
+   "ib": 20,
+   "yaw_mid": 196.875,
+   "pitch_mid": 75.0,
+   "a_label": "y191.25 p+75",
+   "b_label": "y202.5 p+75",
+   "gen": "proof/raw-ib/regen-18-21-gate/gen/media-generation-create-one-single-panel-image-0-7646c850-96af-4050-b065-f77c5c998254.webp",
+   "staging": "proof/raw-ib/regen-18-21-gate/staging/ib-020.png",
+   "size": [
+    800,
+    1200
+   ],
+   "bbox": [
+    111,
+    80,
+    736,
+    1081
+   ],
+   "margins_ltrb": [
+    111,
+    80,
+    64,
+    119
+   ],
+   "center": [
+    423.5,
+    580.5
+   ],
+   "ahash16_dist_a": 26,
+   "ahash16_dist_b": 1,
+   "corners_rgb": [
+    [
+     255,
+     6,
+     249
+    ],
+    [
+     255,
+     7,
+     253
+    ],
+    [
+     251,
+     0,
+     246
+    ],
+    [
+     255,
+     4,
+     248
+    ]
+   ],
+   "sha256": "d7e05794f16d6d2f9515ee8f83e6462ad324646837b96396bb97327780b7d1d4",
+   "metric_pass": true,
+   "gate": {
+    "result": "PASS",
+    "sharpness_lap": 496.4,
+    "cowl_mode": [
+     84,
+     24,
+     98
+    ],
+    "speckle": 0.0043
+   },
+   "visual": "FAIL visual midway (gate PASS, NOT saved): pose/bbox/cape flare near-copy of B y202.5, ahash16 dist to B =1",
+   "saved": null
+  },
+  {
+   "ib": 21,
+   "yaw_mid": 208.125,
+   "pitch_mid": 75.0,
+   "a_label": "y202.5 p+75",
+   "b_label": "y213.75 p+75",
+   "gen": "proof/raw-ib/regen-18-21-gate/gen/media-generation-create-one-single-panel-image-0-fd9b7c20-e383-4618-a032-c47262636cd6.webp",
+   "staging": "proof/raw-ib/regen-18-21-gate/staging/ib-021.png",
+   "size": [
+    800,
+    1200
+   ],
+   "bbox": [
+    135,
+    116,
+    745,
+    1061
+   ],
+   "margins_ltrb": [
+    135,
+    116,
+    55,
+    139
+   ],
+   "center": [
+    440.0,
+    588.5
+   ],
+   "ahash16_dist_a": 14,
+   "ahash16_dist_b": 5,
+   "corners_rgb": [
+    [
+     255,
+     7,
+     251
+    ],
+    [
+     254,
+     10,
+     252
+    ],
+    [
+     251,
+     0,
+     244
+    ],
+    [
+     255,
+     4,
+     250
+    ]
+   ],
+   "sha256": "c12ad02a4433a42a4a1afdd4752244c8aa1f4730d965e26902e268f34c836b33",
+   "metric_pass": true,
+   "gate": {
+    "result": "PASS",
+    "sharpness_lap": 638.3,
+    "cowl_mode": [
+     89,
+     27,
+     89
+    ],
+    "speckle": 0.0048
+   },
+   "visual": "PASS distinct midway: cape width/flare and turn intermediate A/B",
+   "saved": "assets/inbetween-raw/ib-021.png"
+  }
+ ],
+ "saved": [
+  "assets/inbetween-raw/ib-018.png",
+  "assets/inbetween-raw/ib-021.png"
+ ],
+ "held_not_saved": [
+  19,
+  20
+ ],
+ "signed": "\u2014 Muse Cape (raw-alpha in-betweens lane)"
+}

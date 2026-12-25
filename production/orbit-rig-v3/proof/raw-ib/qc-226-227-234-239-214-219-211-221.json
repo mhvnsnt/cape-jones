@@ -1,0 +1,770 @@
+{
+ "key": "ONE binary magenta key: R>140 & G<90 & B>100 -> alpha 0; exact 800x1200 crop from 2400x1200 sheet; no palette/smooth/resample/warp/flood/crossfade/handfill, no other processing",
+ "pairwise_min_ahash16_dist": 24,
+ "pairwise_min_pair": [
+  236,
+  221
+ ],
+ "unique_sha": "12/12",
+ "results": [
+  {
+   "ib": 226,
+   "yaw_mid": 343.125,
+   "pitch_mid": -15.0,
+   "a_label": "y337.5 p-15",
+   "b_label": "y348.75 p-15",
+   "sheet": "proof/raw-ib/sheet-226-227-234/media-generation-create-one-image-exactly-2400x-0-f23191a4-a800-471c-997b-a1b2cd73f686.webp",
+   "panel": 0,
+   "path": "assets/inbetween-raw/ib-226.png",
+   "size": [
+    800,
+    1200
+   ],
+   "fill": 0.4016,
+   "corners_alpha": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "bbox": [
+    217,
+    69,
+    800,
+    1158
+   ],
+   "margins_ltrb": [
+    217,
+    69,
+    0,
+    42
+   ],
+   "edge_touch": true,
+   "ahash16_dist_to_a": 88,
+   "ahash16_dist_to_b": 83,
+   "small_opaque_components_lt50": 3,
+   "small_component_sizes": [
+    1,
+    1,
+    1
+   ],
+   "residual_magentaish_opaque_px": 94,
+   "sha": "e7570187495d",
+   "old_sha_replaced": null,
+   "pass_qc": false,
+   "reasons": [
+    "seam/edge touch (figure or neighbor cape chunk crosses panel seam)"
+   ],
+   "main_component_bbox": [
+    217,
+    69,
+    800,
+    1158
+   ],
+   "second_component_px": 1,
+   "edge_opaque_lrtb": [
+    0,
+    306,
+    0,
+    0
+   ],
+   "speckle_note": "3 tiny opaque component(s) <50px (max 1px), left as-is per raw-alpha law"
+  },
+  {
+   "ib": 227,
+   "yaw_mid": 354.375,
+   "pitch_mid": -22.5,
+   "a_label": "y348.75 p-15",
+   "b_label": "y0 p-30",
+   "sheet": "proof/raw-ib/sheet-226-227-234/media-generation-create-one-image-exactly-2400x-0-f23191a4-a800-471c-997b-a1b2cd73f686.webp",
+   "panel": 1,
+   "path": "assets/inbetween-raw/ib-227.png",
+   "size": [
+    800,
+    1200
+   ],
+   "fill": 0.4357,
+   "corners_alpha": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "bbox": [
+    0,
+    58,
+    766,
+    1146
+   ],
+   "margins_ltrb": [
+    0,
+    58,
+    34,
+    54
+   ],
+   "edge_touch": true,
+   "ahash16_dist_to_a": 44,
+   "ahash16_dist_to_b": 53,
+   "small_opaque_components_lt50": 1,
+   "small_component_sizes": [
+    1
+   ],
+   "residual_magentaish_opaque_px": 164,
+   "sha": "c9cefece2a1d",
+   "old_sha_replaced": null,
+   "pass_qc": false,
+   "reasons": [
+    "seam/edge touch (figure or neighbor cape chunk crosses panel seam)"
+   ],
+   "main_component_bbox": [
+    157,
+    58,
+    766,
+    1146
+   ],
+   "second_component_px": 11136,
+   "edge_opaque_lrtb": [
+    302,
+    0,
+    0,
+    0
+   ],
+   "speckle_note": "1 tiny opaque component(s) <50px (max 1px), left as-is per raw-alpha law"
+  },
+  {
+   "ib": 234,
+   "yaw_mid": 73.125,
+   "pitch_mid": -30.0,
+   "a_label": "y67.5 p-30",
+   "b_label": "y78.75 p-30",
+   "sheet": "proof/raw-ib/sheet-226-227-234/media-generation-create-one-image-exactly-2400x-0-f23191a4-a800-471c-997b-a1b2cd73f686.webp",
+   "panel": 2,
+   "path": "assets/inbetween-raw/ib-234.png",
+   "size": [
+    800,
+    1200
+   ],
+   "fill": 0.2738,
+   "corners_alpha": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "bbox": [
+    103,
+    60,
+    490,
+    1150
+   ],
+   "margins_ltrb": [
+    103,
+    60,
+    310,
+    50
+   ],
+   "edge_touch": false,
+   "ahash16_dist_to_a": 71,
+   "ahash16_dist_to_b": 71,
+   "small_opaque_components_lt50": 0,
+   "small_component_sizes": [],
+   "residual_magentaish_opaque_px": 131,
+   "sha": "f78ec80d8713",
+   "old_sha_replaced": null,
+   "pass_qc": true,
+   "reasons": [],
+   "main_component_bbox": [
+    103,
+    60,
+    490,
+    1150
+   ],
+   "second_component_px": 0,
+   "edge_opaque_lrtb": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "speckle_note": "0 tiny opaque component(s) <50px (max 0px), left as-is per raw-alpha law"
+  },
+  {
+   "ib": 235,
+   "yaw_mid": 84.375,
+   "pitch_mid": -30.0,
+   "a_label": "y78.75 p-30",
+   "b_label": "y90 p-30",
+   "sheet": "proof/raw-ib/sheet-235-237/media-generation-create-one-image-exactly-2400x-0-8db99472-9ce8-48f9-91bb-02d650e591a5.webp",
+   "panel": 0,
+   "path": "assets/inbetween-raw/ib-235.png",
+   "size": [
+    800,
+    1200
+   ],
+   "fill": 0.2584,
+   "corners_alpha": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "bbox": [
+    327,
+    48,
+    732,
+    1161
+   ],
+   "margins_ltrb": [
+    327,
+    48,
+    68,
+    39
+   ],
+   "edge_touch": false,
+   "ahash16_dist_to_a": 80,
+   "ahash16_dist_to_b": 84,
+   "small_opaque_components_lt50": 11,
+   "small_component_sizes": [
+    3,
+    3,
+    2,
+    2,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1
+   ],
+   "residual_magentaish_opaque_px": 457,
+   "sha": "1a390876c7a2",
+   "old_sha_replaced": null,
+   "pass_qc": true,
+   "reasons": [],
+   "main_component_bbox": [
+    327,
+    48,
+    732,
+    1161
+   ],
+   "second_component_px": 3,
+   "edge_opaque_lrtb": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "speckle_note": "11 tiny opaque component(s) <50px (max 3px), left as-is per raw-alpha law"
+  },
+  {
+   "ib": 236,
+   "yaw_mid": 95.625,
+   "pitch_mid": -30.0,
+   "a_label": "y90 p-30",
+   "b_label": "y101.25 p-30",
+   "sheet": "proof/raw-ib/sheet-235-237/media-generation-create-one-image-exactly-2400x-0-8db99472-9ce8-48f9-91bb-02d650e591a5.webp",
+   "panel": 1,
+   "path": "assets/inbetween-raw/ib-236.png",
+   "size": [
+    800,
+    1200
+   ],
+   "fill": 0.2689,
+   "corners_alpha": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "bbox": [
+    156,
+    56,
+    800,
+    1162
+   ],
+   "margins_ltrb": [
+    156,
+    56,
+    0,
+    38
+   ],
+   "edge_touch": true,
+   "ahash16_dist_to_a": 23,
+   "ahash16_dist_to_b": 17,
+   "small_opaque_components_lt50": 7,
+   "small_component_sizes": [
+    9,
+    7,
+    1,
+    1,
+    1,
+    1,
+    1
+   ],
+   "residual_magentaish_opaque_px": 945,
+   "sha": "3e33d9d81046",
+   "old_sha_replaced": null,
+   "pass_qc": false,
+   "reasons": [
+    "seam/edge touch (figure or neighbor cape chunk crosses panel seam)"
+   ],
+   "main_component_bbox": [
+    156,
+    56,
+    592,
+    1162
+   ],
+   "second_component_px": 682,
+   "edge_opaque_lrtb": [
+    0,
+    43,
+    0,
+    0
+   ],
+   "speckle_note": "7 tiny opaque component(s) <50px (max 9px), left as-is per raw-alpha law"
+  },
+  {
+   "ib": 237,
+   "yaw_mid": 106.875,
+   "pitch_mid": -30.0,
+   "a_label": "y101.25 p-30",
+   "b_label": "y112.5 p-30",
+   "sheet": "proof/raw-ib/sheet-235-237/media-generation-create-one-image-exactly-2400x-0-8db99472-9ce8-48f9-91bb-02d650e591a5.webp",
+   "panel": 2,
+   "path": "assets/inbetween-raw/ib-237.png",
+   "size": [
+    800,
+    1200
+   ],
+   "fill": 0.3114,
+   "corners_alpha": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "bbox": [
+    0,
+    50,
+    502,
+    1162
+   ],
+   "margins_ltrb": [
+    0,
+    50,
+    298,
+    38
+   ],
+   "edge_touch": true,
+   "ahash16_dist_to_a": 107,
+   "ahash16_dist_to_b": 94,
+   "small_opaque_components_lt50": 3,
+   "small_component_sizes": [
+    1,
+    1,
+    1
+   ],
+   "residual_magentaish_opaque_px": 1170,
+   "sha": "8b55aa828f0e",
+   "old_sha_replaced": null,
+   "pass_qc": false,
+   "reasons": [
+    "seam/edge touch (figure or neighbor cape chunk crosses panel seam)"
+   ],
+   "main_component_bbox": [
+    0,
+    50,
+    502,
+    1162
+   ],
+   "second_component_px": 1,
+   "edge_opaque_lrtb": [
+    43,
+    0,
+    0,
+    0
+   ],
+   "speckle_note": "3 tiny opaque component(s) <50px (max 1px), left as-is per raw-alpha law"
+  },
+  {
+   "ib": 238,
+   "yaw_mid": 118.125,
+   "pitch_mid": -30.0,
+   "a_label": "y112.5 p-30",
+   "b_label": "y123.75 p-30",
+   "sheet": "proof/raw-ib/sheet-238-239-214regen/media-generation-create-one-image-exactly-2400x-0-9ede4f34-7096-4437-8640-33eec8fa2e4f.webp",
+   "panel": 0,
+   "path": "assets/inbetween-raw/ib-238.png",
+   "size": [
+    800,
+    1200
+   ],
+   "fill": 0.3352,
+   "corners_alpha": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "bbox": [
+    193,
+    60,
+    779,
+    1149
+   ],
+   "margins_ltrb": [
+    193,
+    60,
+    21,
+    51
+   ],
+   "edge_touch": false,
+   "ahash16_dist_to_a": 48,
+   "ahash16_dist_to_b": 40,
+   "small_opaque_components_lt50": 1,
+   "small_component_sizes": [
+    1
+   ],
+   "residual_magentaish_opaque_px": 93,
+   "sha": "d34f2d8894fd",
+   "old_sha_replaced": null,
+   "pass_qc": true,
+   "reasons": [],
+   "main_component_bbox": [
+    193,
+    60,
+    779,
+    1149
+   ],
+   "second_component_px": 1,
+   "edge_opaque_lrtb": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "speckle_note": "1 tiny opaque component(s) <50px (max 1px), left as-is per raw-alpha law"
+  },
+  {
+   "ib": 239,
+   "yaw_mid": 129.375,
+   "pitch_mid": -30.0,
+   "a_label": "y123.75 p-30",
+   "b_label": "y135 p-30",
+   "sheet": "proof/raw-ib/sheet-238-239-214regen/media-generation-create-one-image-exactly-2400x-0-9ede4f34-7096-4437-8640-33eec8fa2e4f.webp",
+   "panel": 1,
+   "path": "assets/inbetween-raw/ib-239.png",
+   "size": [
+    800,
+    1200
+   ],
+   "fill": 0.3392,
+   "corners_alpha": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "bbox": [
+    106,
+    60,
+    800,
+    1148
+   ],
+   "margins_ltrb": [
+    106,
+    60,
+    0,
+    52
+   ],
+   "edge_touch": true,
+   "ahash16_dist_to_a": 43,
+   "ahash16_dist_to_b": 54,
+   "small_opaque_components_lt50": 1,
+   "small_component_sizes": [
+    1
+   ],
+   "residual_magentaish_opaque_px": 185,
+   "sha": "23eaf3657d7d",
+   "old_sha_replaced": null,
+   "pass_qc": false,
+   "reasons": [
+    "seam/edge touch (figure or neighbor cape chunk crosses panel seam)"
+   ],
+   "main_component_bbox": [
+    106,
+    60,
+    659,
+    1148
+   ],
+   "second_component_px": 5822,
+   "edge_opaque_lrtb": [
+    0,
+    270,
+    0,
+    0
+   ],
+   "speckle_note": "1 tiny opaque component(s) <50px (max 1px), left as-is per raw-alpha law"
+  },
+  {
+   "ib": 214,
+   "yaw_mid": 208.125,
+   "pitch_mid": -15.0,
+   "a_label": "y202.5 p-15",
+   "b_label": "y213.75 p-15",
+   "sheet": "proof/raw-ib/sheet-238-239-214regen/media-generation-create-one-image-exactly-2400x-0-9ede4f34-7096-4437-8640-33eec8fa2e4f.webp",
+   "panel": 2,
+   "path": "assets/inbetween-raw/ib-214.png",
+   "size": [
+    800,
+    1200
+   ],
+   "fill": 0.3782,
+   "corners_alpha": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "bbox": [
+    0,
+    58,
+    756,
+    1148
+   ],
+   "margins_ltrb": [
+    0,
+    58,
+    44,
+    52
+   ],
+   "edge_touch": true,
+   "ahash16_dist_to_a": 78,
+   "ahash16_dist_to_b": 84,
+   "small_opaque_components_lt50": 1,
+   "small_component_sizes": [
+    1
+   ],
+   "residual_magentaish_opaque_px": 179,
+   "sha": "58d9f9dad25f",
+   "old_sha_replaced": "2f273f3d3cac",
+   "pass_qc": false,
+   "reasons": [
+    "seam/edge touch (figure or neighbor cape chunk crosses panel seam)"
+   ],
+   "main_component_bbox": [
+    0,
+    58,
+    756,
+    1148
+   ],
+   "second_component_px": 1,
+   "edge_opaque_lrtb": [
+    273,
+    0,
+    0,
+    0
+   ],
+   "speckle_note": "1 tiny opaque component(s) <50px (max 1px), left as-is per raw-alpha law"
+  },
+  {
+   "ib": 219,
+   "yaw_mid": 264.375,
+   "pitch_mid": -15.0,
+   "a_label": "y258.75 p-15",
+   "b_label": "y270 p-15",
+   "sheet": "proof/raw-ib/sheet-219-211-221regen/media-generation-create-one-image-exactly-2400x-0-f21b67a9-23b7-41ba-ae39-9305bf8ceff5.webp",
+   "panel": 0,
+   "path": "assets/inbetween-raw/ib-219.png",
+   "size": [
+    800,
+    1200
+   ],
+   "fill": 0.2656,
+   "corners_alpha": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "bbox": [
+    283,
+    57,
+    716,
+    1145
+   ],
+   "margins_ltrb": [
+    283,
+    57,
+    84,
+    55
+   ],
+   "edge_touch": false,
+   "ahash16_dist_to_a": 27,
+   "ahash16_dist_to_b": 46,
+   "small_opaque_components_lt50": 10,
+   "small_component_sizes": [
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1
+   ],
+   "residual_magentaish_opaque_px": 750,
+   "sha": "400f78d66754",
+   "old_sha_replaced": "cabde9116a44",
+   "pass_qc": true,
+   "reasons": [],
+   "main_component_bbox": [
+    283,
+    57,
+    716,
+    1145
+   ],
+   "second_component_px": 1,
+   "edge_opaque_lrtb": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "speckle_note": "10 tiny opaque component(s) <50px (max 1px), left as-is per raw-alpha law"
+  },
+  {
+   "ib": 211,
+   "yaw_mid": 174.375,
+   "pitch_mid": -15.0,
+   "a_label": "y168.75 p-15",
+   "b_label": "y180 p-15",
+   "sheet": "proof/raw-ib/sheet-219-211-221regen/media-generation-create-one-image-exactly-2400x-0-f21b67a9-23b7-41ba-ae39-9305bf8ceff5.webp",
+   "panel": 1,
+   "path": "assets/inbetween-raw/ib-211.png",
+   "size": [
+    800,
+    1200
+   ],
+   "fill": 0.4028,
+   "corners_alpha": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "bbox": [
+    45,
+    57,
+    708,
+    1145
+   ],
+   "margins_ltrb": [
+    45,
+    57,
+    92,
+    55
+   ],
+   "edge_touch": false,
+   "ahash16_dist_to_a": 1,
+   "ahash16_dist_to_b": 17,
+   "small_opaque_components_lt50": 1,
+   "small_component_sizes": [
+    1
+   ],
+   "residual_magentaish_opaque_px": 398,
+   "sha": "4c3016fffdab",
+   "old_sha_replaced": "958857648800",
+   "pass_qc": false,
+   "reasons": [
+    "near-anchor ahash16 dist 1"
+   ],
+   "main_component_bbox": [
+    45,
+    57,
+    708,
+    1145
+   ],
+   "second_component_px": 1,
+   "edge_opaque_lrtb": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "speckle_note": "1 tiny opaque component(s) <50px (max 1px), left as-is per raw-alpha law"
+  },
+  {
+   "ib": 221,
+   "yaw_mid": 286.875,
+   "pitch_mid": -15.0,
+   "a_label": "y281.25 p-15",
+   "b_label": "y292.5 p-15",
+   "sheet": "proof/raw-ib/sheet-219-211-221regen/media-generation-create-one-image-exactly-2400x-0-f21b67a9-23b7-41ba-ae39-9305bf8ceff5.webp",
+   "panel": 2,
+   "path": "assets/inbetween-raw/ib-221.png",
+   "size": [
+    800,
+    1200
+   ],
+   "fill": 0.3116,
+   "corners_alpha": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "bbox": [
+    116,
+    55,
+    593,
+    1146
+   ],
+   "margins_ltrb": [
+    116,
+    55,
+    207,
+    54
+   ],
+   "edge_touch": false,
+   "ahash16_dist_to_a": 40,
+   "ahash16_dist_to_b": 44,
+   "small_opaque_components_lt50": 3,
+   "small_component_sizes": [
+    1,
+    1,
+    1
+   ],
+   "residual_magentaish_opaque_px": 797,
+   "sha": "545454f3e0e3",
+   "old_sha_replaced": "7baddb3eb60d",
+   "pass_qc": true,
+   "reasons": [],
+   "main_component_bbox": [
+    116,
+    55,
+    593,
+    1146
+   ],
+   "second_component_px": 1,
+   "edge_opaque_lrtb": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "speckle_note": "3 tiny opaque component(s) <50px (max 1px), left as-is per raw-alpha law"
+  }
+ ],
+ "cont_regen_needed": [
+  226,
+  227,
+  236,
+  237,
+  239,
+  214,
+  211
+ ]
+}
