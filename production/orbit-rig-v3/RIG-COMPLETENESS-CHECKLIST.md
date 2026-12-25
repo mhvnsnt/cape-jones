@@ -72,3 +72,13 @@ Status: **DONE** = built+gate-passed · **OWED** = build work remaining · **VER
 - [ ] OWED Animator controls/cycles/lip-sync/hand-depth/cape/comp proven in production shot
 
 — Muse Cape (golden method lane)
+
+## J. COMPLETE RIG LANES RECOUNT (2026-12-25, complete rig lane)
+Stale OWED closed by evidence: drawn 360 keys replacing transform cells DONE (360+359 owner-approved 48fps); drone orbit DONE; binary landing DONE (no-hostage sweep remainder 0).
+Lane B systems DONE main 92d915ad: IK/FK+deformers+cape, lip-sync, onion/timing, controls, cycles polish, shot/shadow library, comp template. Production dialogue-audio proof OWED.
+Lane D libraries DONE main 392caf42: drawn extremes/hand-depth candidates VERDICT, photo comp, outfit/skin registry, cast template/audit. Sable/Roxie generation VERDICT (no approved base), cast banks OWED.
+Lane C FLA/export DONE: existing FLA nested symbols, JSFL, pivots 360 labelled, Spine export verify, Godot 4.3 master-sprite proof PASS, hires candidate gate. Adobe Animate/Spine editor NOT available: Animate verification OWED, never claimed.
+Lane A drawn pieces DONE main d41076e8: existing front reused 0 new, 7 non-front dirs 131 pieces gate PASS, per-angle expressions, occlusion proof, 8 in-between rig spots (drawn in-between pieces OWED). Likeness VERDICT owed, missing pieces flagged in manifest.
+Lane E production shot DONE main f6b7fe41: 288f/12s proof existing rig, individual verdict prep. Owner VERDICT owed.
+Remaining OWED exact: Animate open; drawn in-between rig-spot pieces; missing 8dir pieces (side cape separate, sideL brows, 3q-back variants); mouthless head base; cast banks/pivots + Sable/Roxie base; alternate outfit art; real dialogue audio lip-sync proof; owner verdicts (5 groups, individual files verdict/individual/).
+— Muse Cape (complete rig lane)
