@@ -294,3 +294,17 @@ build_banks_v6.py + render_v4.py (flat tan rectangle in proofs). All three
 fixed to exact sampled-pixel interpolation; proofs regenerated:
 expression-bank.png, expression-bank-drawn-v6.png, viseme-zoom-v6.png
 (flat-color pixel count 0, zoom verified). No flat fills behind face pieces ever.
+
+## Pupil-remnant fix (Dec 22, owner-caught, minimal redo owner-approved)
+First fix blanked whole eye boxes (2772px head) flattening outline thickness
++ purple gradients — owner rejected. REDO, owner-approved before/after proof:
+interior-only removal. Front head/figure: only true-black px inside approved
+eyes-default-blank white interior eroded 1px (head 57px inside, 0 outside).
+Directions/source40/non-front heads: pupil/remnant is a separate black
+component inside eye white — whiten only that component (20 files, 7617px
+inside, 0 outside). Outline thickness + gradients preserved. Applied to all
+non-pupil sheets/cells/directions: 144/178/266/354 re-derived from cleaned
+source40, mouth verdict + targeted-18 + pink sheets, bank-v8, expression-bank,
+level-row/contact-40. Pupil-labelled expressions keep pupils. Sheet rendering
+matches approved proof: NEAREST upscale (LANCZOS was grainy/pixely).
+See proof/pupil-remnant-fix.json + fix_pupil_remnant.py.

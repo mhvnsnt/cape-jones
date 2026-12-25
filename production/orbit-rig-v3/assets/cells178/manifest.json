@@ -37,13 +37,13 @@
  ],
  "law": "DEFAULT all-white eyes NO PUPILS; pupils expression-only; no hand-painted pupils; clean alpha no black halo",
  "counts": {
-  "source-art": 40,
-  "transform-derived:diagonal-yaw-warp": 40,
-  "transform-derived:pitch-interp": 32,
-  "transform-derived:diagonal-yaw+pitch-interp": 32,
-  "generated-drawn-key": 4,
+  "generated-drawn-key": 26,
   "transform-derived:pitch-extrapolation+diagonal-yaw": 16,
-  "transform-derived:pitch-extrapolation": 14
+  "source-art": 40,
+  "transform-derived:diagonal-yaw-warp": 33,
+  "transform-derived:pitch-interp": 32,
+  "transform-derived:diagonal-yaw+pitch-interp": 24,
+  "transform-derived:pitch-extrapolation": 7
  },
  "total": 178,
  "cells": [
@@ -86,10 +86,29 @@
    "pitch_deg": 75,
    "yaw_name": "3q-front-right",
    "diagonal": false,
-   "type": "transform-derived:pitch-extrapolation",
+   "type": "generated-drawn-key",
    "file": "assets/cells178/cells/cell-y45_0_p+75.png",
    "default_eyes": "all-white NO PUPILS",
-   "source": "warp extrapolation from p+60 cell (no source art at p+75 this yaw)"
+   "source": "image-model generated drawn key Dec22 lane drawn-keys, identity-locked to spherical-40 source cells, sheet assets/generated-drawn/drawn-keys-dec22/media-generation-create-one-animation-turnaroun-0-3e1be4e7-5b69-45cc-b5ba-dbe44cbd07fc.webp panel 1, magenta-keyed clean alpha, registered to prior cell bbox [53, 77, 746, 1085], one resample",
+   "previous_type": "transform-derived:pitch-extrapolation",
+   "drawn_key_dec22": {
+    "sheet": "assets/generated-drawn/drawn-keys-dec22/media-generation-create-one-animation-turnaroun-0-3e1be4e7-5b69-45cc-b5ba-dbe44cbd07fc.webp",
+    "panel": 1,
+    "placed_bbox": [
+     100,
+     77,
+     699,
+     1085
+    ],
+    "target_bbox": [
+     53,
+     77,
+     746,
+     1085
+    ],
+    "archived_transform": "assets/superseded-do-not-use/transform-cells-dec22/cells178/cell-y45_0_p+75.png",
+    "sha256": "08ca59045de9df23141bcedcc00196766fbf26c8721145b4ccea9209f8b3ffee"
+   }
   },
   {
    "id": "y67.5_p+75",
@@ -108,10 +127,29 @@
    "pitch_deg": 75,
    "yaw_name": "side-right",
    "diagonal": false,
-   "type": "transform-derived:pitch-extrapolation",
+   "type": "generated-drawn-key",
    "file": "assets/cells178/cells/cell-y90_0_p+75.png",
    "default_eyes": "all-white NO PUPILS",
-   "source": "warp extrapolation from p+60 cell (no source art at p+75 this yaw)"
+   "source": "image-model generated drawn key Dec22 lane drawn-keys, identity-locked to spherical-40 source cells, sheet assets/generated-drawn/drawn-keys-dec22/media-generation-create-one-animation-turnaroun-0-3e1be4e7-5b69-45cc-b5ba-dbe44cbd07fc.webp panel 2, magenta-keyed clean alpha, registered to prior cell bbox [199, 77, 599, 1085], one resample",
+   "previous_type": "transform-derived:pitch-extrapolation",
+   "drawn_key_dec22": {
+    "sheet": "assets/generated-drawn/drawn-keys-dec22/media-generation-create-one-animation-turnaroun-0-3e1be4e7-5b69-45cc-b5ba-dbe44cbd07fc.webp",
+    "panel": 2,
+    "placed_bbox": [
+     63,
+     77,
+     734,
+     1085
+    ],
+    "target_bbox": [
+     199,
+     77,
+     599,
+     1085
+    ],
+    "archived_transform": "assets/superseded-do-not-use/transform-cells-dec22/cells178/cell-y90_0_p+75.png",
+    "sha256": "c47d3c9aef075af1dffc3f41ec3e2dae4d565d206585bf68969207ad03809f4a"
+   }
   },
   {
    "id": "y112.5_p+75",
@@ -130,10 +168,29 @@
    "pitch_deg": 75,
    "yaw_name": "3q-back-right",
    "diagonal": false,
-   "type": "transform-derived:pitch-extrapolation",
+   "type": "generated-drawn-key",
    "file": "assets/cells178/cells/cell-y135_0_p+75.png",
    "default_eyes": "all-white NO PUPILS",
-   "source": "warp extrapolation from p+60 cell (no source art at p+75 this yaw)"
+   "source": "image-model generated drawn key Dec22 lane drawn-keys, identity-locked to spherical-40 source cells, sheet assets/generated-drawn/drawn-keys-dec22/media-generation-create-one-animation-turnaroun-0-3e1be4e7-5b69-45cc-b5ba-dbe44cbd07fc.webp panel 3, magenta-keyed clean alpha, registered to prior cell bbox [140, 77, 658, 1085], one resample",
+   "previous_type": "transform-derived:pitch-extrapolation",
+   "drawn_key_dec22": {
+    "sheet": "assets/generated-drawn/drawn-keys-dec22/media-generation-create-one-animation-turnaroun-0-3e1be4e7-5b69-45cc-b5ba-dbe44cbd07fc.webp",
+    "panel": 3,
+    "placed_bbox": [
+     98,
+     77,
+     699,
+     1085
+    ],
+    "target_bbox": [
+     140,
+     77,
+     658,
+     1085
+    ],
+    "archived_transform": "assets/superseded-do-not-use/transform-cells-dec22/cells178/cell-y135_0_p+75.png",
+    "sha256": "c48935c2dc24fa99927d44862116b1bb5783d3af48c3e7053b923f816abdea8c"
+   }
   },
   {
    "id": "y157.5_p+75",
@@ -152,10 +209,29 @@
    "pitch_deg": 75,
    "yaw_name": "back",
    "diagonal": false,
-   "type": "transform-derived:pitch-extrapolation",
+   "type": "generated-drawn-key",
    "file": "assets/cells178/cells/cell-y180_0_p+75.png",
    "default_eyes": "all-white NO PUPILS",
-   "source": "warp extrapolation from p+60 cell (no source art at p+75 this yaw)"
+   "source": "image-model generated drawn key Dec22 lane drawn-keys, identity-locked to spherical-40 source cells, sheet assets/generated-drawn/drawn-keys-dec22/media-generation-create-one-animation-turnaroun-0-3e1be4e7-5b69-45cc-b5ba-dbe44cbd07fc.webp panel 4, magenta-keyed clean alpha, registered to prior cell bbox [44, 77, 755, 1085], one resample",
+   "previous_type": "transform-derived:pitch-extrapolation",
+   "drawn_key_dec22": {
+    "sheet": "assets/generated-drawn/drawn-keys-dec22/media-generation-create-one-animation-turnaroun-0-3e1be4e7-5b69-45cc-b5ba-dbe44cbd07fc.webp",
+    "panel": 4,
+    "placed_bbox": [
+     86,
+     77,
+     711,
+     1085
+    ],
+    "target_bbox": [
+     44,
+     77,
+     755,
+     1085
+    ],
+    "archived_transform": "assets/superseded-do-not-use/transform-cells-dec22/cells178/cell-y180_0_p+75.png",
+    "sha256": "14d9066123e1c154301c8c38df4276aadc0b0a8b3e6aea02afed08ec20976c35"
+   }
   },
   {
    "id": "y202.5_p+75",
@@ -174,10 +250,29 @@
    "pitch_deg": 75,
    "yaw_name": "3q-back-left",
    "diagonal": false,
-   "type": "transform-derived:pitch-extrapolation",
+   "type": "generated-drawn-key",
    "file": "assets/cells178/cells/cell-y225_0_p+75.png",
    "default_eyes": "all-white NO PUPILS",
-   "source": "warp extrapolation from p+60 cell (no source art at p+75 this yaw)"
+   "source": "image-model generated drawn key Dec22 lane drawn-keys, identity-locked to spherical-40 source cells, sheet assets/generated-drawn/drawn-keys-dec22/media-generation-create-one-animation-turnaroun-0-3e1be4e7-5b69-45cc-b5ba-dbe44cbd07fc.webp panel 5, magenta-keyed clean alpha, registered to prior cell bbox [140, 77, 658, 1085], one resample",
+   "previous_type": "transform-derived:pitch-extrapolation",
+   "drawn_key_dec22": {
+    "sheet": "assets/generated-drawn/drawn-keys-dec22/media-generation-create-one-animation-turnaroun-0-3e1be4e7-5b69-45cc-b5ba-dbe44cbd07fc.webp",
+    "panel": 5,
+    "placed_bbox": [
+     19,
+     136,
+     778,
+     1025
+    ],
+    "target_bbox": [
+     140,
+     77,
+     658,
+     1085
+    ],
+    "archived_transform": "assets/superseded-do-not-use/transform-cells-dec22/cells178/cell-y225_0_p+75.png",
+    "sha256": "6da337d9687d968153f4bd7701ff34355bc00e8aacb1d6974a77d80ba705c718"
+   }
   },
   {
    "id": "y247.5_p+75",
@@ -196,10 +291,29 @@
    "pitch_deg": 75,
    "yaw_name": "side-left",
    "diagonal": false,
-   "type": "transform-derived:pitch-extrapolation",
+   "type": "generated-drawn-key",
    "file": "assets/cells178/cells/cell-y270_0_p+75.png",
    "default_eyes": "all-white NO PUPILS",
-   "source": "warp extrapolation from p+60 cell (no source art at p+75 this yaw)"
+   "source": "image-model generated drawn key Dec22 lane drawn-keys, identity-locked to spherical-40 source cells, sheet assets/generated-drawn/drawn-keys-dec22/media-generation-create-one-animation-turnaroun-0-3e1be4e7-5b69-45cc-b5ba-dbe44cbd07fc.webp panel 6, magenta-keyed clean alpha, registered to prior cell bbox [199, 77, 599, 1085], one resample",
+   "previous_type": "transform-derived:pitch-extrapolation",
+   "drawn_key_dec22": {
+    "sheet": "assets/generated-drawn/drawn-keys-dec22/media-generation-create-one-animation-turnaroun-0-3e1be4e7-5b69-45cc-b5ba-dbe44cbd07fc.webp",
+    "panel": 6,
+    "placed_bbox": [
+     29,
+     77,
+     768,
+     1085
+    ],
+    "target_bbox": [
+     199,
+     77,
+     599,
+     1085
+    ],
+    "archived_transform": "assets/superseded-do-not-use/transform-cells-dec22/cells178/cell-y270_0_p+75.png",
+    "sha256": "0541f0561b5049e9c2a0e47d4e249d14ffe133beb0222b36ad9cd090fbe14153"
+   }
   },
   {
    "id": "y292.5_p+75",
@@ -218,10 +332,29 @@
    "pitch_deg": 75,
    "yaw_name": "3q-front-left",
    "diagonal": false,
-   "type": "transform-derived:pitch-extrapolation",
+   "type": "generated-drawn-key",
    "file": "assets/cells178/cells/cell-y315_0_p+75.png",
    "default_eyes": "all-white NO PUPILS",
-   "source": "warp extrapolation from p+60 cell (no source art at p+75 this yaw)"
+   "source": "image-model generated drawn key Dec22 lane drawn-keys, identity-locked to spherical-40 source cells, sheet assets/generated-drawn/drawn-keys-dec22/media-generation-create-one-animation-turnaroun-0-3e1be4e7-5b69-45cc-b5ba-dbe44cbd07fc.webp panel 7, magenta-keyed clean alpha, registered to prior cell bbox [53, 77, 746, 1085], one resample",
+   "previous_type": "transform-derived:pitch-extrapolation",
+   "drawn_key_dec22": {
+    "sheet": "assets/generated-drawn/drawn-keys-dec22/media-generation-create-one-animation-turnaroun-0-3e1be4e7-5b69-45cc-b5ba-dbe44cbd07fc.webp",
+    "panel": 7,
+    "placed_bbox": [
+     68,
+     77,
+     731,
+     1085
+    ],
+    "target_bbox": [
+     53,
+     77,
+     746,
+     1085
+    ],
+    "archived_transform": "assets/superseded-do-not-use/transform-cells-dec22/cells178/cell-y315_0_p+75.png",
+    "sha256": "738228a171f884c6382ad58431a262db04a6e21f1cbe3f50cbb8a8d4adf7da4e"
+   }
   },
   {
    "id": "y337.5_p+75",
@@ -427,10 +560,29 @@
    "pitch_deg": 45,
    "yaw_name": "diag-front-to-3q-front-right",
    "diagonal": true,
-   "type": "transform-derived:diagonal-yaw+pitch-interp",
+   "type": "generated-drawn-key",
    "file": "assets/cells178/cells/cell-y022_5-p+45.png",
    "default_eyes": "all-white NO PUPILS",
-   "source": "interpolation between real neighbouring source cells"
+   "source": "image-model generated drawn key Dec22 lane drawn-keys, identity-locked to spherical-40 source cells, sheet assets/generated-drawn/drawn-keys-dec22/media-generation-create-one-animation-turnaroun-0-108da4fb-1f06-4f64-aab3-b6f3ca3ace4a.webp panel 0, magenta-keyed clean alpha, registered to prior cell bbox [71, 208, 757, 1146], one resample",
+   "previous_type": "transform-derived:diagonal-yaw+pitch-interp",
+   "drawn_key_dec22": {
+    "sheet": "assets/generated-drawn/drawn-keys-dec22/media-generation-create-one-animation-turnaroun-0-108da4fb-1f06-4f64-aab3-b6f3ca3ace4a.webp",
+    "panel": 0,
+    "placed_bbox": [
+     126,
+     208,
+     701,
+     1146
+    ],
+    "target_bbox": [
+     71,
+     208,
+     757,
+     1146
+    ],
+    "archived_transform": "assets/superseded-do-not-use/transform-cells-dec22/cells178/cell-y022_5-p+45.png",
+    "sha256": "6f628deea1513b6b85783ed4de8d1aa52b157e72a837ed786d304e0c1f0b0be5"
+   }
   },
   {
    "id": "y45.0_p+45",
@@ -449,10 +601,29 @@
    "pitch_deg": 45,
    "yaw_name": "diag-3q-front-right-to-side-right",
    "diagonal": true,
-   "type": "transform-derived:diagonal-yaw+pitch-interp",
+   "type": "generated-drawn-key",
    "file": "assets/cells178/cells/cell-y067_5-p+45.png",
    "default_eyes": "all-white NO PUPILS",
-   "source": "interpolation between real neighbouring source cells"
+   "source": "image-model generated drawn key Dec22 lane drawn-keys, identity-locked to spherical-40 source cells, sheet assets/generated-drawn/drawn-keys-dec22/media-generation-create-one-animation-turnaroun-0-108da4fb-1f06-4f64-aab3-b6f3ca3ace4a.webp panel 1, magenta-keyed clean alpha, registered to prior cell bbox [96, 60, 724, 1146], one resample",
+   "previous_type": "transform-derived:diagonal-yaw+pitch-interp",
+   "drawn_key_dec22": {
+    "sheet": "assets/generated-drawn/drawn-keys-dec22/media-generation-create-one-animation-turnaroun-0-108da4fb-1f06-4f64-aab3-b6f3ca3ace4a.webp",
+    "panel": 1,
+    "placed_bbox": [
+     72,
+     60,
+     746,
+     1146
+    ],
+    "target_bbox": [
+     96,
+     60,
+     724,
+     1146
+    ],
+    "archived_transform": "assets/superseded-do-not-use/transform-cells-dec22/cells178/cell-y067_5-p+45.png",
+    "sha256": "e7e9b8b7b9890790da767ed7a8d79ebf445e58bfda746eeb65f64beb7c581252"
+   }
   },
   {
    "id": "y90.0_p+45",
@@ -559,10 +730,29 @@
    "pitch_deg": 45,
    "yaw_name": "diag-side-left-to-3q-front-left",
    "diagonal": true,
-   "type": "transform-derived:diagonal-yaw+pitch-interp",
+   "type": "generated-drawn-key",
    "file": "assets/cells178/cells/cell-y292_5-p+45.png",
    "default_eyes": "all-white NO PUPILS",
-   "source": "interpolation between real neighbouring source cells"
+   "source": "image-model generated drawn key Dec22 lane drawn-keys, identity-locked to spherical-40 source cells, sheet assets/generated-drawn/drawn-keys-dec22/media-generation-create-one-animation-turnaroun-0-108da4fb-1f06-4f64-aab3-b6f3ca3ace4a.webp panel 2, magenta-keyed clean alpha, registered to prior cell bbox [238, 60, 589, 1146], one resample",
+   "previous_type": "transform-derived:diagonal-yaw+pitch-interp",
+   "drawn_key_dec22": {
+    "sheet": "assets/generated-drawn/drawn-keys-dec22/media-generation-create-one-animation-turnaroun-0-108da4fb-1f06-4f64-aab3-b6f3ca3ace4a.webp",
+    "panel": 2,
+    "placed_bbox": [
+     77,
+     60,
+     749,
+     1146
+    ],
+    "target_bbox": [
+     238,
+     60,
+     589,
+     1146
+    ],
+    "archived_transform": "assets/superseded-do-not-use/transform-cells-dec22/cells178/cell-y292_5-p+45.png",
+    "sha256": "eeabf1692e0033b4e768665cabb47057bd546f64a5c409efbb53afa9ddeaf849"
+   }
   },
   {
    "id": "y315.0_p+45",
@@ -581,10 +771,29 @@
    "pitch_deg": 45,
    "yaw_name": "diag-3q-front-left-to-front",
    "diagonal": true,
-   "type": "transform-derived:diagonal-yaw+pitch-interp",
+   "type": "generated-drawn-key",
    "file": "assets/cells178/cells/cell-y337_5-p+45.png",
    "default_eyes": "all-white NO PUPILS",
-   "source": "interpolation between real neighbouring source cells"
+   "source": "image-model generated drawn key Dec22 lane drawn-keys, identity-locked to spherical-40 source cells, sheet assets/generated-drawn/drawn-keys-dec22/media-generation-create-one-animation-turnaroun-0-108da4fb-1f06-4f64-aab3-b6f3ca3ace4a.webp panel 3, magenta-keyed clean alpha, registered to prior cell bbox [97, 60, 725, 1146], one resample",
+   "previous_type": "transform-derived:diagonal-yaw+pitch-interp",
+   "drawn_key_dec22": {
+    "sheet": "assets/generated-drawn/drawn-keys-dec22/media-generation-create-one-animation-turnaroun-0-108da4fb-1f06-4f64-aab3-b6f3ca3ace4a.webp",
+    "panel": 3,
+    "placed_bbox": [
+     75,
+     60,
+     746,
+     1146
+    ],
+    "target_bbox": [
+     97,
+     60,
+     725,
+     1146
+    ],
+    "archived_transform": "assets/superseded-do-not-use/transform-cells-dec22/cells178/cell-y337_5-p+45.png",
+    "sha256": "75e5513fc914d9fe5cd4cb9fd831f4e5f55eeb065a07f6611fa918ae144712c4"
+   }
   },
   {
    "id": "y0.0_p+30",
@@ -955,10 +1164,29 @@
    "pitch_deg": 0,
    "yaw_name": "diag-front-to-3q-front-right",
    "diagonal": true,
-   "type": "transform-derived:diagonal-yaw-warp",
+   "type": "generated-drawn-key",
    "file": "assets/cells178/cells/cell-y022_5-p+00.png",
    "default_eyes": "all-white NO PUPILS",
-   "source": "interpolation between real neighbouring source cells"
+   "source": "image-model generated drawn key Dec22 lane drawn-keys, identity-locked to spherical-40 source cells, sheet assets/generated-drawn/drawn-keys-dec22/media-generation-create-one-animation-turnaroun-0-dd70db3b-9b96-4fda-b630-b91ce4f93508.webp panel 0, magenta-keyed clean alpha, registered to prior cell bbox [174, 48, 640, 1167], one resample",
+   "previous_type": "transform-derived:diagonal-yaw-warp",
+   "drawn_key_dec22": {
+    "sheet": "assets/generated-drawn/drawn-keys-dec22/media-generation-create-one-animation-turnaroun-0-dd70db3b-9b96-4fda-b630-b91ce4f93508.webp",
+    "panel": 0,
+    "placed_bbox": [
+     166,
+     48,
+     648,
+     1167
+    ],
+    "target_bbox": [
+     174,
+     48,
+     640,
+     1167
+    ],
+    "archived_transform": "assets/superseded-do-not-use/transform-cells-dec22/cells178/cell-y022_5-p+00.png",
+    "sha256": "599ee8521309332a37adb0fcb0cb282d053f193a1df00fab7ebc1d1ee98dfa3d"
+   }
   },
   {
    "id": "y45.0_p+0",
@@ -999,10 +1227,29 @@
    "pitch_deg": 0,
    "yaw_name": "diag-side-right-to-3q-back-right",
    "diagonal": true,
-   "type": "transform-derived:diagonal-yaw-warp",
+   "type": "generated-drawn-key",
    "file": "assets/cells178/cells/cell-y112_5-p+00.png",
    "default_eyes": "all-white NO PUPILS",
-   "source": "interpolation between real neighbouring source cells"
+   "source": "image-model generated drawn key Dec22 lane drawn-keys, identity-locked to spherical-40 source cells, sheet assets/generated-drawn/drawn-keys-dec22/media-generation-create-one-animation-turnaroun-0-dd70db3b-9b96-4fda-b630-b91ce4f93508.webp panel 2, magenta-keyed clean alpha, registered to prior cell bbox [278, 48, 548, 1167], one resample",
+   "previous_type": "transform-derived:diagonal-yaw-warp",
+   "drawn_key_dec22": {
+    "sheet": "assets/generated-drawn/drawn-keys-dec22/media-generation-create-one-animation-turnaroun-0-dd70db3b-9b96-4fda-b630-b91ce4f93508.webp",
+    "panel": 2,
+    "placed_bbox": [
+     226,
+     48,
+     599,
+     1167
+    ],
+    "target_bbox": [
+     278,
+     48,
+     548,
+     1167
+    ],
+    "archived_transform": "assets/superseded-do-not-use/transform-cells-dec22/cells178/cell-y112_5-p+00.png",
+    "sha256": "5548df11b01a6f97c5b9fa8ea5134c35bd32f7e2055cdf3bed87b6ce5cb40677"
+   }
   },
   {
    "id": "y135.0_p+0",
@@ -1021,10 +1268,29 @@
    "pitch_deg": 0,
    "yaw_name": "diag-3q-back-right-to-back",
    "diagonal": true,
-   "type": "transform-derived:diagonal-yaw-warp",
+   "type": "generated-drawn-key",
    "file": "assets/cells178/cells/cell-y157_5-p+00.png",
    "default_eyes": "all-white NO PUPILS",
-   "source": "interpolation between real neighbouring source cells"
+   "source": "image-model generated drawn key Dec22 lane drawn-keys, identity-locked to spherical-40 source cells, sheet assets/generated-drawn/drawn-keys-dec22/media-generation-create-one-animation-turnaroun-0-dd70db3b-9b96-4fda-b630-b91ce4f93508.webp panel 3, magenta-keyed clean alpha, registered to prior cell bbox [195, 48, 623, 1167], one resample",
+   "previous_type": "transform-derived:diagonal-yaw-warp",
+   "drawn_key_dec22": {
+    "sheet": "assets/generated-drawn/drawn-keys-dec22/media-generation-create-one-animation-turnaroun-0-dd70db3b-9b96-4fda-b630-b91ce4f93508.webp",
+    "panel": 3,
+    "placed_bbox": [
+     182,
+     48,
+     634,
+     1167
+    ],
+    "target_bbox": [
+     195,
+     48,
+     623,
+     1167
+    ],
+    "archived_transform": "assets/superseded-do-not-use/transform-cells-dec22/cells178/cell-y157_5-p+00.png",
+    "sha256": "92bfcc6120f5653f94ca8ce5be68ed61e01ac4093ff93de6220428908e78de3b"
+   }
   },
   {
    "id": "y180.0_p+0",
@@ -1043,10 +1309,29 @@
    "pitch_deg": 0,
    "yaw_name": "diag-back-to-3q-back-left",
    "diagonal": true,
-   "type": "transform-derived:diagonal-yaw-warp",
+   "type": "generated-drawn-key",
    "file": "assets/cells178/cells/cell-y202_5-p+00.png",
    "default_eyes": "all-white NO PUPILS",
-   "source": "interpolation between real neighbouring source cells"
+   "source": "image-model generated drawn key Dec22 lane drawn-keys, identity-locked to spherical-40 source cells, sheet assets/generated-drawn/drawn-keys-dec22/media-generation-create-one-animation-turnaroun-0-dd70db3b-9b96-4fda-b630-b91ce4f93508.webp panel 4, magenta-keyed clean alpha, registered to prior cell bbox [206, 48, 624, 1167], one resample",
+   "previous_type": "transform-derived:diagonal-yaw-warp",
+   "drawn_key_dec22": {
+    "sheet": "assets/generated-drawn/drawn-keys-dec22/media-generation-create-one-animation-turnaroun-0-dd70db3b-9b96-4fda-b630-b91ce4f93508.webp",
+    "panel": 4,
+    "placed_bbox": [
+     187,
+     48,
+     642,
+     1167
+    ],
+    "target_bbox": [
+     206,
+     48,
+     624,
+     1167
+    ],
+    "archived_transform": "assets/superseded-do-not-use/transform-cells-dec22/cells178/cell-y202_5-p+00.png",
+    "sha256": "ef7012387e46adcdf9c2ea069b27c1435de0ea4f897c9ab600c9af7e9a69b852"
+   }
   },
   {
    "id": "y225.0_p+0",
@@ -1065,10 +1350,29 @@
    "pitch_deg": 0,
    "yaw_name": "diag-3q-back-left-to-side-left",
    "diagonal": true,
-   "type": "transform-derived:diagonal-yaw-warp",
+   "type": "generated-drawn-key",
    "file": "assets/cells178/cells/cell-y247_5-p+00.png",
    "default_eyes": "all-white NO PUPILS",
-   "source": "interpolation between real neighbouring source cells"
+   "source": "image-model generated drawn key Dec22 lane drawn-keys, identity-locked to spherical-40 source cells, sheet assets/generated-drawn/drawn-keys-dec22/media-generation-create-one-animation-turnaroun-0-dd70db3b-9b96-4fda-b630-b91ce4f93508.webp panel 5, magenta-keyed clean alpha, registered to prior cell bbox [200, 48, 619, 1167], one resample",
+   "previous_type": "transform-derived:diagonal-yaw-warp",
+   "drawn_key_dec22": {
+    "sheet": "assets/generated-drawn/drawn-keys-dec22/media-generation-create-one-animation-turnaroun-0-dd70db3b-9b96-4fda-b630-b91ce4f93508.webp",
+    "panel": 5,
+    "placed_bbox": [
+     180,
+     48,
+     638,
+     1167
+    ],
+    "target_bbox": [
+     200,
+     48,
+     619,
+     1167
+    ],
+    "archived_transform": "assets/superseded-do-not-use/transform-cells-dec22/cells178/cell-y247_5-p+00.png",
+    "sha256": "f50e6fe84e09b6cb6c841af4ee69da28583a8b870096b635183deeb6438957b7"
+   }
   },
   {
    "id": "y270.0_p+0",
@@ -1087,10 +1391,29 @@
    "pitch_deg": 0,
    "yaw_name": "diag-side-left-to-3q-front-left",
    "diagonal": true,
-   "type": "transform-derived:diagonal-yaw-warp",
+   "type": "generated-drawn-key",
    "file": "assets/cells178/cells/cell-y292_5-p+00.png",
    "default_eyes": "all-white NO PUPILS",
-   "source": "interpolation between real neighbouring source cells"
+   "source": "image-model generated drawn key Dec22 lane drawn-keys, identity-locked to spherical-40 source cells, sheet assets/generated-drawn/drawn-keys-dec22/media-generation-create-one-animation-turnaroun-0-dd70db3b-9b96-4fda-b630-b91ce4f93508.webp panel 6, magenta-keyed clean alpha, registered to prior cell bbox [278, 48, 540, 1167], one resample",
+   "previous_type": "transform-derived:diagonal-yaw-warp",
+   "drawn_key_dec22": {
+    "sheet": "assets/generated-drawn/drawn-keys-dec22/media-generation-create-one-animation-turnaroun-0-dd70db3b-9b96-4fda-b630-b91ce4f93508.webp",
+    "panel": 6,
+    "placed_bbox": [
+     266,
+     48,
+     552,
+     1167
+    ],
+    "target_bbox": [
+     278,
+     48,
+     540,
+     1167
+    ],
+    "archived_transform": "assets/superseded-do-not-use/transform-cells-dec22/cells178/cell-y292_5-p+00.png",
+    "sha256": "48cc4895e7107f7f8a9123156dd4e2fa66dc4d9be9bed148968eba2494430d3d"
+   }
   },
   {
    "id": "y315.0_p+0",
@@ -1109,10 +1432,29 @@
    "pitch_deg": 0,
    "yaw_name": "diag-3q-front-left-to-front",
    "diagonal": true,
-   "type": "transform-derived:diagonal-yaw-warp",
+   "type": "generated-drawn-key",
    "file": "assets/cells178/cells/cell-y337_5-p+00.png",
    "default_eyes": "all-white NO PUPILS",
-   "source": "interpolation between real neighbouring source cells"
+   "source": "image-model generated drawn key Dec22 lane drawn-keys, identity-locked to spherical-40 source cells, sheet assets/generated-drawn/drawn-keys-dec22/media-generation-create-one-animation-turnaroun-0-dd70db3b-9b96-4fda-b630-b91ce4f93508.webp panel 7, magenta-keyed clean alpha, registered to prior cell bbox [208, 48, 613, 1167], one resample",
+   "previous_type": "transform-derived:diagonal-yaw-warp",
+   "drawn_key_dec22": {
+    "sheet": "assets/generated-drawn/drawn-keys-dec22/media-generation-create-one-animation-turnaroun-0-dd70db3b-9b96-4fda-b630-b91ce4f93508.webp",
+    "panel": 7,
+    "placed_bbox": [
+     187,
+     48,
+     633,
+     1167
+    ],
+    "target_bbox": [
+     208,
+     48,
+     613,
+     1167
+    ],
+    "archived_transform": "assets/superseded-do-not-use/transform-cells-dec22/cells178/cell-y337_5-p+00.png",
+    "sha256": "f7ccb5fe6d983445c9830c85ee54ace1b6cefe4ce730f26e6ffb87e4c73b6e11"
+   }
   },
   {
    "id": "y0.0_p-15",
@@ -1483,10 +1825,29 @@
    "pitch_deg": -45,
    "yaw_name": "diag-front-to-3q-front-right",
    "diagonal": true,
-   "type": "transform-derived:diagonal-yaw+pitch-interp",
+   "type": "generated-drawn-key",
    "file": "assets/cells178/cells/cell-y022_5-p-45.png",
    "default_eyes": "all-white NO PUPILS",
-   "source": "interpolation between real neighbouring source cells"
+   "source": "image-model generated drawn key Dec22 lane drawn-keys, identity-locked to spherical-40 source cells, sheet assets/generated-drawn/drawn-keys-dec22/media-generation-create-one-animation-turnaroun-0-108da4fb-1f06-4f64-aab3-b6f3ca3ace4a.webp panel 4, magenta-keyed clean alpha, registered to prior cell bbox [96, 60, 722, 1146], one resample",
+   "previous_type": "transform-derived:diagonal-yaw+pitch-interp",
+   "drawn_key_dec22": {
+    "sheet": "assets/generated-drawn/drawn-keys-dec22/media-generation-create-one-animation-turnaroun-0-108da4fb-1f06-4f64-aab3-b6f3ca3ace4a.webp",
+    "panel": 4,
+    "placed_bbox": [
+     68,
+     60,
+     748,
+     1146
+    ],
+    "target_bbox": [
+     96,
+     60,
+     722,
+     1146
+    ],
+    "archived_transform": "assets/superseded-do-not-use/transform-cells-dec22/cells178/cell-y022_5-p-45.png",
+    "sha256": "b84e3c1b767a3b6bdf1418595b814867cb3abccdfef5ea54ad2919688cc06cce"
+   }
   },
   {
    "id": "y45.0_p-45",
@@ -1505,10 +1866,29 @@
    "pitch_deg": -45,
    "yaw_name": "diag-3q-front-right-to-side-right",
    "diagonal": true,
-   "type": "transform-derived:diagonal-yaw+pitch-interp",
+   "type": "generated-drawn-key",
    "file": "assets/cells178/cells/cell-y067_5-p-45.png",
    "default_eyes": "all-white NO PUPILS",
-   "source": "interpolation between real neighbouring source cells"
+   "source": "image-model generated drawn key Dec22 lane drawn-keys, identity-locked to spherical-40 source cells, sheet assets/generated-drawn/drawn-keys-dec22/media-generation-create-one-animation-turnaroun-0-108da4fb-1f06-4f64-aab3-b6f3ca3ace4a.webp panel 5, magenta-keyed clean alpha, registered to prior cell bbox [121, 60, 693, 1146], one resample",
+   "previous_type": "transform-derived:diagonal-yaw+pitch-interp",
+   "drawn_key_dec22": {
+    "sheet": "assets/generated-drawn/drawn-keys-dec22/media-generation-create-one-animation-turnaroun-0-108da4fb-1f06-4f64-aab3-b6f3ca3ace4a.webp",
+    "panel": 5,
+    "placed_bbox": [
+     28,
+     60,
+     785,
+     1146
+    ],
+    "target_bbox": [
+     121,
+     60,
+     693,
+     1146
+    ],
+    "archived_transform": "assets/superseded-do-not-use/transform-cells-dec22/cells178/cell-y067_5-p-45.png",
+    "sha256": "6bf3603f004ef50bdcb1803ef3b67548ea17617ce77bb2c88857f101b0a7130d"
+   }
   },
   {
    "id": "y90.0_p-45",
@@ -1615,10 +1995,29 @@
    "pitch_deg": -45,
    "yaw_name": "diag-side-left-to-3q-front-left",
    "diagonal": true,
-   "type": "transform-derived:diagonal-yaw+pitch-interp",
+   "type": "generated-drawn-key",
    "file": "assets/cells178/cells/cell-y292_5-p-45.png",
    "default_eyes": "all-white NO PUPILS",
-   "source": "interpolation between real neighbouring source cells"
+   "source": "image-model generated drawn key Dec22 lane drawn-keys, identity-locked to spherical-40 source cells, sheet assets/generated-drawn/drawn-keys-dec22/media-generation-create-one-animation-turnaroun-0-108da4fb-1f06-4f64-aab3-b6f3ca3ace4a.webp panel 6, magenta-keyed clean alpha, registered to prior cell bbox [220, 60, 593, 1146], one resample",
+   "previous_type": "transform-derived:diagonal-yaw+pitch-interp",
+   "drawn_key_dec22": {
+    "sheet": "assets/generated-drawn/drawn-keys-dec22/media-generation-create-one-animation-turnaroun-0-108da4fb-1f06-4f64-aab3-b6f3ca3ace4a.webp",
+    "panel": 6,
+    "placed_bbox": [
+     26,
+     61,
+     785,
+     1144
+    ],
+    "target_bbox": [
+     220,
+     60,
+     593,
+     1146
+    ],
+    "archived_transform": "assets/superseded-do-not-use/transform-cells-dec22/cells178/cell-y292_5-p-45.png",
+    "sha256": "090b9f68017a4cf765a110ec6f4a6038d1b64d8eb389287ffa6d41efd0b713bd"
+   }
   },
   {
    "id": "y315.0_p-45",
@@ -1637,10 +2036,29 @@
    "pitch_deg": -45,
    "yaw_name": "diag-3q-front-left-to-front",
    "diagonal": true,
-   "type": "transform-derived:diagonal-yaw+pitch-interp",
+   "type": "generated-drawn-key",
    "file": "assets/cells178/cells/cell-y337_5-p-45.png",
    "default_eyes": "all-white NO PUPILS",
-   "source": "interpolation between real neighbouring source cells"
+   "source": "image-model generated drawn key Dec22 lane drawn-keys, identity-locked to spherical-40 source cells, sheet assets/generated-drawn/drawn-keys-dec22/media-generation-create-one-animation-turnaroun-0-108da4fb-1f06-4f64-aab3-b6f3ca3ace4a.webp panel 7, magenta-keyed clean alpha, registered to prior cell bbox [125, 60, 689, 1146], one resample",
+   "previous_type": "transform-derived:diagonal-yaw+pitch-interp",
+   "drawn_key_dec22": {
+    "sheet": "assets/generated-drawn/drawn-keys-dec22/media-generation-create-one-animation-turnaroun-0-108da4fb-1f06-4f64-aab3-b6f3ca3ace4a.webp",
+    "panel": 7,
+    "placed_bbox": [
+     69,
+     60,
+     744,
+     1146
+    ],
+    "target_bbox": [
+     125,
+     60,
+     689,
+     1146
+    ],
+    "archived_transform": "assets/superseded-do-not-use/transform-cells-dec22/cells178/cell-y337_5-p-45.png",
+    "sha256": "372c46a4927aa395df0ec1db45caaeabaafcf5fb5f4cbba6acc39f2f9b87d9d4"
+   }
   },
   {
    "id": "y0.0_p-60",
@@ -2005,5 +2423,10 @@
    "default_eyes": "all-white NO PUPILS",
    "source": "image-model generated drawn bottom-up, identity-locked, magenta-keyed clean alpha"
   }
- ]
+ ],
+ "drawn_keys_dec22": {
+  "lane": "drawn-keys",
+  "replaced_this_grid": 22,
+  "note": "diagonal level (excl y67.5 rejected eye lens), pitch+75 main yaw, pitch+-45 front diagonals; pitch-75 main yaw OWED (gen overload, not retried). \u2014 Muse Cape"
+ }
 }

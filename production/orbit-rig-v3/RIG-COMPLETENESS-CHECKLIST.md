@@ -61,23 +61,4 @@ Status: **DONE** = built+gate-passed · **OWED** = build work remaining · **VER
 - [x] DONE Held-pose/abrupt swap capability (frame labels + snap easing); mixed-media comp spec
 - [ ] OWED Smear/impact frames depth, live-action/photo background comp integration, deliberate off-model extremes library
 
-## I. Mob Psycho 100 influence (owner-added Dec 24 — MOB-PSYCHO-INSPIRATION-DEC24.md)
-- [x] DONE Inspiration study: Bones/staff/methods, spiral-orbit camera, effects, sources; sixth influence in docs/influences/INFLUENCES-STUDY.md §5b
-- [ ] OWED Solidity-under-rotation neighbor-strip criterion explicit in gate docs; spiral-arc foreshortening trick keys; ragged-line emotion overlay ladder (verdict first)
-- [ ] OWED Drone path choreography standard: swept-camera spiral, obstruction/impact beat, all-360 frame manifest (video lane owns current cut)
-- [ ] OWED Effects bank: attachable aura + scribble arcs, impact-frame set, geometric debris cycle, paint-on-glass/sand mixed-media kit, smear depth + restraint/eruption timing preset
-- [ ] OWED Comp: layered-2D parallax zoom preset, holographic spirit preset (comp only, palette lock stands); IS-standard/gate item wording = owner verdict
-
 — Muse Cape
-
-## J. Ranked inspiration production system (owner 2026-12-24 — INSPIRATION-PRODUCTION-SYSTEM-DEC24.md)
-Tiers: TOP Mob Psycho (§I done); NEXT Dragon Ball Z / Demon Slayer / One Piece; secondary Paprika / Spider-Verse. Hit Monkey/Samurai Jack/Primal explicitly NOT Cape tiers (owner 2026-12-24, The Bastard lane).
-- [x] DONE Study + sources + held/not-held inventory; tiers wired into docs/influences/INFLUENCES-STUDY.md §8
-- [ ] OWED DBZ: attachable aura layer (never baked) + charge/hold timing preset (body held, effects/debris/micro-push) + muted-env/saturated-effect comp contrast rule; grade trick keys vs DBZ foreshortening extremes
-- [ ] OWED Demon Slayer: drawn-Cape-in-3D/layered-environment scene rule (seam hidden by shadow/value, quick contacts), previs-in-environment test before finalizing shots, comp lighting/bloom/haze/DOF named stages, drawn element-effects bank (water/fire/wind)
-- [ ] OWED One Piece: animated-zoom standard (step/redraw through cells, never scale one cell — drone video), brush line-finish comp pass (masters untouched), storyboard-difficulty budget, smear-limb speed sets
-- [ ] OWED Paprika: per-cut comp instruction sheet before comp, match-cut identity carries across pitch changes, declared-only dream-distortion preset
-- [ ] OWED Spider-Verse: on-twos/stepping/no-motion-blur timing preset for cycles+video, smear/impact 1–2 frame rule, optional hatch/halftone shadow comp preset (palette lock stands)
-All §J items OWED until proof + owner verdict; identity/palette/approved masters unchanged.
-
-— Muse Cape (inspiration tiers lane)
