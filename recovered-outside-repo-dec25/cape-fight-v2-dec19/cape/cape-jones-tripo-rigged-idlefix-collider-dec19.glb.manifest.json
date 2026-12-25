@@ -1,0 +1,19 @@
+{
+  "original": "cape-jones-tripo-rigged-idlefix-collider-dec19.glb",
+  "size": 46908280,
+  "sha256": "611448913a79753e4aab05871f6f08446ff51578c524593d61f22c146a599d60",
+  "chunk_bytes": 25000000,
+  "parts": [
+    {
+      "file": "cape-jones-tripo-rigged-idlefix-collider-dec19.glb.part00",
+      "size": 25000000,
+      "sha256": "ffb395b4bbe8a0b7727b7b40cd1f353e851b0cb7b4cd1ccd92985a86c0bb95a9"
+    },
+    {
+      "file": "cape-jones-tripo-rigged-idlefix-collider-dec19.glb.part01",
+      "size": 21908280,
+      "sha256": "2d8455e749b9fab83e2e923ece66ac9a1fed17446473672aef8984add08c6e6c"
+    }
+  ],
+  "reassemble": "cat cape-jones-tripo-rigged-idlefix-collider-dec19.glb.part* > cape-jones-tripo-rigged-idlefix-collider-dec19.glb"
+}

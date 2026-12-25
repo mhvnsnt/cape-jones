@@ -1,0 +1,441 @@
+stance_jin 128 src frames
+stance_asa 550 src frames
+taunt_jin393 71 src frames
+jab_jin302 39 src frames
+cross_ste358 42 src frames
+body_pau321 58 src frames
+kick_law335 64 src frames
+block_common312 30 src frames
+recoil_common310 35 src frames
+recoil_common750 30 src frames
+0 stance_jin neutral 0.2 
+1 stance_jin neutral 0.217 
+2 stance_jin neutral 0.234 
+3 stance_jin neutral 0.251 
+4 stance_jin neutral 0.268 
+5 stance_jin neutral 0.285 
+6 stance_jin neutral 0.302 
+7 stance_jin neutral 0.319 
+8 stance_jin neutral 0.336 
+9 stance_jin neutral 0.353 
+10 stance_jin neutral 0.37 
+11 stance_jin neutral 0.387 
+12 stance_jin neutral 0.404 
+13 stance_jin neutral 0.421 
+14 stance_jin neutral 0.438 
+15 stance_jin neutral 0.455 
+16 taunt_jin393 neutral 0.472 
+17 taunt_jin393 neutral 0.489 
+18 taunt_jin393 neutral 0.506 
+19 taunt_jin393 neutral 0.523 
+20 taunt_jin393 neutral 0.54 
+21 taunt_jin393 neutral 0.557 
+22 taunt_jin393 neutral 0.574 
+23 taunt_jin393 neutral 0.591 
+24 taunt_jin393 neutral 0.609 
+25 taunt_jin393 neutral 0.626 
+26 taunt_jin393 neutral 0.643 
+27 taunt_jin393 neutral 0.66 
+28 taunt_jin393 neutral 0.677 
+29 taunt_jin393 neutral 0.694 
+30 taunt_jin393 neutral 0.711 
+31 taunt_jin393 neutral 0.728 
+32 taunt_jin393 neutral 0.745 
+33 taunt_jin393 neutral 0.762 
+34 taunt_jin393 neutral 0.779 
+35 taunt_jin393 neutral 0.796 
+36 taunt_jin393 neutral 0.813 
+37 taunt_jin393 neutral 0.83 
+38 taunt_jin393 neutral 0.847 
+39 taunt_jin393 neutral 0.864 
+40 taunt_jin393 neutral 0.881 
+41 taunt_jin393 neutral 0.898 
+42 taunt_jin393 neutral 0.915 
+43 taunt_jin393 neutral 0.932 
+44 taunt_jin393 neutral 0.949 
+45 taunt_jin393 neutral 0.966 
+46 taunt_jin393 neutral 0.983 
+47 taunt_jin393 neutral 1.0 
+48 taunt_jin393 neutral 0.2 
+49 taunt_jin393 neutral 0.217 
+50 taunt_jin393 neutral 0.234 
+51 taunt_jin393 neutral 0.251 
+52 taunt_jin393 neutral 0.268 
+53 taunt_jin393 neutral 0.285 
+54 taunt_jin393 neutral 0.302 
+55 taunt_jin393 neutral 0.319 
+56 taunt_jin393 neutral 0.336 
+57 taunt_jin393 neutral 0.353 
+58 taunt_jin393 neutral 0.37 
+59 taunt_jin393 neutral 0.387 
+60 stance_jin neutral 0.404 
+61 stance_jin neutral 0.421 
+62 stance_jin t3_medium 0.0 
+63 stance_jin t3_medium 0.043 
+64 stance_jin t3_medium 0.087 
+65 stance_jin t3_medium 0.13 
+66 block_common312 t3_medium 0.173 
+67 block_common312 t3_medium 0.217 
+68 block_common312 t3_medium 0.26 
+69 block_common312 t3_medium 0.303 
+70 block_common312 t3_medium 0.347 
+71 block_common312 t3_medium 0.39 {'what': 'Pantera medium kick -> Jones block (common_312)', 'pantera_left_x': 545.0, 'jones_right_x': 577.5, 'gap_px': -32.5}
+72 block_common312 t3_medium 0.433 
+73 block_common312 t3_medium 0.477 
+74 block_common312 t3_medium 0.52 
+75 block_common312 t3_medium 0.563 
+76 block_common312 t3_medium 0.607 
+77 block_common312 t3_medium 0.65 
+78 block_common312 t3_medium 0.693 
+79 block_common312 t3_medium 0.737 
+80 block_common312 t3_medium 0.78 
+81 block_common312 t3_medium 0.823 
+82 block_common312 t3_medium 0.867 
+83 block_common312 t3_medium 0.91 
+84 block_common312 t3_medium 0.953 
+85 block_common312 t3_medium 0.997 
+86 block_common312 t3_medium 1.04 
+87 block_common312 t3_medium 1.04 
+88 block_common312 t3_medium 1.04 
+89 block_common312 t3_medium 1.04 
+90 block_common312 t3_medium 1.04 
+91 block_common312 t3_medium 1.04 
+92 jab_jin302 neutral 0.3 
+93 jab_jin302 neutral 0.3 
+94 jab_jin302 neutral 0.3 
+95 jab_jin302 neutral 0.3 
+96 jab_jin302 t3_block 0.0 
+97 jab_jin302 t3_block 0.042 
+98 jab_jin302 t3_block 0.085 
+99 jab_jin302 t3_block 0.128 
+100 jab_jin302 t3_block 0.17 {'what': 'Jones jab (jin rotsm_302 active src10) -> Pantera block', 'pantera_left_x': 657.0, 'jones_right_x': 649.1, 'gap_px': 7.9}
+101 jab_jin302 t3_block 0.212 
+102 jab_jin302 t3_block 0.255 
+103 jab_jin302 t3_block 0.297 
+104 jab_jin302 t3_block 0.34 
+105 jab_jin302 t3_block 0.382 
+106 jab_jin302 t3_block 0.425 
+107 jab_jin302 t3_block 0.467 
+108 jab_jin302 t3_block 0.51 
+109 jab_jin302 t3_block 0.552 
+110 jab_jin302 t3_block 0.595 
+111 jab_jin302 t3_block 0.637 
+112 jab_jin302 t3_block 0.68 
+113 jab_jin302 t3_block 0.722 
+114 jab_jin302 t3_block 0.765 
+115 jab_jin302 t3_block 0.807 
+116 jab_jin302 t3_block 0.85 
+117 jab_jin302 t3_block 0.85 
+118 jab_jin302 t3_block 0.85 
+119 jab_jin302 t3_block 0.85 
+120 jab_jin302 t3_block 0.85 
+121 jab_jin302 t3_block 0.85 
+122 jab_jin302 t3_block 0.85 
+123 jab_jin302 t3_block 0.85 
+124 jab_jin302 t3_block 0.85 
+125 jab_jin302 t3_block 0.85 
+126 stance_jin neutral 0.35 
+127 stance_jin neutral 0.381 
+128 stance_jin neutral 0.412 
+129 stance_jin neutral 0.442 
+130 stance_jin neutral 0.473 
+131 stance_jin neutral 0.504 
+132 stance_jin neutral 0.535 
+133 stance_jin neutral 0.565 
+134 stance_jin neutral 0.596 
+135 stance_jin neutral 0.627 
+136 stance_jin neutral 0.658 
+137 stance_jin neutral 0.688 
+138 stance_jin neutral 0.719 
+139 stance_jin neutral 0.75 
+140 stance_jin t3_heavy 0.0 
+141 stance_jin t3_heavy 0.044 
+142 stance_jin t3_heavy 0.088 
+143 stance_jin t3_heavy 0.132 
+144 stance_jin t3_heavy 0.176 
+145 stance_jin t3_heavy 0.219 
+146 stance_jin t3_heavy 0.263 
+147 stance_jin t3_heavy 0.307 
+148 stance_jin t3_heavy 0.351 
+149 recoil_common310 t3_heavy 0.395 {'what': 'Pantera heavy kick -> Jones recoil (common_310)', 'pantera_left_x': 508.0, 'jones_right_x': 654.9, 'gap_px': -146.9}
+150 recoil_common310 t3_heavy 0.439 
+151 recoil_common310 t3_heavy 0.483 
+152 recoil_common310 t3_heavy 0.527 
+153 recoil_common310 t3_heavy 0.571 
+154 recoil_common310 t3_heavy 0.614 
+155 recoil_common310 t3_heavy 0.658 
+156 recoil_common310 t3_heavy 0.702 
+157 recoil_common310 t3_heavy 0.746 
+158 recoil_common310 t3_heavy 0.79 
+159 recoil_common310 t3_heavy 0.79 
+160 recoil_common310 t3_heavy 0.79 
+161 recoil_common310 t3_heavy 0.79 
+162 recoil_common310 neutral 0.3 
+163 recoil_common310 neutral 0.329 
+164 recoil_common310 neutral 0.359 
+165 recoil_common310 neutral 0.388 
+166 recoil_common310 neutral 0.418 
+167 recoil_common310 neutral 0.447 
+168 recoil_common310 neutral 0.476 
+169 recoil_common310 neutral 0.506 
+170 recoil_common310 neutral 0.535 
+171 recoil_common310 neutral 0.565 
+172 recoil_common310 neutral 0.594 
+173 recoil_common310 neutral 0.624 
+174 recoil_common310 neutral 0.653 
+175 recoil_common310 neutral 0.682 
+176 recoil_common310 neutral 0.712 
+177 recoil_common310 neutral 0.741 
+178 recoil_common310 neutral 0.771 
+179 recoil_common310 neutral 0.8 
+180 stance_jin neutral 0.4 
+181 stance_jin neutral 0.4 
+182 stance_jin neutral 0.4 
+183 stance_jin neutral 0.4 
+184 stance_jin neutral 0.4 
+185 stance_jin neutral 0.4 
+186 stance_jin neutral 0.4 
+187 stance_jin neutral 0.4 
+188 body_pau321 neutral 0.4 
+189 body_pau321 neutral 0.4 
+190 body_pau321 neutral 0.4 
+191 body_pau321 neutral 0.4 
+192 body_pau321 neutral 0.4 
+193 body_pau321 neutral 0.4 
+194 body_pau321 neutral 0.4 
+195 body_pau321 neutral 0.4 
+196 body_pau321 t3_block 0.0 
+197 body_pau321 t3_block 0.042 
+198 body_pau321 t3_block 0.085 
+199 body_pau321 t3_block 0.128 
+200 body_pau321 t3_block 0.17 
+201 body_pau321 t3_block 0.212 
+202 body_pau321 t3_block 0.255 
+203 body_pau321 t3_block 0.297 
+204 body_pau321 t3_block 0.34 {'what': 'Jones body punch (pau rotsm_321 active src20) -> Pantera block', 'pantera_left_x': 676.0, 'jones_right_x': 699.0, 'gap_px': -23.0}
+205 body_pau321 t3_block 0.382 
+206 body_pau321 t3_block 0.425 
+207 body_pau321 t3_block 0.467 
+208 body_pau321 t3_block 0.51 
+209 body_pau321 t3_block 0.552 
+210 body_pau321 t3_block 0.595 
+211 body_pau321 t3_block 0.637 
+212 body_pau321 t3_block 0.68 
+213 body_pau321 t3_block 0.722 
+214 body_pau321 t3_block 0.765 
+215 body_pau321 t3_block 0.807 
+216 kick_law335 t3_block 0.85 
+217 kick_law335 t3_block 0.85 
+218 kick_law335 t3_block 0.85 
+219 kick_law335 t3_block 0.85 
+220 kick_law335 t3_block 0.85 
+221 kick_law335 t3_block 0.85 
+222 kick_law335 t3_block 0.85 
+223 kick_law335 t3_block 0.85 
+224 kick_law335 t3_block 0.0 
+225 kick_law335 t3_block 0.042 {'what': 'Jones kick (law rotsm_335 active src11) -> Pantera block', 'pantera_left_x': 711.0, 'jones_right_x': 735.3, 'gap_px': -24.3}
+226 kick_law335 t3_block 0.085 
+227 kick_law335 t3_block 0.128 
+228 kick_law335 t3_block 0.17 
+229 kick_law335 t3_block 0.212 
+230 kick_law335 t3_block 0.255 
+231 kick_law335 t3_block 0.297 
+232 kick_law335 t3_block 0.34 
+233 kick_law335 t3_block 0.382 
+234 kick_law335 t3_block 0.425 
+235 kick_law335 t3_block 0.467 
+236 kick_law335 t3_block 0.51 
+237 kick_law335 t3_block 0.552 
+238 kick_law335 t3_block 0.595 
+239 kick_law335 t3_block 0.637 
+240 kick_law335 t3_block 0.68 
+241 kick_law335 t3_block 0.722 
+242 kick_law335 t3_block 0.765 
+243 kick_law335 t3_block 0.807 
+244 kick_law335 t3_block 0.85 
+245 kick_law335 t3_block 0.85 
+246 kick_law335 t3_block 0.85 
+247 kick_law335 t3_block 0.85 
+248 kick_law335 t3_block 0.85 
+249 kick_law335 t3_block 0.85 
+250 kick_law335 t3_block 0.85 
+251 kick_law335 t3_block 0.85 
+252 stance_jin t3_light 0.0 
+253 stance_jin t3_light 0.043 
+254 stance_jin t3_light 0.087 
+255 stance_jin t3_light 0.13 
+256 stance_jin t3_light 0.174 
+257 stance_jin t3_light 0.217 
+258 recoil_common750 t3_light 0.261 {'what': 'Pantera light jab -> Jones recoil (common_750)', 'pantera_left_x': 539.0, 'jones_right_x': 674.3, 'gap_px': -135.3}
+259 recoil_common750 t3_light 0.304 
+260 recoil_common750 t3_light 0.348 
+261 recoil_common750 t3_light 0.391 
+262 recoil_common750 t3_light 0.435 
+263 recoil_common750 t3_light 0.478 
+264 recoil_common750 t3_light 0.522 
+265 recoil_common750 t3_light 0.565 
+266 recoil_common750 t3_light 0.609 
+267 recoil_common750 t3_light 0.652 
+268 recoil_common750 t3_light 0.696 
+269 recoil_common750 t3_light 0.739 
+270 recoil_common750 t3_light 0.783 
+271 recoil_common750 t3_light 0.826 
+272 recoil_common750 t3_light 0.87 
+273 recoil_common750 t3_light 0.913 
+274 recoil_common750 t3_light 0.957 
+275 recoil_common750 t3_light 1.0 
+276 cross_ste358 t3_block 0.0 
+277 cross_ste358 t3_block 0.042 
+278 cross_ste358 t3_block 0.085 
+279 cross_ste358 t3_block 0.128 
+280 cross_ste358 t3_block 0.17 
+281 cross_ste358 t3_block 0.212 
+282 cross_ste358 t3_block 0.255 
+283 cross_ste358 t3_block 0.297 
+284 cross_ste358 t3_block 0.34 
+285 cross_ste358 t3_block 0.382 
+286 cross_ste358 t3_block 0.425 {'what': 'Jones cross (ste rotsm_358 active src12) -> Pantera block', 'pantera_left_x': 660.0, 'jones_right_x': 656.6, 'gap_px': 3.4}
+287 cross_ste358 t3_block 0.467 
+288 cross_ste358 t3_block 0.51 
+289 cross_ste358 t3_block 0.552 
+290 cross_ste358 t3_block 0.595 
+291 cross_ste358 t3_block 0.637 
+292 cross_ste358 t3_block 0.68 
+293 cross_ste358 t3_block 0.722 
+294 cross_ste358 t3_block 0.765 
+295 cross_ste358 t3_block 0.807 
+296 cross_ste358 t3_block 0.85 
+297 cross_ste358 t3_block 0.85 
+298 cross_ste358 t3_block 0.85 
+299 cross_ste358 t3_block 0.85 
+300 cross_ste358 t3_block 0.85 
+301 cross_ste358 t3_block 0.85 
+302 cross_ste358 t3_block 0.85 
+303 cross_ste358 t3_block 0.85 
+304 cross_ste358 t3_block 0.85 
+305 cross_ste358 t3_block 0.85 
+306 cross_ste358 t3_block 0.85 
+307 cross_ste358 t3_block 0.85 
+308 cross_ste358 t3_block 0.85 
+309 cross_ste358 t3_block 0.85 
+310 stance_asa win_a 0.6 
+311 stance_asa win_a 0.63 
+312 stance_asa win_a 0.659 
+313 stance_asa win_a 0.689 
+314 stance_asa win_a 0.718 
+315 stance_asa win_a 0.748 
+316 stance_asa win_a 0.778 
+317 stance_asa win_a 0.807 
+318 stance_asa win_a 0.837 
+319 stance_asa win_a 0.866 
+320 stance_asa win_a 0.896 
+321 stance_asa win_a 0.926 
+322 stance_asa win_a 0.955 
+323 stance_asa win_a 0.985 
+324 stance_asa win_a 1.014 
+325 stance_asa win_a 1.044 
+326 stance_asa win_a 1.073 
+327 stance_asa win_a 1.103 
+328 stance_asa win_a 1.133 
+329 stance_asa win_a 1.162 
+330 stance_asa win_a 1.192 
+331 stance_asa win_a 1.221 
+332 stance_asa win_a 1.251 
+333 stance_asa win_a 1.281 
+334 stance_asa win_a 1.31 
+335 stance_asa win_a 1.34 
+336 stance_asa win_a 1.369 
+337 stance_asa win_a 1.399 
+338 stance_asa win_a 1.429 
+339 stance_asa win_a 1.458 
+340 stance_asa win_a 1.488 
+341 stance_asa win_a 1.517 
+342 stance_asa win_a 1.547 
+343 stance_asa win_a 1.577 
+344 stance_asa win_a 1.606 
+345 stance_asa win_a 1.636 
+346 stance_asa win_a 1.665 
+347 stance_asa win_a 1.695 
+348 stance_asa win_a 1.724 
+349 stance_asa win_a 1.754 
+350 stance_asa win_a 1.784 
+351 stance_asa win_a 1.813 
+352 stance_asa win_a 1.843 
+353 stance_asa win_a 1.872 
+354 stance_asa win_a 1.902 
+355 stance_asa win_a 1.932 
+356 stance_asa win_a 1.961 
+357 stance_asa win_a 1.991 
+358 stance_asa win_a 2.02 
+359 stance_asa win_a 2.05 
+{
+ "71": {
+  "what": "Pantera medium kick -> Jones block (common_312)",
+  "pantera_left_x": 545.0,
+  "jones_right_x": 577.5,
+  "gap_px": -32.5
+ },
+ "100": {
+  "what": "Jones jab (jin rotsm_302 active src10) -> Pantera block",
+  "pantera_left_x": 657.0,
+  "jones_right_x": 649.1,
+  "gap_px": 7.9
+ },
+ "149": {
+  "what": "Pantera heavy kick -> Jones recoil (common_310)",
+  "pantera_left_x": 508.0,
+  "jones_right_x": 654.9,
+  "gap_px": -146.9
+ },
+ "204": {
+  "what": "Jones body punch (pau rotsm_321 active src20) -> Pantera block",
+  "pantera_left_x": 676.0,
+  "jones_right_x": 699.0,
+  "gap_px": -23.0
+ },
+ "225": {
+  "what": "Jones kick (law rotsm_335 active src11) -> Pantera block",
+  "pantera_left_x": 711.0,
+  "jones_right_x": 735.3,
+  "gap_px": -24.3
+ },
+ "258": {
+  "what": "Pantera light jab -> Jones recoil (common_750)",
+  "pantera_left_x": 539.0,
+  "jones_right_x": 674.3,
+  "gap_px": -135.3
+ },
+ "286": {
+  "what": "Jones cross (ste rotsm_358 active src12) -> Pantera block",
+  "pantera_left_x": 660.0,
+  "jones_right_x": 656.6,
+  "gap_px": 3.4
+ }
+}
+{
+ "fight neutral": {
+  "mean": -0.901,
+  "toward_jones": true
+ },
+ "fight medium": {
+  "mean": -0.879,
+  "toward_jones": true
+ },
+ "fight heavy": {
+  "mean": -0.854,
+  "toward_jones": true
+ },
+ "fight block": {
+  "mean": -0.776,
+  "toward_jones": true
+ },
+ "fight light": {
+  "mean": -0.891,
+  "toward_jones": true
+ },
+ "fight win": {
+  "mean": -0.605,
+  "toward_jones": true
+ }
+}
+DONE /home/hatch/workspace/cape-fight-v2-dec19/tekken2d/cape-jones-vs-pantera-fight-v2-tekken2d.mp4
