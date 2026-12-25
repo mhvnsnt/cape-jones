@@ -1,0 +1,593 @@
+{
+ "lane": "unique-rows-midbot",
+ "installed": [
+  {
+   "id": "y0.0_p-15",
+   "previous_type": "transform-derived:pitch-interp",
+   "magenta_px": 0,
+   "halo_pct": 0.358
+  },
+  {
+   "id": "y22.5_p-15",
+   "previous_type": "transform-derived:diagonal-yaw+pitch-interp",
+   "magenta_px": 0,
+   "halo_pct": 0.342
+  },
+  {
+   "id": "y33.75_p-15",
+   "previous_type": "transform-derived:yaw-warp-354",
+   "magenta_px": 0,
+   "halo_pct": 0.33
+  },
+  {
+   "id": "y45.0_p-15",
+   "previous_type": "transform-derived:pitch-interp",
+   "magenta_px": 0,
+   "halo_pct": 0.343
+  },
+  {
+   "id": "y56.25_p-15",
+   "previous_type": "transform-derived:yaw-warp-354",
+   "magenta_px": 0,
+   "halo_pct": 0.494
+  },
+  {
+   "id": "y67.5_p-15",
+   "previous_type": "transform-derived:diagonal-yaw+pitch-interp",
+   "magenta_px": 0,
+   "halo_pct": 0.414
+  },
+  {
+   "id": "y78.75_p-15",
+   "previous_type": "transform-derived:yaw-warp-354",
+   "magenta_px": 0,
+   "halo_pct": 0.39
+  },
+  {
+   "id": "y0.0_p-30",
+   "previous_type": "source-art",
+   "magenta_px": 0,
+   "halo_pct": 0.323
+  },
+  {
+   "id": "y22.5_p-30",
+   "previous_type": "transform-derived:diagonal-yaw-warp",
+   "magenta_px": 0,
+   "halo_pct": 0.374
+  },
+  {
+   "id": "y33.75_p-30",
+   "previous_type": "transform-derived:yaw-warp-354",
+   "magenta_px": 0,
+   "halo_pct": 0.378
+  },
+  {
+   "id": "y45.0_p-30",
+   "previous_type": "source-art",
+   "magenta_px": 0,
+   "halo_pct": 0.323
+  },
+  {
+   "id": "y56.25_p-30",
+   "previous_type": "transform-derived:yaw-warp-354",
+   "magenta_px": 0,
+   "halo_pct": 0.344
+  },
+  {
+   "id": "y67.5_p-30",
+   "previous_type": "transform-derived:diagonal-yaw-warp",
+   "magenta_px": 0,
+   "halo_pct": 0.358
+  },
+  {
+   "id": "y78.75_p-30",
+   "previous_type": "transform-derived:yaw-warp-354",
+   "magenta_px": 0,
+   "halo_pct": 0.334
+  },
+  {
+   "id": "y0.0_p-45",
+   "previous_type": "transform-derived:pitch-interp",
+   "magenta_px": 0,
+   "halo_pct": 0.338
+  },
+  {
+   "id": "y22.5_p-45",
+   "previous_type": "generated-drawn-key",
+   "magenta_px": 0,
+   "halo_pct": 0.29
+  },
+  {
+   "id": "y33.75_p-45",
+   "previous_type": "transform-derived:yaw-warp-354",
+   "magenta_px": 0,
+   "halo_pct": 0.337
+  },
+  {
+   "id": "y45.0_p-45",
+   "previous_type": "transform-derived:pitch-interp",
+   "magenta_px": 0,
+   "halo_pct": 0.331
+  },
+  {
+   "id": "y56.25_p-45",
+   "previous_type": "transform-derived:yaw-warp-354",
+   "magenta_px": 0,
+   "halo_pct": 0.444
+  },
+  {
+   "id": "y67.5_p-45",
+   "previous_type": "generated-drawn-key",
+   "magenta_px": 0,
+   "halo_pct": 0.421
+  },
+  {
+   "id": "y78.75_p-45",
+   "previous_type": "transform-derived:yaw-warp-354",
+   "magenta_px": 0,
+   "halo_pct": 0.415
+  },
+  {
+   "id": "y90.0_p-15",
+   "previous_type": "transform-derived:pitch-interp",
+   "magenta_px": 0,
+   "halo_pct": 0.32
+  },
+  {
+   "id": "y101.25_p-15",
+   "previous_type": "transform-derived:yaw-warp-354",
+   "magenta_px": 0,
+   "halo_pct": 0.362
+  },
+  {
+   "id": "y112.5_p-15",
+   "previous_type": "transform-derived:diagonal-yaw+pitch-interp",
+   "magenta_px": 0,
+   "halo_pct": 0.347
+  },
+  {
+   "id": "y123.75_p-15",
+   "previous_type": "transform-derived:yaw-warp-354",
+   "magenta_px": 0,
+   "halo_pct": 0.301
+  },
+  {
+   "id": "y135.0_p-15",
+   "previous_type": "transform-derived:pitch-interp",
+   "magenta_px": 0,
+   "halo_pct": 0.292
+  },
+  {
+   "id": "y146.25_p-15",
+   "previous_type": "transform-derived:yaw-warp-354",
+   "magenta_px": 0,
+   "halo_pct": 0.263
+  },
+  {
+   "id": "y157.5_p-15",
+   "previous_type": "transform-derived:diagonal-yaw+pitch-interp",
+   "magenta_px": 0,
+   "halo_pct": 0.252
+  },
+  {
+   "id": "y168.75_p-15",
+   "previous_type": "transform-derived:yaw-warp-354",
+   "magenta_px": 0,
+   "halo_pct": 0.252
+  },
+  {
+   "id": "y90.0_p-30",
+   "previous_type": "source-art",
+   "magenta_px": 0,
+   "halo_pct": 0.315
+  },
+  {
+   "id": "y101.25_p-30",
+   "previous_type": "transform-derived:yaw-warp-354",
+   "magenta_px": 0,
+   "halo_pct": 0.291
+  },
+  {
+   "id": "y112.5_p-30",
+   "previous_type": "transform-derived:diagonal-yaw-warp",
+   "magenta_px": 0,
+   "halo_pct": 0.302
+  },
+  {
+   "id": "y123.75_p-30",
+   "previous_type": "transform-derived:yaw-warp-354",
+   "magenta_px": 0,
+   "halo_pct": 0.277
+  },
+  {
+   "id": "y135.0_p-30",
+   "previous_type": "source-art",
+   "magenta_px": 0,
+   "halo_pct": 0.305
+  },
+  {
+   "id": "y146.25_p-30",
+   "previous_type": "transform-derived:yaw-warp-354",
+   "magenta_px": 0,
+   "halo_pct": 0.335
+  },
+  {
+   "id": "y157.5_p-30",
+   "previous_type": "transform-derived:diagonal-yaw-warp",
+   "magenta_px": 0,
+   "halo_pct": 0.271
+  },
+  {
+   "id": "y168.75_p-30",
+   "previous_type": "transform-derived:yaw-warp-354",
+   "magenta_px": 0,
+   "halo_pct": 0.235
+  },
+  {
+   "id": "y90.0_p-45",
+   "previous_type": "transform-derived:pitch-interp",
+   "magenta_px": 0,
+   "halo_pct": 0.253
+  },
+  {
+   "id": "y101.25_p-45",
+   "previous_type": "transform-derived:yaw-warp-354",
+   "magenta_px": 0,
+   "halo_pct": 0.33
+  },
+  {
+   "id": "y112.5_p-45",
+   "previous_type": "transform-derived:diagonal-yaw+pitch-interp",
+   "magenta_px": 0,
+   "halo_pct": 0.399
+  },
+  {
+   "id": "y135.0_p-45",
+   "previous_type": "transform-derived:pitch-interp",
+   "magenta_px": 0,
+   "halo_pct": 0.337
+  },
+  {
+   "id": "y146.25_p-45",
+   "previous_type": "transform-derived:yaw-warp-354",
+   "magenta_px": 0,
+   "halo_pct": 0.283
+  },
+  {
+   "id": "y157.5_p-45",
+   "previous_type": "transform-derived:diagonal-yaw+pitch-interp",
+   "magenta_px": 0,
+   "halo_pct": 0.252
+  },
+  {
+   "id": "y168.75_p-45",
+   "previous_type": "transform-derived:yaw-warp-354",
+   "magenta_px": 0,
+   "halo_pct": 0.28
+  },
+  {
+   "id": "y180.0_p-15",
+   "previous_type": "transform-derived:pitch-interp",
+   "magenta_px": 0,
+   "halo_pct": 0.414
+  },
+  {
+   "id": "y191.25_p-15",
+   "previous_type": "transform-derived:yaw-warp-354",
+   "magenta_px": 0,
+   "halo_pct": 0.372
+  },
+  {
+   "id": "y202.5_p-15",
+   "previous_type": "transform-derived:diagonal-yaw+pitch-interp",
+   "magenta_px": 0,
+   "halo_pct": 0.505
+  },
+  {
+   "id": "y213.75_p-15",
+   "previous_type": "transform-derived:yaw-warp-354",
+   "magenta_px": 0,
+   "halo_pct": 0.551
+  },
+  {
+   "id": "y247.5_p-15",
+   "previous_type": "transform-derived:diagonal-yaw+pitch-interp",
+   "magenta_px": 0,
+   "halo_pct": 0.499
+  },
+  {
+   "id": "y258.75_p-15",
+   "previous_type": "transform-derived:yaw-warp-354",
+   "magenta_px": 0,
+   "halo_pct": 0.501
+  },
+  {
+   "id": "y180.0_p-30",
+   "previous_type": "source-art",
+   "magenta_px": 0,
+   "halo_pct": 0.375
+  },
+  {
+   "id": "y191.25_p-30",
+   "previous_type": "transform-derived:yaw-warp-354",
+   "magenta_px": 0,
+   "halo_pct": 0.372
+  },
+  {
+   "id": "y202.5_p-30",
+   "previous_type": "transform-derived:diagonal-yaw-warp",
+   "magenta_px": 0,
+   "halo_pct": 0.409
+  },
+  {
+   "id": "y213.75_p-30",
+   "previous_type": "transform-derived:yaw-warp-354",
+   "magenta_px": 0,
+   "halo_pct": 0.437
+  },
+  {
+   "id": "y247.5_p-30",
+   "previous_type": "transform-derived:diagonal-yaw-warp",
+   "magenta_px": 0,
+   "halo_pct": 0.516
+  },
+  {
+   "id": "y258.75_p-30",
+   "previous_type": "transform-derived:yaw-warp-354",
+   "magenta_px": 0,
+   "halo_pct": 0.515
+  },
+  {
+   "id": "y270.0_p-15",
+   "previous_type": "transform-derived:pitch-interp",
+   "magenta_px": 0,
+   "halo_pct": 0.322
+  },
+  {
+   "id": "y281.25_p-15",
+   "previous_type": "transform-derived:yaw-warp-354",
+   "magenta_px": 0,
+   "halo_pct": 0.326
+  },
+  {
+   "id": "y303.75_p-15",
+   "previous_type": "transform-derived:yaw-warp-354",
+   "magenta_px": 0,
+   "halo_pct": 0.234
+  },
+  {
+   "id": "y315.0_p-15",
+   "previous_type": "transform-derived:pitch-interp",
+   "magenta_px": 0,
+   "halo_pct": 0.224
+  },
+  {
+   "id": "y326.25_p-15",
+   "previous_type": "transform-derived:yaw-warp-354",
+   "magenta_px": 0,
+   "halo_pct": 0.221
+  },
+  {
+   "id": "y337.5_p-15",
+   "previous_type": "transform-derived:diagonal-yaw+pitch-interp",
+   "magenta_px": 0,
+   "halo_pct": 0.215
+  },
+  {
+   "id": "y348.75_p-15",
+   "previous_type": "transform-derived:yaw-warp-354",
+   "magenta_px": 0,
+   "halo_pct": 0.219
+  },
+  {
+   "id": "y270.0_p-30",
+   "previous_type": "source-art",
+   "magenta_px": 0,
+   "halo_pct": 0.37
+  },
+  {
+   "id": "y281.25_p-30",
+   "previous_type": "transform-derived:yaw-warp-354",
+   "magenta_px": 0,
+   "halo_pct": 0.33
+  },
+  {
+   "id": "y303.75_p-30",
+   "previous_type": "transform-derived:yaw-warp-354",
+   "magenta_px": 0,
+   "halo_pct": 0.222
+  },
+  {
+   "id": "y315.0_p-30",
+   "previous_type": "source-art",
+   "magenta_px": 0,
+   "halo_pct": 0.229
+  },
+  {
+   "id": "y326.25_p-30",
+   "previous_type": "transform-derived:yaw-warp-354",
+   "magenta_px": 0,
+   "halo_pct": 0.214
+  },
+  {
+   "id": "y337.5_p-30",
+   "previous_type": "transform-derived:diagonal-yaw-warp",
+   "magenta_px": 0,
+   "halo_pct": 0.243
+  },
+  {
+   "id": "y348.75_p-30",
+   "previous_type": "transform-derived:yaw-warp-354",
+   "magenta_px": 0,
+   "halo_pct": 0.212
+  },
+  {
+   "id": "y270.0_p-45",
+   "previous_type": "transform-derived:pitch-interp",
+   "magenta_px": 0,
+   "halo_pct": 0.241
+  },
+  {
+   "id": "y281.25_p-45",
+   "previous_type": "transform-derived:yaw-warp-354",
+   "magenta_px": 0,
+   "halo_pct": 0.3
+  },
+  {
+   "id": "y303.75_p-45",
+   "previous_type": "transform-derived:yaw-warp-354",
+   "magenta_px": 0,
+   "halo_pct": 0.223
+  },
+  {
+   "id": "y315.0_p-45",
+   "previous_type": "transform-derived:pitch-interp",
+   "magenta_px": 0,
+   "halo_pct": 0.211
+  },
+  {
+   "id": "y326.25_p-45",
+   "previous_type": "transform-derived:yaw-warp-354",
+   "magenta_px": 0,
+   "halo_pct": 0.205
+  },
+  {
+   "id": "y337.5_p-45",
+   "previous_type": "generated-drawn-key",
+   "magenta_px": 0,
+   "halo_pct": 0.241
+  },
+  {
+   "id": "y348.75_p-45",
+   "previous_type": "transform-derived:yaw-warp-354",
+   "magenta_px": 0,
+   "halo_pct": 0.181
+  }
+ ],
+ "rejected": [
+  {
+   "id": "y11.25_p-15",
+   "kept_type": "transform-derived:yaw-warp-354",
+   "reason": "yaw reads ~40deg, gross jump from front"
+  },
+  {
+   "id": "y11.25_p-30",
+   "kept_type": "transform-derived:yaw-warp-354",
+   "reason": "yaw reads ~40deg, gross jump from front"
+  },
+  {
+   "id": "y11.25_p-45",
+   "kept_type": "transform-derived:yaw-warp-354",
+   "reason": "yaw reads ~40deg, gross jump from front"
+  },
+  {
+   "id": "y123.75_p-45",
+   "kept_type": "transform-derived:yaw-warp-354",
+   "reason": "front-facing, wrong quadrant"
+  },
+  {
+   "id": "y225.0_p-15",
+   "kept_type": "transform-derived:pitch-interp",
+   "reason": "full profile, gross yaw error vs back-3/4"
+  },
+  {
+   "id": "y236.25_p-15",
+   "kept_type": "transform-derived:yaw-warp-354",
+   "reason": "full profile, gross yaw error vs back-3/4"
+  },
+  {
+   "id": "y225.0_p-30",
+   "kept_type": "source-art",
+   "reason": "full profile, gross yaw error vs back-3/4"
+  },
+  {
+   "id": "y236.25_p-30",
+   "kept_type": "transform-derived:yaw-warp-354",
+   "reason": "full profile, gross yaw error vs back-3/4"
+  },
+  {
+   "id": "y180.0_p-45",
+   "kept_type": "transform-derived:pitch-interp",
+   "reason": "sheet bottom row only 6 oversized figures, mapping unknown"
+  },
+  {
+   "id": "y191.25_p-45",
+   "kept_type": "transform-derived:yaw-warp-354",
+   "reason": "sheet bottom row only 6 oversized figures, mapping unknown"
+  },
+  {
+   "id": "y202.5_p-45",
+   "kept_type": "transform-derived:diagonal-yaw+pitch-interp",
+   "reason": "sheet bottom row only 6 oversized figures, mapping unknown"
+  },
+  {
+   "id": "y213.75_p-45",
+   "kept_type": "transform-derived:yaw-warp-354",
+   "reason": "sheet bottom row only 6 oversized figures, mapping unknown"
+  },
+  {
+   "id": "y225.0_p-45",
+   "kept_type": "transform-derived:pitch-interp",
+   "reason": "sheet bottom row only 6 oversized figures, mapping unknown"
+  },
+  {
+   "id": "y236.25_p-45",
+   "kept_type": "transform-derived:yaw-warp-354",
+   "reason": "sheet bottom row only 6 oversized figures, mapping unknown"
+  },
+  {
+   "id": "y247.5_p-45",
+   "kept_type": "transform-derived:diagonal-yaw+pitch-interp",
+   "reason": "sheet bottom row only 6 oversized figures, mapping unknown"
+  },
+  {
+   "id": "y258.75_p-45",
+   "kept_type": "transform-derived:yaw-warp-354",
+   "reason": "sheet bottom row only 6 oversized figures, mapping unknown"
+  },
+  {
+   "id": "y292.5_p-15",
+   "kept_type": "transform-derived:diagonal-yaw+pitch-interp",
+   "reason": "face/chest identity defect (black open face / black diamond)"
+  },
+  {
+   "id": "y292.5_p-30",
+   "kept_type": "transform-derived:diagonal-yaw-warp",
+   "reason": "face/chest identity defect (black open face / black diamond)"
+  },
+  {
+   "id": "y292.5_p-45",
+   "kept_type": "generated-drawn-key",
+   "reason": "face/chest identity defect (black open face / black diamond)"
+  }
+ ],
+ "sheets": [
+  {
+   "sheet": "assets/generated-drawn/unique-rows-midbot/media-generation-create-one-production-animatio-0-912f074c-2831-4a66-b4f2-fe70ccab861e.webp",
+   "components": 24
+  },
+  {
+   "sheet": "assets/generated-drawn/unique-rows-midbot/media-generation-create-one-production-animatio-0-e70f4863-256c-4013-8dd1-bf36de48f4d1.webp",
+   "components": 24
+  },
+  {
+   "sheet": "assets/generated-drawn/unique-rows-midbot/media-generation-create-one-production-animatio-0-52ebe5d5-7c3f-4aad-83e2-68cae7b9b3ad.webp",
+   "components": 22
+  },
+  {
+   "sheet": "assets/generated-drawn/unique-rows-midbot/media-generation-create-one-production-animatio-0-3132e023-ad5e-4a29-90ab-186d000b7bbf.webp",
+   "components": 24
+  }
+ ],
+ "counts_after": {
+  "generated-drawn-key": 179,
+  "generated-drawn-unique": 31,
+  "transform-derived:yaw-warp-354": 76,
+  "source-art": 19,
+  "transform-derived:diagonal-yaw-warp": 15,
+  "transform-derived:pitch-interp": 12,
+  "transform-derived:diagonal-yaw+pitch-interp": 7,
+  "transform-derived:pitch-extrapolation+diagonal-yaw": 8,
+  "transform-derived:pitch-extrapolation": 7
+ }
+}
