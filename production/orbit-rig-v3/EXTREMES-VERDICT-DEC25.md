@@ -17,3 +17,10 @@ Counts: approved-default 6, pupil-variant 1, white-mask-expression 1, default va
 Owed: terror default purple/no-pupil variant (image service overloaded); owner visual verdict on scream pair.
 
 — Muse Cape (extremes verdict lane)
+
+## Update — terror default + scream approval (2026-12-25)
+Owner: scream pupil + no-pupil both good/approved. No pupils = default 90% of time; do not make pupil variants unless owner says; existing pupil variants exception kept.
+- `offmodel-terror-take-default-nopupils` — purple mask default, tan face, all-white no-pupil eyes, gate PASS, sha256 `5df7f4cc83936a157f9760419e0cf04961ae58c286ba298cd43651d9fceb37f7`. White-mask terror remains separate expression variant. Visual verdict owed.
+- Pair: `proof/libraries/terror-default-pair.png`
+
+— Muse Cape (terror default lane)

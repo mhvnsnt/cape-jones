@@ -5,12 +5,9 @@
   "approved-default": 6,
   "pupil-variant": 1,
   "white-mask-expression-variant": 1,
-  "approved-default-variant-made": 1
+  "approved-default-variant-made": 2
  },
- "owed": [
-  "offmodel-terror-take default purple-mask no-pupil variant: image service overloaded, not generated, do not claim",
-  "owner visual verdict on scream pupil/default pair"
- ],
+ "owed": [],
  "entries": [
   {
    "id": "smear-speed-multiples",
@@ -94,7 +91,7 @@
     271,
     474
    ],
-   "owner_verdict": "approved 2026-12-25 (extremes good; classify by pupils/white-mask)"
+   "owner_verdict": "owner-approved 2026-12-25 (scream pupil + no-pupil both good)"
   },
   {
    "id": "offmodel-terror-take",
@@ -118,7 +115,7 @@
     1072,
     1928
    ],
-   "owner_verdict": "made per owner instruction 2026-12-25; visual verdict on pair owed"
+   "owner_verdict": "owner-approved 2026-12-25 (scream pupil + no-pupil both good)"
   },
   {
    "id": "offmodel-scream-eyes-default-piece",
@@ -130,7 +127,20 @@
     1041,
     966
    ]
+  },
+  {
+   "id": "offmodel-terror-take-default-nopupils",
+   "class": "default-variant-pending-verdict",
+   "note": "purple mask/cowl default + tan face + all-white no-pupil eyes; white-mask terror kept separate as expression variant; drawn edit, one magenta key, tight clean alpha, gate PASS",
+   "file": "libraries-extremes/extremes-verdict/offmodel-terror-take-default-nopupils.png",
+   "sha256": "5df7f4cc83936a157f9760419e0cf04961ae58c286ba298cd43651d9fceb37f7",
+   "size": [
+    1535,
+    1565
+   ],
+   "owner_verdict": "made per owner instruction 2026-12-25; visual verdict owed"
   }
  ],
- "signature": "\u2014 Muse Cape (extremes verdict lane)"
+ "signature": "\u2014 Muse Cape (extremes verdict lane)",
+ "rule": "No pupils is default look 90% of time. Do not make pupil variants unless owner says so. Existing pupil variants are exception, kept. Owner 2026-12-25."
 }

@@ -1,0 +1,19 @@
+{
+ "source": "drawn-default-variant",
+ "sources": [
+  "assets/master/MASTER-figure-front-nopupils-native.png",
+  "assets/banks/eyes-default-blank.png"
+ ],
+ "pose_source": "libraries-extremes/extremes/offmodel-terror-take.png (white-mask expression variant, kept separate)",
+ "resamples": 0,
+ "method": "generated drawn edit of terror extreme: purple cowl default + tan face + all-white no-pupil eyes (clean eye swap, no hand-fill), solid magenta bg, ONE magenta key, tight alpha bbox, raw alpha untouched, no square crop/window, no crossfade",
+ "palette": "cape-current",
+ "cowl_target": [
+  90,
+  39,
+  114
+ ],
+ "rule": "no pupils default 90% of time; do not make pupil variants unless owner says; existing pupil variants exception kept",
+ "signed": "\u2014 Muse Cape (terror default lane)",
+ "cowl_target_note": "canonical master cowl mode (front master 90,39,114)"
+}
