@@ -21,6 +21,34 @@ for k in rig["keys"]:
         m=im[...,3]>0; sub[m]=im[m]
     diff=int((((recon!=src).any(axis=2))&(src[...,3]>0)).sum())
     if diff: fails.append(f"{k['label']} recomposite diff {diff}")
+# SQUARE-CROP BAN (owner, forever): proof presentation must show clean
+# alpha shapes, never square crops / square crop windows / opaque panels.
+# Detect a large solid-color axis-aligned rectangle (panel/window) that is
+# not the full canvas: a frequent exact color whose bbox fill >0.50 and
+# area >2% of canvas, with bbox smaller than canvas.
+def square_window_panels(path):
+    im=Image.open(path).convert("RGBA"); a=np.array(im)
+    h,w=a.shape[:2]; panels=[]
+    rgb=a[...,:3].reshape(-1,3); alpha=a[...,3].reshape(-1)
+    opaque=rgb[alpha>200]
+    if len(opaque)==0: return panels
+    colors,counts=np.unique(opaque,axis=0,return_counts=True)
+    for c,n in zip(colors[counts>0.02*h*w],counts[counts>0.02*h*w]):
+        m=np.all(a[...,:3]==c,axis=2)&(a[...,3]>200)
+        ys,xs=np.where(m)
+        bw,bh=xs.max()-xs.min()+1,ys.max()-ys.min()+1
+        if bw>=0.98*w and bh>=0.98*h: continue  # full-canvas bg, not a window
+        if n/(bw*bh)>0.50 and bw>80 and bh>80:
+            panels.append({"color":c.tolist(),"bbox":[int(xs.min()),int(ys.min()),int(xs.max()),int(ys.max())],
+                           "fill":round(float(n/(bw*bh)),3)})
+    return panels
+presentation={}
+for rel in ["proof/piece-out/piece-out-clean-alpha-sheet.png"]:
+    p=os.path.join(B,rel)
+    if os.path.exists(p):
+        panels=square_window_panels(p); presentation[rel]=panels
+        if panels: fails.append(f"{rel} square-crop window/panel {panels}")
+print("presentation square-window panels:",json.dumps(presentation))
 bank=json.load(open(os.path.join(B,"assets/banks/bank.json")))
 counts={"keys":len(rig["keys"]),"piece_files":files,
  "eyes_bank":len(bank["eyes"]),"mouths_bank":len(bank["mouths"]),"brows_bank":len(bank["brows"]),
