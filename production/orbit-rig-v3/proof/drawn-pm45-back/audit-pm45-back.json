@@ -1,0 +1,152 @@
+{
+ "row": "p-45 back (rows=yaw, cols=p-60 anchor / p-45 NEW / p-30 anchor); 3/3",
+ "method": "generated-drawn one at a time, identity-locked same-yaw p-60+p-30, magenta flood key, palette-locked (90,30,90), scale-lock register>3% (none), unsharp RGB-only percent60 x3, NO warp/composite/transform/sheet/git",
+ "presentation": "separate pitch strip + individual proofs (no sheet/git per parent direction)",
+ "cells": [
+  {
+   "id": "y135 p-60",
+   "layman": "steep anchor spherical",
+   "file": "assets/cells354-spherical/cells/cell-y135_0_p-60.png",
+   "size": [
+    800,
+    1200
+   ],
+   "sha256": "77c4a1ffeb07810bb4d1763c60402489ad533b68ff6a246a2eaf461d967ae5f8"
+  },
+  {
+   "id": "y135 p-45",
+   "layman": "back-right diagonal, near arm+hand image-left, cape flaring image-right, medium soles, -45 low angle",
+   "file": "assets/cells354-drawn/pm45-back/cell-y135_0_p-45.png",
+   "size": [
+    800,
+    1200
+   ],
+   "sha256": "c70fed3f399f14d4716b1cab38ccf1d2d3ac4002938984d8c634d9aa13bb507b"
+  },
+  {
+   "id": "y135 p-30",
+   "layman": "slight anchor spherical",
+   "file": "assets/cells354-spherical/cells/cell-y135_0_p-30.png",
+   "size": [
+    800,
+    1200
+   ],
+   "sha256": "0901a7af85123d16796dd6106bcefd03ee4b6dd73839ea366b8185ec3b601c57"
+  },
+  {
+   "id": "y146.25 p-60",
+   "layman": "steep anchor drawn",
+   "file": "assets/cells354-drawn/pm60-back/cell-y146_25_p-60.png",
+   "size": [
+    800,
+    1200
+   ],
+   "sha256": "124e73416719dbbd37baf4c1f230a0437cddad5a45030d42ecafef4ecec9f3e9"
+  },
+  {
+   "id": "y146.25 p-45",
+   "layman": "back diagonal, near arm+hand image-left, far-arm sliver right, cape wide diagonal hem, medium-large soles, -45 low angle",
+   "file": "assets/cells354-drawn/pm45-back/cell-y146_25_p-45.png",
+   "size": [
+    800,
+    1200
+   ],
+   "sha256": "fabcdb4c1297f07e6b35915dde97f6fe61a4d32170a0d7a08627ecdd8ce535ee"
+  },
+  {
+   "id": "y146.25 p-30",
+   "layman": "slight anchor drawn",
+   "file": "assets/cells354-drawn/pm30-back/cell-y146_25_p-30.png",
+   "size": [
+    800,
+    1200
+   ],
+   "sha256": "c1d9577c345742e9e9f3c145d6289dfcd7ebec7442354bd26dd726cb482b9802"
+  },
+  {
+   "id": "y157.5 p-60",
+   "layman": "steep anchor drawn",
+   "file": "assets/cells354-drawn/pm60-back/cell-y157_5_p-60.png",
+   "size": [
+    800,
+    1200
+   ],
+   "sha256": "adabb87ef96b003d02108cb00ed4de17cd85cdc168879607e19f95d4142d81fa"
+  },
+  {
+   "id": "y157.5 p-45",
+   "layman": "nearly straight back, near arm image-left, far-arm sliver right, cape wide, medium soles, -45 low angle",
+   "file": "assets/cells354-drawn/pm45-back/cell-y157_5_p-45.png",
+   "size": [
+    800,
+    1200
+   ],
+   "sha256": "356f2ed5c972f67ae082221f1ec348d4fc2ad54876817b59b18d2ed89bba36a7"
+  },
+  {
+   "id": "y157.5 p-30",
+   "layman": "slight anchor drawn",
+   "file": "assets/cells354-drawn/pm30-back/cell-y157_5_p-30.png",
+   "size": [
+    800,
+    1200
+   ],
+   "sha256": "ce83cbc522bba1896ca6e201944bafd865e313df459b960db6236d03b0df3de6"
+  }
+ ],
+ "ahash16_pairwise_dist": {
+  "y135 p-60 vs y135 p-45": 42,
+  "y135 p-60 vs y135 p-30": 52,
+  "y135 p-60 vs y146.25 p-60": 26,
+  "y135 p-60 vs y146.25 p-45": 43,
+  "y135 p-60 vs y146.25 p-30": 55,
+  "y135 p-60 vs y157.5 p-60": 28,
+  "y135 p-60 vs y157.5 p-45": 50,
+  "y135 p-60 vs y157.5 p-30": 65,
+  "y135 p-45 vs y135 p-30": 28,
+  "y135 p-45 vs y146.25 p-60": 44,
+  "y135 p-45 vs y146.25 p-45": 21,
+  "y135 p-45 vs y146.25 p-30": 27,
+  "y135 p-45 vs y157.5 p-60": 46,
+  "y135 p-45 vs y157.5 p-45": 20,
+  "y135 p-45 vs y157.5 p-30": 41,
+  "y135 p-30 vs y146.25 p-60": 54,
+  "y135 p-30 vs y146.25 p-45": 19,
+  "y135 p-30 vs y146.25 p-30": 15,
+  "y135 p-30 vs y157.5 p-60": 54,
+  "y135 p-30 vs y157.5 p-45": 36,
+  "y135 p-30 vs y157.5 p-30": 35,
+  "y146.25 p-60 vs y146.25 p-45": 39,
+  "y146.25 p-60 vs y146.25 p-30": 59,
+  "y146.25 p-60 vs y157.5 p-60": 14,
+  "y146.25 p-60 vs y157.5 p-45": 46,
+  "y146.25 p-60 vs y157.5 p-30": 65,
+  "y146.25 p-45 vs y146.25 p-30": 28,
+  "y146.25 p-45 vs y157.5 p-60": 43,
+  "y146.25 p-45 vs y157.5 p-45": 31,
+  "y146.25 p-45 vs y157.5 p-30": 34,
+  "y146.25 p-30 vs y157.5 p-60": 57,
+  "y146.25 p-30 vs y157.5 p-45": 35,
+  "y146.25 p-30 vs y157.5 p-30": 22,
+  "y157.5 p-60 vs y157.5 p-45": 48,
+  "y157.5 p-60 vs y157.5 p-30": 57,
+  "y157.5 p-45 vs y157.5 p-30": 41
+ },
+ "pitch_dist_p45_vs_pm60": [
+  42,
+  39,
+  48
+ ],
+ "pitch_dist_p45_vs_pm30": [
+  28,
+  28,
+  41
+ ],
+ "yaw_neighbor_dist_p45": [
+  21,
+  31
+ ],
+ "missing": [],
+ "signed": "\u2014 Muse Cape",
+ "generation_note": "Generated ONE AT A TIME, viewed after each: y135 first 1ba38328 too steep (~p-60 soles/cape) REJECTED archived assets/superseded-do-not-use/drawn-pm45-back-rejects/, redraw d686500b halfway accepted; y146.25 first attempt service_overloaded, retry2 8ffa4f84 halfway accepted (soles on larger side); y157.5 9224b17f accepted. Owner verdict on pitch reads."
+}

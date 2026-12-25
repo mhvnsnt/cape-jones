@@ -1,0 +1,114 @@
+{
+ "row": "p-15 right (y67.5/78.75/90), same-yaw p0/p-30 anchors",
+ "method": "generated-drawn one at a time, identity-locked to same-yaw p0/p-30 anchors, magenta flood key, palette-locked (90,30,90), scale-locked ~92% frame height, NO warp/composite/transform",
+ "presentation": "strip rows=yaw cols=p0/p-15 NEW/p-30 + individual proofs; NO clean sheet/manifest (parent integrates)",
+ "cells": [
+  {
+   "id": "y67.5 p0",
+   "layman": "anchor",
+   "file": "assets/cells354-drawn/p0-right/cell-y67_5_p+0.png",
+   "size": [
+    800,
+    1200
+   ],
+   "sha256": "fe82267c8ec409a40c32e5b0360e8f198d28c0f597f331abe1dd81f1f5d62640"
+  },
+  {
+   "id": "y67.5 p-15",
+   "layman": "halfway 3/4-to-side, one eye, emblem sliver, far fist peeking, slight low-angle looking up 15",
+   "file": "assets/cells354-drawn/pm15-right/cell-y67_5_p-15.png",
+   "size": [
+    800,
+    1200
+   ],
+   "sha256": "f4fb8115d6a5e793db4c4bd9c991ab75fe35df85246669868663731f92654850"
+  },
+  {
+   "id": "y67.5 p-30",
+   "layman": "anchor",
+   "file": "assets/cells354-drawn/pm30-right/cell-y67_5_p-30.png",
+   "size": [
+    800,
+    1200
+   ],
+   "sha256": "be11e96aa79dcb3d479270fc41982397ebf8b0e9434d9ad2281924be9f7e4be6"
+  },
+  {
+   "id": "y78.75 p0",
+   "layman": "anchor",
+   "file": "assets/cells354-drawn/p0-right/cell-y78_75_p+0.png",
+   "size": [
+    800,
+    1200
+   ],
+   "sha256": "371f4bc7ad5f12f2b9b4e4918c017dbed390179af81a21503ddf2d74724d7f93"
+  },
+  {
+   "id": "y78.75 p-15",
+   "layman": "nearly side profile, far fist/foot peeking, emblem sliver absent (flag), slight low-angle looking up 15",
+   "file": "assets/cells354-drawn/pm15-right/cell-y78_75_p-15.png",
+   "size": [
+    800,
+    1200
+   ],
+   "sha256": "69ef4b9ebb84c41febab996835491e5fe670ddba210e4da6b7e936b109f58393"
+  },
+  {
+   "id": "y78.75 p-30",
+   "layman": "anchor",
+   "file": "assets/cells354-drawn/pm30-right/cell-y78_75_p-30.png",
+   "size": [
+    800,
+    1200
+   ],
+   "sha256": "0c98f7857c7497c12238f2d962d6935a67ab7a509b5ae35a63ace7a67cf2007b"
+  },
+  {
+   "id": "y90 p0",
+   "layman": "anchor",
+   "file": "assets/cells354-spherical/cells/cell-y90_0_p+0.png",
+   "size": [
+    800,
+    1200
+   ],
+   "sha256": "f6c9f7d780822acf5566cdfe19e1a45ec339b45a2a194d663f7039dc1c5aaf10"
+  },
+  {
+   "id": "y90 p-15",
+   "layman": "right side profile, emblem sliver as in anchors, slight low-angle looking up 15",
+   "file": "assets/cells354-drawn/pm15-right/cell-y90_0_p-15.png",
+   "size": [
+    800,
+    1200
+   ],
+   "sha256": "7e2596b1cff29eb1d43a24e5f2faa93523962c844781395ebcf308061ee21c68"
+  },
+  {
+   "id": "y90 p-30",
+   "layman": "anchor",
+   "file": "assets/cells354-spherical/cells/cell-y90_0_p-30.png",
+   "size": [
+    800,
+    1200
+   ],
+   "sha256": "c97d6342e9d9daa4e5c2dc61f219ab731413fba8472ea05deceb9931872c33d0"
+  }
+ ],
+ "ahash16_pairwise_dist": {
+  "y67.5 p0 vs y67.5 p-15": 13,
+  "y67.5 p0 vs y67.5 p-30": 42,
+  "y67.5 p-15 vs y67.5 p-30": 37,
+  "y78.75 p0 vs y78.75 p-15": 15,
+  "y78.75 p0 vs y78.75 p-30": 34,
+  "y78.75 p-15 vs y78.75 p-30": 31,
+  "y90 p0 vs y90 p-15": 7,
+  "y90 p0 vs y90 p-30": 43,
+  "y90 p-15 vs y90 p-30": 44,
+  "y67.5 p-15 vs y78.75 p-15": 11,
+  "y67.5 p-15 vs y90 p-15": 19,
+  "y78.75 p-15 vs y90 p-15": 16
+ },
+ "neighbor_identical": 0,
+ "signed": "\u2014 Muse Cape",
+ "generation_note": "3 slots one at a time + 1 reject: y67.5 kept (emblem sliver, far fist); y78.75 first attempt 3b6ccb86 rejected unused (head shrink/jaw drift), redraw 64ae16b8 kept (head/jaw restored, far fist/foot peeking, emblem sliver ABSENT flag, yaw reads ~82); y90 kept (profile, emblem sliver). Raw native 800x1200. Owner verdict."
+}

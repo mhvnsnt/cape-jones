@@ -1,0 +1,78 @@
+{
+ "row": "p+30 front-right to right",
+ "method": "generated-drawn one at a time, identity-locked to both anchors, magenta flood key, palette-locked (90,30,90), NO warp/composite/transform",
+ "presentation": "separate strip between anchors + individual proofs; NO clean sheet/manifest (parent integrates)",
+ "cells": [
+  {
+   "id": "y45 p+30",
+   "layman": "front-right 3/4, moderate high-angle looking down 30 (anchor)",
+   "file": "assets/cells354-spherical/cells/cell-y45_0_p+30.png",
+   "size": [
+    800,
+    1200
+   ],
+   "sha256": "d010d7756d2bec6f80ac61564228549e2f8c276e875fcf9366b83d2b94aaf952"
+  },
+  {
+   "id": "y56.25 p+30",
+   "layman": "just past 3/4 toward side, far eye barely visible sliver, moderate high-angle looking down 30",
+   "file": "assets/cells354-drawn/p30-right/cell-y56_25_p+30.png",
+   "size": [
+    800,
+    1200
+   ],
+   "sha256": "2f2ebf22775582259b8fb646b039ea28cf90f98b64b41df0fe5f1616e6314d92"
+  },
+  {
+   "id": "y67.5 p+30",
+   "layman": "halfway 3/4-to-side, narrower torso, one eye, emblem sliver, far fist peeking, moderate high-angle looking down 30",
+   "file": "assets/cells354-drawn/p30-right/cell-y67_5_p+30.png",
+   "size": [
+    800,
+    1200
+   ],
+   "sha256": "5f0438faecccb1fa3af6a6783dc25bbfb4b0196440426d31c73f7cc76dce593e"
+  },
+  {
+   "id": "y78.75 p+30",
+   "layman": "nearly side profile, slight front chest/emblem visible, moderate high-angle looking down 30",
+   "file": "assets/cells354-drawn/p30-right/cell-y78_75_p+30.png",
+   "size": [
+    800,
+    1200
+   ],
+   "sha256": "9143ee31062dd977711e7d9476efafa025d43378ac6a6b4d4b3ed71a7387c71c"
+  },
+  {
+   "id": "y90 p+30",
+   "layman": "right side profile, moderate high-angle looking down 30 (anchor)",
+   "file": "assets/cells354-spherical/cells/cell-y90_0_p+30.png",
+   "size": [
+    800,
+    1200
+   ],
+   "sha256": "a656c36f655e185d63305181f656280fe8e3f7248ddfb4b02f582ca9be899f6a"
+  }
+ ],
+ "ahash16_pairwise_dist": {
+  "y45 p+30 vs y56.25 p+30": 20,
+  "y45 p+30 vs y67.5 p+30": 28,
+  "y45 p+30 vs y78.75 p+30": 27,
+  "y45 p+30 vs y90 p+30": 44,
+  "y56.25 p+30 vs y67.5 p+30": 10,
+  "y56.25 p+30 vs y78.75 p+30": 7,
+  "y56.25 p+30 vs y90 p+30": 28,
+  "y67.5 p+30 vs y78.75 p+30": 7,
+  "y67.5 p+30 vs y90 p+30": 26,
+  "y78.75 p+30 vs y90 p+30": 23
+ },
+ "neighbor_dist": [
+  20,
+  10,
+  7,
+  23
+ ],
+ "neighbor_identical": 0,
+ "signed": "\u2014 Muse Cape",
+ "generation_note": "3 slots one at a time + 1 reject redraw: call1 prompted/read y56.25 (far-eye sliver, darker magenta bg keyed same thresholds); call2 prompted y67.5 overshot near-profile assigned y78.75 (small cowl-top point flag); call3 wide-chest y67.5 REJECTED (torso wider than y56.25, ahash dist to y45 only 3, raw 9143178f unused) and redrawn narrower, read y67.5. Monotonic strip; owner verdict."
+}

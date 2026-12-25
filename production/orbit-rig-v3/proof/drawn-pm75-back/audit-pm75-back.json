@@ -1,0 +1,84 @@
+{
+ "row": "p-75 back-right to back (worm-eye)",
+ "method": "generated-drawn one at a time, identity-locked to both anchors, magenta flood key, palette-locked (90,30,90), NO warp/composite/transform",
+ "presentation": "separate strip between anchors + individual proofs (no clean sheet/manifest per parent direction this lane)",
+ "cells": [
+  {
+   "id": "y135 p-75",
+   "layman": "back-right three-quarter, worm-eye (anchor, near-symmetric)",
+   "file": "assets/cells354-spherical/cells/cell-y135_0_p-75.png",
+   "size": [
+    800,
+    1200
+   ],
+   "sha256": "49be46115875a3d2aee5066db43ab2a3a7e4424e1368e97b9c6fc02367e883bf"
+  },
+  {
+   "id": "y146.25 p-75",
+   "layman": "back-right turn, no face, viewer-left arm wide, viewer-right arm thin sliver, diagonal cape hem, worm-eye, huge boot soles",
+   "file": "assets/cells354-drawn/pm75-back/cell-y146_25_p-75.png",
+   "size": [
+    800,
+    1200
+   ],
+   "sha256": "577c2e8347eff1b49da8c103de35b4d4eb6d86114bfea6e2d2070ee550b014f5"
+  },
+  {
+   "id": "y157.5 p-75",
+   "layman": "halfway back-right to back, no face, both arms open viewer-left slightly larger, cape hem almost level, worm-eye",
+   "file": "assets/cells354-drawn/pm75-back/cell-y157_5_p-75.png",
+   "size": [
+    800,
+    1200
+   ],
+   "sha256": "61d56484c7a1df42c76a561b30dd6e61352d5df85a0ec332ccb146d4934c2330"
+  },
+  {
+   "id": "y168.75 p-75",
+   "layman": "nearly straight back, equal arm slivers, cape symmetric level hem, worm-eye",
+   "file": "assets/cells354-drawn/pm75-back/cell-y168_75_p-75.png",
+   "size": [
+    800,
+    1200
+   ],
+   "sha256": "3614b58900beb1dea4b6ed0ffee9f0ca097a5368aeb3f63702791f93a962b945"
+  },
+  {
+   "id": "y180 p-75",
+   "layman": "straight back, worm-eye (anchor)",
+   "file": "assets/cells354-spherical/cells/cell-y180_0_p-75.png",
+   "size": [
+    800,
+    1200
+   ],
+   "sha256": "5b8978ff3f7b4988e86f927b4016529c0ad714800edb39b9f598e1bff28c838e"
+  }
+ ],
+ "ahash16_pairwise_dist": {
+  "y135 p-75 vs y146.25 p-75": 24,
+  "y135 p-75 vs y157.5 p-75": 6,
+  "y135 p-75 vs y168.75 p-75": 2,
+  "y135 p-75 vs y180 p-75": 5,
+  "y146.25 p-75 vs y157.5 p-75": 22,
+  "y146.25 p-75 vs y168.75 p-75": 22,
+  "y146.25 p-75 vs y180 p-75": 19,
+  "y157.5 p-75 vs y168.75 p-75": 4,
+  "y157.5 p-75 vs y180 p-75": 3,
+  "y168.75 p-75 vs y180 p-75": 3
+ },
+ "neighbor_dist": [
+  24,
+  22,
+  4,
+  3
+ ],
+ "neighbor_identical": 0,
+ "dist_from_first_anchor": [
+  24,
+  6,
+  2,
+  5
+ ],
+ "signed": "\u2014 Muse Cape",
+ "generation_note": "Generated one at a time: y146.25 first draw 44c3a860 REJECTED on strip view (near-repeat, cowl dip, no readable turn, kept unused in raw/); y146.25 regen 920afecd accepted clear back-right turn (stronger than near-symmetric y135 anchor - anchor flaw, fills monotonic to y180); y157.5 222033d2 accepted halfway; y168.75 da73a525 accepted nearly straight back. Anchors y135 vs y180 ahash16 dist 5 (near-duplicate spherical sector). Owner verdict on angle reads."
+}

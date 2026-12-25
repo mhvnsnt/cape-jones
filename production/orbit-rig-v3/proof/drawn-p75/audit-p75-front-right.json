@@ -1,0 +1,107 @@
+{
+ "row": "p+75 front to front-right",
+ "method": "generated-drawn one at a time, identity-locked to both anchors, magenta-dominance key, NO warp/composite/transform",
+ "cells": [
+  {
+   "id": "y0 p+75",
+   "layman": "angle 1 front bird-eye (anchor)",
+   "file": "assets/cells354-spherical/cells/cell-y0_0_p+75.png",
+   "size": [
+    800,
+    1200
+   ],
+   "alpha_bbox": [
+    95,
+    222,
+    704,
+    978
+   ],
+   "sha256": "fb5fa0e303b738019f042cafb419879820e3ebf14cd414f0c1e9a404ea2ff94d"
+  },
+  {
+   "id": "y11.25 p+75",
+   "layman": "slightly turned right from above",
+   "file": "assets/cells354-drawn/p75-front-right/cell-y11_25_p+75.png",
+   "size": [
+    800,
+    1200
+   ],
+   "alpha_bbox": [
+    97,
+    182,
+    704,
+    1021
+   ],
+   "sha256": "48b5ccd547f356f9a7294fe4dfdb1a1c7f0348e019b637d7b19da334b19a4e33"
+  },
+  {
+   "id": "y22.5 p+75",
+   "layman": "eighth-turn right from above",
+   "file": "assets/cells354-drawn/p75-front-right/cell-y22_5_p+75.png",
+   "size": [
+    800,
+    1200
+   ],
+   "alpha_bbox": [
+    117,
+    209,
+    668,
+    1006
+   ],
+   "sha256": "efd8cb4b77632c25471a0b01f8e3182f28bbcb110e1e74ac4c8a28b75c9bb4c6"
+  },
+  {
+   "id": "y33.75 p+75",
+   "layman": "nearly 3/4 right from above",
+   "file": "assets/cells354-drawn/p75-front-right/cell-y33_75_p+75.png",
+   "size": [
+    800,
+    1200
+   ],
+   "alpha_bbox": [
+    118,
+    91,
+    679,
+    1117
+   ],
+   "sha256": "0fd735d75e34ed02e09dafa7b6d440eebf084d22b3030a7bc22cc749e91b8112"
+  },
+  {
+   "id": "y45 p+75",
+   "layman": "angle 2 front-right 3/4 bird-eye (anchor)",
+   "file": "assets/cells354-spherical/cells/cell-y45_0_p+75.png",
+   "size": [
+    800,
+    1200
+   ],
+   "alpha_bbox": [
+    100,
+    77,
+    699,
+    1086
+   ],
+   "sha256": "64c0fbfa19f60ce0477faa86d6c43c5ddd8e91bf719a08d42636d9fbc53c6c54"
+  }
+ ],
+ "signed": "\u2014 Muse Cape",
+ "ahash16_pairwise_dist": {
+  "y0 p+75 vs y11.25 p+75": 22,
+  "y0 p+75 vs y22.5 p+75": 32,
+  "y0 p+75 vs y33.75 p+75": 43,
+  "y0 p+75 vs y45 p+75": 57,
+  "y11.25 p+75 vs y22.5 p+75": 18,
+  "y11.25 p+75 vs y33.75 p+75": 33,
+  "y11.25 p+75 vs y45 p+75": 47,
+  "y22.5 p+75 vs y33.75 p+75": 37,
+  "y22.5 p+75 vs y45 p+75": 49,
+  "y33.75 p+75 vs y45 p+75": 38
+ },
+ "neighbor_dist": [
+  22,
+  18,
+  37,
+  38
+ ],
+ "neighbor_identical": 0,
+ "palette_correction": "Dec22 cowl drift fixed: before mode ~(67-70,27-30,67-70) alpha~170, after (102,32,113)/(98,31,105)/(93,30,97) alpha 255; PALETTE-LOCK-DEC22.md; gate palette-lock-cowl + cowl-alpha-interior PASS, drift original FAIL verified"
+}

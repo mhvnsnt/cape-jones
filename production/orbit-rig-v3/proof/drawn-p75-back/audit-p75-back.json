@@ -1,0 +1,84 @@
+{
+ "row": "p+75 back-right to back",
+ "method": "generated-drawn one at a time, identity-locked to both anchors, magenta flood key, palette-locked (90,30,90), NO warp/composite/transform",
+ "presentation": "standing: full clean sheet with new three added + separate strip between anchors, every next-three batch",
+ "cells": [
+  {
+   "id": "y135 p+75",
+   "layman": "back-right 3/4 bird-eye (anchor)",
+   "file": "assets/cells354-spherical/cells/cell-y135_0_p+75.png",
+   "size": [
+    800,
+    1200
+   ],
+   "sha256": "3d2bda12c4bc016c4ef362c3d86a62e259d7d4f7c12bab464837fb287f60ed9d"
+  },
+  {
+   "id": "y146.25 p+75",
+   "layman": "past back-right toward back, from above",
+   "file": "assets/cells354-drawn/p75-back/cell-y146_25_p+75.png",
+   "size": [
+    800,
+    1200
+   ],
+   "sha256": "0f371208297d84e10c1cac6a3452627769a44282a10f95d1d851208a75652550"
+  },
+  {
+   "id": "y157.5 p+75",
+   "layman": "halfway back-right to back, from above",
+   "file": "assets/cells354-drawn/p75-back/cell-y157_5_p+75.png",
+   "size": [
+    800,
+    1200
+   ],
+   "sha256": "b0b4bcf0637a02e415e8cde6086477a3cdfcd33e0a03b9c2508ca3e3c782b730"
+  },
+  {
+   "id": "y168.75 p+75",
+   "layman": "nearly dead back, from above",
+   "file": "assets/cells354-drawn/p75-back/cell-y168_75_p+75.png",
+   "size": [
+    800,
+    1200
+   ],
+   "sha256": "93e2627b5e53c451dc4b65040d11c56aa95e66a0095db3e666af89fcbd29cde2"
+  },
+  {
+   "id": "y180 p+75",
+   "layman": "dead back bird-eye (anchor)",
+   "file": "assets/cells354-spherical/cells/cell-y180_0_p+75.png",
+   "size": [
+    800,
+    1200
+   ],
+   "sha256": "76a5d3b10aa7dd7a8785c3f1288565cedc82e3a8135aa5e9d570bb66fc1fc34b"
+  }
+ ],
+ "ahash16_pairwise_dist": {
+  "y135 p+75 vs y146.25 p+75": 9,
+  "y135 p+75 vs y157.5 p+75": 25,
+  "y135 p+75 vs y168.75 p+75": 40,
+  "y135 p+75 vs y180 p+75": 46,
+  "y146.25 p+75 vs y157.5 p+75": 16,
+  "y146.25 p+75 vs y168.75 p+75": 35,
+  "y146.25 p+75 vs y180 p+75": 43,
+  "y157.5 p+75 vs y168.75 p+75": 25,
+  "y157.5 p+75 vs y180 p+75": 33,
+  "y168.75 p+75 vs y180 p+75": 16
+ },
+ "neighbor_dist": [
+  9,
+  16,
+  25,
+  16
+ ],
+ "neighbor_identical": 0,
+ "dist_from_y135_anchor": [
+  9,
+  25,
+  40,
+  46
+ ],
+ "signed": "\u2014 Muse Cape",
+ "clean_count": "67 prior + 3 new pending verdict = 70/354"
+}

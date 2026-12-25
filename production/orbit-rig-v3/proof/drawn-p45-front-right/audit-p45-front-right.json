@@ -1,0 +1,156 @@
+{
+ "row": "p+45 front-right y33.75/45/56.25, pitch halfway between same-yaw p+60/p+30",
+ "method": "generated-drawn one at a time serially, identity-locked same-yaw p+60/p+30 neighbors, magenta flood key, palette-locked (90,30,90), scale interp lock, NO warp/composite/transform",
+ "presentation": "pitch-column strip (3 yaw x p+60/p+45/p+30) + yaw strip of new three + individual proofs; no clean sheet, no git per parent",
+ "cells": [
+  {
+   "id": "y33.75 p+60",
+   "layman": "same-yaw neighbor",
+   "file": "assets/cells354-drawn/p60-front-right/cell-y33_75_p+60.png",
+   "size": [
+    800,
+    1200
+   ],
+   "sha256": "b889b346e3a5e88e880a7c3299193a4930044e48a60a2cd7d17715ab010be336"
+  },
+  {
+   "id": "y33.75 p+45",
+   "layman": "nearly front-right 3/4, pitch halfway p+60/p+30",
+   "file": "assets/cells354-drawn/p45-front-right/cell-y33_75_p+45.png",
+   "size": [
+    800,
+    1200
+   ],
+   "sha256": "91b90721ffb454fefccde17d7c99653ef78135e3c6fff2fe0a0264120d13c158"
+  },
+  {
+   "id": "y33.75 p+30",
+   "layman": "same-yaw neighbor",
+   "file": "assets/cells354-drawn/p30-front-right/cell-y33_75_p+30.png",
+   "size": [
+    800,
+    1200
+   ],
+   "sha256": "9fa289fb01c432cf1f58da93f6bd57acf5b989432a520c4ed25005706d575daa"
+  },
+  {
+   "id": "y45 p+60",
+   "layman": "same-yaw neighbor",
+   "file": "assets/cells354-spherical/cells/cell-y45_0_p+60.png",
+   "size": [
+    800,
+    1200
+   ],
+   "sha256": "e16926741d4040af8d85c8a0a13b37d3ca41f7fa4ef1524e035579df6c90b4db"
+  },
+  {
+   "id": "y45 p+45",
+   "layman": "front-right 3/4, pitch halfway p+60/p+30",
+   "file": "assets/cells354-drawn/p45-front-right/cell-y45_0_p+45.png",
+   "size": [
+    800,
+    1200
+   ],
+   "sha256": "357f7e8695f79959a6af5bacdb7bebc57796495093e59eab29348fd5dd236340"
+  },
+  {
+   "id": "y45 p+30",
+   "layman": "same-yaw neighbor",
+   "file": "assets/cells354-spherical/cells/cell-y45_0_p+30.png",
+   "size": [
+    800,
+    1200
+   ],
+   "sha256": "d010d7756d2bec6f80ac61564228549e2f8c276e875fcf9366b83d2b94aaf952"
+  },
+  {
+   "id": "y56.25 p+60",
+   "layman": "same-yaw neighbor",
+   "file": "assets/cells354-drawn/p60-right/cell-y56_25_p+60.png",
+   "size": [
+    800,
+    1200
+   ],
+   "sha256": "bc45cc131894cbd1768ad0d4f9ceb5a1ac749f4ee244b37b278f1726a2f19df5"
+  },
+  {
+   "id": "y56.25 p+45",
+   "layman": "past 3/4 toward side, pitch halfway p+60/p+30",
+   "file": "assets/cells354-drawn/p45-front-right/cell-y56_25_p+45.png",
+   "size": [
+    800,
+    1200
+   ],
+   "sha256": "c0893a9ad850f2b02a6514a9d89482b8c4dfb7d3d89d091318b3531b4dfaa5bd"
+  },
+  {
+   "id": "y56.25 p+30",
+   "layman": "same-yaw neighbor",
+   "file": "assets/cells354-drawn/p30-right/cell-y56_25_p+30.png",
+   "size": [
+    800,
+    1200
+   ],
+   "sha256": "2f2ebf22775582259b8fb646b039ea28cf90f98b64b41df0fe5f1616e6314d92"
+  }
+ ],
+ "ahash16_pairwise_dist": {
+  "y33.75 p+60 vs y33.75 p+45": 40,
+  "y33.75 p+60 vs y33.75 p+30": 57,
+  "y33.75 p+60 vs y45 p+60": 4,
+  "y33.75 p+60 vs y45 p+45": 59,
+  "y33.75 p+60 vs y45 p+30": 57,
+  "y33.75 p+60 vs y56.25 p+60": 45,
+  "y33.75 p+60 vs y56.25 p+45": 48,
+  "y33.75 p+60 vs y56.25 p+30": 61,
+  "y33.75 p+45 vs y33.75 p+30": 41,
+  "y33.75 p+45 vs y45 p+60": 42,
+  "y33.75 p+45 vs y45 p+45": 23,
+  "y33.75 p+45 vs y45 p+30": 41,
+  "y33.75 p+45 vs y56.25 p+60": 25,
+  "y33.75 p+45 vs y56.25 p+45": 28,
+  "y33.75 p+45 vs y56.25 p+30": 47,
+  "y33.75 p+30 vs y45 p+60": 59,
+  "y33.75 p+30 vs y45 p+45": 28,
+  "y33.75 p+30 vs y45 p+30": 4,
+  "y33.75 p+30 vs y56.25 p+60": 28,
+  "y33.75 p+30 vs y56.25 p+45": 27,
+  "y33.75 p+30 vs y56.25 p+30": 20,
+  "y45 p+60 vs y45 p+45": 59,
+  "y45 p+60 vs y45 p+30": 59,
+  "y45 p+60 vs y56.25 p+60": 47,
+  "y45 p+60 vs y56.25 p+45": 50,
+  "y45 p+60 vs y56.25 p+30": 63,
+  "y45 p+45 vs y45 p+30": 28,
+  "y45 p+45 vs y56.25 p+60": 22,
+  "y45 p+45 vs y56.25 p+45": 23,
+  "y45 p+45 vs y56.25 p+30": 38,
+  "y45 p+30 vs y56.25 p+60": 28,
+  "y45 p+30 vs y56.25 p+45": 27,
+  "y45 p+30 vs y56.25 p+30": 20,
+  "y56.25 p+60 vs y56.25 p+45": 11,
+  "y56.25 p+60 vs y56.25 p+30": 30,
+  "y56.25 p+45 vs y56.25 p+30": 27
+ },
+ "pitch_neighbor_dist": {
+  "y33.75": [
+   40,
+   41
+  ],
+  "y45": [
+   59,
+   28
+  ],
+  "y56.25": [
+   11,
+   27
+  ]
+ },
+ "yaw_neighbor_dist_new": [
+  23,
+  23
+ ],
+ "neighbor_identical": 0,
+ "signed": "\u2014 Muse Cape",
+ "generation_note": "Generated ONE AT A TIME serially (4 calls, no overloads; y56.25 first take 4ecb0bf2 REJECTED yaw overshoot to near-profile/narrow, archived raw/rejected/, redraw f9c0d36d kept wide jaw/emblem/far fist), identity-locked to same-yaw p+60 (first ref) + p+30 (second ref) neighbors, pitch prompted exactly halfway p+45, 1280x1920 magenta. Raw uids 25828a3b (y33.75) / 2f4de1fc (y45) / f9c0d36d (y56.25 kept). Scale interp lock height +-3% of same-yaw midpoint: dev -1.35/-0.62/+0.64%, no registration. Widths 526/492/441 vs interp 544/552/419 (all between p+30 and p+60 widths; y45 width -10.9% vs interp, pitch reads closer to p+30 in ahash - owner verdict). All-white eyes, no pupils. No warp/composite/transform, no sheet, no git. \u2014 Muse Cape"
+}

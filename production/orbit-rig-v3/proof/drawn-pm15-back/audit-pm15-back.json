@@ -1,0 +1,151 @@
+{
+ "row": "p-15 slight-low-angle back (rows=yaw, cols=p0 anchor / p-15 NEW / p-30 anchor)",
+ "method": "generated-drawn one at a time, identity-locked same-yaw p0+p-30, magenta flood key, palette-locked (90,30,90), scale-lock register>3%, unsharp RGB-only percent60 x3, NO warp/composite/transform",
+ "presentation": "separate pitch strip + individual proofs (no sheet/git per parent direction this lane)",
+ "cells": [
+  {
+   "id": "y135 p0",
+   "layman": "level anchor spherical (mirrored: near arm image-right)",
+   "file": "assets/cells354-spherical/cells/cell-y135_0_p+0.png",
+   "size": [
+    800,
+    1200
+   ],
+   "sha256": "f438ff851b366d817cbb83ffa90fe550e619893322f602a45377a6c688abfca0"
+  },
+  {
+   "id": "y135 p-15",
+   "layman": "back-right diagonal, near arm image-left, cape flaring image-right diagonal hem, tiny cheek sliver, slight low angle",
+   "file": "assets/cells354-drawn/pm15-back/cell-y135_0_p-15.png",
+   "size": [
+    800,
+    1200
+   ],
+   "sha256": "063f770623a94744f4b1eb7c8df1f926a2949a7996fce64d2927f2fc72079931"
+  },
+  {
+   "id": "y135 p-30",
+   "layman": "low-angle anchor spherical (cape image-right)",
+   "file": "assets/cells354-spherical/cells/cell-y135_0_p-30.png",
+   "size": [
+    800,
+    1200
+   ],
+   "sha256": "0901a7af85123d16796dd6106bcefd03ee4b6dd73839ea366b8185ec3b601c57"
+  },
+  {
+   "id": "y146.25 p0",
+   "layman": "level anchor drawn (mirrored: near arm image-right)",
+   "file": "assets/cells354-drawn/p0-back/cell-y146_25_p+0.png",
+   "size": [
+    800,
+    1200
+   ],
+   "sha256": "fa52ea20c99a2cac2f8787757e39bf04d5c6737564089b13bd6e4e8e3971717d"
+  },
+  {
+   "id": "y146.25 p-15",
+   "layman": "mostly back, slight diagonal, near arm image-left, cape wide flaring image-right, far-arm sliver right, slight low angle",
+   "file": "assets/cells354-drawn/pm15-back/cell-y146_25_p-15.png",
+   "size": [
+    800,
+    1200
+   ],
+   "sha256": "be5299a9ea5a33546bb1d3b275ba0029a1e07fb4e1a0247029e0c99a70f741d0"
+  },
+  {
+   "id": "y146.25 p-30",
+   "layman": "low-angle anchor drawn (cape image-right)",
+   "file": "assets/cells354-drawn/pm30-back/cell-y146_25_p-30.png",
+   "size": [
+    800,
+    1200
+   ],
+   "sha256": "c1d9577c345742e9e9f3c145d6289dfcd7ebec7442354bd26dd726cb482b9802"
+  },
+  {
+   "id": "y157.5 p0",
+   "layman": "level anchor drawn (mirrored: near arm image-right)",
+   "file": "assets/cells354-drawn/p0-back/cell-y157_5_p+0.png",
+   "size": [
+    800,
+    1200
+   ],
+   "sha256": "44a86e246c6343830c3f732a5f024403e7b22847f4e814ea95a7d1fc806ba450"
+  },
+  {
+   "id": "y157.5 p-15",
+   "layman": "nearly straight back, near arm image-left, cape covering back flaring image-right, far-arm sliver right, slight low angle",
+   "file": "assets/cells354-drawn/pm15-back/cell-y157_5_p-15.png",
+   "size": [
+    800,
+    1200
+   ],
+   "sha256": "b645c614378089510c13262361b5ac3749d900e54892ca13de686265f4fd655a"
+  },
+  {
+   "id": "y157.5 p-30",
+   "layman": "low-angle anchor drawn (cape image-right)",
+   "file": "assets/cells354-drawn/pm30-back/cell-y157_5_p-30.png",
+   "size": [
+    800,
+    1200
+   ],
+   "sha256": "ce83cbc522bba1896ca6e201944bafd865e313df459b960db6236d03b0df3de6"
+  }
+ ],
+ "ahash16_pairwise_dist": {
+  "y135 p0 vs y135 p-15": 67,
+  "y135 p0 vs y135 p-30": 62,
+  "y135 p0 vs y146.25 p0": 23,
+  "y135 p0 vs y146.25 p-15": 69,
+  "y135 p0 vs y146.25 p-30": 55,
+  "y135 p0 vs y157.5 p0": 37,
+  "y135 p0 vs y157.5 p-15": 60,
+  "y135 p0 vs y157.5 p-30": 59,
+  "y135 p-15 vs y135 p-30": 29,
+  "y135 p-15 vs y146.25 p0": 58,
+  "y135 p-15 vs y146.25 p-15": 24,
+  "y135 p-15 vs y146.25 p-30": 26,
+  "y135 p-15 vs y157.5 p0": 48,
+  "y135 p-15 vs y157.5 p-15": 35,
+  "y135 p-15 vs y157.5 p-30": 36,
+  "y135 p-30 vs y146.25 p0": 67,
+  "y135 p-30 vs y146.25 p-15": 37,
+  "y135 p-30 vs y146.25 p-30": 15,
+  "y135 p-30 vs y157.5 p0": 59,
+  "y135 p-30 vs y157.5 p-15": 38,
+  "y135 p-30 vs y157.5 p-30": 35,
+  "y146.25 p0 vs y146.25 p-15": 56,
+  "y146.25 p0 vs y146.25 p-30": 58,
+  "y146.25 p0 vs y157.5 p0": 16,
+  "y146.25 p0 vs y157.5 p-15": 59,
+  "y146.25 p0 vs y157.5 p-30": 60,
+  "y146.25 p-15 vs y146.25 p-30": 30,
+  "y146.25 p-15 vs y157.5 p0": 44,
+  "y146.25 p-15 vs y157.5 p-15": 29,
+  "y146.25 p-15 vs y157.5 p-30": 38,
+  "y146.25 p-30 vs y157.5 p0": 52,
+  "y146.25 p-30 vs y157.5 p-15": 27,
+  "y146.25 p-30 vs y157.5 p-30": 22,
+  "y157.5 p0 vs y157.5 p-15": 45,
+  "y157.5 p0 vs y157.5 p-30": 48,
+  "y157.5 p-15 vs y157.5 p-30": 11
+ },
+ "pitch_dist_p15_vs_p0": [
+  67,
+  56,
+  45
+ ],
+ "pitch_dist_p15_vs_pm30": [
+  29,
+  30,
+  11
+ ],
+ "yaw_neighbor_dist_p15": [
+  24,
+  29
+ ],
+ "signed": "\u2014 Muse Cape",
+ "generation_note": "Generated ONE AT A TIME, viewed after each: y135 48158ea0 back-right diagonal; y146.25 0b098be0 mostly back; y157.5 12b1696c nearly straight back. No rejects. FLAG: p0 anchors mirrored (near arm image-right, cape image-left) vs p-30 anchors (near arm image-left, cape image-right); kept p-30 orientation for negative-pitch continuity, so p0->p-15 flips side while p-15->p-30 does not. y135 has no drawn p0/p-30 cells, spherical same-yaw anchors used. Owner verdict."
+}

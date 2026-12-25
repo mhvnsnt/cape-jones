@@ -1,0 +1,281 @@
+{
+ "row": "p+45 back-left (pitch halfway between same-yaw p+60/p+30)",
+ "method": "generated-drawn one at a time serially, identity-locked to same-yaw p+60/p+30 neighbors, magenta flood key, palette-locked (90,30,90), scale-interp lock, NO warp/composite/transform/sheet/git",
+ "presentation": "strip per yaw p+60|p+45 NEW|p+30 + individual proofs",
+ "cells": [
+  {
+   "id": "y168.75 p+60",
+   "layman": "same-yaw steep neighbor",
+   "file": "assets/cells354-drawn/p60-back/cell-y168_75_p+60.png",
+   "size": [
+    800,
+    1200
+   ],
+   "sha256": "ea0830b58d49e716bde0e2262ca568eb3016baa08616928bd232747fca680c95"
+  },
+  {
+   "id": "y168.75 p+45 NEW",
+   "layman": "nearly straight back, no face, image-left arm a touch more visible, cape near-symmetric, +45 high angle",
+   "file": "assets/cells354-drawn/p45-back-left/cell-y168_75_p+45.png",
+   "size": [
+    800,
+    1200
+   ],
+   "sha256": "adbd9b3a3edafb843623b8f0f3154aed5ab87a4db8f195c9b569d4c8272f9415"
+  },
+  {
+   "id": "y168.75 p+30",
+   "layman": "same-yaw slight neighbor",
+   "file": "assets/cells354-drawn/p30-back/cell-y168_75_p+30.png",
+   "size": [
+    800,
+    1200
+   ],
+   "sha256": "4958cac09d025ecb706dfe91a3ad9962372b4829cd4cbd90696c7427873528e0"
+  },
+  {
+   "id": "y180 p+60",
+   "layman": "same-yaw steep neighbor",
+   "file": "assets/cells354-spherical/cells/cell-y180_0_p+60.png",
+   "size": [
+    800,
+    1200
+   ],
+   "sha256": "ec8410d80c89c9e3547fdc92c6e82ed58b37ad6118f70150f505a3e77fa55fa0"
+  },
+  {
+   "id": "y180 p+45 NEW",
+   "layman": "straight back symmetric, no face, both arms equal, symmetric cape hem, +45 high angle",
+   "file": "assets/cells354-drawn/p45-back-left/cell-y180_0_p+45.png",
+   "size": [
+    800,
+    1200
+   ],
+   "sha256": "36642b407360766ead7af9f815b8785c09e748208b3e4a8d70be98c498efde3c"
+  },
+  {
+   "id": "y180 p+30",
+   "layman": "same-yaw slight neighbor",
+   "file": "assets/cells354-spherical/cells/cell-y180_0_p+30.png",
+   "size": [
+    800,
+    1200
+   ],
+   "sha256": "4f77051d2997c009f5b5e5a887675d4150d19ab76f6569f1f19dd20006bfaa24"
+  },
+  {
+   "id": "y191.25 p+60",
+   "layman": "same-yaw steep neighbor",
+   "file": "assets/cells354-drawn/p60-back-left/cell-y191_25_p+60.png",
+   "size": [
+    800,
+    1200
+   ],
+   "sha256": "be2e565617356e96c631c9eeb083232042f98de54fc80f7d98c18619026e68d9"
+  },
+  {
+   "id": "y191.25 p+45 NEW",
+   "layman": "nearly straight back just past back toward back-left, no face, image-right arm a touch more visible, cape hem slightly asymmetric, +45 high angle",
+   "file": "assets/cells354-drawn/p45-back-left/cell-y191_25_p+45.png",
+   "size": [
+    800,
+    1200
+   ],
+   "sha256": "97b7bea7daf4f0702dade50e6098cd7f1cc05f202d820a25a2caafa4242099ea"
+  },
+  {
+   "id": "y191.25 p+30",
+   "layman": "same-yaw slight neighbor",
+   "file": "assets/cells354-drawn/p30-back-left/cell-y191_25_p+30.png",
+   "size": [
+    800,
+    1200
+   ],
+   "sha256": "1172fe983520c74bb3b06a2f842b17854f4b7e3ce63c115a24c60b9a26979bcd"
+  }
+ ],
+ "ahash16_pairwise_dist": {
+  "y168.75 p+60 vs y168.75 p+45 NEW": 35,
+  "y168.75 p+60 vs y168.75 p+30": 62,
+  "y168.75 p+60 vs y180 p+60": 33,
+  "y168.75 p+60 vs y180 p+45 NEW": 27,
+  "y168.75 p+60 vs y180 p+30": 54,
+  "y168.75 p+60 vs y191.25 p+60": 37,
+  "y168.75 p+60 vs y191.25 p+45 NEW": 37,
+  "y168.75 p+60 vs y191.25 p+30": 59,
+  "y168.75 p+45 NEW vs y168.75 p+30": 63,
+  "y168.75 p+45 NEW vs y180 p+60": 38,
+  "y168.75 p+45 NEW vs y180 p+45 NEW": 30,
+  "y168.75 p+45 NEW vs y180 p+30": 61,
+  "y168.75 p+45 NEW vs y191.25 p+60": 28,
+  "y168.75 p+45 NEW vs y191.25 p+45 NEW": 46,
+  "y168.75 p+45 NEW vs y191.25 p+30": 66,
+  "y168.75 p+30 vs y180 p+60": 79,
+  "y168.75 p+30 vs y180 p+45 NEW": 51,
+  "y168.75 p+30 vs y180 p+30": 22,
+  "y168.75 p+30 vs y191.25 p+60": 69,
+  "y168.75 p+30 vs y191.25 p+45 NEW": 39,
+  "y168.75 p+30 vs y191.25 p+30": 17,
+  "y180 p+60 vs y180 p+45 NEW": 46,
+  "y180 p+60 vs y180 p+30": 73,
+  "y180 p+60 vs y191.25 p+60": 32,
+  "y180 p+60 vs y191.25 p+45 NEW": 58,
+  "y180 p+60 vs y191.25 p+30": 78,
+  "y180 p+45 NEW vs y180 p+30": 33,
+  "y180 p+45 NEW vs y191.25 p+60": 26,
+  "y180 p+45 NEW vs y191.25 p+45 NEW": 22,
+  "y180 p+45 NEW vs y191.25 p+30": 46,
+  "y180 p+30 vs y191.25 p+60": 57,
+  "y180 p+30 vs y191.25 p+45 NEW": 25,
+  "y180 p+30 vs y191.25 p+30": 15,
+  "y191.25 p+60 vs y191.25 p+45 NEW": 46,
+  "y191.25 p+60 vs y191.25 p+30": 68,
+  "y191.25 p+45 NEW vs y191.25 p+30": 32
+ },
+ "pitch_neighbor_dist": {
+  "y168.75": {
+   "p+60 vs p+45": 35,
+   "p+45 vs p+30": 63
+  },
+  "y180": {
+   "p+60 vs p+45": 46,
+   "p+45 vs p+30": 33
+  },
+  "y191.25": {
+   "p+60 vs p+45": 46,
+   "p+45 vs p+30": 32
+  }
+ },
+ "p45_yaw_neighbor_dist": [
+  30,
+  22
+ ],
+ "neighbor_identical": 0,
+ "palette_correction": {
+  "cell-y168_75_p+45.png": {
+   "target": [
+    90,
+    30,
+    90
+   ],
+   "before_mode": [
+    93.0,
+    25.0,
+    94.0
+   ],
+   "before_mean": [
+    92.0,
+    26.4,
+    91.9
+   ],
+   "after_mode": [
+    90.0,
+    30.0,
+    90.0
+   ],
+   "after_mean": [
+    89.4,
+    30.4,
+    88.7
+   ],
+   "corrected_px": 69843,
+   "semi_transparent_purple_px": 0,
+   "enclosed_magenta_pocket_px_keyed": 11,
+   "alpha_bbox": [
+    89,
+    60,
+    698,
+    1140
+   ],
+   "bbox_h": 1080,
+   "scale_interp_target_h": 1098,
+   "scale_delta_pct": -1.6,
+   "sha256": "adbd9b3a3edafb843623b8f0f3154aed5ab87a4db8f195c9b569d4c8272f9415",
+   "unsharp": "RGB-only radius2 percent60 x3"
+  },
+  "cell-y180_0_p+45.png": {
+   "target": [
+    90,
+    30,
+    90
+   ],
+   "before_mode": [
+    102.0,
+    26.0,
+    116.0
+   ],
+   "before_mean": [
+    93.4,
+    28.9,
+    105.6
+   ],
+   "after_mode": [
+    90.0,
+    30.0,
+    90.0
+   ],
+   "after_mean": [
+    85.5,
+    31.5,
+    84.6
+   ],
+   "corrected_px": 35932,
+   "semi_transparent_purple_px": 0,
+   "enclosed_magenta_pocket_px_keyed": 172,
+   "alpha_bbox": [
+    124,
+    47,
+    675,
+    1156
+   ],
+   "bbox_h": 1109,
+   "scale_interp_target_h": 1120,
+   "scale_delta_pct": -1.0,
+   "sha256": "36642b407360766ead7af9f815b8785c09e748208b3e4a8d70be98c498efde3c",
+   "unsharp": "RGB-only radius2 percent60 x3"
+  },
+  "cell-y191_25_p+45.png": {
+   "target": [
+    90,
+    30,
+    90
+   ],
+   "before_mode": [
+    90.0,
+    25.0,
+    88.0
+   ],
+   "before_mean": [
+    90.2,
+    26.9,
+    87.9
+   ],
+   "after_mode": [
+    90.0,
+    30.0,
+    90.0
+   ],
+   "after_mean": [
+    90.0,
+    30.8,
+    89.8
+   ],
+   "corrected_px": 30090,
+   "semi_transparent_purple_px": 0,
+   "enclosed_magenta_pocket_px_keyed": 955,
+   "alpha_bbox": [
+    131,
+    45,
+    658,
+    1160
+   ],
+   "bbox_h": 1115,
+   "scale_interp_target_h": 1105,
+   "scale_delta_pct": 0.9,
+   "sha256": "97b7bea7daf4f0702dade50e6098cd7f1cc05f202d820a25a2caafa4242099ea",
+   "unsharp": "RGB-only radius2 percent60 x3"
+  }
+ },
+ "signed": "\u2014 Muse Cape",
+ "generation_note": "3 serial calls + 1 y168.75 redraw (first read near p+30, rejected unused), no overload: y168.75/y180/y191.25 all back views no face; pitch reads halfway in strip. FLAG y180 cowl top has a drawn circular seam line not in neighbors. Owner verdict."
+}
