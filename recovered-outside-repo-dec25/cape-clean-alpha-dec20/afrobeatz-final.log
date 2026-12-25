@@ -1,0 +1,47 @@
+afrobeatz cell01-top-down-front OK 0.9985 15
+afrobeatz cell02-top-down-front-right-corner OK 0.9986 15
+afrobeatz cell03-top-down-right-side OK 0.9987 15
+afrobeatz cell04-top-down-back-right-corner OK 0.999 15
+afrobeatz cell05-top-down-back OK 0.9994 15
+afrobeatz cell06-top-down-back-left-corner OK 0.9988 15
+afrobeatz cell07-top-down-left-side OK 0.9946 15
+afrobeatz cell08-top-down-front-left-corner OK 0.9996 15
+afrobeatz cell09-high-front OK 0.9994 15
+afrobeatz cell10-high-front-right-corner OK 0.9996 15
+afrobeatz cell11-high-right-side OK 0.997 15
+afrobeatz cell12-high-back-right-corner OK 0.9987 15
+afrobeatz cell13-high-back OK 0.9993 15
+afrobeatz cell14-high-back-left-corner OK 0.999 15
+afrobeatz cell15-high-left-side OK 0.9987 15
+afrobeatz cell16-high-front-left-corner OK 0.9992 15
+afrobeatz cell17-level-front OK 0.9989 15
+afrobeatz cell18-level-front-right-corner OK 0.9998 15
+afrobeatz cell19-level-right-side OK 0.9998 15
+Traceback (most recent call last):
+  File "/home/hatch/workspace/cape-measure-dec20-venv/lib/python3.12/site-packages/PIL/ImageFile.py", line 669, in _save
+    fh = fp.fileno()
+AttributeError: '_idat' object has no attribute 'fileno'
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "/home/hatch/workspace/cape-clean-alpha-dec20/tools/extract_clean_alpha.py", line 450, in <module>
+    run_char(char)
+  File "/home/hatch/workspace/cape-clean-alpha-dec20/tools/extract_clean_alpha.py", line 372, in run_char
+    r = extract(src, c["landmarks"], char, c["cell"], outdir)
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/hatch/workspace/cape-clean-alpha-dec20/tools/extract_clean_alpha.py", line 319, in extract
+    Image.fromarray(piece).quantize(colors=255, method=Image.FASTOCTREE).save(os.path.join(outdir, fn), optimize=True)
+  File "/home/hatch/workspace/cape-measure-dec20-venv/lib/python3.12/site-packages/PIL/Image.py", line 2712, in save
+    save_handler(self, fp, filename)
+  File "/home/hatch/workspace/cape-measure-dec20-venv/lib/python3.12/site-packages/PIL/PngImagePlugin.py", line 1560, in _save
+    ImageFile._save(
+  File "/home/hatch/workspace/cape-measure-dec20-venv/lib/python3.12/site-packages/PIL/ImageFile.py", line 673, in _save
+    _encode_tile(im, fp, tile, bufsize, None, exc)
+  File "/home/hatch/workspace/cape-measure-dec20-venv/lib/python3.12/site-packages/PIL/ImageFile.py", line 700, in _encode_tile
+    fp.write(data)
+  File "/home/hatch/workspace/cape-measure-dec20-venv/lib/python3.12/site-packages/PIL/PngImagePlugin.py", line 1165, in write
+    self.chunk(self.fp, b"IDAT", data)
+  File "/home/hatch/workspace/cape-measure-dec20-venv/lib/python3.12/site-packages/PIL/PngImagePlugin.py", line 1152, in putchunk
+    fp.write(byte_data)
+OSError: [Errno 122] Disk quota exceeded

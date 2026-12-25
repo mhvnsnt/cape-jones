@@ -1,0 +1,66 @@
+roxie 1 landmarks ok
+roxie 2 landmarks ok
+roxie 3 landmarks ok
+roxie 4 landmarks ok
+roxie 5 landmarks ok
+roxie 6 landmarks ok
+roxie 7 landmarks ok
+roxie 8 landmarks ok
+roxie 9 landmarks ok
+roxie 10 landmarks ok
+roxie 11 landmarks ok
+roxie 12 landmarks ok
+roxie 13 landmarks ok
+roxie 14 landmarks ok
+roxie 15 landmarks ok
+roxie 16 landmarks ok
+roxie 17 landmarks ok
+roxie 18 landmarks ok
+roxie 19 landmarks ok
+roxie 20 landmarks ok
+roxie 21 landmarks ok
+roxie 22 landmarks ok
+roxie 23 landmarks ok
+roxie 24 landmarks ok
+roxie 25 landmarks ok
+roxie 26 landmarks ok
+roxie 27 landmarks ok
+roxie 28 landmarks ok
+roxie 29 landmarks ok
+roxie 30 landmarks ok
+roxie 31 landmarks ok
+roxie 32 landmarks ok
+roxie 33 landmarks ok
+roxie 34 landmarks ok
+roxie 35 landmarks ok
+roxie 36 landmarks ok
+roxie 37 landmarks ok
+roxie 38 landmarks ok
+roxie 39 landmarks ok
+roxie 40 landmarks ok
+roxie cell01-top-down-front OK 0.8971 15
+roxie cell02-top-down-front-right-corner OK 0.8912 15
+roxie cell03-top-down-right-side OK 0.8833 15
+roxie cell04-top-down-back-right-corner OK 0.956 15
+roxie cell05-top-down-back OK 0.9752 15
+roxie cell06-top-down-back-left-corner OK 0.9567 15
+roxie cell07-top-down-left-side OK 0.8813 15
+roxie cell08-top-down-front-left-corner OK 0.8632 15
+roxie cell09-high-front OK 0.9804 15
+roxie cell10-high-front-right-corner OK 0.9406 15
+roxie cell11-high-right-side OK 0.9138 15
+roxie cell12-high-back-right-corner OK 0.9631 15
+roxie cell13-high-back OK 0.9702 15
+roxie cell14-high-back-left-corner OK 0.9547 15
+Traceback (most recent call last):
+  File "/home/hatch/workspace/cape-clean-alpha-dec20/tools/extract_clean_alpha.py", line 422, in <module>
+    run_char(char)
+  File "/home/hatch/workspace/cape-clean-alpha-dec20/tools/extract_clean_alpha.py", line 344, in run_char
+    r = extract(src, c["landmarks"], char, c["cell"], outdir)
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/hatch/workspace/cape-clean-alpha-dec20/tools/extract_clean_alpha.py", line 291, in extract
+    Image.fromarray(piece).quantize(colors=255, method=Image.FASTOCTREE).save(os.path.join(outdir, fn), optimize=True)
+  File "/home/hatch/workspace/cape-measure-dec20-venv/lib/python3.12/site-packages/PIL/Image.py", line 2707, in save
+    fp = builtins.open(filename, "w+b")
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+OSError: [Errno 122] Disk quota exceeded: '/home/hatch/workspace/cape-clean-alpha-dec20/roxie/pieces/cell15-high-left-side__torso.png'

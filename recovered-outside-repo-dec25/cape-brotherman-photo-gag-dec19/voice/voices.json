@@ -1,0 +1,33 @@
+{
+  "characters": {
+    "brotherman": {
+      "ab_alternates_candidate_only": [],
+      "lines": {
+        "line1": "Jones... brother... you wanna know a secret?",
+        "line2": "This used to be me.",
+        "line3": "This... used to be me, brother.",
+        "line4": "Still is."
+      },
+      "owner_order": "Dec 19 2026 19:07 CST high-level human prosody voice weights route like Jim Leahy/Enzo/Lio Rush/Bill Saber weights, good prosody",
+      "performance": "original 80s wrestler promo delivery, big chest voice, promo pauses; NOT a real-person voice clone claim",
+      "processing": "rubberband pitch 0.92, compressor, low shelf +3dB 180Hz, presence +2dB 3.2kHz, limiter 0.95",
+      "speed": 0.92,
+      "status": "APPROVED LOCKED Dec 19 2026 22:16 CST - this is BROTHERMAN's voice permanently, never use a different voice unless owner says so",
+      "voice": "am_onyx",
+      "alternates_superseded_do_not_use": [
+        "am_fenrir 0.95",
+        "am_adam 0.95"
+      ],
+      "owner_verdict": "Dec 19 2026 22:16 CST: voice does not sound like Hulk Hogan, but it is funny; save it as his voice permanently, weights into repo in chunks if needed, never changes unless owner says so. Scene approved, no change needed."
+    }
+  },
+  "engine": "kokoro-82m-v1.0-int8-onnx",
+  "license": "Apache-2.0",
+  "weights_sha256": {
+    "kokoro-v1.0.int8.onnx": "6e742170d309016e5891a994e1ce1559c702a2ccd0075e67ef7157974f6406cb",
+    "voices-v1.0.bin": "bca610b8308e8d99f32e6fe4197e7ec01679264efed0cac9140fe9c29f1fbf7d"
+  },
+  "weights_stored_once": "God-Molecule-Show-Studio voice/kokoro/ (shared, never re-download)",
+  "weights_manifest": "voice/weights-manifest.json",
+  "weights_chunks": "voice/weights-chunks/ (8MiB binary parts, sha256 in manifest)"
+}
