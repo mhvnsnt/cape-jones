@@ -1,0 +1,19 @@
+{
+  "original": "cape-jones-spawn-capecloth.glb",
+  "size": 47138604,
+  "sha256": "4e81788476f0528baf885df930dd45ef44c108c62270efa5d89e55d808880577",
+  "chunk_bytes": 25000000,
+  "parts": [
+    {
+      "file": "cape-jones-spawn-capecloth.glb.part00",
+      "size": 25000000,
+      "sha256": "4cdba6f7be18061ee662263635dcd4222791b55e70d3d2a7b70e6395f0b70cf7"
+    },
+    {
+      "file": "cape-jones-spawn-capecloth.glb.part01",
+      "size": 22138604,
+      "sha256": "90023c65cf54b107460aa50e4254f492b09d07d33bd65ee80600959af7f8eb16"
+    }
+  ],
+  "reassemble": "cat cape-jones-spawn-capecloth.glb.part* > cape-jones-spawn-capecloth.glb"
+}

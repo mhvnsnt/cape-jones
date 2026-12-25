@@ -1,0 +1,906 @@
+{
+ "params": {
+  "substeps": 5,
+  "solver_rounds": 2,
+  "gravity_z": -3.0,
+  "velocity_damping_per_s": 2.0,
+  "guide_attract_per_row": [
+   1.0,
+   0.35,
+   0.18,
+   0.1,
+   0.1,
+   0.1,
+   0.1,
+   0.1
+  ],
+  "structural_stiffness": 0.9,
+  "shear_stiffness": 0.45,
+  "bend_stiffness": 0.25,
+  "friction_mu": 0.55,
+  "gate_margin_m": 0.003,
+  "thickness_m": 0.003,
+  "pin_row": 0,
+  "back_bias": 1.4,
+  "note": "guide = authored cape bone animation (input-attract, cf. Maya nCloth input attract / UE cloth anim-drive); colliders override guide on contact"
+ },
+ "inflate_mm": 6.0,
+ "clips": {
+  "idle": {
+   "before": {
+    "all": {
+     "pen_pct": 17.564,
+     "pen_gt5mm_pct": 15.586,
+     "max_depth_mm": 130.66,
+     "p99_depth_mm": 97.38,
+     "mean_depth_mm": 6.92
+    },
+    "free_cape": {
+     "pen_pct": 21.57,
+     "pen_gt5mm_pct": 19.556,
+     "max_depth_mm": 130.66,
+     "p99_depth_mm": 101.05,
+     "mean_depth_mm": 8.759
+    },
+    "attachment": {
+     "pen_pct": 2.744,
+     "pen_gt5mm_pct": 0.896,
+     "max_depth_mm": 18.55,
+     "p99_depth_mm": 4.58,
+     "mean_depth_mm": 0.113
+    },
+    "top_colliders_gt5mm": [
+     [
+      "capsule_LeftUpLeg_LeftLeg",
+      57903
+     ],
+     [
+      "capsule_RightUpLeg_RightLeg",
+      55965
+     ],
+     [
+      "capsule_RightForeArm_RightHand",
+      49366
+     ],
+     [
+      "capsule_RightArm_RightForeArm",
+      19304
+     ],
+     [
+      "capsule_LeftForeArm_LeftHand",
+      11649
+     ]
+    ],
+    "frames_gated": 61
+   },
+   "after": {
+    "all": {
+     "pen_pct": 1.16,
+     "pen_gt5mm_pct": 0.587,
+     "max_depth_mm": 101.99,
+     "p99_depth_mm": 1.21,
+     "mean_depth_mm": 0.093
+    },
+    "free_cape": {
+     "pen_pct": 0.763,
+     "pen_gt5mm_pct": 0.517,
+     "max_depth_mm": 101.99,
+     "p99_depth_mm": 0.0,
+     "mean_depth_mm": 0.089
+    },
+    "attachment": {
+     "pen_pct": 2.625,
+     "pen_gt5mm_pct": 0.844,
+     "max_depth_mm": 18.55,
+     "p99_depth_mm": 4.34,
+     "mean_depth_mm": 0.108
+    },
+    "top_colliders_gt5mm": [
+     [
+      "capsule_LeftUpLeg_LeftLeg",
+      3695
+     ],
+     [
+      "capsule_Neck_Head",
+      2567
+     ],
+     [
+      "capsule_RightUpLeg_RightLeg",
+      1208
+     ],
+     [
+      "capsule_RightLeg_RightFoot",
+      948
+     ],
+     [
+      "ellipsoid_Spine2",
+      9
+     ]
+    ],
+    "frames_gated": 61
+   },
+   "delta_accel_mm_p95": 4.03,
+   "delta_accel_mm_max": 16.72,
+   "edge_p95_max": 1.467,
+   "delta_max_mm": 401.9,
+   "delta_mean_mm": 125.1,
+   "attachment_row_delta_mm": 0.0
+  },
+  "walk": {
+   "before": {
+    "all": {
+     "pen_pct": 7.89,
+     "pen_gt5mm_pct": 6.634,
+     "max_depth_mm": 113.94,
+     "p99_depth_mm": 55.78,
+     "mean_depth_mm": 2.141
+    },
+    "free_cape": {
+     "pen_pct": 8.551,
+     "pen_gt5mm_pct": 7.558,
+     "max_depth_mm": 113.94,
+     "p99_depth_mm": 59.45,
+     "mean_depth_mm": 2.559
+    },
+    "attachment": {
+     "pen_pct": 5.446,
+     "pen_gt5mm_pct": 3.215,
+     "max_depth_mm": 67.29,
+     "p99_depth_mm": 19.1,
+     "mean_depth_mm": 0.593
+    },
+    "top_colliders_gt5mm": [
+     [
+      "capsule_LeftArm_LeftForeArm",
+      11014
+     ],
+     [
+      "capsule_RightUpLeg_RightLeg",
+      9618
+     ],
+     [
+      "capsule_RightArm_RightForeArm",
+      9242
+     ],
+     [
+      "capsule_LeftForeArm_LeftHand",
+      5193
+     ],
+     [
+      "capsule_RightForeArm_RightHand",
+      4781
+     ]
+    ],
+    "frames_gated": 34
+   },
+   "after": {
+    "all": {
+     "pen_pct": 1.287,
+     "pen_gt5mm_pct": 0.745,
+     "max_depth_mm": 74.93,
+     "p99_depth_mm": 2.12,
+     "mean_depth_mm": 0.144
+    },
+    "free_cape": {
+     "pen_pct": 0.358,
+     "pen_gt5mm_pct": 0.264,
+     "max_depth_mm": 74.93,
+     "p99_depth_mm": 0.0,
+     "mean_depth_mm": 0.077
+    },
+    "attachment": {
+     "pen_pct": 4.724,
+     "pen_gt5mm_pct": 2.524,
+     "max_depth_mm": 38.55,
+     "p99_depth_mm": 14.11,
+     "mean_depth_mm": 0.393
+    },
+    "top_colliders_gt5mm": [
+     [
+      "capsule_RightArm_RightForeArm",
+      3087
+     ],
+     [
+      "capsule_RightLeg_RightFoot",
+      742
+     ],
+     [
+      "capsule_LeftArm_LeftForeArm",
+      602
+     ],
+     [
+      "capsule_LeftLeg_LeftFoot",
+      583
+     ],
+     [
+      "capsule_Neck_Head",
+      444
+     ]
+    ],
+    "frames_gated": 34
+   },
+   "delta_accel_mm_p95": 16.19,
+   "delta_accel_mm_max": 68.22,
+   "edge_p95_max": 1.066,
+   "delta_max_mm": 116.5,
+   "delta_mean_mm": 6.8,
+   "attachment_row_delta_mm": 0.0
+  },
+  "run": {
+   "before": {
+    "all": {
+     "pen_pct": 2.12,
+     "pen_gt5mm_pct": 1.864,
+     "max_depth_mm": 43.0,
+     "p99_depth_mm": 22.18,
+     "mean_depth_mm": 0.414
+    },
+    "free_cape": {
+     "pen_pct": 0.324,
+     "pen_gt5mm_pct": 0.222,
+     "max_depth_mm": 29.19,
+     "p99_depth_mm": 0.0,
+     "mean_depth_mm": 0.031
+    },
+    "attachment": {
+     "pen_pct": 8.762,
+     "pen_gt5mm_pct": 7.937,
+     "max_depth_mm": 43.0,
+     "p99_depth_mm": 31.84,
+     "mean_depth_mm": 1.829
+    },
+    "top_colliders_gt5mm": [
+     [
+      "capsule_Neck_Head",
+      9346
+     ],
+     [
+      "capsule_RightArm_RightForeArm",
+      664
+     ],
+     [
+      "capsule_LeftArm_LeftForeArm",
+      364
+     ],
+     [
+      "ellipsoid_Spine2",
+      163
+     ]
+    ],
+    "frames_gated": 24
+   },
+   "after": {
+    "all": {
+     "pen_pct": 1.867,
+     "pen_gt5mm_pct": 1.688,
+     "max_depth_mm": 43.0,
+     "p99_depth_mm": 22.0,
+     "mean_depth_mm": 0.389
+    },
+    "free_cape": {
+     "pen_pct": 0.007,
+     "pen_gt5mm_pct": 0.0,
+     "max_depth_mm": 5.65,
+     "p99_depth_mm": 0.0,
+     "mean_depth_mm": 0.0
+    },
+    "attachment": {
+     "pen_pct": 8.747,
+     "pen_gt5mm_pct": 7.934,
+     "max_depth_mm": 43.0,
+     "p99_depth_mm": 31.84,
+     "mean_depth_mm": 1.829
+    },
+    "top_colliders_gt5mm": [
+     [
+      "capsule_Neck_Head",
+      9346
+     ],
+     [
+      "ellipsoid_Spine2",
+      163
+     ],
+     [
+      "capsule_LeftArm_LeftForeArm",
+      36
+     ],
+     [
+      "capsule_RightArm_RightForeArm",
+      2
+     ]
+    ],
+    "frames_gated": 24
+   },
+   "delta_accel_mm_p95": 4.38,
+   "delta_accel_mm_max": 9.84,
+   "edge_p95_max": 1.028,
+   "delta_max_mm": 31.5,
+   "delta_mean_mm": 7.9,
+   "attachment_row_delta_mm": 0.0
+  },
+  "wave": {
+   "before": {
+    "all": {
+     "pen_pct": 0.985,
+     "pen_gt5mm_pct": 0.621,
+     "max_depth_mm": 84.28,
+     "p99_depth_mm": 0.0,
+     "mean_depth_mm": 0.114
+    },
+    "free_cape": {
+     "pen_pct": 0.029,
+     "pen_gt5mm_pct": 0.02,
+     "max_depth_mm": 47.43,
+     "p99_depth_mm": 0.0,
+     "mean_depth_mm": 0.005
+    },
+    "attachment": {
+     "pen_pct": 4.524,
+     "pen_gt5mm_pct": 2.843,
+     "max_depth_mm": 84.28,
+     "p99_depth_mm": 17.26,
+     "mean_depth_mm": 0.518
+    },
+    "top_colliders_gt5mm": [
+     [
+      "capsule_Neck_Head",
+      3645
+     ],
+     [
+      "ellipsoid_Spine2",
+      2536
+     ],
+     [
+      "capsule_RightArm_RightForeArm",
+      2331
+     ],
+     [
+      "capsule_LeftArm_LeftForeArm",
+      314
+     ],
+     [
+      "sphere_RightShoulder",
+      43
+     ]
+    ],
+    "frames_gated": 61
+   },
+   "after": {
+    "all": {
+     "pen_pct": 0.958,
+     "pen_gt5mm_pct": 0.599,
+     "max_depth_mm": 84.28,
+     "p99_depth_mm": 0.0,
+     "mean_depth_mm": 0.109
+    },
+    "free_cape": {
+     "pen_pct": 0.002,
+     "pen_gt5mm_pct": 0.0,
+     "max_depth_mm": 8.72,
+     "p99_depth_mm": 0.0,
+     "mean_depth_mm": 0.0
+    },
+    "attachment": {
+     "pen_pct": 4.495,
+     "pen_gt5mm_pct": 2.814,
+     "max_depth_mm": 84.28,
+     "p99_depth_mm": 17.13,
+     "mean_depth_mm": 0.511
+    },
+    "top_colliders_gt5mm": [
+     [
+      "capsule_Neck_Head",
+      3645
+     ],
+     [
+      "ellipsoid_Spine2",
+      2535
+     ],
+     [
+      "capsule_RightArm_RightForeArm",
+      2040
+     ],
+     [
+      "capsule_LeftArm_LeftForeArm",
+      314
+     ],
+     [
+      "sphere_RightShoulder",
+      43
+     ]
+    ],
+    "frames_gated": 61
+   },
+   "delta_accel_mm_p95": 1.25,
+   "delta_accel_mm_max": 18.58,
+   "edge_p95_max": 1.024,
+   "delta_max_mm": 37.9,
+   "delta_mean_mm": 3.3,
+   "attachment_row_delta_mm": 0.0
+  },
+  "talk_gesture": {
+   "before": {
+    "all": {
+     "pen_pct": 3.302,
+     "pen_gt5mm_pct": 2.61,
+     "max_depth_mm": 82.46,
+     "p99_depth_mm": 25.42,
+     "mean_depth_mm": 0.565
+    },
+    "free_cape": {
+     "pen_pct": 0.228,
+     "pen_gt5mm_pct": 0.123,
+     "max_depth_mm": 76.56,
+     "p99_depth_mm": 0.0,
+     "mean_depth_mm": 0.023
+    },
+    "attachment": {
+     "pen_pct": 14.672,
+     "pen_gt5mm_pct": 11.81,
+     "max_depth_mm": 82.46,
+     "p99_depth_mm": 33.99,
+     "mean_depth_mm": 2.57
+    },
+    "top_colliders_gt5mm": [
+     [
+      "capsule_Neck_Head",
+      25497
+     ],
+     [
+      "ellipsoid_Spine2",
+      5153
+     ],
+     [
+      "sphere_RightShoulder",
+      2247
+     ],
+     [
+      "capsule_RightArm_RightForeArm",
+      1525
+     ],
+     [
+      "capsule_LeftArm_LeftForeArm",
+      1208
+     ]
+    ],
+    "frames_gated": 61
+   },
+   "after": {
+    "all": {
+     "pen_pct": 3.121,
+     "pen_gt5mm_pct": 2.512,
+     "max_depth_mm": 82.46,
+     "p99_depth_mm": 25.25,
+     "mean_depth_mm": 0.547
+    },
+    "free_cape": {
+     "pen_pct": 0.0,
+     "pen_gt5mm_pct": 0.0,
+     "max_depth_mm": 0.56,
+     "p99_depth_mm": 0.0,
+     "mean_depth_mm": 0.0
+    },
+    "attachment": {
+     "pen_pct": 14.669,
+     "pen_gt5mm_pct": 11.804,
+     "max_depth_mm": 82.46,
+     "p99_depth_mm": 33.99,
+     "mean_depth_mm": 2.569
+    },
+    "top_colliders_gt5mm": [
+     [
+      "capsule_Neck_Head",
+      25497
+     ],
+     [
+      "ellipsoid_Spine2",
+      5151
+     ],
+     [
+      "sphere_RightShoulder",
+      2229
+     ],
+     [
+      "capsule_RightArm_RightForeArm",
+      1525
+     ],
+     [
+      "capsule_LeftArm_LeftForeArm",
+      1208
+     ]
+    ],
+    "frames_gated": 61
+   },
+   "delta_accel_mm_p95": 1.15,
+   "delta_accel_mm_max": 18.88,
+   "edge_p95_max": 1.04,
+   "delta_max_mm": 26.7,
+   "delta_mean_mm": 3.0,
+   "attachment_row_delta_mm": 0.0
+  },
+  "idle_default_ik": {
+   "before": {
+    "all": {
+     "pen_pct": 17.564,
+     "pen_gt5mm_pct": 15.586,
+     "max_depth_mm": 130.66,
+     "p99_depth_mm": 97.38,
+     "mean_depth_mm": 6.92
+    },
+    "free_cape": {
+     "pen_pct": 21.57,
+     "pen_gt5mm_pct": 19.556,
+     "max_depth_mm": 130.66,
+     "p99_depth_mm": 101.05,
+     "mean_depth_mm": 8.759
+    },
+    "attachment": {
+     "pen_pct": 2.744,
+     "pen_gt5mm_pct": 0.896,
+     "max_depth_mm": 18.55,
+     "p99_depth_mm": 4.58,
+     "mean_depth_mm": 0.113
+    },
+    "top_colliders_gt5mm": [
+     [
+      "capsule_LeftUpLeg_LeftLeg",
+      57903
+     ],
+     [
+      "capsule_RightUpLeg_RightLeg",
+      55965
+     ],
+     [
+      "capsule_RightForeArm_RightHand",
+      49366
+     ],
+     [
+      "capsule_RightArm_RightForeArm",
+      19304
+     ],
+     [
+      "capsule_LeftForeArm_LeftHand",
+      11649
+     ]
+    ],
+    "frames_gated": 61
+   },
+   "after": {
+    "all": {
+     "pen_pct": 1.16,
+     "pen_gt5mm_pct": 0.587,
+     "max_depth_mm": 101.99,
+     "p99_depth_mm": 1.21,
+     "mean_depth_mm": 0.093
+    },
+    "free_cape": {
+     "pen_pct": 0.763,
+     "pen_gt5mm_pct": 0.517,
+     "max_depth_mm": 101.99,
+     "p99_depth_mm": 0.0,
+     "mean_depth_mm": 0.089
+    },
+    "attachment": {
+     "pen_pct": 2.625,
+     "pen_gt5mm_pct": 0.844,
+     "max_depth_mm": 18.55,
+     "p99_depth_mm": 4.34,
+     "mean_depth_mm": 0.108
+    },
+    "top_colliders_gt5mm": [
+     [
+      "capsule_LeftUpLeg_LeftLeg",
+      3695
+     ],
+     [
+      "capsule_Neck_Head",
+      2567
+     ],
+     [
+      "capsule_RightUpLeg_RightLeg",
+      1208
+     ],
+     [
+      "capsule_RightLeg_RightFoot",
+      948
+     ],
+     [
+      "ellipsoid_Spine2",
+      9
+     ]
+    ],
+    "frames_gated": 61
+   },
+   "delta_accel_mm_p95": 4.03,
+   "delta_accel_mm_max": 16.72,
+   "edge_p95_max": 1.467,
+   "delta_max_mm": 401.9,
+   "delta_mean_mm": 125.1,
+   "attachment_row_delta_mm": 0.0
+  },
+  "walk_default_ik": {
+   "before": {
+    "all": {
+     "pen_pct": 7.89,
+     "pen_gt5mm_pct": 6.634,
+     "max_depth_mm": 113.94,
+     "p99_depth_mm": 55.78,
+     "mean_depth_mm": 2.141
+    },
+    "free_cape": {
+     "pen_pct": 8.551,
+     "pen_gt5mm_pct": 7.558,
+     "max_depth_mm": 113.94,
+     "p99_depth_mm": 59.45,
+     "mean_depth_mm": 2.559
+    },
+    "attachment": {
+     "pen_pct": 5.446,
+     "pen_gt5mm_pct": 3.215,
+     "max_depth_mm": 67.29,
+     "p99_depth_mm": 19.1,
+     "mean_depth_mm": 0.593
+    },
+    "top_colliders_gt5mm": [
+     [
+      "capsule_LeftArm_LeftForeArm",
+      11014
+     ],
+     [
+      "capsule_RightUpLeg_RightLeg",
+      9618
+     ],
+     [
+      "capsule_RightArm_RightForeArm",
+      9242
+     ],
+     [
+      "capsule_LeftForeArm_LeftHand",
+      5193
+     ],
+     [
+      "capsule_RightForeArm_RightHand",
+      4781
+     ]
+    ],
+    "frames_gated": 34
+   },
+   "after": {
+    "all": {
+     "pen_pct": 1.287,
+     "pen_gt5mm_pct": 0.745,
+     "max_depth_mm": 74.93,
+     "p99_depth_mm": 2.12,
+     "mean_depth_mm": 0.144
+    },
+    "free_cape": {
+     "pen_pct": 0.358,
+     "pen_gt5mm_pct": 0.264,
+     "max_depth_mm": 74.93,
+     "p99_depth_mm": 0.0,
+     "mean_depth_mm": 0.077
+    },
+    "attachment": {
+     "pen_pct": 4.724,
+     "pen_gt5mm_pct": 2.524,
+     "max_depth_mm": 38.55,
+     "p99_depth_mm": 14.11,
+     "mean_depth_mm": 0.393
+    },
+    "top_colliders_gt5mm": [
+     [
+      "capsule_RightArm_RightForeArm",
+      3087
+     ],
+     [
+      "capsule_RightLeg_RightFoot",
+      742
+     ],
+     [
+      "capsule_LeftArm_LeftForeArm",
+      602
+     ],
+     [
+      "capsule_LeftLeg_LeftFoot",
+      583
+     ],
+     [
+      "capsule_Neck_Head",
+      444
+     ]
+    ],
+    "frames_gated": 34
+   },
+   "delta_accel_mm_p95": 16.19,
+   "delta_accel_mm_max": 68.22,
+   "edge_p95_max": 1.066,
+   "delta_max_mm": 116.5,
+   "delta_mean_mm": 6.8,
+   "attachment_row_delta_mm": 0.0
+  },
+  "campy_walk": {
+   "before": {
+    "all": {
+     "pen_pct": 6.608,
+     "pen_gt5mm_pct": 5.624,
+     "max_depth_mm": 113.94,
+     "p99_depth_mm": 50.76,
+     "mean_depth_mm": 1.771
+    },
+    "free_cape": {
+     "pen_pct": 7.775,
+     "pen_gt5mm_pct": 6.791,
+     "max_depth_mm": 113.94,
+     "p99_depth_mm": 55.23,
+     "mean_depth_mm": 2.185
+    },
+    "attachment": {
+     "pen_pct": 2.289,
+     "pen_gt5mm_pct": 1.307,
+     "max_depth_mm": 73.78,
+     "p99_depth_mm": 7.99,
+     "mean_depth_mm": 0.24
+    },
+    "top_colliders_gt5mm": [
+     [
+      "capsule_RightUpLeg_RightLeg",
+      9618
+     ],
+     [
+      "capsule_RightForeArm_RightHand",
+      8835
+     ],
+     [
+      "capsule_RightArm_RightForeArm",
+      6400
+     ],
+     [
+      "capsule_LeftLeg_LeftFoot",
+      4648
+     ],
+     [
+      "capsule_LeftArm_LeftForeArm",
+      4592
+     ]
+    ],
+    "frames_gated": 34
+   },
+   "after": {
+    "all": {
+     "pen_pct": 0.711,
+     "pen_gt5mm_pct": 0.461,
+     "max_depth_mm": 74.03,
+     "p99_depth_mm": 0.0,
+     "mean_depth_mm": 0.101
+    },
+    "free_cape": {
+     "pen_pct": 0.345,
+     "pen_gt5mm_pct": 0.273,
+     "max_depth_mm": 69.17,
+     "p99_depth_mm": 0.0,
+     "mean_depth_mm": 0.078
+    },
+    "attachment": {
+     "pen_pct": 2.065,
+     "pen_gt5mm_pct": 1.158,
+     "max_depth_mm": 74.03,
+     "p99_depth_mm": 6.52,
+     "mean_depth_mm": 0.186
+    },
+    "top_colliders_gt5mm": [
+     [
+      "capsule_RightArm_RightForeArm",
+      1459
+     ],
+     [
+      "capsule_RightLeg_RightFoot",
+      756
+     ],
+     [
+      "capsule_LeftLeg_LeftFoot",
+      551
+     ],
+     [
+      "capsule_Neck_Head",
+      281
+     ],
+     [
+      "capsule_LeftFoot_LeftToeBase",
+      207
+     ]
+    ],
+    "frames_gated": 34
+   },
+   "delta_accel_mm_p95": 15.82,
+   "delta_accel_mm_max": 60.25,
+   "edge_p95_max": 1.066,
+   "delta_max_mm": 116.2,
+   "delta_mean_mm": 6.0,
+   "attachment_row_delta_mm": 0.0
+  },
+  "campy_hunched_walk": {
+   "before": {
+    "all": {
+     "pen_pct": 0.704,
+     "pen_gt5mm_pct": 0.452,
+     "max_depth_mm": 50.31,
+     "p99_depth_mm": 0.0,
+     "mean_depth_mm": 0.072
+    },
+    "free_cape": {
+     "pen_pct": 0.0,
+     "pen_gt5mm_pct": 0.0,
+     "max_depth_mm": 0.0,
+     "p99_depth_mm": 0.0,
+     "mean_depth_mm": 0.0
+    },
+    "attachment": {
+     "pen_pct": 3.307,
+     "pen_gt5mm_pct": 2.122,
+     "max_depth_mm": 50.31,
+     "p99_depth_mm": 13.77,
+     "mean_depth_mm": 0.341
+    },
+    "top_colliders_gt5mm": [
+     [
+      "capsule_Neck_Head",
+      2172
+     ],
+     [
+      "ellipsoid_Spine2",
+      1445
+     ]
+    ],
+    "frames_gated": 34
+   },
+   "after": {
+    "all": {
+     "pen_pct": 0.703,
+     "pen_gt5mm_pct": 0.452,
+     "max_depth_mm": 50.31,
+     "p99_depth_mm": 0.0,
+     "mean_depth_mm": 0.072
+    },
+    "free_cape": {
+     "pen_pct": 0.0,
+     "pen_gt5mm_pct": 0.0,
+     "max_depth_mm": 0.0,
+     "p99_depth_mm": 0.0,
+     "mean_depth_mm": 0.0
+    },
+    "attachment": {
+     "pen_pct": 3.306,
+     "pen_gt5mm_pct": 2.122,
+     "max_depth_mm": 50.31,
+     "p99_depth_mm": 13.77,
+     "mean_depth_mm": 0.341
+    },
+    "top_colliders_gt5mm": [
+     [
+      "capsule_Neck_Head",
+      2172
+     ],
+     [
+      "ellipsoid_Spine2",
+      1445
+     ]
+    ],
+    "frames_gated": 34
+   },
+   "delta_accel_mm_p95": 1.5,
+   "delta_accel_mm_max": 2.86,
+   "edge_p95_max": 1.014,
+   "delta_max_mm": 19.0,
+   "delta_mean_mm": 3.2,
+   "attachment_row_delta_mm": 0.0
+  }
+ },
+ "output": {
+  "path": "cape-jones-spawn-capecloth.glb",
+  "bytes": 47138604,
+  "sha256": "4e81788476f0528baf885df930dd45ef44c108c62270efa5d89e55d808880577",
+  "structural_change": "appended 693 de-shared cape translation accessors/bufferViews (source accessors SHARED across clip families; in-place edit would clobber siblings); only 9 baked clips sampler outputs repointed; meshes/morphs/body/other clips byte-identical payloads",
+  "verified": "verify_gate.py re-parsed patched GLB; free-cape pen matches gate after values all 9 clips (verify.json)"
+ },
+ "note_idle": "idle/idle_default_ik re-baked with back-plane constraint (guide cape tunneled through thighs to front; plane prevents crossing hips plane), merged via merge_clip_edits.py"
+}
