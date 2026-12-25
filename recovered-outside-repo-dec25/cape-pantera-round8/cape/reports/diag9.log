@@ -1,0 +1,173 @@
+att verts 5013 cape verts 23559 pin<0.5 att 0 pin=0 0
+
+== walk_clean_r6_clothsim nf=17 ph=3 pen%=2.76 worstframe=3.45 edge max=1.592 nobasis=1.537 bw|w|max=1.30 mean=0.327 t=15
+  depth mm pct 50/75/90/99/max [14.8 26.7 40.  66.5] 83.4  shallow 5-10mm frac 0.331  10-20 0.295  >20 0.374
+   y1.25-1.35     verts= 1991 pen%= 0.59 share_of_pen=  8.5%
+   y1.35-1.42     verts=  716 pen%= 3.28 share_of_pen= 17.0%
+   y>1.42 collar  verts= 2306 pen%= 4.46 share_of_pen= 74.5%
+   |x|<0.10       verts= 1186 pen%= 0.89 share_of_pen=  7.6%
+   |x|0.10-0.20   verts= 1779 pen%= 5.00 share_of_pen= 64.4%
+   |x|0.20-0.30   verts= 1890 pen%= 1.99 share_of_pen= 27.2%
+   |x|>0.30       verts=  158 pen%= 0.63 share_of_pen=  0.7%
+   z<0 front?     verts=  993 pen%= 2.58 share_of_pen= 18.5%
+   z0-0.08        verts= 1476 pen%= 5.03 share_of_pen= 53.7%
+   z>0.08 back    verts= 2544 pen%= 1.51 share_of_pen= 27.8%
+   x<0            verts= 2471 pen%= 1.98 share_of_pen= 35.3%
+   x>0            verts= 2542 pen%= 3.52 share_of_pen= 64.7%
+   pin>=0.5       verts= 5013 pen%= 2.76 share_of_pen=100.0%
+  worst frames k/fi/pen% [(13, 26, 3.45), (12, 24, 3.41), (14, 28, 3.15), (15, 30, 3.07), (16, 32, 3.07)]
+  verts pen>50% frames 98  >25% 155  ever 474
+   chronic bind mean xyz [0.049 1.479 0.047] x range [-0.235  0.23 ] y [1.371 1.52 ] z [-0.041  0.142]
+
+== talk_gesture_r6_clothsim nf=40 ph=4 pen%=2.85 worstframe=4.95 edge max=1.641 nobasis=1.552 bw|w|max=1.30 mean=0.372 t=34
+  depth mm pct 50/75/90/99/max [12.5 20.4 33.9 58.4] 91.2  shallow 5-10mm frac 0.386  10-20 0.356  >20 0.258
+   y1.25-1.35     verts= 1991 pen%= 1.13 share_of_pen= 15.7%
+   y1.35-1.42     verts=  716 pen%= 6.15 share_of_pen= 30.9%
+   y>1.42 collar  verts= 2306 pen%= 3.31 share_of_pen= 53.4%
+   |x|<0.10       verts= 1186 pen%= 2.23 share_of_pen= 18.5%
+   |x|0.10-0.20   verts= 1779 pen%= 2.93 share_of_pen= 36.5%
+   |x|0.20-0.30   verts= 1890 pen%= 3.23 share_of_pen= 42.7%
+   |x|>0.30       verts=  158 pen%= 1.99 share_of_pen=  2.2%
+   z<0 front?     verts=  993 pen%= 0.95 share_of_pen=  6.6%
+   z0-0.08        verts= 1476 pen%= 4.64 share_of_pen= 48.0%
+   z>0.08 back    verts= 2544 pen%= 2.55 share_of_pen= 45.4%
+   x<0            verts= 2471 pen%= 1.92 share_of_pen= 33.2%
+   x>0            verts= 2542 pen%= 3.75 share_of_pen= 66.8%
+   pin>=0.5       verts= 5013 pen%= 2.85 share_of_pen=100.0%
+  worst frames k/fi/pen% [(20, 60, 4.95), (19, 57, 4.49), (0, 0, 4.23), (28, 84, 4.15), (30, 90, 4.05)]
+  verts pen>50% frames 36  >25% 98  ever 1289
+   chronic bind mean xyz [0.101 1.429 0.106] x range [-0.116  0.238] y [1.371 1.519] z [0.037 0.143]
+
+== campy walk nf=17 ph=3 pen%=2.63 worstframe=3.17 edge max=1.586 nobasis=1.519 bw|w|max=1.30 mean=0.312 t=42
+  depth mm pct 50/75/90/99/max [15.2 28.2 41.4 72.6] 95.1  shallow 5-10mm frac 0.324  10-20 0.284  >20 0.393
+   y1.25-1.35     verts= 1991 pen%= 0.46 share_of_pen=  6.9%
+   y1.35-1.42     verts=  716 pen%= 3.15 share_of_pen= 17.1%
+   y>1.42 collar  verts= 2306 pen%= 4.35 share_of_pen= 76.0%
+   |x|<0.10       verts= 1186 pen%= 0.85 share_of_pen=  7.7%
+   |x|0.10-0.20   verts= 1779 pen%= 4.93 share_of_pen= 66.5%
+   |x|0.20-0.30   verts= 1890 pen%= 1.78 share_of_pen= 25.6%
+   |x|>0.30       verts=  158 pen%= 0.19 share_of_pen=  0.2%
+   z<0 front?     verts=  993 pen%= 2.00 share_of_pen= 15.0%
+   z0-0.08        verts= 1476 pen%= 5.23 share_of_pen= 58.6%
+   z>0.08 back    verts= 2544 pen%= 1.37 share_of_pen= 26.4%
+   x<0            verts= 2471 pen%= 2.08 share_of_pen= 38.9%
+   x>0            verts= 2542 pen%= 3.17 share_of_pen= 61.1%
+   pin>=0.5       verts= 5013 pen%= 2.63 share_of_pen=100.0%
+  worst frames k/fi/pen% [(16, 32, 3.17), (13, 26, 2.93), (12, 24, 2.91), (5, 10, 2.89), (15, 30, 2.83)]
+  verts pen>50% frames 98  >25% 155  ever 416
+   chronic bind mean xyz [0.042 1.482 0.044] x range [-0.21  0.23] y [1.371 1.52 ] z [-0.039  0.142]
+
+== run_r6_clothsim nf=12 ph=3 pen%=2.37 worstframe=3.09 edge max=1.640 nobasis=1.576 bw|w|max=1.30 mean=0.382 t=46
+  depth mm pct 50/75/90/99/max [15.  26.7 39.9 72.9] 89.8  shallow 5-10mm frac 0.31  10-20 0.312  >20 0.378
+   y1.25-1.35     verts= 1991 pen%= 0.24 share_of_pen=  4.0%
+   y1.35-1.42     verts=  716 pen%= 2.79 share_of_pen= 16.8%
+   y>1.42 collar  verts= 2306 pen%= 4.08 share_of_pen= 79.2%
+   |x|<0.10       verts= 1186 pen%= 1.12 share_of_pen= 11.2%
+   |x|0.10-0.20   verts= 1779 pen%= 4.64 share_of_pen= 69.5%
+   |x|0.20-0.30   verts= 1890 pen%= 1.17 share_of_pen= 18.6%
+   |x|>0.30       verts=  158 pen%= 0.47 share_of_pen=  0.6%
+   z<0 front?     verts=  993 pen%= 2.91 share_of_pen= 24.4%
+   z0-0.08        verts= 1476 pen%= 4.34 share_of_pen= 54.0%
+   z>0.08 back    verts= 2544 pen%= 1.01 share_of_pen= 21.7%
+   x<0            verts= 2471 pen%= 1.62 share_of_pen= 33.8%
+   x>0            verts= 2542 pen%= 3.09 share_of_pen= 66.2%
+   pin>=0.5       verts= 5013 pen%= 2.37 share_of_pen=100.0%
+  worst frames k/fi/pen% [(0, 0, 3.09), (7, 14, 2.55), (10, 20, 2.55), (5, 10, 2.49), (8, 16, 2.45)]
+  verts pen>50% frames 71  >25% 133  ever 380
+   chronic bind mean xyz [0.07  1.484 0.039] x range [-0.196  0.23 ] y [1.371 1.52 ] z [-0.057  0.142]
+
+== wave_r7 nf=40 ph=8 pen%=2.58 worstframe=10.17 edge max=1.927 nobasis=1.879 bw|w|max=1.30 mean=0.387 t=60
+  depth mm pct 50/75/90/99/max [13.3 22.4 35.8 60.1] 100.7  shallow 5-10mm frac 0.355  10-20 0.352  >20 0.292
+   y1.25-1.35     verts= 1991 pen%= 1.15 share_of_pen= 17.7%
+   y1.35-1.42     verts=  716 pen%= 5.97 share_of_pen= 33.1%
+   y>1.42 collar  verts= 2306 pen%= 2.76 share_of_pen= 49.2%
+   |x|<0.10       verts= 1186 pen%= 1.62 share_of_pen= 14.8%
+   |x|0.10-0.20   verts= 1779 pen%= 2.65 share_of_pen= 36.5%
+   |x|0.20-0.30   verts= 1890 pen%= 3.07 share_of_pen= 44.9%
+   |x|>0.30       verts=  158 pen%= 3.12 share_of_pen=  3.8%
+   z<0 front?     verts=  993 pen%= 1.26 share_of_pen=  9.7%
+   z0-0.08        verts= 1476 pen%= 3.74 share_of_pen= 42.7%
+   z>0.08 back    verts= 2544 pen%= 2.42 share_of_pen= 47.7%
+   x<0            verts= 2471 pen%= 1.61 share_of_pen= 30.8%
+   x>0            verts= 2542 pen%= 3.52 share_of_pen= 69.2%
+   pin>=0.5       verts= 5013 pen%= 2.58 share_of_pen=100.0%
+  worst frames k/fi/pen% [(28, 84, 10.17), (18, 54, 4.75), (19, 57, 4.59), (29, 87, 4.15), (31, 93, 4.15)]
+  verts pen>50% frames 27  >25% 54  ever 1707
+   chronic bind mean xyz [0.06  1.416 0.116] x range [-0.155  0.231] y [1.371 1.493] z [0.041 0.142]
+
+== campy walk_r7 nf=17 ph=3 pen%=2.46 worstframe=2.85 edge max=1.613 nobasis=1.557 bw|w|max=1.30 mean=0.384 t=68
+  depth mm pct 50/75/90/99/max [13.5 24.6 42.1 63.6] 80.2  shallow 5-10mm frac 0.336  10-20 0.346  >20 0.319
+   y1.25-1.35     verts= 1991 pen%= 0.48 share_of_pen=  7.7%
+   y1.35-1.42     verts=  716 pen%= 3.57 share_of_pen= 20.7%
+   y>1.42 collar  verts= 2306 pen%= 3.82 share_of_pen= 71.6%
+   |x|<0.10       verts= 1186 pen%= 1.32 share_of_pen= 12.8%
+   |x|0.10-0.20   verts= 1779 pen%= 4.23 share_of_pen= 61.1%
+   |x|0.20-0.30   verts= 1890 pen%= 1.54 share_of_pen= 23.6%
+   |x|>0.30       verts=  158 pen%= 1.94 share_of_pen=  2.5%
+   z<0 front?     verts=  993 pen%= 3.37 share_of_pen= 27.2%
+   z0-0.08        verts= 1476 pen%= 4.06 share_of_pen= 48.6%
+   z>0.08 back    verts= 2544 pen%= 1.17 share_of_pen= 24.2%
+   x<0            verts= 2471 pen%= 1.56 share_of_pen= 31.3%
+   x>0            verts= 2542 pen%= 3.33 share_of_pen= 68.7%
+   pin>=0.5       verts= 5013 pen%= 2.46 share_of_pen=100.0%
+  worst frames k/fi/pen% [(12, 24, 2.85), (7, 14, 2.75), (14, 28, 2.75), (6, 12, 2.65), (8, 16, 2.65)]
+  verts pen>50% frames 94  >25% 144  ever 359
+   chronic bind mean xyz [0.069 1.478 0.026] x range [-0.21   0.314] y [1.308 1.52 ] z [-0.147  0.142]
+
+== stance_heroic_hands_on_hips_r7 nf=40 ph=1 pen%=2.26 worstframe=3.09 edge max=1.568 nobasis=1.501 bw|w|max=1.00 mean=0.335 t=86
+  depth mm pct 50/75/90/99/max [12.7 23.4 41.1 74.3] 93.4  shallow 5-10mm frac 0.37  10-20 0.315  >20 0.315
+   y1.25-1.35     verts= 1991 pen%= 0.74 share_of_pen= 13.0%
+   y1.35-1.42     verts=  716 pen%= 3.97 share_of_pen= 25.1%
+   y>1.42 collar  verts= 2306 pen%= 3.04 share_of_pen= 61.9%
+   |x|<0.10       verts= 1186 pen%= 1.90 share_of_pen= 19.9%
+   |x|0.10-0.20   verts= 1779 pen%= 3.50 share_of_pen= 54.9%
+   |x|0.20-0.30   verts= 1890 pen%= 1.42 share_of_pen= 23.6%
+   |x|>0.30       verts=  158 pen%= 1.16 share_of_pen=  1.6%
+   z<0 front?     verts=  993 pen%= 2.51 share_of_pen= 22.0%
+   z0-0.08        verts= 1476 pen%= 3.52 share_of_pen= 45.8%
+   z>0.08 back    verts= 2544 pen%= 1.43 share_of_pen= 32.2%
+   x<0            verts= 2471 pen%= 1.99 share_of_pen= 43.3%
+   x>0            verts= 2542 pen%= 2.53 share_of_pen= 56.7%
+   pin>=0.5       verts= 5013 pen%= 2.26 share_of_pen=100.0%
+  worst frames k/fi/pen% [(26, 78, 3.09), (34, 102, 2.73), (9, 27, 2.55), (32, 96, 2.51), (38, 114, 2.41)]
+  verts pen>50% frames 91  >25% 135  ever 317
+   chronic bind mean xyz [0.026 1.451 0.041] x range [-0.173  0.326] y [1.264 1.52 ] z [-0.131  0.149]
+
+== walk_default_r7 nf=17 ph=1 pen%=1.74 worstframe=2.11 edge max=1.623 nobasis=1.553 bw|w|max=1.30 mean=0.457 t=93
+  depth mm pct 50/75/90/99/max [16.4 29.1 43.8 61. ] 69.8  shallow 5-10mm frac 0.281  10-20 0.323  >20 0.396
+   y1.25-1.35     verts= 1991 pen%= 0.01 share_of_pen=  0.3%
+   y1.35-1.42     verts=  716 pen%= 3.64 share_of_pen= 29.8%
+   y>1.42 collar  verts= 2306 pen%= 2.65 share_of_pen= 69.8%
+   |x|<0.10       verts= 1186 pen%= 1.70 share_of_pen= 23.1%
+   |x|0.10-0.20   verts= 1779 pen%= 2.67 share_of_pen= 54.5%
+   |x|0.20-0.30   verts= 1890 pen%= 1.01 share_of_pen= 21.8%
+   |x|>0.30       verts=  158 pen%= 0.34 share_of_pen=  0.6%
+   z<0 front?     verts=  993 pen%= 2.35 share_of_pen= 26.7%
+   z0-0.08        verts= 1476 pen%= 2.36 share_of_pen= 39.9%
+   z>0.08 back    verts= 2544 pen%= 1.15 share_of_pen= 33.4%
+   x<0            verts= 2471 pen%= 1.24 share_of_pen= 35.2%
+   x>0            verts= 2542 pen%= 2.23 share_of_pen= 64.8%
+   pin>=0.5       verts= 5013 pen%= 1.74 share_of_pen=100.0%
+  worst frames k/fi/pen% [(7, 14, 2.11), (5, 10, 2.07), (6, 12, 1.97), (4, 8, 1.95), (3, 6, 1.88)]
+  verts pen>50% frames 72  >25% 117  ever 194
+   chronic bind mean xyz [0.078 1.461 0.047] x range [-0.185  0.29 ] y [1.38 1.52] z [-0.151  0.143]
+
+== stance_jojo_leanback_armsfolded_r7 nf=40 ph=1 pen%=1.62 worstframe=2.11 edge max=1.641 nobasis=1.550 bw|w|max=1.30 mean=0.462 t=109
+  depth mm pct 50/75/90/99/max [13.3 22.5 39.3 93.3] 100.2  shallow 5-10mm frac 0.349  10-20 0.354  >20 0.297
+   y1.25-1.35     verts= 1991 pen%= 0.31 share_of_pen=  7.6%
+   y1.35-1.42     verts=  716 pen%= 3.48 share_of_pen= 30.6%
+   y>1.42 collar  verts= 2306 pen%= 2.18 share_of_pen= 61.8%
+   |x|<0.10       verts= 1186 pen%= 1.35 share_of_pen= 19.7%
+   |x|0.10-0.20   verts= 1779 pen%= 2.10 share_of_pen= 45.9%
+   |x|0.20-0.30   verts= 1890 pen%= 1.42 share_of_pen= 32.9%
+   |x|>0.30       verts=  158 pen%= 0.76 share_of_pen=  1.5%
+   z<0 front?     verts=  993 pen%= 1.72 share_of_pen= 21.0%
+   z0-0.08        verts= 1476 pen%= 1.63 share_of_pen= 29.6%
+   z>0.08 back    verts= 2544 pen%= 1.58 share_of_pen= 49.3%
+   x<0            verts= 2471 pen%= 0.97 share_of_pen= 29.6%
+   x>0            verts= 2542 pen%= 2.26 share_of_pen= 70.4%
+   pin>=0.5       verts= 5013 pen%= 1.62 share_of_pen=100.0%
+  worst frames k/fi/pen% [(10, 30, 2.11), (9, 27, 2.11), (26, 78, 2.09), (11, 33, 1.97), (8, 24, 1.9)]
+  verts pen>50% frames 63  >25% 103  ever 258
+   chronic bind mean xyz [0.073 1.452 0.054] x range [-0.185  0.285] y [1.268 1.52 ] z [-0.151  0.143]
+DONE 109

@@ -1,0 +1,30 @@
+cape-jones 40 /40 {'top-down': 8, 'high': 8, 'level': 8, 'low': 8, 'bottom-up': 8}
+brotherman 40 /40 {'top-down': 8, 'high': 8, 'level': 8, 'low': 8, 'bottom-up': 8}
+velvet 40 /40 {'top-down': 8, 'high': 8, 'level': 8, 'low': 8, 'bottom-up': 8}
+roxie 1 /40 {'top-down': 0, 'high': 0, 'level': 1, 'low': 0, 'bottom-up': 0}
+sable 1 /40 {'top-down': 0, 'high': 0, 'level': 1, 'low': 0, 'bottom-up': 0}
+Traceback (most recent call last):
+  File "/usr/lib/python3/dist-packages/PIL/ImageFile.py", line 536, in _save
+    fh = fp.fileno()
+         ^^^^^^^^^
+AttributeError: '_idat' object has no attribute 'fileno'
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "/home/hatch/workspace/cape-spherical-40-dec20/build.py", line 88, in <module>
+    fr.save(f"{fdir}/{fn:03d}.png"); fn+=1
+    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3/dist-packages/PIL/Image.py", line 2433, in save
+    save_handler(self, fp, filename)
+  File "/usr/lib/python3/dist-packages/PIL/PngImagePlugin.py", line 1402, in _save
+    ImageFile._save(im, _idat(fp, chunk), [("zip", (0, 0) + im.size, 0, rawmode)])
+  File "/usr/lib/python3/dist-packages/PIL/ImageFile.py", line 540, in _save
+    _encode_tile(im, fp, tile, bufsize, None, exc)
+  File "/usr/lib/python3/dist-packages/PIL/ImageFile.py", line 560, in _encode_tile
+    fp.write(data)
+  File "/usr/lib/python3/dist-packages/PIL/PngImagePlugin.py", line 1077, in write
+    self.chunk(self.fp, b"IDAT", data)
+  File "/usr/lib/python3/dist-packages/PIL/PngImagePlugin.py", line 1064, in putchunk
+    fp.write(data)
+OSError: [Errno 122] Disk quota exceeded

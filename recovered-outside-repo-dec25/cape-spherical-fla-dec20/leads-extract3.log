@@ -1,0 +1,114 @@
+START brotherman
+load /home/hatch/.cache/rtmlib/hub/checkpoints/yolox_tiny_8xb8-300e_humanart-6f3252f9.onnx with onnxruntime backend
+load /home/hatch/.cache/rtmlib/hub/checkpoints/yolox_tiny_8xb8-300e_humanart-6f3252f9.onnx with onnxruntime backend
+[0;93m2026-12-21 03:54:06.815935294 [W:onnxruntime:, graph.cc:5809 CleanUnusedInitializersAndNodeArgs] Removing initializer '1462'. It is not used by any node and should be removed from the model.[m
+[0;93m2026-12-21 03:54:06.816049375 [W:onnxruntime:, graph.cc:5809 CleanUnusedInitializersAndNodeArgs] Removing initializer '1470'. It is not used by any node and should be removed from the model.[m
+[0;93m2026-12-21 03:54:06.816071749 [W:onnxruntime:, graph.cc:5809 CleanUnusedInitializersAndNodeArgs] Removing initializer '1467'. It is not used by any node and should be removed from the model.[m
+[0;93m2026-12-21 03:54:08.713040126 [W:onnxruntime:, graph.cc:5809 CleanUnusedInitializersAndNodeArgs] Removing initializer '1462'. It is not used by any node and should be removed from the model.[m
+[0;93m2026-12-21 03:54:08.713172354 [W:onnxruntime:, graph.cc:5809 CleanUnusedInitializersAndNodeArgs] Removing initializer '1470'. It is not used by any node and should be removed from the model.[m
+[0;93m2026-12-21 03:54:08.713198043 [W:onnxruntime:, graph.cc:5809 CleanUnusedInitializersAndNodeArgs] Removing initializer '1467'. It is not used by any node and should be removed from the model.[m
+load /home/hatch/.cache/rtmlib/hub/checkpoints/yolox_tiny_8xb8-300e_humanart-6f3252f9.onnx with onnxruntime backend
+load /home/hatch/.cache/rtmlib/hub/checkpoints/rtmw-dw-l-m_simcc-cocktail14_270e-256x192_20231122.onnx with onnxruntime backend
+[0;93m2026-12-21 03:54:10.793334867 [W:onnxruntime:, graph.cc:5809 CleanUnusedInitializersAndNodeArgs] Removing initializer '1462'. It is not used by any node and should be removed from the model.[m
+[0;93m2026-12-21 03:54:10.793441717 [W:onnxruntime:, graph.cc:5809 CleanUnusedInitializersAndNodeArgs] Removing initializer '1470'. It is not used by any node and should be removed from the model.[m
+[0;93m2026-12-21 03:54:10.793465072 [W:onnxruntime:, graph.cc:5809 CleanUnusedInitializersAndNodeArgs] Removing initializer '1467'. It is not used by any node and should be removed from the model.[m
+load /home/hatch/.cache/rtmlib/hub/checkpoints/rtmw-dw-l-m_simcc-cocktail14_270e-256x192_20231122.onnx with onnxruntime backend
+load /home/hatch/.cache/rtmlib/hub/checkpoints/rtmw-dw-l-m_simcc-cocktail14_270e-256x192_20231122.onnx with onnxruntime backend
+brotherman cell29-low-back OK 0
+brotherman cell30-low-back-left-corner OK 0
+brotherman cell25-low-front OK 0
+brotherman cell33-bottom-up-front OK 0
+brotherman cell31-low-left-side OK 0
+brotherman cell26-low-front-right-corner OK 0
+brotherman cell34-bottom-up-front-right-corner OK 0
+brotherman cell35-bottom-up-right-side OK 0
+brotherman cell27-low-right-side OK 0
+brotherman cell32-low-front-left-corner OK 0
+brotherman cell37-bottom-up-back OK 0
+brotherman cell28-low-back-right-corner OK 0
+brotherman cell38-bottom-up-back-left-corner OK 0
+brotherman cell36-bottom-up-back-right-corner OK 0
+brotherman cell17-level-front OK 0
+brotherman cell39-bottom-up-left-side OK 0
+brotherman cell21-level-back OK 0
+brotherman cell18-level-front-right-corner OK 0
+brotherman cell19-level-right-side OK 0
+brotherman cell20-level-back-right-corner OK 0
+brotherman cell40-bottom-up-front-left-corner OK 0
+brotherman cell22-level-back-left-corner OK 0
+brotherman cell09-high-front OK 0
+brotherman cell13-high-back OK 0
+brotherman cell10-high-front-right-corner OK 0
+brotherman cell23-level-left-side OK 0
+brotherman cell14-high-back-left-corner OK 0
+brotherman cell24-level-front-left-corner OK 0
+brotherman cell11-high-right-side OK 0
+brotherman cell15-high-left-side OK 0
+brotherman cell12-high-back-right-corner OK 0
+brotherman cell01-top-down-front OK 0
+brotherman cell05-top-down-back OK 0
+brotherman cell16-high-front-left-corner OK 0
+brotherman cell02-top-down-front-right-corner OK 0
+brotherman cell03-top-down-right-side OK 0
+brotherman cell06-top-down-back-left-corner OK 0
+brotherman cell04-top-down-back-right-corner OK 0
+brotherman cell07-top-down-left-side OK 0
+brotherman cell08-top-down-front-left-corner OK 0
+DONE brotherman 40 192.7 s
+START cape-jones
+load /home/hatch/.cache/rtmlib/hub/checkpoints/yolox_tiny_8xb8-300e_humanart-6f3252f9.onnx with onnxruntime backend
+[0;93m2026-12-21 03:57:23.096054705 [W:onnxruntime:, graph.cc:5809 CleanUnusedInitializersAndNodeArgs] Removing initializer '1462'. It is not used by any node and should be removed from the model.[m
+[0;93m2026-12-21 03:57:23.096160714 [W:onnxruntime:, graph.cc:5809 CleanUnusedInitializersAndNodeArgs] Removing initializer '1470'. It is not used by any node and should be removed from the model.[m
+[0;93m2026-12-21 03:57:23.096190218 [W:onnxruntime:, graph.cc:5809 CleanUnusedInitializersAndNodeArgs] Removing initializer '1467'. It is not used by any node and should be removed from the model.[m
+load /home/hatch/.cache/rtmlib/hub/checkpoints/yolox_tiny_8xb8-300e_humanart-6f3252f9.onnx with onnxruntime backend
+load /home/hatch/.cache/rtmlib/hub/checkpoints/yolox_tiny_8xb8-300e_humanart-6f3252f9.onnx with onnxruntime backend
+[0;93m2026-12-21 03:57:25.232920558 [W:onnxruntime:, graph.cc:5809 CleanUnusedInitializersAndNodeArgs] Removing initializer '1462'. It is not used by any node and should be removed from the model.[m
+[0;93m2026-12-21 03:57:25.233077574 [W:onnxruntime:, graph.cc:5809 CleanUnusedInitializersAndNodeArgs] Removing initializer '1470'. It is not used by any node and should be removed from the model.[m
+[0;93m2026-12-21 03:57:25.233134189 [W:onnxruntime:, graph.cc:5809 CleanUnusedInitializersAndNodeArgs] Removing initializer '1467'. It is not used by any node and should be removed from the model.[m
+load /home/hatch/.cache/rtmlib/hub/checkpoints/rtmw-dw-l-m_simcc-cocktail14_270e-256x192_20231122.onnx with onnxruntime backend
+[0;93m2026-12-21 03:57:26.409684407 [W:onnxruntime:, graph.cc:5809 CleanUnusedInitializersAndNodeArgs] Removing initializer '1462'. It is not used by any node and should be removed from the model.[m
+[0;93m2026-12-21 03:57:26.409839470 [W:onnxruntime:, graph.cc:5809 CleanUnusedInitializersAndNodeArgs] Removing initializer '1470'. It is not used by any node and should be removed from the model.[m
+[0;93m2026-12-21 03:57:26.409884638 [W:onnxruntime:, graph.cc:5809 CleanUnusedInitializersAndNodeArgs] Removing initializer '1467'. It is not used by any node and should be removed from the model.[m
+load /home/hatch/.cache/rtmlib/hub/checkpoints/rtmw-dw-l-m_simcc-cocktail14_270e-256x192_20231122.onnx with onnxruntime backend
+load /home/hatch/.cache/rtmlib/hub/checkpoints/rtmw-dw-l-m_simcc-cocktail14_270e-256x192_20231122.onnx with onnxruntime backend
+cape-jones cell25-low-front OK 0
+cape-jones cell29-low-back OK 0
+cape-jones cell26-low-front-right-corner OK 0
+cape-jones cell33-bottom-up-front OK 0
+cape-jones cell30-low-back-left-corner OK 0
+cape-jones cell34-bottom-up-front-right-corner OK 0
+cape-jones cell31-low-left-side OK 0
+cape-jones cell27-low-right-side OK 0
+cape-jones cell28-low-back-right-corner OK 0
+cape-jones cell32-low-front-left-corner OK 0
+cape-jones cell35-bottom-up-right-side OK 0
+cape-jones cell36-bottom-up-back-right-corner OK 0
+cape-jones cell37-bottom-up-back OK 0
+cape-jones cell17-level-front OK 0
+cape-jones cell38-bottom-up-back-left-corner OK 0
+cape-jones cell21-level-back OK 0
+cape-jones cell18-level-front-right-corner OK 0
+cape-jones cell39-bottom-up-left-side OK 0
+cape-jones cell19-level-right-side OK 0
+cape-jones cell22-level-back-left-corner OK 0
+cape-jones cell40-bottom-up-front-left-corner OK 0
+cape-jones cell20-level-back-right-corner OK 0
+cape-jones cell09-high-front OK 0
+cape-jones cell10-high-front-right-corner OK 0
+cape-jones cell23-level-left-side OK 0
+cape-jones cell11-high-right-side OK 0
+cape-jones cell13-high-back OK 0
+cape-jones cell12-high-back-right-corner OK 0
+cape-jones cell24-level-front-left-corner OK 0
+cape-jones cell14-high-back-left-corner OK 0
+cape-jones cell01-top-down-front OK 0
+cape-jones cell15-high-left-side OK 0
+cape-jones cell05-top-down-back OK 0
+cape-jones cell06-top-down-back-left-corner OK 0
+cape-jones cell16-high-front-left-corner OK 0
+cape-jones cell02-top-down-front-right-corner OK 0
+cape-jones cell07-top-down-left-side OK 0
+cape-jones cell03-top-down-right-side OK 0
+cape-jones cell08-top-down-front-left-corner OK 0
+cape-jones cell04-top-down-back-right-corner OK 0
+DONE cape-jones 40 213.3 s

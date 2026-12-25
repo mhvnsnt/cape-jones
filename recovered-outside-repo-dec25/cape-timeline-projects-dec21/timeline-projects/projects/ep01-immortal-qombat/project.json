@@ -1,0 +1,148 @@
+{
+  "name": "EP01 Immortal Qombat (both-3D episode)",
+  "slug": "ep01-immortal-qombat",
+  "status": "working",
+  "fps": 24,
+  "resolution": [
+    1280,
+    720
+  ],
+  "duration_s": 134.88,
+  "strips": [
+    {
+      "name": "01 cold open house exterior",
+      "kind": "movie",
+      "channel": 2,
+      "start_s": 0,
+      "trim_start_s": 0,
+      "duration_s": 17.04,
+      "media": {
+        "repo_path": "production/ep01-immortal-qombat/landing-v18/",
+        "local_hint": "~/workspace/cape-ep1-v18-show-dec21/EP01-PARTIAL-scenes-V18-full.mp4"
+      }
+    },
+    {
+      "name": "02 mask close-up",
+      "kind": "movie",
+      "channel": 2,
+      "start_s": 17.04,
+      "trim_start_s": 17.04,
+      "duration_s": 2.0,
+      "media": {
+        "repo_path": "production/ep01-immortal-qombat/landing-v18/",
+        "local_hint": "~/workspace/cape-ep1-v18-show-dec21/EP01-PARTIAL-scenes-V18-full.mp4"
+      }
+    },
+    {
+      "name": "03 purple room dancers and Jones",
+      "kind": "movie",
+      "channel": 2,
+      "start_s": 19.04,
+      "trim_start_s": 19.04,
+      "duration_s": 62.0,
+      "media": {
+        "repo_path": "production/ep01-immortal-qombat/landing-v18/",
+        "local_hint": "~/workspace/cape-ep1-v18-show-dec21/EP01-PARTIAL-scenes-V18-full.mp4"
+      }
+    },
+    {
+      "name": "04 EPISODE FIGHT both 3D temple arena health bars",
+      "kind": "movie",
+      "channel": 2,
+      "start_s": 81.04,
+      "trim_start_s": 81.04,
+      "duration_s": 49.0,
+      "media": {
+        "repo_path": "production/ep01-immortal-qombat/landing-v18/",
+        "local_hint": "~/workspace/cape-ep1-v18-show-dec21/EP01-PARTIAL-scenes-V18-full.mp4"
+      }
+    },
+    {
+      "name": "05 IMMORTAL QOMBAT title card",
+      "kind": "movie",
+      "channel": 2,
+      "start_s": 130.04,
+      "trim_start_s": 130.04,
+      "duration_s": 4.84,
+      "media": {
+        "repo_path": "production/ep01-immortal-qombat/landing-v18/",
+        "local_hint": "~/workspace/cape-ep1-v18-show-dec21/EP01-PARTIAL-scenes-V18-full.mp4"
+      }
+    },
+    {
+      "name": "V18 baked audio REFERENCE muted do not stack",
+      "kind": "sound",
+      "channel": 3,
+      "start_s": 0,
+      "duration_s": 134.88,
+      "muted": true,
+      "media": {
+        "repo_path": "production/ep01-immortal-qombat/landing-v18/",
+        "local_hint": "~/workspace/cape-ep1-v18-show-dec21/EP01-PARTIAL-scenes-V18-full.mp4"
+      }
+    },
+    {
+      "name": "EP01 echo vocal dry to 2m02 echo to end",
+      "kind": "sound",
+      "channel": 4,
+      "start_s": 27.0,
+      "duration_s": 107.84,
+      "media": {
+        "repo_path": "production/ep01-immortal-qombat/owner-vocal-echo-dec21/EP01-Cape-Jones-ECHO-VOICE-MIXED-MASTERED-echo-from-2m02s-starts-at-title-card.mp3",
+        "local_hint": "~/workspace/cape-ep1-vocal-echo-dec21/EP01-Cape-Jones-ECHO-VOICE-MIXED-MASTERED-echo-from-2m02s-starts-at-title-card.mp3"
+      }
+    }
+  ],
+  "markers": [
+    {
+      "t_s": 27.0,
+      "name": "VOCAL IN title-card fade"
+    },
+    {
+      "t_s": 81.04,
+      "name": "FIGHT IN both 3D"
+    },
+    {
+      "t_s": 122.0,
+      "name": "ECHO IN 2m02s"
+    },
+    {
+      "t_s": 130.04,
+      "name": "TITLE CARD"
+    }
+  ],
+  "rigs": [
+    {
+      "character": "Cape Jones 3D",
+      "kind": "3d",
+      "repo_path": "spawn/quality/walkmasc-capecloth-frontfix/",
+      "notes": "Approved masculine walk default; cape colliders gated"
+    },
+    {
+      "character": "Pantera 3D",
+      "kind": "3d",
+      "repo_path": "characters/pantera/show-rig/",
+      "notes": "Show default 3D; exact pants design approved Dec 20"
+    },
+    {
+      "character": "Velvet",
+      "kind": "2d",
+      "repo_path": "production/cold-open-pensive-window/rigs-golden/velvet/",
+      "notes": "Golden APPROVED PERFECT; Chowder cheetah screen-space"
+    },
+    {
+      "character": "Roxie",
+      "kind": "2d",
+      "repo_path": "production/cold-open-pensive-window/rigs-golden/roxie/",
+      "notes": "Golden APPROVED PERFECT; eyes never shown"
+    },
+    {
+      "character": "Sable",
+      "kind": "2d",
+      "repo_path": "production/cold-open-pensive-window/rigs-golden/sable/",
+      "notes": "Only rig APPROVED PERFECT; snow-leopard Chowder"
+    }
+  ],
+  "notes": "THE Episode 1 project: both-3D temple fight with health bars (owner Dec 21 09:49). The 2D-rig Cape vs Pantera cut is NOT episode material and is not in here. Migrated from production/ep01-immortal-qombat/timeline-dec21/.",
+  "verdict": "NOT APPROVED pending owner verdict"
+}

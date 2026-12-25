@@ -1,0 +1,15 @@
+bind att sd mm pct [-70.6 -52.8 -13.7   0.   17.1  54.5  68.8] pen<-5 % 33.27
+collar y>1.42 bind pen% 52.3 median sd -6.7
+|x|.1-.2 bind pen% 42.66 median sd -0.7
+z0-.08 bind pen% 25.14 median sd 0.2
+x>0 bind pen% 37.8 median sd 0.0
+cape normal . body normal pct [-0.89 -0.43  0.33  0.86  1.  ] dot<0 frac 0.398
+bind pen% where dot<0 48.8 dot>=0 23.0
+nearest other att vert mm pct [0.   0.01 0.08 3.46 9.53] frac <1mm 0.645 <3mm 0.733
+idle_r6_clothsim shipped delta |d| att mm pct [ 55.2 110.6 145.1] bind+ship pen% 20.71
+talk_gesture_r6_clothsim shipped delta |d| att mm pct [ 61.  115.3 153.7] bind+ship pen% 19.61
+walk_clean_r6_clothsim__ph1 |delta| att mm pct [ 71.5 117.9 165.4 220.1] edge {'p50': 1.0, 'p90': 1.166, 'p95': 1.542, 'p99': 3.233, 'max': 320.25}
+talk_gesture_r6_clothsim__ph1 |delta| att mm pct [ 70.6 116.2 173.3 204.8] edge {'p50': 1.0, 'p90': 1.114, 'p95': 1.516, 'p99': 3.069, 'max': 263.11}
+wave_r7__ph4 |delta| att mm pct [ 84.8 133.6 174.4 226.5] edge {'p50': 1.0, 'p90': 1.19, 'p95': 1.809, 'p99': 5.25, 'max': 140.43}
+stance_heroic_hands_on_hips_r7 |delta| att mm pct [ 60.7 103.5 154.4 188.5] edge {'p50': 1.0, 'p90': 1.132, 'p95': 1.501, 'p99': 2.707, 'max': 251.0}
+edge len mm pct [ 1.77  3.85  7.63 19.76 61.9  99.59]

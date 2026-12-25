@@ -1,0 +1,30 @@
+jerome cell01-top-down-front OK 0.9904 15
+jerome cell02-top-down-front-right-corner OK 0.9999 15
+jerome cell03-top-down-right-side OK 0.9998 15
+jerome cell04-top-down-back-right-corner OK 0.9995 15
+jerome cell05-top-down-back OK 1.0 15
+jerome cell06-top-down-back-left-corner OK 0.9997 15
+jerome cell07-top-down-left-side OK 0.9999 15
+jerome cell08-top-down-front-left-corner OK 1.0 15
+jerome cell09-high-front OK 0.9986 15
+jerome cell10-high-front-right-corner OK 0.9997 15
+jerome cell11-high-right-side OK 0.9997 15
+jerome cell12-high-back-right-corner OK 0.9998 15
+jerome cell13-high-back OK 0.9998 15
+jerome cell14-high-back-left-corner OK 0.9996 15
+jerome cell15-high-left-side OK 0.9998 15
+jerome cell16-high-front-left-corner OK 0.9998 15
+jerome cell17-level-front OK 0.9994 15
+jerome cell18-level-front-right-corner OK 0.9945 15
+Traceback (most recent call last):
+  File "/home/hatch/workspace/cape-clean-alpha-dec20/tools/extract_clean_alpha.py", line 450, in <module>
+    run_char(char)
+  File "/home/hatch/workspace/cape-clean-alpha-dec20/tools/extract_clean_alpha.py", line 372, in run_char
+    r = extract(src, c["landmarks"], char, c["cell"], outdir)
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/hatch/workspace/cape-clean-alpha-dec20/tools/extract_clean_alpha.py", line 319, in extract
+    Image.fromarray(piece).quantize(colors=255, method=Image.FASTOCTREE).save(os.path.join(outdir, fn), optimize=True)
+  File "/home/hatch/workspace/cape-measure-dec20-venv/lib/python3.12/site-packages/PIL/Image.py", line 2707, in save
+    fp = builtins.open(filename, "w+b")
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+OSError: [Errno 122] Disk quota exceeded: '/home/hatch/workspace/cape-clean-alpha-dec20/jerome/pieces/cell19-level-right-side__shin_L.png'

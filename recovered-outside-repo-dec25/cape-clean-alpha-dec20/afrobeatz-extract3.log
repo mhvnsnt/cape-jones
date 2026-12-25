@@ -1,0 +1,24 @@
+afrobeatz cell01-top-down-front OK 0.6062 15
+afrobeatz cell02-top-down-front-right-corner OK 0.6133 15
+afrobeatz cell03-top-down-right-side OK 0.6326 15
+afrobeatz cell04-top-down-back-right-corner OK 0.7222 15
+afrobeatz cell05-top-down-back OK 0.8822 15
+afrobeatz cell06-top-down-back-left-corner OK 0.7506 15
+afrobeatz cell07-top-down-left-side OK 0.6624 15
+afrobeatz cell08-top-down-front-left-corner OK 0.7157 15
+afrobeatz cell09-high-front OK 0.6759 15
+afrobeatz cell10-high-front-right-corner OK 0.8223 15
+Traceback (most recent call last):
+  File "/home/hatch/workspace/cape-clean-alpha-dec20/tools/extract_clean_alpha.py", line 422, in <module>
+    print(char, nn, "landmarks ok", flush=True)
+    ^^^^^^^^^^^^^^
+  File "/home/hatch/workspace/cape-clean-alpha-dec20/tools/extract_clean_alpha.py", line 344, in run_char
+    # try pitch-name reconstruction from nn
+    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/hatch/workspace/cape-clean-alpha-dec20/tools/extract_clean_alpha.py", line 291, in extract
+    if char == "cape-jones" and name == "head":
+    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/hatch/workspace/cape-measure-dec20-venv/lib/python3.12/site-packages/PIL/Image.py", line 2707, in save
+    fp = builtins.open(filename, "w+b")
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+OSError: [Errno 122] Disk quota exceeded: '/home/hatch/workspace/cape-clean-alpha-dec20/afrobeatz/pieces/cell11-high-right-side__hand_L.png'

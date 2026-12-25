@@ -1,0 +1,85 @@
+[0;93m2026-12-21 05:55:42.987012757 [W:onnxruntime:, graph.cc:5809 CleanUnusedInitializersAndNodeArgs] Removing initializer '1462'. It is not used by any node and should be removed from the model.[m
+[0;93m2026-12-21 05:55:42.987181050 [W:onnxruntime:, graph.cc:5809 CleanUnusedInitializersAndNodeArgs] Removing initializer '1470'. It is not used by any node and should be removed from the model.[m
+[0;93m2026-12-21 05:55:42.987253489 [W:onnxruntime:, graph.cc:5809 CleanUnusedInitializersAndNodeArgs] Removing initializer '1467'. It is not used by any node and should be removed from the model.[m
+load /home/hatch/.cache/rtmlib/hub/checkpoints/yolox_tiny_8xb8-300e_humanart-6f3252f9.onnx with onnxruntime backend
+load /home/hatch/.cache/rtmlib/hub/checkpoints/rtmw-dw-l-m_simcc-cocktail14_270e-256x192_20231122.onnx with onnxruntime backend
+sable 1 landmarks ok
+sable 2 landmarks ok
+sable 3 landmarks ok
+sable 4 landmarks ok
+sable 5 landmarks ok
+sable 6 landmarks ok
+sable 7 landmarks ok
+sable 8 landmarks ok
+sable 9 landmarks ok
+sable 10 landmarks ok
+sable 11 landmarks ok
+sable 12 landmarks ok
+sable 13 landmarks ok
+sable 14 landmarks ok
+sable 15 landmarks ok
+sable 16 landmarks ok
+sable 17 landmarks ok
+sable 18 landmarks ok
+sable 19 landmarks ok
+sable 20 landmarks ok
+sable 21 landmarks ok
+sable 22 landmarks ok
+sable 23 landmarks ok
+sable 24 landmarks ok
+sable 25 landmarks ok
+sable 26 landmarks ok
+sable 27 landmarks ok
+sable 28 landmarks ok
+sable 29 landmarks ok
+sable 30 landmarks ok
+sable 31 landmarks ok
+sable 32 landmarks ok
+sable 33 landmarks ok
+sable 34 landmarks ok
+sable 35 landmarks ok
+sable 36 landmarks ok
+sable 37 landmarks ok
+sable 38 landmarks ok
+sable 39 landmarks ok
+sable 40 landmarks ok
+sable cell01-top-down-front OK 0.4766 15
+sable cell02-top-down-front-right-corner OK 0.5297 15
+sable cell03-top-down-right-side OK 0.6216 15
+sable cell04-top-down-back-right-corner OK 0.6335 15
+sable cell05-top-down-back OK 0.8361 15
+sable cell06-top-down-back-left-corner OK 0.6454 15
+sable cell07-top-down-left-side OK 0.6156 15
+sable cell08-top-down-front-left-corner OK 0.5412 15
+sable cell09-high-front OK 0.9379 15
+sable cell10-high-front-right-corner OK 0.9265 15
+sable cell11-high-right-side OK 0.9306 15
+sable cell12-high-back-right-corner OK 0.9609 15
+sable cell13-high-back OK 0.9703 15
+sable cell14-high-back-left-corner OK 0.9618 15
+sable cell15-high-left-side OK 0.925 15
+sable cell16-high-front-left-corner OK 0.9026 15
+sable cell17-level-front OK 0.9098 15
+sable cell18-level-front-right-corner OK 0.9587 15
+sable cell19-level-right-side OK 0.9298 15
+sable cell20-level-back-right-corner OK 0.9603 15
+sable cell21-level-back OK 0.9684 15
+sable cell22-level-back-left-corner OK 0.9567 15
+sable cell23-level-left-side OK 0.9271 15
+sable cell24-level-front-left-corner OK 0.9255 15
+sable cell25-low-front OK 0.93 15
+sable cell26-low-front-right-corner OK 0.9456 15
+sable cell27-low-right-side OK 0.9198 15
+sable cell28-low-back-right-corner OK 0.9569 15
+sable cell29-low-back OK 0.9637 15
+sable cell30-low-back-left-corner OK 0.9493 15
+sable cell31-low-left-side OK 0.9356 15
+sable cell32-low-front-left-corner OK 0.9226 15
+sable cell33-bottom-up-front OK 0.7938 15
+sable cell34-bottom-up-front-right-corner OK 0.8332 15
+sable cell35-bottom-up-right-side OK 0.8328 15
+sable cell36-bottom-up-back-right-corner OK 0.8539 15
+sable cell37-bottom-up-back OK 0.8932 15
+sable cell38-bottom-up-back-left-corner OK 0.8522 15
+sable cell39-bottom-up-left-side OK 0.8646 15
+sable cell40-bottom-up-front-left-corner OK 0.846 15

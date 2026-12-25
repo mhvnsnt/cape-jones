@@ -1,0 +1,7 @@
+Traceback (most recent call last):
+  File "/home/hatch/workspace/cape-clean-alpha-dec20/tools/extract_clean_alpha.py", line 427, in <module>
+    run_char(char)
+  File "/home/hatch/workspace/cape-clean-alpha-dec20/tools/extract_clean_alpha.py", line 334, in run_char
+    reg = json.load(open(os.path.join(OLD, char, "fla-registry.json")))
+                    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+FileNotFoundError: [Errno 2] No such file or directory: '/tmp/fakehome/workspace/cape-spherical-fla-dec20/sable/fla-registry.json'

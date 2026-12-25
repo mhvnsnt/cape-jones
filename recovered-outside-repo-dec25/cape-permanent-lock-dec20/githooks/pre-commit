@@ -1,0 +1,4 @@
+#!/bin/sh
+# Permanent lock (owner Dec20 10:15): wrist flush / hand scale / no crop.
+# Enable once: git config core.hooksPath .githooks
+python3 tools/rig/permanent_lock_gate.py production/characters/afrobeatz/rig-v7/gate-v7.json || exit 1

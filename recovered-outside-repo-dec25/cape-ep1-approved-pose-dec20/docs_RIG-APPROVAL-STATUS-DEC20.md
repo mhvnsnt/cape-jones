@@ -1,0 +1,107 @@
+# Rig approval status Dec 20 2026 (updated 12:56 CST)
+
+Owner rule Dec 20 10:06 CST: if owner says good / this is the good one /
+this is the one we go with, that is the most recent approved highest-level
+version. No waiting for approvals on old versions; old versions are
+SUPERSEDED automatically.
+
+Owner Dec 20 12:56 CST, on intro v5: "that's good it looks good. And all
+the rigs look good... you got rid of the invisible square crop window...
+they look like the approved rigs... hand and scaling is doing good. Make
+sure you save that corrected rigging for his hand scale and the pointing
+hand and all that improved stuff all the fixed defects... save that as
+the new approved rigs for them. So we're only using the approved rigs
+for them and not regressing to any of the broken ones."
+
+## Approved highest version (use ONLY these, no re-approval, no regress)
+- BROTHERMAN rig v16 APPROVED (Dec 20 12:56 CST, bae5cf2aa5c8):
+  `production/2d-parking-lot/brotherman-fla/full-gp-v16/` - point hand
+  scale parity 1.306 (baby hand fixed), wrist flush under tape, gate all
+  hand types/poses, no crop window, border alpha 0. v1-v15 SUPERSEDED.
+- AfroBeatz rig v7 APPROVED (Dec 20 12:56 CST, 1a48af312270):
+  `production/characters/afrobeatz/rig-v7/` - wrist-flush sensed
+  attachment, hand scale canonical, face v5 approved form exact,
+  chain+blade present, no crop window. v1-v6 SUPERSEDED as rigs
+  (v5 face form lives inside v7 exact).
+- Intro scene v5 APPROVED (Dec 20 12:56 CST, f5cae500a6d2):
+  `production/scenes/afrobeatz-intro-v5/` BROTHERMAN v16 + AfroBeatz v7.
+  Intro v1-v4 SUPERSEDED (v4 was approved test clip, replaced by v5).
+- Sable golden rig APPROVED, only rig for her (Dec 20 12:44 CST "perfect
+  now we save this as the only rig we use for her", c4cde47d416b):
+  `production/cold-open-pensive-window/rigs-golden/sable/rig.py` - eye
+  auto-placement (no four eyes) + sensed elbows, forearm behind bicep.
+  Chowder outfit texture attached to dancer models by default (lane).
+- Velvet golden rig APPROVED PERFECT (Dec 19 05:00 CST)
+- Roxie golden rig APPROVED PERFECT (Dec 19 05:01 CST)
+- Cape Jones 2D approved rig (cold open, fight v2, photo gag scenes)
+- BROTHERMAN "this used to be me" scene + funny voice APPROVED LOCKED
+  (Dec 19 22:16 CST, c985eb60); scene movement = baseline. Rebuilds of
+  that scene use v16 rig, scene/voice themselves unchanged.
+- AfroBeatz concept APPROVED (Dec 19 20:04 CST); draft song voice kept
+  (V3 mix lead); Pop Smoke/RZA zones REJECTED Dec 20 01:15 CST.
+- Cape Jones masculine walk APPROVED PERFECT new default 3D
+  (Dec 19 17:22 CST, d219e0c0)
+- Cold-open Pensive Window v6 APPROVED base (Dec 19 19:33 CST)
+
+## Pending owner verdict (only these wait)
+- Jerome rig v3 no-crop (9a22561a62ee) + concept sheet v3
+- Cold-open title-card fade cut on approved v6 (860dda38a29c)
+- Sunset Punch improved rigs/cards 90s (d78ab1d2754e)
+- Round8 fight/swap/cape, fight v2, dnc bank, dojo stage, Spawn grade
+  play-test (older lanes, unchanged by this update)
+
+## Superseded, do not use, do not re-present as current
+BROTHERMAN rig v1-v15; AfroBeatz rig v1-v6; intro scene v1-v4;
+Jerome rig v1/v2 render; dancers rig v3/v4; cold-open upgraded cut
+8988de3b; Jerome concept v1/v2.
+
+## Next work (keep working, approved rigs only)
+1. New scenes on BROTHERMAN v16 + AfroBeatz v7 + Sable/Velvet/Roxie
+   approved rigs; voice-context law (understand actual lines first).
+2. Jerome verdict, then Jerome scene on approved rigs.
+3. Cold-open re-render on fixed Sable once v6 builder recovered/rebuilt.
+4. Sunset Punch verdict, then dialogue/audio or Ep3/4 decision.
+5. Lock holes: BROTHERMAN junction samples to zero in strict gate,
+   Jerome numeric gate fields, CI workflow scope.
+
+## Dec 20 12:44 CST update
+- Sable elbow rig APPROVED PERFECT, ONLY Sable rig from now on (rigs-golden/sable/rig.py: sensed elbows, forearm behind bicep, eye fix exact); older Sable rigs SUPERSEDED.
+- Chowder outfit texture ATTACHED TO MODEL default always for Sable/Velvet/Roxie (SPEC chowder_outfit default=True, render_character auto screen-space pattern any canvas, outfit-masked; chowder=False owner-order opt-out only). Never re-attach per scene.
+
+- BROTHERMAN angles-fighting pack (side/threequarter/back/fighting FLA, canonical 1200px, dual overlays, Hogan moves proof): NOT APPROVED pending owner verdict Dec 20 2026 14:48 CST. Path production/2d-parking-lot/brotherman-fla/angles-fighting/. Approved v16 front remains default.
+
+## Update Dec 20 16:30 CST - Sable pattern APPROVED, walks to improve
+- Sable Chowder pattern movement APPROVED (scene-sable-chowder-moving-visible,
+  main 4381093dc255): save blotch step46 scale + screen-fixed movement as her
+  default for any colour/pattern replacement on her outfit cuts, same as
+  Velvet/Roxie perfect. Rosette sizing superseded.
+- Traverse test motion NOT approved as a walk (fast, stiff, weird): improve
+  dancer walks next/going forward. Keep working on rest of stuff.
+- Owner Dec 20 16:30 CST: "Yep that pattern movement is good. You can save that as her pattern scale and pattern movement how we can do when we replace the color or pattern for her cut to her outfits just like how we did with Roxy and Velvet and then that movement that motion was a little weird that might have just been a test motion it was still kind of a little weird we would need to make better walks and that it was a little fast and a little stiff not really a good walk but either way it's good for the test for the movement of the texture and the scale and everything. So it did good on what it did but we need to improve the walks going forward and now we can keep working on the rest of the stuff. This is approved"
+
+- BROTHERMAN angles-clean-v2 pack (side/threequarter/back/fighting FLA, exclusive anatomical segmentation, socket caps, gate PASS): NOT APPROVED pending owner verdict Dec 20 2026 15:32 CST. Path production/2d-parking-lot/brotherman-fla/angles-clean-v2/. v1 angles-fighting SUPERSEDED (square-crop duplicate arms). Approved v16 front remains default.
+
+- BROTHERMAN side torso clean replacement (angles-clean-v2, arms removed, no second arm down side, gate PASS): NOT APPROVED pending owner verdict Dec 20 2026 16:47 CST.
+
+- Dancer outfit rigs APPROVED Dec 20 2026 16:55 CST: Velvet/Roxie/Sable x
+  cold-open, spy-catsuit, detective-trench, disco-dress, evening-gown,
+  varsity-cheer, fill/mask/shadow-linework pieces pegged to approved rig
+  slots, Chowder moving texture inside outfit outlines behind
+  linework/shadows/body, gate PASS diff outside outfit 0px. Path
+  production/dancers-side-stories/outfit-rigs/ (landed 4cd3e8436ea7).
+  Owner verbatim: "Yep, those are approved and landed and then we can do different textures, different colors and always have them where when they're on screen they have the chowder moving texture effect on them and then we'll make more outfits for them later and more different cuts and styles and things like that but this is enough for now and then for now we'll just swap out different textures and different effects and different things on the little chowder universe like texture moving pattern thing so this is approved so far."
+  Standing: dancers on screen always have the Chowder moving texture
+  effect; for now swap textures/colours/effects on that system; more
+  outfits/cuts/styles later owner-ordered, enough for now. Next scenes
+  render direct final-frame with outfit_rigs.render_girl on these
+  approved rigs.
+
+- BROTHERMAN angles-clean-v2 side lower-body clean completion (pelvis/pants/thigh/forearm/hand complete clean FLA, gate PASS): NOT APPROVED pending owner verdict Dec 20 2026 16:58 CST. Approved v16 front remains default.
+
+## Update Dec20 17:49 CST - arms-front APPROVED
+- Dancers arms-front sweep APPROVED; ARMS-FRONT/ANATOMICAL LAYERING LAW all rigs (docs/ARMS-FRONT-LAYER-LAW.md). Behind only authored reason.
+- Ep1 audit docs/story/EP01-APPROVED-CUTS-AUDIT-DEC20.md, next-scene proof pending verdict.
+
+- BROTHERMAN angles-generated-v3 side generated FLA pieces (generated exploded sheet torso/pelvis/arm/forearm/fist/thigh, gate PASS, no-shortcuts gate PASS): NOT APPROVED pending owner verdict Dec 20 2026 17:50 CST. Angles-clean-v2 side procedural/painted pieces superseded. Approved v16 front remains default.
+
+- Ep01 fight pose APPROVED PERFECT Dec20 18:11 CST (far-foot flip 396449573599 + near-foot clean 810c044fc8e5 going forward); pre-flip/cropped-toe NOT APPROVED. Detail: production/ep01-immortal-qombat/next-scene-proof-dec20/APPROVED-FIGHT-POSE.md

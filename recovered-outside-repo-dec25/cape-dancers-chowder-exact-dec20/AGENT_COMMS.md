@@ -1,0 +1,60 @@
+# AGENT_COMMS
+<!-- APPROVED-DEFAULT-WALK-2026-12-19 -->
+## 2026-12-19 17:22 CST — PING ALL AGENTS: Cape Jones approved default walk
+
+<!-- APPROVED-DEFAULT-WALK-2026-12-19 -->
+## Cape Jones approved default walk/idle (owner Dec 19, 2026 17:22 CST)
+- APPROVED PERFECT / NEW DEFAULT: frontfix walk/idle in
+  `spawn/quality/walkmasc-capecloth-frontfix/` (landed 69e235a9c1).
+  Owner: "Okay perfect make that the approved new default... he should
+  never regress or do any other different walk unless I say so. Or unless
+  we are planning it for like a scene or something like that or like you
+  just author something new or it's in the animation."
+- Default clips: `walk_default_masc` / `idle_default_masc` (front-fixed:
+  upright unhunched, arms outward never inward, elbows clear of waist,
+  hands outside thighs, feet flat floor-tracked heel-strike/flat/toe-off,
+  cape bone-collider cloth). Actor speed 1.12 m/s.
+- Model: `cape-jones-spawn-walkmasc-capecloth-frontfix.glb`
+  48,276,016 B sha256
+  1674299887f8eb84dd81cdcac9a885766fc2049ba8d326523d9b6e76e9cf4acd
+  (chunks + manifest + reassemble.py in the folder above).
+- NEVER REGRESS: no other walk/idle as Cape Jones default in Spawn, 3D
+  show, game, or proof renders. Campy hunched bent-arm walk is a labelled
+  OPTION only. Exceptions only: owner says so, a planned scene reason, or
+  a newly authored animation with a stated reason. Any different default
+  is a regression and fails the gate before showing.
+- Spawn/Savi: swap this GLB in as the Jones model, default walk/idle clips
+  above, speed 1.12 m/s, campy selectable only; play-test front+side.
+  Full instructions: docs/APPROVED-DEFAULT-WALK.md.
+<!-- /APPROVED-DEFAULT-WALK-2026-12-19 -->
+
+All crews/chats: use this default now; update any lane still on legacy/
+CMU/hunched default. Savi swap instructions in docs/APPROVED-DEFAULT-WALK.md.
+<!-- /APPROVED-DEFAULT-WALK-2026-12-19 -->
+
+## 2026-12-20 12:31 CST — PING ALL AGENTS: pick up Cape Jones work, no new-direction drafts
+Owner: everything pushed to main, nothing held hostage; other agents
+pick up from existing work (cold open v6 + title fade, Sable eye fix
+7c679c8b58 + elbow/forearm-behind-bicep upgrade, storyboard CJ01-CJ30,
+Ep1 Immortal Qombat script/title card, Immortal Kombat correct-cuts
+inventory) instead of making whole new Episode 1 direction drafts.
+Full pickup map: docs/HANDOFF-PICKUP-DEC20.md. Sable elbow joints now
+sensed distal centroids, forearm z19 behind bicep z20, at rig source
+so every scene/clip inherits it. Verdict pending.
+
+## 2026-12-20 12:56 CST - APPROVED RIGS LOCKED: BROTHERMAN v16, AfroBeatz v7, intro v5
+Owner verdict on intro v5: good, all rigs look good, invisible square
+crop window gone, hand scaling good. Save corrected hand scale/pointing
+hand as the new approved rigs; only approved rigs used, never regress
+to broken ones. BROTHERMAN v16 (bae5cf2aa5c8) and AfroBeatz v7
+(1a48af312270) are APPROVED highest; v1-v15 / v1-v6 SUPERSEDED.
+Intro v5 (f5cae500a6d2) APPROVED; intro v1-v4 SUPERSEDED.
+Sable approved only rig Dec 20 12:44 CST. Registry:
+docs/RIG-APPROVAL-STATUS-DEC20.md. Keep working: new scenes on approved
+rigs only, voice-context law, Jerome/Sunset/title-card verdicts next.
+
+## 2026-12-20 12:44 CST — Sable only rig + Chowder attached
+Owner: Sable elbow rig perfect, only rig for her. Chowder clothes texture attached to model always for Sable/Velvet/Roxie in rig SPEC/render, no per-scene attach. Pickup: rigs-golden/{sable,velvet,roxie}/rig.py.
+
+## 2026-12-20 13:07 CST - Chowder exact cold-open pattern identity lock
+Owner: actual cold-open patterns, not random; never change pattern under mask or outfit color unless he orders it. Exact layer restored in rigs-golden/{velvet,roxie,sable}/rig.py: seed19 count300 rx7-16 ry5-11 x0.93, identity_locked, Velvet yellow cheetah / Roxie orange tiger / Sable white snow-leopard unchanged. Dense random x0.80 layer rejected/superseded. Proof scene-dancers-chowder-exact/, NOT APPROVED pending owner verdict.

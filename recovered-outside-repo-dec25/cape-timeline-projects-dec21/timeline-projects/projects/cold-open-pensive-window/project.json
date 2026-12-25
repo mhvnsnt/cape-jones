@@ -1,0 +1,58 @@
+{
+  "name": "Cold Open Pensive Window v6 title-card fade",
+  "slug": "cold-open-pensive-window",
+  "status": "approved-base",
+  "fps": 24,
+  "resolution": [
+    1280,
+    720
+  ],
+  "duration_s": 30.0,
+  "strips": [
+    {
+      "name": "Pensive Window v6 title-card fade",
+      "kind": "movie",
+      "channel": 2,
+      "start_s": 0,
+      "duration_s": 30.0,
+      "media": {
+        "repo_path": "production/cold-open-pensive-window/scene-titlecard-fade/",
+        "local_hint": "~/workspace/cape-coldopen-correct-dec20/pensive-window-v6-titlecard-fade.mp4"
+      }
+    }
+  ],
+  "markers": [
+    {
+      "t_s": 27.0,
+      "name": "TITLE CARD fade / vocal t=0"
+    }
+  ],
+  "rigs": [
+    {
+      "character": "Cape Jones 2D",
+      "kind": "2d",
+      "repo_path": "tools/cj_sit_rig.py",
+      "notes": "Approved sitting rig; white eyes default, pupils expression only"
+    },
+    {
+      "character": "Velvet",
+      "kind": "2d",
+      "repo_path": "production/cold-open-pensive-window/rigs-golden/velvet/",
+      "notes": "Golden APPROVED PERFECT"
+    },
+    {
+      "character": "Roxie",
+      "kind": "2d",
+      "repo_path": "production/cold-open-pensive-window/rigs-golden/roxie/",
+      "notes": "Golden APPROVED PERFECT"
+    },
+    {
+      "character": "Sable",
+      "kind": "2d",
+      "repo_path": "production/cold-open-pensive-window/rigs-golden/sable/",
+      "notes": "Only rig APPROVED PERFECT"
+    }
+  ],
+  "notes": "Approved v6 base (Dec 19) + title-card fade cut pending verdict. Re-render owed with fixed Sable eyes/elbow/Chowder once builder recovered.",
+  "verdict": "v6 APPROVED base; title-card fade NOT APPROVED pending owner verdict"
+}

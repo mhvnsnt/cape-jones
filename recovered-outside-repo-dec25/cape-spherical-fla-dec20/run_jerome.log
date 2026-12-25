@@ -1,0 +1,70 @@
+load /home/hatch/.cache/rtmlib/hub/checkpoints/yolox_tiny_8xb8-300e_humanart-6f3252f9.onnx with onnxruntime backend
+[0;93m2026-12-21 03:34:20.591899479 [W:onnxruntime:, graph.cc:5809 CleanUnusedInitializersAndNodeArgs] Removing initializer '1462'. It is not used by any node and should be removed from the model.[m
+[0;93m2026-12-21 03:34:20.592020130 [W:onnxruntime:, graph.cc:5809 CleanUnusedInitializersAndNodeArgs] Removing initializer '1470'. It is not used by any node and should be removed from the model.[m
+[0;93m2026-12-21 03:34:20.592050366 [W:onnxruntime:, graph.cc:5809 CleanUnusedInitializersAndNodeArgs] Removing initializer '1467'. It is not used by any node and should be removed from the model.[m
+load /home/hatch/.cache/rtmlib/hub/checkpoints/rtmw-dw-l-m_simcc-cocktail14_270e-256x192_20231122.onnx with onnxruntime backend
+jerome cell04-top-down-back-right-corner OK 0 pieces 15 registered 6 /40
+jerome cell05-top-down-back OK 0 pieces 15 registered 7 /40
+jerome cell06-top-down-back-left-corner OK 0 pieces 15 registered 8 /40
+jerome cell07-top-down-left-side OK 0 pieces 15 registered 9 /40
+jerome cell08-top-down-front-left-corner OK 0 pieces 15 registered 10 /40
+jerome cell09-high-front OK 0 pieces 15 registered 11 /40
+jerome cell10-high-front-right-corner OK 0 pieces 15 registered 12 /40
+jerome cell11-high-right-side OK 0 pieces 15 registered 13 /40
+jerome cell12-high-back-right-corner OK 0 pieces 15 registered 14 /40
+jerome cell13-high-back OK 0 pieces 15 registered 15 /40
+jerome cell14-high-back-left-corner OK 0 pieces 15 registered 16 /40
+jerome cell15-high-left-side OK 0 pieces 15 registered 17 /40
+jerome cell16-high-front-left-corner OK 0 pieces 15 registered 18 /40
+jerome cell18-level-front-right-corner OK 0 pieces 15 registered 19 /40
+jerome cell20-level-back-right-corner OK 0 pieces 15 registered 20 /40
+jerome cell21-level-back OK 0 pieces 15 registered 21 /40
+jerome cell22-level-back-left-corner OK 0 pieces 15 registered 22 /40
+jerome cell23-level-left-side OK 0 pieces 15 registered 23 /40
+jerome cell24-level-front-left-corner OK 0 pieces 15 registered 24 /40
+jerome cell25-low-front OK 0 pieces 15 registered 25 /40
+Traceback (most recent call last):
+  File "/home/hatch/workspace/cape-spherical-fla-dec20/run_cast2.py", line 91, in <module>
+  File "/usr/lib/python3.12/json/__init__.py", line 180, in dump
+    fp.write(chunk)
+OSError: [Errno 122] Disk quota exceeded
+load /home/hatch/.cache/rtmlib/hub/checkpoints/yolox_tiny_8xb8-300e_humanart-6f3252f9.onnx with onnxruntime backend
+[0;93m2026-12-21 03:53:55.717536327 [W:onnxruntime:, graph.cc:5809 CleanUnusedInitializersAndNodeArgs] Removing initializer '1462'. It is not used by any node and should be removed from the model.[m
+[0;93m2026-12-21 03:53:55.717630808 [W:onnxruntime:, graph.cc:5809 CleanUnusedInitializersAndNodeArgs] Removing initializer '1470'. It is not used by any node and should be removed from the model.[m
+[0;93m2026-12-21 03:53:55.717659812 [W:onnxruntime:, graph.cc:5809 CleanUnusedInitializersAndNodeArgs] Removing initializer '1467'. It is not used by any node and should be removed from the model.[m
+load /home/hatch/.cache/rtmlib/hub/checkpoints/rtmw-dw-l-m_simcc-cocktail14_270e-256x192_20231122.onnx with onnxruntime backend
+jerome cell17-level-front OK 0 pieces 15 registered 7 /40
+jerome cell19-level-right-side OK 0 pieces 15 registered 8 /40
+jerome cell07-top-down-left-side OK 0 pieces 15 registered 9 /40
+jerome cell08-top-down-front-left-corner OK 0 pieces 15 registered 10 /40
+jerome cell09-high-front OK 0 pieces 15 registered 11 /40
+jerome cell10-high-front-right-corner OK 0 pieces 15 registered 12 /40
+jerome cell11-high-right-side OK 0 pieces 15 registered 13 /40
+jerome cell12-high-back-right-corner OK 0 pieces 15 registered 14 /40
+jerome cell13-high-back OK 0 pieces 15 registered 15 /40
+jerome cell14-high-back-left-corner OK 0 pieces 15 registered 16 /40
+jerome cell15-high-left-side OK 0 pieces 15 registered 17 /40
+jerome cell16-high-front-left-corner OK 0 pieces 15 registered 18 /40
+jerome cell18-level-front-right-corner OK 0 pieces 15 registered 19 /40
+jerome cell20-level-back-right-corner OK 0 pieces 15 registered 20 /40
+jerome cell21-level-back OK 0 pieces 15 registered 21 /40
+jerome cell22-level-back-left-corner OK 0 pieces 15 registered 22 /40
+jerome cell23-level-left-side OK 0 pieces 15 registered 23 /40
+jerome cell24-level-front-left-corner OK 0 pieces 15 registered 24 /40
+jerome cell25-low-front OK 0 pieces 15 registered 25 /40
+jerome cell26-low-front-right-corner OK 0 pieces 15 registered 26 /40
+jerome cell27-low-right-side OK 0 pieces 15 registered 27 /40
+jerome cell28-low-back-right-corner OK 0 pieces 15 registered 28 /40
+jerome cell29-low-back OK 0 pieces 15 registered 29 /40
+jerome cell30-low-back-left-corner OK 0 pieces 15 registered 30 /40
+jerome cell31-low-left-side OK 0 pieces 15 registered 31 /40
+jerome cell32-low-front-left-corner OK 0 pieces 15 registered 32 /40
+jerome cell33-bottom-up-front OK 0 pieces 15 registered 33 /40
+jerome cell34-bottom-up-front-right-corner OK 0 pieces 15 registered 34 /40
+jerome cell35-bottom-up-right-side OK 0 pieces 15 registered 35 /40
+jerome cell36-bottom-up-back-right-corner OK 0 pieces 15 registered 36 /40
+jerome cell37-bottom-up-back OK 0 pieces 15 registered 37 /40
+jerome cell38-bottom-up-back-left-corner OK 0 pieces 15 registered 38 /40
+jerome cell39-bottom-up-left-side OK 0 pieces 15 registered 39 /40
+jerome cell40-bottom-up-front-left-corner OK 0 pieces 15 registered 40 /40
+ALL REGISTERED

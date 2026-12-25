@@ -1,0 +1,79 @@
+sheets/media-generation-identity-locked-2d-cartoon-ani-0-a144cf9c-b5c2-4679-bd91-d2b6f011f8cd.webp components 20 expected 20
+brotherman cells 40 {'cell_count': 40, 'expected': 40, 'per_pitch': {'p60-topdown': 8, 'p30-high': 8, 'p0-level': 8, 'm30-low': 8, 'm60-bottomup': 8}, 'per_yaw': {'front': 5, '3q-front-right': 5, 'side-right': 5, '3q-back-right': 5, 'back': 5, '3q-back-left': 5, 'side-left': 5, '3q-front-left': 5}, 'border_alpha_max_overall': 0, 'height_px_min': 1011, 'height_px_max': 1120, 'height_deviation_pct_vs_1120': 9.73, 'width_limited_cells': ['p60-topdown/front', 'm60-bottomup/front']}
+sheets/media-generation-identity-locked-2d-cartoon-ani-0-a3ddf5ae-ceba-498c-bc86-3b9f9c69e81f.webp components 20 expected 20
+cape-jones cells 40 {'cell_count': 40, 'expected': 40, 'per_pitch': {'p60-topdown': 8, 'p30-high': 8, 'p0-level': 8, 'm30-low': 8, 'm60-bottomup': 8}, 'per_yaw': {'front': 5, '3q-front-right': 5, 'side-right': 5, '3q-back-right': 5, 'back': 5, '3q-back-left': 5, 'side-left': 5, '3q-front-left': 5}, 'border_alpha_max_overall': 0, 'height_px_min': 932, 'height_px_max': 1120, 'height_deviation_pct_vs_1120': 16.79, 'width_limited_cells': ['p60-topdown/front', 'm60-bottomup/front', 'm60-bottomup/3q-front-right', 'm60-bottomup/3q-front-left']}
+brotherman pieces 184
+cape-jones pieces 192
+sheets/media-generation-identity-locked-2d-cartoon-ani-0-8c477c4a-1004-4bc6-9742-020fac532fa0.webp components 24 expected 24
+brotherman library 42
+sheets/media-generation-identity-locked-2d-cartoon-ani-0-95e36b08-9908-47a2-a441-c0cf188224e7.webp components 24 expected 24
+cape-jones library 42
+{
+ "status": "NOT APPROVED pending owner verdict",
+ "characters": {
+  "brotherman": {
+   "cell_count": 40,
+   "expected": 40,
+   "per_pitch": {
+    "p60-topdown": 8,
+    "p30-high": 8,
+    "p0-level": 8,
+    "m30-low": 8,
+    "m60-bottomup": 8
+   },
+   "per_yaw": {
+    "front": 5,
+    "3q-front-right": 5,
+    "side-right": 5,
+    "3q-back-right": 5,
+    "back": 5,
+    "3q-back-left": 5,
+    "side-left": 5,
+    "3q-front-left": 5
+   },
+   "border_alpha_max_overall": 0,
+   "height_px_min": 1011,
+   "height_px_max": 1120,
+   "height_deviation_pct_vs_1120": 9.73,
+   "width_limited_cells": [
+    "p60-topdown/front",
+    "m60-bottomup/front"
+   ],
+   "fla_piece_count": 184,
+   "library_count": 42
+  },
+  "cape-jones": {
+   "cell_count": 40,
+   "expected": 40,
+   "per_pitch": {
+    "p60-topdown": 8,
+    "p30-high": 8,
+    "p0-level": 8,
+    "m30-low": 8,
+    "m60-bottomup": 8
+   },
+   "per_yaw": {
+    "front": 5,
+    "3q-front-right": 5,
+    "side-right": 5,
+    "3q-back-right": 5,
+    "back": 5,
+    "3q-back-left": 5,
+    "side-left": 5,
+    "3q-front-left": 5
+   },
+   "border_alpha_max_overall": 0,
+   "height_px_min": 932,
+   "height_px_max": 1120,
+   "height_deviation_pct_vs_1120": 16.79,
+   "width_limited_cells": [
+    "p60-topdown/front",
+    "m60-bottomup/front",
+    "m60-bottomup/3q-front-right",
+    "m60-bottomup/3q-front-left"
+   ],
+   "fla_piece_count": 192,
+   "library_count": 42
+  }
+ }
+}

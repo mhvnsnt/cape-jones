@@ -1,0 +1,20 @@
+name: rig-gate
+on: [push, pull_request]
+jobs:
+  permanent-lock:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: {python-version: "3.12"}
+      - run: pip install pillow numpy
+      - name: Permanent lock gate (crop window / wrist flush / hand scale)
+        # Canonical-schema gates only (fail-closed). Add each rig here
+        # when its gate json carries border_alpha_max + hand_standard +
+        # wrist_attachment; legacy gate jsons without those fields are
+        # NOT silently passed - they are listed in docs/CI-RIG-GATE.md.
+        run: |
+          python3 tools/rig/permanent_lock_gate.py \
+            production/characters/afrobeatz/rig-v7/proof/gate-v7.json \
+            production/characters/jerome/rig-v3/proof/gate-v3-nocrop.json \
+            production/2d-parking-lot/brotherman-fla/full-gp-v16/proof/gate-v16.json

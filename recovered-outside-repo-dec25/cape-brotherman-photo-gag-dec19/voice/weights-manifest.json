@@ -1,0 +1,109 @@
+{
+  "engine": "kokoro-82m-v1.0-int8-onnx",
+  "license": "Apache-2.0",
+  "character": "BROTHERMAN",
+  "voice": "am_onyx",
+  "speed": 0.92,
+  "processing": "rubberband pitch 0.92, compressor, low shelf +3dB 180Hz, presence +2dB 3.2kHz, limiter 0.95",
+  "status": "APPROVED LOCKED Dec 19 2026 22:16 CST owner: funny voice, save as his voice, never use a different voice unless owner says so",
+  "scene_status": "APPROVED Dec 19 2026 22:16 CST, no change needed",
+  "stored_once_source": "mhvnsnt/God-Molecule-Show-Studio voice/kokoro/ (whole files, each under 100MB)",
+  "cape_jones_preservation": "binary chunks in voice/weights-chunks/, reassemble with voice/reassemble_weights.py, sha256 verified",
+  "chunk_bytes": 8388608,
+  "files": [
+    {
+      "name": "kokoro-v1.0.int8.onnx",
+      "bytes": 92361271,
+      "sha256": "6e742170d309016e5891a994e1ce1559c702a2ccd0075e67ef7157974f6406cb",
+      "chunks": [
+        {
+          "name": "kokoro-v1.0.int8.onnx.part000",
+          "bytes": 8388608,
+          "sha256": "6bb949f0e1371ee9656cd21714b18263705702b5eff68c0e3cd94c8dd68ec382"
+        },
+        {
+          "name": "kokoro-v1.0.int8.onnx.part001",
+          "bytes": 8388608,
+          "sha256": "7db0e4f0635ffef43d6d157267e197f5c6a1e91e01dd20eb876babdc72ac7307"
+        },
+        {
+          "name": "kokoro-v1.0.int8.onnx.part002",
+          "bytes": 8388608,
+          "sha256": "c51eab39911a5b3a00c6c24636fc054185ab1bd8da0ba8c692af77c8a844eb71"
+        },
+        {
+          "name": "kokoro-v1.0.int8.onnx.part003",
+          "bytes": 8388608,
+          "sha256": "54007364d73d4e71f77caa63330a1729fdfc8684172bbecc13f2cce9a06119d0"
+        },
+        {
+          "name": "kokoro-v1.0.int8.onnx.part004",
+          "bytes": 8388608,
+          "sha256": "6d41138344eb09e06f109fdb8f3af7171981e790b3f0f754de0c82437236bf3a"
+        },
+        {
+          "name": "kokoro-v1.0.int8.onnx.part005",
+          "bytes": 8388608,
+          "sha256": "dbdeebb5347bb49ddf708c94695ef56adacbda94a9aa25a059c0b043019875a4"
+        },
+        {
+          "name": "kokoro-v1.0.int8.onnx.part006",
+          "bytes": 8388608,
+          "sha256": "11ba820c5a120455d03b735fdcb9e8879f2b252575e18dfbf0dd8d58de3c5001"
+        },
+        {
+          "name": "kokoro-v1.0.int8.onnx.part007",
+          "bytes": 8388608,
+          "sha256": "ed3213fef0dcc8cf84feb2048e8a9a4a9c97e9b1ac31d1f03244c246b4a0dc0c"
+        },
+        {
+          "name": "kokoro-v1.0.int8.onnx.part008",
+          "bytes": 8388608,
+          "sha256": "4af1cc1fba019c26d546be80fe8803c4ebddf0b9854acdae40bc5d9104903f80"
+        },
+        {
+          "name": "kokoro-v1.0.int8.onnx.part009",
+          "bytes": 8388608,
+          "sha256": "57d8331515d70570b0a46cf67beafe8896573df57b4aba368789dcd85eff0dbe"
+        },
+        {
+          "name": "kokoro-v1.0.int8.onnx.part010",
+          "bytes": 8388608,
+          "sha256": "e6a1ae6b09a6acd04734126f01aa1a6d5252a6b7a8bea2252dadf73db735e474"
+        },
+        {
+          "name": "kokoro-v1.0.int8.onnx.part011",
+          "bytes": 86583,
+          "sha256": "8d132d06a7f256e148a4c2a86ed1ffb5ecea193030c91f5b53dd9c899a65d472"
+        }
+      ]
+    },
+    {
+      "name": "voices-v1.0.bin",
+      "bytes": 28214398,
+      "sha256": "bca610b8308e8d99f32e6fe4197e7ec01679264efed0cac9140fe9c29f1fbf7d",
+      "chunks": [
+        {
+          "name": "voices-v1.0.bin.part000",
+          "bytes": 8388608,
+          "sha256": "c9d1d07158999541059309095ce93c6ec22e6e4289823349db5d1f0db24dfbe5"
+        },
+        {
+          "name": "voices-v1.0.bin.part001",
+          "bytes": 8388608,
+          "sha256": "353a33033b1dee87150b772e888fb2666a6aec27a24bcbd95015a116654689a8"
+        },
+        {
+          "name": "voices-v1.0.bin.part002",
+          "bytes": 8388608,
+          "sha256": "2983ed31b7a72429d76ab084779abcd95d6d1cfe289e38054bb0801c53fddede"
+        },
+        {
+          "name": "voices-v1.0.bin.part003",
+          "bytes": 3048574,
+          "sha256": "d6d5e09a530d255aa40d06a6fabd385d26464950c388c38533528a33fbd28229"
+        }
+      ]
+    }
+  ]
+}

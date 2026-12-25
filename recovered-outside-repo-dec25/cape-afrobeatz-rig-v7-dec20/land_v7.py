@@ -1,0 +1,39 @@
+import subprocess,json,base64,glob,os
+os.chdir(os.path.dirname(os.path.abspath(__file__)))
+REPO="mhvnsnt/cape-jones"; BASE="production/characters/afrobeatz/rig-v7"
+def gh(a,inp=None):
+ import time
+ for i in range(8):
+  r=subprocess.run(["gh","api"]+a,input=inp,capture_output=True,text=True)
+  if not r.returncode: return json.loads(r.stdout) if r.stdout.strip() else {}
+  print('retry',r.stderr[:160],flush=True); time.sleep(6)
+ raise SystemExit(r.stderr[:1500])
+head=gh([f"repos/{REPO}/git/ref/heads/main"])["object"]["sha"]
+base=gh([f"repos/{REPO}/git/commits/{head}"])["tree"]["sha"]
+files=["rig7.py","video_v7.py","README.md","HAND-STANDARD.md","WRIST-STANDARD.md","proof/poses-v7.jpg","proof/pose-idle.jpg",
+"proof/pose-idle_nochain.jpg","proof/zoom-hands-v7.jpg","proof/zoom-chain-blade-v7.jpg","proof/zoom-arms-v7.jpg",
+"proof/zoom-face-v7.jpg","proof/zoom-face-combos-v7.jpg","proof/zoom-wrists-v7.jpg",
+"proof/pieces-magenta-v7.jpg","proof/gate-v7.json","renders/afrobeatz-rig-v7-proof.mp4"]+sorted(glob.glob("grease-pencil/*"))+sorted(glob.glob("pieces/*.png"))
+from concurrent.futures import ThreadPoolExecutor
+def up(f):
+ b=gh(["-X","POST",f"repos/{REPO}/git/blobs","--input","-"],json.dumps({"content":base64.b64encode(open(f,'rb').read()).decode(),"encoding":"base64"}))
+ print(f,flush=True); return {"path":f"{BASE}/{f}","mode":"100644","type":"blob","sha":b["sha"]}
+with ThreadPoolExecutor(8) as ex: tree=list(ex.map(up,files))
+# approval registry + universal gate hand section
+reg=gh([f"repos/{REPO}/contents/docs/APPROVAL-REGISTRY.md"]); c=base64.b64decode(reg["content"]).decode()
+c+="\n- AfroBeatz rig v7: NOT APPROVED candidate pending verdict Dec 20 2026 10:03 CST (wrist attachment sensed centroid standard universal, junction band bg 0 all poses, face v5 approved exact, chain unchanged). Path production/characters/afrobeatz/rig-v7/\n"
+b=gh(["-X","POST",f"repos/{REPO}/git/blobs","--input","-"],json.dumps({"content":base64.b64encode(c.encode()).decode(),"encoding":"base64"}))
+tree.append({"path":"docs/APPROVAL-REGISTRY.md","mode":"100644","type":"blob","sha":b["sha"]})
+try:
+ ug=gh([f"repos/{REPO}/contents/docs/UNIVERSAL-RIG-GATE.md"]); u=base64.b64decode(ug["content"]).decode()
+ if "WRIST ATTACHMENT STANDARD" not in u:
+  u+="\n\n## WRIST ATTACHMENT STANDARD (owner Dec 20 2026 10:03 CST, all characters/models)\n"+open("WRIST-STANDARD.md").read()
+  b=gh(["-X","POST",f"repos/{REPO}/git/blobs","--input","-"],json.dumps({"content":base64.b64encode(u.encode()).decode(),"encoding":"base64"}))
+  tree.append({"path":"docs/UNIVERSAL-RIG-GATE.md","mode":"100644","type":"blob","sha":b["sha"]})
+except SystemExit as e: print('universal gate doc skip',e)
+nt=gh(["-X","POST",f"repos/{REPO}/git/trees","--input","-"],json.dumps({"base_tree":base,"tree":tree}))
+nc=gh(["-X","POST",f"repos/{REPO}/git/commits","--input","-"],json.dumps({"message":"AfroBeatz rig v7 candidate wrist attachment sensed centroid flush universal standard gate PASS face chain unchanged","tree":nt["sha"],"parents":[head]}))
+gh(["-X","PATCH",f"repos/{REPO}/git/refs/heads/main","--input","-"],json.dumps({"sha":nc["sha"],"force":False}))
+print("LANDED",nc["sha"],len(tree))
+h2=gh([f"repos/{REPO}/git/ref/heads/main"])["object"]["sha"]
+print("VERIFY head",h2,"match",h2==nc["sha"])

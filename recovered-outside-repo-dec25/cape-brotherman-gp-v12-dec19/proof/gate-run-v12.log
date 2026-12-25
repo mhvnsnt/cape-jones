@@ -1,0 +1,29 @@
+{
+ "border_alpha_bad": {},
+ "fix": {
+  "owner_circles": "red flex/shrug/trap interior shoulder-pec-trap triangles; green idle outside procedural skin; green flex/shrug/trap skin patches covering straps",
+  "fix": "interior triangle skin mesh inside silhouette behind torso, straps/text over it exact; outside-outline stretch clipped concave hull; elbow stretch clipped arm hull"
+ },
+ "pec_deltoid_wedge_bg_samples": 0,
+ "shoulder_triangle_bg_samples": 0,
+ "clavicle_teal_pixels_sweep": 4,
+ "chin_neck_teal_pixels_sweep": 0,
+ "pose_errors": {
+  "idle": [],
+  "flex": [],
+  "laugh_open": [],
+  "grab_point": [],
+  "walk_right": [],
+  "walk_left": [],
+  "shrug_tilt": [],
+  "trap_stress": [],
+  "expr_shout": [],
+  "expr_angry": [],
+  "face_swap": [],
+  "head_turn": []
+ },
+ "interior_triangle_bg_samples": 0,
+ "strap_teal_pixels": 4424,
+ "outside_outline_skin_samples_idle": 2,
+ "PASS": false
+}

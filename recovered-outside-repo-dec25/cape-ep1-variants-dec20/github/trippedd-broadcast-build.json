@@ -1,0 +1,231 @@
+{
+ "output": "out/EP01-THE-WALK-broadcast-854x480.mp4",
+ "sha256": "40fd0a8cbe10aca6d542b1dc66349d3d20bb2c83172019ade42b7fa1012e174d",
+ "duration": 1421.857,
+ "episode_source_duration": 1265.368,
+ "episode_integrated_lufs_unmastered": -18.6,
+ "clock_sha256": "ce6f0aeeb89bec43007dbda98d0aa80c6bffad3ffc29e2c5296ada8e70d32ba8",
+ "builder_sha256": "c6cc95a6bec045c30f0a63e4cf5389fc9dcd16c570e9009adad4b8eab6ce6894",
+ "units": [
+  {
+   "i": 0,
+   "kind": "ID",
+   "src": "../cards/card-trippedd-network.mp4",
+   "src_sha256": "94dd21f140b6bd5cbd98b257199483e0ea612b7a831988e7c862e95267be738d",
+   "expected": 8.0,
+   "pod": null,
+   "label": "TRIPPEDD NETWORK ID",
+   "start": 0.0,
+   "dur": 8.0
+  },
+  {
+   "i": 1,
+   "kind": "ACT",
+   "src": "../finished-cut/EP01-THE-WALK-finished-review-FIXED.mp4",
+   "src_sha256": "b2842722769e6878e4d94f331616a5c55b32bc7e411f1a4dd2a17710bea5b003",
+   "expected": 205.533,
+   "pod": null,
+   "label": "Act 1: Cold Open to Luck of the Irish and its fake commercial",
+   "start": 8.0,
+   "dur": 205.533
+  },
+  {
+   "i": 2,
+   "kind": "BUMP_OUT",
+   "src": "../cards/card-black-wbrb.mp4",
+   "src_sha256": "3b63f13d3bd697a8415b59ce1574efa562ad5064ed1c5a69a8702d9de3480356",
+   "expected": 6.0,
+   "pod": 1,
+   "label": "",
+   "start": 213.533,
+   "dur": 6.0
+  },
+  {
+   "i": 3,
+   "kind": "PROMO",
+   "src": "../breaks/out/cape-jones-immortal-qombat-promo.mp4",
+   "src_sha256": "bf57022726b3c27983b8a2c3f11e19e7129d058fe063762721a1361d3a61e587",
+   "expected": 18.8,
+   "pod": 1,
+   "label": "cape-jones-immortal-qombat",
+   "start": 219.533,
+   "dur": 18.8
+  },
+  {
+   "i": 4,
+   "kind": "PROMO",
+   "src": "../breaks/out/wizard-gang-promo.mp4",
+   "src_sha256": "c86b51b714edb2031090360bd1d8ea4eb76c9e3ae3bee97a5e199433a06eb3f8",
+   "expected": 16.3,
+   "pod": 1,
+   "label": "wizard-gang",
+   "start": 238.333,
+   "dur": 16.3
+  },
+  {
+   "i": 5,
+   "kind": "BUMP_IN",
+   "src": "../cards/card-black-still-stay.mp4",
+   "src_sha256": "8fb029780075d33cee4f9a3ea3ce6dfab71607aab8b390e4f6aabb02349e4333",
+   "expected": 5.0,
+   "pod": 1,
+   "label": "",
+   "start": 254.633,
+   "dur": 5.0
+  },
+  {
+   "i": 6,
+   "kind": "ACT",
+   "src": "../finished-cut/EP01-THE-WALK-finished-review-FIXED.mp4",
+   "src_sha256": "b2842722769e6878e4d94f331616a5c55b32bc7e411f1a4dd2a17710bea5b003",
+   "expected": 504.934,
+   "pod": null,
+   "label": "Act 2: Cigars / The Walk",
+   "start": 259.633,
+   "dur": 504.934
+  },
+  {
+   "i": 7,
+   "kind": "BUMP_OUT",
+   "src": "../cards/card-well-be-right-back.mp4",
+   "src_sha256": "b281f1418badd5f6897812e6c556fc836c8cb283dd74eefca7ec40157079307b",
+   "expected": 6.0,
+   "pod": 2,
+   "label": "",
+   "start": 764.567,
+   "dur": 6.0
+  },
+  {
+   "i": 8,
+   "kind": "PROMO",
+   "src": "../breaks/out/damn-shits-wild-promo.mp4",
+   "src_sha256": "3a1669ff5b79d660a561811a3036f73a7b14d415fad19dea60ed7ab5b4bac8ee",
+   "expected": 17.8,
+   "pod": 2,
+   "label": "damn-shits-wild",
+   "start": 770.567,
+   "dur": 17.8
+  },
+  {
+   "i": 9,
+   "kind": "PROMO",
+   "src": "../breaks/out/god-molecule-promo.mp4",
+   "src_sha256": "e47adef08c362458fb1c822033eefdc54864ba75753c31a2e59c4c4e2f2e609e",
+   "expected": 14.0,
+   "pod": 2,
+   "label": "god-molecule",
+   "start": 788.367,
+   "dur": 14.0
+  },
+  {
+   "i": 10,
+   "kind": "BUMP_IN",
+   "src": "../cards/card-stay-trippedd.mp4",
+   "src_sha256": "e7f8dec3ceb36832fb5cf8753e0c7e46bb9f29df5847a524dd1232623e922c93",
+   "expected": 6.0,
+   "pod": 2,
+   "label": "",
+   "start": 802.367,
+   "dur": 6.0
+  },
+  {
+   "i": 11,
+   "kind": "ACT",
+   "src": "../finished-cut/EP01-THE-WALK-finished-review-FIXED.mp4",
+   "src_sha256": "b2842722769e6878e4d94f331616a5c55b32bc7e411f1a4dd2a17710bea5b003",
+   "expected": 240.033,
+   "pod": null,
+   "label": "Act 3: Bag Sequence",
+   "start": 808.367,
+   "dur": 240.033
+  },
+  {
+   "i": 12,
+   "kind": "BUMP_OUT",
+   "src": "../cards/card-black-wbrb.mp4",
+   "src_sha256": "3b63f13d3bd697a8415b59ce1574efa562ad5064ed1c5a69a8702d9de3480356",
+   "expected": 6.0,
+   "pod": 3,
+   "label": "",
+   "start": 1048.401,
+   "dur": 6.0
+  },
+  {
+   "i": 13,
+   "kind": "PROMO",
+   "src": "../goodville/segment-dino-story/out/segment.mp4",
+   "src_sha256": "e4390e3fb87447d42616fec639e865681f5f0e5ddbbc2caa5eaf614fb4b8d5c9",
+   "expected": 15.0,
+   "pod": 3,
+   "label": "goodville",
+   "start": 1054.401,
+   "dur": 15.0
+  },
+  {
+   "i": 14,
+   "kind": "PROMO",
+   "src": "../breaks/out/in-the-bushes-promo.mp4",
+   "src_sha256": "0a5fff86721856c1f767f45be1291ef1e25dc584a9303bdf675d660d8719b9b1",
+   "expected": 17.0,
+   "pod": 3,
+   "label": "in-the-bushes",
+   "start": 1069.401,
+   "dur": 17.0
+  },
+  {
+   "i": 15,
+   "kind": "PROMO",
+   "src": "../breaks/out/smoke-and-mirrors-promo.mp4",
+   "src_sha256": "28fde2d7efc5191170ca50c9ae69af6e456b586da61d0d0960dc3a10db367acc",
+   "expected": 17.0,
+   "pod": 3,
+   "label": "smoke-and-mirrors",
+   "start": 1086.401,
+   "dur": 17.0
+  },
+  {
+   "i": 16,
+   "kind": "BUMP_IN",
+   "src": "../cards/card-black-stay-trippedd.mp4",
+   "src_sha256": "97085525e33244e71c259cda5aeea59155e4c38bd787f897eebb8a8c199dff9a",
+   "expected": 6.0,
+   "pod": 3,
+   "label": "",
+   "start": 1103.401,
+   "dur": 6.0
+  },
+  {
+   "i": 17,
+   "kind": "ACT",
+   "src": "../finished-cut/EP01-THE-WALK-finished-review-FIXED.mp4",
+   "src_sha256": "b2842722769e6878e4d94f331616a5c55b32bc7e411f1a4dd2a17710bea5b003",
+   "expected": 293.835,
+   "pod": null,
+   "label": "Act 4: Joe, TV, Clothed and Confused, Smoking, STAY TRIPPEDD card",
+   "start": 1109.401,
+   "dur": 293.835
+  },
+  {
+   "i": 18,
+   "kind": "TAG",
+   "src": "../breaks/out/the-bastard-promo.mp4",
+   "src_sha256": "e8420fdc0d7e69fa62f07d0f34553bcd181eff50c5cd63b4abbc527479b52492",
+   "expected": 13.6,
+   "pod": null,
+   "label": "terminal tag",
+   "start": 1403.236,
+   "dur": 13.6
+  },
+  {
+   "i": 19,
+   "kind": "ID",
+   "src": "../cards/card-black-still-trippedd.mp4",
+   "src_sha256": "b08fbb249ad14e8d22b7d7dc7a3d9e8c70214342e4583fef856b9b488c5fae1d",
+   "expected": 5.0,
+   "pod": null,
+   "label": "network outro",
+   "start": 1416.836,
+   "dur": 5.0
+  }
+ ]
+}

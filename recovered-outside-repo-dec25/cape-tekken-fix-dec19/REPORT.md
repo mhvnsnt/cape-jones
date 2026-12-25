@@ -1,0 +1,6 @@
+# Cape Tekken 7 retarget fix Dec 19
+Owner: Tekken segments super broken, other segments good keep exact.
+Diagnosis: (1) Blender pose-bone basis quats were applied in glTF renderer as rest_local*basis, wrong frame, twisting torso/arms/legs. Direct world-delta variants tested worse (axis flip). (2) Reel camera yaw 205 showed Tekken side-profile source diagonal, compounding broken read. Tekken source arrives flipped/reversed frame; facing gate required.
+Fix: Blender world-delta bake (delta from source Pantera rest to Cape rest) keyframed and exported via glTF exporter (cape_tekken_actions.glb, actions dnc_intro/dnc_direct/dnc_kamae_stance), sampled as glTF local rotations/translations in renderer. Tekken segments camera yaw 90 side-profile facing gate. Other segments unchanged exact. Cape XPBD cloth collision retained, gate max_pen 0.0.
+Sources exact: Tekken 7 dncrotsm.arc held decoded bank sha256 59fabb27077f2ce06222a6e6c68e941432a29b43ec0b067af8a6ac3bd56633f1; rotsm_34 vlc_round2co_co_01_a_f1_1p(DVD), rotsm_586 ygcp_kamae1(DVD)/Dc_Direct, rotsm_129 dcto_kamae1(DVD). Held GLB walk/run/wave/talk. Authored solver/dance labelled authored.
+Eye-check: sequence sheet intro arms up side, direct lunge/step side, stance back-turn source pose; limbs coherent, no torso twist/inversion. Pending owner verdict.

@@ -1,0 +1,24 @@
+{
+  "original": "EP01-PARTIAL-scenes-V18-full.mp4",
+  "size": 50748621,
+  "sha256": "1727162d83aaf9028f3e00ffabfd40b5ee48ca5fbbb680cb89edd6c4ad97e3d3",
+  "chunk_bytes": 25000000,
+  "parts": [
+    {
+      "file": "EP01-PARTIAL-scenes-V18-full.mp4.part00",
+      "size": 25000000,
+      "sha256": "89a598bb55389c2ca4acf7e7518e3ad32de222d2f784e2a85a3e3fbcd87fcf3a"
+    },
+    {
+      "file": "EP01-PARTIAL-scenes-V18-full.mp4.part01",
+      "size": 25000000,
+      "sha256": "054c892a9e2227efd1c0c47f516cc0eae381d2e88a02b33a694b66a6403b3864"
+    },
+    {
+      "file": "EP01-PARTIAL-scenes-V18-full.mp4.part02",
+      "size": 748621,
+      "sha256": "627b80ae3f527f7b45271baa47b2867bf8af16c49e0d4990d4653cf94e534f5c"
+    }
+  ],
+  "reassemble": "cat EP01-PARTIAL-scenes-V18-full.mp4.part* > EP01-PARTIAL-scenes-V18-full.mp4"
+}

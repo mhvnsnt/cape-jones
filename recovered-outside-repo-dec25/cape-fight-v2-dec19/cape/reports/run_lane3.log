@@ -1,0 +1,84 @@
+colliders [('head', 0.0989, 0.0989), ('neck', 0.0559, 0.0559), ('chest', 0.1672, 0.1134), ('abdomen', 0.1601, 0.1134), ('pelvis', 0.1463, 0.0972), ('pelvis_bar', 0.0836, 0.0836), ('shoulder_L', 0.0774, 0.0774), ('shoulder_R', 0.0774, 0.0774), ('upperarm_L', 0.0645, 0.0645), ('upperarm_R', 0.0645, 0.0645), ('forearm_L', 0.0559, 0.0559), ('forearm_R', 0.0559, 0.0559), ('hand_L', 0.0447, 0.0447), ('hand_R', 0.0447, 0.0447), ('thigh_L', 0.0903, 0.0903), ('thigh_R', 0.0903, 0.0903), ('shin_L', 0.0774, 0.0774), ('shin_R', 0.0774, 0.0774)]
+cape verts 23559 edges 48867 bend 39447 pinned 2389
+idle_default_fixed collider pen free before->after 24.318 guide 1.182 -> 0.0 | att body pen 1.9 -> 2.75 | edge p95 1.107
+walk_default_fixed collider pen free before->after 21.966 guide 5.285 -> 0.014 | att body pen 2.36 -> 4.7 | edge p95 1.181
+talk_gesture_r7 collider pen free before->after 5.79 guide 5.79 -> 0.046 | att body pen 1.37 -> 4.04 | edge p95 1.344
+wave_r7 collider pen free before->after 6.372 guide 6.372 -> 0.05 | att body pen 0.95 -> 4.92 | edge p95 1.588
+run_r7 collider pen free before->after 6.012 guide 6.012 -> 0.002 | att body pen 1.15 -> 2.3 | edge p95 1.681
+walk_campy_OPTION collider pen free before->after 3.211 guide 3.211 -> 0.003 | att body pen 1.08 -> 2.85 | edge p95 1.222
+{
+ "idle_default_r7_BEFORE": {
+  "spine_lean_deg": 7.8,
+  "head_y": 1.46,
+  "Left_elbow_interior_deg": 162.08,
+  "Left_upperarm_from_down_deg": 8.14,
+  "Left_forearm_from_down_deg": 18.06,
+  "Left_hand_y": 0.9,
+  "Right_elbow_interior_deg": 161.99,
+  "Right_upperarm_from_down_deg": 8.15,
+  "Right_forearm_from_down_deg": 17.95,
+  "Right_hand_y": 0.9
+ },
+ "idle_default_fixed_AFTER": {
+  "spine_lean_deg": 4.0,
+  "head_y": 1.5,
+  "Left_elbow_interior_deg": 171.6,
+  "Left_upperarm_from_down_deg": 7.23,
+  "Left_forearm_from_down_deg": 10.72,
+  "Left_hand_y": 0.91,
+  "Right_elbow_interior_deg": 171.58,
+  "Right_upperarm_from_down_deg": 7.21,
+  "Right_forearm_from_down_deg": 10.74,
+  "Right_hand_y": 0.91
+ },
+ "idle_r6_clothsim_round8_shown": {
+  "spine_lean_deg": 4.24,
+  "head_y": 1.49,
+  "Left_elbow_interior_deg": 150.63,
+  "Left_upperarm_from_down_deg": 4.98,
+  "Left_forearm_from_down_deg": 25.08,
+  "Left_hand_y": 0.89,
+  "Right_elbow_interior_deg": 152.25,
+  "Right_upperarm_from_down_deg": 5.24,
+  "Right_forearm_from_down_deg": 25.45,
+  "Right_hand_y": 0.94
+ },
+ "walk_campy_OPTION": {
+  "spine_lean_deg": 1.45,
+  "head_y": 1.47,
+  "Left_elbow_interior_deg": 144.17,
+  "Left_upperarm_from_down_deg": 10.12,
+  "Left_forearm_from_down_deg": 29.08,
+  "Left_hand_y": 0.93,
+  "Right_elbow_interior_deg": 151.32,
+  "Right_upperarm_from_down_deg": 11.53,
+  "Right_forearm_from_down_deg": 30.12,
+  "Right_hand_y": 0.91
+ },
+ "walk_default_r7_BEFORE": {
+  "spine_lean_deg": 6.6,
+  "head_y": 1.44,
+  "Left_elbow_interior_deg": 158.38,
+  "Left_upperarm_from_down_deg": 13.71,
+  "Left_forearm_from_down_deg": 24.25,
+  "Left_hand_y": 0.9,
+  "Right_elbow_interior_deg": 158.22,
+  "Right_upperarm_from_down_deg": 14.96,
+  "Right_forearm_from_down_deg": 24.15,
+  "Right_hand_y": 0.9
+ },
+ "walk_default_fixed_AFTER": {
+  "spine_lean_deg": 1.51,
+  "head_y": 1.48,
+  "Left_elbow_interior_deg": 158.38,
+  "Left_upperarm_from_down_deg": 13.71,
+  "Left_forearm_from_down_deg": 24.25,
+  "Left_hand_y": 0.92,
+  "Right_elbow_interior_deg": 158.22,
+  "Right_upperarm_from_down_deg": 14.96,
+  "Right_forearm_from_down_deg": 24.15,
+  "Right_hand_y": 0.92
+ }
+}
+GLB {'animations': 79, 'new_clips': ['idle_default_fixed_dec19', 'walk_default_fixed_dec19', 'walk_campy_bent_arms_OPTION_dec19'], 'idle_default_fixed_dec19_pose': {'spine_lean_deg': 4.28, 'head_y': 1.497, 'Left_elbow_interior_deg': 171.7, 'Left_upperarm_from_down_deg': 7.2, 'Left_forearm_from_down_deg': 10.7, 'Left_hand_y': 0.906, 'Right_elbow_interior_deg': 171.6, 'Right_upperarm_from_down_deg': 7.2, 'Right_forearm_from_down_deg': 10.7, 'Right_hand_y': 0.915}, 'walk_default_fixed_dec19_pose': {'spine_lean_deg': 1.08, 'head_y': 1.484, 'Left_elbow_interior_deg': 161.4, 'Left_upperarm_from_down_deg': 9.2, 'Left_forearm_from_down_deg': 20.8, 'Left_hand_y': 0.908, 'Right_elbow_interior_deg': 154.3, 'Right_upperarm_from_down_deg': 14.0, 'Right_forearm_from_down_deg': 35.1, 'Right_hand_y': 0.939}, 'bytes': 46908280, 'sha256': '611448913a79753e4aab05871f6f08446ff51578c524593d61f22c146a599d60'}
+metrics written, elapsed 932

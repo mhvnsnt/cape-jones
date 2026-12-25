@@ -1,0 +1,393 @@
+{
+ "character": "roxie",
+ "chowder_layer": "Roxie orange tiger, seed19 exact cold-open layer screen-space inside outfit fill behind linework, never baked/randomized",
+ "layer_order": [
+  "outfit fill",
+  "Chowder screen-space pattern masked to fill only",
+  "shadow+linework overlay",
+  "body pieces rig z (arms front top layer)"
+ ],
+ "swap_rule": "same pivot/scale/z per slot for every outfit (approved outfit rigs Dec20 16:55)",
+ "registry": {
+  "cold-open": {
+   "lower_torso": {
+    "slot": "lower_torso",
+    "pivot": [
+     166,
+     202
+    ],
+    "parent": null,
+    "z": 30,
+    "fill_px": 16519,
+    "layers": [
+     "fill",
+     "chowder-pattern-screen-space",
+     "shadow-linework",
+     "body-z-order"
+    ]
+   },
+   "upper_torso": {
+    "slot": "upper_torso",
+    "pivot": [
+     152,
+     302
+    ],
+    "parent": "lower_torso",
+    "z": 40,
+    "fill_px": 16548,
+    "layers": [
+     "fill",
+     "chowder-pattern-screen-space",
+     "shadow-linework",
+     "body-z-order"
+    ]
+   }
+  },
+  "spy-catsuit": {
+   "_overlay_upper": {
+    "slot": "upper_torso",
+    "pivot": [
+     152,
+     302
+    ],
+    "parent": "lower_torso",
+    "z": 44,
+    "fill_px": 51790,
+    "layers": [
+     "fill",
+     "chowder-pattern-screen-space",
+     "shadow-linework",
+     "body-z-order"
+    ]
+   },
+   "calf_L": {
+    "slot": "calf_L",
+    "pivot": [
+     36.9,
+     29.0
+    ],
+    "parent": "thigh_L",
+    "z": 24,
+    "fill_px": 13545,
+    "layers": [
+     "fill",
+     "chowder-pattern-screen-space",
+     "shadow-linework",
+     "body-z-order"
+    ]
+   },
+   "calf_R": {
+    "slot": "calf_R",
+    "pivot": [
+     43.7,
+     28.6
+    ],
+    "parent": "thigh_R",
+    "z": 22,
+    "fill_px": 13535,
+    "layers": [
+     "fill",
+     "chowder-pattern-screen-space",
+     "shadow-linework",
+     "body-z-order"
+    ]
+   },
+   "lower_torso": {
+    "slot": "lower_torso",
+    "pivot": [
+     166,
+     202
+    ],
+    "parent": null,
+    "z": 30,
+    "fill_px": 16508,
+    "layers": [
+     "fill",
+     "chowder-pattern-screen-space",
+     "shadow-linework",
+     "body-z-order"
+    ]
+   },
+   "thigh_L": {
+    "slot": "thigh_L",
+    "pivot": [
+     73.9,
+     42.0
+    ],
+    "parent": "lower_torso",
+    "z": 25,
+    "fill_px": 26660,
+    "layers": [
+     "fill",
+     "chowder-pattern-screen-space",
+     "shadow-linework",
+     "body-z-order"
+    ]
+   },
+   "thigh_R": {
+    "slot": "thigh_R",
+    "pivot": [
+     49.4,
+     42.1
+    ],
+    "parent": "lower_torso",
+    "z": 23,
+    "fill_px": 26644,
+    "layers": [
+     "fill",
+     "chowder-pattern-screen-space",
+     "shadow-linework",
+     "body-z-order"
+    ]
+   },
+   "upper_torso": {
+    "slot": "upper_torso",
+    "pivot": [
+     152,
+     302
+    ],
+    "parent": "lower_torso",
+    "z": 40,
+    "fill_px": 16548,
+    "layers": [
+     "fill",
+     "chowder-pattern-screen-space",
+     "shadow-linework",
+     "body-z-order"
+    ]
+   }
+  },
+  "detective-trench": {
+   "_overlay": {
+    "slot": "lower_torso",
+    "pivot": [
+     166,
+     202
+    ],
+    "parent": null,
+    "z": 44,
+    "fill_px": 162352,
+    "layers": [
+     "fill",
+     "chowder-pattern-screen-space",
+     "shadow-linework",
+     "body-z-order"
+    ]
+   },
+   "_overlay_upper": {
+    "slot": "upper_torso",
+    "pivot": [
+     152,
+     302
+    ],
+    "parent": "lower_torso",
+    "z": 44,
+    "fill_px": 29629,
+    "layers": [
+     "fill",
+     "chowder-pattern-screen-space",
+     "shadow-linework",
+     "body-z-order"
+    ]
+   },
+   "lower_torso": {
+    "slot": "lower_torso",
+    "pivot": [
+     166,
+     202
+    ],
+    "parent": null,
+    "z": 30,
+    "fill_px": 16508,
+    "layers": [
+     "fill",
+     "chowder-pattern-screen-space",
+     "shadow-linework",
+     "body-z-order"
+    ]
+   },
+   "upper_torso": {
+    "slot": "upper_torso",
+    "pivot": [
+     152,
+     302
+    ],
+    "parent": "lower_torso",
+    "z": 40,
+    "fill_px": 16548,
+    "layers": [
+     "fill",
+     "chowder-pattern-screen-space",
+     "shadow-linework",
+     "body-z-order"
+    ]
+   }
+  },
+  "disco-dress": {
+   "_overlay": {
+    "slot": "lower_torso",
+    "pivot": [
+     166,
+     202
+    ],
+    "parent": null,
+    "z": 44,
+    "fill_px": 132672,
+    "layers": [
+     "fill",
+     "chowder-pattern-screen-space",
+     "shadow-linework",
+     "body-z-order"
+    ]
+   },
+   "lower_torso": {
+    "slot": "lower_torso",
+    "pivot": [
+     166,
+     202
+    ],
+    "parent": null,
+    "z": 30,
+    "fill_px": 16508,
+    "layers": [
+     "fill",
+     "chowder-pattern-screen-space",
+     "shadow-linework",
+     "body-z-order"
+    ]
+   },
+   "upper_torso": {
+    "slot": "upper_torso",
+    "pivot": [
+     152,
+     302
+    ],
+    "parent": "lower_torso",
+    "z": 40,
+    "fill_px": 16548,
+    "layers": [
+     "fill",
+     "chowder-pattern-screen-space",
+     "shadow-linework",
+     "body-z-order"
+    ]
+   }
+  },
+  "evening-gown": {
+   "_overlay": {
+    "slot": "lower_torso",
+    "pivot": [
+     166,
+     202
+    ],
+    "parent": null,
+    "z": 44,
+    "fill_px": 244705,
+    "layers": [
+     "fill",
+     "chowder-pattern-screen-space",
+     "shadow-linework",
+     "body-z-order"
+    ]
+   },
+   "_overlay_upper": {
+    "slot": "upper_torso",
+    "pivot": [
+     152,
+     302
+    ],
+    "parent": "lower_torso",
+    "z": 44,
+    "fill_px": 37070,
+    "layers": [
+     "fill",
+     "chowder-pattern-screen-space",
+     "shadow-linework",
+     "body-z-order"
+    ]
+   },
+   "lower_torso": {
+    "slot": "lower_torso",
+    "pivot": [
+     166,
+     202
+    ],
+    "parent": null,
+    "z": 30,
+    "fill_px": 16508,
+    "layers": [
+     "fill",
+     "chowder-pattern-screen-space",
+     "shadow-linework",
+     "body-z-order"
+    ]
+   },
+   "upper_torso": {
+    "slot": "upper_torso",
+    "pivot": [
+     152,
+     302
+    ],
+    "parent": "lower_torso",
+    "z": 40,
+    "fill_px": 16548,
+    "layers": [
+     "fill",
+     "chowder-pattern-screen-space",
+     "shadow-linework",
+     "body-z-order"
+    ]
+   }
+  },
+  "varsity-cheer": {
+   "_overlay": {
+    "slot": "lower_torso",
+    "pivot": [
+     166,
+     202
+    ],
+    "parent": null,
+    "z": 44,
+    "fill_px": 129082,
+    "layers": [
+     "fill",
+     "chowder-pattern-screen-space",
+     "shadow-linework",
+     "body-z-order"
+    ]
+   },
+   "lower_torso": {
+    "slot": "lower_torso",
+    "pivot": [
+     166,
+     202
+    ],
+    "parent": null,
+    "z": 30,
+    "fill_px": 16508,
+    "layers": [
+     "fill",
+     "chowder-pattern-screen-space",
+     "shadow-linework",
+     "body-z-order"
+    ]
+   },
+   "upper_torso": {
+    "slot": "upper_torso",
+    "pivot": [
+     152,
+     302
+    ],
+    "parent": "lower_torso",
+    "z": 40,
+    "fill_px": 4851,
+    "layers": [
+     "fill",
+     "chowder-pattern-screen-space",
+     "shadow-linework",
+     "body-z-order"
+    ]
+   }
+  }
+ }
+}

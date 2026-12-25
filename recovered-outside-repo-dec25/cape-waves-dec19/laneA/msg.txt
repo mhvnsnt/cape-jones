@@ -1,0 +1,8 @@
+Dojo purple-lot stage: grade fix (scale, family reskin, night grade)
+
+Fixes failed a98c82ca proof: stage.glb is already metres (0.01 scale had
+shrunk the dojo to a prop and made landscape the floor); reskin by
+material-name family instead of luminance (source has no textures, debug
+colours collapsed to one magenta); helpers/duplicates hidden; dark
+purple-lot night grade, hero key on Cape, contact shadow only.
+Proof: 8s 1280x720 wave in dojo, eye-checked frames 0/40/96/180 + mp4.

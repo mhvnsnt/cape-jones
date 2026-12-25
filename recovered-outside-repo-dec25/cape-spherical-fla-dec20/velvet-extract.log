@@ -1,0 +1,18 @@
+load /home/hatch/.cache/rtmlib/hub/checkpoints/yolox_m_8xb8-300e_humanart-c2c7a14a.onnx with onnxruntime backend
+[0;93m2026-12-21 02:59:59.194002759 [W:onnxruntime:, graph.cc:5809 CleanUnusedInitializersAndNodeArgs] Removing initializer '1701'. It is not used by any node and should be removed from the model.[m
+[0;93m2026-12-21 02:59:59.199070031 [W:onnxruntime:, graph.cc:5809 CleanUnusedInitializersAndNodeArgs] Removing initializer '1706'. It is not used by any node and should be removed from the model.[m
+[0;93m2026-12-21 02:59:59.199132424 [W:onnxruntime:, graph.cc:5809 CleanUnusedInitializersAndNodeArgs] Removing initializer '1709'. It is not used by any node and should be removed from the model.[m
+load /home/hatch/.cache/rtmlib/hub/checkpoints/rtmw-dw-x-l_simcc-cocktail14_270e-256x192_20231122.onnx with onnxruntime backend
+velvet cell21-level-back OK 0
+velvet cell20-level-back-right-corner OK 0
+velvet cell17-level-front OK 0
+velvet cell17-level-front OK 0
+Traceback (most recent call last):
+  File "<string>", line 1, in <module>
+  File "/home/hatch/workspace/cape-spherical-fla-dec20/extract_fla.py", line 120, in run_char
+    r=extract(f,out+"/pieces",name); r.update({"nn":nn,"pitch":pitch,"yaw":yaw,"source":os.path.basename(f)})
+      ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/hatch/workspace/cape-spherical-fla-dec20/extract_fla.py", line 71, in extract
+    core=alpha&(owner==i)
+         ~~~~~^^~~~~~~~~~
+ValueError: operands could not be broadcast together with shapes (1416,599) (1416,598) 

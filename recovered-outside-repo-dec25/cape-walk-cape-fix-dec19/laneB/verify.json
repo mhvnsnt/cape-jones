@@ -1,0 +1,84 @@
+{
+ "walk": {
+  "free": {
+   "pen_pct": 0.029,
+   "pen_gt5mm_pct": 0.01,
+   "max_depth_mm": 73.7,
+   "p99_depth_mm": 0.0,
+   "mean_depth_mm": 0.002
+  },
+  "attachment": {
+   "pen_pct": 8.421,
+   "pen_gt5mm_pct": 5.772,
+   "max_depth_mm": 59.84,
+   "p99_depth_mm": 29.59,
+   "mean_depth_mm": 1.141
+  },
+  "top": [
+   [
+    "sphere_RightShoulder",
+    10644
+   ],
+   [
+    "capsule_RightArm_RightForeArm",
+    4986
+   ],
+   [
+    "capsule_Neck_Head",
+    514
+   ],
+   [
+    "ellipsoid_Spine2",
+    243
+   ],
+   [
+    "capsule_LeftArm_LeftForeArm",
+    106
+   ]
+  ],
+  "grid_edge_p95": 1.125,
+  "grid_edge_max": 2.875,
+  "particle_accel_mm_p95": 4.49
+ },
+ "idle": {
+  "free": {
+   "pen_pct": 0.42,
+   "pen_gt5mm_pct": 0.324,
+   "max_depth_mm": 74.61,
+   "p99_depth_mm": 0.0,
+   "mean_depth_mm": 0.074
+  },
+  "attachment": {
+   "pen_pct": 3.037,
+   "pen_gt5mm_pct": 0.899,
+   "max_depth_mm": 22.49,
+   "p99_depth_mm": 4.69,
+   "mean_depth_mm": 0.12
+  },
+  "top": [
+   [
+    "capsule_LeftLeg_LeftFoot",
+    3218
+   ],
+   [
+    "capsule_Neck_Head",
+    2701
+   ],
+   [
+    "capsule_RightLeg_RightFoot",
+    443
+   ],
+   [
+    "ellipsoid_Spine2",
+    24
+   ],
+   [
+    "capsule_LeftArm_LeftForeArm",
+    21
+   ]
+  ],
+  "grid_edge_p95": 1.574,
+  "grid_edge_max": 2.855,
+  "particle_accel_mm_p95": 36.75
+ }
+}

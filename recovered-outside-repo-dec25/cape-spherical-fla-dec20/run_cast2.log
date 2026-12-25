@@ -1,0 +1,18 @@
+load /home/hatch/.cache/rtmlib/hub/checkpoints/yolox_tiny_8xb8-300e_humanart-6f3252f9.onnx with onnxruntime backend
+[0;93m2026-12-21 03:13:50.208346381 [W:onnxruntime:, graph.cc:5809 CleanUnusedInitializersAndNodeArgs] Removing initializer '1462'. It is not used by any node and should be removed from the model.[m
+[0;93m2026-12-21 03:13:50.288714938 [W:onnxruntime:, graph.cc:5809 CleanUnusedInitializersAndNodeArgs] Removing initializer '1470'. It is not used by any node and should be removed from the model.[m
+[0;93m2026-12-21 03:13:50.288771433 [W:onnxruntime:, graph.cc:5809 CleanUnusedInitializersAndNodeArgs] Removing initializer '1467'. It is not used by any node and should be removed from the model.[m
+load /home/hatch/.cache/rtmlib/hub/checkpoints/rtmw-dw-l-m_simcc-cocktail14_270e-256x192_20231122.onnx with onnxruntime backend
+afrobeatz cell17-level-front OK 0 pieces 15 registered 1 /40
+jerome cell17-level-front OK 0 pieces 15 registered 1 /40
+afrobeatz cell19-level-right-side OK 0 pieces 15 registered 2 /40
+jerome cell19-level-right-side OK 0 pieces 15 registered 2 /40
+afrobeatz cell01-top-down-front OK 0 pieces 15 registered 3 /40
+jerome cell01-top-down-front OK 0 pieces 15 registered 3 /40
+pantera-2d cell01-top-down-front OK 0 pieces 15 registered 3 /40
+afrobeatz cell02-top-down-front-right-corner OK 0 pieces 15 registered 4 /40
+jerome cell02-top-down-front-right-corner OK 0 pieces 15 registered 4 /40
+pantera-2d cell02-top-down-front-right-corner OK 0 pieces 15 registered 4 /40
+afrobeatz cell03-top-down-right-side OK 0 pieces 15 registered 5 /40
+jerome cell03-top-down-right-side OK 0 pieces 15 registered 5 /40
+pantera-2d cell03-top-down-right-side OK 0 pieces 15 registered 5 /40

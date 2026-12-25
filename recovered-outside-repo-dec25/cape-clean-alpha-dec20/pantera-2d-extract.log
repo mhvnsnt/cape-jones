@@ -1,0 +1,29 @@
+pantera-2d cell01-top-down-front OK 0.7918 15
+pantera-2d cell02-top-down-front-right-corner OK 0.7155 15
+pantera-2d cell03-top-down-right-side OK 0.8555 15
+pantera-2d cell04-top-down-back-right-corner OK 0.6128 15
+pantera-2d cell05-top-down-back OK 0.7831 15
+pantera-2d cell06-top-down-back-left-corner OK 0.7999 15
+pantera-2d cell07-top-down-left-side OK 0.7276 15
+pantera-2d cell08-top-down-front-left-corner OK 0.7431 15
+pantera-2d cell09-high-front OK 0.7618 15
+pantera-2d cell10-high-front-right-corner OK 0.7439 15
+pantera-2d cell11-high-right-side OK 0.6911 15
+pantera-2d cell12-high-back-right-corner OK 0.7374 15
+pantera-2d cell13-high-back OK 0.6785 15
+pantera-2d cell14-high-back-left-corner OK 0.7299 15
+pantera-2d cell15-high-left-side OK 0.6976 15
+pantera-2d cell16-high-front-left-corner OK 0.767 15
+pantera-2d cell17-level-front OK 0.9555 15
+pantera-2d cell18-level-front-right-corner OK 0.9463 15
+pantera-2d cell19-level-right-side OK 0.8724 15
+Traceback (most recent call last):
+  File "/home/hatch/workspace/cape-clean-alpha-dec20/tools/extract_clean_alpha.py", line 389, in <module>
+    "source": os.path.basename(src),
+object address  : 0x77c0cd5752c0
+object refcount : 3
+object type     : 0xa35e80
+object type name: OSError
+object repr     : OSError(122, 'Disk quota exceeded')
+lost sys.stderr
+^^^^

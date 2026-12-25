@@ -1,0 +1,30 @@
+loaded 5
+walk_default_r7 back resid 17 elapsed 12
+walk_default_r7 side resid 17 elapsed 18
+idle clothsim back close resid 30 elapsed 28
+talk back resid 40 elapsed 41
+talk back close resid 30 elapsed 52
+run back resid 12 elapsed 56
+wave back resid 30 elapsed 66
+campy walk back resid 17 elapsed 69
+heroic back resid 30 elapsed 74
+idle_default_r7 back resid 30 elapsed 78
+walk_default_r7 front resid 17 elapsed 80
+video frames 270
+cell walk_r7 BEFORE r8pre 91
+cell walk_r7 AFTER resid 91
+cell idle BEFORE r8pre 91
+cell idle AFTER resid 91
+cell talk BEFORE r8pre 91
+cell talk AFTER resid 91
+cell wave BEFORE r8pre 91
+cell wave AFTER resid 91
+cell idle_r7 BEFORE 91
+cell idle_r7 AFTER resid 92
+cell run AFTER resid 92
+cell walk_r7 FRONT resid 92
+cell campy BEFORE r8pre 92
+cell campy AFTER resid 92
+cell heroic BEFORE r8pre 92
+cell heroic AFTER resid 92
+done 92

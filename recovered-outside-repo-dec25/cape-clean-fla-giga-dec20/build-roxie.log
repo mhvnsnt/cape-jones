@@ -1,0 +1,161 @@
+[0;93m2026-12-21 05:58:06.389411811 [W:onnxruntime:, graph.cc:5809 CleanUnusedInitializersAndNodeArgs] Removing initializer '1462'. It is not used by any node and should be removed from the model.[m
+[0;93m2026-12-21 05:58:06.389500524 [W:onnxruntime:, graph.cc:5809 CleanUnusedInitializersAndNodeArgs] Removing initializer '1470'. It is not used by any node and should be removed from the model.[m
+[0;93m2026-12-21 05:58:06.389544289 [W:onnxruntime:, graph.cc:5809 CleanUnusedInitializersAndNodeArgs] Removing initializer '1467'. It is not used by any node and should be removed from the model.[m
+load /home/hatch/.cache/rtmlib/hub/checkpoints/yolox_tiny_8xb8-300e_humanart-6f3252f9.onnx with onnxruntime backend
+load /home/hatch/.cache/rtmlib/hub/checkpoints/rtmw-dw-l-m_simcc-cocktail14_270e-256x192_20231122.onnx with onnxruntime backend
+roxie cell22-level-back-left-corner 0.9997
+roxie cell20-level-back-right-corner 0.9995
+roxie cell24-level-front-left-corner 0.9993
+roxie cell18-level-front-right-corner 0.9981
+roxie cell21-level-back 0.9988
+roxie cell17-level-front 0.9998
+roxie cell23-level-left-side 0.9996
+roxie cell19-level-right-side 0.9994
+roxie cell14-high-back-left-corner 0.9996
+roxie cell12-high-back-right-corner 0.9994
+roxie cell16-high-front-left-corner 0.9992
+roxie cell10-high-front-right-corner 0.9993
+roxie cell13-high-back 0.9987
+roxie cell09-high-front 0.999
+roxie cell15-high-left-side 0.9993
+roxie cell11-high-right-side 0.9998
+roxie cell06-top-down-back-left-corner 0.9997
+roxie cell04-top-down-back-right-corner 0.9995
+roxie cell08-top-down-front-left-corner 0.9997
+roxie cell02-top-down-front-right-corner 0.9997
+roxie cell05-top-down-back 0.9993
+roxie cell01-top-down-front 0.9992
+roxie cell07-top-down-left-side 0.9999
+roxie cell03-top-down-right-side 0.9997
+roxie cell30-low-back-left-corner 0.9997
+roxie cell28-low-back-right-corner 0.9991
+roxie cell32-low-front-left-corner 0.9983
+roxie cell22-level-back-left-corner SKIP-DONE
+roxie cell20-level-back-right-corner SKIP-DONE
+roxie cell24-level-front-left-corner SKIP-DONE
+roxie cell18-level-front-right-corner SKIP-DONE
+roxie cell21-level-back SKIP-DONE
+roxie cell17-level-front SKIP-DONE
+roxie cell23-level-left-side SKIP-DONE
+roxie cell19-level-right-side SKIP-DONE
+roxie cell14-high-back-left-corner SKIP-DONE
+roxie cell12-high-back-right-corner SKIP-DONE
+roxie cell16-high-front-left-corner SKIP-DONE
+roxie cell10-high-front-right-corner SKIP-DONE
+roxie cell13-high-back SKIP-DONE
+roxie cell09-high-front SKIP-DONE
+roxie cell15-high-left-side SKIP-DONE
+roxie cell11-high-right-side SKIP-DONE
+roxie cell06-top-down-back-left-corner SKIP-DONE
+roxie cell04-top-down-back-right-corner SKIP-DONE
+roxie cell08-top-down-front-left-corner SKIP-DONE
+roxie cell02-top-down-front-right-corner SKIP-DONE
+roxie cell05-top-down-back SKIP-DONE
+roxie cell01-top-down-front SKIP-DONE
+roxie cell07-top-down-left-side SKIP-DONE
+roxie cell03-top-down-right-side SKIP-DONE
+roxie cell30-low-back-left-corner SKIP-DONE
+roxie cell28-low-back-right-corner SKIP-DONE
+roxie cell32-low-front-left-corner SKIP-DONE
+[0;93m2026-12-21 06:22:13.160180408 [W:onnxruntime:, graph.cc:5809 CleanUnusedInitializersAndNodeArgs] Removing initializer '1462'. It is not used by any node and should be removed from the model.[m
+[0;93m2026-12-21 06:22:13.244880922 [W:onnxruntime:, graph.cc:5809 CleanUnusedInitializersAndNodeArgs] Removing initializer '1470'. It is not used by any node and should be removed from the model.[m
+[0;93m2026-12-21 06:22:13.244941623 [W:onnxruntime:, graph.cc:5809 CleanUnusedInitializersAndNodeArgs] Removing initializer '1467'. It is not used by any node and should be removed from the model.[m
+load /home/hatch/.cache/rtmlib/hub/checkpoints/yolox_tiny_8xb8-300e_humanart-6f3252f9.onnx with onnxruntime backend
+load /home/hatch/.cache/rtmlib/hub/checkpoints/rtmw-dw-l-m_simcc-cocktail14_270e-256x192_20231122.onnx with onnxruntime backend
+roxie cell26-low-front-right-corner 0.9991
+roxie cell29-low-back 0.9987
+roxie cell25-low-front 0.999
+roxie cell31-low-left-side 0.9995
+roxie cell27-low-right-side 0.9994
+roxie cell38-bottom-up-back-left-corner 0.9995
+roxie cell36-bottom-up-back-right-corner 0.9996
+roxie cell40-bottom-up-front-left-corner 0.9994
+roxie cell34-bottom-up-front-right-corner 0.9997
+roxie cell37-bottom-up-back 0.9996
+roxie cell33-bottom-up-front 0.9994
+roxie cell39-bottom-up-left-side 0.9994
+roxie cell35-bottom-up-right-side 0.9999
+DONE {'roxie': 13}
+Downloading: "https://download.openmmlab.com/mmpose/v1/projects/rtmposev1/onnx_sdk/yolox_tiny_8xb8-300e_humanart-6f3252f9.zip" to /home/hatch/.cache/rtmlib/hub/checkpoints/yolox_tiny_8xb8-300e_humanart-6f3252f9.zip
+  0%|          | 0.00/18.0M [00:00<?, ?B/s]  1%|          | 200k/18.0M [00:00<00:09, 1.92MB/s]  3%|▎         | 608k/18.0M [00:00<00:06, 2.94MB/s]  5%|▍         | 896k/18.0M [00:00<00:11, 1.60MB/s]  6%|▌         | 1.07M/18.0M [00:00<00:10, 1.69MB/s]  7%|▋         | 1.27M/18.0M [00:00<00:10, 1.74MB/s]  8%|▊         | 1.45M/18.0M [00:00<00:11, 1.49MB/s]  9%|▉         | 1.62M/18.0M [00:01<00:11, 1.48MB/s] 10%|█         | 1.83M/18.0M [00:01<00:12, 1.38MB/s] 11%|█▏        | 2.06M/18.0M [00:01<00:12, 1.31MB/s] 12%|█▏        | 2.20M/18.0M [00:01<00:12, 1.33MB/s] 13%|█▎        | 2.38M/18.0M [00:01<00:11, 1.45MB/s] 14%|█▍        | 2.52M/18.0M [00:01<00:11, 1.46MB/s] 15%|█▍        | 2.67M/18.0M [00:01<00:12, 1.24MB/s] 16%|█▌        | 2.81M/18.0M [00:02<00:12, 1.25MB/s] 16%|█▋        | 2.94M/18.0M [00:02<00:15, 1.03MB/s] 18%|█▊        | 3.17M/18.0M [00:02<00:14, 1.11MB/s] 19%|█▊        | 3.36M/18.0M [00:02<00:12, 1.26MB/s] 20%|█▉        | 3.58M/18.0M [00:02<00:10, 1.48MB/s] 21%|██        | 3.73M/18.0M [00:02<00:12, 1.17MB/s] 22%|██▏       | 3.97M/18.0M [00:03<00:11, 1.24MB/s] 23%|██▎       | 4.16M/18.0M [00:03<00:10, 1.37MB/s] 24%|██▍       | 4.30M/18.0M [00:03<00:10, 1.38MB/s] 25%|██▍       | 4.45M/18.0M [00:03<00:11, 1.22MB/s] 26%|██▌       | 4.64M/18.0M [00:03<00:12, 1.14MB/s] 26%|██▋       | 4.77M/18.0M [00:03<00:12, 1.15MB/s] 27%|██▋       | 4.89M/18.0M [00:03<00:11, 1.18MB/s] 28%|██▊       | 5.02M/18.0M [00:03<00:11, 1.18MB/s] 29%|██▉       | 5.27M/18.0M [00:04<00:10, 1.26MB/s] 30%|██▉       | 5.39M/18.0M [00:04<00:10, 1.25MB/s] 31%|███       | 5.62M/18.0M [00:04<00:10, 1.21MB/s] 33%|███▎      | 5.88M/18.0M [00:04<00:09, 1.30MB/s] 34%|███▎      | 6.06M/18.0M [00:04<00:09, 1.38MB/s] 34%|███▍      | 6.20M/18.0M [00:04<00:08, 1.38MB/s] 35%|███▌      | 6.34M/18.0M [00:04<00:08, 1.39MB/s] 36%|███▌      | 6.48M/18.0M [00:05<00:10, 1.19MB/s] 37%|███▋      | 6.67M/18.0M [00:05<00:10, 1.15MB/s] 38%|███▊      | 6.80M/18.0M [00:05<00:09, 1.18MB/s] 38%|███▊      | 6.91M/18.0M [00:05<00:09, 1.18MB/s] 39%|███▉      | 7.09M/18.0M [00:05<00:08, 1.33MB/s] 40%|████      | 7.23M/18.0M [00:05<00:10, 1.10MB/s] 41%|████      | 7.41M/18.0M [00:05<00:09, 1.19MB/s] 42%|████▏     | 7.59M/18.0M [00:06<00:07, 1.38MB/s] 43%|████▎     | 7.77M/18.0M [00:06<00:08, 1.26MB/s] 44%|████▍     | 7.90M/18.0M [00:06<00:08, 1.27MB/s] 45%|████▍     | 8.08M/18.0M [00:06<00:07, 1.37MB/s] 46%|████▌     | 8.27M/18.0M [00:06<00:08, 1.21MB/s] 47%|████▋     | 8.39M/18.0M [00:06<00:10, 957kB/s]  49%|████▉     | 8.81M/18.0M [00:07<00:06, 1.44MB/s] 50%|████▉     | 9.00M/18.0M [00:07<00:06, 1.51MB/s] 51%|█████     | 9.16M/18.0M [00:07<00:06, 1.53MB/s] 52%|█████▏    | 9.31M/18.0M [00:07<00:06, 1.37MB/s] 52%|█████▏    | 9.45M/18.0M [00:07<00:06, 1.38MB/s] 53%|█████▎    | 9.61M/18.0M [00:07<00:06, 1.28MB/s] 54%|█████▍    | 9.78M/18.0M [00:07<00:06, 1.26MB/s] 55%|█████▌    | 9.92M/18.0M [00:07<00:06, 1.30MB/s] 56%|█████▌    | 10.1M/18.0M [00:08<00:07, 1.06MB/s] 57%|█████▋    | 10.3M/18.0M [00:08<00:06, 1.32MB/s] 58%|█████▊    | 10.4M/18.0M [00:08<00:05, 1.34MB/s] 59%|█████▉    | 10.6M/18.0M [00:08<00:05, 1.43MB/s] 60%|█████▉    | 10.7M/18.0M [00:08<00:06, 1.19MB/s] 61%|██████    | 10.9M/18.0M [00:08<00:06, 1.09MB/s] 62%|██████▏   | 11.1M/18.0M [00:09<00:06, 1.15MB/s] 63%|██████▎   | 11.3M/18.0M [00:09<00:05, 1.18MB/s] 63%|██████▎   | 11.4M/18.0M [00:09<00:05, 1.19MB/s] 64%|██████▍   | 11.6M/18.0M [00:09<00:05, 1.31MB/s] 65%|██████▌   | 11.7M/18.0M [00:09<00:05, 1.27MB/s] 66%|██████▌   | 11.8M/18.0M [00:09<00:06, 974kB/s]  67%|██████▋   | 12.1M/18.0M [00:09<00:04, 1.30MB/s] 68%|██████▊   | 12.3M/18.0M [00:09<00:04, 1.33MB/s] 69%|██████▉   | 12.4M/18.0M [00:10<00:04, 1.39MB/s] 70%|██████▉   | 12.6M/18.0M [00:10<00:04, 1.39MB/s] 71%|███████   | 12.7M/18.0M [00:10<00:04, 1.38MB/s] 71%|███████▏  | 12.9M/18.0M [00:10<00:04, 1.18MB/s] 72%|███████▏  | 13.0M/18.0M [00:10<00:04, 1.27MB/s] 73%|███████▎  | 13.2M/18.0M [00:10<00:04, 1.26MB/s] 74%|███████▍  | 13.4M/18.0M [00:10<00:03, 1.25MB/s] 75%|███████▌  | 13.5M/18.0M [00:11<00:04, 1.11MB/s] 76%|███████▌  | 13.7M/18.0M [00:11<00:03, 1.15MB/s] 77%|███████▋  | 13.8M/18.0M [00:11<00:03, 1.30MB/s] 78%|███████▊  | 14.0M/18.0M [00:11<00:03, 1.31MB/s] 79%|███████▊  | 14.2M/18.0M [00:11<00:03, 1.22MB/s] 80%|███████▉  | 14.3M/18.0M [00:11<00:03, 1.28MB/s] 81%|████████  | 14.5M/18.0M [00:11<00:02, 1.25MB/s] 82%|████████▏ | 14.7M/18.0M [00:11<00:02, 1.24MB/s] 82%|████████▏ | 14.8M/18.0M [00:12<00:02, 1.24MB/s] 83%|████████▎ | 15.0M/18.0M [00:12<00:02, 1.26MB/s] 84%|████████▎ | 15.1M/18.0M [00:12<00:02, 1.26MB/s] 84%|████████▍ | 15.2M/18.0M [00:12<00:02, 1.19MB/s] 85%|████████▌ | 15.3M/18.0M [00:12<00:02, 1.20MB/s] 86%|████████▌ | 15.5M/18.0M [00:12<00:01, 1.32MB/s] 87%|████████▋ | 15.7M/18.0M [00:12<00:01, 1.23MB/s] 88%|████████▊ | 15.8M/18.0M [00:12<00:01, 1.24MB/s] 89%|████████▉ | 16.0M/18.0M [00:13<00:01, 1.44MB/s] 90%|█████████ | 16.2M/18.0M [00:13<00:01, 1.37MB/s] 91%|█████████ | 16.4M/18.0M [00:13<00:01, 1.37MB/s] 94%|█████████▍| 16.9M/18.0M [00:13<00:00, 2.41MB/s]100%|██████████| 18.0M/18.0M [00:13<00:00, 1.40MB/s]
+Traceback (most recent call last):
+  File "/home/hatch/workspace/cape-clean-fla-giga-dec20/build_clean_fla.py", line 269, in <module>
+    main()
+  File "/home/hatch/workspace/cape-clean-fla-giga-dec20/build_clean_fla.py", line 260, in main
+    r = process(char, os.path.join(CHARS[char],f))
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/hatch/workspace/cape-clean-fla-giga-dec20/build_clean_fla.py", line 128, in process
+    kpts, scores = detector_fn(comp[..., ::-1].copy())
+                   ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/hatch/workspace/cape-clean-fla-giga-dec20/build_clean_fla.py", line 51, in detector_fn
+    _detector=Wholebody(to_openpose=False, mode="lightweight", backend="onnxruntime", device="cpu")
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/hatch/workspace/cape-measure-dec20-venv/lib/python3.12/site-packages/rtmlib/tools/solution/wholebody.py", line 98, in __init__
+    self.det_model = YOLOX(det,
+                     ^^^^^^^^^^
+  File "/home/hatch/workspace/cape-measure-dec20-venv/lib/python3.12/site-packages/rtmlib/tools/object_detection/yolox.py", line 39, in __init__
+    super().__init__(onnx_model,
+  File "/home/hatch/workspace/cape-measure-dec20-venv/lib/python3.12/site-packages/rtmlib/tools/base.py", line 57, in __init__
+    onnx_model = download_checkpoint(onnx_model)
+                 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/hatch/workspace/cape-measure-dec20-venv/lib/python3.12/site-packages/rtmlib/tools/file.py", line 215, in download_checkpoint
+    shutil.move(cached_onnx, onnx_name)
+                ^^^^^^^^^^^
+UnboundLocalError: cannot access local variable 'cached_onnx' where it is not associated with a value
+[0;93m2026-12-21 07:14:40.640129329 [W:onnxruntime:, graph.cc:5809 CleanUnusedInitializersAndNodeArgs] Removing initializer '1462'. It is not used by any node and should be removed from the model.[m
+[0;93m2026-12-21 07:14:40.693120155 [W:onnxruntime:, graph.cc:5809 CleanUnusedInitializersAndNodeArgs] Removing initializer '1470'. It is not used by any node and should be removed from the model.[m
+[0;93m2026-12-21 07:14:40.693260005 [W:onnxruntime:, graph.cc:5809 CleanUnusedInitializersAndNodeArgs] Removing initializer '1467'. It is not used by any node and should be removed from the model.[m
+load /home/hatch/.cache/rtmlib/hub/checkpoints/yolox_tiny_8xb8-300e_humanart-6f3252f9.onnx with onnxruntime backend
+load /home/hatch/.cache/rtmlib/hub/checkpoints/rtmw-dw-l-m_simcc-cocktail14_270e-256x192_20231122.onnx with onnxruntime backend
+roxie cell22-level-back-left-corner 0.9997
+roxie cell20-level-back-right-corner 0.9995
+roxie cell24-level-front-left-corner 0.9993
+roxie cell18-level-front-right-corner 0.9981
+roxie cell21-level-back 0.9988
+roxie cell17-level-front 0.9997
+roxie cell22-level-back-left-corner SKIP-DONE
+roxie cell20-level-back-right-corner SKIP-DONE
+roxie cell24-level-front-left-corner SKIP-DONE
+roxie cell18-level-front-right-corner SKIP-DONE
+roxie cell21-level-back SKIP-DONE
+roxie cell17-level-front 0.9997
+[0;93m2026-12-21 07:23:26.353600199 [W:onnxruntime:, graph.cc:5809 CleanUnusedInitializersAndNodeArgs] Removing initializer '1462'. It is not used by any node and should be removed from the model.[m
+[0;93m2026-12-21 07:23:26.360156875 [W:onnxruntime:, graph.cc:5809 CleanUnusedInitializersAndNodeArgs] Removing initializer '1470'. It is not used by any node and should be removed from the model.[m
+[0;93m2026-12-21 07:23:26.360237536 [W:onnxruntime:, graph.cc:5809 CleanUnusedInitializersAndNodeArgs] Removing initializer '1467'. It is not used by any node and should be removed from the model.[m
+load /home/hatch/.cache/rtmlib/hub/checkpoints/yolox_tiny_8xb8-300e_humanart-6f3252f9.onnx with onnxruntime backend
+load /home/hatch/.cache/rtmlib/hub/checkpoints/rtmw-dw-l-m_simcc-cocktail14_270e-256x192_20231122.onnx with onnxruntime backend
+roxie cell23-level-left-side 0.9996
+roxie cell19-level-right-side 0.9994
+roxie cell14-high-back-left-corner 0.9996
+roxie cell12-high-back-right-corner 0.9994
+roxie cell16-high-front-left-corner 0.9992
+roxie cell10-high-front-right-corner 0.9993
+roxie cell13-high-back 0.9987
+roxie cell09-high-front 0.999
+roxie cell15-high-left-side 0.9993
+roxie cell11-high-right-side 0.9998
+roxie cell06-top-down-back-left-corner 0.9997
+roxie cell04-top-down-back-right-corner 0.9995
+roxie cell08-top-down-front-left-corner 0.9997
+roxie cell02-top-down-front-right-corner 0.9997
+roxie cell05-top-down-back 0.9993
+roxie cell01-top-down-front 0.9992
+roxie cell07-top-down-left-side 0.9999
+roxie cell03-top-down-right-side 0.9997
+roxie cell30-low-back-left-corner 0.9997
+roxie cell28-low-back-right-corner 0.9991
+roxie cell32-low-front-left-corner 0.9983
+roxie cell26-low-front-right-corner 0.9991
+roxie cell29-low-back 0.9987
+roxie cell25-low-front 0.999
+roxie cell31-low-left-side 0.9995
+roxie cell27-low-right-side 0.9994
+roxie cell38-bottom-up-back-left-corner 0.9995
+roxie cell36-bottom-up-back-right-corner 0.9996
+roxie cell40-bottom-up-front-left-corner 0.9994
+roxie cell34-bottom-up-front-right-corner 0.9997
+roxie cell37-bottom-up-back 0.9996
+roxie cell33-bottom-up-front 0.9994
+roxie cell39-bottom-up-left-side 0.9994
+roxie cell35-bottom-up-right-side 0.9999
+DONE {'sable': 1, 'roxie': 35}

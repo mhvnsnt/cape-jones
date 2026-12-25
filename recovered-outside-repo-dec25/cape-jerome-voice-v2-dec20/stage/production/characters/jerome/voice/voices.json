@@ -1,0 +1,8 @@
+{"character":"jerome","version":2,"status":"NOT APPROVED pending owner ear verdict",
+"engine":"Chatterbox TTS ResembleAI/chatterbox (MIT), Wizard Gang voice pipe weights",
+"exaggeration":0.70,"cfg_weight":0.5,"reference":"jerome-ref-owner.wav (owner own voice)",
+"chain":"chain.sh -1 semitone formant-preserved, double, slap/reverb, -14 LUFS",
+"sample":"jerome-voice-v2-sample.mp3","scene":"jerome-voice-v2-sample-scene.mp4",
+"superseded":"v1 Kokoro am_liam pitch-2 REJECTED owner Dec20 15:14 CST robot/no prosody",
+"weights":"weights-chunks/ 32MiB pieces + manifest.json, reassemble_weights.py",
+"render_routes":["wizard-gang-voice-pipe render-queue.json character=jerome","local render_jerome.py"]}

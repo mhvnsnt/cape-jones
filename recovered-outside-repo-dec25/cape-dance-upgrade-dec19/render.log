@@ -1,0 +1,11 @@
+Traceback (most recent call last):
+  File "/home/hatch/workspace/cape-dance-upgrade-dec19/render_upgrade.py", line 15, in <module>
+    RIGS={'velvet':load_mod('velvet_rig',f'{VELV}/rig.py'),'roxie':load_mod('roxie_rig',f'{GOLD}/roxie/rig.py'),'sable':load_mod('sable_rig',f'{GOLD}/sable/rig.py')}
+                   ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/hatch/workspace/cape-dance-upgrade-dec19/render_upgrade.py", line 13, in load_mod
+    spec=importlib.util.spec_from_file_location(name,path); m=importlib.util.module_from_spec(spec); spec.loader.exec_module(m); return m
+                                                                                                     ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<frozen importlib._bootstrap_external>", line 991, in exec_module
+  File "<frozen importlib._bootstrap_external>", line 1128, in get_code
+  File "<frozen importlib._bootstrap_external>", line 1186, in get_data
+FileNotFoundError: [Errno 2] No such file or directory: '/home/hatch/workspace/cape-velvet-golden-dec19/rig.py'

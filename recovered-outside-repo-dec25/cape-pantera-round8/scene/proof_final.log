@@ -1,0 +1,121 @@
+fight 8 neutral 0.27 pcx 798 jcx 465
+fight 30 neutral 1.03 pcx 789 jcx 465
+fight 44 neutral 0.56 pcx 759 jcx 465
+fight 56 t3_medium 0.35 pcx 690 jcx 465
+fight 58 t3_medium 0.43 pcx 668 jcx 465
+fight 60 t3_medium 0.52 pcx 675 jcx 448
+fight 66 t3_medium 0.78 pcx 703 jcx 404
+fight 78 t3_medium 1.04 pcx 753 jcx 435
+fight 90 neutral 0.63 pcx 756 jcx 454
+fight 103 t3_heavy 0.31 pcx 698 jcx 458
+fight 106 t3_heavy 0.44 pcx 652 jcx 458
+fight 109 t3_heavy 0.57 pcx 671 jcx 433
+fight 118 neutral 0.29 pcx 730 jcx 404
+fight 128 neutral 0.61 pcx 764 jcx 433
+fight 138 neutral 0.67 pcx 777 jcx 448
+fight 145 t3_block 0.13 pcx 772 jcx 476
+fight 149 t3_block 0.3 pcx 763 jcx 478
+fight 154 t3_block 0.51 pcx 786 jcx 465
+fight 166 neutral 0.34 pcx 788 jcx 453
+fight 184 neutral 0.62 pcx 741 jcx 468
+fight 189 t3_light 0.13 pcx 673 jcx 472
+fight 191 t3_light 0.22 pcx 644 jcx 472
+fight 194 t3_light 0.35 pcx 668 jcx 456
+fight 200 t3_light 0.61 pcx 715 jcx 450
+fight 207 t3_block 0.19 pcx 754 jcx 469
+fight 210 t3_block 0.29 pcx 757 jcx 472
+fight 214 t3_block 0.44 pcx 778 jcx 472
+fight 222 neutral 0.57 pcx 794 jcx 455
+fight 240 win_a 0.98 pcx 800 jcx 432
+fight 258 win_a 1.56 pcx 800 jcx 432
+fight 272 win_a 2.0 pcx 800 jcx 432
+{
+ "fight neutral": {
+  "mean": -0.901,
+  "toward_jones": true
+ },
+ "fight medium": {
+  "mean": -0.879,
+  "toward_jones": true
+ },
+ "fight heavy": {
+  "mean": -0.854,
+  "toward_jones": true
+ },
+ "fight block": {
+  "mean": -0.776,
+  "toward_jones": true
+ },
+ "fight light": {
+  "mean": -0.891,
+  "toward_jones": true
+ },
+ "fight win": {
+  "mean": -0.605,
+  "toward_jones": true
+ },
+ "swap classic intro": {
+  "mean": -0.735,
+  "toward_jones": true
+ },
+ "swap classic neutral": {
+  "mean": -0.902,
+  "toward_jones": true
+ },
+ "swap leo heavy": {
+  "mean": -0.802,
+  "toward_jones": true
+ },
+ "swap leopard win": {
+  "mean": -0.574,
+  "toward_jones": true
+ },
+ "swap snow block": {
+  "mean": -0.798,
+  "toward_jones": true
+ },
+ "swap crimson medium": {
+  "mean": -0.906,
+  "toward_jones": true
+ },
+ "swap bronze intro": {
+  "mean": -0.954,
+  "toward_jones": true
+ },
+ "swap classic win": {
+  "mean": -0.829,
+  "toward_jones": true
+ }
+}
+{
+ "58": {
+  "what": "medium kick->Jones chest",
+  "pantera_left_x": 504.0,
+  "jones_cx": 465.0,
+  "jones_right_rel": 197.7
+ },
+ "106": {
+  "what": "heavy kick->Jones chest",
+  "pantera_left_x": 475.0,
+  "jones_cx": 458.0,
+  "jones_right_rel": 121.9
+ },
+ "149": {
+  "what": "Jones punch->Pantera block",
+  "pantera_left_x": 668.0,
+  "jones_cx": 478,
+  "jones_right_rel": 200.9
+ },
+ "191": {
+  "what": "light jab->Jones face",
+  "pantera_left_x": 505.0,
+  "jones_cx": 472,
+  "jones_right_rel": 117.2
+ },
+ "210": {
+  "what": "Jones counter->Pantera block",
+  "pantera_left_x": 663.0,
+  "jones_cx": 472,
+  "jones_right_rel": 200.9
+ }
+}

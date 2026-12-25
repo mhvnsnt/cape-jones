@@ -1,0 +1,34 @@
+pantera-2d files 607
+LANDED 85348ddd1b8a438b7d6916d517a3dd4f208a5cf6 Clean-alpha FLA rebuild pantera-2d chunk 1/9: shaped socket pieces all 40 spherical cells, no segmentation shortcut, NOT APPROVED pending verdict
+LANDED 6065a86b5a9574be5dfb97ab57fa233d4663cd7e Clean-alpha FLA rebuild pantera-2d chunk 2/9: shaped socket pieces all 40 spherical cells, no segmentation shortcut, NOT APPROVED pending verdict
+LANDED a160715d52d3cc1acd91370d7f00529355069c49 Clean-alpha FLA rebuild pantera-2d chunk 3/9: shaped socket pieces all 40 spherical cells, no segmentation shortcut, NOT APPROVED pending verdict
+LANDED 1b75291619ecc16efe7ea6dd0f49ec3a6f8c83d7 Clean-alpha FLA rebuild pantera-2d chunk 4/9: shaped socket pieces all 40 spherical cells, no segmentation shortcut, NOT APPROVED pending verdict
+LANDED 227373e631ad9370decabe7aa47ab904825d07e8 Clean-alpha FLA rebuild pantera-2d chunk 5/9: shaped socket pieces all 40 spherical cells, no segmentation shortcut, NOT APPROVED pending verdict
+LANDED bf010492e54de5c3cb5d471d19696a70a3073a56 Clean-alpha FLA rebuild pantera-2d chunk 6/9: shaped socket pieces all 40 spherical cells, no segmentation shortcut, NOT APPROVED pending verdict
+LANDED 344e9271e506d85234d942571276f3100b9c03a3 Clean-alpha FLA rebuild pantera-2d chunk 7/9: shaped socket pieces all 40 spherical cells, no segmentation shortcut, NOT APPROVED pending verdict
+LANDED e1db6d8a9753a393e1321d6eef8672e5d7e8f013 Clean-alpha FLA rebuild pantera-2d chunk 8/9: shaped socket pieces all 40 spherical cells, no segmentation shortcut, NOT APPROVED pending verdict
+LANDED 14ad6334eebe2b713e3cece6679290812ca3bb1d Clean-alpha FLA rebuild pantera-2d chunk 9/9: shaped socket pieces all 40 spherical cells, no segmentation shortcut, NOT APPROVED pending verdict
+append docs/NO-SHORTCUTS-LAW.md
+marker present, skip AGENTS.md
+append AGENT_COMMS.md
+append WHERE-IS-EVERYTHING.md
+append docs/RIG-APPROVAL-STATUS-DEC20.md
+LANDED 4787306a8154b52487133e66df8dc3a05fd4f977 NO SHORTCUTS / CLEAN ALPHA LAW everywhere + gate/extractor + clean-alpha FLA index/docs, 8/8 characters complete, NOT APPROVED pending verdict
+VERIFY
+main head 4787306a8154b52487133e66df8dc3a05fd4f977
+readback pantera-2d/pieces/cell01-top-down-front__foot_L.png 5266cfa5dd0a 5778 OK
+readback pantera-2d/pieces/cell07-top-down-left-side__thigh_L.png 984974963392 11063 OK
+readback pantera-2d/pieces/cell14-high-back-left-corner__hand_R.png 3ceacd9e52e6 11396 OK
+readback pantera-2d/pieces/cell21-level-back__foot_L.png 2e12f085ccab 4036 OK
+readback pantera-2d/pieces/cell27-low-right-side__thigh_L.png 7d23c1fe70cd 13091 OK
+readback pantera-2d/pieces/cell34-bottom-up-front-right-corner__hand_R.png 3d867cbf9131 7621 OK
+readback pantera-2d/fla-registry.json e1605a0b0d20 321663 OK
+readback proof/pantera-2d-cell17-level-front-assembled.jpg 05b8a072ef47 60735 OK
+readback README.md 8077be115f49 2711 OK
+readback clean-alpha-index.json 2d7f9b60844a 1597 OK
+readback land.py 5d0e3ba1d1c3 7938 OK
+dir pantera-2d 2 entries
+dir pantera-2d/pieces 600 entries
+LANDED_COMMITS 85348ddd1b8a438b7d6916d517a3dd4f208a5cf6 6065a86b5a9574be5dfb97ab57fa233d4663cd7e a160715d52d3cc1acd91370d7f00529355069c49 1b75291619ecc16efe7ea6dd0f49ec3a6f8c83d7 227373e631ad9370decabe7aa47ab904825d07e8 bf010492e54de5c3cb5d471d19696a70a3073a56 344e9271e506d85234d942571276f3100b9c03a3 e1db6d8a9753a393e1321d6eef8672e5d7e8f013 14ad6334eebe2b713e3cece6679290812ca3bb1d 4787306a8154b52487133e66df8dc3a05fd4f977
+FINAL_HEAD 4787306a8154b52487133e66df8dc3a05fd4f977
+ALL_VERIFIED
