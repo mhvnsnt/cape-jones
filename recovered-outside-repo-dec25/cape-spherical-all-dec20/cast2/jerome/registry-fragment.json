@@ -1,0 +1,5077 @@
+{
+ "cells": [
+  {
+   "cell": "yaw0-01-front_pitch+60",
+   "yaw_index": 0,
+   "yaw": "01-front",
+   "pitch_deg": 60,
+   "file": "cells/yaw0-01-front_pitch+60.png",
+   "origin": "generated pitch sheet identity-locked, chroma-keyed, similarity normalized",
+   "scale": 4.2682926829268295,
+   "alpha_bbox": [
+    73,
+    60,
+    927,
+    1460
+   ],
+   "green_residue_px": 3,
+   "gold_px": 84239,
+   "pivots": {
+    "nose": [
+     478.2,
+     650.9
+    ],
+    "eye_L": [
+     512.8,
+     626.5
+    ],
+    "eye_R": [
+     450.5,
+     629.3
+    ],
+    "ear_L": [
+     557.8,
+     631.9
+    ],
+    "ear_R": [
+     415.9,
+     631.9
+    ],
+    "shoulder_L": [
+     633.9,
+     682.3
+    ],
+    "shoulder_R": [
+     353.6,
+     695.8
+    ],
+    "elbow_L": [
+     699.7,
+     841.6
+    ],
+    "elbow_R": [
+     305.1,
+     838.9
+    ],
+    "wrist_L": [
+     689.3,
+     984.7
+    ],
+    "wrist_R": [
+     270.5,
+     979.3
+    ],
+    "hip_L": [
+     550.8,
+     981.9
+    ],
+    "hip_R": [
+     398.6,
+     979.3
+    ],
+    "knee_L": [
+     602.7,
+     1189.8
+    ],
+    "knee_R": [
+     398.6,
+     1184.4
+    ],
+    "ankle_L": [
+     633.9,
+     1376.1
+    ],
+    "ankle_R": [
+     402.0,
+     1370.7
+    ],
+    "foot_bigtoe_L": [
+     665.0,
+     1440.9
+    ],
+    "foot_smalltoe_L": [
+     699.7,
+     1427.4
+    ],
+    "heel_L": [
+     616.6,
+     1403.1
+    ],
+    "foot_bigtoe_R": [
+     280.9,
+     1419.3
+    ],
+    "foot_smalltoe_R": [
+     284.4,
+     1403.1
+    ],
+    "heel_R": [
+     429.7,
+     1403.1
+    ]
+   },
+   "pivot_source": "level pivots pitch-transformed estimate (DWPose not run: no cv2)",
+   "z_order": [
+    "far_arm",
+    "legs",
+    "torso",
+    "head",
+    "near_arm_front_law",
+    "swap_library_top"
+   ],
+   "pieces": [
+    "pieces/yaw0-01-front_pitch+60-head.png",
+    "pieces/yaw0-01-front_pitch+60-torso.png",
+    "pieces/yaw0-01-front_pitch+60-legs.png"
+   ],
+   "gp": "gp/yaw0-01-front_pitch+60-gp.jpg"
+  },
+  {
+   "cell": "yaw1-02-3q-front-right_pitch+60",
+   "yaw_index": 1,
+   "yaw": "02-3q-front-right",
+   "pitch_deg": 60,
+   "file": "cells/yaw1-02-3q-front-right_pitch+60.png",
+   "origin": "generated pitch sheet identity-locked, chroma-keyed, similarity normalized",
+   "scale": 4.216867469879518,
+   "alpha_bbox": [
+    183,
+    60,
+    816,
+    1460
+   ],
+   "green_residue_px": 3,
+   "gold_px": 60012,
+   "pivots": {
+    "nose": [
+     448.9,
+     647.3
+    ],
+    "eye_L": [
+     480.0,
+     625.8
+    ],
+    "eye_R": [
+     428.2,
+     625.8
+    ],
+    "ear_L": [
+     542.1,
+     633.9
+    ],
+    "ear_R": [
+     414.4,
+     636.5
+    ],
+    "shoulder_L": [
+     624.9,
+     686.6
+    ],
+    "shoulder_R": [
+     369.5,
+     694.7
+    ],
+    "elbow_L": [
+     676.7,
+     845.4
+    ],
+    "elbow_R": [
+     331.6,
+     840.1
+    ],
+    "wrist_L": [
+     659.4,
+     980.0
+    ],
+    "wrist_R": [
+     307.4,
+     969.2
+    ],
+    "hip_L": [
+     531.7,
+     982.7
+    ],
+    "hip_R": [
+     393.7,
+     977.3
+    ],
+    "knee_L": [
+     576.6,
+     1184.6
+    ],
+    "knee_R": [
+     404.0,
+     1179.2
+    ],
+    "ankle_L": [
+     607.7,
+     1373.0
+    ],
+    "ankle_R": [
+     410.9,
+     1362.2
+    ],
+    "foot_bigtoe_L": [
+     555.9,
+     1440.3
+    ],
+    "foot_smalltoe_L": [
+     600.8,
+     1440.3
+    ],
+    "heel_L": [
+     628.4,
+     1397.2
+    ],
+    "foot_bigtoe_R": [
+     286.7,
+     1413.4
+    ],
+    "foot_smalltoe_R": [
+     297.1,
+     1397.2
+    ],
+    "heel_R": [
+     435.1,
+     1389.2
+    ]
+   },
+   "pivot_source": "level pivots pitch-transformed estimate (DWPose not run: no cv2)",
+   "z_order": [
+    "far_arm",
+    "legs",
+    "torso",
+    "head",
+    "near_arm_front_law",
+    "swap_library_top"
+   ],
+   "pieces": [
+    "pieces/yaw1-02-3q-front-right_pitch+60-head.png",
+    "pieces/yaw1-02-3q-front-right_pitch+60-torso.png",
+    "pieces/yaw1-02-3q-front-right_pitch+60-legs.png"
+   ],
+   "gp": "gp/yaw1-02-3q-front-right_pitch+60-gp.jpg"
+  },
+  {
+   "cell": "yaw2-03-side-right_pitch+60",
+   "yaw_index": 2,
+   "yaw": "03-side-right",
+   "pitch_deg": 60,
+   "file": "cells/yaw2-03-side-right_pitch+60.png",
+   "origin": "generated pitch sheet identity-locked, chroma-keyed, similarity normalized",
+   "scale": 4.216867469879518,
+   "alpha_bbox": [
+    266,
+    60,
+    734,
+    1460
+   ],
+   "green_residue_px": 2,
+   "gold_px": 45816,
+   "pivots": {
+    "nose": [
+     623.6,
+     640.4
+    ],
+    "eye_L": [
+     610.0,
+     619.2
+    ],
+    "eye_R": [
+     599.9,
+     619.2
+    ],
+    "ear_L": [
+     549.1,
+     632.4
+    ],
+    "ear_R": [
+     522.0,
+     627.1
+    ],
+    "shoulder_L": [
+     552.5,
+     683.0
+    ],
+    "shoulder_R": [
+     467.8,
+     688.3
+    ],
+    "elbow_L": [
+     552.5,
+     841.6
+    ],
+    "elbow_R": [
+     467.8,
+     854.8
+    ],
+    "wrist_L": [
+     566.0,
+     971.0
+    ],
+    "wrist_R": [
+     515.2,
+     989.6
+    ],
+    "hip_L": [
+     562.6,
+     984.3
+    ],
+    "hip_R": [
+     508.4,
+     979.0
+    ],
+    "knee_L": [
+     542.3,
+     1182.5
+    ],
+    "knee_R": [
+     498.2,
+     1185.0
+    ],
+    "ankle_L": [
+     522.0,
+     1367.4
+    ],
+    "ankle_R": [
+     471.1,
+     1385.9
+    ],
+    "foot_bigtoe_L": [
+     640.5,
+     1404.4
+    ],
+    "foot_smalltoe_L": [
+     623.6,
+     1391.2
+    ],
+    "heel_L": [
+     501.6,
+     1391.2
+    ],
+    "foot_bigtoe_R": [
+     613.4,
+     1430.8
+    ],
+    "foot_smalltoe_R": [
+     572.8,
+     1438.8
+    ],
+    "heel_R": [
+     440.7,
+     1417.6
+    ]
+   },
+   "pivot_source": "level pivots pitch-transformed estimate (DWPose not run: no cv2)",
+   "z_order": [
+    "far_arm",
+    "legs",
+    "torso",
+    "head",
+    "near_arm_front_law",
+    "swap_library_top"
+   ],
+   "pieces": [
+    "pieces/yaw2-03-side-right_pitch+60-head.png",
+    "pieces/yaw2-03-side-right_pitch+60-torso.png",
+    "pieces/yaw2-03-side-right_pitch+60-legs.png"
+   ],
+   "gp": "gp/yaw2-03-side-right_pitch+60-gp.jpg"
+  },
+  {
+   "cell": "yaw3-04-3q-back-right_pitch+60",
+   "yaw_index": 3,
+   "yaw": "04-3q-back-right",
+   "pitch_deg": 60,
+   "file": "cells/yaw3-04-3q-back-right_pitch+60.png",
+   "origin": "generated pitch sheet identity-locked, chroma-keyed, similarity normalized",
+   "scale": 4.242424242424242,
+   "alpha_bbox": [
+    228,
+    60,
+    771,
+    1460
+   ],
+   "green_residue_px": 3,
+   "gold_px": 52614,
+   "pivots": {
+    "nose": [
+     617.3,
+     633.3
+    ],
+    "eye_L": [
+     600.4,
+     607.0
+    ],
+    "eye_R": [
+     600.4,
+     609.5
+    ],
+    "ear_L": [
+     461.8,
+     620.1
+    ],
+    "ear_R": [
+     553.1,
+     620.1
+    ],
+    "shoulder_L": [
+     384.0,
+     681.1
+    ],
+    "shoulder_R": [
+     586.9,
+     678.4
+    ],
+    "elbow_L": [
+     350.2,
+     849.9
+    ],
+    "elbow_R": [
+     617.3,
+     849.9
+    ],
+    "wrist_L": [
+     380.6,
+     984.4
+    ],
+    "wrist_R": [
+     661.3,
+     992.3
+    ],
+    "hip_L": [
+     431.3,
+     979.1
+    ],
+    "hip_R": [
+     553.1,
+     979.1
+    ],
+    "knee_L": [
+     421.2,
+     1184.8
+    ],
+    "knee_R": [
+     553.1,
+     1192.8
+    ],
+    "ankle_L": [
+     394.2,
+     1380.0
+    ],
+    "ankle_R": [
+     549.7,
+     1398.5
+    ],
+    "foot_bigtoe_L": [
+     488.8,
+     1387.9
+    ],
+    "foot_smalltoe_L": [
+     465.2,
+     1377.3
+    ],
+    "heel_L": [
+     377.2,
+     1414.3
+    ],
+    "foot_bigtoe_R": [
+     684.9,
+     1419.5
+    ],
+    "foot_smalltoe_R": [
+     664.7,
+     1430.1
+    ],
+    "heel_R": [
+     526.0,
+     1427.5
+    ]
+   },
+   "pivot_source": "level pivots pitch-transformed estimate (DWPose not run: no cv2)",
+   "z_order": [
+    "far_arm",
+    "legs",
+    "torso",
+    "head",
+    "near_arm_front_law",
+    "swap_library_top"
+   ],
+   "pieces": [
+    "pieces/yaw3-04-3q-back-right_pitch+60-head.png",
+    "pieces/yaw3-04-3q-back-right_pitch+60-torso.png",
+    "pieces/yaw3-04-3q-back-right_pitch+60-legs.png"
+   ],
+   "gp": "gp/yaw3-04-3q-back-right_pitch+60-gp.jpg"
+  },
+  {
+   "cell": "yaw4-05-back_pitch+60",
+   "yaw_index": 4,
+   "yaw": "05-back",
+   "pitch_deg": 60,
+   "file": "cells/yaw4-05-back_pitch+60.png",
+   "origin": "generated pitch sheet identity-locked, chroma-keyed, similarity normalized",
+   "scale": 4.242424242424242,
+   "alpha_bbox": [
+    156,
+    60,
+    843,
+    1460
+   ],
+   "green_residue_px": 3,
+   "gold_px": 83523,
+   "pivots": {
+    "nose": [
+     506.6,
+     613.1
+    ],
+    "eye_L": [
+     434.5,
+     582.1
+    ],
+    "eye_R": [
+     557.1,
+     584.9
+    ],
+    "ear_L": [
+     409.2,
+     613.1
+    ],
+    "ear_R": [
+     596.8,
+     610.2
+    ],
+    "shoulder_L": [
+     362.4,
+     693.5
+    ],
+    "shoulder_R": [
+     640.0,
+     690.7
+    ],
+    "elbow_L": [
+     315.5,
+     859.5
+    ],
+    "elbow_R": [
+     683.3,
+     859.5
+    ],
+    "wrist_L": [
+     315.5,
+     988.9
+    ],
+    "wrist_R": [
+     683.3,
+     994.5
+    ],
+    "hip_L": [
+     420.1,
+     974.8
+    ],
+    "hip_R": [
+     575.1,
+     983.3
+    ],
+    "knee_L": [
+     409.2,
+     1191.4
+    ],
+    "knee_R": [
+     589.6,
+     1191.4
+    ],
+    "ankle_L": [
+     391.2,
+     1402.4
+    ],
+    "ankle_R": [
+     607.6,
+     1405.2
+    ],
+    "foot_bigtoe_L": [
+     340.7,
+     1408.0
+    ],
+    "foot_smalltoe_L": [
+     322.7,
+     1410.8
+    ],
+    "heel_L": [
+     398.4,
+     1433.3
+    ],
+    "foot_bigtoe_R": [
+     650.9,
+     1402.4
+    ],
+    "foot_smalltoe_R": [
+     672.5,
+     1416.4
+    ],
+    "heel_R": [
+     600.4,
+     1433.3
+    ]
+   },
+   "pivot_source": "level pivots pitch-transformed estimate (DWPose not run: no cv2)",
+   "z_order": [
+    "far_arm",
+    "legs",
+    "torso",
+    "head",
+    "near_arm_front_law",
+    "swap_library_top"
+   ],
+   "pieces": [
+    "pieces/yaw4-05-back_pitch+60-head.png",
+    "pieces/yaw4-05-back_pitch+60-torso.png",
+    "pieces/yaw4-05-back_pitch+60-legs.png"
+   ],
+   "gp": "gp/yaw4-05-back_pitch+60-gp.jpg"
+  },
+  {
+   "cell": "yaw5-06-3q-back-left_pitch+60",
+   "yaw_index": 5,
+   "yaw": "06-3q-back-left",
+   "pitch_deg": 60,
+   "file": "cells/yaw5-06-3q-back-left_pitch+60.png",
+   "origin": "generated pitch sheet identity-locked, chroma-keyed, similarity normalized",
+   "scale": 4.25531914893617,
+   "alpha_bbox": [
+    219,
+    60,
+    781,
+    1460
+   ],
+   "green_residue_px": 4,
+   "gold_px": 67583,
+   "pivots": {
+    "nose": [
+     381.1,
+     629.0
+    ],
+    "eye_L": [
+     402.7,
+     609.4
+    ],
+    "eye_R": [
+     406.3,
+     606.6
+    ],
+    "ear_L": [
+     449.4,
+     629.0
+    ],
+    "ear_R": [
+     514.1,
+     623.4
+    ],
+    "shoulder_L": [
+     409.9,
+     678.1
+    ],
+    "shoulder_R": [
+     614.7,
+     683.7
+    ],
+    "elbow_L": [
+     377.5,
+     857.5
+    ],
+    "elbow_R": [
+     647.1,
+     851.9
+    ],
+    "wrist_L": [
+     345.2,
+     997.7
+    ],
+    "wrist_R": [
+     614.7,
+     986.5
+    ],
+    "hip_L": [
+     445.8,
+     986.5
+    ],
+    "hip_R": [
+     575.2,
+     983.7
+    ],
+    "knee_L": [
+     445.8,
+     1191.1
+    ],
+    "knee_R": [
+     578.8,
+     1185.5
+    ],
+    "ankle_L": [
+     453.0,
+     1392.9
+    ],
+    "ankle_R": [
+     603.9,
+     1381.8
+    ],
+    "foot_bigtoe_L": [
+     320.0,
+     1423.8
+    ],
+    "foot_smalltoe_L": [
+     345.2,
+     1432.2
+    ],
+    "heel_L": [
+     478.2,
+     1429.4
+    ],
+    "foot_bigtoe_R": [
+     521.3,
+     1387.4
+    ],
+    "foot_smalltoe_R": [
+     542.9,
+     1381.8
+    ],
+    "heel_R": [
+     618.3,
+     1412.6
+    ]
+   },
+   "pivot_source": "level pivots pitch-transformed estimate (DWPose not run: no cv2)",
+   "z_order": [
+    "far_arm",
+    "legs",
+    "torso",
+    "head",
+    "near_arm_front_law",
+    "swap_library_top"
+   ],
+   "pieces": [
+    "pieces/yaw5-06-3q-back-left_pitch+60-head.png",
+    "pieces/yaw5-06-3q-back-left_pitch+60-torso.png",
+    "pieces/yaw5-06-3q-back-left_pitch+60-legs.png"
+   ],
+   "gp": "gp/yaw5-06-3q-back-left_pitch+60-gp.jpg"
+  },
+  {
+   "cell": "yaw6-07-side-left_pitch+60",
+   "yaw_index": 6,
+   "yaw": "07-side-left",
+   "pitch_deg": 60,
+   "file": "cells/yaw6-07-side-left_pitch+60.png",
+   "origin": "generated pitch sheet identity-locked, chroma-keyed, similarity normalized",
+   "scale": 4.191616766467066,
+   "alpha_bbox": [
+    280,
+    60,
+    720,
+    1460
+   ],
+   "green_residue_px": 1,
+   "gold_px": 41714,
+   "pivots": {
+    "nose": [
+     377.7,
+     638.8
+    ],
+    "eye_L": [
+     401.8,
+     620.0
+    ],
+    "eye_R": [
+     391.5,
+     617.3
+    ],
+    "ear_L": [
+     477.7,
+     628.0
+    ],
+    "ear_R": [
+     453.6,
+     628.0
+    ],
+    "shoulder_L": [
+     526.0,
+     680.8
+    ],
+    "shoulder_R": [
+     446.7,
+     675.4
+    ],
+    "elbow_L": [
+     529.5,
+     850.3
+    ],
+    "elbow_R": [
+     450.1,
+     842.2
+    ],
+    "wrist_L": [
+     488.1,
+     990.1
+    ],
+    "wrist_R": [
+     443.2,
+     976.7
+    ],
+    "hip_L": [
+     484.6,
+     984.7
+    ],
+    "hip_R": [
+     443.2,
+     982.1
+    ],
+    "knee_L": [
+     501.9,
+     1186.5
+    ],
+    "knee_R": [
+     467.4,
+     1183.9
+    ],
+    "ankle_L": [
+     526.0,
+     1388.3
+    ],
+    "ankle_R": [
+     481.2,
+     1369.5
+    ],
+    "foot_bigtoe_L": [
+     384.6,
+     1431.4
+    ],
+    "foot_smalltoe_L": [
+     422.5,
+     1442.1
+    ],
+    "heel_L": [
+     553.6,
+     1420.6
+    ],
+    "foot_bigtoe_R": [
+     360.4,
+     1407.2
+    ],
+    "foot_smalltoe_R": [
+     374.2,
+     1393.7
+    ],
+    "heel_R": [
+     491.5,
+     1396.4
+    ]
+   },
+   "pivot_source": "level pivots pitch-transformed estimate (DWPose not run: no cv2)",
+   "z_order": [
+    "far_arm",
+    "legs",
+    "torso",
+    "head",
+    "near_arm_front_law",
+    "swap_library_top"
+   ],
+   "pieces": [
+    "pieces/yaw6-07-side-left_pitch+60-head.png",
+    "pieces/yaw6-07-side-left_pitch+60-torso.png",
+    "pieces/yaw6-07-side-left_pitch+60-legs.png"
+   ],
+   "gp": "gp/yaw6-07-side-left_pitch+60-gp.jpg"
+  },
+  {
+   "cell": "yaw7-08-3q-front-left_pitch+60",
+   "yaw_index": 7,
+   "yaw": "08-3q-front-left",
+   "pitch_deg": 60,
+   "file": "cells/yaw7-08-3q-front-left_pitch+60.png",
+   "origin": "generated pitch sheet identity-locked, chroma-keyed, similarity normalized",
+   "scale": 4.166666666666667,
+   "alpha_bbox": [
+    177,
+    60,
+    823,
+    1460
+   ],
+   "green_residue_px": 8,
+   "gold_px": 64248,
+   "pivots": {
+    "nose": [
+     555.7,
+     645.7
+    ],
+    "eye_L": [
+     572.9,
+     624.1
+    ],
+    "eye_R": [
+     521.2,
+     624.1
+    ],
+    "ear_L": [
+     590.1,
+     632.2
+    ],
+    "ear_R": [
+     459.2,
+     632.2
+    ],
+    "shoulder_L": [
+     628.1,
+     695.6
+    ],
+    "shoulder_R": [
+     373.0,
+     682.1
+    ],
+    "elbow_L": [
+     666.0,
+     840.8
+    ],
+    "elbow_R": [
+     321.3,
+     840.8
+    ],
+    "wrist_L": [
+     690.1,
+     972.4
+    ],
+    "wrist_R": [
+     335.1,
+     977.8
+    ],
+    "hip_L": [
+     600.5,
+     967.1
+    ],
+    "hip_R": [
+     466.1,
+     967.1
+    ],
+    "knee_L": [
+     593.6,
+     1174.1
+    ],
+    "knee_R": [
+     428.2,
+     1182.2
+    ],
+    "ankle_L": [
+     586.7,
+     1364.9
+    ],
+    "ankle_R": [
+     393.7,
+     1373.0
+    ],
+    "foot_bigtoe_L": [
+     710.8,
+     1416.0
+    ],
+    "foot_smalltoe_L": [
+     707.3,
+     1402.6
+    ],
+    "heel_L": [
+     555.7,
+     1394.5
+    ],
+    "foot_bigtoe_R": [
+     448.8,
+     1442.9
+    ],
+    "foot_smalltoe_R": [
+     400.6,
+     1440.2
+    ],
+    "heel_R": [
+     373.0,
+     1394.5
+    ]
+   },
+   "pivot_source": "level pivots pitch-transformed estimate (DWPose not run: no cv2)",
+   "z_order": [
+    "far_arm",
+    "legs",
+    "torso",
+    "head",
+    "near_arm_front_law",
+    "swap_library_top"
+   ],
+   "pieces": [
+    "pieces/yaw7-08-3q-front-left_pitch+60-head.png",
+    "pieces/yaw7-08-3q-front-left_pitch+60-torso.png",
+    "pieces/yaw7-08-3q-front-left_pitch+60-legs.png"
+   ],
+   "gp": "gp/yaw7-08-3q-front-left_pitch+60-gp.jpg"
+  },
+  {
+   "cell": "yaw0-01-front_pitch+30",
+   "yaw_index": 0,
+   "yaw": "01-front",
+   "pitch_deg": 30,
+   "file": "cells/yaw0-01-front_pitch+30.png",
+   "origin": "generated pitch sheet identity-locked, chroma-keyed, similarity normalized",
+   "scale": 4.1420118343195265,
+   "alpha_bbox": [
+    160,
+    60,
+    839,
+    1460
+   ],
+   "green_residue_px": 5,
+   "gold_px": 63214,
+   "pivots": {
+    "nose": [
+     478.2,
+     456.3
+    ],
+    "eye_L": [
+     512.8,
+     427.6
+    ],
+    "eye_R": [
+     450.5,
+     430.9
+    ],
+    "ear_L": [
+     557.8,
+     434.0
+    ],
+    "ear_R": [
+     415.9,
+     434.0
+    ],
+    "shoulder_L": [
+     633.9,
+     542.8
+    ],
+    "shoulder_R": [
+     353.6,
+     558.7
+    ],
+    "elbow_L": [
+     699.7,
+     730.6
+    ],
+    "elbow_R": [
+     305.1,
+     727.4
+    ],
+    "wrist_L": [
+     689.3,
+     899.4
+    ],
+    "wrist_R": [
+     270.5,
+     893.0
+    ],
+    "hip_L": [
+     550.8,
+     896.1
+    ],
+    "hip_R": [
+     398.6,
+     893.0
+    ],
+    "knee_L": [
+     602.7,
+     1141.3
+    ],
+    "knee_R": [
+     398.6,
+     1135.0
+    ],
+    "ankle_L": [
+     633.9,
+     1361.0
+    ],
+    "ankle_R": [
+     402.0,
+     1354.7
+    ],
+    "foot_bigtoe_L": [
+     665.0,
+     1437.5
+    ],
+    "foot_smalltoe_L": [
+     699.7,
+     1421.5
+    ],
+    "heel_L": [
+     616.6,
+     1392.8
+    ],
+    "foot_bigtoe_R": [
+     280.9,
+     1412.0
+    ],
+    "foot_smalltoe_R": [
+     284.4,
+     1392.8
+    ],
+    "heel_R": [
+     429.7,
+     1392.8
+    ]
+   },
+   "pivot_source": "level pivots pitch-transformed estimate (DWPose not run: no cv2)",
+   "z_order": [
+    "far_arm",
+    "legs",
+    "torso",
+    "head",
+    "near_arm_front_law",
+    "swap_library_top"
+   ],
+   "pieces": [
+    "pieces/yaw0-01-front_pitch+30-head.png",
+    "pieces/yaw0-01-front_pitch+30-torso.png",
+    "pieces/yaw0-01-front_pitch+30-legs.png"
+   ],
+   "gp": "gp/yaw0-01-front_pitch+30-gp.jpg"
+  },
+  {
+   "cell": "yaw1-02-3q-front-right_pitch+30",
+   "yaw_index": 1,
+   "yaw": "02-3q-front-right",
+   "pitch_deg": 30,
+   "file": "cells/yaw1-02-3q-front-right_pitch+30.png",
+   "origin": "generated pitch sheet identity-locked, chroma-keyed, similarity normalized",
+   "scale": 4.105571847507331,
+   "alpha_bbox": [
+    237,
+    60,
+    763,
+    1460
+   ],
+   "green_residue_px": 5,
+   "gold_px": 51483,
+   "pivots": {
+    "nose": [
+     448.9,
+     452.1
+    ],
+    "eye_L": [
+     480.0,
+     426.7
+    ],
+    "eye_R": [
+     428.2,
+     426.7
+    ],
+    "ear_L": [
+     542.1,
+     436.3
+    ],
+    "ear_R": [
+     414.4,
+     439.4
+    ],
+    "shoulder_L": [
+     624.9,
+     547.8
+    ],
+    "shoulder_R": [
+     369.5,
+     557.3
+    ],
+    "elbow_L": [
+     676.7,
+     735.1
+    ],
+    "elbow_R": [
+     331.6,
+     728.8
+    ],
+    "wrist_L": [
+     659.4,
+     893.8
+    ],
+    "wrist_R": [
+     307.4,
+     881.1
+    ],
+    "hip_L": [
+     531.7,
+     897.1
+    ],
+    "hip_R": [
+     393.7,
+     890.7
+    ],
+    "knee_L": [
+     576.6,
+     1135.1
+    ],
+    "knee_R": [
+     404.0,
+     1128.8
+    ],
+    "ankle_L": [
+     607.7,
+     1357.4
+    ],
+    "ankle_R": [
+     410.9,
+     1344.6
+    ],
+    "foot_bigtoe_L": [
+     555.9,
+     1436.7
+    ],
+    "foot_smalltoe_L": [
+     600.8,
+     1436.7
+    ],
+    "heel_L": [
+     628.4,
+     1385.9
+    ],
+    "foot_bigtoe_R": [
+     286.7,
+     1405.0
+    ],
+    "foot_smalltoe_R": [
+     297.1,
+     1385.9
+    ],
+    "heel_R": [
+     435.1,
+     1376.5
+    ]
+   },
+   "pivot_source": "level pivots pitch-transformed estimate (DWPose not run: no cv2)",
+   "z_order": [
+    "far_arm",
+    "legs",
+    "torso",
+    "head",
+    "near_arm_front_law",
+    "swap_library_top"
+   ],
+   "pieces": [
+    "pieces/yaw1-02-3q-front-right_pitch+30-head.png",
+    "pieces/yaw1-02-3q-front-right_pitch+30-torso.png",
+    "pieces/yaw1-02-3q-front-right_pitch+30-legs.png"
+   ],
+   "gp": "gp/yaw1-02-3q-front-right_pitch+30-gp.jpg"
+  },
+  {
+   "cell": "yaw2-03-side-right_pitch+30",
+   "yaw_index": 2,
+   "yaw": "03-side-right",
+   "pitch_deg": 30,
+   "file": "cells/yaw2-03-side-right_pitch+30.png",
+   "origin": "generated pitch sheet identity-locked, chroma-keyed, similarity normalized",
+   "scale": 4.093567251461988,
+   "alpha_bbox": [
+    271,
+    60,
+    729,
+    1460
+   ],
+   "green_residue_px": 4,
+   "gold_px": 43105,
+   "pivots": {
+    "nose": [
+     623.6,
+     443.9
+    ],
+    "eye_L": [
+     610.0,
+     419.0
+    ],
+    "eye_R": [
+     599.9,
+     419.0
+    ],
+    "ear_L": [
+     549.1,
+     434.5
+    ],
+    "ear_R": [
+     522.0,
+     428.3
+    ],
+    "shoulder_L": [
+     552.5,
+     543.6
+    ],
+    "shoulder_R": [
+     467.8,
+     549.8
+    ],
+    "elbow_L": [
+     552.5,
+     730.6
+    ],
+    "elbow_R": [
+     467.8,
+     746.2
+    ],
+    "wrist_L": [
+     566.0,
+     883.3
+    ],
+    "wrist_R": [
+     515.2,
+     905.1
+    ],
+    "hip_L": [
+     562.6,
+     898.9
+    ],
+    "hip_R": [
+     508.4,
+     892.6
+    ],
+    "knee_L": [
+     542.3,
+     1132.7
+    ],
+    "knee_R": [
+     498.2,
+     1135.7
+    ],
+    "ankle_L": [
+     522.0,
+     1350.8
+    ],
+    "ankle_R": [
+     471.1,
+     1372.6
+    ],
+    "foot_bigtoe_L": [
+     640.5,
+     1394.4
+    ],
+    "foot_smalltoe_L": [
+     623.6,
+     1378.9
+    ],
+    "heel_L": [
+     501.6,
+     1378.9
+    ],
+    "foot_bigtoe_R": [
+     613.4,
+     1425.6
+    ],
+    "foot_smalltoe_R": [
+     572.8,
+     1435.0
+    ],
+    "heel_R": [
+     440.7,
+     1410.0
+    ]
+   },
+   "pivot_source": "level pivots pitch-transformed estimate (DWPose not run: no cv2)",
+   "z_order": [
+    "far_arm",
+    "legs",
+    "torso",
+    "head",
+    "near_arm_front_law",
+    "swap_library_top"
+   ],
+   "pieces": [
+    "pieces/yaw2-03-side-right_pitch+30-head.png",
+    "pieces/yaw2-03-side-right_pitch+30-torso.png",
+    "pieces/yaw2-03-side-right_pitch+30-legs.png"
+   ],
+   "gp": "gp/yaw2-03-side-right_pitch+30-gp.jpg"
+  },
+  {
+   "cell": "yaw3-04-3q-back-right_pitch+30",
+   "yaw_index": 3,
+   "yaw": "04-3q-back-right",
+   "pitch_deg": 30,
+   "file": "cells/yaw3-04-3q-back-right_pitch+30.png",
+   "origin": "generated pitch sheet identity-locked, chroma-keyed, similarity normalized",
+   "scale": 4.105571847507331,
+   "alpha_bbox": [
+    255,
+    60,
+    744,
+    1460
+   ],
+   "green_residue_px": 2,
+   "gold_px": 53972,
+   "pivots": {
+    "nose": [
+     617.3,
+     435.6
+    ],
+    "eye_L": [
+     600.4,
+     404.6
+    ],
+    "eye_R": [
+     600.4,
+     407.6
+    ],
+    "ear_L": [
+     461.8,
+     420.1
+    ],
+    "ear_R": [
+     553.1,
+     420.1
+    ],
+    "shoulder_L": [
+     384.0,
+     541.3
+    ],
+    "shoulder_R": [
+     586.9,
+     538.2
+    ],
+    "elbow_L": [
+     350.2,
+     740.4
+    ],
+    "elbow_R": [
+     617.3,
+     740.4
+    ],
+    "wrist_L": [
+     380.6,
+     899.0
+    ],
+    "wrist_R": [
+     661.3,
+     908.4
+    ],
+    "hip_L": [
+     431.3,
+     892.8
+    ],
+    "hip_R": [
+     553.1,
+     892.8
+    ],
+    "knee_L": [
+     421.2,
+     1135.4
+    ],
+    "knee_R": [
+     553.1,
+     1144.8
+    ],
+    "ankle_L": [
+     394.2,
+     1365.6
+    ],
+    "ankle_R": [
+     549.7,
+     1387.4
+    ],
+    "foot_bigtoe_L": [
+     488.8,
+     1375.0
+    ],
+    "foot_smalltoe_L": [
+     465.2,
+     1362.5
+    ],
+    "heel_L": [
+     377.2,
+     1406.1
+    ],
+    "foot_bigtoe_R": [
+     684.9,
+     1412.3
+    ],
+    "foot_smalltoe_R": [
+     664.7,
+     1424.8
+    ],
+    "heel_R": [
+     526.0,
+     1421.6
+    ]
+   },
+   "pivot_source": "level pivots pitch-transformed estimate (DWPose not run: no cv2)",
+   "z_order": [
+    "far_arm",
+    "legs",
+    "torso",
+    "head",
+    "near_arm_front_law",
+    "swap_library_top"
+   ],
+   "pieces": [
+    "pieces/yaw3-04-3q-back-right_pitch+30-head.png",
+    "pieces/yaw3-04-3q-back-right_pitch+30-torso.png",
+    "pieces/yaw3-04-3q-back-right_pitch+30-legs.png"
+   ],
+   "gp": "gp/yaw3-04-3q-back-right_pitch+30-gp.jpg"
+  },
+  {
+   "cell": "yaw4-05-back_pitch+30",
+   "yaw_index": 4,
+   "yaw": "05-back",
+   "pitch_deg": 30,
+   "file": "cells/yaw4-05-back_pitch+30.png",
+   "origin": "generated pitch sheet identity-locked, chroma-keyed, similarity normalized",
+   "scale": 4.117647058823529,
+   "alpha_bbox": [
+    191,
+    60,
+    809,
+    1460
+   ],
+   "green_residue_px": 5,
+   "gold_px": 74763,
+   "pivots": {
+    "nose": [
+     506.6,
+     411.7
+    ],
+    "eye_L": [
+     434.5,
+     375.2
+    ],
+    "eye_R": [
+     557.1,
+     378.5
+    ],
+    "ear_L": [
+     409.2,
+     411.7
+    ],
+    "ear_R": [
+     596.8,
+     408.4
+    ],
+    "shoulder_L": [
+     362.4,
+     555.9
+    ],
+    "shoulder_R": [
+     640.0,
+     552.6
+    ],
+    "elbow_L": [
+     315.5,
+     751.7
+    ],
+    "elbow_R": [
+     683.3,
+     751.7
+    ],
+    "wrist_L": [
+     315.5,
+     904.3
+    ],
+    "wrist_R": [
+     683.3,
+     910.9
+    ],
+    "hip_L": [
+     420.1,
+     887.7
+    ],
+    "hip_R": [
+     575.1,
+     897.7
+    ],
+    "knee_L": [
+     409.2,
+     1143.2
+    ],
+    "knee_R": [
+     589.6,
+     1143.2
+    ],
+    "ankle_L": [
+     391.2,
+     1392.0
+    ],
+    "ankle_R": [
+     607.6,
+     1395.3
+    ],
+    "foot_bigtoe_L": [
+     340.7,
+     1398.6
+    ],
+    "foot_smalltoe_L": [
+     322.7,
+     1401.9
+    ],
+    "heel_L": [
+     398.4,
+     1428.5
+    ],
+    "foot_bigtoe_R": [
+     650.9,
+     1392.0
+    ],
+    "foot_smalltoe_R": [
+     672.5,
+     1408.6
+    ],
+    "heel_R": [
+     600.4,
+     1428.5
+    ]
+   },
+   "pivot_source": "level pivots pitch-transformed estimate (DWPose not run: no cv2)",
+   "z_order": [
+    "far_arm",
+    "legs",
+    "torso",
+    "head",
+    "near_arm_front_law",
+    "swap_library_top"
+   ],
+   "pieces": [
+    "pieces/yaw4-05-back_pitch+30-head.png",
+    "pieces/yaw4-05-back_pitch+30-torso.png",
+    "pieces/yaw4-05-back_pitch+30-legs.png"
+   ],
+   "gp": "gp/yaw4-05-back_pitch+30-gp.jpg"
+  },
+  {
+   "cell": "yaw5-06-3q-back-left_pitch+30",
+   "yaw_index": 5,
+   "yaw": "06-3q-back-left",
+   "pitch_deg": 30,
+   "file": "cells/yaw5-06-3q-back-left_pitch+30.png",
+   "origin": "generated pitch sheet identity-locked, chroma-keyed, similarity normalized",
+   "scale": 4.117647058823529,
+   "alpha_bbox": [
+    247,
+    60,
+    753,
+    1460
+   ],
+   "green_residue_px": 5,
+   "gold_px": 58112,
+   "pivots": {
+    "nose": [
+     381.1,
+     430.6
+    ],
+    "eye_L": [
+     402.7,
+     407.4
+    ],
+    "eye_R": [
+     406.3,
+     404.1
+    ],
+    "ear_L": [
+     449.4,
+     430.6
+    ],
+    "ear_R": [
+     514.1,
+     424.0
+    ],
+    "shoulder_L": [
+     409.9,
+     537.8
+    ],
+    "shoulder_R": [
+     614.7,
+     544.4
+    ],
+    "elbow_L": [
+     377.5,
+     749.4
+    ],
+    "elbow_R": [
+     647.1,
+     742.8
+    ],
+    "wrist_L": [
+     345.2,
+     914.7
+    ],
+    "wrist_R": [
+     614.7,
+     901.5
+    ],
+    "hip_L": [
+     445.8,
+     901.5
+    ],
+    "hip_R": [
+     575.2,
+     898.2
+    ],
+    "knee_L": [
+     445.8,
+     1142.9
+    ],
+    "knee_R": [
+     578.8,
+     1136.3
+    ],
+    "ankle_L": [
+     453.0,
+     1380.9
+    ],
+    "ankle_R": [
+     603.9,
+     1367.7
+    ],
+    "foot_bigtoe_L": [
+     320.0,
+     1417.3
+    ],
+    "foot_smalltoe_L": [
+     345.2,
+     1427.2
+    ],
+    "heel_L": [
+     478.2,
+     1423.9
+    ],
+    "foot_bigtoe_R": [
+     521.3,
+     1374.3
+    ],
+    "foot_smalltoe_R": [
+     542.9,
+     1367.7
+    ],
+    "heel_R": [
+     618.3,
+     1404.1
+    ]
+   },
+   "pivot_source": "level pivots pitch-transformed estimate (DWPose not run: no cv2)",
+   "z_order": [
+    "far_arm",
+    "legs",
+    "torso",
+    "head",
+    "near_arm_front_law",
+    "swap_library_top"
+   ],
+   "pieces": [
+    "pieces/yaw5-06-3q-back-left_pitch+30-head.png",
+    "pieces/yaw5-06-3q-back-left_pitch+30-torso.png",
+    "pieces/yaw5-06-3q-back-left_pitch+30-legs.png"
+   ],
+   "gp": "gp/yaw5-06-3q-back-left_pitch+30-gp.jpg"
+  },
+  {
+   "cell": "yaw6-07-side-left_pitch+30",
+   "yaw_index": 6,
+   "yaw": "07-side-left",
+   "pitch_deg": 30,
+   "file": "cells/yaw6-07-side-left_pitch+30.png",
+   "origin": "generated pitch sheet identity-locked, chroma-keyed, similarity normalized",
+   "scale": 4.093567251461988,
+   "alpha_bbox": [
+    309,
+    60,
+    690,
+    1460
+   ],
+   "green_residue_px": 6,
+   "gold_px": 37392,
+   "pivots": {
+    "nose": [
+     377.7,
+     442.1
+    ],
+    "eye_L": [
+     401.8,
+     419.9
+    ],
+    "eye_R": [
+     391.5,
+     416.7
+    ],
+    "ear_L": [
+     477.7,
+     429.4
+    ],
+    "ear_R": [
+     453.6,
+     429.4
+    ],
+    "shoulder_L": [
+     526.0,
+     540.9
+    ],
+    "shoulder_R": [
+     446.7,
+     534.6
+    ],
+    "elbow_L": [
+     529.5,
+     740.8
+    ],
+    "elbow_R": [
+     450.1,
+     731.3
+    ],
+    "wrist_L": [
+     488.1,
+     905.8
+    ],
+    "wrist_R": [
+     443.2,
+     890.0
+    ],
+    "hip_L": [
+     484.6,
+     899.4
+    ],
+    "hip_R": [
+     443.2,
+     896.3
+    ],
+    "knee_L": [
+     501.9,
+     1137.4
+    ],
+    "knee_R": [
+     467.4,
+     1134.3
+    ],
+    "ankle_L": [
+     526.0,
+     1375.5
+    ],
+    "ankle_R": [
+     481.2,
+     1353.3
+    ],
+    "foot_bigtoe_L": [
+     384.6,
+     1426.2
+    ],
+    "foot_smalltoe_L": [
+     422.5,
+     1438.9
+    ],
+    "heel_L": [
+     553.6,
+     1413.5
+    ],
+    "foot_bigtoe_R": [
+     360.4,
+     1397.7
+    ],
+    "foot_smalltoe_R": [
+     374.2,
+     1381.8
+    ],
+    "heel_R": [
+     491.5,
+     1385.0
+    ]
+   },
+   "pivot_source": "level pivots pitch-transformed estimate (DWPose not run: no cv2)",
+   "z_order": [
+    "far_arm",
+    "legs",
+    "torso",
+    "head",
+    "near_arm_front_law",
+    "swap_library_top"
+   ],
+   "pieces": [
+    "pieces/yaw6-07-side-left_pitch+30-head.png",
+    "pieces/yaw6-07-side-left_pitch+30-torso.png",
+    "pieces/yaw6-07-side-left_pitch+30-legs.png"
+   ],
+   "gp": "gp/yaw6-07-side-left_pitch+30-gp.jpg"
+  },
+  {
+   "cell": "yaw7-08-3q-front-left_pitch+30",
+   "yaw_index": 7,
+   "yaw": "08-3q-front-left",
+   "pitch_deg": 30,
+   "file": "cells/yaw7-08-3q-front-left_pitch+30.png",
+   "origin": "generated pitch sheet identity-locked, chroma-keyed, similarity normalized",
+   "scale": 4.093567251461988,
+   "alpha_bbox": [
+    230,
+    60,
+    770,
+    1460
+   ],
+   "green_residue_px": 9,
+   "gold_px": 50340,
+   "pivots": {
+    "nose": [
+     555.7,
+     450.2
+    ],
+    "eye_L": [
+     572.9,
+     424.8
+    ],
+    "eye_R": [
+     521.2,
+     424.8
+    ],
+    "ear_L": [
+     590.1,
+     434.4
+    ],
+    "ear_R": [
+     459.2,
+     434.4
+    ],
+    "shoulder_L": [
+     628.1,
+     558.4
+    ],
+    "shoulder_R": [
+     373.0,
+     542.5
+    ],
+    "elbow_L": [
+     666.0,
+     729.6
+    ],
+    "elbow_R": [
+     321.3,
+     729.6
+    ],
+    "wrist_L": [
+     690.1,
+     884.9
+    ],
+    "wrist_R": [
+     335.1,
+     891.3
+    ],
+    "hip_L": [
+     600.5,
+     878.7
+    ],
+    "hip_R": [
+     466.1,
+     878.7
+    ],
+    "knee_L": [
+     593.6,
+     1122.7
+    ],
+    "knee_R": [
+     428.2,
+     1132.3
+    ],
+    "ankle_L": [
+     586.7,
+     1347.9
+    ],
+    "ankle_R": [
+     393.7,
+     1357.4
+    ],
+    "foot_bigtoe_L": [
+     710.8,
+     1408.1
+    ],
+    "foot_smalltoe_L": [
+     707.3,
+     1392.3
+    ],
+    "heel_L": [
+     555.7,
+     1382.7
+    ],
+    "foot_bigtoe_R": [
+     448.8,
+     1439.9
+    ],
+    "foot_smalltoe_R": [
+     400.6,
+     1436.6
+    ],
+    "heel_R": [
+     373.0,
+     1382.7
+    ]
+   },
+   "pivot_source": "level pivots pitch-transformed estimate (DWPose not run: no cv2)",
+   "z_order": [
+    "far_arm",
+    "legs",
+    "torso",
+    "head",
+    "near_arm_front_law",
+    "swap_library_top"
+   ],
+   "pieces": [
+    "pieces/yaw7-08-3q-front-left_pitch+30-head.png",
+    "pieces/yaw7-08-3q-front-left_pitch+30-torso.png",
+    "pieces/yaw7-08-3q-front-left_pitch+30-legs.png"
+   ],
+   "gp": "gp/yaw7-08-3q-front-left_pitch+30-gp.jpg"
+  },
+  {
+   "cell": "yaw0-01-front_pitch+0",
+   "yaw_index": 0,
+   "yaw": "01-front",
+   "pitch_deg": 0,
+   "file": "cells/yaw0-01-front_pitch+0.png",
+   "origin": "existing/generated cell verified on disk",
+   "scale": null,
+   "alpha_bbox": [
+    233,
+    58,
+    756,
+    1465
+   ],
+   "green_residue_px": 0,
+   "gold_px": 37953,
+   "pivots": {
+    "nose": [
+     478.2,
+     341.9
+    ],
+    "eye_L": [
+     512.8,
+     310.7
+    ],
+    "eye_R": [
+     450.5,
+     314.2
+    ],
+    "ear_L": [
+     557.8,
+     317.6
+    ],
+    "ear_R": [
+     415.9,
+     317.6
+    ],
+    "shoulder_L": [
+     633.9,
+     463.0
+    ],
+    "shoulder_R": [
+     353.6,
+     480.3
+    ],
+    "elbow_L": [
+     699.7,
+     667.2
+    ],
+    "elbow_R": [
+     305.1,
+     663.7
+    ],
+    "wrist_L": [
+     689.3,
+     850.6
+    ],
+    "wrist_R": [
+     270.5,
+     843.7
+    ],
+    "hip_L": [
+     550.8,
+     847.1
+    ],
+    "hip_R": [
+     398.6,
+     843.7
+    ],
+    "knee_L": [
+     602.7,
+     1113.6
+    ],
+    "knee_R": [
+     398.6,
+     1106.7
+    ],
+    "ankle_L": [
+     633.9,
+     1352.4
+    ],
+    "ankle_R": [
+     402.0,
+     1345.5
+    ],
+    "foot_bigtoe_L": [
+     665.0,
+     1435.5
+    ],
+    "foot_smalltoe_L": [
+     699.7,
+     1418.2
+    ],
+    "heel_L": [
+     616.6,
+     1387.0
+    ],
+    "foot_bigtoe_R": [
+     280.9,
+     1407.8
+    ],
+    "foot_smalltoe_R": [
+     284.4,
+     1387.0
+    ],
+    "heel_R": [
+     429.7,
+     1387.0
+    ]
+   },
+   "pivot_source": "level manifest measured",
+   "z_order": [
+    "far_arm",
+    "legs",
+    "torso",
+    "head",
+    "near_arm_front_law",
+    "swap_library_top"
+   ],
+   "pieces": [
+    "pieces/yaw0-01-front_pitch+0-head.png",
+    "pieces/yaw0-01-front_pitch+0-torso.png",
+    "pieces/yaw0-01-front_pitch+0-legs.png"
+   ],
+   "gp": "gp/yaw0-01-front_pitch+0-gp.jpg"
+  },
+  {
+   "cell": "yaw1-02-3q-front-right_pitch+0",
+   "yaw_index": 1,
+   "yaw": "02-3q-front-right",
+   "pitch_deg": 0,
+   "file": "cells/yaw1-02-3q-front-right_pitch+0.png",
+   "origin": "existing/generated cell verified on disk",
+   "scale": null,
+   "alpha_bbox": [
+    257,
+    58,
+    734,
+    1463
+   ],
+   "green_residue_px": 0,
+   "gold_px": 36437,
+   "pivots": {
+    "nose": [
+     448.9,
+     337.3
+    ],
+    "eye_L": [
+     480.0,
+     309.7
+    ],
+    "eye_R": [
+     428.2,
+     309.7
+    ],
+    "ear_L": [
+     542.1,
+     320.1
+    ],
+    "ear_R": [
+     414.4,
+     323.5
+    ],
+    "shoulder_L": [
+     624.9,
+     468.5
+    ],
+    "shoulder_R": [
+     369.5,
+     478.8
+    ],
+    "elbow_L": [
+     676.7,
+     672.1
+    ],
+    "elbow_R": [
+     331.6,
+     665.2
+    ],
+    "wrist_L": [
+     659.4,
+     844.6
+    ],
+    "wrist_R": [
+     307.4,
+     830.8
+    ],
+    "hip_L": [
+     531.7,
+     848.1
+    ],
+    "hip_R": [
+     393.7,
+     841.2
+    ],
+    "knee_L": [
+     576.6,
+     1106.9
+    ],
+    "knee_R": [
+     404.0,
+     1100.0
+    ],
+    "ankle_L": [
+     607.7,
+     1348.5
+    ],
+    "ankle_R": [
+     410.9,
+     1334.6
+    ],
+    "foot_bigtoe_L": [
+     555.9,
+     1434.7
+    ],
+    "foot_smalltoe_L": [
+     600.8,
+     1434.7
+    ],
+    "heel_L": [
+     628.4,
+     1379.5
+    ],
+    "foot_bigtoe_R": [
+     286.7,
+     1400.2
+    ],
+    "foot_smalltoe_R": [
+     297.1,
+     1379.5
+    ],
+    "heel_R": [
+     435.1,
+     1369.2
+    ]
+   },
+   "pivot_source": "level manifest measured",
+   "z_order": [
+    "far_arm",
+    "legs",
+    "torso",
+    "head",
+    "near_arm_front_law",
+    "swap_library_top"
+   ],
+   "pieces": [
+    "pieces/yaw1-02-3q-front-right_pitch+0-head.png",
+    "pieces/yaw1-02-3q-front-right_pitch+0-torso.png",
+    "pieces/yaw1-02-3q-front-right_pitch+0-legs.png"
+   ],
+   "gp": "gp/yaw1-02-3q-front-right_pitch+0-gp.jpg"
+  },
+  {
+   "cell": "yaw2-03-side-right_pitch+0",
+   "yaw_index": 2,
+   "yaw": "03-side-right",
+   "pitch_deg": 0,
+   "file": "cells/yaw2-03-side-right_pitch+0.png",
+   "origin": "existing/generated cell verified on disk",
+   "scale": null,
+   "alpha_bbox": [
+    342,
+    58,
+    656,
+    1463
+   ],
+   "green_residue_px": 0,
+   "gold_px": 28009,
+   "pivots": {
+    "nose": [
+     623.6,
+     328.4
+    ],
+    "eye_L": [
+     610.0,
+     301.3
+    ],
+    "eye_R": [
+     599.9,
+     301.3
+    ],
+    "ear_L": [
+     549.1,
+     318.2
+    ],
+    "ear_R": [
+     522.0,
+     311.4
+    ],
+    "shoulder_L": [
+     552.5,
+     463.9
+    ],
+    "shoulder_R": [
+     467.8,
+     470.7
+    ],
+    "elbow_L": [
+     552.5,
+     667.2
+    ],
+    "elbow_R": [
+     467.8,
+     684.1
+    ],
+    "wrist_L": [
+     566.0,
+     833.1
+    ],
+    "wrist_R": [
+     515.2,
+     856.9
+    ],
+    "hip_L": [
+     562.6,
+     850.1
+    ],
+    "hip_R": [
+     508.4,
+     843.3
+    ],
+    "knee_L": [
+     542.3,
+     1104.2
+    ],
+    "knee_R": [
+     498.2,
+     1107.5
+    ],
+    "ankle_L": [
+     522.0,
+     1341.3
+    ],
+    "ankle_R": [
+     471.1,
+     1365.0
+    ],
+    "foot_bigtoe_L": [
+     640.5,
+     1388.7
+    ],
+    "foot_smalltoe_L": [
+     623.6,
+     1371.8
+    ],
+    "heel_L": [
+     501.6,
+     1371.8
+    ],
+    "foot_bigtoe_R": [
+     613.4,
+     1422.6
+    ],
+    "foot_smalltoe_R": [
+     572.8,
+     1432.8
+    ],
+    "heel_R": [
+     440.7,
+     1405.7
+    ]
+   },
+   "pivot_source": "level manifest measured",
+   "z_order": [
+    "far_arm",
+    "legs",
+    "torso",
+    "head",
+    "near_arm_front_law",
+    "swap_library_top"
+   ],
+   "pieces": [
+    "pieces/yaw2-03-side-right_pitch+0-head.png",
+    "pieces/yaw2-03-side-right_pitch+0-torso.png",
+    "pieces/yaw2-03-side-right_pitch+0-legs.png"
+   ],
+   "gp": "gp/yaw2-03-side-right_pitch+0-gp.jpg"
+  },
+  {
+   "cell": "yaw3-04-3q-back-right_pitch+0",
+   "yaw_index": 3,
+   "yaw": "04-3q-back-right",
+   "pitch_deg": 0,
+   "file": "cells/yaw3-04-3q-back-right_pitch+0.png",
+   "origin": "existing/generated cell verified on disk",
+   "scale": null,
+   "alpha_bbox": [
+    314,
+    58,
+    705,
+    1463
+   ],
+   "green_residue_px": 0,
+   "gold_px": 43357,
+   "pivots": {
+    "nose": [
+     617.3,
+     319.4
+    ],
+    "eye_L": [
+     600.4,
+     285.6
+    ],
+    "eye_R": [
+     600.4,
+     288.9
+    ],
+    "ear_L": [
+     461.8,
+     302.5
+    ],
+    "ear_R": [
+     553.1,
+     302.5
+    ],
+    "shoulder_L": [
+     384.0,
+     461.4
+    ],
+    "shoulder_R": [
+     586.9,
+     458.0
+    ],
+    "elbow_L": [
+     350.2,
+     677.8
+    ],
+    "elbow_R": [
+     617.3,
+     677.8
+    ],
+    "wrist_L": [
+     380.6,
+     850.2
+    ],
+    "wrist_R": [
+     661.3,
+     860.4
+    ],
+    "hip_L": [
+     431.3,
+     843.5
+    ],
+    "hip_R": [
+     553.1,
+     843.5
+    ],
+    "knee_L": [
+     421.2,
+     1107.2
+    ],
+    "knee_R": [
+     553.1,
+     1117.4
+    ],
+    "ankle_L": [
+     394.2,
+     1357.4
+    ],
+    "ankle_R": [
+     549.7,
+     1381.1
+    ],
+    "foot_bigtoe_L": [
+     488.8,
+     1367.6
+    ],
+    "foot_smalltoe_L": [
+     465.2,
+     1354.0
+    ],
+    "heel_L": [
+     377.2,
+     1401.4
+    ],
+    "foot_bigtoe_R": [
+     684.9,
+     1408.1
+    ],
+    "foot_smalltoe_R": [
+     664.7,
+     1421.7
+    ],
+    "heel_R": [
+     526.0,
+     1418.3
+    ]
+   },
+   "pivot_source": "level manifest measured",
+   "z_order": [
+    "far_arm",
+    "legs",
+    "torso",
+    "head",
+    "near_arm_front_law",
+    "swap_library_top"
+   ],
+   "pieces": [
+    "pieces/yaw3-04-3q-back-right_pitch+0-head.png",
+    "pieces/yaw3-04-3q-back-right_pitch+0-torso.png",
+    "pieces/yaw3-04-3q-back-right_pitch+0-legs.png"
+   ],
+   "gp": "gp/yaw3-04-3q-back-right_pitch+0-gp.jpg"
+  },
+  {
+   "cell": "yaw4-05-back_pitch+0",
+   "yaw_index": 4,
+   "yaw": "05-back",
+   "pitch_deg": 0,
+   "file": "cells/yaw4-05-back_pitch+0.png",
+   "origin": "existing/generated cell verified on disk",
+   "scale": null,
+   "alpha_bbox": [
+    270,
+    58,
+    732,
+    1463
+   ],
+   "green_residue_px": 0,
+   "gold_px": 60365,
+   "pivots": {
+    "nose": [
+     506.6,
+     293.4
+    ],
+    "eye_L": [
+     434.5,
+     253.7
+    ],
+    "eye_R": [
+     557.1,
+     257.3
+    ],
+    "ear_L": [
+     409.2,
+     293.4
+    ],
+    "ear_R": [
+     596.8,
+     289.8
+    ],
+    "shoulder_L": [
+     362.4,
+     477.3
+    ],
+    "shoulder_R": [
+     640.0,
+     473.7
+    ],
+    "elbow_L": [
+     315.5,
+     690.1
+    ],
+    "elbow_R": [
+     683.3,
+     690.1
+    ],
+    "wrist_L": [
+     315.5,
+     856.0
+    ],
+    "wrist_R": [
+     683.3,
+     863.2
+    ],
+    "hip_L": [
+     420.1,
+     837.9
+    ],
+    "hip_R": [
+     575.1,
+     848.8
+    ],
+    "knee_L": [
+     409.2,
+     1115.6
+    ],
+    "knee_R": [
+     589.6,
+     1115.6
+    ],
+    "ankle_L": [
+     391.2,
+     1386.1
+    ],
+    "ankle_R": [
+     607.6,
+     1389.7
+    ],
+    "foot_bigtoe_L": [
+     340.7,
+     1393.3
+    ],
+    "foot_smalltoe_L": [
+     322.7,
+     1396.9
+    ],
+    "heel_L": [
+     398.4,
+     1425.8
+    ],
+    "foot_bigtoe_R": [
+     650.9,
+     1386.1
+    ],
+    "foot_smalltoe_R": [
+     672.5,
+     1404.1
+    ],
+    "heel_R": [
+     600.4,
+     1425.8
+    ]
+   },
+   "pivot_source": "level manifest measured",
+   "z_order": [
+    "far_arm",
+    "legs",
+    "torso",
+    "head",
+    "near_arm_front_law",
+    "swap_library_top"
+   ],
+   "pieces": [
+    "pieces/yaw4-05-back_pitch+0-head.png",
+    "pieces/yaw4-05-back_pitch+0-torso.png",
+    "pieces/yaw4-05-back_pitch+0-legs.png"
+   ],
+   "gp": "gp/yaw4-05-back_pitch+0-gp.jpg"
+  },
+  {
+   "cell": "yaw5-06-3q-back-left_pitch+0",
+   "yaw_index": 5,
+   "yaw": "06-3q-back-left",
+   "pitch_deg": 0,
+   "file": "cells/yaw5-06-3q-back-left_pitch+0.png",
+   "origin": "existing/generated cell verified on disk",
+   "scale": null,
+   "alpha_bbox": [
+    296,
+    58,
+    687,
+    1463
+   ],
+   "green_residue_px": 0,
+   "gold_px": 43357,
+   "pivots": {
+    "nose": [
+     381.1,
+     313.9
+    ],
+    "eye_L": [
+     402.7,
+     288.7
+    ],
+    "eye_R": [
+     406.3,
+     285.1
+    ],
+    "ear_L": [
+     449.4,
+     313.9
+    ],
+    "ear_R": [
+     514.1,
+     306.7
+    ],
+    "shoulder_L": [
+     409.9,
+     457.6
+    ],
+    "shoulder_R": [
+     614.7,
+     464.8
+    ],
+    "elbow_L": [
+     377.5,
+     687.6
+    ],
+    "elbow_R": [
+     647.1,
+     680.4
+    ],
+    "wrist_L": [
+     345.2,
+     867.3
+    ],
+    "wrist_R": [
+     614.7,
+     852.9
+    ],
+    "hip_L": [
+     445.8,
+     852.9
+    ],
+    "hip_R": [
+     575.2,
+     849.3
+    ],
+    "knee_L": [
+     445.8,
+     1115.3
+    ],
+    "knee_R": [
+     578.8,
+     1108.1
+    ],
+    "ankle_L": [
+     453.0,
+     1374.0
+    ],
+    "ankle_R": [
+     603.9,
+     1359.7
+    ],
+    "foot_bigtoe_L": [
+     320.0,
+     1413.6
+    ],
+    "foot_smalltoe_L": [
+     345.2,
+     1424.4
+    ],
+    "heel_L": [
+     478.2,
+     1420.8
+    ],
+    "foot_bigtoe_R": [
+     521.3,
+     1366.9
+    ],
+    "foot_smalltoe_R": [
+     542.9,
+     1359.7
+    ],
+    "heel_R": [
+     618.3,
+     1399.2
+    ]
+   },
+   "pivot_source": "level manifest measured",
+   "z_order": [
+    "far_arm",
+    "legs",
+    "torso",
+    "head",
+    "near_arm_front_law",
+    "swap_library_top"
+   ],
+   "pieces": [
+    "pieces/yaw5-06-3q-back-left_pitch+0-head.png",
+    "pieces/yaw5-06-3q-back-left_pitch+0-torso.png",
+    "pieces/yaw5-06-3q-back-left_pitch+0-legs.png"
+   ],
+   "gp": "gp/yaw5-06-3q-back-left_pitch+0-gp.jpg"
+  },
+  {
+   "cell": "yaw6-07-side-left_pitch+0",
+   "yaw_index": 6,
+   "yaw": "07-side-left",
+   "pitch_deg": 0,
+   "file": "cells/yaw6-07-side-left_pitch+0.png",
+   "origin": "existing/generated cell verified on disk",
+   "scale": null,
+   "alpha_bbox": [
+    345,
+    58,
+    659,
+    1463
+   ],
+   "green_residue_px": 0,
+   "gold_px": 28009,
+   "pivots": {
+    "nose": [
+     377.7,
+     326.4
+    ],
+    "eye_L": [
+     401.8,
+     302.3
+    ],
+    "eye_R": [
+     391.5,
+     298.8
+    ],
+    "ear_L": [
+     477.7,
+     312.6
+    ],
+    "ear_R": [
+     453.6,
+     312.6
+    ],
+    "shoulder_L": [
+     526.0,
+     461.0
+    ],
+    "shoulder_R": [
+     446.7,
+     454.1
+    ],
+    "elbow_L": [
+     529.5,
+     678.3
+    ],
+    "elbow_R": [
+     450.1,
+     667.9
+    ],
+    "wrist_L": [
+     488.1,
+     857.6
+    ],
+    "wrist_R": [
+     443.2,
+     840.4
+    ],
+    "hip_L": [
+     484.6,
+     850.7
+    ],
+    "hip_R": [
+     443.2,
+     847.3
+    ],
+    "knee_L": [
+     501.9,
+     1109.4
+    ],
+    "knee_R": [
+     467.4,
+     1106.0
+    ],
+    "ankle_L": [
+     526.0,
+     1368.1
+    ],
+    "ankle_R": [
+     481.2,
+     1344.0
+    ],
+    "foot_bigtoe_L": [
+     384.6,
+     1423.3
+    ],
+    "foot_smalltoe_L": [
+     422.5,
+     1437.1
+    ],
+    "heel_L": [
+     553.6,
+     1409.5
+    ],
+    "foot_bigtoe_R": [
+     360.4,
+     1392.3
+    ],
+    "foot_smalltoe_R": [
+     374.2,
+     1375.0
+    ],
+    "heel_R": [
+     491.5,
+     1378.5
+    ]
+   },
+   "pivot_source": "level manifest measured",
+   "z_order": [
+    "far_arm",
+    "legs",
+    "torso",
+    "head",
+    "near_arm_front_law",
+    "swap_library_top"
+   ],
+   "pieces": [
+    "pieces/yaw6-07-side-left_pitch+0-head.png",
+    "pieces/yaw6-07-side-left_pitch+0-torso.png",
+    "pieces/yaw6-07-side-left_pitch+0-legs.png"
+   ],
+   "gp": "gp/yaw6-07-side-left_pitch+0-gp.jpg"
+  },
+  {
+   "cell": "yaw7-08-3q-front-left_pitch+0",
+   "yaw_index": 7,
+   "yaw": "08-3q-front-left",
+   "pitch_deg": 0,
+   "file": "cells/yaw7-08-3q-front-left_pitch+0.png",
+   "origin": "existing/generated cell verified on disk",
+   "scale": null,
+   "alpha_bbox": [
+    267,
+    58,
+    744,
+    1463
+   ],
+   "green_residue_px": 0,
+   "gold_px": 36437,
+   "pivots": {
+    "nose": [
+     555.7,
+     335.2
+    ],
+    "eye_L": [
+     572.9,
+     307.6
+    ],
+    "eye_R": [
+     521.2,
+     307.6
+    ],
+    "ear_L": [
+     590.1,
+     318.0
+    ],
+    "ear_R": [
+     459.2,
+     318.0
+    ],
+    "shoulder_L": [
+     628.1,
+     480.0
+    ],
+    "shoulder_R": [
+     373.0,
+     462.7
+    ],
+    "elbow_L": [
+     666.0,
+     666.1
+    ],
+    "elbow_R": [
+     321.3,
+     666.1
+    ],
+    "wrist_L": [
+     690.1,
+     834.9
+    ],
+    "wrist_R": [
+     335.1,
+     841.8
+    ],
+    "hip_L": [
+     600.5,
+     828.1
+    ],
+    "hip_R": [
+     466.1,
+     828.1
+    ],
+    "knee_L": [
+     593.6,
+     1093.4
+    ],
+    "knee_R": [
+     428.2,
+     1103.8
+    ],
+    "ankle_L": [
+     586.7,
+     1338.1
+    ],
+    "ankle_R": [
+     393.7,
+     1348.5
+    ],
+    "foot_bigtoe_L": [
+     710.8,
+     1403.6
+    ],
+    "foot_smalltoe_L": [
+     707.3,
+     1386.4
+    ],
+    "heel_L": [
+     555.7,
+     1376.0
+    ],
+    "foot_bigtoe_R": [
+     448.8,
+     1438.1
+    ],
+    "foot_smalltoe_R": [
+     400.6,
+     1434.6
+    ],
+    "heel_R": [
+     373.0,
+     1376.0
+    ]
+   },
+   "pivot_source": "level manifest measured",
+   "z_order": [
+    "far_arm",
+    "legs",
+    "torso",
+    "head",
+    "near_arm_front_law",
+    "swap_library_top"
+   ],
+   "pieces": [
+    "pieces/yaw7-08-3q-front-left_pitch+0-head.png",
+    "pieces/yaw7-08-3q-front-left_pitch+0-torso.png",
+    "pieces/yaw7-08-3q-front-left_pitch+0-legs.png"
+   ],
+   "gp": "gp/yaw7-08-3q-front-left_pitch+0-gp.jpg"
+  },
+  {
+   "cell": "yaw0-01-front_pitch-30",
+   "yaw_index": 0,
+   "yaw": "01-front",
+   "pitch_deg": -30,
+   "file": "cells/yaw0-01-front_pitch-30.png",
+   "origin": "generated pitch sheet identity-locked, chroma-keyed, similarity normalized",
+   "scale": 3.888888888888889,
+   "alpha_bbox": [
+    101,
+    60,
+    898,
+    1460
+   ],
+   "green_residue_px": 13,
+   "gold_px": 39784,
+   "pivots": {
+    "nose": [
+     478.2,
+     305.5
+    ],
+    "eye_L": [
+     512.8,
+     273.7
+    ],
+    "eye_R": [
+     450.5,
+     277.3
+    ],
+    "ear_L": [
+     557.8,
+     280.8
+    ],
+    "ear_R": [
+     415.9,
+     280.8
+    ],
+    "shoulder_L": [
+     633.9,
+     443.1
+    ],
+    "shoulder_R": [
+     353.6,
+     460.7
+    ],
+    "elbow_L": [
+     699.7,
+     651.3
+    ],
+    "elbow_R": [
+     305.1,
+     647.8
+    ],
+    "wrist_L": [
+     689.3,
+     838.4
+    ],
+    "wrist_R": [
+     270.5,
+     831.4
+    ],
+    "hip_L": [
+     550.8,
+     834.8
+    ],
+    "hip_R": [
+     398.6,
+     831.4
+    ],
+    "knee_L": [
+     602.7,
+     1106.7
+    ],
+    "knee_R": [
+     398.6,
+     1099.6
+    ],
+    "ankle_L": [
+     633.9,
+     1350.2
+    ],
+    "ankle_R": [
+     402.0,
+     1343.2
+    ],
+    "foot_bigtoe_L": [
+     665.0,
+     1435.0
+    ],
+    "foot_smalltoe_L": [
+     699.7,
+     1417.4
+    ],
+    "heel_L": [
+     616.6,
+     1385.5
+    ],
+    "foot_bigtoe_R": [
+     280.9,
+     1406.8
+    ],
+    "foot_smalltoe_R": [
+     284.4,
+     1385.5
+    ],
+    "heel_R": [
+     429.7,
+     1385.5
+    ]
+   },
+   "pivot_source": "level pivots pitch-transformed estimate (DWPose not run: no cv2)",
+   "z_order": [
+    "far_arm",
+    "legs",
+    "torso",
+    "head",
+    "near_arm_front_law",
+    "swap_library_top"
+   ],
+   "pieces": [
+    "pieces/yaw0-01-front_pitch-30-head.png",
+    "pieces/yaw0-01-front_pitch-30-torso.png",
+    "pieces/yaw0-01-front_pitch-30-legs.png"
+   ],
+   "gp": "gp/yaw0-01-front_pitch-30-gp.jpg"
+  },
+  {
+   "cell": "yaw1-02-3q-front-right_pitch-30",
+   "yaw_index": 1,
+   "yaw": "02-3q-front-right",
+   "pitch_deg": -30,
+   "file": "cells/yaw1-02-3q-front-right_pitch-30.png",
+   "origin": "generated pitch sheet identity-locked, chroma-keyed, similarity normalized",
+   "scale": 3.910614525139665,
+   "alpha_bbox": [
+    191,
+    60,
+    809,
+    1460
+   ],
+   "green_residue_px": 15,
+   "gold_px": 38049,
+   "pivots": {
+    "nose": [
+     448.9,
+     300.8
+    ],
+    "eye_L": [
+     480.0,
+     272.7
+    ],
+    "eye_R": [
+     428.2,
+     272.7
+    ],
+    "ear_L": [
+     542.1,
+     283.3
+    ],
+    "ear_R": [
+     414.4,
+     286.8
+    ],
+    "shoulder_L": [
+     624.9,
+     448.7
+    ],
+    "shoulder_R": [
+     369.5,
+     459.2
+    ],
+    "elbow_L": [
+     676.7,
+     656.3
+    ],
+    "elbow_R": [
+     331.6,
+     649.3
+    ],
+    "wrist_L": [
+     659.4,
+     832.3
+    ],
+    "wrist_R": [
+     307.4,
+     818.2
+    ],
+    "hip_L": [
+     531.7,
+     835.9
+    ],
+    "hip_R": [
+     393.7,
+     828.8
+    ],
+    "knee_L": [
+     576.6,
+     1099.8
+    ],
+    "knee_R": [
+     404.0,
+     1092.8
+    ],
+    "ankle_L": [
+     607.7,
+     1346.3
+    ],
+    "ankle_R": [
+     410.9,
+     1332.1
+    ],
+    "foot_bigtoe_L": [
+     555.9,
+     1434.2
+    ],
+    "foot_smalltoe_L": [
+     600.8,
+     1434.2
+    ],
+    "heel_L": [
+     628.4,
+     1377.9
+    ],
+    "foot_bigtoe_R": [
+     286.7,
+     1399.0
+    ],
+    "foot_smalltoe_R": [
+     297.1,
+     1377.9
+    ],
+    "heel_R": [
+     435.1,
+     1367.4
+    ]
+   },
+   "pivot_source": "level pivots pitch-transformed estimate (DWPose not run: no cv2)",
+   "z_order": [
+    "far_arm",
+    "legs",
+    "torso",
+    "head",
+    "near_arm_front_law",
+    "swap_library_top"
+   ],
+   "pieces": [
+    "pieces/yaw1-02-3q-front-right_pitch-30-head.png",
+    "pieces/yaw1-02-3q-front-right_pitch-30-torso.png",
+    "pieces/yaw1-02-3q-front-right_pitch-30-legs.png"
+   ],
+   "gp": "gp/yaw1-02-3q-front-right_pitch-30-gp.jpg"
+  },
+  {
+   "cell": "yaw2-03-side-right_pitch-30",
+   "yaw_index": 2,
+   "yaw": "03-side-right",
+   "pitch_deg": -30,
+   "file": "cells/yaw2-03-side-right_pitch-30.png",
+   "origin": "generated pitch sheet identity-locked, chroma-keyed, similarity normalized",
+   "scale": 3.888888888888889,
+   "alpha_bbox": [
+    183,
+    60,
+    817,
+    1460
+   ],
+   "green_residue_px": 12,
+   "gold_px": 35214,
+   "pivots": {
+    "nose": [
+     623.6,
+     291.8
+    ],
+    "eye_L": [
+     610.0,
+     264.1
+    ],
+    "eye_R": [
+     599.9,
+     264.1
+    ],
+    "ear_L": [
+     549.1,
+     281.4
+    ],
+    "ear_R": [
+     522.0,
+     274.4
+    ],
+    "shoulder_L": [
+     552.5,
+     444.0
+    ],
+    "shoulder_R": [
+     467.8,
+     450.9
+    ],
+    "elbow_L": [
+     552.5,
+     651.3
+    ],
+    "elbow_R": [
+     467.8,
+     668.6
+    ],
+    "wrist_L": [
+     566.0,
+     820.6
+    ],
+    "wrist_R": [
+     515.2,
+     844.8
+    ],
+    "hip_L": [
+     562.6,
+     837.9
+    ],
+    "hip_R": [
+     508.4,
+     831.0
+    ],
+    "knee_L": [
+     542.3,
+     1097.1
+    ],
+    "knee_R": [
+     498.2,
+     1100.5
+    ],
+    "ankle_L": [
+     522.0,
+     1338.9
+    ],
+    "ankle_R": [
+     471.1,
+     1363.1
+    ],
+    "foot_bigtoe_L": [
+     640.5,
+     1387.3
+    ],
+    "foot_smalltoe_L": [
+     623.6,
+     1370.0
+    ],
+    "heel_L": [
+     501.6,
+     1370.0
+    ],
+    "foot_bigtoe_R": [
+     613.4,
+     1421.9
+    ],
+    "foot_smalltoe_R": [
+     572.8,
+     1432.3
+    ],
+    "heel_R": [
+     440.7,
+     1404.6
+    ]
+   },
+   "pivot_source": "level pivots pitch-transformed estimate (DWPose not run: no cv2)",
+   "z_order": [
+    "far_arm",
+    "legs",
+    "torso",
+    "head",
+    "near_arm_front_law",
+    "swap_library_top"
+   ],
+   "pieces": [
+    "pieces/yaw2-03-side-right_pitch-30-head.png",
+    "pieces/yaw2-03-side-right_pitch-30-torso.png",
+    "pieces/yaw2-03-side-right_pitch-30-legs.png"
+   ],
+   "gp": "gp/yaw2-03-side-right_pitch-30-gp.jpg"
+  },
+  {
+   "cell": "yaw3-04-3q-back-right_pitch-30",
+   "yaw_index": 3,
+   "yaw": "04-3q-back-right",
+   "pitch_deg": -30,
+   "file": "cells/yaw3-04-3q-back-right_pitch-30.png",
+   "origin": "generated pitch sheet identity-locked, chroma-keyed, similarity normalized",
+   "scale": 3.888888888888889,
+   "alpha_bbox": [
+    189,
+    60,
+    811,
+    1460
+   ],
+   "green_residue_px": 18,
+   "gold_px": 41361,
+   "pivots": {
+    "nose": [
+     617.3,
+     282.6
+    ],
+    "eye_L": [
+     600.4,
+     248.1
+    ],
+    "eye_R": [
+     600.4,
+     251.5
+    ],
+    "ear_L": [
+     461.8,
+     265.3
+    ],
+    "ear_R": [
+     553.1,
+     265.3
+    ],
+    "shoulder_L": [
+     384.0,
+     441.4
+    ],
+    "shoulder_R": [
+     586.9,
+     438.0
+    ],
+    "elbow_L": [
+     350.2,
+     662.2
+    ],
+    "elbow_R": [
+     617.3,
+     662.2
+    ],
+    "wrist_L": [
+     380.6,
+     838.0
+    ],
+    "wrist_R": [
+     661.3,
+     848.4
+    ],
+    "hip_L": [
+     431.3,
+     831.2
+    ],
+    "hip_R": [
+     553.1,
+     831.2
+    ],
+    "knee_L": [
+     421.2,
+     1100.1
+    ],
+    "knee_R": [
+     553.1,
+     1110.5
+    ],
+    "ankle_L": [
+     394.2,
+     1355.3
+    ],
+    "ankle_R": [
+     549.7,
+     1379.5
+    ],
+    "foot_bigtoe_L": [
+     488.8,
+     1365.8
+    ],
+    "foot_smalltoe_L": [
+     465.2,
+     1351.9
+    ],
+    "heel_L": [
+     377.2,
+     1400.2
+    ],
+    "foot_bigtoe_R": [
+     684.9,
+     1407.1
+    ],
+    "foot_smalltoe_R": [
+     664.7,
+     1420.9
+    ],
+    "heel_R": [
+     526.0,
+     1417.5
+    ]
+   },
+   "pivot_source": "level pivots pitch-transformed estimate (DWPose not run: no cv2)",
+   "z_order": [
+    "far_arm",
+    "legs",
+    "torso",
+    "head",
+    "near_arm_front_law",
+    "swap_library_top"
+   ],
+   "pieces": [
+    "pieces/yaw3-04-3q-back-right_pitch-30-head.png",
+    "pieces/yaw3-04-3q-back-right_pitch-30-torso.png",
+    "pieces/yaw3-04-3q-back-right_pitch-30-legs.png"
+   ],
+   "gp": "gp/yaw3-04-3q-back-right_pitch-30-gp.jpg"
+  },
+  {
+   "cell": "yaw4-05-back_pitch-30",
+   "yaw_index": 4,
+   "yaw": "05-back",
+   "pitch_deg": -30,
+   "file": "cells/yaw4-05-back_pitch-30.png",
+   "origin": "generated pitch sheet identity-locked, chroma-keyed, similarity normalized",
+   "scale": 3.888888888888889,
+   "alpha_bbox": [
+    216,
+    60,
+    784,
+    1460
+   ],
+   "green_residue_px": 15,
+   "gold_px": 52428,
+   "pivots": {
+    "nose": [
+     506.6,
+     256.1
+    ],
+    "eye_L": [
+     434.5,
+     215.6
+    ],
+    "eye_R": [
+     557.1,
+     219.2
+    ],
+    "ear_L": [
+     409.2,
+     256.1
+    ],
+    "ear_R": [
+     596.8,
+     252.4
+    ],
+    "shoulder_L": [
+     362.4,
+     457.6
+    ],
+    "shoulder_R": [
+     640.0,
+     454.0
+    ],
+    "elbow_L": [
+     315.5,
+     674.7
+    ],
+    "elbow_R": [
+     683.3,
+     674.7
+    ],
+    "wrist_L": [
+     315.5,
+     843.9
+    ],
+    "wrist_R": [
+     683.3,
+     851.3
+    ],
+    "hip_L": [
+     420.1,
+     825.5
+    ],
+    "hip_R": [
+     575.1,
+     836.6
+    ],
+    "knee_L": [
+     409.2,
+     1108.7
+    ],
+    "knee_R": [
+     589.6,
+     1108.7
+    ],
+    "ankle_L": [
+     391.2,
+     1384.6
+    ],
+    "ankle_R": [
+     607.6,
+     1388.3
+    ],
+    "foot_bigtoe_L": [
+     340.7,
+     1392.0
+    ],
+    "foot_smalltoe_L": [
+     322.7,
+     1395.6
+    ],
+    "heel_L": [
+     398.4,
+     1425.1
+    ],
+    "foot_bigtoe_R": [
+     650.9,
+     1384.6
+    ],
+    "foot_smalltoe_R": [
+     672.5,
+     1403.0
+    ],
+    "heel_R": [
+     600.4,
+     1425.1
+    ]
+   },
+   "pivot_source": "level pivots pitch-transformed estimate (DWPose not run: no cv2)",
+   "z_order": [
+    "far_arm",
+    "legs",
+    "torso",
+    "head",
+    "near_arm_front_law",
+    "swap_library_top"
+   ],
+   "pieces": [
+    "pieces/yaw4-05-back_pitch-30-head.png",
+    "pieces/yaw4-05-back_pitch-30-torso.png",
+    "pieces/yaw4-05-back_pitch-30-legs.png"
+   ],
+   "gp": "gp/yaw4-05-back_pitch-30-gp.jpg"
+  },
+  {
+   "cell": "yaw5-06-3q-back-left_pitch-30",
+   "yaw_index": 5,
+   "yaw": "06-3q-back-left",
+   "pitch_deg": -30,
+   "file": "cells/yaw5-06-3q-back-left_pitch-30.png",
+   "origin": "generated pitch sheet identity-locked, chroma-keyed, similarity normalized",
+   "scale": 3.888888888888889,
+   "alpha_bbox": [
+    210,
+    60,
+    789,
+    1460
+   ],
+   "green_residue_px": 13,
+   "gold_px": 46040,
+   "pivots": {
+    "nose": [
+     381.1,
+     277.0
+    ],
+    "eye_L": [
+     402.7,
+     251.3
+    ],
+    "eye_R": [
+     406.3,
+     247.6
+    ],
+    "ear_L": [
+     449.4,
+     277.0
+    ],
+    "ear_R": [
+     514.1,
+     269.6
+    ],
+    "shoulder_L": [
+     409.9,
+     437.6
+    ],
+    "shoulder_R": [
+     614.7,
+     444.9
+    ],
+    "elbow_L": [
+     377.5,
+     672.2
+    ],
+    "elbow_R": [
+     647.1,
+     664.8
+    ],
+    "wrist_L": [
+     345.2,
+     855.4
+    ],
+    "wrist_R": [
+     614.7,
+     840.8
+    ],
+    "hip_L": [
+     445.8,
+     840.8
+    ],
+    "hip_R": [
+     575.2,
+     837.1
+    ],
+    "knee_L": [
+     445.8,
+     1108.4
+    ],
+    "knee_R": [
+     578.8,
+     1101.1
+    ],
+    "ankle_L": [
+     453.0,
+     1372.3
+    ],
+    "ankle_R": [
+     603.9,
+     1357.7
+    ],
+    "foot_bigtoe_L": [
+     320.0,
+     1412.7
+    ],
+    "foot_smalltoe_L": [
+     345.2,
+     1423.7
+    ],
+    "heel_L": [
+     478.2,
+     1420.0
+    ],
+    "foot_bigtoe_R": [
+     521.3,
+     1365.0
+    ],
+    "foot_smalltoe_R": [
+     542.9,
+     1357.7
+    ],
+    "heel_R": [
+     618.3,
+     1398.0
+    ]
+   },
+   "pivot_source": "level pivots pitch-transformed estimate (DWPose not run: no cv2)",
+   "z_order": [
+    "far_arm",
+    "legs",
+    "torso",
+    "head",
+    "near_arm_front_law",
+    "swap_library_top"
+   ],
+   "pieces": [
+    "pieces/yaw5-06-3q-back-left_pitch-30-head.png",
+    "pieces/yaw5-06-3q-back-left_pitch-30-torso.png",
+    "pieces/yaw5-06-3q-back-left_pitch-30-legs.png"
+   ],
+   "gp": "gp/yaw5-06-3q-back-left_pitch-30-gp.jpg"
+  },
+  {
+   "cell": "yaw6-07-side-left_pitch-30",
+   "yaw_index": 6,
+   "yaw": "07-side-left",
+   "pitch_deg": -30,
+   "file": "cells/yaw6-07-side-left_pitch-30.png",
+   "origin": "generated pitch sheet identity-locked, chroma-keyed, similarity normalized",
+   "scale": 3.888888888888889,
+   "alpha_bbox": [
+    280,
+    60,
+    719,
+    1460
+   ],
+   "green_residue_px": 9,
+   "gold_px": 33100,
+   "pivots": {
+    "nose": [
+     377.7,
+     289.7
+    ],
+    "eye_L": [
+     401.8,
+     265.1
+    ],
+    "eye_R": [
+     391.5,
+     261.6
+    ],
+    "ear_L": [
+     477.7,
+     275.7
+    ],
+    "ear_R": [
+     453.6,
+     275.7
+    ],
+    "shoulder_L": [
+     526.0,
+     441.0
+    ],
+    "shoulder_R": [
+     446.7,
+     434.0
+    ],
+    "elbow_L": [
+     529.5,
+     662.7
+    ],
+    "elbow_R": [
+     450.1,
+     652.1
+    ],
+    "wrist_L": [
+     488.1,
+     845.6
+    ],
+    "wrist_R": [
+     443.2,
+     828.0
+    ],
+    "hip_L": [
+     484.6,
+     838.5
+    ],
+    "hip_R": [
+     443.2,
+     835.0
+    ],
+    "knee_L": [
+     501.9,
+     1102.4
+    ],
+    "knee_R": [
+     467.4,
+     1098.9
+    ],
+    "ankle_L": [
+     526.0,
+     1366.3
+    ],
+    "ankle_R": [
+     481.2,
+     1341.7
+    ],
+    "foot_bigtoe_L": [
+     384.6,
+     1422.6
+    ],
+    "foot_smalltoe_L": [
+     422.5,
+     1436.6
+    ],
+    "heel_L": [
+     553.6,
+     1408.5
+    ],
+    "foot_bigtoe_R": [
+     360.4,
+     1390.9
+    ],
+    "foot_smalltoe_R": [
+     374.2,
+     1373.3
+    ],
+    "heel_R": [
+     491.5,
+     1376.9
+    ]
+   },
+   "pivot_source": "level pivots pitch-transformed estimate (DWPose not run: no cv2)",
+   "z_order": [
+    "far_arm",
+    "legs",
+    "torso",
+    "head",
+    "near_arm_front_law",
+    "swap_library_top"
+   ],
+   "pieces": [
+    "pieces/yaw6-07-side-left_pitch-30-head.png",
+    "pieces/yaw6-07-side-left_pitch-30-torso.png",
+    "pieces/yaw6-07-side-left_pitch-30-legs.png"
+   ],
+   "gp": "gp/yaw6-07-side-left_pitch-30-gp.jpg"
+  },
+  {
+   "cell": "yaw7-08-3q-front-left_pitch-30",
+   "yaw_index": 7,
+   "yaw": "08-3q-front-left",
+   "pitch_deg": -30,
+   "file": "cells/yaw7-08-3q-front-left_pitch-30.png",
+   "origin": "generated pitch sheet identity-locked, chroma-keyed, similarity normalized",
+   "scale": 3.888888888888889,
+   "alpha_bbox": [
+    187,
+    60,
+    813,
+    1460
+   ],
+   "green_residue_px": 17,
+   "gold_px": 40398,
+   "pivots": {
+    "nose": [
+     555.7,
+     298.7
+    ],
+    "eye_L": [
+     572.9,
+     270.6
+    ],
+    "eye_R": [
+     521.2,
+     270.6
+    ],
+    "ear_L": [
+     590.1,
+     281.2
+    ],
+    "ear_R": [
+     459.2,
+     281.2
+    ],
+    "shoulder_L": [
+     628.1,
+     460.4
+    ],
+    "shoulder_R": [
+     373.0,
+     442.8
+    ],
+    "elbow_L": [
+     666.0,
+     650.2
+    ],
+    "elbow_R": [
+     321.3,
+     650.2
+    ],
+    "wrist_L": [
+     690.1,
+     822.4
+    ],
+    "wrist_R": [
+     335.1,
+     829.4
+    ],
+    "hip_L": [
+     600.5,
+     815.5
+    ],
+    "hip_R": [
+     466.1,
+     815.5
+    ],
+    "knee_L": [
+     593.6,
+     1086.1
+    ],
+    "knee_R": [
+     428.2,
+     1096.7
+    ],
+    "ankle_L": [
+     586.7,
+     1335.7
+    ],
+    "ankle_R": [
+     393.7,
+     1346.3
+    ],
+    "foot_bigtoe_L": [
+     710.8,
+     1402.5
+    ],
+    "foot_smalltoe_L": [
+     707.3,
+     1384.9
+    ],
+    "heel_L": [
+     555.7,
+     1374.3
+    ],
+    "foot_bigtoe_R": [
+     448.8,
+     1437.7
+    ],
+    "foot_smalltoe_R": [
+     400.6,
+     1434.1
+    ],
+    "heel_R": [
+     373.0,
+     1374.3
+    ]
+   },
+   "pivot_source": "level pivots pitch-transformed estimate (DWPose not run: no cv2)",
+   "z_order": [
+    "far_arm",
+    "legs",
+    "torso",
+    "head",
+    "near_arm_front_law",
+    "swap_library_top"
+   ],
+   "pieces": [
+    "pieces/yaw7-08-3q-front-left_pitch-30-head.png",
+    "pieces/yaw7-08-3q-front-left_pitch-30-torso.png",
+    "pieces/yaw7-08-3q-front-left_pitch-30-legs.png"
+   ],
+   "gp": "gp/yaw7-08-3q-front-left_pitch-30-gp.jpg"
+  },
+  {
+   "cell": "yaw0-01-front_pitch-60",
+   "yaw_index": 0,
+   "yaw": "01-front",
+   "pitch_deg": -60,
+   "file": "cells/yaw0-01-front_pitch-60.png",
+   "origin": "generated pitch sheet identity-locked, chroma-keyed, similarity normalized",
+   "scale": 3.076923076923077,
+   "alpha_bbox": [
+    20,
+    442,
+    980,
+    1460
+   ],
+   "green_residue_px": 13,
+   "gold_px": 17789,
+   "pivots": {
+    "nose": [
+     478.2,
+     434.1
+    ],
+    "eye_L": [
+     512.8,
+     406.6
+    ],
+    "eye_R": [
+     450.5,
+     409.7
+    ],
+    "ear_L": [
+     557.8,
+     412.7
+    ],
+    "ear_R": [
+     415.9,
+     412.7
+    ],
+    "shoulder_L": [
+     633.9,
+     582.6
+    ],
+    "shoulder_R": [
+     353.6,
+     597.9
+    ],
+    "elbow_L": [
+     699.7,
+     762.3
+    ],
+    "elbow_R": [
+     305.1,
+     759.3
+    ],
+    "wrist_L": [
+     689.3,
+     923.7
+    ],
+    "wrist_R": [
+     270.5,
+     917.7
+    ],
+    "hip_L": [
+     550.8,
+     920.6
+    ],
+    "hip_R": [
+     398.6,
+     917.7
+    ],
+    "knee_L": [
+     602.7,
+     1155.2
+    ],
+    "knee_R": [
+     398.6,
+     1149.1
+    ],
+    "ankle_L": [
+     633.9,
+     1365.3
+    ],
+    "ankle_R": [
+     402.0,
+     1359.2
+    ],
+    "foot_bigtoe_L": [
+     665.0,
+     1438.4
+    ],
+    "foot_smalltoe_L": [
+     699.7,
+     1423.2
+    ],
+    "heel_L": [
+     616.6,
+     1395.8
+    ],
+    "foot_bigtoe_R": [
+     280.9,
+     1414.1
+    ],
+    "foot_smalltoe_R": [
+     284.4,
+     1395.8
+    ],
+    "heel_R": [
+     429.7,
+     1395.8
+    ]
+   },
+   "pivot_source": "level pivots pitch-transformed estimate (DWPose not run: no cv2)",
+   "z_order": [
+    "far_arm",
+    "legs",
+    "torso",
+    "head",
+    "near_arm_front_law",
+    "swap_library_top"
+   ],
+   "pieces": [
+    "pieces/yaw0-01-front_pitch-60-head.png",
+    "pieces/yaw0-01-front_pitch-60-torso.png",
+    "pieces/yaw0-01-front_pitch-60-legs.png"
+   ],
+   "gp": "gp/yaw0-01-front_pitch-60-gp.jpg"
+  },
+  {
+   "cell": "yaw1-02-3q-front-right_pitch-60",
+   "yaw_index": 1,
+   "yaw": "02-3q-front-right",
+   "pitch_deg": -60,
+   "file": "cells/yaw1-02-3q-front-right_pitch-60.png",
+   "origin": "generated pitch sheet identity-locked, chroma-keyed, similarity normalized",
+   "scale": 3.380281690140845,
+   "alpha_bbox": [
+    20,
+    351,
+    980,
+    1460
+   ],
+   "green_residue_px": 14,
+   "gold_px": 17915,
+   "pivots": {
+    "nose": [
+     448.9,
+     430.0
+    ],
+    "eye_L": [
+     480.0,
+     405.7
+    ],
+    "eye_R": [
+     428.2,
+     405.7
+    ],
+    "ear_L": [
+     542.1,
+     414.9
+    ],
+    "ear_R": [
+     414.4,
+     417.9
+    ],
+    "shoulder_L": [
+     624.9,
+     587.5
+    ],
+    "shoulder_R": [
+     369.5,
+     596.5
+    ],
+    "elbow_L": [
+     676.7,
+     766.6
+    ],
+    "elbow_R": [
+     331.6,
+     760.6
+    ],
+    "wrist_L": [
+     659.4,
+     918.4
+    ],
+    "wrist_R": [
+     307.4,
+     906.3
+    ],
+    "hip_L": [
+     531.7,
+     921.5
+    ],
+    "hip_R": [
+     393.7,
+     915.5
+    ],
+    "knee_L": [
+     576.6,
+     1149.3
+    ],
+    "knee_R": [
+     404.0,
+     1143.2
+    ],
+    "ankle_L": [
+     607.7,
+     1361.9
+    ],
+    "ankle_R": [
+     410.9,
+     1349.6
+    ],
+    "foot_bigtoe_L": [
+     555.9,
+     1437.7
+    ],
+    "foot_smalltoe_L": [
+     600.8,
+     1437.7
+    ],
+    "heel_L": [
+     628.4,
+     1389.2
+    ],
+    "foot_bigtoe_R": [
+     286.7,
+     1407.4
+    ],
+    "foot_smalltoe_R": [
+     297.1,
+     1389.2
+    ],
+    "heel_R": [
+     435.1,
+     1380.1
+    ]
+   },
+   "pivot_source": "level pivots pitch-transformed estimate (DWPose not run: no cv2)",
+   "z_order": [
+    "far_arm",
+    "legs",
+    "torso",
+    "head",
+    "near_arm_front_law",
+    "swap_library_top"
+   ],
+   "pieces": [
+    "pieces/yaw1-02-3q-front-right_pitch-60-head.png",
+    "pieces/yaw1-02-3q-front-right_pitch-60-torso.png",
+    "pieces/yaw1-02-3q-front-right_pitch-60-legs.png"
+   ],
+   "gp": "gp/yaw1-02-3q-front-right_pitch-60-gp.jpg"
+  },
+  {
+   "cell": "yaw2-03-side-right_pitch-60",
+   "yaw_index": 2,
+   "yaw": "03-side-right",
+   "pitch_deg": -60,
+   "file": "cells/yaw2-03-side-right_pitch-60.png",
+   "origin": "generated pitch sheet identity-locked, chroma-keyed, similarity normalized",
+   "scale": 4.216867469879518,
+   "alpha_bbox": [
+    25,
+    60,
+    974,
+    1460
+   ],
+   "green_residue_px": 15,
+   "gold_px": 27504,
+   "pivots": {
+    "nose": [
+     623.6,
+     422.2
+    ],
+    "eye_L": [
+     610.0,
+     398.3
+    ],
+    "eye_R": [
+     599.9,
+     398.3
+    ],
+    "ear_L": [
+     549.1,
+     413.2
+    ],
+    "ear_R": [
+     522.0,
+     407.2
+    ],
+    "shoulder_L": [
+     552.5,
+     583.4
+    ],
+    "shoulder_R": [
+     467.8,
+     589.4
+    ],
+    "elbow_L": [
+     552.5,
+     762.3
+    ],
+    "elbow_R": [
+     467.8,
+     777.2
+    ],
+    "wrist_L": [
+     566.0,
+     908.3
+    ],
+    "wrist_R": [
+     515.2,
+     929.3
+    ],
+    "hip_L": [
+     562.6,
+     923.3
+    ],
+    "hip_R": [
+     508.4,
+     917.3
+    ],
+    "knee_L": [
+     542.3,
+     1146.9
+    ],
+    "knee_R": [
+     498.2,
+     1149.8
+    ],
+    "ankle_L": [
+     522.0,
+     1355.5
+    ],
+    "ankle_R": [
+     471.1,
+     1376.4
+    ],
+    "foot_bigtoe_L": [
+     640.5,
+     1397.3
+    ],
+    "foot_smalltoe_L": [
+     623.6,
+     1382.4
+    ],
+    "heel_L": [
+     501.6,
+     1382.4
+    ],
+    "foot_bigtoe_R": [
+     613.4,
+     1427.1
+    ],
+    "foot_smalltoe_R": [
+     572.8,
+     1436.1
+    ],
+    "heel_R": [
+     440.7,
+     1412.2
+    ]
+   },
+   "pivot_source": "level pivots pitch-transformed estimate (DWPose not run: no cv2)",
+   "z_order": [
+    "far_arm",
+    "legs",
+    "torso",
+    "head",
+    "near_arm_front_law",
+    "swap_library_top"
+   ],
+   "pieces": [
+    "pieces/yaw2-03-side-right_pitch-60-head.png",
+    "pieces/yaw2-03-side-right_pitch-60-torso.png",
+    "pieces/yaw2-03-side-right_pitch-60-legs.png"
+   ],
+   "gp": "gp/yaw2-03-side-right_pitch-60-gp.jpg"
+  },
+  {
+   "cell": "yaw3-04-3q-back-right_pitch-60",
+   "yaw_index": 3,
+   "yaw": "04-3q-back-right",
+   "pitch_deg": -60,
+   "file": "cells/yaw3-04-3q-back-right_pitch-60.png",
+   "origin": "generated pitch sheet identity-locked, chroma-keyed, similarity normalized",
+   "scale": 4.242424242424242,
+   "alpha_bbox": [
+    186,
+    60,
+    814,
+    1460
+   ],
+   "green_residue_px": 2,
+   "gold_px": 26104,
+   "pivots": {
+    "nose": [
+     617.3,
+     414.3
+    ],
+    "eye_L": [
+     600.4,
+     384.5
+    ],
+    "eye_R": [
+     600.4,
+     387.4
+    ],
+    "ear_L": [
+     461.8,
+     399.4
+    ],
+    "ear_R": [
+     553.1,
+     399.4
+    ],
+    "shoulder_L": [
+     384.0,
+     581.2
+    ],
+    "shoulder_R": [
+     586.9,
+     578.2
+    ],
+    "elbow_L": [
+     350.2,
+     771.7
+    ],
+    "elbow_R": [
+     617.3,
+     771.7
+    ],
+    "wrist_L": [
+     380.6,
+     923.4
+    ],
+    "wrist_R": [
+     661.3,
+     932.4
+    ],
+    "hip_L": [
+     431.3,
+     917.5
+    ],
+    "hip_R": [
+     553.1,
+     917.5
+    ],
+    "knee_L": [
+     421.2,
+     1149.5
+    ],
+    "knee_R": [
+     553.1,
+     1158.5
+    ],
+    "ankle_L": [
+     394.2,
+     1369.7
+    ],
+    "ankle_R": [
+     549.7,
+     1390.6
+    ],
+    "foot_bigtoe_L": [
+     488.8,
+     1378.7
+    ],
+    "foot_smalltoe_L": [
+     465.2,
+     1366.7
+    ],
+    "heel_L": [
+     377.2,
+     1408.4
+    ],
+    "foot_bigtoe_R": [
+     684.9,
+     1414.3
+    ],
+    "foot_smalltoe_R": [
+     664.7,
+     1426.3
+    ],
+    "heel_R": [
+     526.0,
+     1423.3
+    ]
+   },
+   "pivot_source": "level pivots pitch-transformed estimate (DWPose not run: no cv2)",
+   "z_order": [
+    "far_arm",
+    "legs",
+    "torso",
+    "head",
+    "near_arm_front_law",
+    "swap_library_top"
+   ],
+   "pieces": [
+    "pieces/yaw3-04-3q-back-right_pitch-60-head.png",
+    "pieces/yaw3-04-3q-back-right_pitch-60-torso.png",
+    "pieces/yaw3-04-3q-back-right_pitch-60-legs.png"
+   ],
+   "gp": "gp/yaw3-04-3q-back-right_pitch-60-gp.jpg"
+  },
+  {
+   "cell": "yaw4-05-back_pitch-60",
+   "yaw_index": 4,
+   "yaw": "05-back",
+   "pitch_deg": -60,
+   "file": "cells/yaw4-05-back_pitch-60.png",
+   "origin": "generated pitch sheet identity-locked, chroma-keyed, similarity normalized",
+   "scale": 4.25531914893617,
+   "alpha_bbox": [
+    68,
+    60,
+    932,
+    1460
+   ],
+   "green_residue_px": 11,
+   "gold_px": 28589,
+   "pivots": {
+    "nose": [
+     506.6,
+     391.4
+    ],
+    "eye_L": [
+     434.5,
+     356.5
+    ],
+    "eye_R": [
+     557.1,
+     359.6
+    ],
+    "ear_L": [
+     409.2,
+     391.4
+    ],
+    "ear_R": [
+     596.8,
+     388.2
+    ],
+    "shoulder_L": [
+     362.4,
+     595.2
+    ],
+    "shoulder_R": [
+     640.0,
+     592.1
+    ],
+    "elbow_L": [
+     315.5,
+     782.5
+    ],
+    "elbow_R": [
+     683.3,
+     782.5
+    ],
+    "wrist_L": [
+     315.5,
+     928.5
+    ],
+    "wrist_R": [
+     683.3,
+     934.8
+    ],
+    "hip_L": [
+     420.1,
+     912.6
+    ],
+    "hip_R": [
+     575.1,
+     922.1
+    ],
+    "knee_L": [
+     409.2,
+     1156.9
+    ],
+    "knee_R": [
+     589.6,
+     1156.9
+    ],
+    "ankle_L": [
+     391.2,
+     1395.0
+    ],
+    "ankle_R": [
+     607.6,
+     1398.1
+    ],
+    "foot_bigtoe_L": [
+     340.7,
+     1401.3
+    ],
+    "foot_smalltoe_L": [
+     322.7,
+     1404.5
+    ],
+    "heel_L": [
+     398.4,
+     1429.9
+    ],
+    "foot_bigtoe_R": [
+     650.9,
+     1395.0
+    ],
+    "foot_smalltoe_R": [
+     672.5,
+     1410.8
+    ],
+    "heel_R": [
+     600.4,
+     1429.9
+    ]
+   },
+   "pivot_source": "level pivots pitch-transformed estimate (DWPose not run: no cv2)",
+   "z_order": [
+    "far_arm",
+    "legs",
+    "torso",
+    "head",
+    "near_arm_front_law",
+    "swap_library_top"
+   ],
+   "pieces": [
+    "pieces/yaw4-05-back_pitch-60-head.png",
+    "pieces/yaw4-05-back_pitch-60-torso.png",
+    "pieces/yaw4-05-back_pitch-60-legs.png"
+   ],
+   "gp": "gp/yaw4-05-back_pitch-60-gp.jpg"
+  },
+  {
+   "cell": "yaw5-06-3q-back-left_pitch-60",
+   "yaw_index": 5,
+   "yaw": "06-3q-back-left",
+   "pitch_deg": -60,
+   "file": "cells/yaw5-06-3q-back-left_pitch-60.png",
+   "origin": "generated pitch sheet identity-locked, chroma-keyed, similarity normalized",
+   "scale": 4.17910447761194,
+   "alpha_bbox": [
+    23,
+    60,
+    976,
+    1460
+   ],
+   "green_residue_px": 19,
+   "gold_px": 52889,
+   "pivots": {
+    "nose": [
+     381.1,
+     409.4
+    ],
+    "eye_L": [
+     402.7,
+     387.3
+    ],
+    "eye_R": [
+     406.3,
+     384.1
+    ],
+    "ear_L": [
+     449.4,
+     409.4
+    ],
+    "ear_R": [
+     514.1,
+     403.1
+    ],
+    "shoulder_L": [
+     409.9,
+     577.9
+    ],
+    "shoulder_R": [
+     614.7,
+     584.2
+    ],
+    "elbow_L": [
+     377.5,
+     780.3
+    ],
+    "elbow_R": [
+     647.1,
+     774.0
+    ],
+    "wrist_L": [
+     345.2,
+     938.4
+    ],
+    "wrist_R": [
+     614.7,
+     925.8
+    ],
+    "hip_L": [
+     445.8,
+     925.8
+    ],
+    "hip_R": [
+     575.2,
+     922.6
+    ],
+    "knee_L": [
+     445.8,
+     1156.7
+    ],
+    "knee_R": [
+     578.8,
+     1150.3
+    ],
+    "ankle_L": [
+     453.0,
+     1384.3
+    ],
+    "ankle_R": [
+     603.9,
+     1371.7
+    ],
+    "foot_bigtoe_L": [
+     320.0,
+     1419.2
+    ],
+    "foot_smalltoe_L": [
+     345.2,
+     1428.7
+    ],
+    "heel_L": [
+     478.2,
+     1425.5
+    ],
+    "foot_bigtoe_R": [
+     521.3,
+     1378.1
+    ],
+    "foot_smalltoe_R": [
+     542.9,
+     1371.7
+    ],
+    "heel_R": [
+     618.3,
+     1406.5
+    ]
+   },
+   "pivot_source": "level pivots pitch-transformed estimate (DWPose not run: no cv2)",
+   "z_order": [
+    "far_arm",
+    "legs",
+    "torso",
+    "head",
+    "near_arm_front_law",
+    "swap_library_top"
+   ],
+   "pieces": [
+    "pieces/yaw5-06-3q-back-left_pitch-60-head.png",
+    "pieces/yaw5-06-3q-back-left_pitch-60-torso.png",
+    "pieces/yaw5-06-3q-back-left_pitch-60-legs.png"
+   ],
+   "gp": "gp/yaw5-06-3q-back-left_pitch-60-gp.jpg"
+  },
+  {
+   "cell": "yaw6-07-side-left_pitch-60",
+   "yaw_index": 6,
+   "yaw": "07-side-left",
+   "pitch_deg": -60,
+   "file": "cells/yaw6-07-side-left_pitch-60.png",
+   "origin": "generated pitch sheet identity-locked, chroma-keyed, similarity normalized",
+   "scale": 4.229607250755287,
+   "alpha_bbox": [
+    149,
+    60,
+    851,
+    1460
+   ],
+   "green_residue_px": 0,
+   "gold_px": 28394,
+   "pivots": {
+    "nose": [
+     377.7,
+     420.4
+    ],
+    "eye_L": [
+     401.8,
+     399.2
+    ],
+    "eye_R": [
+     391.5,
+     396.1
+    ],
+    "ear_L": [
+     477.7,
+     408.3
+    ],
+    "ear_R": [
+     453.6,
+     408.3
+    ],
+    "shoulder_L": [
+     526.0,
+     580.9
+    ],
+    "shoulder_R": [
+     446.7,
+     574.8
+    ],
+    "elbow_L": [
+     529.5,
+     772.1
+    ],
+    "elbow_R": [
+     450.1,
+     763.0
+    ],
+    "wrist_L": [
+     488.1,
+     929.9
+    ],
+    "wrist_R": [
+     443.2,
+     914.8
+    ],
+    "hip_L": [
+     484.6,
+     923.8
+    ],
+    "hip_R": [
+     443.2,
+     920.8
+    ],
+    "knee_L": [
+     501.9,
+     1151.5
+    ],
+    "knee_R": [
+     467.4,
+     1148.5
+    ],
+    "ankle_L": [
+     526.0,
+     1379.1
+    ],
+    "ankle_R": [
+     481.2,
+     1357.9
+    ],
+    "foot_bigtoe_L": [
+     384.6,
+     1427.7
+    ],
+    "foot_smalltoe_L": [
+     422.5,
+     1439.8
+    ],
+    "heel_L": [
+     553.6,
+     1415.6
+    ],
+    "foot_bigtoe_R": [
+     360.4,
+     1400.4
+    ],
+    "foot_smalltoe_R": [
+     374.2,
+     1385.2
+    ],
+    "heel_R": [
+     491.5,
+     1388.3
+    ]
+   },
+   "pivot_source": "level pivots pitch-transformed estimate (DWPose not run: no cv2)",
+   "z_order": [
+    "far_arm",
+    "legs",
+    "torso",
+    "head",
+    "near_arm_front_law",
+    "swap_library_top"
+   ],
+   "pieces": [
+    "pieces/yaw6-07-side-left_pitch-60-head.png",
+    "pieces/yaw6-07-side-left_pitch-60-torso.png",
+    "pieces/yaw6-07-side-left_pitch-60-legs.png"
+   ],
+   "gp": "gp/yaw6-07-side-left_pitch-60-gp.jpg"
+  },
+  {
+   "cell": "yaw7-08-3q-front-left_pitch-60",
+   "yaw_index": 7,
+   "yaw": "08-3q-front-left",
+   "pitch_deg": -60,
+   "file": "cells/yaw7-08-3q-front-left_pitch-60.png",
+   "origin": "generated pitch sheet identity-locked, chroma-keyed, similarity normalized",
+   "scale": 2.962962962962963,
+   "alpha_bbox": [
+    20,
+    476,
+    980,
+    1460
+   ],
+   "green_residue_px": 10,
+   "gold_px": 15236,
+   "pivots": {
+    "nose": [
+     555.7,
+     428.2
+    ],
+    "eye_L": [
+     572.9,
+     403.9
+    ],
+    "eye_R": [
+     521.2,
+     403.9
+    ],
+    "ear_L": [
+     590.1,
+     413.0
+    ],
+    "ear_R": [
+     459.2,
+     413.0
+    ],
+    "shoulder_L": [
+     628.1,
+     597.6
+    ],
+    "shoulder_R": [
+     373.0,
+     582.4
+    ],
+    "elbow_L": [
+     666.0,
+     761.4
+    ],
+    "elbow_R": [
+     321.3,
+     761.4
+    ],
+    "wrist_L": [
+     690.1,
+     909.9
+    ],
+    "wrist_R": [
+     335.1,
+     916.0
+    ],
+    "hip_L": [
+     600.5,
+     903.9
+    ],
+    "hip_R": [
+     466.1,
+     903.9
+    ],
+    "knee_L": [
+     593.6,
+     1137.4
+    ],
+    "knee_R": [
+     428.2,
+     1146.5
+    ],
+    "ankle_L": [
+     586.7,
+     1352.7
+    ],
+    "ankle_R": [
+     393.7,
+     1361.9
+    ],
+    "foot_bigtoe_L": [
+     710.8,
+     1410.4
+    ],
+    "foot_smalltoe_L": [
+     707.3,
+     1395.2
+    ],
+    "heel_L": [
+     555.7,
+     1386.1
+    ],
+    "foot_bigtoe_R": [
+     448.8,
+     1440.7
+    ],
+    "foot_smalltoe_R": [
+     400.6,
+     1437.6
+    ],
+    "heel_R": [
+     373.0,
+     1386.1
+    ]
+   },
+   "pivot_source": "level pivots pitch-transformed estimate (DWPose not run: no cv2)",
+   "z_order": [
+    "far_arm",
+    "legs",
+    "torso",
+    "head",
+    "near_arm_front_law",
+    "swap_library_top"
+   ],
+   "pieces": [
+    "pieces/yaw7-08-3q-front-left_pitch-60-head.png",
+    "pieces/yaw7-08-3q-front-left_pitch-60-torso.png",
+    "pieces/yaw7-08-3q-front-left_pitch-60-legs.png"
+   ],
+   "gp": "gp/yaw7-08-3q-front-left_pitch-60-gp.jpg"
+  }
+ ],
+ "gate": {
+  "character": "jerome",
+  "status": "NOT APPROVED pending owner verdict",
+  "cells_expected": 40,
+  "cells_present": 40,
+  "yaw_count": 8,
+  "pitch_count": 5,
+  "pitch_at_every_yaw": true,
+  "per_pitch": {
+   "60": 8,
+   "30": 8,
+   "0": 8,
+   "-30": 8,
+   "-60": 8
+  },
+  "per_yaw": {
+   "01-front": 5,
+   "02-3q-front-right": 5,
+   "03-side-right": 5,
+   "04-3q-back-right": 5,
+   "05-back": 5,
+   "06-3q-back-left": 5,
+   "07-side-left": 5,
+   "08-3q-front-left": 5
+  },
+  "pieces_present": 120,
+  "gp_present": 40,
+  "max_green_residue_px": 19,
+  "video_frames": 40,
+  "video": "proof/jerome-spherical-sweep.mp4",
+  "chart": "proof/jerome-40cell-chart.jpg",
+  "gp_chart": "proof/jerome-40cell-gp-chart.jpg"
+ }
+}

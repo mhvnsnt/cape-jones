@@ -1,0 +1,238 @@
+{
+ "afrobeatz": {
+  "expressions": [
+   {
+    "name": "rest",
+    "file": "libraries/expr-rest.png",
+    "swap": "scroll [ ] same head pivot/scale/z"
+   },
+   {
+    "name": "grin",
+    "file": "libraries/expr-grin.png",
+    "swap": "scroll [ ] same head pivot/scale/z"
+   },
+   {
+    "name": "shout",
+    "file": "libraries/expr-shout.png",
+    "swap": "scroll [ ] same head pivot/scale/z"
+   },
+   {
+    "name": "surprised",
+    "file": "libraries/expr-surprised.png",
+    "swap": "scroll [ ] same head pivot/scale/z"
+   },
+   {
+    "name": "angry-smirk",
+    "file": "libraries/expr-angry-smirk.png",
+    "swap": "scroll [ ] same head pivot/scale/z"
+   },
+   {
+    "name": "closed-pushedup",
+    "file": "libraries/expr-closed-pushedup.png",
+    "swap": "scroll [ ] same head pivot/scale/z"
+   }
+  ],
+  "hands": [
+   {
+    "name": "open-palm",
+    "file": "libraries/hand-open-palm.png",
+    "wrist_pivot": "bottom-center flush wrist, thumb top/inside dorsal"
+   },
+   {
+    "name": "fist-point-claw",
+    "file": "libraries/hand-fist-point-claw.png",
+    "wrist_pivot": "bottom-center flush wrist, thumb top/inside dorsal"
+   },
+   {
+    "name": "shared-thumbs-up",
+    "file": "libraries/hand-shared-thumbs-up.png",
+    "note": "shared generated hand; per-character skin/glove identity check owed"
+   },
+   {
+    "name": "shared-grab",
+    "file": "libraries/hand-shared-grab.png",
+    "note": "shared generated hand; per-character skin/glove identity check owed"
+   },
+   {
+    "name": "shared-side-thumb-top",
+    "file": "libraries/hand-shared-side-thumb-top.png",
+    "note": "shared generated hand; per-character skin/glove identity check owed"
+   },
+   {
+    "name": "shared-relaxed-hang",
+    "file": "libraries/hand-shared-relaxed-hang.png",
+    "note": "shared generated hand; per-character skin/glove identity check owed"
+   }
+  ],
+  "attire_swaps": [
+   {
+    "name": "chain-off-front",
+    "file": "libraries/chain-off-front.png",
+    "canvas": [
+     1000,
+     1500
+    ],
+    "same_pivot_scale_z": true
+   }
+  ],
+  "rejected": []
+ },
+ "jerome": {
+  "expressions": [
+   {
+    "name": "rest",
+    "file": "libraries/expr-rest.png",
+    "swap": "scroll [ ] same head pivot/scale/z"
+   },
+   {
+    "name": "grin",
+    "file": "libraries/expr-grin.png",
+    "swap": "scroll [ ] same head pivot/scale/z"
+   },
+   {
+    "name": "shout",
+    "file": "libraries/expr-shout.png",
+    "swap": "scroll [ ] same head pivot/scale/z"
+   },
+   {
+    "name": "surprised",
+    "file": "libraries/expr-surprised.png",
+    "swap": "scroll [ ] same head pivot/scale/z"
+   },
+   {
+    "name": "angry-smirk",
+    "file": "libraries/expr-angry-smirk.png",
+    "swap": "scroll [ ] same head pivot/scale/z"
+   },
+   {
+    "name": "closed-pushedup",
+    "file": "libraries/expr-closed-pushedup.png",
+    "swap": "scroll [ ] same head pivot/scale/z"
+   }
+  ],
+  "hands": [
+   {
+    "name": "open-palm",
+    "file": "libraries/hand-open-palm.png",
+    "wrist_pivot": "bottom-center flush wrist, thumb top/inside dorsal"
+   },
+   {
+    "name": "fist-point-claw",
+    "file": "libraries/hand-fist-point-claw.png",
+    "wrist_pivot": "bottom-center flush wrist, thumb top/inside dorsal"
+   },
+   {
+    "name": "shared-thumbs-up",
+    "file": "libraries/hand-shared-thumbs-up.png",
+    "note": "shared generated hand; per-character skin/glove identity check owed"
+   },
+   {
+    "name": "shared-grab",
+    "file": "libraries/hand-shared-grab.png",
+    "note": "shared generated hand; per-character skin/glove identity check owed"
+   },
+   {
+    "name": "shared-side-thumb-top",
+    "file": "libraries/hand-shared-side-thumb-top.png",
+    "note": "shared generated hand; per-character skin/glove identity check owed"
+   },
+   {
+    "name": "shared-relaxed-hang",
+    "file": "libraries/hand-shared-relaxed-hang.png",
+    "note": "shared generated hand; per-character skin/glove identity check owed"
+   }
+  ],
+  "attire_swaps": [
+   {
+    "name": "attire-black-jacket-front",
+    "file": "libraries/attire-black-jacket-front.png",
+    "canvas": [
+     1000,
+     1500
+    ],
+    "same_pivot_scale_z": true
+   }
+  ],
+  "rejected": []
+ },
+ "pantera-2d": {
+  "expressions": [
+   {
+    "name": "rest",
+    "file": "libraries/expr-rest.png",
+    "swap": "scroll [ ] same head pivot/scale/z"
+   },
+   {
+    "name": "grin",
+    "file": "libraries/expr-grin.png",
+    "swap": "scroll [ ] same head pivot/scale/z"
+   },
+   {
+    "name": "shout",
+    "file": "libraries/expr-shout.png",
+    "swap": "scroll [ ] same head pivot/scale/z"
+   },
+   {
+    "name": "angry-smirk",
+    "file": "libraries/expr-angry-smirk.png",
+    "swap": "scroll [ ] same head pivot/scale/z"
+   }
+  ],
+  "hands": [
+   {
+    "name": "open-palm",
+    "file": "libraries/hand-open-palm.png",
+    "wrist_pivot": "bottom-center flush wrist, thumb top/inside dorsal"
+   },
+   {
+    "name": "fist-point-claw",
+    "file": "libraries/hand-fist-point-claw.png",
+    "wrist_pivot": "bottom-center flush wrist, thumb top/inside dorsal"
+   },
+   {
+    "name": "shared-thumbs-up",
+    "file": "libraries/hand-shared-thumbs-up.png",
+    "note": "shared generated hand; per-character skin/glove identity check owed"
+   },
+   {
+    "name": "shared-grab",
+    "file": "libraries/hand-shared-grab.png",
+    "note": "shared generated hand; per-character skin/glove identity check owed"
+   },
+   {
+    "name": "shared-side-thumb-top",
+    "file": "libraries/hand-shared-side-thumb-top.png",
+    "note": "shared generated hand; per-character skin/glove identity check owed"
+   },
+   {
+    "name": "shared-relaxed-hang",
+    "file": "libraries/hand-shared-relaxed-hang.png",
+    "note": "shared generated hand; per-character skin/glove identity check owed"
+   }
+  ],
+  "attire_swaps": [
+   {
+    "name": "attire-black-gold-front",
+    "file": "libraries/attire-black-gold-front.png",
+    "canvas": [
+     1000,
+     1500
+    ],
+    "same_pivot_scale_z": true
+   },
+   {
+    "name": "attire-red-black-front",
+    "file": "libraries/attire-red-black-front.png",
+    "canvas": [
+     1000,
+     1500
+    ],
+    "same_pivot_scale_z": true
+   }
+  ],
+  "rejected": [
+   "surprised",
+   "closed-pushedup"
+  ]
+ }
+}
