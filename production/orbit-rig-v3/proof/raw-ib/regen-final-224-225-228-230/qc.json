@@ -1,0 +1,159 @@
+{
+ "method": "SINGLE-PANEL 800x1200, both anchors as refs inset-padded 90% on solid magenta, cowl flattened to RGB(90,30,90) IN REFS ONLY (228 A-anchor cowl off-target (105,42,122), flattened from on-target target), ONE magenta key only (R>140,G<90,B>100 -> alpha0), RAW ALPHA: no palette/smooth/resample/warp/flood/crossfade/hand-fill on generated output",
+ "ahash16": "composite (40,40,50), L, 16x16 BOX, bit>mean, dist vs both anchors",
+ "saved": [
+  {
+   "ib": 224,
+   "attempt": 1,
+   "yaw_mid": 320.625,
+   "pitch_mid": -15.0,
+   "between": [
+    "y315 p-15",
+    "y326.25 p-15"
+   ],
+   "bbox": [
+    137,
+    106,
+    717,
+    1112
+   ],
+   "margins_ltrb": [
+    137,
+    106,
+    83,
+    88
+   ],
+   "ahash16_dist_AB": [
+    22,
+    31
+   ],
+   "cowl_mode": [
+    87,
+    30,
+    86
+   ],
+   "speckle": 0.0153,
+   "gate": "PASS",
+   "file": "assets/inbetween-raw/ib-224.png",
+   "sha256": "cc89affee4cf4c623adc143ce824c60703b478f1adf57817dab438d7309c9256"
+  },
+  {
+   "ib": 225,
+   "attempt": 1,
+   "yaw_mid": 331.875,
+   "pitch_mid": -15.0,
+   "between": [
+    "y326.25 p-15",
+    "y337.5 p-15"
+   ],
+   "bbox": [
+    131,
+    107,
+    669,
+    1109
+   ],
+   "margins_ltrb": [
+    131,
+    107,
+    131,
+    91
+   ],
+   "ahash16_dist_AB": [
+    27,
+    34
+   ],
+   "cowl_mode": [
+    88,
+    31,
+    87
+   ],
+   "speckle": 0.0153,
+   "gate": "PASS",
+   "file": "assets/inbetween-raw/ib-225.png",
+   "sha256": "9d3151459ec7a4fe2c402c8e97e5663507030d8be22be7631f39cb80b27f5adf"
+  },
+  {
+   "ib": 228,
+   "attempt": 2,
+   "yaw_mid": 5.625,
+   "pitch_mid": -30.0,
+   "between": [
+    "y0 p-30",
+    "y11.25 p-30"
+   ],
+   "bbox": [
+    115,
+    110,
+    678,
+    1089
+   ],
+   "margins_ltrb": [
+    115,
+    110,
+    122,
+    111
+   ],
+   "ahash16_dist_AB": [
+    34,
+    34
+   ],
+   "cowl_mode": [
+    93,
+    29,
+    96
+   ],
+   "speckle": 0.0066,
+   "gate": "PASS",
+   "file": "assets/inbetween-raw/ib-228.png",
+   "sha256": "b46d07178f1834cc092e3ac7bf1ea326b35f3ca4bbbb819d9431e8675ef74a1c"
+  },
+  {
+   "ib": 230,
+   "attempt": 2,
+   "yaw_mid": 28.125,
+   "pitch_mid": -30.0,
+   "between": [
+    "y22.5 p-30",
+    "y33.75 p-30"
+   ],
+   "bbox": [
+    133,
+    108,
+    732,
+    1090
+   ],
+   "margins_ltrb": [
+    133,
+    108,
+    68,
+    110
+   ],
+   "ahash16_dist_AB": [
+    32,
+    21
+   ],
+   "cowl_mode": [
+    88,
+    31,
+    89
+   ],
+   "speckle": 0.0142,
+   "gate": "PASS",
+   "file": "assets/inbetween-raw/ib-230.png",
+   "sha256": "daab4603024bb14d54922bf2e131960e35920670cc8b66b8ad30900cedaed33b"
+  }
+ ],
+ "rejects": [
+  {
+   "ib": 228,
+   "attempt": 1,
+   "reason": "GATE PASS speckle 0.0052 cowl (88,31,91) margins [97,109,99,92] ahash [33,33] but visually overshot yaw, more turned than both near-front anchors, not midway; kept in staging/ib-228-att1.png"
+  },
+  {
+   "ib": 230,
+   "attempt": 1,
+   "reason": "GATE PASS speckle 0.0167 cowl (88,31,87) margins [145,108,151,104] ahash [25,24] but torso too front-facing vs both turned anchors, not midway; kept in staging/ib-230-att1.png"
+  }
+ ],
+ "signed": "\u2014 Muse Cape (raw-alpha regen lane)"
+}

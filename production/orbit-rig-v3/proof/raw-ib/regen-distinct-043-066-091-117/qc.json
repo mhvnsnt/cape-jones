@@ -1,0 +1,475 @@
+{
+ "ahash16": "composite (40,40,50), L, 16x16 default resize, bit>mean",
+ "attempts": [
+  {
+   "ib": 43,
+   "bbox": [
+    188,
+    81,
+    572,
+    1133
+   ],
+   "margins_ltrb": [
+    188,
+    81,
+    228,
+    67
+   ],
+   "height": 1052,
+   "width": 384,
+   "ahash16_dist_a": 18,
+   "ahash16_dist_b": 16,
+   "cowl_mode": [
+    89,
+    33,
+    88
+   ],
+   "cowl_delta": [
+    1,
+    3,
+    2
+   ],
+   "speckle": 0.0,
+   "sha256": "a67052cc2436a2023fdc68f87cbca1fe0444922a1d983b29a1e23ae8e6dfcdc9",
+   "attempt": 1,
+   "gate": "FAIL",
+   "gate_note": "sharpness lap175.0<400",
+   "saved": false,
+   "staging": "proof/raw-ib/regen-distinct-043-066-091-117/staging/ib-043-att1.png"
+  },
+  {
+   "ib": 43,
+   "bbox": [
+    198,
+    82,
+    561,
+    1131
+   ],
+   "margins_ltrb": [
+    198,
+    82,
+    239,
+    69
+   ],
+   "height": 1049,
+   "width": 363,
+   "ahash16_dist_a": 19,
+   "ahash16_dist_b": 21,
+   "cowl_mode": [
+    89,
+    35,
+    85
+   ],
+   "cowl_delta": [
+    1,
+    5,
+    5
+   ],
+   "speckle": 0.0008,
+   "sha256": "6d1bfc447d787947f1b0007890c53ba7695512e3055e64992ae019ad6d19dcea",
+   "attempt": 2,
+   "gate": "PASS",
+   "gate_note": "lap576.2",
+   "saved": true,
+   "staging": "proof/raw-ib/regen-distinct-043-066-091-117/staging/ib-043-att2.png"
+  },
+  {
+   "ib": 66,
+   "bbox": [
+    112,
+    88,
+    724,
+    1114
+   ],
+   "margins_ltrb": [
+    112,
+    88,
+    76,
+    86
+   ],
+   "height": 1026,
+   "width": 612,
+   "ahash16_dist_a": 21,
+   "ahash16_dist_b": 22,
+   "cowl_mode": [
+    90,
+    28,
+    88
+   ],
+   "cowl_delta": [
+    0,
+    2,
+    2
+   ],
+   "speckle": 0.0002,
+   "sha256": "9a911014483cff3b6f787c41c818768656e1d2df65d905fa87c5310065ff7a03",
+   "attempt": 1,
+   "gate": "PASS",
+   "gate_note": "lap1235.9 reject scale h1026",
+   "saved": false,
+   "staging": "proof/raw-ib/regen-distinct-043-066-091-117/staging/ib-066-att1.png"
+  },
+  {
+   "ib": 66,
+   "bbox": [
+    100,
+    56,
+    736,
+    1146
+   ],
+   "margins_ltrb": [
+    100,
+    56,
+    64,
+    54
+   ],
+   "height": 1090,
+   "width": 636,
+   "ahash16_dist_a": 13,
+   "ahash16_dist_b": 8,
+   "cowl_mode": [
+    90,
+    30,
+    89
+   ],
+   "cowl_delta": [
+    0,
+    0,
+    1
+   ],
+   "speckle": 0.0,
+   "sha256": "ffb507af26bb2cfb9963528af1841cba9b7815d66c0dbc6275dadea8e250de92",
+   "attempt": 2,
+   "gate": "PASS",
+   "gate_note": "lap1784.6",
+   "saved": true,
+   "staging": "proof/raw-ib/regen-distinct-043-066-091-117/staging/ib-066-att2.png"
+  },
+  {
+   "ib": 91,
+   "bbox": [
+    253,
+    104,
+    539,
+    1075
+   ],
+   "margins_ltrb": [
+    253,
+    104,
+    261,
+    125
+   ],
+   "height": 971,
+   "width": 286,
+   "ahash16_dist_a": 17,
+   "ahash16_dist_b": 15,
+   "cowl_mode": [
+    90,
+    30,
+    89
+   ],
+   "cowl_delta": [
+    0,
+    0,
+    1
+   ],
+   "speckle": 0.0029,
+   "sha256": "14f4ec9340d0ebebd9003222cde8ee02500a529fd22b26ae769226416bf09a57",
+   "attempt": 1,
+   "gate": "PASS",
+   "gate_note": "lap1092.2 reject scale h971 narrow",
+   "saved": false,
+   "staging": "proof/raw-ib/regen-distinct-043-066-091-117/staging/ib-091-att1.png"
+  },
+  {
+   "ib": 91,
+   "bbox": [
+    262,
+    102,
+    552,
+    1094
+   ],
+   "margins_ltrb": [
+    262,
+    102,
+    248,
+    106
+   ],
+   "height": 992,
+   "width": 290,
+   "ahash16_dist_a": 8,
+   "ahash16_dist_b": 14,
+   "cowl_mode": [
+    90,
+    30,
+    89
+   ],
+   "cowl_delta": [
+    0,
+    0,
+    1
+   ],
+   "speckle": 0.0037,
+   "sha256": "b010d3147cea7c6528963ee8aeaa70bd6f8909aca5bb6584b9e555953a3f6520",
+   "attempt": 2,
+   "gate": "PASS",
+   "gate_note": "lap1206.0 reject scale h992",
+   "saved": false,
+   "staging": "proof/raw-ib/regen-distinct-043-066-091-117/staging/ib-091-att2.png"
+  },
+  {
+   "ib": 91,
+   "bbox": [
+    247,
+    70,
+    553,
+    1134
+   ],
+   "margins_ltrb": [
+    247,
+    70,
+    247,
+    66
+   ],
+   "height": 1064,
+   "width": 306,
+   "ahash16_dist_a": 4,
+   "ahash16_dist_b": 16,
+   "cowl_mode": [
+    90,
+    30,
+    89
+   ],
+   "cowl_delta": [
+    0,
+    0,
+    1
+   ],
+   "speckle": 0.0008,
+   "sha256": "ecaaedf15270aad681a828ca253410d3573cfd40b22883d2f38c8f5012c286be",
+   "attempt": 3,
+   "gate": "PASS",
+   "gate_note": "lap1700.9",
+   "saved": true,
+   "staging": "proof/raw-ib/regen-distinct-043-066-091-117/staging/ib-091-att3.png"
+  },
+  {
+   "ib": 117,
+   "bbox": [
+    179,
+    91,
+    622,
+    1115
+   ],
+   "margins_ltrb": [
+    179,
+    91,
+    178,
+    85
+   ],
+   "height": 1024,
+   "width": 443,
+   "ahash16_dist_a": 19,
+   "ahash16_dist_b": 18,
+   "cowl_mode": [
+    87,
+    30,
+    88
+   ],
+   "cowl_delta": [
+    3,
+    0,
+    2
+   ],
+   "speckle": 0.0,
+   "sha256": "d1cd8d3d74108884577ae81b579c577c45a3c41c8eaaaea67cee4b3597d5743f",
+   "attempt": 1,
+   "gate": "PASS",
+   "gate_note": "lap510.2 reject scale h1024",
+   "saved": false,
+   "staging": "proof/raw-ib/regen-distinct-043-066-091-117/staging/ib-117-att1.png"
+  },
+  {
+   "ib": 117,
+   "bbox": [
+    182,
+    59,
+    619,
+    1148
+   ],
+   "margins_ltrb": [
+    182,
+    59,
+    181,
+    52
+   ],
+   "height": 1089,
+   "width": 437,
+   "ahash16_dist_a": 21,
+   "ahash16_dist_b": 18,
+   "cowl_mode": [
+    90,
+    30,
+    89
+   ],
+   "cowl_delta": [
+    0,
+    0,
+    1
+   ],
+   "speckle": 0.0,
+   "sha256": "1f5b551003bde0cefbdbb4d0e5abc09398577efada772b5f33f4b8b646e07a63",
+   "attempt": 2,
+   "gate": "PASS",
+   "gate_note": "lap576.1",
+   "saved": true,
+   "staging": "proof/raw-ib/regen-distinct-043-066-091-117/staging/ib-117-att2.png"
+  }
+ ],
+ "saved": [
+  {
+   "ib": 43,
+   "bbox": [
+    198,
+    82,
+    561,
+    1131
+   ],
+   "margins_ltrb": [
+    198,
+    82,
+    239,
+    69
+   ],
+   "height": 1049,
+   "width": 363,
+   "ahash16_dist_a": 19,
+   "ahash16_dist_b": 21,
+   "cowl_mode": [
+    89,
+    35,
+    85
+   ],
+   "cowl_delta": [
+    1,
+    5,
+    5
+   ],
+   "speckle": 0.0008,
+   "sha256": "6d1bfc447d787947f1b0007890c53ba7695512e3055e64992ae019ad6d19dcea",
+   "attempt": 2,
+   "gate": "PASS",
+   "gate_note": "lap576.2",
+   "saved": true,
+   "staging": "proof/raw-ib/regen-distinct-043-066-091-117/staging/ib-043-att2.png"
+  },
+  {
+   "ib": 66,
+   "bbox": [
+    100,
+    56,
+    736,
+    1146
+   ],
+   "margins_ltrb": [
+    100,
+    56,
+    64,
+    54
+   ],
+   "height": 1090,
+   "width": 636,
+   "ahash16_dist_a": 13,
+   "ahash16_dist_b": 8,
+   "cowl_mode": [
+    90,
+    30,
+    89
+   ],
+   "cowl_delta": [
+    0,
+    0,
+    1
+   ],
+   "speckle": 0.0,
+   "sha256": "ffb507af26bb2cfb9963528af1841cba9b7815d66c0dbc6275dadea8e250de92",
+   "attempt": 2,
+   "gate": "PASS",
+   "gate_note": "lap1784.6",
+   "saved": true,
+   "staging": "proof/raw-ib/regen-distinct-043-066-091-117/staging/ib-066-att2.png"
+  },
+  {
+   "ib": 91,
+   "bbox": [
+    247,
+    70,
+    553,
+    1134
+   ],
+   "margins_ltrb": [
+    247,
+    70,
+    247,
+    66
+   ],
+   "height": 1064,
+   "width": 306,
+   "ahash16_dist_a": 4,
+   "ahash16_dist_b": 16,
+   "cowl_mode": [
+    90,
+    30,
+    89
+   ],
+   "cowl_delta": [
+    0,
+    0,
+    1
+   ],
+   "speckle": 0.0008,
+   "sha256": "ecaaedf15270aad681a828ca253410d3573cfd40b22883d2f38c8f5012c286be",
+   "attempt": 3,
+   "gate": "PASS",
+   "gate_note": "lap1700.9",
+   "saved": true,
+   "staging": "proof/raw-ib/regen-distinct-043-066-091-117/staging/ib-091-att3.png"
+  },
+  {
+   "ib": 117,
+   "bbox": [
+    182,
+    59,
+    619,
+    1148
+   ],
+   "margins_ltrb": [
+    182,
+    59,
+    181,
+    52
+   ],
+   "height": 1089,
+   "width": 437,
+   "ahash16_dist_a": 21,
+   "ahash16_dist_b": 18,
+   "cowl_mode": [
+    90,
+    30,
+    89
+   ],
+   "cowl_delta": [
+    0,
+    0,
+    1
+   ],
+   "speckle": 0.0,
+   "sha256": "1f5b551003bde0cefbdbb4d0e5abc09398577efada772b5f33f4b8b646e07a63",
+   "attempt": 2,
+   "gate": "PASS",
+   "gate_note": "lap576.1",
+   "saved": true,
+   "staging": "proof/raw-ib/regen-distinct-043-066-091-117/staging/ib-117-att2.png"
+  }
+ ]
+}

@@ -1,0 +1,70 @@
+[
+ {
+  "ib": 321,
+  "attempt": "att5b",
+  "yaw_mid": 331.875,
+  "pitch_mid": -60.0,
+  "a_label": "y326.25 p-60",
+  "b_label": "y337.5 p-60",
+  "gen": "proof/raw-ib/regen-321-324/gen/media-generation-one-single-panel-image-exactly-0-8d8bf5f4-571e-4cd3-894f-312f09f2ec36.webp",
+  "staging": "proof/raw-ib/regen-321-324/staging/att5b/ib-321.png",
+  "size": [
+   800,
+   1200
+  ],
+  "bbox": [
+   24,
+   136,
+   774,
+   1167
+  ],
+  "margins_ltrb": [
+   24,
+   136,
+   26,
+   33
+  ],
+  "center": [
+   399.0,
+   651.5
+  ],
+  "ahash16_dist_a": 26,
+  "ahash16_dist_b": 31,
+  "sha256": "699ac83584b13b068d13fdd8d27e41ac1cbb79a12ae7927943ed35d712ef7b4f",
+  "metric_pass": false
+ },
+ {
+  "ib": 322,
+  "attempt": "att5b",
+  "yaw_mid": 343.125,
+  "pitch_mid": -60.0,
+  "a_label": "y337.5 p-60",
+  "b_label": "y348.75 p-60",
+  "gen": "proof/raw-ib/regen-321-324/gen/media-generation-one-single-panel-image-exactly-0-5b7f4bfe-4ac1-48ba-99da-97ed37613619.webp",
+  "staging": "proof/raw-ib/regen-321-324/staging/att5b/ib-322.png",
+  "size": [
+   800,
+   1200
+  ],
+  "bbox": [
+   7,
+   195,
+   780,
+   1154
+  ],
+  "margins_ltrb": [
+   7,
+   195,
+   20,
+   46
+  ],
+  "center": [
+   393.5,
+   674.5
+  ],
+  "ahash16_dist_a": 20,
+  "ahash16_dist_b": 23,
+  "sha256": "c90c37909832b1d4e27608690bc1d1e159693649a338f7adbdeca64f428ec3b6",
+  "metric_pass": false
+ }
+]

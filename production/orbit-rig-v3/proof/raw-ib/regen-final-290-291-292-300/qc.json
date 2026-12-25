@@ -1,0 +1,94 @@
+[
+ {
+  "ib": 290,
+  "attempt": 1,
+  "gate": "FAIL speckle 0.0381>0.035",
+  "speckle": 0.0381,
+  "cowl_mode": [
+   86,
+   29,
+   83
+  ],
+  "margins_ltrb": [
+   45,
+   169,
+   49,
+   70
+  ],
+  "ahash16": [
+   28,
+   20
+  ],
+  "saved": false,
+  "visual": "midway ok"
+ },
+ {
+  "ib": 291,
+  "attempt": 1,
+  "gate": "PASS",
+  "speckle": 0.0,
+  "cowl_mode": [
+   84,
+   27,
+   82
+  ],
+  "margins_ltrb": [
+   61,
+   323,
+   61,
+   208
+  ],
+  "ahash16": [
+   52,
+   48
+  ],
+  "saved": false,
+  "visual": "reject scale: height 669 vs anchors 1014/932"
+ },
+ {
+  "ib": 292,
+  "attempt": 1,
+  "gate": "PASS",
+  "speckle": 0.0082,
+  "cowl_mode": [
+   83,
+   28,
+   99
+  ],
+  "margins_ltrb": [
+   59,
+   270,
+   60,
+   87
+  ],
+  "ahash16": [
+   18,
+   24
+  ],
+  "saved": false,
+  "visual": "reject identity: purple star emblem not V"
+ },
+ {
+  "ib": 300,
+  "attempt": 1,
+  "gate": "PASS",
+  "speckle": 0.0032,
+  "cowl_mode": [
+   88,
+   27,
+   89
+  ],
+  "margins_ltrb": [
+   100,
+   79,
+   112,
+   71
+  ],
+  "ahash16": [
+   26,
+   6
+  ],
+  "saved": false,
+  "visual": "reject not midway: essentially anchor B angle"
+ }
+]

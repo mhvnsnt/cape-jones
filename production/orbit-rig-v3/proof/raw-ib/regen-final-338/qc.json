@@ -1,0 +1,10 @@
+{
+ "task": "Cape Jones raw-alpha regen ib-338 ONLY, up to 4 attempts, yaw140.625 p-75, single-panel 800x1200, refs magenta inset ~94% cowl flattened RGB(90,30,90) refs only, ONE magenta key R>140,G<90,B>100->alpha0",
+ "attempts": [
+  {"attempt": 1, "result": "NOT GENERATED service_overloaded, no image produced, exact retry not made", "saved": null}
+ ],
+ "existing_untouched": {"file": "assets/inbetween-raw/ib-338.png", "gate": "FAIL edge-touch x2-737 + speckle 0.1283", "margins_ltrb": [2,157,62,116], "center": [370.0,620.5], "cowl_mode": [95,27,95], "cowl_delta": [5,3,5], "speckle": 0.1283, "sharpness_lap": 763.6, "ahash16_dist": [60,48], "sha256": "21c1a706bb85f47a404c7b4ffdd50904722da14e74efd29d344af5c19f538b03"},
+ "saved": null,
+ "remaining": "ib-338 fresh varied-prompt attempt(s) once generation service recovers; refs ready in proof/raw-ib/regen-final-278-328-329-338/refs/ib-338-{a,b}-magenta.png",
+ "signed": "— Muse Cape (raw-alpha regen lane)"
+}

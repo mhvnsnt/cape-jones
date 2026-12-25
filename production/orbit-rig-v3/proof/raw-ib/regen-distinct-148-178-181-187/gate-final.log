@@ -1,0 +1,66 @@
+
+== assets/inbetween-raw/ib-148.png ==
+
+== assets/inbetween-raw/ib-178.png ==
+
+== assets/inbetween-raw/ib-181.png ==
+
+== assets/inbetween-raw/ib-187.png ==
+
+--- GATE REPORT ---
+PASS  frozen-masters-hash  master_head hash ok; master_figure hash ok; master_head_2x_frozen hash ok
+PASS  placement:sleepy-mouth-239,154  bank record must carry centre (239,154) 44x18
+PASS  ib-148.png:unused-blocklist  not blocklisted (712 hashes)
+PASS  ib-148.png:lane-ownership  owner=unclaimed lane=None
+PASS  ib-148.png:proofs-never-inputs  sources=['assets/cells354-drawn/p15-back-left/cell-y180_0_p+15.png', 'assets/cells354-drawn/p15-back-left/cell-y191_25_p+15.png']
+PASS  ib-148.png:source-is-master  sources must declare master/ layered source in .gate.json, got ['assets/cells354-drawn/p15-back-left/cell-y180_0_p+15.png', 'assets/cells354-drawn/p15-back-left/cell-y191_25_p+15.png']
+PASS  ib-148.png:one-resample  resamples=0 nearest=False
+PASS  ib-148.png:sharpness-floor  lap=806.1 floor=400.0 (approved 517.3)
+PASS  ib-148.png:flat-fill-audit  known flat-fill px=0
+PASS  ib-148.png:clean-alpha-no-black-halo  halo px=0 (0.00% of opaque)
+PASS  ib-148.png:weird-crop-edge  alpha bbox x175-624 y57-1157 canvas (800, 1200) (edge-touch = cropped)
+PASS  ib-148.png:clean-alpha-no-rectangle  alpha bbox fill=0.671 (figure <0.76, unkeyed bg rectangle >0.90)
+PASS  ib-148.png:palette-lock-cowl  cowl mode (90, 31, 87) target (90, 30, 90) delta [0, 1, 3] tol 12
+PASS  ib-148.png:cowl-alpha-interior  semi-transparent purple px=0 (magenta keyer alpha-eat; anchors 0)
+PASS  ib-148.png:eye-mask-purple-blotch  cowl speckle=0.0002 (splotch defect >0.035, keys median 0.019; quarantine, never smooth-fix)
+PASS  ib-178.png:unused-blocklist  not blocklisted (712 hashes)
+PASS  ib-178.png:lane-ownership  owner=unclaimed lane=None
+PASS  ib-178.png:proofs-never-inputs  sources=['assets/cells354-drawn/p0-back/cell-y157_5_p+0.png', 'assets/cells354-drawn/p0-back/cell-y168_75_p+0.png']
+PASS  ib-178.png:source-is-master  sources must declare master/ layered source in .gate.json, got ['assets/cells354-drawn/p0-back/cell-y157_5_p+0.png', 'assets/cells354-drawn/p0-back/cell-y168_75_p+0.png']
+PASS  ib-178.png:one-resample  resamples=0 nearest=False
+PASS  ib-178.png:sharpness-floor  lap=611.9 floor=400.0 (approved 517.3)
+PASS  ib-178.png:flat-fill-audit  known flat-fill px=0
+PASS  ib-178.png:clean-alpha-no-black-halo  halo px=0 (0.00% of opaque)
+PASS  ib-178.png:weird-crop-edge  alpha bbox x192-608 y55-1161 canvas (800, 1200) (edge-touch = cropped)
+PASS  ib-178.png:clean-alpha-no-rectangle  alpha bbox fill=0.697 (figure <0.76, unkeyed bg rectangle >0.90)
+PASS  ib-178.png:palette-lock-cowl  cowl mode (88, 31, 89) target (90, 30, 90) delta [2, 1, 1] tol 12
+PASS  ib-178.png:cowl-alpha-interior  semi-transparent purple px=0 (magenta keyer alpha-eat; anchors 0)
+PASS  ib-178.png:eye-mask-purple-blotch  cowl speckle=0.0005 (splotch defect >0.035, keys median 0.019; quarantine, never smooth-fix)
+PASS  ib-181.png:unused-blocklist  not blocklisted (712 hashes)
+PASS  ib-181.png:lane-ownership  owner=unclaimed lane=None
+PASS  ib-181.png:proofs-never-inputs  sources=['assets/cells354-drawn/p0-back-left/cell-y191_25_p+0.png', 'assets/cells354-drawn/p0-back-left/cell-y202_5_p+0.png']
+PASS  ib-181.png:source-is-master  sources must declare master/ layered source in .gate.json, got ['assets/cells354-drawn/p0-back-left/cell-y191_25_p+0.png', 'assets/cells354-drawn/p0-back-left/cell-y202_5_p+0.png']
+PASS  ib-181.png:one-resample  resamples=0 nearest=False
+PASS  ib-181.png:sharpness-floor  lap=687.0 floor=400.0 (approved 517.3)
+PASS  ib-181.png:flat-fill-audit  known flat-fill px=0
+PASS  ib-181.png:clean-alpha-no-black-halo  halo px=0 (0.00% of opaque)
+PASS  ib-181.png:weird-crop-edge  alpha bbox x164-639 y56-1159 canvas (800, 1200) (edge-touch = cropped)
+PASS  ib-181.png:clean-alpha-no-rectangle  alpha bbox fill=0.586 (figure <0.76, unkeyed bg rectangle >0.90)
+PASS  ib-181.png:palette-lock-cowl  cowl mode (88, 34, 86) target (90, 30, 90) delta [2, 4, 4] tol 12
+PASS  ib-181.png:cowl-alpha-interior  semi-transparent purple px=0 (magenta keyer alpha-eat; anchors 0)
+PASS  ib-181.png:eye-mask-purple-blotch  cowl speckle=0.0002 (splotch defect >0.035, keys median 0.019; quarantine, never smooth-fix)
+PASS  ib-187.png:unused-blocklist  not blocklisted (712 hashes)
+PASS  ib-187.png:lane-ownership  owner=unclaimed lane=None
+PASS  ib-187.png:proofs-never-inputs  sources=['assets/cells354-drawn/p0-left/cell-y258_75_p+0.png', 'assets/cells354-spherical/cells/cell-y270_0_p+0.png']
+PASS  ib-187.png:source-is-master  sources must declare master/ layered source in .gate.json, got ['assets/cells354-drawn/p0-left/cell-y258_75_p+0.png', 'assets/cells354-spherical/cells/cell-y270_0_p+0.png']
+PASS  ib-187.png:one-resample  resamples=0 nearest=False
+PASS  ib-187.png:sharpness-floor  lap=1372.9 floor=400.0 (approved 517.3)
+PASS  ib-187.png:flat-fill-audit  known flat-fill px=0
+PASS  ib-187.png:clean-alpha-no-black-halo  halo px=0 (0.00% of opaque)
+PASS  ib-187.png:weird-crop-edge  alpha bbox x261-701 y57-1158 canvas (800, 1200) (edge-touch = cropped)
+PASS  ib-187.png:clean-alpha-no-rectangle  alpha bbox fill=0.430 (figure <0.76, unkeyed bg rectangle >0.90)
+PASS  ib-187.png:palette-lock-cowl  cowl mode (88, 33, 88) target (90, 30, 90) delta [2, 3, 2] tol 12
+PASS  ib-187.png:cowl-alpha-interior  semi-transparent purple px=0 (magenta keyer alpha-eat; anchors 0)
+PASS  ib-187.png:eye-mask-purple-blotch  cowl speckle=0.0009 (splotch defect >0.035, keys median 0.019; quarantine, never smooth-fix)
+
+GATE PASS — ship

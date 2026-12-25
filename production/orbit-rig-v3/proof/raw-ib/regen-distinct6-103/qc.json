@@ -1,0 +1,318 @@
+[
+ {
+  "ib": 103,
+  "attempt": 1,
+  "yaw_mid": 39.375,
+  "pitch_mid": 30.0,
+  "a_label": "y33.75 p+30",
+  "b_label": "y45 p+30",
+  "gen": "media-generation-create-one-single-panel-image-0-8a4f46dd-1562-453d-802f-18d5306dfdd1.webp",
+  "staging": "proof/raw-ib/regen-distinct6-103/staging/ib-103-att1.png",
+  "size": [
+   800,
+   1200
+  ],
+  "bbox": [
+   187,
+   52,
+   614,
+   1166
+  ],
+  "width": 427,
+  "height": 1114,
+  "margins_ltrb": [
+   187,
+   52,
+   186,
+   34
+  ],
+  "center": [
+   400.5,
+   609.0
+  ],
+  "interp_bbox": [
+   185.5,
+   50.0,
+   615.0,
+   1167.0
+  ],
+  "audit_ahash_da": 2,
+  "audit_ahash_db": 4,
+  "audit_ahash_ab": 4,
+  "magenta_fringe_opaque_px": 204,
+  "corners_rgb": [
+   [
+    255,
+    4,
+    250
+   ],
+   [
+    255,
+    8,
+    252
+   ],
+   [
+    252,
+    1,
+    245
+   ],
+   [
+    255,
+    4,
+    248
+   ]
+  ],
+  "cowl_mode": [
+   90,
+   30,
+   89
+  ],
+  "cowl_delta": [
+   0,
+   0,
+   1
+  ],
+  "sha256": "f08e282ea90bcc345fcc016aef8b5b1dbfe542ce56639d0af1cb2154ce2385bd",
+  "metric_pass": false,
+  "gate": "PASS",
+  "lap": 1217.3,
+  "verdict": "REJECT audit da2 (need >2); body reads near-A"
+ },
+ {
+  "ib": 103,
+  "attempt": 2,
+  "yaw_mid": 39.375,
+  "pitch_mid": 30.0,
+  "a_label": "y33.75 p+30",
+  "b_label": "y45 p+30",
+  "gen": "media-generation-draw-one-single-panel-image-ex-0-aaa791b9-4586-4cb2-80fc-eac6b9bf4b29.webp",
+  "staging": "proof/raw-ib/regen-distinct6-103/staging/ib-103-att2.png",
+  "size": [
+   800,
+   1200
+  ],
+  "bbox": [
+   188,
+   54,
+   613,
+   1163
+  ],
+  "width": 425,
+  "height": 1109,
+  "margins_ltrb": [
+   188,
+   54,
+   187,
+   37
+  ],
+  "center": [
+   400.5,
+   608.5
+  ],
+  "interp_bbox": [
+   185.5,
+   50.0,
+   615.0,
+   1167.0
+  ],
+  "audit_ahash_da": 3,
+  "audit_ahash_db": 3,
+  "audit_ahash_ab": 4,
+  "magenta_fringe_opaque_px": 677,
+  "corners_rgb": [
+   [
+    255,
+    5,
+    252
+   ],
+   [
+    255,
+    8,
+    254
+   ],
+   [
+    251,
+    0,
+    244
+   ],
+   [
+    253,
+    2,
+    246
+   ]
+  ],
+  "cowl_mode": [
+   90,
+   31,
+   87
+  ],
+  "cowl_delta": [
+   0,
+   1,
+   3
+  ],
+  "sha256": "c300759c5222f7d0ca1e0e804cf2d0ffa925034035b441f17ea3b76214ef1014",
+  "metric_pass": true,
+  "gate": "PASS",
+  "lap": 1168.2,
+  "verdict": "REJECT visually near-B head: far eye clipped tiny triangle, tan face width ~B not midway (metric pass da3/db3 only)"
+ },
+ {
+  "ib": 103,
+  "attempt": 3,
+  "yaw_mid": 39.375,
+  "pitch_mid": 30.0,
+  "a_label": "y33.75 p+30",
+  "b_label": "y45 p+30",
+  "gen": "media-generation-one-single-panel-drawing-exact-0-95e1f606-8e81-4c5a-8c4a-6f47587615ce.webp",
+  "staging": "proof/raw-ib/regen-distinct6-103/staging/ib-103-att3.png",
+  "size": [
+   800,
+   1200
+  ],
+  "bbox": [
+   185,
+   56,
+   619,
+   1167
+  ],
+  "width": 434,
+  "height": 1111,
+  "margins_ltrb": [
+   185,
+   56,
+   181,
+   33
+  ],
+  "center": [
+   402.0,
+   611.5
+  ],
+  "interp_bbox": [
+   185.5,
+   50.0,
+   615.0,
+   1167.0
+  ],
+  "audit_ahash_da": 1,
+  "audit_ahash_db": 3,
+  "audit_ahash_ab": 4,
+  "magenta_fringe_opaque_px": 773,
+  "corners_rgb": [
+   [
+    255,
+    4,
+    248
+   ],
+   [
+    255,
+    4,
+    254
+   ],
+   [
+    250,
+    0,
+    238
+   ],
+   [
+    254,
+    4,
+    243
+   ]
+  ],
+  "cowl_mode": [
+   90,
+   30,
+   89
+  ],
+  "cowl_delta": [
+   0,
+   0,
+   1
+  ],
+  "sha256": "e4a9e340a589d95b642eeab7fb252463ac6cd6a9a2b8f0a82487749c2148f6e8",
+  "metric_pass": false,
+  "gate": "PASS",
+  "lap": 1223.8,
+  "verdict": "REJECT audit da1 (need >2); visually midway"
+ },
+ {
+  "ib": 103,
+  "attempt": 4,
+  "yaw_mid": 39.375,
+  "pitch_mid": 30.0,
+  "a_label": "y33.75 p+30",
+  "b_label": "y45 p+30",
+  "gen": "media-generation-one-single-panel-drawing-exact-0-8b568710-a005-4df1-b827-d24aebf98a9d.webp",
+  "staging": "proof/raw-ib/regen-distinct6-103/staging/ib-103-att4.png",
+  "size": [
+   800,
+   1200
+  ],
+  "bbox": [
+   187,
+   52,
+   614,
+   1166
+  ],
+  "width": 427,
+  "height": 1114,
+  "margins_ltrb": [
+   187,
+   52,
+   186,
+   34
+  ],
+  "center": [
+   400.5,
+   609.0
+  ],
+  "interp_bbox": [
+   185.5,
+   50.0,
+   615.0,
+   1167.0
+  ],
+  "audit_ahash_da": 2,
+  "audit_ahash_db": 4,
+  "audit_ahash_ab": 4,
+  "magenta_fringe_opaque_px": 539,
+  "corners_rgb": [
+   [
+    255,
+    5,
+    249
+   ],
+   [
+    255,
+    5,
+    252
+   ],
+   [
+    251,
+    0,
+    242
+   ],
+   [
+    255,
+    4,
+    246
+   ]
+  ],
+  "cowl_mode": [
+   87,
+   40,
+   76
+  ],
+  "cowl_delta": [
+   3,
+   10,
+   14
+  ],
+  "sha256": "819a065948863bddf0b7559f932f35e47d206d9633520d1cdb69a78fb325a703",
+  "metric_pass": false,
+  "gate": "FAIL palette-lock-cowl (87,40,76) delta[3,10,14] tol12",
+  "lap": 1137.0,
+  "verdict": "REJECT gate FAIL + audit da2"
+ }
+]

@@ -1,0 +1,14 @@
+{
+ "lane": "raw-alpha regen distinct 316-337",
+ "method": "SINGLE-PANEL 800x1200, magenta refs cowl-flattened (90,30,90) + cape pure black refs-only at full anchor scale, ONE magenta key R>140,G<90,B>100 -> alpha0, NO palette/smooth/resample/warp/flood/crossfade/hand-fill on outputs; gate staged gate.py+sidecar; ahash16 composite (40,40,50),L,16x16,bit>mean",
+ "targets": {"316": "yaw275.625 pitch-60 between y270 p-60 and y281.25 p-60; existing da8/db1",
+             "337": "yaw129.375 pitch-75 between y123.75 p-75 and y135 p-75; existing da2/db41"},
+ "attempts": [
+  {"ib":316,"att":1,"refs":"A+B geometric halfway","gate":"PASS lap637.7 cowl(86,35,86) delta[4,5,4] speckle0.0005","margins_ltrb":[101,73,101,32],"ahash16_da_db":[7,2],"verdict":"REJECT distinctness db=2 not >2 (bbox copied B); rejects/ib-316-att1-reject-ahash-db2.png"},
+  {"ib":316,"att":2,"refs":"A only, varied prompt, halfway landmarks","gate":"FAIL sharpness lap211.3 floor400; palette PASS cowl(86,30,81) delta[4,0,9] speckle0.0021","margins_ltrb":[110,48,113,34],"ahash16_da_db":[5,12],"verdict":"REJECT gate sharpness (visually midway, thin/soft ink); rejects/ib-316-att2-reject-sharpness.png"},
+  {"ib":337,"att":1,"refs":"A+B geometric halfway + landmarks","gate":"PASS lap814.8 cowl(87,30,86) delta[3,0,4] speckle0.0006","margins_ltrb":[83,145,86,75],"ahash16_da_db":[27,20],"sha256":"fa20c82447dcb8bc72457dfcfdb455bf60f58c1aa1fafdb6389740fa63d6481b","verdict":"SAVED assets/inbetween-raw/ib-337.png visually midway (cape width/leg gap/sole rotation between anchors); gate re-run on saved file PASS"}
+ ],
+ "saved": ["assets/inbetween-raw/ib-337.png"],
+ "unsaved": ["ib-316 (2/2 attempts used; existing file unchanged sha fc8cdeda da8/db1)"],
+ "signed": "— Muse Cape (raw-alpha regen lane)"
+}

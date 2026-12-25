@@ -1,0 +1,219 @@
+{
+ "lane": "raw-alpha regen distinct 310-316-037-060",
+ "method": "single-panel 800x1200, magenta refs cowl-flattened refs-only, ONE magenta key R>140,G<90,B>100, no palette/smooth/resample/warp/flood/crossfade/hand-fill",
+ "attempts": [
+  {
+   "ib": 310,
+   "att": 1,
+   "refs": "A only halfway rotation",
+   "gate": "PASS lap680.5",
+   "margins_ltrb": [
+    65,
+    82,
+    68,
+    79
+   ],
+   "ahash16": [
+    11,
+    28
+   ],
+   "cowl": [
+    89,
+    30,
+    84
+   ],
+   "verdict": "SAVED visually midway"
+  },
+  {
+   "ib": 316,
+   "att": 1,
+   "refs": "A only",
+   "gate": "FAIL sharpness lap192.2",
+   "margins_ltrb": [
+    135,
+    88,
+    138,
+    71
+   ],
+   "ahash16": [
+    16,
+    12
+   ],
+   "cowl": [
+    90,
+    39,
+    84
+   ],
+   "verdict": "reject"
+  },
+  {
+   "ib": 316,
+   "att": 2,
+   "refs": "A only crisp",
+   "gate": "FAIL palette cowl mode (92,57,80) delta[2,27,10]",
+   "margins_ltrb": [
+    109,
+    67,
+    109,
+    67
+   ],
+   "ahash16": [
+    9,
+    11
+   ],
+   "cowl": [
+    92,
+    57,
+    80
+   ],
+   "verdict": "reject"
+  },
+  {
+   "ib": 316,
+   "att": 3,
+   "refs": "A+B explicit",
+   "gate": "NOT GENERATED - image service overloaded, not retried",
+   "verdict": "unsaved, existing ib-316 unchanged (db=1)"
+  },
+  {
+   "ib": 37,
+   "att": 1,
+   "refs": "A only",
+   "gate": "PASS lap1165.2",
+   "margins_ltrb": [
+    64,
+    231,
+    78,
+    64
+   ],
+   "ahash16": [
+    26,
+    43
+   ],
+   "cowl": [
+    90,
+    28,
+    88
+   ],
+   "verdict": "reject visual: near-frontal, too small/high top margin"
+  },
+  {
+   "ib": 37,
+   "att": 2,
+   "refs": "A+B explicit",
+   "gate": "PASS lap1179.2",
+   "margins_ltrb": [
+    87,
+    84,
+    71,
+    77
+   ],
+   "ahash16": [
+    62,
+    21
+   ],
+   "cowl": [
+    90,
+    30,
+    89
+   ],
+   "verdict": "reject visual: over-turned toward B, narrow"
+  },
+  {
+   "ib": 37,
+   "att": 3,
+   "refs": "A+B modest halfway",
+   "gate": "PASS lap1259.4",
+   "margins_ltrb": [
+    56,
+    93,
+    63,
+    92
+   ],
+   "ahash16": [
+    50,
+    27
+   ],
+   "cowl": [
+    90,
+    30,
+    89
+   ],
+   "verdict": "SAVED visually midway"
+  },
+  {
+   "ib": 60,
+   "att": 1,
+   "refs": "A only",
+   "gate": "FAIL sharpness lap284.2",
+   "margins_ltrb": [
+    237,
+    83,
+    218,
+    84
+   ],
+   "ahash16": [
+    16,
+    10
+   ],
+   "cowl": [
+    89,
+    33,
+    88
+   ],
+   "verdict": "reject"
+  },
+  {
+   "ib": 60,
+   "att": 2,
+   "refs": "A only crisp",
+   "gate": "PASS lap534.3",
+   "margins_ltrb": [
+    237,
+    68,
+    208,
+    63
+   ],
+   "ahash16": [
+    23,
+    19
+   ],
+   "cowl": [
+    92,
+    36,
+    84
+   ],
+   "verdict": "reject visual: slim drift vs att3 balance"
+  },
+  {
+   "ib": 60,
+   "att": 3,
+   "refs": "A+B explicit",
+   "gate": "PASS lap577.5",
+   "margins_ltrb": [
+    220,
+    86,
+    221,
+    68
+   ],
+   "ahash16": [
+    15,
+    11
+   ],
+   "cowl": [
+    87,
+    40,
+    78
+   ],
+   "verdict": "SAVED visually midway"
+  }
+ ],
+ "saved": [
+  "assets/inbetween-raw/ib-310.png",
+  "assets/inbetween-raw/ib-037.png",
+  "assets/inbetween-raw/ib-060.png"
+ ],
+ "unsaved": [
+  "ib-316"
+ ]
+}

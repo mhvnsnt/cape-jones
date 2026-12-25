@@ -1,0 +1,12 @@
+{
+ "task": "Cape Jones raw-alpha in-between regen ib-278,328,329,338 ONLY, single-panel 800x1200, refs magenta 94% inset cowl flattened RGB(90,30,90) REFS ONLY, ONE magenta key R>140,G<90,B>100->alpha0, RAW ALPHA LAW",
+ "image_calls": 4,
+ "attempts": [
+  {"ib":278,"attempt":1,"yaw_mid":208.125,"pitch_mid":-45.0,"gate":"PASS","cowl_mode":[86,27,84],"cowl_delta":[4,3,6],"speckle":0.0161,"sharpness":1077.1,"margins_ltrb":[53,92,50,77],"center":[401.5,607.5],"ahash16_dist":[24,24],"visual":"midway/distinct","saved":"assets/inbetween-raw/ib-278.png","sha256":"891df2e725c77a8fdbf1cd1c648b2aa8859666e15110a015b952b2ab9bba079e"},
+  {"ib":328,"attempt":1,"yaw_mid":39.375,"pitch_mid":-75.0,"gate":"PASS","cowl_mode":[95,19,90],"cowl_delta":[5,11,0],"speckle":0.0082,"sharpness":1503.3,"margins_ltrb":[21,218,41,171],"center":[390.0,623.5],"ahash16_dist":[12,31],"visual":"midway/distinct","saved":"assets/inbetween-raw/ib-328.png","sha256":"556b6e2f5929d3f179fa536c1aa2141e682ab7649e12f5579765e98a1a562a70"},
+  {"ib":329,"attempt":1,"yaw_mid":50.625,"pitch_mid":-75.0,"gate":"PASS","cowl_mode":[90,28,88],"cowl_delta":[0,2,2],"speckle":0.0194,"sharpness":1237.6,"margins_ltrb":[28,244,32,115],"center":[398.0,664.5],"ahash16_dist":[20,26],"visual":"midway/distinct","saved":"assets/inbetween-raw/ib-329.png","sha256":"1a2841d4629784c54fcb8ee3792610054a7f2c300dc7b17e6de9bd3fcdf8a969"},
+  {"ib":338,"attempt":1,"yaw_mid":140.625,"pitch_mid":-75.0,"gate":"NOT GENERATED service_overloaded, not retried","saved":null,"existing_untouched_gate":"FAIL edge-touch x2-737 + speckle 0.1283","existing_sha256":"21c1a706bb85f47a404c7b4ffdd50904722da14e74efd29d344af5c19f538b03"}
+ ],
+ "remaining": ["ib-338 one fresh attempt"],
+ "signed": "— Muse Cape (raw-alpha regen lane)"
+}

@@ -1,0 +1,299 @@
+{
+ "task": "Cape raw-alpha GATE-FAIL regen ib 340,342,343,353 SINGLE-PANEL 800x1200",
+ "law": "4 media.image_gen calls 800x1200 single-panel, solid-magenta anchor refs, cowl FLAT SOLID RGB(90,30,90) by prompt; ONE binary magenta key R>140&G<90&B>100 -> alpha0 only; no crop/resize/palette/smooth/resample/warp/flood/crossfade/handfill (refs/contact proof-only)",
+ "generations": 4,
+ "saved": [
+  "assets/inbetween-raw/ib-340.png",
+  "assets/inbetween-raw/ib-342.png",
+  "assets/inbetween-raw/ib-343.png",
+  "assets/inbetween-raw/ib-353.png"
+ ],
+ "results": [
+  {
+   "ib": 340,
+   "yaw_mid": 163.125,
+   "pitch_mid": -75.0,
+   "a_label": "y157.5 p-75",
+   "b_label": "y168.75 p-75",
+   "gen": "proof/raw-ib/regen-340-342-343-353-single/gen/media-generation-single-panel-only-exactly-one-0-165ccfcc-c517-4293-9143-9ef906de4b1a.webp",
+   "staging": "proof/raw-ib/regen-340-342-343-353-single/staging/ib-340.png",
+   "size": [
+    800,
+    1200
+   ],
+   "bbox": [
+    53,
+    133,
+    748,
+    1139
+   ],
+   "margins_ltrb": [
+    53,
+    133,
+    52,
+    61
+   ],
+   "center": [
+    400.5,
+    636.0
+   ],
+   "ahash16_dist_a": 4,
+   "ahash16_dist_b": 2,
+   "corners_rgb": [
+    [
+     255,
+     6,
+     249
+    ],
+    [
+     255,
+     6,
+     252
+    ],
+    [
+     253,
+     2,
+     246
+    ],
+    [
+     255,
+     6,
+     252
+    ]
+   ],
+   "sha256": "c418c281ffcf038e6ca63551a4d0ad979b9575aa27a1282fbf4d5f7c81f38769",
+   "metric_pass": true,
+   "visual": "PASS: single figure, cape/head/boot asymmetry between A y157.5 and B y168.75 back p-75, distinct both; flat purple cowl, white suit, black cape; face/eyes/V occluded as anchors.",
+   "gate": "PASS",
+   "lap": 663.8,
+   "cowl_mode": [
+    91,
+    32,
+    88
+   ],
+   "speckle": 0.0238,
+   "cowl_target": [
+    90,
+    30,
+    90
+   ],
+   "saved": "assets/inbetween-raw/ib-340.png",
+   "saved_sha256": "c418c281ffcf038e6ca63551a4d0ad979b9575aa27a1282fbf4d5f7c81f38769"
+  },
+  {
+   "ib": 342,
+   "yaw_mid": 185.625,
+   "pitch_mid": -75.0,
+   "a_label": "y180 p-75",
+   "b_label": "y191.25 p-75",
+   "gen": "proof/raw-ib/regen-340-342-343-353-single/gen/media-generation-single-panel-only-exactly-one-0-f7a887d0-513a-4aa3-bc72-ef6b68278f81.webp",
+   "staging": "proof/raw-ib/regen-340-342-343-353-single/staging/ib-342.png",
+   "size": [
+    800,
+    1200
+   ],
+   "bbox": [
+    50,
+    138,
+    750,
+    1137
+   ],
+   "margins_ltrb": [
+    50,
+    138,
+    50,
+    63
+   ],
+   "center": [
+    400.0,
+    637.5
+   ],
+   "ahash16_dist_a": 4,
+   "ahash16_dist_b": 8,
+   "corners_rgb": [
+    [
+     255,
+     6,
+     249
+    ],
+    [
+     255,
+     9,
+     252
+    ],
+    [
+     251,
+     0,
+     242
+    ],
+    [
+     255,
+     6,
+     249
+    ]
+   ],
+   "sha256": "cb5baef212dceb63be574d29f9686c5fbfad9f61afeb9016919dc190cc238836",
+   "metric_pass": true,
+   "visual": "PASS: single figure, cape spread/head/boot turn between A y180 and B y191.25 back p-75, distinct both; flat purple cowl, white suit, black cape; face/eyes/V occluded as anchors.",
+   "gate": "PASS",
+   "lap": 437.6,
+   "cowl_mode": [
+    93,
+    28,
+    91
+   ],
+   "speckle": 0.0346,
+   "cowl_target": [
+    90,
+    30,
+    90
+   ],
+   "saved": "assets/inbetween-raw/ib-342.png",
+   "saved_sha256": "cb5baef212dceb63be574d29f9686c5fbfad9f61afeb9016919dc190cc238836"
+  },
+  {
+   "ib": 343,
+   "yaw_mid": 196.875,
+   "pitch_mid": -75.0,
+   "a_label": "y191.25 p-75",
+   "b_label": "y202.5 p-75",
+   "gen": "proof/raw-ib/regen-340-342-343-353-single/gen/media-generation-single-panel-only-exactly-one-0-7c68b7e3-07e3-4c4f-b857-b9a2c6777576.webp",
+   "staging": "proof/raw-ib/regen-340-342-343-353-single/staging/ib-343.png",
+   "size": [
+    800,
+    1200
+   ],
+   "bbox": [
+    65,
+    132,
+    719,
+    1138
+   ],
+   "margins_ltrb": [
+    65,
+    132,
+    81,
+    62
+   ],
+   "center": [
+    392.0,
+    635.0
+   ],
+   "ahash16_dist_a": 20,
+   "ahash16_dist_b": 12,
+   "corners_rgb": [
+    [
+     254,
+     3,
+     249
+    ],
+    [
+     253,
+     4,
+     247
+    ],
+    [
+     249,
+     0,
+     241
+    ],
+    [
+     254,
+     3,
+     247
+    ]
+   ],
+   "sha256": "61fdac045ff2ccce035541a20115eedb3802f589a03b44074a07394eca40f329",
+   "metric_pass": true,
+   "visual": "PASS: single figure, cape lean/arm reveal/leg foreshortening between A y191.25 and B y202.5 p-75, distinct both; flat purple cowl, white suit, black cape; face/eyes/V occluded as anchors.",
+   "gate": "PASS",
+   "lap": 916.0,
+   "cowl_mode": [
+    89,
+    35,
+    97
+   ],
+   "speckle": 0.0131,
+   "cowl_target": [
+    90,
+    30,
+    90
+   ],
+   "saved": "assets/inbetween-raw/ib-343.png",
+   "saved_sha256": "61fdac045ff2ccce035541a20115eedb3802f589a03b44074a07394eca40f329"
+  },
+  {
+   "ib": 353,
+   "yaw_mid": 298.125,
+   "pitch_mid": -75.0,
+   "a_label": "y292.5 p-75",
+   "b_label": "y303.75 p-75",
+   "gen": "proof/raw-ib/regen-340-342-343-353-single/gen/media-generation-single-panel-only-exactly-one-0-a50073bd-800c-45ad-aa45-ec7ee08a38f5.webp",
+   "staging": "proof/raw-ib/regen-340-342-343-353-single/staging/ib-353.png",
+   "size": [
+    800,
+    1200
+   ],
+   "bbox": [
+    51,
+    212,
+    743,
+    1131
+   ],
+   "margins_ltrb": [
+    51,
+    212,
+    57,
+    69
+   ],
+   "center": [
+    397.0,
+    671.5
+   ],
+   "ahash16_dist_a": 20,
+   "ahash16_dist_b": 9,
+   "corners_rgb": [
+    [
+     255,
+     4,
+     250
+    ],
+    [
+     255,
+     8,
+     253
+    ],
+    [
+     255,
+     4,
+     248
+    ],
+    [
+     254,
+     5,
+     248
+    ]
+   ],
+   "sha256": "67bfb48b1443382c68c52d49cc1e3ab95aa9ceee46e01fae7e3fc29e5fd814fd",
+   "metric_pass": true,
+   "visual": "PASS: single figure, head/torso/cape/boot turn between A y292.5 and B y303.75 p-75, distinct both; flat purple cowl, tan face, white eye no pupil, white suit, black cape; purple V occluded at p-75 as in both anchors.",
+   "gate": "PASS",
+   "lap": 2103.4,
+   "cowl_mode": [
+    85,
+    30,
+    90
+   ],
+   "speckle": 0.0137,
+   "cowl_target": [
+    90,
+    30,
+    90
+   ],
+   "saved": "assets/inbetween-raw/ib-353.png",
+   "saved_sha256": "67bfb48b1443382c68c52d49cc1e3ab95aa9ceee46e01fae7e3fc29e5fd814fd"
+  }
+ ],
+ "contact": "proof/raw-ib/regen-340-342-343-353-single/contact.jpg",
+ "signed": "\u2014 Muse Cape (raw-alpha in-betweens lane)"
+}
