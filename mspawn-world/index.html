@@ -53,7 +53,8 @@ if (view === '2d') {
   let last = performance.now();
   (function frame(now) {
     const dt = Math.min(0.05, (now - last) / 1000); last = now;
-    game.input({ move: { x: axis(['d', 'arrowright'], ['a', 'arrowleft']), y: axis(['s', 'arrowdown'], ['w', 'arrowup']) }, press: pressed() });
+    game.input({ move: { x: axis(['d', 'arrowright'], ['a', 'arrowleft']), y: axis(['s', 'arrowdown'], ['w', 'arrowup']) }, press: pressed(),
+                 save: slotKey('k'), load: slotKey('l') }); // Wave 3: 2D save/load parity, same slot
     game.step(dt);
     game.draw(ctx, canvas.width, canvas.height);
     paint(game.remoteColor());
@@ -81,7 +82,7 @@ if (view === '2d') {
   renderer.setAnimationLoop((now) => {
     const dt = Math.min(0.05, (now - last) / 1000); last = now;
     game.input({ move: readMove(), press: pressed() });
-    game.input({ save: slotKey('k'), load: slotKey('l') });
+    game.input({ save: slotKey('k'), load: slotKey('l'), talk: slotKey('t'), skip: slotKey('x') }); // Wave 3: T talk, X skip hook
     game.step(dt);
     cam.update(dt);
     paint(world.state.show.remote.getStyle());

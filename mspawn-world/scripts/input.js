@@ -7,4 +7,7 @@ export function onInput(ctx, ev) {
   // Wave 2 save/load slot (K/L in index.html); no-op where unwired (2D view).
   if (ev.save) ctx.world.saveGame?.();
   if (ev.load) ctx.world.loadGame?.();
+  // Wave 3: T talks to whoever is here, X skips the active cutscene hook.
+  if (ev.talk) ctx.world.talk?.(ctx.world.state.npcsHere?.[0]);
+  if (ev.skip) ctx.world.skipCutscene?.();
 }

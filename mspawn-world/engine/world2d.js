@@ -16,6 +16,10 @@ import { load as yamlLoad } from '../vendor/js-yaml/js-yaml.mjs';
 import { makeGrader, gradePixels } from './grade.js';
 import { loadRig2D, drawFigure, restPose, shuffleDanceWalkPose, pressPose, FIG_TOP, FIG_FEET } from './rig2d.js';
 import { loadSideRig, drawSideFigure, sideWalkPose, SIDE_W, SIDE_H, SIDE_X0, WALK } from './rig2d_side.js';
+// Wave 3 (Muse Fringe, Dec 26): sharp contain-fit art path + save/load
+// parity with the 3D view on the same slot (src/chimera-wave2/capeDefs.js).
+import { containFit } from '../../src/chimera-wave3/artFit.js';
+import { createCapeRooms, saveSlot, loadSlot } from '../../src/chimera-wave2/capeDefs.js';
 
 export const PLATES = {
   room: 'cape-jones-rig/canonical-main-room-10-angles-20261101/canonical-main-room-approved-2d-20261101.png',
@@ -97,6 +101,7 @@ export async function createWorld2D({ base = '', loadImage, loadText, makeCanvas
     prevLight: null, fade: 1,
     walkPhase: 0, moving: 0, facing: 1, rig: 'front', contact: null,
     press: null,                    // seconds into a press, or null
+    presses: 0, hour: 20,           // Wave 3: save-slot parity fields
     after: 0,                       // seconds since the last click (smug side-eye)
     t: 0, log: [],
   };
@@ -108,7 +113,7 @@ export async function createWorld2D({ base = '', loadImage, loadText, makeCanvas
     const i = cyc.indexOf(state.light[zone]);
     state.prevLight = state.light[zone];
     state.light[zone] = cyc[(i + 1) % cyc.length];
-    state.fade = 0; state.after = 0;
+    state.fade = 0; state.after = 0; state.presses++;
   }
 
   function step(dt) {
@@ -165,7 +170,11 @@ export async function createWorld2D({ base = '', loadImage, loadText, makeCanvas
   // Draw the world into ctx at W x H. cam = { cx, cy, zoom } on the plate
   // (zoom 1 = the whole plate). Returns the figure's draw log.
   function draw(ctx, W, H, cam = { cx: PLATE_W / 2, cy: PLATE_H / 2, zoom: 1 }, opt = {}) {
-    const zone = state.zone, k = Math.max(W / PLATE_W, H / PLATE_H) * cam.zoom;
+    const zone = state.zone;
+    // Wave 3 sharp art: contain-fit, uniform scale capped at 1 — the plate
+    // is never squeezed, cropped to fill, or upscaled past its own pixels.
+    const k = containFit(PLATE_W, PLATE_H, W, H).scale * cam.zoom;
+    ctx.imageSmoothingEnabled = true; ctx.imageSmoothingQuality = 'high';
     ctx.save();
     if (!opt.figureOnly) { ctx.fillStyle = '#07060D'; ctx.fillRect(0, 0, W, H); }
     ctx.translate(W / 2, H / 2); ctx.scale(k, k); ctx.translate(-cam.cx, -cam.cy);
@@ -242,9 +251,31 @@ export async function createWorld2D({ base = '', loadImage, loadText, makeCanvas
     fc.globalCompositeOperation = 'source-over'; fc.globalAlpha = 1;
   }
 
+  // Wave 3: K/L parity — same slot as the 3D view. 2D-only fields (zone,
+  // plate pos) ride in extra; light/presses/hour are shared both ways, and
+  // loading a 3D save lands at the saved room's district scene start.
+  const rooms = createCapeRooms();
+  function saveGame(storage) {
+    rooms.enter(state.zone === 'lot' ? 'lot_ground' : 'living_room');
+    return saveSlot(rooms, { view: '2d', zone: state.zone, pos: [...state.pos],
+      light: { ...state.light }, presses: state.presses, hour: state.hour }, storage);
+  }
+  function loadGame(storage) {
+    const r = loadSlot(storage);
+    if (!r.ok) return r;
+    if (r.extra.light) state.light = { ...r.extra.light };
+    if (Number.isFinite(r.extra.presses)) state.presses = r.extra.presses;
+    if (Number.isFinite(r.extra.hour)) state.hour = r.extra.hour;
+    state.zone = r.extra.zone || (r.system.rooms.get(r.system.current)?.district === 'lot' ? 'lot' : 'room');
+    state.pos = Array.isArray(r.extra.pos) ? [...r.extra.pos] : [...SCENES[state.zone].start];
+    state.prevLight = null; state.fade = 1;
+    return { ok: true, zone: state.zone };
+  }
+
   return {
-    cfg, state, step, draw, pose, scaleOf, clips,
-    input(i) { if (i.move) move = i.move; if (i.press) wantPress = true; },
+    cfg, state, step, draw, pose, scaleOf, clips, saveGame, loadGame,
+    input(i) { if (i.move) move = i.move; if (i.press) wantPress = true;
+               if (i.save) saveGame(); if (i.load) loadGame(); },
     remoteColor: () => cfg.colors[state.light[state.zone]],
   };
 }

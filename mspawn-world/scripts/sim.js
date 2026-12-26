@@ -6,6 +6,9 @@
 // where he walks, remote presses register as interactables, NPC schedule
 // presence is tracked, K/L save/load the slot. Light behavior unchanged.
 import { createCapeRooms, zoneRoom, saveSlot, loadSlot } from '../../src/chimera-wave2/capeDefs.js';
+// Wave 3 (Muse Fringe, Dec 26): finer proximity sub-zones, NPC placed bodies
+// + dialogue hooks, skippable cutscene hooks (src/chimera-wave3/tuning.js).
+import { subzoneAt, npcBodiesAt, dialogueFor, CutsceneDirector } from '../../src/chimera-wave3/tuning.js';
 
 export function init(ctx) {
   const { world } = ctx, s = world.state, c = world.cfg;
@@ -21,8 +24,16 @@ export function init(ctx) {
   s.room = world.rooms.current;
   s.hour = 20;                       // the world is at night (world.yaml/README)
   s.npcsHere = world.rooms.npcsAt(s.hour);
+  s.subzone = 'living_room';
+  s.npcBodies = npcBodiesAt(s.hour);       // placed bodies for who is present
+  s.dialogue = null;                       // last dialogue hook opened
+  world.cutscenes = new CutsceneDirector();
+  s.cutscene = null; s.cutsceneStep = null;
+  world.talk = (npc) => (s.dialogue = dialogueFor(npc, s.npcBodies));
+  world.skipCutscene = () => { const r = world.cutscenes.skip(); s.cutscene = null; s.cutsceneStep = null; return r; };
   world.saveGame = (storage) => saveSlot(world.rooms,
-    { light: { ...s.light }, presses: s.presses, hour: s.hour }, storage);
+    { light: { ...s.light }, presses: s.presses, hour: s.hour, subzone: s.subzone,
+      cutscenesSeen: world.cutscenes.save() }, storage);
   world.loadGame = (storage) => {
     const r = loadSlot(storage);
     if (!r.ok) return r;
@@ -31,6 +42,10 @@ export function init(ctx) {
     if (Number.isFinite(r.extra.presses)) s.presses = r.extra.presses;
     if (Number.isFinite(r.extra.hour)) s.hour = r.extra.hour;
     s.room = world.rooms.current;
+    if (r.extra.subzone) s.subzone = r.extra.subzone;
+    world.cutscenes = new CutsceneDirector(undefined, r.extra.cutscenesSeen || []);
+    s.cutscene = null;
+    s.npcBodies = npcBodiesAt(s.hour);
     s.npcsHere = world.rooms.npcsAt(s.hour);
     return { ok: true, room: s.room };
   };
@@ -45,6 +60,11 @@ export function onEvent(ctx, name, data) {
   s.presses += 1;
   // Wave 2: the press is also an interactable use in the room he stands in.
   if (world.rooms) world.rooms.interact(data.zone === 'room' ? 'LEDRemote' : 'streetlight');
+  // Wave 3: narrative hook on the canon streetlight beat (skippable).
+  if (world.cutscenes) {
+    const started = world.cutscenes.fire({ type: 'remote-click', zone: data.zone, light: s.light[data.zone] });
+    if (started) s.cutscene = started.id;
+  }
 }
 
 export function tick(ctx, dt) {
@@ -52,13 +72,35 @@ export function tick(ctx, dt) {
   // Wave 2: walking across the front_door line is a room transition; the
   // clock advances the NPC schedule. Guarded so headless stubs still tick.
   if (world.rooms && world.objects.cape_jones?.state?.pos) {
-    const want = zoneRoom[world.zoneOf(world.objects.cape_jones.state.pos)];
-    if (want && world.rooms.current !== want &&
-        world.rooms.rooms.get(world.rooms.current)?.district !== world.rooms.rooms.get(want)?.district)
+    // Wave 3: finer proximity sync — sub-zone decides the graph room, so
+    // stoop/streetlight/dumpster/back_fence are entered by walking to them,
+    // not just room<->lot. Falls back to the Wave 2 zone anchor.
+    const pos = world.objects.cape_jones.state.pos;
+    const sub = subzoneAt(pos);
+    const want = sub?.room || zoneRoom[world.zoneOf(pos)];
+    if (sub) s.subzone = sub.id;
+    if (want && world.rooms.current !== want) {
       world.rooms.enter(want);
+      const started = world.cutscenes?.fire({ type: 'enter-room', room: want });
+      if (started) s.cutscene = started.id;
+    }
     s.room = world.rooms.current;
     s.hour = (20 + ctx.now() / 3600) % 24;
-    s.npcsHere = world.rooms.npcsAt(s.hour);
+    s.npcBodies = npcBodiesAt(s.hour);
+    // Present = standing in this district (a sub-zone room still counts).
+    const district = world.rooms.rooms.get(s.room)?.district;
+    s.npcsHere = s.npcBodies
+      .filter((b) => world.rooms.rooms.get(b.room)?.district === district)
+      .map((b) => b.npc);
+    if (world.cutscenes?.active) {           // hooks play through; X skips
+      s.cutsceneT = (s.cutsceneT || 0) + dt;
+      if (s.cutsceneT >= 2.5) { s.cutsceneT = 0; if (world.cutscenes.advance().how) { s.cutscene = null; s.cutsceneStep = null; } }
+    }
+    s.cutsceneStep = world.cutscenes?.active?.steps[world.cutscenes.step] ?? null;
+    for (const npc of s.npcsHere) {
+      const started = world.cutscenes?.fire({ type: 'npc-here', npc });
+      if (started) { s.cutscene = started.id; break; }
+    }
   }
   const k = 1 - Math.exp(-dt / Math.max(1e-3, world.cfg.remote.fade_s / 3));
   for (const z of ['room', 'lot']) s.show[z].lerp(world.color(s.light[z]), k);
