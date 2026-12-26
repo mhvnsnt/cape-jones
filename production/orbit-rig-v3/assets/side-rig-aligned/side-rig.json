@@ -195,7 +195,7 @@
   "hand_far": {
    "target_height": 93,
    "pivot_fraction": [
-    0.537,
+    0.599,
     0.8855
    ],
    "end_fraction": null
@@ -377,7 +377,7 @@
   "library": "puppet v8 hand library 16, #5 hand-fist-pump",
   "sha256": "38029512d200d653f7f6892091c7a2274459abd779f0b8e76b2c7110f99c33db",
   "byte_identical_copy": "assets/side-rig-aligned/pieces/hand_far.png",
-  "placement": "wrist pivot fraction (0.537,0.8855), base-rotated 180 fingers hang down; target_height 93 (flush scale); farthest back layer (rendered first)",
+  "placement": "wrist pivot fraction (0.599,0.8855) (+5px right owner), base-rotated 180 fingers hang down; target_height 93 (flush scale); farthest back layer (rendered first)",
   "replaced_sha256": "47df1f86cc4b5749c794e5cd2d7f6850d7deb2d3a5d260e33e5105c29004f2ad",
   "proof": "proof/side-rig-aligned/closeup-hands.jpg + neutral-pose.jpg + walk.mp4"
  },
@@ -405,6 +405,12 @@
   "measured": "before: hand target_h 90, cuff centre x403, gauntlet junction centre x406, wrist x403.9",
   "fix": "target_h 90->99 (+10%), pivot frac x 0.35->0.29 (+5px right rendered), render order upper_arm_near -> hand_near -> forearm_near (fist behind forearm, cuff tucked under gauntlet), piece bytes exact, hand_far/forearm_far untouched exact",
   "proof": "proof/side-rig-aligned/closeup-wrist-near.jpg + neutral-pose.jpg + walk.mp4"
+ },
+ "far_fist_right": {
+  "rule": "far side fist move over to the right a little; farthest layer/wrist flush kept",
+  "measured": "before hand bbox x332-411, cuff row y612 x345-394 centre 369.5, gauntlet junction y609 x345-396 centre 370.5, wrist (368.4,611.8)",
+  "fix": "pivot frac x 0.537->0.599 = +5px right rendered (81px wide), no up/down/scale, piece bytes exact, farthest layer rendered first, cuff tucked under gauntlet no gap",
+  "proof": "proof/side-rig-aligned/closeup-wrist-far.jpg + neutral-pose.jpg + walk.mp4"
  },
  "layer_cape_fix": "far arm + far leg behind cape furthest back layer; cape_top 392,248->412,272 closer to body and lower aligned shoulders/neck; walk natural swing leg17 arm13 knee16 bob cape lag; belts/head/forearms exact unchanged"
 }
