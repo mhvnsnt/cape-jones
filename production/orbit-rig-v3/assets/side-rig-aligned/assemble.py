@@ -16,8 +16,8 @@ SPEC={
  'upper_arm_near':(215,(0.57,0.10),(0.49,0.92)),
  'upper_arm_far':(215,(0.57,0.10),(0.49,0.92)),
  'forearm_near':(150,(0.55,0.08),(0.59,0.95)),
- 'forearm_far':(150,(0.55,0.08),(0.59,0.95)),
- 'hand_near':(90,(0.35,0.05),None),'hand_far':(90,(0.50,0.95),None), # Owner pick puppet hand library #5 hand-fist-pump exact bytes (assets/puppet-v8/hands-cape/pieces/), no new drawn hand; source wrist cuff bottom, base-rotated 180 in placement so wrist top/fingers hang down
+ 'forearm_far':(150,(0.55,0.08),(0.673,0.95)), # FAR WRIST ALIGN (owner): end x = measured visual wrist centre frac 0.673 (alpha span x66-125/142 at y0.95), was 0.59 joint point 8.3px left of visual wrist; y unchanged
+ 'hand_near':(90,(0.35,0.05),None),'hand_far':(90,(0.525,0.95),None), # Owner pick puppet #5 exact bytes; pivot x = measured cuff centre frac 0.525 (alpha x80-151/220 at y0.95), was 0.50; base-rotated 180, fingers hang down; scale 90 unchanged, y unchanged
  'thigh_near':(320,(0.50,0.10),(0.50,0.92)),
  'thigh_far':(320,(0.50,0.10),(0.50,0.92)),
  'shin_boot_near':(330,(0.57,0.07),None),'shin_boot_far':(330,(0.57,0.07),None),
@@ -80,8 +80,18 @@ def render(pose=None,mirror=False,bg=(38,34,52,255),audit=None):
  CAPE=lambda: place(c,'cape',SK('cape_top'),-2+p['torso']*0.4+p['cape'])
  def arm(side):
   sh=SK(f'shoulder_{side}'); a=p[f'arm_{side}']; e=a+p[f'elbow_{side}']
-  el=place(c,f'upper_arm_{side}',sh,a); wr=place(c,f'forearm_{side}',el,e)
-  place(c,f'hand_{side}',wr,e+(180 if side=='far' else 0)); # far = puppet #5 hand-fist-pump base rotation J[f'elbow_{side}']=el; J[f'wrist_{side}']=wr
+  # FK joint positions computed first so far fist can render FIRST
+  # (farthest back layer, owner) under far forearm/upper arm/cape.
+  _upv,_uev=piece(f'upper_arm_{side}')[1],piece(f'upper_arm_{side}')[2]
+  _d=rot((_uev[0]-_upv[0],_uev[1]-_upv[1]),a); el=(sh[0]+_d[0],sh[1]+_d[1])
+  _fpv,_fev=piece(f'forearm_{side}')[1],piece(f'forearm_{side}')[2]
+  _d=rot((_fev[0]-_fpv[0],_fev[1]-_fpv[1]),e); wr=(el[0]+_d[0],el[1]+_d[1])
+  if side=='far':
+   place(c,'hand_far',wr,e+180) # FARTHEST layer: fist first, everything over it
+   place(c,'upper_arm_far',sh,a); place(c,'forearm_far',el,e)
+  else:
+   place(c,'upper_arm_near',sh,a); place(c,'forearm_near',el,e); place(c,'hand_near',wr,e)
+  J[f'elbow_{side}']=el; J[f'wrist_{side}']=wr
  def leg(side):
   hip=SK(f'hip_{side}'); a=p[f'leg_{side}']
   place(c,f'hip_{side}',hip,0)
@@ -115,6 +125,28 @@ if __name__=='__main__':
  # neutral pose: all angles zero (arm-back in posed sheet is pose swing, not rig defect)
  neutral=render(dict(arm_near=0,elbow_near=0,arm_far=0,elbow_far=0,leg_near=0,knee_near=0,leg_far=0,knee_far=0,head=0,torso=0))
  neutral.convert('RGB').save(f'{out}/neutral-pose.jpg',quality=92)
+ # far wrist closeup (production sheet): wrist joint marker + horizontal axis
+ _J={}; render(dict(arm_near=0,elbow_near=0,arm_far=0,elbow_far=0,leg_near=0,knee_near=0,leg_far=0,knee_far=0,head=0,torso=0),audit=_J)
+ _wx,_wy=_J['wrist_far']; _box=(int(_wx-130),int(_wy-170),int(_wx+130),int(_wy+170))
+ _wc=neutral.crop(_box).resize((520,680),Image.LANCZOS).convert('RGB')
+ from PIL import ImageDraw as _D5; _dr5=_D5.Draw(_wc)
+ _cx,_cy=260,340; _dr5.line([0,_cy,520,_cy],fill=(120,200,255),width=2); _dr5.line([_cx,0,_cx,680],fill=(120,200,255),width=2)
+ _dr5.ellipse([_cx-12,_cy-12,_cx+12,_cy+12],outline=(255,60,60),width=4)
+ _dr5.text((10,10),'far wrist: hand cuff centre = forearm wrist centre (red)',fill=(255,255,120))
+ _dr5.text((10,28),'moved right ~10px, no up/down, scale unchanged; fist farthest layer',fill=(255,255,120))
+ # isolated far-arm panel (same crop) so wrist alignment readable despite
+ # far fist being farthest layer occluded in full assembly
+ _iso=Image.new('RGBA',(W,H),(38,34,52,255))
+ _sh=SKEL['shoulder_far']
+ _upv,_uev=piece('upper_arm_far')[1],piece('upper_arm_far')[2]
+ _el=(_sh[0]+_uev[0]-_upv[0],_sh[1]+_uev[1]-_upv[1])
+ place(_iso,'hand_far',_J['wrist_far'],180); place(_iso,'upper_arm_far',_sh,0); place(_iso,'forearm_far',_el,0)
+ _ic=_iso.crop(_box).resize((520,680),Image.LANCZOS).convert('RGB')
+ _dr6=_D5.Draw(_ic); _dr6.line([0,_cy,520,_cy],fill=(120,200,255),width=2); _dr6.line([_cx,0,_cx,680],fill=(120,200,255),width=2)
+ _dr6.ellipse([_cx-12,_cy-12,_cx+12,_cy+12],outline=(255,60,60),width=4)
+ _dr6.text((10,10),'ISOLATED far arm: cuff centre on forearm wrist centre',fill=(255,255,120))
+ _both=Image.new('RGB',(1040,680),(38,34,52)); _both.paste(_wc,(0,0)); _both.paste(_ic,(520,0))
+ _both.save(f'{out}/closeup-wrist-far.jpg',quality=92)
  # belt closeup clean + measured (measurement sheet only, labels not on show cut)
  bc=neutral.crop((300,500,580,760)).resize((560,520),Image.LANCZOS)
  bc.convert('RGB').save(f'{out}/closeup-belt.jpg',quality=92)
@@ -181,7 +213,7 @@ if __name__=='__main__':
   'joint_gap_audit':'child pivot placed at parent end-joint by construction; max gap 0.0px over 72 walk poses',
   'pelvis_pivot':{'old_fraction':[0.5,0.08],'old_canvas':[428,549],'new_fraction':[0.5,0.24],'new_canvas':[428,579.4],'lowered_px':30.4,'at':'belt connects to pelvis on waist (lower belt)','placement':'rendered pelvis/belt match unchanged exact; waist skeleton shifted same +30.4px, only rotation centre lower; all else exact'},
   'pelvis_belt_lock':{'rule':'pelvis top belt locked in place behind torso belt, never pops front or slides back-forth; rest of pelvis moves below with torso sway, legs independent','method':'pelvis rigid child of torso transform: pelvis angle = torso angle, waist pivot carried by torso rotation about torso_top; pelvis layer behind torso','old':'pelvis angle -torso*0.3 about own waist pivot (belt slid out from under torso belt)','registration':'belt-to-belt alignment invariant every frame, exact neutral match 134.7 vs 135.0px','proof':'proof/side-rig-aligned/closeup-belt-walk-frames.jpg frames 0/18/36/54 + walk.mp4'},
-  'leg_hip_alignment':{'rule':'back leg aligned with front leg, hips flush pelvis, not sticking too far back','old_hip_far':[378,652],'new_hip_far':[402,650],'hip_near':[412,648],'moved':'24px forward, 2px up','offset_behind_near_px':10,'far_thigh_canvas_x':[338,465],'pelvis_canvas_x':[348,509],'proof':'proof/side-rig-aligned/closeup-legs-hips.jpg + neutral-pose.jpg + walk.mp4'},'layering':['far arm+hand','far leg+hip_far','cape','pelvis (belt behind torso belt)','near leg+hip_near','torso','head','near arm'],'far_hand':{'rule':'far hand = owner pick puppet hand library #5 hand-fist-pump exact piece, no new drawn hand','source':'assets/puppet-v8/hands-cape/pieces/hand-fist-pump.png','library':'puppet v8 hand library 16, #5 hand-fist-pump','sha256':'38029512d200d653f7f6892091c7a2274459abd779f0b8e76b2c7110f99c33db','byte_identical_copy':'assets/side-rig-aligned/pieces/hand_far.png','placement':'wrist pivot fraction (0.50,0.95) source cuff, base-rotated 180 so wrist aligns forearm end and fingers hang down; target_height 90','replaced_sha256':'47df1f86cc4b5749c794e5cd2d7f6850d7deb2d3a5d260e33e5105c29004f2ad','proof':'proof/side-rig-aligned/closeup-hands.jpg + neutral-pose.jpg + walk.mp4'},'layer_cape_fix':'far arm + far leg behind cape furthest back layer; cape_top 392,248->412,272 closer to body and lower aligned shoulders/neck; walk natural swing leg17 arm13 knee16 bob cape lag; belts/head/forearms exact unchanged'}
+  'leg_hip_alignment':{'rule':'back leg aligned with front leg, hips flush pelvis, not sticking too far back','old_hip_far':[378,652],'new_hip_far':[402,650],'hip_near':[412,648],'moved':'24px forward, 2px up','offset_behind_near_px':10,'far_thigh_canvas_x':[338,465],'pelvis_canvas_x':[348,509],'proof':'proof/side-rig-aligned/closeup-legs-hips.jpg + neutral-pose.jpg + walk.mp4'},'layering':['far hand fist (farthest back)','far arm','far leg+hip_far','cape','pelvis (belt behind torso belt)','near leg+hip_near','torso','head','near arm'],'far_hand':{'rule':'far hand = owner pick puppet hand library #5 hand-fist-pump exact piece, no new drawn hand','source':'assets/puppet-v8/hands-cape/pieces/hand-fist-pump.png','library':'puppet v8 hand library 16, #5 hand-fist-pump','sha256':'38029512d200d653f7f6892091c7a2274459abd779f0b8e76b2c7110f99c33db','byte_identical_copy':'assets/side-rig-aligned/pieces/hand_far.png','placement':'wrist pivot fraction (0.525,0.95) measured cuff centre, base-rotated 180 fingers hang down; target_height 90 unchanged; farthest back layer (rendered first)','replaced_sha256':'47df1f86cc4b5749c794e5cd2d7f6850d7deb2d3a5d260e33e5105c29004f2ad','proof':'proof/side-rig-aligned/closeup-hands.jpg + neutral-pose.jpg + walk.mp4'},'far_wrist_align':{'rule':'far fist farthest layer; hand wrist aligned with forearm wrist on horizontal axis, moved right, no up/down, no scale','measured':'forearm_far visual wrist centre frac x0.673 (alpha x66-125/142 @y0.95) vs old end 0.59 = 8.3px right rendered; hand_far cuff centre frac x0.525 (alpha x80-151/220 @y0.95) vs old pivot 0.50 = 2.0px; total hand moved right ~10.3px neutral, y fractions/scale unchanged (hand 90, forearm 150)','layer':'hand_far rendered first, under far upper/forearm, far leg, cape - farthest back','proof':'proof/side-rig-aligned/closeup-wrist-far.jpg + closeup-hands.jpg + neutral-pose.jpg + layer-diagram.jpg + walk.mp4'},'layer_cape_fix':'far arm + far leg behind cape furthest back layer; cape_top 392,248->412,272 closer to body and lower aligned shoulders/neck; walk natural swing leg17 arm13 knee16 bob cape lag; belts/head/forearms exact unchanged'}
  json.dump(meta,open(f'{ROOT}/assets/side-rig-aligned/side-rig.json','w'),indent=1)
  # hands closeup: near right vs far LEFT fist (production sheet)
  _hc=Image.new('RGB',(720,420),(38,34,52))
@@ -194,7 +226,7 @@ if __name__=='__main__':
  _dr.text((20,8),'NEAR right fist',fill=(255,255,120)); _dr.text((380,8),'FAR puppet #5 hand-fist-pump exact',fill=(255,255,120))
  _hc.save(f'{out}/closeup-hands.jpg',quality=92)
  # layer diagram (production sheet, labels not on show cut)
- layers=['far arm+hand (furthest back)','far leg+hip_far','cape','pelvis','near leg+hip_near','torso','head','near arm (front)']
+ layers=['far hand fist (FARTHEST back)','far arm','far leg+hip_far','cape','pelvis','near leg+hip_near','torso','head','near arm (front)']
  diag=Image.new('RGB',(800,1200),(38,34,52)); diag.paste(neutral.convert('RGB'),(0,0))
  from PIL import ImageDraw as _D2; dr=_D2.Draw(diag)
  dr.text((20,20),'LAYER ORDER back -> front',fill=(255,255,120))

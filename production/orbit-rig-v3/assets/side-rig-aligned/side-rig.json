@@ -180,7 +180,7 @@
     0.08
    ],
    "end_fraction": [
-    0.59,
+    0.673,
     0.95
    ]
   },
@@ -195,7 +195,7 @@
   "hand_far": {
    "target_height": 90,
    "pivot_fraction": [
-    0.5,
+    0.525,
     0.95
    ],
    "end_fraction": null
@@ -361,7 +361,8 @@
   "proof": "proof/side-rig-aligned/closeup-legs-hips.jpg + neutral-pose.jpg + walk.mp4"
  },
  "layering": [
-  "far arm+hand",
+  "far hand fist (farthest back)",
+  "far arm",
   "far leg+hip_far",
   "cape",
   "pelvis (belt behind torso belt)",
@@ -376,9 +377,15 @@
   "library": "puppet v8 hand library 16, #5 hand-fist-pump",
   "sha256": "38029512d200d653f7f6892091c7a2274459abd779f0b8e76b2c7110f99c33db",
   "byte_identical_copy": "assets/side-rig-aligned/pieces/hand_far.png",
-  "placement": "wrist pivot fraction (0.50,0.95) source cuff, base-rotated 180 so wrist aligns forearm end and fingers hang down; target_height 90",
+  "placement": "wrist pivot fraction (0.525,0.95) measured cuff centre, base-rotated 180 fingers hang down; target_height 90 unchanged; farthest back layer (rendered first)",
   "replaced_sha256": "47df1f86cc4b5749c794e5cd2d7f6850d7deb2d3a5d260e33e5105c29004f2ad",
   "proof": "proof/side-rig-aligned/closeup-hands.jpg + neutral-pose.jpg + walk.mp4"
+ },
+ "far_wrist_align": {
+  "rule": "far fist farthest layer; hand wrist aligned with forearm wrist on horizontal axis, moved right, no up/down, no scale",
+  "measured": "forearm_far visual wrist centre frac x0.673 (alpha x66-125/142 @y0.95) vs old end 0.59 = 8.3px right rendered; hand_far cuff centre frac x0.525 (alpha x80-151/220 @y0.95) vs old pivot 0.50 = 2.0px; total hand moved right ~10.3px neutral, y fractions/scale unchanged (hand 90, forearm 150)",
+  "layer": "hand_far rendered first, under far upper/forearm, far leg, cape - farthest back",
+  "proof": "proof/side-rig-aligned/closeup-wrist-far.jpg + closeup-hands.jpg + neutral-pose.jpg + layer-diagram.jpg + walk.mp4"
  },
  "layer_cape_fix": "far arm + far leg behind cape furthest back layer; cape_top 392,248->412,272 closer to body and lower aligned shoulders/neck; walk natural swing leg17 arm13 knee16 bob cape lag; belts/head/forearms exact unchanged"
 }
