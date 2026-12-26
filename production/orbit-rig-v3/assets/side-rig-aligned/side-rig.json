@@ -193,10 +193,10 @@
    "end_fraction": null
   },
   "hand_far": {
-   "target_height": 90,
+   "target_height": 93,
    "pivot_fraction": [
-    0.525,
-    0.95
+    0.537,
+    0.8855
    ],
    "end_fraction": null
   },
@@ -377,7 +377,7 @@
   "library": "puppet v8 hand library 16, #5 hand-fist-pump",
   "sha256": "38029512d200d653f7f6892091c7a2274459abd779f0b8e76b2c7110f99c33db",
   "byte_identical_copy": "assets/side-rig-aligned/pieces/hand_far.png",
-  "placement": "wrist pivot fraction (0.525,0.95) measured cuff centre, base-rotated 180 fingers hang down; target_height 90 unchanged; farthest back layer (rendered first)",
+  "placement": "wrist pivot fraction (0.537,0.8855), base-rotated 180 fingers hang down; target_height 93 (flush scale); farthest back layer (rendered first)",
   "replaced_sha256": "47df1f86cc4b5749c794e5cd2d7f6850d7deb2d3a5d260e33e5105c29004f2ad",
   "proof": "proof/side-rig-aligned/closeup-hands.jpg + neutral-pose.jpg + walk.mp4"
  },
@@ -386,6 +386,13 @@
   "measured": "forearm_far visual wrist centre frac x0.673 (alpha x66-125/142 @y0.95) vs old end 0.59 = 8.3px right rendered; hand_far cuff centre frac x0.525 (alpha x80-151/220 @y0.95) vs old pivot 0.50 = 2.0px; total hand moved right ~10.3px neutral, y fractions/scale unchanged (hand 90, forearm 150)",
   "layer": "hand_far rendered first, under far upper/forearm, far leg, cape - farthest back",
   "proof": "proof/side-rig-aligned/closeup-wrist-far.jpg + closeup-hands.jpg + neutral-pose.jpg + layer-diagram.jpg + walk.mp4"
+ },
+ "far_wrist_flush": {
+  "rule": "compute far wrist flush exact: cuff edges/centres/widths measured, align flush no gap/offset, scale only if measured needed",
+  "measured": "forearm gauntlet junction row y609 x345-396 w52 c370.5; hand cuff row y619 x345-392 w48 c368.5; centre offset 1.5px; per-column gap forearm bottom to hand top max +7px right side (x345), mean -4.4",
+  "fix": "hand scale 90->93 (cuff w48->50, junction diff 4->2px; full gauntlet-mouth match would need 1.27x oversize fist, rejected), shift right 1px centre offset->0.5px, up 6px cuff tucked under gauntlet; pivot frac (0.525,0.95)->(0.537,0.8855) so offset rotates with forearm, flush holds through walk",
+  "result": "max cuff gap 0px all cuff columns x346-392, overlap 489px hidden behind gauntlet (farthest layer), piece bytes exact",
+  "proof": "proof/side-rig-aligned/closeup-wrist-far.jpg + neutral-pose.jpg + walk.mp4"
  },
  "layer_cape_fix": "far arm + far leg behind cape furthest back layer; cape_top 392,248->412,272 closer to body and lower aligned shoulders/neck; walk natural swing leg17 arm13 knee16 bob cape lag; belts/head/forearms exact unchanged"
 }
