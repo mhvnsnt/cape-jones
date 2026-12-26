@@ -77,8 +77,8 @@
    650
   ],
   "cape_top": [
-   412,
-   272
+   417,
+   274.5
   ],
   "torso_top": [
    402,
@@ -364,13 +364,20 @@
   "far hand fist (farthest back)",
   "far arm",
   "far leg+hip_far",
-  "cape",
   "pelvis (belt behind torso belt)",
   "near leg+hip_near",
   "torso",
+  "cape (above torso, behind near arm)",
   "head",
   "near arm (fist behind forearm)"
  ],
+ "cape_layer": {
+  "rule": "cape layer closer: above torso layer, behind near arm layer (owner)",
+  "old": "cape after far leg, behind pelvis/near leg/torso/head/near arm",
+  "new": "render order far hand, far arm, far leg, pelvis, near leg, torso, CAPE, head, near arm; far limbs remain behind cape, near arm in front of cape",
+  "proof": "proof/side-rig-aligned/neutral-pose.jpg + layer-diagram.jpg + walk.mp4",
+  "shift": "cape_top (412,272)->(417,274.5): right 5px, down 2.5px (owner)"
+ },
  "far_hand": {
   "rule": "far hand = owner pick puppet hand library #5 hand-fist-pump exact piece, no new drawn hand",
   "source": "assets/puppet-v8/hands-cape/pieces/hand-fist-pump.png",
