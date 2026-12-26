@@ -1,0 +1,181 @@
+{
+ "group": "D-cape",
+ "signed": "Muse Fringe",
+ "date": "2026-12-26",
+ "method": "held-first ~/workspace filename+md/json/txt content search; GitHub mhvnsnt gh api read-only until 403 rate-limit hard stop (no further GitHub calls); no push; free/open legitimate only; copy-only packs <10MB",
+ "github": {
+  "repos_seen": "mhvnsnt 68 repos page1 incl cape-jones (size 19579552KB, main, pushed 2026-12-26T14:26:42Z); cape-jones root listing read",
+  "code_search_counts": {
+   "shenmue": 0,
+   "persona(raw)": 438,
+   "animal-crossing": 0,
+   "sims(raw)": 209,
+   "yakuza": 32,
+   "\"Persona 5\"": 21,
+   "\"Animal Crossing\"": 11,
+   "\"The Sims\"": 32
+  },
+  "rate_limit": "403 API rate limit exceeded on Shenmue/Like-a-Dragon phrase searches; stopped GitHub provider work"
+ },
+ "titles": [
+  {
+   "title": "GTA interiors (V/VI)",
+   "slug": "gta-interiors-v-vi",
+   "status": "held-docs/layout+tools-listed; interior assets UNHELD",
+   "held_files": 7,
+   "held_bytes": 44931,
+   "examples": [
+    "/home/hatch/workspace/so-real-gta6-help-pack-dec20/README.md",
+    "/home/hatch/workspace/so-real-gta6-help-pack-dec20/SYSTEMS_REGISTRY.md",
+    "/home/hatch/workspace/so-real-gta6-help-pack-dec20/SYSTEMS_REGISTRY.json",
+    "/home/hatch/workspace/so-real-gta6-help-pack-dec20/MANIFEST.md",
+    "/home/hatch/workspace/gta6-source-pull-dec20/RESEARCH.md",
+    "/home/hatch/workspace/so-real-leonida/INVENTORY.md",
+    "/home/hatch/workspace/fivem-pull-dec20/MANIFEST_FIVEM_STACK_DEC20.md"
+   ],
+   "inventory_trees": {
+    "gta5-pull-dec20": {
+     "files": 2727,
+     "bytes": 154562114
+    },
+    "gta6-source-pull-dec20": {
+     "files": 2195,
+     "bytes": 45883520
+    },
+    "so-real-gta6-help-pack-dec20": {
+     "files": 4,
+     "bytes": 31625
+    },
+    "fivem-pull-dec20": {
+     "files": 12319,
+     "bytes": 693273231
+    }
+   },
+   "missing": "Interior meshes/textures, MLO/YMAP/YDR/YTD, rooms/portals/entity-sets data, interior audio/nav/occlusion, GTA V interior assets, GTA VI any mesh/texture/animation/RAGE",
+   "legit_route": "Own readable GTA V PC copy+CodeWalker-class own-copy export local-only; GTA VI readable own-copy+SixNG/OpenVI; free build Godot+CC0 Poly Haven reskinned Cape",
+   "pack": "/home/hatch/workspace/chimera-all-dec26/groupD-cape/packs/cape-gta-interiors-v-vi.zip",
+   "pack_bytes": 24980,
+   "pack_sha256": "b7ccc18fc07c05ca33c70ff3e2f562ddb4d900c3e62e193cfa27814f2cc629ed",
+   "zip_entries": [
+    "held/README-gta6-help-pack.md",
+    "held/SYSTEMS_REGISTRY.md",
+    "held/SYSTEMS_REGISTRY.json",
+    "held/MANIFEST-help-pack.md",
+    "held/RESEARCH-gta6-source.md",
+    "held/INVENTORY-leonida.md",
+    "held/MANIFEST_FIVEM_STACK.md",
+    "SYSTEMS-SPEC-gta-interiors.md",
+    "MANIFEST.json"
+   ],
+   "zip_testzip": null
+  },
+  {
+   "title": "Yakuza / Like a Dragon",
+   "slug": "yakuza-like-a-dragon",
+   "status": "held-research-docs; game files UNHELD",
+   "held_files": 6,
+   "held_bytes": 72228,
+   "examples": [
+    "/home/hatch/workspace/wh-laneC-dec26/docs/research/YAKUZA-KIWAMI-2026-10-23.md",
+    "/home/hatch/workspace/wh-laneC-dec26/docs/research/YAKUZA-EXPANDED-2026-10-23.md",
+    "/home/hatch/workspace/wh-laneC-dec26/docs/research/pulls/yakuza-0/pull.json",
+    "/home/hatch/workspace/wh-laneC-dec26/docs/research/pulls/yakuza-kiwami/pull.json",
+    "/home/hatch/workspace/wh-laneC-dec26/docs/research/pulls/yakuza-kiwami-2/pull.json",
+    "/home/hatch/workspace/wh-laneC-dec26/docs/data-sweep/lane-c-skyrim-nioh-yakuza.md"
+   ],
+   "inventory_trees": {},
+   "missing": "All game files: Dragon Engine archives, Kamurocho/Sotenbori interiors, heat-action data, substory scripts, dialogue, minigame/business data, audio",
+   "legit_route": "Steam-owned 0/Kiwami/Kiwami2 own install+Ryu Mod Manager/ParTool/GMD local-only; Godot+CC0 reskin",
+   "pack": "/home/hatch/workspace/chimera-all-dec26/groupD-cape/packs/cape-yakuza-like-a-dragon.zip",
+   "pack_bytes": 36121,
+   "pack_sha256": "135455136365bb39ec3bfc29151ded5550803d33def6bfc817b89590ee6b14c3",
+   "zip_entries": [
+    "held/YAKUZA-KIWAMI.md",
+    "held/YAKUZA-EXPANDED.md",
+    "held/pull-yakuza-0.json",
+    "held/pull-yakuza-kiwami.json",
+    "held/pull-yakuza-kiwami-2.json",
+    "held/lane-c-skyrim-nioh-yakuza.md",
+    "SYSTEMS-SPEC-yakuza-like-a-dragon.md",
+    "MANIFEST.json"
+   ],
+   "zip_testzip": null
+  },
+  {
+   "title": "Shenmue",
+   "slug": "shenmue",
+   "status": "UNHELD zero held",
+   "held_files": 0,
+   "held_bytes": 0,
+   "examples": [],
+   "inventory_trees": {},
+   "missing": "Everything: town/interiors, NPC schedules, dialogue/topics, notebook/clues, QTE, moves/training, jobs/economy, calendar/weather",
+   "legit_route": "Buy Shenmue I&II/III own-copy reference; Godot+CC0 reskin",
+   "pack": "/home/hatch/workspace/chimera-all-dec26/groupD-cape/packs/cape-shenmue.zip",
+   "pack_bytes": 2102,
+   "pack_sha256": "3b7326598ff39efb23685609675f7cd1f91468cbaa202dd3caa773b411296da2",
+   "zip_entries": [
+    "SYSTEMS-SPEC-shenmue.md",
+    "MANIFEST.json"
+   ],
+   "zip_testzip": null
+  },
+  {
+   "title": "Persona 5",
+   "slug": "persona-5",
+   "status": "UNHELD assets/code; GitHub mentions only",
+   "held_files": 0,
+   "held_bytes": 0,
+   "examples": [],
+   "inventory_trees": {},
+   "missing": "Everything: calendar/confidant data, dialogue, palaces/dungeons, combat/fusion, social stats, UI/music/art",
+   "legit_route": "Buy Persona 5 Royal own-copy reference; Godot original UI/art/music Cape style",
+   "pack": "/home/hatch/workspace/chimera-all-dec26/groupD-cape/packs/cape-persona-5.zip",
+   "pack_bytes": 2304,
+   "pack_sha256": "f04c2c90802525accfca0861ad23b375e9335ffbef64e95a4ba17739356de3db",
+   "zip_entries": [
+    "SYSTEMS-SPEC-persona-5.md",
+    "MANIFEST.json"
+   ],
+   "zip_testzip": null
+  },
+  {
+   "title": "Animal Crossing",
+   "slug": "animal-crossing",
+   "status": "UNHELD assets/code; GitHub mentions only",
+   "held_files": 0,
+   "held_bytes": 0,
+   "examples": [],
+   "inventory_trees": {},
+   "missing": "Everything: villagers/schedules/dialogue, critters/recipes, town/island data, calendar/festivals, furniture/designs, audio",
+   "legit_route": "Own-copy Switch play/capture reference only; Godot+CC0 cosy reskin, Cape cast villagers",
+   "pack": "/home/hatch/workspace/chimera-all-dec26/groupD-cape/packs/cape-animal-crossing.zip",
+   "pack_bytes": 2117,
+   "pack_sha256": "bb281f3c3c264bc34ee116115d034ed15d348a27afbad3e9998ad4be441bbf0b",
+   "zip_entries": [
+    "SYSTEMS-SPEC-animal-crossing.md",
+    "MANIFEST.json"
+   ],
+   "zip_testzip": null
+  },
+  {
+   "title": "The Sims",
+   "slug": "the-sims",
+   "status": "UNHELD assets/code; 3 local mention lines",
+   "held_files": 0,
+   "held_bytes": 0,
+   "examples": [],
+   "inventory_trees": {},
+   "missing": "Everything: CAS parts/sculpt, needs/moodlet tuning, build/buy catalogue, lots/households, interactions/autonomy, careers/skills",
+   "legit_route": "Sims 4 base free-to-play EA/Steam own-copy reference+mod tools local-only; Godot+CC0 furniture reskin",
+   "pack": "/home/hatch/workspace/chimera-all-dec26/groupD-cape/packs/cape-the-sims.zip",
+   "pack_bytes": 2375,
+   "pack_sha256": "9f93c04a8b8dbcbc5a930979f3333628b8f417f9f1ebec43da1d5c1a6b79239a",
+   "zip_entries": [
+    "SYSTEMS-SPEC-the-sims.md",
+    "MANIFEST.json"
+   ],
+   "zip_testzip": null
+  }
+ ]
+}

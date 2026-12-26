@@ -1,0 +1,15 @@
+# Chimera Group D — Cape Jones titles (Dec 26 2026) — Muse Fringe
+Chimera law: his universe/creative direction stays, reskin into Cape Jones world, systems exact look his, core no drift. Zero deletions, copy-only packs <10MB for Savi, MANIFEST.json (source+sha256) in each zip. No push — parent lands. Free/open legitimate only, no pirated rips/credentials.
+Method: held-first ~/workspace (741 top entries; filename search all files; content search md/json/txt), GitHub mhvnsnt gh api read-only until 403 rate-limit hard stop. Specs are clearly labeled, not fake assets.
+
+| Title | Status | Held files packed | Held bytes | Pack | Missing specifics | Legit route |
+|---|---|---:|---:|---|---|---|
+| GTA interiors (V/VI) | held-docs/layout+tools-listed; interior assets UNHELD | 7 | 44931 | cape-gta-interiors-v-vi.zip (24980 B) | Interior meshes/textures, MLO/YMAP/YDR/YTD, rooms/portals/entity-sets data, interior audio/nav/occlusion, GTA V interior assets, GTA VI any mesh/texture/animation/RAGE | Own readable GTA V PC copy+CodeWalker-class own-copy export local-only; GTA VI readable own-copy+SixNG/OpenVI; free build Godot+CC0 Poly Haven reskinned Cape |
+| Yakuza / Like a Dragon | held-research-docs; game files UNHELD | 6 | 72228 | cape-yakuza-like-a-dragon.zip (36121 B) | All game files: Dragon Engine archives, Kamurocho/Sotenbori interiors, heat-action data, substory scripts, dialogue, minigame/business data, audio | Steam-owned 0/Kiwami/Kiwami2 own install+Ryu Mod Manager/ParTool/GMD local-only; Godot+CC0 reskin |
+| Shenmue | UNHELD zero held | 0 | 0 | cape-shenmue.zip (2102 B) | Everything: town/interiors, NPC schedules, dialogue/topics, notebook/clues, QTE, moves/training, jobs/economy, calendar/weather | Buy Shenmue I&II/III own-copy reference; Godot+CC0 reskin |
+| Persona 5 | UNHELD assets/code; GitHub mentions only | 0 | 0 | cape-persona-5.zip (2304 B) | Everything: calendar/confidant data, dialogue, palaces/dungeons, combat/fusion, social stats, UI/music/art | Buy Persona 5 Royal own-copy reference; Godot original UI/art/music Cape style |
+| Animal Crossing | UNHELD assets/code; GitHub mentions only | 0 | 0 | cape-animal-crossing.zip (2117 B) | Everything: villagers/schedules/dialogue, critters/recipes, town/island data, calendar/festivals, furniture/designs, audio | Own-copy Switch play/capture reference only; Godot+CC0 cosy reskin, Cape cast villagers |
+| The Sims | UNHELD assets/code; 3 local mention lines | 0 | 0 | cape-the-sims.zip (2375 B) | Everything: CAS parts/sculpt, needs/moodlet tuning, build/buy catalogue, lots/households, interactions/autonomy, careers/skills | Sims 4 base free-to-play EA/Steam own-copy reference+mod tools local-only; Godot+CC0 furniture reskin |
+
+Examples (exact paths) are in RESULT.json per title. GTA inventory trees listed-not-copied (tools/layout, licence/size): see RESULT.json inventory_trees. Yakuza duplicates in wh-lane1/wh-regate/wh-rigall counted once.
+Verify: each zip testzip=None, entry sha256 re-checked in-zip, all packs <10MB (see RESULT.json pack_sha256).
