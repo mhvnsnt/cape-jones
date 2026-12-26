@@ -1,7 +1,7 @@
 {
  "name": "cape-jones-back-rig-baked",
  "version": "2026-12-25",
- "status": "cape-top-layer bake-all candidate verdict owed NOT owner-approved",
+ "status": "arms-in5 candidate verdict owed NOT owner-approved",
  "base": "back-pack-base-20261101 Nov1 back fixed (close/incomplete: FK pivots/gates owed, cape hem hip)",
  "law": "GOLDEN-RIG-METHOD-LAW: existing drawn pieces byte-identical, no partition/square/band/crossfade, pivots exact connection",
  "compute": {
@@ -9,7 +9,7 @@
    800,
    1350
   ],
-  "method": "Owner cape top layer + bake all Dec25 on head-down10 main 41e18155: cape moved rearmost->closest/top layer (frontmost, after head), all placements/joints/scale/pieces exact; then BAKE ALL no-regress lock: every joint/pivot exact connection, placements, layer order, render scale, sha256 hashes, FLA registration+timeline placement baked in manifest/FLA (see baked.bake_all_lock). Prior head down10 on legs-up10 main 07eea1aa: head down 10px (head box y 82.5->92.5, neck joint (400,300) exact connection unchanged, head pivot fraction/registration rebaked), joints rebaked exact connection, all else exact. Prior legs up10 Dec25 on legs-shift main 01b31dba: thighs+shins up 10 more px (thigh boxes 257/404,680->257/404,670; shin boxes 240/423,908->240/423,898; hip joints 340/451,712->340/451,702; knee joints 305/465,933->305/465,923), joints rebaked exact connection, all else exact. Prior legs shift on pelvis scale 737dd6b2: shins+thighs both right 5px up 25px (thigh boxes 252/399,705->257/404,680; shin boxes 235/418,933->240/423,908; hip joints 335/446,737->340/451,712; knee joints 300/460,958->305/465,933), joints rebaked exact connection, all else exact. Prior pelvis/cape scale on forearm layer 10d4403e: pelvis scale down 25% (owner said about 50% or about 25% - chose 25%, flagged for verdict, 50% not applied) centred x400 waist-anchored then up 25px (pelvis_top 595->570, box 274x228->206x171), thighs+calves up 25px with it (hip 762->737, knee 983->958, boxes -25y) NO leg scale down; cape scale EXACT unchanged owner follow-up: box 419x679 at (190.12,270), cape_top (400,300), hem ~949. Prior forearm layer: forearms to layer behind biceps/upper arms, biceps on top of forearms (was biceps behind forearm); all placements/joints/pieces exact. Prior layer/spread: calf/shin behind thigh in front cape, biceps in front torso/neck, head down 10px more (box y72.5->82.5), legs spread thighs+calves +10px space middle (5px/side, hip/knee joints+boxes moved outward, knee balls coincident). Prior: thigh+calf x1.25 lowered50, arms attached exact balls, cape down 100px more (box y170->270, cape_top 200->300) behind torso. Joints = measured ball/bottom connection centres.",
+  "method": "Owner arms in5 Dec25 on cape-top bake-all main db06afcd: right+left arm everything 5px closer to body - upper_arm_L box x170->175, forearm_L 125->130, shoulder_L (286,333)->(291,333), elbow_L (208,497)->(213,497); upper_arm_R 502->497, forearm_R 569->564, shoulder_R (512,333)->(507,333), elbow_R (590,497)->(585,497); joints/pivots rebaked exact connection (box+joint same 5px delta, pivot fractions unchanged), all other pieces/placements/layers/scale exact, cape top layer kept. Prior owner cape top layer + bake all Dec25 on head-down10 main 41e18155: cape moved rearmost->closest/top layer (frontmost, after head), all placements/joints/scale/pieces exact; then BAKE ALL no-regress lock: every joint/pivot exact connection, placements, layer order, render scale, sha256 hashes, FLA registration+timeline placement baked in manifest/FLA (see baked.bake_all_lock). Prior head down10 on legs-up10 main 07eea1aa: head down 10px (head box y 82.5->92.5, neck joint (400,300) exact connection unchanged, head pivot fraction/registration rebaked), joints rebaked exact connection, all else exact. Prior legs up10 Dec25 on legs-shift main 01b31dba: thighs+shins up 10 more px (thigh boxes 257/404,680->257/404,670; shin boxes 240/423,908->240/423,898; hip joints 340/451,712->340/451,702; knee joints 305/465,933->305/465,923), joints rebaked exact connection, all else exact. Prior legs shift on pelvis scale 737dd6b2: shins+thighs both right 5px up 25px (thigh boxes 252/399,705->257/404,680; shin boxes 235/418,933->240/423,908; hip joints 335/446,737->340/451,712; knee joints 300/460,958->305/465,933), joints rebaked exact connection, all else exact. Prior pelvis/cape scale on forearm layer 10d4403e: pelvis scale down 25% (owner said about 50% or about 25% - chose 25%, flagged for verdict, 50% not applied) centred x400 waist-anchored then up 25px (pelvis_top 595->570, box 274x228->206x171), thighs+calves up 25px with it (hip 762->737, knee 983->958, boxes -25y) NO leg scale down; cape scale EXACT unchanged owner follow-up: box 419x679 at (190.12,270), cape_top (400,300), hem ~949. Prior forearm layer: forearms to layer behind biceps/upper arms, biceps on top of forearms (was biceps behind forearm); all placements/joints/pieces exact. Prior layer/spread: calf/shin behind thigh in front cape, biceps in front torso/neck, head down 10px more (box y72.5->82.5), legs spread thighs+calves +10px space middle (5px/side, hip/knee joints+boxes moved outward, knee balls coincident). Prior: thigh+calf x1.25 lowered50, arms attached exact balls, cape down 100px more (box y170->270, cape_top 200->300) behind torso. Joints = measured ball/bottom connection centres.",
   "joints": {
    "waist": [
     400,
@@ -24,19 +24,19 @@
     300
    ],
    "shoulder_L": [
-    286,
+    291,
     333
    ],
    "shoulder_R": [
-    512,
+    507,
     333
    ],
    "elbow_L": [
-    208,
+    213,
     497
    ],
    "elbow_R": [
-    590,
+    585,
     497
    ],
    "hip_L": [
@@ -244,7 +244,7 @@
      216
     ],
     "neutral_box": [
-     170,
+     175,
      300,
      128,
      216
@@ -274,7 +274,7 @@
      216
     ],
     "neutral_box": [
-     502,
+     497,
      300,
      128,
      216
@@ -394,7 +394,7 @@
      276
     ],
     "neutral_box": [
-     125,
+     130,
      482,
      104,
      276
@@ -424,7 +424,7 @@
      276
     ],
     "neutral_box": [
-     569,
+     564,
      482,
      104,
      276
@@ -507,19 +507,19 @@
      300
     ],
     "shoulder_L": [
-     286,
+     291,
      333
     ],
     "shoulder_R": [
-     512,
+     507,
      333
     ],
     "elbow_L": [
-     208,
+     213,
      497
     ],
     "elbow_R": [
-     590,
+     585,
      497
     ],
     "hip_L": [
@@ -585,7 +585,7 @@
      "parent": "torso",
      "child": "upper_arm_L (bicep)",
      "at": [
-      286,
+      291,
       333
      ]
     },
@@ -594,7 +594,7 @@
      "parent": "torso",
      "child": "upper_arm_R (bicep)",
      "at": [
-      512,
+      507,
       333
      ]
     },
@@ -603,7 +603,7 @@
      "parent": "upper_arm_L",
      "child": "forearm_L (hand fused)",
      "at": [
-      208,
+      213,
       497
      ]
     },
@@ -612,7 +612,7 @@
      "parent": "upper_arm_R",
      "child": "forearm_R (hand fused)",
      "at": [
-      590,
+      585,
       497
      ]
     },
@@ -792,7 +792,7 @@
     "upper_arm_L": {
      "joint": "shoulder_L",
      "at": [
-      286,
+      291,
       333
      ],
      "fraction": [
@@ -804,7 +804,7 @@
       32.54
      ],
      "neutral_box": [
-      170,
+      175,
       300,
       128,
       216
@@ -819,7 +819,7 @@
     "upper_arm_R": {
      "joint": "shoulder_R",
      "at": [
-      512,
+      507,
       333
      ],
      "fraction": [
@@ -831,7 +831,7 @@
       32.54
      ],
      "neutral_box": [
-      502,
+      497,
       300,
       128,
       216
@@ -927,7 +927,7 @@
     "forearm_L": {
      "joint": "elbow_L",
      "at": [
-      208,
+      213,
       497
      ],
      "fraction": [
@@ -939,7 +939,7 @@
       14.84
      ],
      "neutral_box": [
-      125,
+      130,
       482,
       104,
       276
@@ -954,7 +954,7 @@
     "forearm_R": {
      "joint": "elbow_R",
      "at": [
-      590,
+      585,
       497
      ],
      "fraction": [
@@ -966,7 +966,7 @@
       14.84
      ],
      "neutral_box": [
-      569,
+      564,
       482,
       104,
       276
@@ -1170,5 +1170,5 @@
   "belt fused pelvis, hand fused forearm, boot fused shin \u2014 separate swaps owed",
   "cape closest/top layer owner Dec25 (frontmost over head/torso/legs), hem ~949"
  ],
- "signature": "\u2014 Muse Cape (back cape top bake all lane)"
+ "signature": "\u2014 Muse Cape (back arms in5 lane)"
 }

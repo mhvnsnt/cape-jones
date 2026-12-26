@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
-"""Back rig cape top layer + bake all Dec25: cape closest/top layer from head-down10 main 41e18155, then bake everything (joints/pivots exact connection all, placements/layer/scale/hash manifest/FLA) so model does not regress.
+"""Back rig arms in5 Dec25: right+left arm everything 5px closer to body from cape-top bake-all main db06afcd, joints rebake exact.
 Existing pieces only, byte-identical. Golden law, no square/band/partition/crossfade.
-— Muse Cape (back cape top bake all lane)"""
+— Muse Cape (back arms in5 lane)"""
 from PIL import Image, ImageDraw
 import math, os, json, hashlib, shutil, subprocess, zipfile
 ROOT=os.path.expanduser("~/workspace/cape-jones-rig"); HERE=os.path.join(ROOT,"master/baked-back-rig")
@@ -21,13 +21,13 @@ SRC={
  "head":("back_cowl_head.png",1.5,575,70)}
 # Joints: exact connection points measured on Nov assembled + alpha rows (see doc). Shared parent/child.
 JOINTS={"waist":(400,595),"neck":(400,300),"cape_top":(400,300),
- "shoulder_L":(286,333),"shoulder_R":(512,333),"elbow_L":(208,497),"elbow_R":(590,497),
+ "shoulder_L":(291,333),"shoulder_R":(507,333),"elbow_L":(213,497),"elbow_R":(585,497),
  "hip_L":(340,702),"hip_R":(451,702),"knee_L":(305,923),"knee_R":(465,923),"pelvis_top":(400,570)}
 # Owner fix overrides (neutral box x,y; render scale multiplier). Arms: upper in/down to torso cap,
 # forearm ball centre onto upper-arm bottom centre. Legs: scale x1.25 about centre, lowered 50,
 # shin knee ball onto thigh knee ball, whole legs spread 2.5/side = shins +5 space. Head +10y, cape +25y.
 BOX_OVERRIDE={"cape":(190.12,270.0),"pelvis":(297.47,558.75),"head":(306.19,92.5),
- "upper_arm_L":(170,300),"upper_arm_R":(502,300),"forearm_L":(125,482),"forearm_R":(569,482),
+ "upper_arm_L":(175,300),"upper_arm_R":(497,300),"forearm_L":(130,482),"forearm_R":(564,482),
  "thigh_L":(257,670),"thigh_R":(404,670),"shin_L":(240,898),"shin_R":(423,898)}
 SCALE_MULT={"thigh_L":1.25,"thigh_R":1.25,"shin_L":1.25,"shin_R":1.25,"pelvis":0.75}
 PIVOT={"cape":"cape_top","thigh_L":"hip_L","thigh_R":"hip_R","shin_L":"knee_L","shin_R":"knee_R",
@@ -143,10 +143,10 @@ if __name__=="__main__":
         corners=[im.getpixel((0,0))[3],im.getpixel((im.width-1,0))[3],im.getpixel((0,im.height-1))[3],im.getpixel((im.width-1,im.height-1))[3]]
         gate.append(dict(piece=name,blocklisted=pc['sha256'] in hashes,corners_alpha=corners))
     manifest=dict(name="cape-jones-back-rig-baked",version="2026-12-25",
-      status="cape-top-layer bake-all candidate verdict owed NOT owner-approved",
+      status="arms-in5 candidate verdict owed NOT owner-approved",
       base="back-pack-base-20261101 Nov1 back fixed (close/incomplete: FK pivots/gates owed, cape hem hip)",
       law="GOLDEN-RIG-METHOD-LAW: existing drawn pieces byte-identical, no partition/square/band/crossfade, pivots exact connection",
-      compute=dict(canvas=[W,H],method="Owner cape top layer + bake all Dec25 on head-down10 main 41e18155: cape moved rearmost->closest/top layer (frontmost, after head), all placements/joints/scale/pieces exact; then BAKE ALL no-regress lock: every joint/pivot exact connection, placements, layer order, render scale, sha256 hashes, FLA registration+timeline placement baked in manifest/FLA (see baked.bake_all_lock). Prior head down10 on legs-up10 main 07eea1aa: head down 10px (head box y 82.5->92.5, neck joint (400,300) exact connection unchanged, head pivot fraction/registration rebaked), joints rebaked exact connection, all else exact. Prior legs up10 Dec25 on legs-shift main 01b31dba: thighs+shins up 10 more px (thigh boxes 257/404,680->257/404,670; shin boxes 240/423,908->240/423,898; hip joints 340/451,712->340/451,702; knee joints 305/465,933->305/465,923), joints rebaked exact connection, all else exact. Prior legs shift on pelvis scale 737dd6b2: shins+thighs both right 5px up 25px (thigh boxes 252/399,705->257/404,680; shin boxes 235/418,933->240/423,908; hip joints 335/446,737->340/451,712; knee joints 300/460,958->305/465,933), joints rebaked exact connection, all else exact. Prior pelvis/cape scale on forearm layer 10d4403e: pelvis scale down 25% (owner said about 50% or about 25% - chose 25%, flagged for verdict, 50% not applied) centred x400 waist-anchored then up 25px (pelvis_top 595->570, box 274x228->206x171), thighs+calves up 25px with it (hip 762->737, knee 983->958, boxes -25y) NO leg scale down; cape scale EXACT unchanged owner follow-up: box 419x679 at (190.12,270), cape_top (400,300), hem ~949. Prior forearm layer: forearms to layer behind biceps/upper arms, biceps on top of forearms (was biceps behind forearm); all placements/joints/pieces exact. Prior layer/spread: calf/shin behind thigh in front cape, biceps in front torso/neck, head down 10px more (box y72.5->82.5), legs spread thighs+calves +10px space middle (5px/side, hip/knee joints+boxes moved outward, knee balls coincident). Prior: thigh+calf x1.25 lowered50, arms attached exact balls, cape down 100px more (box y170->270, cape_top 200->300) behind torso. Joints = measured ball/bottom connection centres.",
+      compute=dict(canvas=[W,H],method="Owner arms in5 Dec25 on cape-top bake-all main db06afcd: right+left arm everything 5px closer to body - upper_arm_L box x170->175, forearm_L 125->130, shoulder_L (286,333)->(291,333), elbow_L (208,497)->(213,497); upper_arm_R 502->497, forearm_R 569->564, shoulder_R (512,333)->(507,333), elbow_R (590,497)->(585,497); joints/pivots rebaked exact connection (box+joint same 5px delta, pivot fractions unchanged), all other pieces/placements/layers/scale exact, cape top layer kept. Prior owner cape top layer + bake all Dec25 on head-down10 main 41e18155: cape moved rearmost->closest/top layer (frontmost, after head), all placements/joints/scale/pieces exact; then BAKE ALL no-regress lock: every joint/pivot exact connection, placements, layer order, render scale, sha256 hashes, FLA registration+timeline placement baked in manifest/FLA (see baked.bake_all_lock). Prior head down10 on legs-up10 main 07eea1aa: head down 10px (head box y 82.5->92.5, neck joint (400,300) exact connection unchanged, head pivot fraction/registration rebaked), joints rebaked exact connection, all else exact. Prior legs up10 Dec25 on legs-shift main 01b31dba: thighs+shins up 10 more px (thigh boxes 257/404,680->257/404,670; shin boxes 240/423,908->240/423,898; hip joints 340/451,712->340/451,702; knee joints 305/465,933->305/465,923), joints rebaked exact connection, all else exact. Prior legs shift on pelvis scale 737dd6b2: shins+thighs both right 5px up 25px (thigh boxes 252/399,705->257/404,680; shin boxes 235/418,933->240/423,908; hip joints 335/446,737->340/451,712; knee joints 300/460,958->305/465,933), joints rebaked exact connection, all else exact. Prior pelvis/cape scale on forearm layer 10d4403e: pelvis scale down 25% (owner said about 50% or about 25% - chose 25%, flagged for verdict, 50% not applied) centred x400 waist-anchored then up 25px (pelvis_top 595->570, box 274x228->206x171), thighs+calves up 25px with it (hip 762->737, knee 983->958, boxes -25y) NO leg scale down; cape scale EXACT unchanged owner follow-up: box 419x679 at (190.12,270), cape_top (400,300), hem ~949. Prior forearm layer: forearms to layer behind biceps/upper arms, biceps on top of forearms (was biceps behind forearm); all placements/joints/pieces exact. Prior layer/spread: calf/shin behind thigh in front cape, biceps in front torso/neck, head down 10px more (box y72.5->82.5), legs spread thighs+calves +10px space middle (5px/side, hip/knee joints+boxes moved outward, knee balls coincident). Prior: thigh+calf x1.25 lowered50, arms attached exact balls, cape down 100px more (box y170->270, cape_top 200->300) behind torso. Joints = measured ball/bottom connection centres.",
         joints=JOINTS,layer_order_back_to_front=LAYER,mirror_rule="exact flip x'=800-x L/R swap"),
       baked=dict(pieces={k:{kk:vv for kk,vv in v.items() if kk!='im'} for k,v in pieces.items()},
         joint_graph="waist->torso->neck/head, waist->torso->shoulder->elbow->forearm(hand fused), waist->pelvis->hip->thigh->knee->shin(boot fused), waist->cape_top->cape; child pivot = shared joint, FK rotations only, no free offsets",
@@ -175,7 +175,7 @@ if __name__=="__main__":
       defects=["primary cape contact-sheet-scale copy (native A08 Row4_1 not located Nov1), hem ends ~949 cape scale exact unchanged",
         "belt fused pelvis, hand fused forearm, boot fused shin — separate swaps owed",
         "cape closest/top layer owner Dec25 (frontmost over head/torso/legs), hem ~949"],
-      signature="— Muse Cape (back cape top bake all lane)")
+      signature="— Muse Cape (back arms in5 lane)")
     json.dump(manifest,open(os.path.join(HERE,"baked-back-rig.json"),"w"),indent=1)
     # FLA/XFL registration at baked pivots
     fla=os.path.join(HERE,"fla","cape-jones-baked-back"); shutil.rmtree(os.path.join(HERE,"fla"),ignore_errors=True)
