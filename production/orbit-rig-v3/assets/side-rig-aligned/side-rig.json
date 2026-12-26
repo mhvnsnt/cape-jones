@@ -187,7 +187,7 @@
   "hand_near": {
    "target_height": 99,
    "pivot_fraction": [
-    0.29,
+    0.23,
     0.05
    ],
    "end_fraction": null
@@ -411,6 +411,11 @@
   "measured": "before hand bbox x332-411, cuff row y612 x345-394 centre 369.5, gauntlet junction y609 x345-396 centre 370.5, wrist (368.4,611.8)",
   "fix": "pivot frac x 0.537->0.599 = +5px right rendered (81px wide), no up/down/scale, piece bytes exact, farthest layer rendered first, cuff tucked under gauntlet no gap",
   "proof": "proof/side-rig-aligned/closeup-wrist-far.jpg + neutral-pose.jpg + walk.mp4"
+ },
+ "near_fist_right5": {
+  "rule": "front/near close fist about 5 more px right; scale +10% and layer behind forearm and wrist flush kept, far fist exact",
+  "fix": "pivot frac x 0.29->0.23 = +5.0px right rendered (83px wide), no up/down/scale, piece bytes exact, render order upper_arm_near -> hand_near -> forearm_near kept",
+  "proof": "proof/side-rig-aligned/closeup-wrist-near.jpg + neutral-pose.jpg + walk.mp4"
  },
  "layer_cape_fix": "far arm + far leg behind cape furthest back layer; cape_top 392,248->412,272 closer to body and lower aligned shoulders/neck; walk natural swing leg17 arm13 knee16 bob cape lag; belts/head/forearms exact unchanged"
 }
