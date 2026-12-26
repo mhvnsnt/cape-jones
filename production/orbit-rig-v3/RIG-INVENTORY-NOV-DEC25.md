@@ -3,10 +3,10 @@
 Count exact: **4 complete distinct rigs**. Versions/trials of same rig
 count once. Proof sheet: proof/rig-inventory-nov/rig-inventory-nov-sheet.jpg
 
-1. **Front** — blender523-rig-fixed-20261101/ (refined same rig;
+1. **Front — Blender 5.2.3 rig confirmed** — blender523-rig-fixed-20261101/ (refined same rig;
    joint-locked/dance versions same front rig). Assembled pose-rest,
    .blend + builder + test clip, 2026-11-01.
-2. **Side fixed** — side-pack-new-20261101/ pieces +
+2. **Side fixed — UNUSED / INCOMPLETE (owner 2026-12-25, saved, do not delete; active side rig is baked side rig `6d15cd24`)** — side-pack-new-20261101/ pieces +
    side-rig-fixed-20261101/ builder/manifests (auto/wrist versions
    same side rig). Assembled idle/bent, 2026-11-01.
 3. **Back fixed** — back-pack-base-20261101/ 16 back pieces +
