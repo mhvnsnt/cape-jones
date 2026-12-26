@@ -1,7 +1,15 @@
 {
  "rig": "cape-jones-side-aligned",
  "status": "VERDICT OWED - not approved, not baked",
- "fix": "separate pelvis + hip_near/hip_far caps; measured joint-center FK; arms-to-hands/legs/body/cape realigned; layering/scale kept",
+ "fix": "separate pelvis + hip_near/hip_far caps; measured joint-center FK; original forearm pieces restored exact and aligned only; redrawn forearms saved as alternate unused skinny forearm, not default, not in rig assembly",
+ "alternates": {
+  "label": "alternate unused skinny forearm",
+  "status": "alternate unused skinny forearm - not default, not in rig assembly",
+  "files": [
+   "assets/side-rig-aligned/alternates/alternate-unused-skinny-forearm_near.png",
+   "assets/side-rig-aligned/alternates/alternate-unused-skinny-forearm_far.png"
+  ]
+ },
  "canvas": [
   800,
   1200
@@ -20,8 +28,8 @@
    305
   ],
   "waist": [
-   405,
-   580
+   400,
+   588
   ],
   "hip_near": [
    412,
@@ -32,7 +40,7 @@
    652
   ],
   "cape_top": [
-   355,
+   392,
    248
   ],
   "torso_top": [
@@ -69,7 +77,7 @@
    ]
   },
   "pelvis": {
-   "target_height": 155,
+   "target_height": 160,
    "pivot_fraction": [
     0.5,
     0.08
@@ -118,25 +126,25 @@
    ]
   },
   "forearm_near": {
-   "target_height": 170,
+   "target_height": 150,
    "pivot_fraction": [
-    0.5,
-    0.1
+    0.55,
+    0.08
    ],
    "end_fraction": [
-    0.5,
-    0.96
+    0.59,
+    0.95
    ]
   },
   "forearm_far": {
-   "target_height": 170,
+   "target_height": 150,
    "pivot_fraction": [
-    0.5,
-    0.1
+    0.55,
+    0.08
    ],
    "end_fraction": [
-    0.5,
-    0.96
+    0.59,
+    0.95
    ]
   },
   "hand_near": {
@@ -229,11 +237,11 @@
   },
   "forearm_near": {
    "file": "assets/side-rig-aligned/pieces/forearm_near.png",
-   "sha256": "48706104315ce0dd34f181f0dcd8d912a0e816cbf836fa61ff769d3c5efa4f0b"
+   "sha256": "988d05e12f3a619a02d0f8b59be4de42eae06dd5ec09ab3a9c4b603cd3919aca"
   },
   "forearm_far": {
    "file": "assets/side-rig-aligned/pieces/forearm_far.png",
-   "sha256": "35afdb42d67ab95baee78c2c6e74b3155ddcbc44594191d64c27544694eeaefd"
+   "sha256": "b6da82982629fd613e8fe3ef3a94f66da2180eecaac703ac69d2d5b6af46d18e"
   },
   "hand_near": {
    "file": "assets/side-rig-aligned/pieces/hand_near.png",

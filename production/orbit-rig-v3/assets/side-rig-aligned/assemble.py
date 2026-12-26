@@ -11,12 +11,12 @@ P=f'{ROOT}/assets/side-rig-aligned/pieces'; W,H=800,1200
 SPEC={
  'cape':(980,(0.72,0.04),None),'head':(215,(0.42,0.92),None),
  'torso':(360,(0.40,0.06),(0.58,0.97)),
- 'pelvis':(155,(0.50,0.08),(0.50,0.92)),
+ 'pelvis':(160,(0.50,0.08),(0.50,0.92)),
  'hip_near':(100,(0.50,0.50),None),'hip_far':(100,(0.50,0.50),None),
  'upper_arm_near':(215,(0.57,0.10),(0.49,0.92)),
  'upper_arm_far':(215,(0.57,0.10),(0.49,0.92)),
- 'forearm_near':(170,(0.50,0.10),(0.50,0.96)),
- 'forearm_far':(170,(0.50,0.10),(0.50,0.96)),
+ 'forearm_near':(150,(0.55,0.08),(0.59,0.95)),
+ 'forearm_far':(150,(0.55,0.08),(0.59,0.95)),
  'hand_near':(90,(0.35,0.05),None),'hand_far':(90,(0.35,0.05),None),
  'thigh_near':(320,(0.50,0.10),(0.50,0.92)),
  'thigh_far':(320,(0.50,0.10),(0.50,0.92)),
@@ -44,12 +44,12 @@ def place(c,n,pivot,angle=0):
   d=rot((ev[0]-pv[0],ev[1]-pv[1]),angle); return (pivot[0]+d[0],pivot[1]+d[1])
  return pivot
 SKEL={'neck':(415,255),'shoulder_near':(400,300),'shoulder_far':(365,305),
- 'waist':(405,580),'hip_near':(412,648),'hip_far':(378,652),'cape_top':(355,248),'torso_top':(402,268)}
+ 'waist':(400,588),'hip_near':(412,648),'hip_far':(378,652),'cape_top':(392,248),'torso_top':(402,268)}
 def render(pose=None,mirror=False,bg=(38,34,52,255),audit=None):
  p=dict(arm_near=0,elbow_near=0,arm_far=6,elbow_far=4,leg_near=0,knee_near=0,leg_far=-5,knee_far=3,head=0,torso=0)
  if pose:p.update(pose)
  c=Image.new('RGBA',(W,H),bg); J={}
- place(c,'cape',SKEL['cape_top'],p['torso']*0.4)
+ place(c,'cape',SKEL['cape_top'],-2+p['torso']*0.4)
  def arm(side):
   sh=SKEL[f'shoulder_{side}']; a=p[f'arm_{side}']; e=a+p[f'elbow_{side}']
   el=place(c,f'upper_arm_{side}',sh,a); wr=place(c,f'forearm_{side}',el,e)
@@ -90,7 +90,8 @@ if __name__=='__main__':
   render(dict(leg_near=24*s,knee_near=10,leg_far=-24*s,knee_far=10,arm_near=-20*s,arm_far=20*s),audit=J)
   gaps.append(J)
  meta={'rig':'cape-jones-side-aligned','status':'VERDICT OWED - not approved, not baked',
-  'fix':'separate pelvis + hip_near/hip_far caps; measured joint-center FK; arms-to-hands/legs/body/cape realigned; layering/scale kept',
+  'fix':'separate pelvis + hip_near/hip_far caps; measured joint-center FK; original forearm pieces restored exact and aligned only; redrawn forearms saved as alternate unused skinny forearm, not default, not in rig assembly',
+  'alternates':{'label':'alternate unused skinny forearm','status':'alternate unused skinny forearm - not default, not in rig assembly','files':['assets/side-rig-aligned/alternates/alternate-unused-skinny-forearm_near.png','assets/side-rig-aligned/alternates/alternate-unused-skinny-forearm_far.png']},
   'canvas':[W,H],'skeleton':SKEL,'spec':{k:{'target_height':v[0],'pivot_fraction':v[1],'end_fraction':v[2]} for k,v in SPEC.items()},
   'pieces':{n:{'file':f'assets/side-rig-aligned/pieces/{n}.png',
     'sha256':hashlib.sha256(open(f'{P}/{n}.png','rb').read()).hexdigest()} for n in SPEC},
