@@ -1,5 +1,5 @@
 {
- "pose": "standing straight neutral only, seated 3Q rig-34 V6 baked anchor FK t=1.0, no other pose",
+ "pose": "standing straight neutral only, seated 3Q rig-34 V6 baked anchor FK t=1.0, owner right-leg positioning 2026-12-25",
  "canvas": [
   1400,
   1600
@@ -42,7 +42,7 @@
    542.0
   ],
   "hipR": [
-   706.0,
+   721.0,
    566.0
   ],
   "kneeL": [
@@ -50,7 +50,7 @@
    777.5
   ],
   "kneeR": [
-   732.1,
+   747.1,
    829.2
   ],
   "cape_collar": [
@@ -112,102 +112,16 @@
    400
   ]
  },
- "segment_fk": {
-  "torso": [
-   null,
-   null,
-   0
+ "owner_right_leg": {
+  "hipR_shift_px": 15,
+  "direction": "outward right",
+  "hipR_standing": [
+   721.0,
+   566.0
   ],
-  "neck": [
-   "torso",
-   "neck",
-   0
-  ],
-  "head": [
-   "neck",
-   "neck",
-   0
-  ],
-  "cape": [
-   "torso",
-   "cape_collar",
-   0
-  ],
-  "upperArmL": [
-   "torso",
-   "shoulderL",
-   -8
-  ],
-  "elbowCapL": [
-   "upperArmL",
-   "elbowL",
-   0
-  ],
-  "forearmL": [
-   "upperArmL",
-   "elbowL",
-   23
-  ],
-  "handL": [
-   "forearmL",
-   "wristL",
-   31
-  ],
-  "upperArmR": [
-   "torso",
-   "shoulderR",
-   -12
-  ],
-  "elbowCapR": [
-   "upperArmR",
-   "elbowR",
-   0
-  ],
-  "forearmR": [
-   "upperArmR",
-   "elbowR",
-   -33
-  ],
-  "handR": [
-   "forearmR",
-   "wristR",
-   -25
-  ],
-  "pelvis": [
-   "torso",
-   "waist",
-   0
-  ],
-  "thighL": [
-   "pelvis",
-   "hipL",
-   -35
-  ],
-  "kneeL": [
-   "thighL",
-   "kneeL",
-   0
-  ],
-  "shinL": [
-   "thighL",
-   "kneeL",
-   35
-  ],
-  "thighR": [
-   "pelvis",
-   "hipR",
-   -30
-  ],
-  "kneeR": [
-   "thighR",
-   "kneeR",
-   0
-  ],
-  "shinR": [
-   "thighR",
-   "kneeR",
-   40
-  ]
+  "shinR_rel_rot_deg": 30,
+  "shinR_net_rot_deg": 0,
+  "layer": "thighR on top of pelvis"
  },
  "mask_contact_audit_stand_px": {
   "neck-torso": 0.0,
@@ -229,6 +143,5 @@
   "kneeR shin": 0.0,
   "cape collar-torso": 0.0
  },
- "note": "owner positioning/verdict owed; chair-bent thigh art rotated straight, pelvis briefs visible, cape ends knees, knee balls prominent; not owner-approved standing",
- "signature": "\u2014 Muse Cape (seated stand straight show lane)"
+ "signature": "\u2014 Muse Cape (standing right leg lane)"
 }

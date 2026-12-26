@@ -20,3 +20,17 @@ straight so owner can position legs/pivots standing. No other pose.
   owner's.
 
 — Muse Cape (seated stand straight show lane)
+
+## Owner right-leg positioning 2026-12-25 23:19–23:22 CST
+- Right leg (right side) hip over 15px outward right standing: hipR
+  (706,566) -> (721,566); kneeR (732.1,829.2) -> (747.1,829.2). Knee ball +
+  shin inherit thighR transform, knee pivot stays connected to shin.
+- Shin straightened: shinR stand rel rot 40deg -> 30deg, net vs seated
+  thighR -30 + shinR 30 = 0, right diagonal removed.
+- Right hip/thighR layer ON TOP of pelvis layer (DEFS layer order rebaked
+  in manifest; seated render reflects same layer order).
+- Joints rebaked in manifest `standing_right_leg_owner_20261225`; seated
+  baked anchors unchanged. Alpha-mask contact audit standing 0.0px all 18
+  connections. Standing NOT owner-approved — verdict owed.
+
+— Muse Cape (standing right leg lane)

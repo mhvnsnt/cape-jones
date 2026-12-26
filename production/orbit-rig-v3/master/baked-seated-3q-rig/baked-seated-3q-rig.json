@@ -608,10 +608,10 @@
   "layer_order_back_to_front": [
    "cape",
    "upperArmL",
-   "thighR",
    "thighL",
    "forearmL",
    "pelvis",
+   "thighR",
    "kneeL",
    "elbowCapL",
    "shinL",
@@ -1083,7 +1083,7 @@
    "shinR": {
     "parent": "thighR",
     "joint_anchor": "kneeR",
-    "stand_rel_rot_deg": 40
+    "stand_rel_rot_deg": 30
    }
   },
   "audit_correction": "pivot-offset audit below is tautological and SUPERSEDED; anatomical anchor FK + alpha-mask contact audit is the bake lock",
@@ -1126,6 +1126,14 @@
    "kneeR ball-thigh": 0.0,
    "kneeR shin": 0.0,
    "cape collar-torso": 0.0
+  },
+  "standing_right_leg_owner_20261225": {
+   "hipR_shift_px_standing": 15.0,
+   "direction": "outward right, right leg right side",
+   "shinR_rel_rot_deg": 30,
+   "shinR_net_rot_deg": 0,
+   "rule": "kneeR ball + shinR inherit thighR; knee pivot connected to shin; seated anchors unchanged",
+   "layer": "thighR on top of pelvis (DEFS order)"
   },
   "joint_audit_rule": "every connection wrist-forearm-elbow ball-upper-shoulder-torso, hip-thigh-knee ball-shin-ankle rigid in shin_boot, neck-head, waist-pelvis; FK-derived child pivots, t=0..1 101 steps"
  },

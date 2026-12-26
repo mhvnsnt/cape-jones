@@ -24,13 +24,15 @@ PDW = "cape-jones-rig/rig-34-disassembled-wired-20261101/pieces"
 PV7 = "cape-jones-rig/cut-limbs-v7c"
 
 # id, source path in repo, render size, pivot fraction, seated xy, seated rot, flip
+# Layer order = DEFS order back->front. Owner 2026-12-25 23:22 CST: right
+# hip/thighR layer ON TOP of pelvis layer (thighR after pelvis).
 DEFS = [
     ("cape",       f"{P34}/cape_back.png",            (514,900), (0.5,0.5),  (360,330), 0,   False),
     ("upperArmL",  f"{P34}/upper_arm_L_socket.png",   (125,237), (0.5,0),    (490,390), 5,   False),
-    ("thighR",     f"{P34}/thigh_bent_R.png",         (218,299), (0.5,0),    (590,750), 6,   False),
     ("thighL",     f"{P34}/thigh_bent_L.png",         (230,267), (0.5,0),    (400,710), 2,   False),
     ("forearmL",   f"{PDW}/forearm_no_fist_L.png",    (145,275), (0.39,0.11),(455,580), -15, False),
     ("pelvis",     f"{P34}/pelvis_belt.png",          (218,181), (0.5,0.5),  (565,650), 0,   False),
+    ("thighR",     f"{P34}/thigh_bent_R.png",         (218,299), (0.5,0),    (590,750), 6,   False),
     ("kneeL",      f"{P34}/knee_ball_spare.png",      (74,94),   (0.5,0.5),  (380,885), 0,   False),
     ("elbowCapL",  f"{PV7}/Arm_Front_Cap.png",        (63,63),   (0.5,0.5),  (465,580), 0,   False),
     ("shinL",      f"{P34}/shin_boot_L.png",          (244,410), (0.5,0),    (225,945), 0,   False),
@@ -247,11 +249,17 @@ SEGMENTS = {
  "thighL": ("pelvis","hipL",-35), "kneeL": ("thighL","kneeL",0),
  "shinL": ("thighL","kneeL",35),
  "thighR": ("pelvis","hipR",-30), "kneeR": ("thighR","kneeR",0),
- "shinR": ("thighR","kneeR",40)}
+ "shinR": ("thighR","kneeR",30)}
 def _M_rot_about(anchor, deg):
     r=math.radians(deg); c,sn=math.cos(r),math.sin(r); ax,ay=anchor
     return np.array([[c,-sn,ax-c*ax+sn*ay],[sn,c,ay-sn*ax-c*ay],[0,0,1.0]])
 def _M_trans(dx,dy): return np.array([[1,0,dx],[0,1,dy],[0,0,1.0]])
+# Owner 2026-12-25 23:19 CST standing positioning: right leg (right side)
+# hip over 15px outward right standing; knee pivot stays connected to shin
+# (kneeR/shinR inherit thighR transform); shinR straightened rel 40->30deg
+# so net shin rotation vs seated = thighR -30 + shinR 30 = 0 (no right
+# diagonal). Seated baked anchors unchanged; shift scales with stand s.
+STANDING_HIPR_SHIFT_PX = 15.0
 def segment_transforms(t,scale=1.0):
     s=t*t*(3-2*t); out={}
     def build(pid):
@@ -259,6 +267,7 @@ def segment_transforms(t,scale=1.0):
         parent,joint,ang=SEGMENTS[pid]
         base=_M_trans(0,ROOT_RISE*s*scale) if parent is None else build(parent)
         out[pid]=base if joint is None else base @ _M_rot_about((JOINT_ANCHORS[joint][0]*scale,JOINT_ANCHORS[joint][1]*scale),ang*s)
+        if pid=="thighR": out[pid]=_M_trans(STANDING_HIPR_SHIFT_PX*s*scale,0) @ out[pid]
         return out[pid]
     for pid in SEGMENTS: build(pid)
     return out,s
@@ -347,6 +356,12 @@ def main():
             "audit_correction": "pivot-offset audit below is tautological and SUPERSEDED; anatomical anchor FK + alpha-mask contact audit is the bake lock",
             "mask_contact_audit_stand_px": mask_contact_audit(1.0),
             "mask_contact_audit_seated_px": mask_contact_audit(0.0),
+            "standing_right_leg_owner_20261225": {
+                "hipR_shift_px_standing": STANDING_HIPR_SHIFT_PX,
+                "direction": "outward right, right leg right side",
+                "shinR_rel_rot_deg": 30, "shinR_net_rot_deg": 0,
+                "rule": "kneeR ball + shinR inherit thighR; knee pivot connected to shin; seated anchors unchanged",
+                "layer": "thighR on top of pelvis (DEFS order)"},
             "joint_audit_rule": "every connection wrist-forearm-elbow ball-upper-"
                 "shoulder-torso, hip-thigh-knee ball-shin-ankle rigid in shin_boot, "
                 "neck-head, waist-pelvis; FK-derived child pivots, t=0..1 101 steps",
