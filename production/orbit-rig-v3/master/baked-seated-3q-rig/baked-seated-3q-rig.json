@@ -1142,7 +1142,7 @@
     25.0
    ],
    "thighR_shift_px_standing": [
-    0.0,
+    -25.0,
     25.0
    ],
    "owner_words": "left leg down 25px; right leg left 15px and down 25px",
@@ -1151,10 +1151,27 @@
     567.0
    ],
    "hipR_standing": [
-    706.0,
+    681.0,
     591.0
    ],
-   "rule": "whole legs shift; knee balls + shins inherit thigh transforms, knee pivots connected to shins; seated anchors unchanged; thighR layer on top of pelvis kept"
+   "rule": "whole legs shift; knee balls + shins inherit thigh transforms, knee pivots connected to shins; seated anchors unchanged; thighR layer on top of pelvis kept",
+   "superseded_hipR_x_by_right_leg_left25": "owner 23:38 right thigh+shin left 25 more px: hipR (706,591) -> (681,591)"
+  },
+  "standing_right_leg_left25_owner_20261225": {
+   "thighR_shift_px_standing": [
+    -25.0,
+    25.0
+   ],
+   "owner_words": "right leg thigh and shin moved over to the left 25 more pixels",
+   "hipR_standing": [
+    681.0,
+    591.0
+   ],
+   "kneeR_standing": [
+    707.1,
+    854.2
+   ],
+   "rule": "whole right leg shifts; kneeR ball + shinR inherit thighR transform, knee pivot connected to shin; seated anchors unchanged; thighR layer on top of pelvis kept"
   },
   "joint_audit_rule": "every connection wrist-forearm-elbow ball-upper-shoulder-torso, hip-thigh-knee ball-shin-ankle rigid in shin_boot, neck-head, waist-pelvis; FK-derived child pivots, t=0..1 101 steps"
  },

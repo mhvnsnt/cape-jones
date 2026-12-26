@@ -1,5 +1,5 @@
 {
- "pose": "standing straight neutral only, seated 3Q rig-34 V6 baked anchor FK t=1.0, owner standing legs shift 2026-12-25 23:30 CST",
+ "pose": "standing straight neutral only, seated 3Q rig-34 V6 baked anchor FK t=1.0, owner standing right thigh+shin left 25 more px 2026-12-25 23:38 CST",
  "canvas": [
   1400,
   1600
@@ -42,7 +42,7 @@
    567.0
   ],
   "hipR": [
-   706.0,
+   681.0,
    591.0
   ],
   "kneeL": [
@@ -50,7 +50,7 @@
    802.5
   ],
   "kneeR": [
-   732.1,
+   707.1,
    854.2
   ],
   "cape_collar": [
@@ -114,13 +114,13 @@
  },
  "owner_standing_legs_shift": {
   "left_leg": "down 25px",
-  "right_leg": "left 15px, down 25px",
+  "right_leg": "left 15px, down 25px, then thigh+shin left 25 more px (23:38)",
   "hipL_standing": [
    542.0,
    567.0
   ],
   "hipR_standing": [
-   706.0,
+   681.0,
    591.0
   ],
   "kneeL_standing": [
@@ -128,7 +128,7 @@
    802.5
   ],
   "kneeR_standing": [
-   732.1,
+   707.1,
    854.2
   ],
   "rule": "whole legs shift; knee balls + shins inherit thigh transforms, knee pivots connected; seated anchors unchanged"
@@ -153,5 +153,5 @@
   "kneeR shin": 0.0,
   "cape collar-torso": 0.0
  },
- "signature": "\u2014 Muse Cape (standing legs shift lane)"
+ "signature": "\u2014 Muse Cape (standing right leg left25 lane)"
 }
