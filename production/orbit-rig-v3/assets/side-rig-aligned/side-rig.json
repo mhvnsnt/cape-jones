@@ -195,8 +195,8 @@
   "hand_far": {
    "target_height": 90,
    "pivot_fraction": [
-    0.62,
-    0.03
+    0.48,
+    0.02
    ],
    "end_fraction": null
   },
@@ -286,7 +286,7 @@
   },
   "hand_far": {
    "file": "assets/side-rig-aligned/pieces/hand_far.png",
-   "sha256": "21b6d32e21acaad6a9aaa86f91f7aed932aab397a4798c488083eb51f1354e44"
+   "sha256": "689ab7af47f6b963b4a60552c9ac35c02ef3f9ecdafa77b41b2340fa87cf1479"
   },
   "thigh_near": {
    "file": "assets/side-rig-aligned/pieces/thigh_near.png",
@@ -371,9 +371,9 @@
   "near arm"
  ],
  "far_hand": {
-  "rule": "far side LEFT hand, thumb curled back side, fingers curled into fist visible; near right hand unchanged; no two right hands",
-  "old_sha256": "c46d12f8c0461ebe1ca148f6ad9f993aea235401794e2f73c7446187b28daa72",
-  "method": "drawn separate on magenta, ONE magenta key, tight clean alpha, grey far shading, wrist pivot (0.62,0.03) aligned to forearm end",
+  "rule": "far side LEFT hand viewed from OPPOSITE/back side (not near angle, not palm-front): four individual curled finger segments stacked clearly visible, thumb segment along front edge correct for opposite view; near right hand unchanged; no two right hands",
+  "old_sha256": "21b6d32e21acaad6a9aaa86f91f7aed932aab397a4798c488083eb51f1354e44",
+  "method": "drawn separate on magenta, ONE magenta key, tight clean alpha, grey far shading, wrist pivot (0.48,0.02) aligned to forearm end",
   "proof": "proof/side-rig-aligned/closeup-hands.jpg + neutral-pose.jpg + walk.mp4"
  },
  "layer_cape_fix": "far arm + far leg behind cape furthest back layer; cape_top 392,248->412,272 closer to body and lower aligned shoulders/neck; walk natural swing leg17 arm13 knee16 bob cape lag; belts/head/forearms exact unchanged"
