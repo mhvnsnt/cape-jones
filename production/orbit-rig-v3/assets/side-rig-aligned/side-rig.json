@@ -77,7 +77,7 @@
    650
   ],
   "cape_top": [
-   417,
+   422,
    274.5
   ],
   "torso_top": [
@@ -366,11 +366,17 @@
   "far leg+hip_far",
   "pelvis (belt behind torso belt)",
   "near leg+hip_near",
+  "head (behind cape)",
+  "cape (one layer back, behind torso)",
   "torso",
-  "cape (above torso, behind near arm)",
-  "head",
   "near arm (fist behind forearm)"
  ],
+ "cape_head_layer": {
+  "rule": "cape moved to layer behind it (one back, behind torso) and right 5 more units; head layer behind cape (owner)",
+  "old": "pelvis, near leg, torso, CAPE, head, near arm; cape_top (417,274.5)",
+  "new": "render order far hand, far arm, far leg, pelvis, near leg, HEAD, CAPE, torso, near arm; cape_top (417,274.5)->(422,274.5) right 5, no down/scale/rotation/piece change",
+  "proof": "proof/side-rig-aligned/neutral-pose.jpg + layer-diagram.jpg + walk.mp4"
+ },
  "cape_layer": {
   "rule": "cape layer closer: above torso layer, behind near arm layer (owner)",
   "old": "cape after far leg, behind pelvis/near leg/torso/head/near arm",
