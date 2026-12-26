@@ -1,0 +1,764 @@
+{
+ "name": "cape-jones-baked-seated-3q-rig-34-v6",
+ "version": "2026-12-25",
+ "owner_base": "rig-34 V6 official/default owner-approved 2026-11-01 08:17 CST; owner 2026-12-25: perfect 3Q rig, bake joints/pivots where placed sitting before stand/move; breathing/idle preset toggleable",
+ "law": "GOLDEN-RIG-METHOD-LAW: approved pieces only, raw alpha untouched, no square/band/partition, no crossfade, default eyes all-white no pupils",
+ "canvas": [
+  1400,
+  1600
+ ],
+ "figure_bbox_seated": [
+  225,
+  195,
+  901,
+  1410
+ ],
+ "baked": {
+  "pieces": {
+   "cape": {
+    "file": "pieces/cape.png",
+    "source_path": "cape-jones-rig/sitting-rig-34-20261101/pieces/cape_back.png",
+    "sha256": "1a082efe7667811a74fc9d9e08b31f2a16cef0fe5508d56f681161fb4b7ee61d",
+    "source_size": [
+     395,
+     692
+    ],
+    "render_size": [
+     514,
+     900
+    ],
+    "pivot_fraction": [
+     0.5,
+     0.5
+    ],
+    "pivot_px_render": [
+     257.0,
+     450.0
+    ],
+    "seated_xy": [
+     360,
+     330
+    ],
+    "seated_rot_deg": 0,
+    "flip_x": false,
+    "pivot_world_seated": [
+     617.0,
+     780.0
+    ]
+   },
+   "upperArmL": {
+    "file": "pieces/upperArmL.png",
+    "source_path": "cape-jones-rig/sitting-rig-34-20261101/pieces/upper_arm_L_socket.png",
+    "sha256": "3c46dc2d1186d96a3002703fb034fdea93dd16316d8b43236e508fde4e185960",
+    "source_size": [
+     96,
+     182
+    ],
+    "render_size": [
+     125,
+     237
+    ],
+    "pivot_fraction": [
+     0.5,
+     0
+    ],
+    "pivot_px_render": [
+     62.5,
+     0
+    ],
+    "seated_xy": [
+     490,
+     390
+    ],
+    "seated_rot_deg": 5,
+    "flip_x": false,
+    "pivot_world_seated": [
+     552.5,
+     390
+    ]
+   },
+   "thighR": {
+    "file": "pieces/thighR.png",
+    "source_path": "cape-jones-rig/sitting-rig-34-20261101/pieces/thigh_bent_R.png",
+    "sha256": "018bbeadb0f8e1f86d239b5b43b21ac758598ffdb8b1b3d1bf3fe1c383dc3eca",
+    "source_size": [
+     168,
+     230
+    ],
+    "render_size": [
+     218,
+     299
+    ],
+    "pivot_fraction": [
+     0.5,
+     0
+    ],
+    "pivot_px_render": [
+     109.0,
+     0
+    ],
+    "seated_xy": [
+     590,
+     750
+    ],
+    "seated_rot_deg": 6,
+    "flip_x": false,
+    "pivot_world_seated": [
+     699.0,
+     750
+    ]
+   },
+   "thighL": {
+    "file": "pieces/thighL.png",
+    "source_path": "cape-jones-rig/sitting-rig-34-20261101/pieces/thigh_bent_L.png",
+    "sha256": "4aed2e1010e9003abf21e411f5663143db9cac511d38c88eb26f1dd689a87913",
+    "source_size": [
+     177,
+     205
+    ],
+    "render_size": [
+     230,
+     267
+    ],
+    "pivot_fraction": [
+     0.5,
+     0
+    ],
+    "pivot_px_render": [
+     115.0,
+     0
+    ],
+    "seated_xy": [
+     400,
+     710
+    ],
+    "seated_rot_deg": 2,
+    "flip_x": false,
+    "pivot_world_seated": [
+     515.0,
+     710
+    ]
+   },
+   "forearmL": {
+    "file": "pieces/forearmL.png",
+    "source_path": "cape-jones-rig/rig-34-disassembled-wired-20261101/pieces/forearm_no_fist_L.png",
+    "sha256": "def7c68ea21a965127027226458f7fb3f3e6f5b240fb547de14e81be6811764e",
+    "source_size": [
+     145,
+     206
+    ],
+    "render_size": [
+     145,
+     275
+    ],
+    "pivot_fraction": [
+     0.39,
+     0.11
+    ],
+    "pivot_px_render": [
+     56.55,
+     30.25
+    ],
+    "seated_xy": [
+     455,
+     580
+    ],
+    "seated_rot_deg": -15,
+    "flip_x": false,
+    "pivot_world_seated": [
+     511.55,
+     610.25
+    ]
+   },
+   "pelvis": {
+    "file": "pieces/pelvis.png",
+    "source_path": "cape-jones-rig/sitting-rig-34-20261101/pieces/pelvis_belt.png",
+    "sha256": "363d68ce25d202c0785c72a6a6caacce4df751f5e57e5c5b12fbce593467b4be",
+    "source_size": [
+     168,
+     139
+    ],
+    "render_size": [
+     218,
+     181
+    ],
+    "pivot_fraction": [
+     0.5,
+     0.5
+    ],
+    "pivot_px_render": [
+     109.0,
+     90.5
+    ],
+    "seated_xy": [
+     565,
+     650
+    ],
+    "seated_rot_deg": 0,
+    "flip_x": false,
+    "pivot_world_seated": [
+     674.0,
+     740.5
+    ]
+   },
+   "kneeL": {
+    "file": "pieces/kneeL.png",
+    "source_path": "cape-jones-rig/sitting-rig-34-20261101/pieces/knee_ball_spare.png",
+    "sha256": "f2da9ed46199c2ccb8d8ce2a2e82e7dbd9b62b4fc69fd0efa03724e637b4a7c2",
+    "source_size": [
+     57,
+     72
+    ],
+    "render_size": [
+     74,
+     94
+    ],
+    "pivot_fraction": [
+     0.5,
+     0.5
+    ],
+    "pivot_px_render": [
+     37.0,
+     47.0
+    ],
+    "seated_xy": [
+     380,
+     885
+    ],
+    "seated_rot_deg": 0,
+    "flip_x": false,
+    "pivot_world_seated": [
+     417.0,
+     932.0
+    ]
+   },
+   "elbowCapL": {
+    "file": "pieces/elbowCapL.png",
+    "source_path": "cape-jones-rig/cut-limbs-v7c/Arm_Front_Cap.png",
+    "sha256": "dbf8c99b38f6b6329796235c7ae02530da85e6907368ba86ccb8985d4a42ac68",
+    "source_size": [
+     66,
+     66
+    ],
+    "render_size": [
+     63,
+     63
+    ],
+    "pivot_fraction": [
+     0.5,
+     0.5
+    ],
+    "pivot_px_render": [
+     31.5,
+     31.5
+    ],
+    "seated_xy": [
+     465,
+     580
+    ],
+    "seated_rot_deg": 0,
+    "flip_x": false,
+    "pivot_world_seated": [
+     496.5,
+     611.5
+    ]
+   },
+   "shinL": {
+    "file": "pieces/shinL.png",
+    "source_path": "cape-jones-rig/sitting-rig-34-20261101/pieces/shin_boot_L.png",
+    "sha256": "b3f2a26cd6011cd4804276b0be0b7845da898de51f48a88fa056aacaaa7ff046",
+    "source_size": [
+     188,
+     315
+    ],
+    "render_size": [
+     244,
+     410
+    ],
+    "pivot_fraction": [
+     0.5,
+     0
+    ],
+    "pivot_px_render": [
+     122.0,
+     0
+    ],
+    "seated_xy": [
+     225,
+     945
+    ],
+    "seated_rot_deg": 0,
+    "flip_x": false,
+    "pivot_world_seated": [
+     347.0,
+     945
+    ]
+   },
+   "shinR": {
+    "file": "pieces/shinR.png",
+    "source_path": "cape-jones-rig/sitting-rig-34-20261101/pieces/shin_boot_mid.png",
+    "sha256": "131b4b05281c297ed10fdd0b505ddbd8311ef2847ea60308dfef68a172f1a263",
+    "source_size": [
+     197,
+     319
+    ],
+    "render_size": [
+     256,
+     415
+    ],
+    "pivot_fraction": [
+     0.5,
+     0
+    ],
+    "pivot_px_render": [
+     128.0,
+     0
+    ],
+    "seated_xy": [
+     395,
+     985
+    ],
+    "seated_rot_deg": -10,
+    "flip_x": false,
+    "pivot_world_seated": [
+     523.0,
+     985
+    ]
+   },
+   "kneeR": {
+    "file": "pieces/kneeR.png",
+    "source_path": "cape-jones-rig/sitting-rig-34-20261101/pieces/knee_ball_spare.png",
+    "sha256": "f2da9ed46199c2ccb8d8ce2a2e82e7dbd9b62b4fc69fd0efa03724e637b4a7c2",
+    "source_size": [
+     57,
+     72
+    ],
+    "render_size": [
+     74,
+     94
+    ],
+    "pivot_fraction": [
+     0.5,
+     0.5
+    ],
+    "pivot_px_render": [
+     37.0,
+     47.0
+    ],
+    "seated_xy": [
+     560,
+     950
+    ],
+    "seated_rot_deg": 0,
+    "flip_x": false,
+    "pivot_world_seated": [
+     597.0,
+     997.0
+    ]
+   },
+   "torso": {
+    "file": "pieces/torso.png",
+    "source_path": "cape-jones-rig/sitting-rig-34-20261101/pieces/torso.png",
+    "sha256": "c3d5a25dbd982a55bd0f6374c4c7b02238731af6fc055c44f94ec56e35555d41",
+    "source_size": [
+     224,
+     242
+    ],
+    "render_size": [
+     291,
+     315
+    ],
+    "pivot_fraction": [
+     0.5,
+     0
+    ],
+    "pivot_px_render": [
+     145.5,
+     0
+    ],
+    "seated_xy": [
+     550,
+     370
+    ],
+    "seated_rot_deg": 0,
+    "flip_x": false,
+    "pivot_world_seated": [
+     695.5,
+     370
+    ]
+   },
+   "upperArmR": {
+    "file": "pieces/upperArmR.png",
+    "source_path": "cape-jones-rig/sitting-rig-34-20261101/pieces/upper_arm_R.png",
+    "sha256": "36dc978f9573e039e12b4fd4ed1b071d6978a3fc42bee7a515a174742bf6676e",
+    "source_size": [
+     86,
+     197
+    ],
+    "render_size": [
+     112,
+     256
+    ],
+    "pivot_fraction": [
+     0.5,
+     0
+    ],
+    "pivot_px_render": [
+     56.0,
+     0
+    ],
+    "seated_xy": [
+     805,
+     420
+    ],
+    "seated_rot_deg": 15,
+    "flip_x": false,
+    "pivot_world_seated": [
+     861.0,
+     420
+    ]
+   },
+   "forearmR": {
+    "file": "pieces/forearmR.png",
+    "source_path": "cape-jones-rig/rig-34-disassembled-wired-20261101/pieces/forearm_no_fist_R.png",
+    "sha256": "442c732f11dd4fdf2fedbfeb6543f9c2a02336f65984255364b216e127ef3544",
+    "source_size": [
+     150,
+     206
+    ],
+    "render_size": [
+     150,
+     274
+    ],
+    "pivot_fraction": [
+     0.63,
+     0.11
+    ],
+    "pivot_px_render": [
+     94.5,
+     30.14
+    ],
+    "seated_xy": [
+     685,
+     650
+    ],
+    "seated_rot_deg": 45,
+    "flip_x": false,
+    "pivot_world_seated": [
+     779.5,
+     680.14
+    ]
+   },
+   "elbowCapR": {
+    "file": "pieces/elbowCapR.png",
+    "source_path": "cape-jones-rig/cut-limbs-v7c/Arm_Back_Cap.png",
+    "sha256": "c3487792eda7aa2cd3e257b154406aae73a36b05677e4f0d4248db584ed32dac",
+    "source_size": [
+     66,
+     66
+    ],
+    "render_size": [
+     63,
+     63
+    ],
+    "pivot_fraction": [
+     0.5,
+     0.5
+    ],
+    "pivot_px_render": [
+     31.5,
+     31.5
+    ],
+    "seated_xy": [
+     775,
+     610
+    ],
+    "seated_rot_deg": 0,
+    "flip_x": false,
+    "pivot_world_seated": [
+     806.5,
+     641.5
+    ]
+   },
+   "neck": {
+    "file": "pieces/neck.png",
+    "source_path": "cape-jones-rig/sliced/Neck.png",
+    "sha256": "786107bf220c857101006168e439506e2a5007d88e0a161936e734cb92e22cb0",
+    "source_size": [
+     104,
+     83
+    ],
+    "render_size": [
+     137,
+     87
+    ],
+    "pivot_fraction": [
+     0.5,
+     0.5
+    ],
+    "pivot_px_render": [
+     68.5,
+     43.5
+    ],
+    "seated_xy": [
+     632,
+     339
+    ],
+    "seated_rot_deg": 0,
+    "flip_x": false,
+    "pivot_world_seated": [
+     700.5,
+     382.5
+    ]
+   },
+   "head": {
+    "file": "pieces/head.png",
+    "source_path": "cape-jones-rig/sitting-rig-34-20261101/pieces/head_cowl.png",
+    "sha256": "4459dee18fa29b0e867b12255d72eded6155fae40c30506785507ff2dd28a18d",
+    "source_size": [
+     100,
+     151
+    ],
+    "render_size": [
+     130,
+     196
+    ],
+    "pivot_fraction": [
+     0.5,
+     0.5
+    ],
+    "pivot_px_render": [
+     65.0,
+     98.0
+    ],
+    "seated_xy": [
+     635,
+     195
+    ],
+    "seated_rot_deg": 0,
+    "flip_x": false,
+    "pivot_world_seated": [
+     700.0,
+     293.0
+    ]
+   },
+   "handL": {
+    "file": "pieces/handL.png",
+    "source_path": "cape-jones-rig/sitting-rig-34-20261101/pieces/hand_spare_L.png",
+    "sha256": "69fa6004d4a3bb718e2ea0822f8caa81460e29ae3b1232848e328add101a453e",
+    "source_size": [
+     81,
+     117
+    ],
+    "render_size": [
+     117,
+     170
+    ],
+    "pivot_fraction": [
+     0.5,
+     0.5
+    ],
+    "pivot_px_render": [
+     58.5,
+     85.0
+    ],
+    "seated_xy": [
+     530,
+     740
+    ],
+    "seated_rot_deg": -46,
+    "flip_x": false,
+    "pivot_world_seated": [
+     588.5,
+     825.0
+    ]
+   },
+   "handR": {
+    "file": "pieces/handR.png",
+    "source_path": "cape-jones-rig/sitting-rig-34-20261101/pieces/hand_spare_L.png",
+    "sha256": "69fa6004d4a3bb718e2ea0822f8caa81460e29ae3b1232848e328add101a453e",
+    "source_size": [
+     81,
+     117
+    ],
+    "render_size": [
+     117,
+     170
+    ],
+    "pivot_fraction": [
+     0.5,
+     0.5
+    ],
+    "pivot_px_render": [
+     58.5,
+     85.0
+    ],
+    "seated_xy": [
+     565,
+     755
+    ],
+    "seated_rot_deg": 70,
+    "flip_x": true,
+    "pivot_world_seated": [
+     623.5,
+     840.0
+    ]
+   }
+  },
+  "layer_order_back_to_front": [
+   "cape",
+   "upperArmL",
+   "thighR",
+   "thighL",
+   "forearmL",
+   "pelvis",
+   "kneeL",
+   "elbowCapL",
+   "shinL",
+   "shinR",
+   "kneeR",
+   "torso",
+   "upperArmR",
+   "forearmR",
+   "elbowCapR",
+   "neck",
+   "head",
+   "handL",
+   "handR"
+  ],
+  "joints_pivot_world_seated": {
+   "cape": [
+    617.0,
+    780.0
+   ],
+   "upperArmL": [
+    552.5,
+    390
+   ],
+   "thighR": [
+    699.0,
+    750
+   ],
+   "thighL": [
+    515.0,
+    710
+   ],
+   "forearmL": [
+    511.55,
+    610.25
+   ],
+   "pelvis": [
+    674.0,
+    740.5
+   ],
+   "kneeL": [
+    417.0,
+    932.0
+   ],
+   "elbowCapL": [
+    496.5,
+    611.5
+   ],
+   "shinL": [
+    347.0,
+    945
+   ],
+   "shinR": [
+    523.0,
+    985
+   ],
+   "kneeR": [
+    597.0,
+    997.0
+   ],
+   "torso": [
+    695.5,
+    370
+   ],
+   "upperArmR": [
+    861.0,
+    420
+   ],
+   "forearmR": [
+    779.5,
+    680.14
+   ],
+   "elbowCapR": [
+    806.5,
+    641.5
+   ],
+   "neck": [
+    700.5,
+    382.5
+   ],
+   "head": [
+    700.0,
+    293.0
+   ],
+   "handL": [
+    588.5,
+    825.0
+   ],
+   "handR": [
+    623.5,
+    840.0
+   ]
+  },
+  "cape_warp": {
+   "collar_dx": -10,
+   "collar_dy": 20,
+   "full_zone_y_max": 450,
+   "pinned_zone_y_min": 950,
+   "gradient": "smoothstep 450-950",
+   "seated_bottom_pinned": true,
+   "rule": "collar/top moves with shoulders (torso_dy), seated bottom pinned (sitting on it)"
+  },
+  "breathing_idle_preset": {
+   "name": "breathing_idle",
+   "toggleable": true,
+   "default": "on",
+   "fps": 24,
+   "frames": 48,
+   "loop": true,
+   "bob_px": "round(3*sin(2*pi*f/48))",
+   "bob_amplitude_px": 3,
+   "head_tilt_deg": "round(2*sin(2*pi*f/48))",
+   "head_tilt_amplitude_deg": 2,
+   "moves": [
+    "torso",
+    "upperArmL",
+    "upperArmR",
+    "forearmL",
+    "forearmR",
+    "elbowCapL",
+    "elbowCapR",
+    "handL",
+    "handR",
+    "neck",
+    "head"
+   ],
+   "cape": "collar follows torso_dy via baked warp; seated bottom pinned",
+   "static": [
+    "cape_bottom",
+    "pelvis",
+    "thighL",
+    "thighR",
+    "kneeL",
+    "kneeR",
+    "shinL",
+    "shinR"
+   ],
+   "off_state": "exact baked seated pose, zero offset every frame",
+   "source": "V6 sit-idle approved 2026-11-01 (48f@24fps)"
+  },
+  "joint_rule": "every piece rotates/translates from its baked pivot at baked seated placement; runtime pose is offset from baked base only"
+ },
+ "runtime": {
+  "breathing_idle": "toggle on/off; params baked above, switch runtime",
+  "pose": "per-piece (dx,dy,drot) offsets from baked seated base",
+  "stand": "stand-straight pose offsets in bake script STAND; candidate, verdict owed",
+  "cape_pin": "seated_pin true seated, false standing (whole cape moves)"
+ },
+ "regression_gate": "gate_baked_seated_3q_rig.py: hashes, blocklist, placements vs V6 constants, seated render diff vs approved V6 pose, preset on/off diff, FLA entries",
+ "signature": "\u2014 Muse Cape (bake seated 3Q lane)"
+}
