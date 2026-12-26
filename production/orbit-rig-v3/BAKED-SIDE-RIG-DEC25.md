@@ -1,0 +1,10 @@
+# Baked Side Rig — Dec 25
+Owner: bake what needs to be baked about the side rig, everything that doesn't need to be baked don't bake it. Industry standard, like front baked rig (`ff80a94`).
+Base: side rig owner-directed fixes through cape/head layer main `02d294c0`.
+**Baked (frozen, hash-locked, gate FAIL on drift):** 16 pieces byte-identical (cape/head/torso/pelvis/hip near+far/upper+forearm near+far/hand near+far/thigh near+far/shin-boot near+far), target heights/scales, pivot+end fractions, skeleton joints (neck/shoulder near+far/waist/hip near+far/cape_top/torso_top), layer order far fist farthest → far arm → far leg → pelvis → near leg → head behind cape → cape behind torso → torso → near arm (near fist behind forearm), pelvis belt lock (rigid child of torso, belt behind torso belt, never pops front), belt measure match 134.7 vs 135.0px, pelvis pivot lowered (428,579.4), hip alignment (far 10px behind near), wrist flush placements (far puppet #5 exact, near +10% scale), cape_top (422,274.5) base -2°, mirror rule x'=800-x, canvas 800x1200. Alternate unused skinny forearm excluded, not in rig.
+**Runtime (free, not baked):** pose angles (arm/elbow/leg/knee/head/torso/cape lag), bob, hand swap art at baked wrist pivot/scale/layer, mouth label slot (head piece carries eye+mouth; per-angle mouth/eye swap art still owed, not claimed), timing/exposure preset. Exact drawn frames, no crossfade.
+Files: `master/baked-side-rig/baked-side-rig.json`, `pieces/`, `bake_side_rig.py`, `gate_baked_side_rig.py`, `render_baked_side_proof.py`, `cape-jones-baked-side.fla` (XFL 34 entries, symbol registration at baked pivots; Animate open still owed, not claimed).
+Gate PASS: 16 hashes, blocklist 5,705 clean, banned paths 0, clean alpha corners 0 fill <0.92, joint gap 0.0px sweep -180..180, pelvis belt lock invariant torso -8..8, layer order exact, mirror diff 0, FLA clean.
+Proof: `proof/baked-side-rig/baked-side-rig-movement-proof.mp4` 72f/24fps 800x1200 rendered ONLY from baked manifest; contact sheet neutral/mirror/walk own-eyes attached, no floating.
+Gate PASS != owner approval; verdict owed.
+— Muse Cape (bake side rig lane)
