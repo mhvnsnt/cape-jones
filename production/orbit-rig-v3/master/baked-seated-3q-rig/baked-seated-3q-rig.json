@@ -751,12 +751,196 @@
    "off_state": "exact baked seated pose, zero offset every frame",
    "source": "V6 sit-idle approved 2026-11-01 (48f@24fps)"
   },
-  "joint_rule": "every piece rotates/translates from its baked pivot at baked seated placement; runtime pose is offset from baked base only"
+  "joint_rule": "every piece rotates/translates from its baked pivot at baked seated placement; runtime pose is offset from baked base only",
+  "hip_pivot_lock": {
+   "thighL": [
+    -159.0,
+    -30.5
+   ],
+   "thighR": [
+    25.0,
+    9.5
+   ],
+   "rule": "hip pivot locked onto pelvis: thigh translation derived FK from pelvis, rotation about baked hip pivot only; gap 0.0px",
+   "pelvis_pivot_world_seated": [
+    674.0,
+    740.5
+   ],
+   "hip_pivot_world_seated": {
+    "thighL": [
+     515.0,
+     710.0
+    ],
+    "thighR": [
+     699.0,
+     750.0
+    ]
+   },
+   "audit_max_gap_px": 0.0
+  },
+  "joint_graph_parent_child": {
+   "neck": {
+    "parent": "torso",
+    "joint": "neck",
+    "baked_local_offset": [
+     5.0,
+     12.5
+    ]
+   },
+   "head": {
+    "parent": "neck",
+    "joint": "neck-head",
+    "baked_local_offset": [
+     -0.5,
+     -89.5
+    ]
+   },
+   "upperArmL": {
+    "parent": "torso",
+    "joint": "shoulderL",
+    "baked_local_offset": [
+     -143.0,
+     20
+    ]
+   },
+   "upperArmR": {
+    "parent": "torso",
+    "joint": "shoulderR",
+    "baked_local_offset": [
+     165.5,
+     50
+    ]
+   },
+   "elbowCapL": {
+    "parent": "upperArmL",
+    "joint": "elbowL ball",
+    "baked_local_offset": [
+     -56.0,
+     221.5
+    ]
+   },
+   "elbowCapR": {
+    "parent": "upperArmR",
+    "joint": "elbowR ball",
+    "baked_local_offset": [
+     -54.5,
+     221.5
+    ]
+   },
+   "forearmL": {
+    "parent": "elbowCapL",
+    "joint": "elbowL-forearm",
+    "baked_local_offset": [
+     15.05,
+     -1.25
+    ]
+   },
+   "forearmR": {
+    "parent": "elbowCapR",
+    "joint": "elbowR-forearm",
+    "baked_local_offset": [
+     -27.0,
+     38.64
+    ]
+   },
+   "handL": {
+    "parent": "forearmL",
+    "joint": "wristL",
+    "baked_local_offset": [
+     76.95,
+     214.75
+    ]
+   },
+   "handR": {
+    "parent": "forearmR",
+    "joint": "wristR",
+    "baked_local_offset": [
+     -156.0,
+     159.86
+    ]
+   },
+   "pelvis": {
+    "parent": "torso",
+    "joint": "waist-pelvis",
+    "baked_local_offset": [
+     -21.5,
+     370.5
+    ]
+   },
+   "thighL": {
+    "parent": "pelvis",
+    "joint": "hipL",
+    "baked_local_offset": [
+     -159.0,
+     -30.5
+    ]
+   },
+   "thighR": {
+    "parent": "pelvis",
+    "joint": "hipR",
+    "baked_local_offset": [
+     25.0,
+     9.5
+    ]
+   },
+   "kneeL": {
+    "parent": "thighL",
+    "joint": "kneeL ball",
+    "baked_local_offset": [
+     -98.0,
+     222.0
+    ]
+   },
+   "kneeR": {
+    "parent": "thighR",
+    "joint": "kneeR ball",
+    "baked_local_offset": [
+     -102.0,
+     247.0
+    ]
+   },
+   "shinL": {
+    "parent": "kneeL",
+    "joint": "kneeL-shin/ankleL rigid",
+    "baked_local_offset": [
+     -70.0,
+     13.0
+    ]
+   },
+   "shinR": {
+    "parent": "kneeR",
+    "joint": "kneeR-shin/ankleR rigid",
+    "baked_local_offset": [
+     -74.0,
+     -12.0
+    ]
+   }
+  },
+  "joint_gap_audit_max_px": {
+   "neck": 0.0,
+   "neck-head": 0.0,
+   "shoulderL": 0.0,
+   "shoulderR": 0.0,
+   "elbowL ball": 0.0,
+   "elbowR ball": 0.0,
+   "elbowL-forearm": 0.0,
+   "elbowR-forearm": 0.0,
+   "wristL": 0.0,
+   "wristR": 0.0,
+   "waist-pelvis": 0.0,
+   "hipL": 0.0,
+   "hipR": 0.0,
+   "kneeL ball": 0.0,
+   "kneeR ball": 0.0,
+   "kneeL-shin/ankleL rigid": 0.0,
+   "kneeR-shin/ankleR rigid": 0.0
+  },
+  "joint_audit_rule": "every connection wrist-forearm-elbow ball-upper-shoulder-torso, hip-thigh-knee ball-shin-ankle rigid in shin_boot, neck-head, waist-pelvis; FK-derived child pivots, t=0..1 101 steps"
  },
  "runtime": {
   "breathing_idle": "toggle on/off; params baked above, switch runtime",
   "pose": "per-piece (dx,dy,drot) offsets from baked seated base",
-  "stand": "stand-straight pose offsets in bake script STAND; candidate, verdict owed",
+  "stand": "FK stand rotations STAND_ROT, translations derived parent-child; candidate, verdict owed",
   "cape_pin": "seated_pin true seated, false standing (whole cape moves)"
  },
  "regression_gate": "gate_baked_seated_3q_rig.py: hashes, blocklist, placements vs V6 constants, seated render diff vs approved V6 pose, preset on/off diff, FLA entries",

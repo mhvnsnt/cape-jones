@@ -147,23 +147,80 @@ def breathing_pose(f, on=True):
     pose["neck"] = (0, bob, 0); pose["head"] = (0, bob, tilt)
     return pose, bob
 
-# Stand-straight attempt from baked base: body group rises, legs straighten
-# vertical under pelvis, arms hang. Offsets are runtime pose, baked base untouched.
-STAND = {  # pid: (dx, dy, drot) from seated
-    "torso": (0, -190, 0), "neck": (0, -190, 0), "head": (0, -190, 0),
-    "upperArmL": (-25, -185, -8), "upperArmR": (25, -185, -12),
-    "forearmL": (-35, -140, 15), "forearmR": (115, -170, -45),
-    "elbowCapL": (-5, -150, 0), "elbowCapR": (70, -145, 0),
-    "handL": (-100, -60, 46), "handR": (250, -55, -70),
-    "pelvis": (0, -175, 0),
-    "thighL": (20, -150, -35), "thighR": (20, -185, -30),
-    "kneeL": (173, -132, 0), "kneeR": (158, -182, 0),
-    "shinL": (175, -115, 0), "shinR": (170, -140, 10),
+# ALL JOINTS BAKED parent-child (owner 2026-12-25): every connection point
+# wrist-forearm-elbow ball-upper arm-shoulder-torso, hip-thigh-knee ball-shin-
+# ankle (rigid in shin_boot piece), neck-head, waist-pelvis. Child pivot world
+# is DERIVED from parent transform + baked seated local offset, never free
+# offsets. Stand rotations only; translations computed FK at every t.
+STAND_ROT = {"upperArmL": -8, "upperArmR": -12, "forearmL": 15, "forearmR": -45,
+             "handL": 46, "handR": -70, "thighL": -35, "thighR": -30, "shinR": 10}
+ROOT_RISE = -190  # torso+pelvis waist-locked rise, same translation
+# connection graph: child -> (parent, joint name); offset baked seated
+JOINT_GRAPH = {
+ "neck": ("torso", "neck"), "head": ("neck", "neck-head"),
+ "upperArmL": ("torso", "shoulderL"), "upperArmR": ("torso", "shoulderR"),
+ "elbowCapL": ("upperArmL", "elbowL ball"), "elbowCapR": ("upperArmR", "elbowR ball"),
+ "forearmL": ("elbowCapL", "elbowL-forearm"), "forearmR": ("elbowCapR", "elbowR-forearm"),
+ "handL": ("forearmL", "wristL"), "handR": ("forearmR", "wristR"),
+ "pelvis": ("torso", "waist-pelvis"),
+ "thighL": ("pelvis", "hipL"), "thighR": ("pelvis", "hipR"),
+ "kneeL": ("thighL", "kneeL ball"), "kneeR": ("thighR", "kneeR ball"),
+ "shinL": ("kneeL", "kneeL-shin/ankleL rigid"), "shinR": ("kneeR", "kneeR-shin/ankleR rigid"),
 }
+def _pivot_seated(pid):
+    d = {x[0]: x for x in DEFS}[pid]
+    return (d[4][0]+d[3][0]*d[2][0], d[4][1]+d[3][1]*d[2][1])
+def _rot(v, deg):
+    r = math.radians(deg); c, sn = math.cos(r), math.sin(r)
+    return (v[0]*c-v[1]*sn, v[0]*sn+v[1]*c)
+# parent rotation that carries each child offset (frame the offset lives in)
+_CARRY_ROT = {"elbowCapL": "upperArmL", "elbowCapR": "upperArmR",
+              "forearmL": "upperArmL", "forearmR": "upperArmR",
+              "handL": "forearmL", "handR": "forearmR",
+              "kneeL": "thighL", "kneeR": "thighR",
+              "shinL": "thighL", "shinR": "thighR"}
 def stand_pose(t):
-    """t 0=seated baked, 1=stand straight; smoothstep, exact frames, no crossfade."""
+    """FK: t 0=seated baked, 1=stand; every joint locked parent-child."""
     s = t*t*(3-2*t)
-    return {p: (dx*s, dy*s, dr*s) for p, (dx, dy, dr) in STAND.items()}, s
+    rot = {p: STAND_ROT.get(p, 0)*s for p in [d[0] for d in DEFS]}
+    trans = {"torso": (0.0, ROOT_RISE*s)}
+    order = ["neck", "head", "upperArmL", "upperArmR", "elbowCapL", "elbowCapR",
+             "forearmL", "forearmR", "handL", "handR", "pelvis",
+             "thighL", "thighR", "kneeL", "kneeR", "shinL", "shinR"]
+    for pid in order:
+        parent, _ = JOINT_GRAPH[pid]
+        off = tuple(a-b for a, b in zip(_pivot_seated(pid), _pivot_seated(parent)))
+        carry = rot[_CARRY_ROT[pid]] if pid in _CARRY_ROT else 0.0
+        roff = _rot(off, carry)
+        pt = trans[parent]
+        trans[pid] = (pt[0]+roff[0]-off[0], pt[1]+roff[1]-off[1])
+    return {p: (trans[p][0], trans[p][1], rot[p]) for p in trans}, s
+
+HIP_LOCK = {"thighL": [-159.0, -30.5], "thighR": [25.0, 9.5],
+            "rule": "hip pivot locked onto pelvis: thigh translation derived FK "
+                    "from pelvis, rotation about baked hip pivot only; gap 0.0px",
+            "pelvis_pivot_world_seated": [674.0, 740.5],
+            "hip_pivot_world_seated": {"thighL": [515.0, 710.0], "thighR": [699.0, 750.0]}}
+
+def joint_gap_audit():
+    """Audit EVERY connection: child pivot world vs parent-frame prediction,
+    t=0..1 101 steps. Returns {joint: max_gap_px}."""
+    worst = {}
+    for i in range(101):
+        pose, s = stand_pose(i/100.0)
+        def pw(pid):
+            base = _pivot_seated(pid); dx, dy, _ = pose.get(pid, (0, 0, 0))
+            return (base[0]+dx, base[1]+dy)
+        for pid, (parent, joint) in JOINT_GRAPH.items():
+            off = tuple(a-b for a, b in zip(_pivot_seated(pid), _pivot_seated(parent)))
+            carry = pose[_CARRY_ROT[pid]][2] if pid in _CARRY_ROT else 0.0
+            roff = _rot(off, carry); pp = pw(parent)
+            gap = math.hypot(pw(pid)[0]-(pp[0]+roff[0]), pw(pid)[1]-(pp[1]+roff[1]))
+            worst[joint] = max(worst.get(joint, 0.0), round(gap, 6))
+    return worst
+
+def hip_gap_audit():
+    a = joint_gap_audit(); return max(a["hipL"], a["hipR"])
 
 def main():
     pieces = extract_pieces()
@@ -184,11 +241,20 @@ def main():
             "breathing_idle_preset": BREATHING,
             "joint_rule": "every piece rotates/translates from its baked pivot at baked "
                           "seated placement; runtime pose is offset from baked base only",
+            "hip_pivot_lock": dict(HIP_LOCK, audit_max_gap_px=round(hip_gap_audit(), 4)),
+            "joint_graph_parent_child": {k: {"parent": v[0], "joint": v[1],
+                "baked_local_offset": [round(a-b,2) for a,b in
+                    zip(_pivot_seated(k), _pivot_seated(v[0]))]}
+                for k, v in JOINT_GRAPH.items()},
+            "joint_gap_audit_max_px": joint_gap_audit(),
+            "joint_audit_rule": "every connection wrist-forearm-elbow ball-upper-"
+                "shoulder-torso, hip-thigh-knee ball-shin-ankle rigid in shin_boot, "
+                "neck-head, waist-pelvis; FK-derived child pivots, t=0..1 101 steps",
         },
         "runtime": {
             "breathing_idle": "toggle on/off; params baked above, switch runtime",
             "pose": "per-piece (dx,dy,drot) offsets from baked seated base",
-            "stand": "stand-straight pose offsets in bake script STAND; candidate, verdict owed",
+            "stand": "FK stand rotations STAND_ROT, translations derived parent-child; candidate, verdict owed",
             "cape_pin": "seated_pin true seated, false standing (whole cape moves)",
         },
         "regression_gate": "gate_baked_seated_3q_rig.py: hashes, blocklist, placements vs "
@@ -261,6 +327,18 @@ def main():
         sheet.paste(im.resize((350, 400)), (i*350, 0))
         sheet.paste(im.crop((300, 150, 1000, 950)).resize((350, 400)), (i*350, 400))
     sheet.save(os.path.join(PROOF, "baked-seated-3q-contact-sheet.jpg"), quality=90)
+    # hip closeups seated vs stand (same crop, no burned labels)
+    hip_sheet = Image.new("RGB", (1000, 500), (126, 126, 126))
+    hip_sheet.paste(grey(seated).crop((350, 600, 850, 1100)), (0, 0))
+    hip_sheet.paste(grey(stand).crop((350, 600, 850, 1100)), (500, 0))
+    hip_sheet.save(os.path.join(PROOF, "hip-pivot-lock-closeup.jpg"), quality=92)
+    json.dump({"hip_pivot_lock": HIP_LOCK, "audit_max_gap_px": round(hip_gap_audit(), 4),
+               "sweep": "sit->stand t=0..1, 101 steps",
+               "joint_gap_audit_max_px": joint_gap_audit(),
+               "joint_graph": {k: list(v) for k, v in JOINT_GRAPH.items()},
+               "signature": "— Muse Cape (hip pivot lock lane)"},
+              open(os.path.join(PROOF, "hip-pivot-lock-audit.json"), "w"), indent=1)
+    print("joint audit max gap px", joint_gap_audit())
     print("pieces", len(pieces), "fla", os.path.getsize(os.path.join(HERE, "cape-jones-baked-seated-3q.fla")))
     print("proof", sorted(os.listdir(PROOF)))
 

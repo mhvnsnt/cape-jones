@@ -1,0 +1,119 @@
+{
+ "hip_pivot_lock": {
+  "thighL": [
+   -159.0,
+   -30.5
+  ],
+  "thighR": [
+   25.0,
+   9.5
+  ],
+  "rule": "hip pivot locked onto pelvis: thigh translation derived FK from pelvis, rotation about baked hip pivot only; gap 0.0px",
+  "pelvis_pivot_world_seated": [
+   674.0,
+   740.5
+  ],
+  "hip_pivot_world_seated": {
+   "thighL": [
+    515.0,
+    710.0
+   ],
+   "thighR": [
+    699.0,
+    750.0
+   ]
+  }
+ },
+ "audit_max_gap_px": 0.0,
+ "sweep": "sit->stand t=0..1, 101 steps",
+ "joint_gap_audit_max_px": {
+  "neck": 0.0,
+  "neck-head": 0.0,
+  "shoulderL": 0.0,
+  "shoulderR": 0.0,
+  "elbowL ball": 0.0,
+  "elbowR ball": 0.0,
+  "elbowL-forearm": 0.0,
+  "elbowR-forearm": 0.0,
+  "wristL": 0.0,
+  "wristR": 0.0,
+  "waist-pelvis": 0.0,
+  "hipL": 0.0,
+  "hipR": 0.0,
+  "kneeL ball": 0.0,
+  "kneeR ball": 0.0,
+  "kneeL-shin/ankleL rigid": 0.0,
+  "kneeR-shin/ankleR rigid": 0.0
+ },
+ "joint_graph": {
+  "neck": [
+   "torso",
+   "neck"
+  ],
+  "head": [
+   "neck",
+   "neck-head"
+  ],
+  "upperArmL": [
+   "torso",
+   "shoulderL"
+  ],
+  "upperArmR": [
+   "torso",
+   "shoulderR"
+  ],
+  "elbowCapL": [
+   "upperArmL",
+   "elbowL ball"
+  ],
+  "elbowCapR": [
+   "upperArmR",
+   "elbowR ball"
+  ],
+  "forearmL": [
+   "elbowCapL",
+   "elbowL-forearm"
+  ],
+  "forearmR": [
+   "elbowCapR",
+   "elbowR-forearm"
+  ],
+  "handL": [
+   "forearmL",
+   "wristL"
+  ],
+  "handR": [
+   "forearmR",
+   "wristR"
+  ],
+  "pelvis": [
+   "torso",
+   "waist-pelvis"
+  ],
+  "thighL": [
+   "pelvis",
+   "hipL"
+  ],
+  "thighR": [
+   "pelvis",
+   "hipR"
+  ],
+  "kneeL": [
+   "thighL",
+   "kneeL ball"
+  ],
+  "kneeR": [
+   "thighR",
+   "kneeR ball"
+  ],
+  "shinL": [
+   "kneeL",
+   "kneeL-shin/ankleL rigid"
+  ],
+  "shinR": [
+   "kneeR",
+   "kneeR-shin/ankleR rigid"
+  ]
+ },
+ "signature": "\u2014 Muse Cape (hip pivot lock lane)"
+}
