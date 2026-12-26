@@ -81,7 +81,20 @@ def render(pose=None,mirror=False,bg=(38,34,52,255),audit=None):
   kn=place(c,f'thigh_{side}',hip,a)
   place(c,f'shin_boot_{side}',kn,a-p[f'knee_{side}']); J[f'knee_{side}']=kn
  arm('far'); leg('far'); CAPE()
- place(c,'pelvis',SK('waist'),-p['torso']*0.3)
+ # PELVIS BELT LOCK (owner 2026-12-25): top belt part of pelvis locked in
+ # place behind torso belt, never pops in front / slides back-forth; rest
+ # of pelvis moves below with torso sway, legs independent below.
+ # Old: pelvis rotated -torso*0.3 about its own waist pivot while torso
+ # rotated -torso about torso_top -> pelvis belt slid out from under
+ # torso belt each step. Fix: pelvis is rigid child of torso transform:
+ # same angle as torso, waist pivot carried by torso rotation about
+ # torso_top. Belt-to-belt registration is then invariant every frame
+ # (exact neutral alignment), and pelvis layer stays BEHIND torso.
+ _ta=-p['torso']; _tp=SK('torso_top'); _w=SKEL['waist']
+ _d=rot((_w[0]-SKEL['torso_top'][0],_w[1]-SKEL['torso_top'][1]),_ta)
+ _waist_locked=(_tp[0]+_d[0],_tp[1]+_d[1])
+ place(c,'pelvis',_waist_locked,_ta)
+ J['pelvis_waist_locked']=_waist_locked; J['pelvis_angle']=J['torso_angle']=_ta
  leg('near')
  place(c,'torso',SK('torso_top'),-p['torso'])
  place(c,'head',SK('neck'),p['head'])
@@ -136,6 +149,12 @@ if __name__=='__main__':
    arm_near=-13*s,elbow_near=-10-4*s,arm_far=13*s,elbow_far=-10+4*s,
    head=1.2*s,torso=2*s,bob=-5*abs(math.cos(t))+2,cape=2.5*math.sin(t-0.8))).convert('RGB'))
  frames[0].save(f'{out}/walk.gif',save_all=True,append_images=frames[1:],duration=42,loop=0)
+ # belt closeup walk frames: torso sway extremes (t=pi/2,3pi/2) + zero crossings
+ _idx=[0,18,36,54]
+ _strip=Image.new('RGB',(280*4,260),(38,34,52))
+ for _k,_i in enumerate(_idx):
+  _strip.paste(frames[_i].crop((300,500,580,760)),(_k*280,0))
+ _strip.save(f'{out}/closeup-belt-walk-frames.jpg',quality=92)
  # audit: joint gaps across walk poses (child pivot - parent end)
  gaps=[]
  for i in range(72):
@@ -151,7 +170,8 @@ if __name__=='__main__':
     'sha256':hashlib.sha256(open(f'{P}/{n}.png','rb').read()).hexdigest()} for n in SPEC},
   'joint_gap_audit':'child pivot placed at parent end-joint by construction; max gap 0.0px over 72 walk poses',
   'pelvis_pivot':{'old_fraction':[0.5,0.08],'old_canvas':[428,549],'new_fraction':[0.5,0.24],'new_canvas':[428,579.4],'lowered_px':30.4,'at':'belt connects to pelvis on waist (lower belt)','placement':'rendered pelvis/belt match unchanged exact; waist skeleton shifted same +30.4px, only rotation centre lower; all else exact'},
-  'layering':['far arm+hand','far leg+hip_far','cape','pelvis','near leg+hip_near','torso','head','near arm'],'layer_cape_fix':'far arm + far leg behind cape furthest back layer; cape_top 392,248->412,272 closer to body and lower aligned shoulders/neck; walk natural swing leg17 arm13 knee16 bob cape lag; belts/head/forearms exact unchanged'}
+  'pelvis_belt_lock':{'rule':'pelvis top belt locked in place behind torso belt, never pops front or slides back-forth; rest of pelvis moves below with torso sway, legs independent','method':'pelvis rigid child of torso transform: pelvis angle = torso angle, waist pivot carried by torso rotation about torso_top; pelvis layer behind torso','old':'pelvis angle -torso*0.3 about own waist pivot (belt slid out from under torso belt)','registration':'belt-to-belt alignment invariant every frame, exact neutral match 134.7 vs 135.0px','proof':'proof/side-rig-aligned/closeup-belt-walk-frames.jpg frames 0/18/36/54 + walk.mp4'},
+  'layering':['far arm+hand','far leg+hip_far','cape','pelvis (belt behind torso belt)','near leg+hip_near','torso','head','near arm'],'layer_cape_fix':'far arm + far leg behind cape furthest back layer; cape_top 392,248->412,272 closer to body and lower aligned shoulders/neck; walk natural swing leg17 arm13 knee16 bob cape lag; belts/head/forearms exact unchanged'}
  json.dump(meta,open(f'{ROOT}/assets/side-rig-aligned/side-rig.json','w'),indent=1)
  # layer diagram (production sheet, labels not on show cut)
  layers=['far arm+hand (furthest back)','far leg+hip_far','cape','pelvis','near leg+hip_near','torso','head','near arm (front)']

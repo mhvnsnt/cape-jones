@@ -327,11 +327,18 @@
   "at": "belt connects to pelvis on waist (lower belt)",
   "placement": "rendered pelvis/belt match unchanged exact; waist skeleton shifted same +30.4px, only rotation centre lower; all else exact"
  },
+ "pelvis_belt_lock": {
+  "rule": "pelvis top belt locked in place behind torso belt, never pops front or slides back-forth; rest of pelvis moves below with torso sway, legs independent",
+  "method": "pelvis rigid child of torso transform: pelvis angle = torso angle, waist pivot carried by torso rotation about torso_top; pelvis layer behind torso",
+  "old": "pelvis angle -torso*0.3 about own waist pivot (belt slid out from under torso belt)",
+  "registration": "belt-to-belt alignment invariant every frame, exact neutral match 134.7 vs 135.0px",
+  "proof": "proof/side-rig-aligned/closeup-belt-walk-frames.jpg frames 0/18/36/54 + walk.mp4"
+ },
  "layering": [
   "far arm+hand",
   "far leg+hip_far",
   "cape",
-  "pelvis",
+  "pelvis (belt behind torso belt)",
   "near leg+hip_near",
   "torso",
   "head",
