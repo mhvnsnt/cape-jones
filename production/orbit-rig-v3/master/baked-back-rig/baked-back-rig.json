@@ -1,0 +1,622 @@
+{
+ "name": "cape-jones-back-rig-baked",
+ "version": "2026-12-25",
+ "status": "candidate verdict owed NOT owner-approved (bake per owner instruction, verdict on proof)",
+ "base": "back-pack-base-20261101 Nov1 back fixed (close/incomplete: FK pivots/gates owed, cape hem hip)",
+ "law": "GOLDEN-RIG-METHOD-LAW: existing drawn pieces byte-identical, no partition/square/band/crossfade, pivots exact connection",
+ "compute": {
+  "canvas": [
+   800,
+   1200
+  ],
+  "method": "Nov1 assembled placements 1400x1600 scaled x0.75 to 800x1200 centre400; cross-checked baked front shoulder+-96 hip+-58 (x0.8) vs Nov shoulder+-176 hip+-66 at .75 \u2014 Nov back wider shoulder caps kept (back torso piece), side/seated segment lengths: upper216 fore276 thigh218 shin271 head233",
+  "joints": {
+   "waist": [
+    400,
+    595
+   ],
+   "neck": [
+    400,
+    300
+   ],
+   "cape_top": [
+    400,
+    175
+   ],
+   "shoulder_L": [
+    242,
+    335
+   ],
+   "shoulder_R": [
+    558,
+    335
+   ],
+   "elbow_L": [
+    218,
+    518
+   ],
+   "elbow_R": [
+    582,
+    518
+   ],
+   "hip_L": [
+    332,
+    745
+   ],
+   "hip_R": [
+    460,
+    745
+   ],
+   "knee_L": [
+    328,
+    938
+   ],
+   "knee_R": [
+    456,
+    938
+   ]
+  },
+  "layer_order_back_to_front": [
+   "cape",
+   "thigh_L",
+   "thigh_R",
+   "shin_L",
+   "shin_R",
+   "upper_arm_L",
+   "upper_arm_R",
+   "pelvis",
+   "torso",
+   "neck",
+   "forearm_L",
+   "forearm_R",
+   "head"
+  ],
+  "mirror_rule": "exact flip x'=800-x L/R swap"
+ },
+ "baked": {
+  "pieces": {
+   "cape": {
+    "file": "pieces/cape.png",
+    "source": "back-pack-base-20261101/back_cape_PRIMARY_Row4_1_CONTACTSHEET.png",
+    "sha256": "fd134d0a521ea341819821e267df80400d9d29fddff85267edef74a4fe721755",
+    "source_size": [
+     215,
+     348
+    ],
+    "nov_scale": 2.6,
+    "render_scale": 1.9500000000000002,
+    "render_size": [
+     419,
+     679
+    ],
+    "neutral_box": [
+     190.12,
+     145.0,
+     419,
+     679
+    ],
+    "pivot_joint": "cape_top",
+    "pivot_fraction": [
+     0.5009,
+     0.0442
+    ],
+    "registration_px": [
+     107.69,
+     15.38
+    ]
+   },
+   "thigh_L": {
+    "file": "pieces/thigh_L.png",
+    "source": "back-pack-base-20261101/back_thigh_left.png",
+    "sha256": "a3fc0c6c7bf903171efe4a3e4410b57f91d3c6c5bc33208629654971efff71b2",
+    "source_size": [
+     116,
+     242
+    ],
+    "nov_scale": 1.2,
+    "render_scale": 0.8999999999999999,
+    "render_size": [
+     104,
+     218
+    ],
+    "neutral_box": [
+     272.7,
+     707.5,
+     104,
+     218
+    ],
+    "pivot_joint": "hip_L",
+    "pivot_fraction": [
+     0.5702,
+     0.172
+    ],
+    "registration_px": [
+     66.14,
+     41.63
+    ]
+   },
+   "thigh_R": {
+    "file": "pieces/thigh_R.png",
+    "source": "back-pack-base-20261101/back_thigh_right.png",
+    "sha256": "8768af6337c61cbfece85e10d866db4422a05a718d17b4431971c00c50dd847a",
+    "source_size": [
+     115,
+     242
+    ],
+    "nov_scale": 1.2,
+    "render_scale": 0.8999999999999999,
+    "render_size": [
+     103,
+     218
+    ],
+    "neutral_box": [
+     404.0,
+     707.5,
+     103,
+     218
+    ],
+    "pivot_joint": "hip_R",
+    "pivot_fraction": [
+     0.5437,
+     0.172
+    ],
+    "registration_px": [
+     62.52,
+     41.63
+    ]
+   },
+   "shin_L": {
+    "file": "pieces/shin_L.png",
+    "source": "back-pack-base-20261101/back_shin_boot_left.png",
+    "sha256": "9a8b59ac2b68abcf4f7f2ccc54d3cc27eaf2adae6e16834602403a59f44b90a9",
+    "source_size": [
+     114,
+     301
+    ],
+    "nov_scale": 1.2,
+    "render_scale": 0.8999999999999999,
+    "render_size": [
+     103,
+     271
+    ],
+    "neutral_box": [
+     268.55,
+     910.0,
+     103,
+     271
+    ],
+    "pivot_joint": "knee_L",
+    "pivot_fraction": [
+     0.5772,
+     0.1033
+    ],
+    "registration_px": [
+     65.8,
+     31.1
+    ]
+   },
+   "shin_R": {
+    "file": "pieces/shin_R.png",
+    "source": "back-pack-base-20261101/back_shin_boot_right.png",
+    "sha256": "da75b3970de8dc168e11f21e1af35a76ba7c050446a6ec577861bb82ce54b826",
+    "source_size": [
+     113,
+     301
+    ],
+    "nov_scale": 1.2,
+    "render_scale": 0.8999999999999999,
+    "render_size": [
+     102,
+     271
+    ],
+    "neutral_box": [
+     399.85,
+     910.0,
+     102,
+     271
+    ],
+    "pivot_joint": "knee_R",
+    "pivot_fraction": [
+     0.5505,
+     0.1033
+    ],
+    "registration_px": [
+     62.21,
+     31.1
+    ]
+   },
+   "upper_arm_L": {
+    "file": "pieces/upper_arm_L.png",
+    "source": "back-pack-base-20261101/back_upper_arm_left.png",
+    "sha256": "e932ea6352d0c172831e7f4e9fe55606e5d51ca0acdff56c380a9715a1d5ae65",
+    "source_size": [
+     126,
+     213
+    ],
+    "nov_scale": 1.35,
+    "render_scale": 1.0125000000000002,
+    "render_size": [
+     128,
+     216
+    ],
+    "neutral_box": [
+     159.79,
+     295.0,
+     128,
+     216
+    ],
+    "pivot_joint": "shoulder_L",
+    "pivot_fraction": [
+     0.6423,
+     0.1852
+    ],
+    "registration_px": [
+     80.93,
+     39.44
+    ]
+   },
+   "upper_arm_R": {
+    "file": "pieces/upper_arm_R.png",
+    "source": "back-pack-base-20261101/back_upper_arm_right.png",
+    "sha256": "72ca16cbffa730dd0c998687e15a25babe6be877f336d521a2ee514e697e6de4",
+    "source_size": [
+     126,
+     213
+    ],
+    "nov_scale": 1.35,
+    "render_scale": 1.0125000000000002,
+    "render_size": [
+     128,
+     216
+    ],
+    "neutral_box": [
+     512.29,
+     295.0,
+     128,
+     216
+    ],
+    "pivot_joint": "shoulder_R",
+    "pivot_fraction": [
+     0.3571,
+     0.1852
+    ],
+    "registration_px": [
+     45.0,
+     39.44
+    ]
+   },
+   "pelvis": {
+    "file": "pieces/pelvis.png",
+    "source": "back-pack-base-20261101/back_belt_pelvis.png",
+    "sha256": "fe7e6e5df586971de0be37a24dd1c71417fe872b879aeec5c9889fbefa559085",
+    "source_size": [
+     192,
+     160
+    ],
+    "nov_scale": 1.9,
+    "render_scale": 1.4249999999999998,
+    "render_size": [
+     274,
+     228
+    ],
+    "neutral_box": [
+     263.3,
+     580.0,
+     274,
+     228
+    ],
+    "pivot_joint": "waist",
+    "pivot_fraction": [
+     0.4989,
+     0.0658
+    ],
+    "registration_px": [
+     95.79,
+     10.53
+    ]
+   },
+   "torso": {
+    "file": "pieces/torso.png",
+    "source": "back-pack-base-20261101/back_torso.png",
+    "sha256": "baaa5083746e4d5598eb06ff553fc7d7288cb6f3e4b88f5320dfc29d28aefdf6",
+    "source_size": [
+     362,
+     296
+    ],
+    "nov_scale": 1.5,
+    "render_scale": 1.125,
+    "render_size": [
+     407,
+     333
+    ],
+    "neutral_box": [
+     197.62,
+     250.0,
+     407,
+     333
+    ],
+    "pivot_joint": "waist",
+    "pivot_fraction": [
+     0.4972,
+     1.036
+    ],
+    "registration_px": [
+     180.0,
+     306.67
+    ]
+   },
+   "neck": {
+    "file": "pieces/neck.png",
+    "source": "back-pack-base-20261101/back_cowl_neck.png",
+    "sha256": "b8d44f37a7e725bf5e4eaa94823253b2905d4084e6af843bbdfce4220fd544ce",
+    "source_size": [
+     165,
+     142
+    ],
+    "nov_scale": 1.5,
+    "render_scale": 1.125,
+    "render_size": [
+     186,
+     160
+    ],
+    "neutral_box": [
+     306.81,
+     175.0,
+     186,
+     160
+    ],
+    "pivot_joint": "neck",
+    "pivot_fraction": [
+     0.501,
+     0.7812
+    ],
+    "registration_px": [
+     82.67,
+     110.94
+    ]
+   },
+   "forearm_L": {
+    "file": "pieces/forearm_L.png",
+    "source": "back-pack-base-20261101/back_forearm_gauntlet_hand_left.png",
+    "sha256": "4b4f1a8ecc4f4678e66418e09db9c0f88401d1ea4d1e279e557422126c4ba483",
+    "source_size": [
+     103,
+     273
+    ],
+    "nov_scale": 1.35,
+    "render_scale": 1.0125000000000002,
+    "render_size": [
+     104,
+     276
+    ],
+    "neutral_box": [
+     163.89,
+     497.5,
+     104,
+     276
+    ],
+    "pivot_joint": "elbow_L",
+    "pivot_fraction": [
+     0.5203,
+     0.0743
+    ],
+    "registration_px": [
+     53.59,
+     20.28
+    ]
+   },
+   "forearm_R": {
+    "file": "pieces/forearm_R.png",
+    "source": "back-pack-base-20261101/back_forearm_gauntlet_hand_right.png",
+    "sha256": "295aa85fdd344738f688b3e5283817ef95f3a0a14379a4d6b5a7cbd8d83b2c58",
+    "source_size": [
+     103,
+     273
+    ],
+    "nov_scale": 1.35,
+    "render_scale": 1.0125000000000002,
+    "render_size": [
+     104,
+     276
+    ],
+    "neutral_box": [
+     516.39,
+     497.5,
+     104,
+     276
+    ],
+    "pivot_joint": "elbow_R",
+    "pivot_fraction": [
+     0.6308,
+     0.0743
+    ],
+    "registration_px": [
+     64.98,
+     20.28
+    ]
+   },
+   "head": {
+    "file": "pieces/head.png",
+    "source": "back-pack-base-20261101/back_cowl_head.png",
+    "sha256": "5888df36b3feaffb90fc8f73919efd117c02b07a137d297c259594967f0fc0f2",
+    "source_size": [
+     167,
+     207
+    ],
+    "nov_scale": 1.5,
+    "render_scale": 1.125,
+    "render_size": [
+     188,
+     233
+    ],
+    "neutral_box": [
+     306.19,
+     62.5,
+     188,
+     233
+    ],
+    "pivot_joint": "neck",
+    "pivot_fraction": [
+     0.499,
+     1.0193
+    ],
+    "registration_px": [
+     83.33,
+     211.0
+    ]
+   }
+  },
+  "joint_graph": "waist->torso->neck/head, waist->torso->shoulder->elbow->forearm(hand fused), waist->pelvis->hip->thigh->knee->shin(boot fused), waist->cape_top->cape; child pivot = shared joint, FK rotations only, no free offsets"
+ },
+ "runtime": [
+  "pose angles",
+  "bob",
+  "cape lag",
+  "timing",
+  "hand swap owed (hand fused forearm)",
+  "separate belt owed (belt fused pelvis)"
+ ],
+ "gate": {
+  "pieces": [
+   {
+    "piece": "cape",
+    "blocklisted": false,
+    "corners_alpha": [
+     0,
+     0,
+     0,
+     0
+    ]
+   },
+   {
+    "piece": "thigh_L",
+    "blocklisted": false,
+    "corners_alpha": [
+     0,
+     0,
+     0,
+     0
+    ]
+   },
+   {
+    "piece": "thigh_R",
+    "blocklisted": false,
+    "corners_alpha": [
+     0,
+     0,
+     0,
+     0
+    ]
+   },
+   {
+    "piece": "shin_L",
+    "blocklisted": false,
+    "corners_alpha": [
+     0,
+     0,
+     0,
+     0
+    ]
+   },
+   {
+    "piece": "shin_R",
+    "blocklisted": false,
+    "corners_alpha": [
+     0,
+     0,
+     0,
+     0
+    ]
+   },
+   {
+    "piece": "upper_arm_L",
+    "blocklisted": false,
+    "corners_alpha": [
+     0,
+     0,
+     0,
+     0
+    ]
+   },
+   {
+    "piece": "upper_arm_R",
+    "blocklisted": false,
+    "corners_alpha": [
+     0,
+     0,
+     0,
+     0
+    ]
+   },
+   {
+    "piece": "pelvis",
+    "blocklisted": false,
+    "corners_alpha": [
+     0,
+     0,
+     0,
+     0
+    ]
+   },
+   {
+    "piece": "torso",
+    "blocklisted": false,
+    "corners_alpha": [
+     0,
+     0,
+     0,
+     0
+    ]
+   },
+   {
+    "piece": "neck",
+    "blocklisted": false,
+    "corners_alpha": [
+     0,
+     0,
+     0,
+     0
+    ]
+   },
+   {
+    "piece": "forearm_L",
+    "blocklisted": false,
+    "corners_alpha": [
+     0,
+     0,
+     0,
+     0
+    ]
+   },
+   {
+    "piece": "forearm_R",
+    "blocklisted": false,
+    "corners_alpha": [
+     0,
+     0,
+     0,
+     0
+    ]
+   },
+   {
+    "piece": "head",
+    "blocklisted": false,
+    "corners_alpha": [
+     0,
+     0,
+     0,
+     0
+    ]
+   }
+  ],
+  "blocklisted_count": 0,
+  "joint_gap_max_px": 0.0,
+  "sweep": "101 poses torso/pelvis/arm/leg"
+ },
+ "defects": [
+  "primary cape contact-sheet-scale copy (native A08 Row4_1 not located Nov1), hem ends ~824 hip/thigh not feet",
+  "belt fused pelvis, hand fused forearm, boot fused shin \u2014 separate swaps owed",
+  "cape behind torso per Nov1 layer (back torso/pelvis visible), not over"
+ ],
+ "signature": "\u2014 Muse Cape (back rig complete lane)"
+}
