@@ -1,8 +1,8 @@
 {
  "name": "cape-jones-3q-rig-computed",
  "version": "2026-12-25",
- "status": "CANDIDATE placement/scale recomputed verdict owed NOT baked",
- "method": "front+side segment lengths: arm shoulder->wrist at hip level 305/295 (was 385/365, hands at knees), torso 290 pelvis 160 belt widths matched, legs 482/472 hips under pelvis, cape 520 not cropped, head behind collar/torso layering, hands SWAPPED left/right (near=hand_far source, far=hand_near), whole legs SWAPPED sides (near=leg_far, far=leg_near), arms unchanged",
+ "status": "CANDIDATE new thigh+pelvis verdict owed NOT baked",
+ "method": "front+side segment lengths: arm shoulder->wrist at hip level 305/295 (was 385/365, hands at knees), torso 290 pelvis 160 belt widths matched, legs 482/472 hips under pelvis, cape 520 not cropped, head behind collar/torso layering, hands SWAPPED left/right (near=hand_far source, far=hand_near), whole legs SWAPPED sides (near=leg_far, far=leg_near), arms unchanged; NEW rounded thigh_near/far + pelvis without thigh baked in, drawn separate magenta one key tight alpha",
  "front_joints_norm": {
   "shoulder_L": [
    313,
@@ -90,13 +90,15 @@
   "head": 210,
   "collar": 92,
   "torso": 290,
-  "pelvis": 160,
+  "pelvis": 150,
   "arm_near": 305,
   "arm_far": 295,
   "hand_near": 88,
   "hand_far": 84,
   "leg_near": 482,
-  "leg_far": 472
+  "leg_far": 472,
+  "thigh_near": 215,
+  "thigh_far": 205
  },
  "layer_order_back_to_front": [
   "hand_far",
@@ -170,6 +172,21 @@
    "sha256": "897100eba4604e315fa3b0c62ca0f9692c18ffece85134d838bcc755a8a84ec1",
    "blocklisted": false,
    "swapped_side": true
+  },
+  "pelvis_new": {
+   "source": "assets/3q-rig-computed/pieces-new/pelvis_new.png",
+   "sha256": "464e1bff3cea26510319f8a2783ac8633f51360700b2b2e061a90b69f5a794ef",
+   "blocklisted": false
+  },
+  "thigh_near": {
+   "source": "assets/3q-rig-computed/pieces-new/thigh_near.png",
+   "sha256": "c57c551d90f331d8feb541892ffafcec8e489c163705e05f435710af013ad69b",
+   "blocklisted": false
+  },
+  "thigh_far": {
+   "source": "assets/3q-rig-computed/pieces-new/thigh_far.png",
+   "sha256": "b726a896beb462cc1d63d579afc5e15e317d24034631ba96dda49355fa09ba2a",
+   "blocklisted": false
   }
  },
  "excluded": {
