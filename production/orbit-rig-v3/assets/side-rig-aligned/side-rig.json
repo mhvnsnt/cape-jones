@@ -66,7 +66,7 @@
   ],
   "waist": [
    428,
-   549
+   579.4
   ],
   "hip_near": [
    412,
@@ -117,7 +117,7 @@
    "target_height": 190,
    "pivot_fraction": [
     0.5,
-    0.08
+    0.24
    ],
    "end_fraction": [
     0.5,
@@ -306,6 +306,27 @@
   }
  },
  "joint_gap_audit": "child pivot placed at parent end-joint by construction; max gap 0.0px over 72 walk poses",
+ "pelvis_pivot": {
+  "old_fraction": [
+   0.5,
+   0.08
+  ],
+  "old_canvas": [
+   428,
+   549
+  ],
+  "new_fraction": [
+   0.5,
+   0.24
+  ],
+  "new_canvas": [
+   428,
+   579.4
+  ],
+  "lowered_px": 30.4,
+  "at": "belt connects to pelvis on waist (lower belt)",
+  "placement": "rendered pelvis/belt match unchanged exact; waist skeleton shifted same +30.4px, only rotation centre lower; all else exact"
+ },
  "layering": [
   "far arm+hand",
   "far leg+hip_far",

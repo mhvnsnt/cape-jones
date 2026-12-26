@@ -11,7 +11,7 @@ P=f'{ROOT}/assets/side-rig-aligned/pieces'; W,H=800,1200
 SPEC={
  'cape':(980,(0.72,0.04),None),'head':(215,(0.42,0.92),None),
  'torso':(360,(0.40,0.06),(0.58,0.97)),
- 'pelvis':(190,(0.50,0.08),(0.50,0.92)), # belt-matched: see BELT below
+ 'pelvis':(190,(0.50,0.24),(0.50,0.92)), # belt-matched; pivot lowered to belt/pelvis connection (see PELVIS PIVOT)
  'hip_near':(100,(0.50,0.50),None),'hip_far':(100,(0.50,0.50),None),
  'upper_arm_near':(215,(0.57,0.10),(0.49,0.92)),
  'upper_arm_far':(215,(0.57,0.10),(0.49,0.92)),
@@ -56,8 +56,14 @@ BELT={'torso_belt_src_px':[220,91],'torso_belt_rendered_px':[134.7,55.7],
  'pelvis_belt_new_rendered_px':[135.0,47.3],'belt_width_match_px':0.3,
  'torso_belt_canvas_x':[374,508],'torso_belt_canvas_y':[548,604],
  'pelvis_belt_canvas_x':[374,508],'placement':'pelvis belt edges aligned exact under torso belt, tops coincident flush'}
+# PELVIS PIVOT (owner 2026-12-25): pivot locked a little lower, at where belt
+# connects to pelvis on waist. Pelvis belt src y~5-90/321 (frac 0.02-0.28);
+# old pivot frac 0.08 (canvas y549, near belt top) -> frac 0.24 (canvas y579.4,
+# lower belt at belt/pelvis connection). Waist skeleton shifted by same
+# +30.4px so rendered pelvis placement/belt match unchanged exact; only
+# rotation centre moves lower. All other pieces/pivots exact unchanged.
 SKEL={'neck':(415,255),'shoulder_near':(400,300),'shoulder_far':(365,305),
- 'waist':(428,549),'hip_near':(412,648),'hip_far':(378,652),'cape_top':(412,272),'torso_top':(402,268)}
+ 'waist':(428,579.4),'hip_near':(412,648),'hip_far':(378,652),'cape_top':(412,272),'torso_top':(402,268)}
 def render(pose=None,mirror=False,bg=(38,34,52,255),audit=None):
  p=dict(arm_near=0,elbow_near=0,arm_far=6,elbow_far=4,leg_near=0,knee_near=0,leg_far=-5,knee_far=3,head=0,torso=0,bob=0,cape=0)
  if pose:p.update(pose)
@@ -99,6 +105,21 @@ if __name__=='__main__':
  dr.text((10,10),'torso belt 134.7x55.7  pelvis belt 135.0x47.3  width match 0.3px',fill=(255,255,120))
  dr.text((10,28),'belt edges x374-508 aligned flush',fill=(255,255,120))
  bm.save(f'{out}/closeup-belt-measured.jpg',quality=92)
+ # pelvis closeup with pivot marker (production sheet, marker not on show cut)
+ pc=neutral.crop((300,500,580,760)).resize((560,520),Image.LANCZOS)
+ from PIL import ImageDraw as _D3
+ pm=pc.convert('RGB'); dr=_D3.Draw(pm)
+ # pelvis pivot canvas (428,579.4) -> closeup scale2 offset(300,500)
+ px,py=(428-300)*2,(579.4-500)*2
+ dr.ellipse([px-14,py-14,px+14,py+14],outline=(255,60,60),width=4)
+ dr.line([px-24,py,px+24,py],fill=(255,60,60),width=3)
+ dr.line([px,py-24,px,py+24],fill=(255,60,60),width=3)
+ # old pivot y549 for comparison
+ oy=(549-500)*2; dr.line([px-24,oy,px+24,oy],fill=(120,200,255),width=2)
+ dr.text((10,10),'pelvis pivot (red) y579 belt/pelvis connection',fill=(255,255,120))
+ dr.text((10,28),'old pivot (blue) y549 belt top; placement unchanged',fill=(255,255,120))
+ pm.save(f'{out}/closeup-pelvis-pivot.jpg',quality=92)
+ pc.convert('RGB').save(f'{out}/closeup-pelvis.jpg',quality=92)
  # head closeup: all-white eye, no pupils default
  hc=neutral.crop((300,60,580,340)).resize((560,560),Image.LANCZOS)
  hc.convert('RGB').save(f'{out}/closeup-head.jpg',quality=92)
@@ -129,6 +150,7 @@ if __name__=='__main__':
   'pieces':{n:{'file':f'assets/side-rig-aligned/pieces/{n}.png',
     'sha256':hashlib.sha256(open(f'{P}/{n}.png','rb').read()).hexdigest()} for n in SPEC},
   'joint_gap_audit':'child pivot placed at parent end-joint by construction; max gap 0.0px over 72 walk poses',
+  'pelvis_pivot':{'old_fraction':[0.5,0.08],'old_canvas':[428,549],'new_fraction':[0.5,0.24],'new_canvas':[428,579.4],'lowered_px':30.4,'at':'belt connects to pelvis on waist (lower belt)','placement':'rendered pelvis/belt match unchanged exact; waist skeleton shifted same +30.4px, only rotation centre lower; all else exact'},
   'layering':['far arm+hand','far leg+hip_far','cape','pelvis','near leg+hip_near','torso','head','near arm'],'layer_cape_fix':'far arm + far leg behind cape furthest back layer; cape_top 392,248->412,272 closer to body and lower aligned shoulders/neck; walk natural swing leg17 arm13 knee16 bob cape lag; belts/head/forearms exact unchanged'}
  json.dump(meta,open(f'{ROOT}/assets/side-rig-aligned/side-rig.json','w'),indent=1)
  # layer diagram (production sheet, labels not on show cut)
