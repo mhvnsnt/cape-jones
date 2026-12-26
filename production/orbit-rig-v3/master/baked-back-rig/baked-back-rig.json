@@ -1,7 +1,7 @@
 {
  "name": "cape-jones-back-rig-baked",
  "version": "2026-12-25",
- "status": "layer-spread candidate verdict owed NOT owner-approved",
+ "status": "forearm-layer candidate verdict owed NOT owner-approved",
  "base": "back-pack-base-20261101 Nov1 back fixed (close/incomplete: FK pivots/gates owed, cape hem hip)",
  "law": "GOLDEN-RIG-METHOD-LAW: existing drawn pieces byte-identical, no partition/square/band/crossfade, pivots exact connection",
  "compute": {
@@ -9,7 +9,7 @@
    800,
    1350
   ],
-  "method": "Owner layer/spread Dec25 on back rig fix daf0ac6c: calf/shin to further back layer (behind thigh, in front cape), both biceps/upper arms to closer top layer (in front torso/neck, behind forearm), head down 10px more (box y72.5->82.5), legs spread thighs+calves +10px space middle (5px/side, hip/knee joints+boxes moved outward, knee balls coincident). Prior: thigh+calf x1.25 lowered50, arms attached exact balls, cape down 100px more (box y170->270, cape_top 200->300) behind torso. Joints = measured ball/bottom connection centres.",
+  "method": "Owner forearm layer Dec25 on layer/spread 486cbaee: forearms to layer behind biceps/upper arms, biceps on top of forearms (was biceps behind forearm); all placements/joints/pieces exact. Prior layer/spread: calf/shin behind thigh in front cape, biceps in front torso/neck, head down 10px more (box y72.5->82.5), legs spread thighs+calves +10px space middle (5px/side, hip/knee joints+boxes moved outward, knee balls coincident). Prior: thigh+calf x1.25 lowered50, arms attached exact balls, cape down 100px more (box y170->270, cape_top 200->300) behind torso. Joints = measured ball/bottom connection centres.",
   "joints": {
    "waist": [
     400,
@@ -65,10 +65,10 @@
    "pelvis",
    "torso",
    "neck",
-   "upper_arm_L",
-   "upper_arm_R",
    "forearm_L",
    "forearm_R",
+   "upper_arm_L",
+   "upper_arm_R",
    "head"
   ],
   "mirror_rule": "exact flip x'=800-x L/R swap"
@@ -618,5 +618,5 @@
   "belt fused pelvis, hand fused forearm, boot fused shin \u2014 separate swaps owed",
   "cape behind torso per Nov1 layer (back torso/pelvis visible), not over"
  ],
- "signature": "\u2014 Muse Cape (back layer spread lane)"
+ "signature": "\u2014 Muse Cape (back forearm layer lane)"
 }

@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
-"""Back rig layer/spread Dec25: calf further back layer, biceps closer top layer, head down 10 more, cape down 100 more, legs spread +10 middle.
+"""Back rig forearm layer Dec25: forearms behind biceps, biceps on top of forearms. All else exact from layer/spread 486cbaee.
 Existing pieces only, byte-identical. Golden law, no square/band/partition/crossfade.
-— Muse Cape (back layer spread lane)"""
+— Muse Cape (back forearm layer lane)"""
 from PIL import Image, ImageDraw
 import math, os, json, hashlib, shutil, subprocess, zipfile
 ROOT=os.path.expanduser("~/workspace/cape-jones-rig"); HERE=os.path.join(ROOT,"master/baked-back-rig")
@@ -33,7 +33,7 @@ SCALE_MULT={"thigh_L":1.25,"thigh_R":1.25,"shin_L":1.25,"shin_R":1.25}
 PIVOT={"cape":"cape_top","thigh_L":"hip_L","thigh_R":"hip_R","shin_L":"knee_L","shin_R":"knee_R",
  "upper_arm_L":"shoulder_L","upper_arm_R":"shoulder_R","pelvis":"waist","torso":"waist","neck":"neck",
  "forearm_L":"elbow_L","forearm_R":"elbow_R","head":"neck"}
-LAYER=["cape","shin_L","shin_R","thigh_L","thigh_R","pelvis","torso","neck","upper_arm_L","upper_arm_R","forearm_L","forearm_R","head"]
+LAYER=["cape","shin_L","shin_R","thigh_L","thigh_R","pelvis","torso","neck","forearm_L","forearm_R","upper_arm_L","upper_arm_R","head"]
 pieces={}
 for name,(fn,s,x,y) in SRC.items():
     src=os.path.join("/tmp/backpack2",fn); dst=os.path.join(PIECES,name+".png")
@@ -143,10 +143,10 @@ if __name__=="__main__":
         corners=[im.getpixel((0,0))[3],im.getpixel((im.width-1,0))[3],im.getpixel((0,im.height-1))[3],im.getpixel((im.width-1,im.height-1))[3]]
         gate.append(dict(piece=name,blocklisted=pc['sha256'] in hashes,corners_alpha=corners))
     manifest=dict(name="cape-jones-back-rig-baked",version="2026-12-25",
-      status="layer-spread candidate verdict owed NOT owner-approved",
+      status="forearm-layer candidate verdict owed NOT owner-approved",
       base="back-pack-base-20261101 Nov1 back fixed (close/incomplete: FK pivots/gates owed, cape hem hip)",
       law="GOLDEN-RIG-METHOD-LAW: existing drawn pieces byte-identical, no partition/square/band/crossfade, pivots exact connection",
-      compute=dict(canvas=[W,H],method="Owner layer/spread Dec25 on back rig fix daf0ac6c: calf/shin to further back layer (behind thigh, in front cape), both biceps/upper arms to closer top layer (in front torso/neck, behind forearm), head down 10px more (box y72.5->82.5), legs spread thighs+calves +10px space middle (5px/side, hip/knee joints+boxes moved outward, knee balls coincident). Prior: thigh+calf x1.25 lowered50, arms attached exact balls, cape down 100px more (box y170->270, cape_top 200->300) behind torso. Joints = measured ball/bottom connection centres.",
+      compute=dict(canvas=[W,H],method="Owner forearm layer Dec25 on layer/spread 486cbaee: forearms to layer behind biceps/upper arms, biceps on top of forearms (was biceps behind forearm); all placements/joints/pieces exact. Prior layer/spread: calf/shin behind thigh in front cape, biceps in front torso/neck, head down 10px more (box y72.5->82.5), legs spread thighs+calves +10px space middle (5px/side, hip/knee joints+boxes moved outward, knee balls coincident). Prior: thigh+calf x1.25 lowered50, arms attached exact balls, cape down 100px more (box y170->270, cape_top 200->300) behind torso. Joints = measured ball/bottom connection centres.",
         joints=JOINTS,layer_order_back_to_front=LAYER,mirror_rule="exact flip x'=800-x L/R swap"),
       baked=dict(pieces={k:{kk:vv for kk,vv in v.items() if kk!='im'} for k,v in pieces.items()},
         joint_graph="waist->torso->neck/head, waist->torso->shoulder->elbow->forearm(hand fused), waist->pelvis->hip->thigh->knee->shin(boot fused), waist->cape_top->cape; child pivot = shared joint, FK rotations only, no free offsets"),
@@ -155,7 +155,7 @@ if __name__=="__main__":
       defects=["primary cape contact-sheet-scale copy (native A08 Row4_1 not located Nov1), hem ends ~949 after cape down100 more",
         "belt fused pelvis, hand fused forearm, boot fused shin — separate swaps owed",
         "cape behind torso per Nov1 layer (back torso/pelvis visible), not over"],
-      signature="— Muse Cape (back layer spread lane)")
+      signature="— Muse Cape (back forearm layer lane)")
     json.dump(manifest,open(os.path.join(HERE,"baked-back-rig.json"),"w"),indent=1)
     # FLA/XFL registration at baked pivots
     fla=os.path.join(HERE,"fla","cape-jones-baked-back"); shutil.rmtree(os.path.join(HERE,"fla"),ignore_errors=True)
