@@ -22,3 +22,7 @@ movement-proof.mp4 (48f/24fps exact frames).
 Owner: close but not good enough; decent start, wasn't good enough at all. Save to repo as needs-work-to-continue. Status: NEEDS WORK, not approved, not locked, do not ship/use as approved base. Continue from this candidate fixing defects above (far arm/hand, near thigh top, boots pair, fused arm/leg splits) under golden method, owner verdict before any lock.
 
 — Muse Cape (back 3Q needs work lane)
+
+Owner notes Dec 26: cape/head/torso/right arm placement perfect — preserve exact later; right hand not perfect; below belt not perfect; torso maybe backwards/wrong way (check later, despite placement perfect). No correction now.
+
+— Muse Cape (back 3Q needs work lane)
