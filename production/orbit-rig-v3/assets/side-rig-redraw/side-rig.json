@@ -1,0 +1,260 @@
+{
+ "rig": "cape-jones-side-redraw",
+ "status": "VERDICT OWED - not approved, not baked",
+ "law": "GOLDEN-RIG-METHOD-LAW: drawn separate complete pieces, clean alpha, no partition/square/band, no pupils default, no crossfade",
+ "canvas": [
+  800,
+  1200
+ ],
+ "skeleton": {
+  "neck": [
+   415,
+   255
+  ],
+  "shoulder_near": [
+   400,
+   300
+  ],
+  "shoulder_far": [
+   365,
+   305
+  ],
+  "waist": [
+   405,
+   590
+  ],
+  "hip_near": [
+   410,
+   640
+  ],
+  "hip_far": [
+   375,
+   645
+  ],
+  "cape_top": [
+   350,
+   250
+  ]
+ },
+ "lengths": {
+  "upper_arm": 195,
+  "forearm": 140,
+  "thigh": 265,
+  "shin": 320
+ },
+ "layering": [
+  "cape",
+  "far arm/leg",
+  "pelvis",
+  "near leg",
+  "torso",
+  "head",
+  "near arm"
+ ],
+ "mirror": "exact flip, pivot x'=800-x, rotation sign flips",
+ "pieces": {
+  "cape": {
+   "file": "assets/side-rig-redraw/pieces/cape.png",
+   "sha256": "19a5bf913a1c92bde3c640b60fd11f245b0c69d87f2cdec7249b5cfe4801ae00",
+   "size": [
+    376,
+    1239
+   ],
+   "target_height": 980,
+   "pivot_fraction": [
+    0.72,
+    0.04
+   ],
+   "alpha_fill": 0.227
+  },
+  "head": {
+   "file": "assets/side-rig-redraw/pieces/head.png",
+   "sha256": "fb011ef66e995f48f56d861a322fad2bb1d483ed404c06297e2fcb2e149cf4b4",
+   "size": [
+    245,
+    292
+   ],
+   "target_height": 215,
+   "pivot_fraction": [
+    0.42,
+    0.92
+   ],
+   "alpha_fill": 0.71
+  },
+  "torso": {
+   "file": "assets/side-rig-redraw/pieces/torso.png",
+   "sha256": "fbbd00edfa6c9a8c35148faa7b723f6d3b4a3e24e2ae1226744c6d3bdc116e98",
+   "size": [
+    313,
+    588
+   ],
+   "target_height": 360,
+   "pivot_fraction": [
+    0.5,
+    0.08
+   ],
+   "alpha_fill": 0.746
+  },
+  "pelvis": {
+   "file": "assets/side-rig-redraw/pieces/pelvis.png",
+   "sha256": "c20143cefad591d3d1d454dee5af7851c7ec15267c2ddb62a8de13d45d5e221f",
+   "size": [
+    242,
+    351
+   ],
+   "target_height": 185,
+   "pivot_fraction": [
+    0.5,
+    0.1
+   ],
+   "alpha_fill": 0.86
+  },
+  "upper_arm_near": {
+   "file": "assets/side-rig-redraw/pieces/upper_arm_near.png",
+   "sha256": "3f82f883ae48bc500c03343167df96803e7753f4fcd19c7751e2e70249d706a5",
+   "size": [
+    188,
+    366
+   ],
+   "target_height": 215,
+   "pivot_fraction": [
+    0.5,
+    0.1
+   ],
+   "alpha_fill": 0.745
+  },
+  "upper_arm_far": {
+   "file": "assets/side-rig-redraw/pieces/upper_arm_far.png",
+   "sha256": "77ce7be67c60214029bdd975a2b724ca5b79ee922d46eb4f2ef8698e36280221",
+   "size": [
+    189,
+    365
+   ],
+   "target_height": 215,
+   "pivot_fraction": [
+    0.5,
+    0.1
+   ],
+   "alpha_fill": 0.744
+  },
+  "forearm_near": {
+   "file": "assets/side-rig-redraw/pieces/forearm_near.png",
+   "sha256": "988d05e12f3a619a02d0f8b59be4de42eae06dd5ec09ab3a9c4b603cd3919aca",
+   "size": [
+    142,
+    203
+   ],
+   "target_height": 150,
+   "pivot_fraction": [
+    0.55,
+    0.08
+   ],
+   "alpha_fill": 0.747
+  },
+  "forearm_far": {
+   "file": "assets/side-rig-redraw/pieces/forearm_far.png",
+   "sha256": "b6da82982629fd613e8fe3ef3a94f66da2180eecaac703ac69d2d5b6af46d18e",
+   "size": [
+    142,
+    214
+   ],
+   "target_height": 150,
+   "pivot_fraction": [
+    0.55,
+    0.08
+   ],
+   "alpha_fill": 0.753
+  },
+  "hand_near": {
+   "file": "assets/side-rig-redraw/pieces/hand_near.png",
+   "sha256": "98fe0523277b84643545f93d7e5789269943970d9f27d1430e3c2767ab955ca4",
+   "size": [
+    119,
+    145
+   ],
+   "target_height": 88,
+   "pivot_fraction": [
+    0.5,
+    0.08
+   ],
+   "alpha_fill": 0.792
+  },
+  "hand_far": {
+   "file": "assets/side-rig-redraw/pieces/hand_far.png",
+   "sha256": "8684c8aecf791a75fbe17ce564aa3fa456090820ee9d7519336fc72b684871f8",
+   "size": [
+    118,
+    145
+   ],
+   "target_height": 88,
+   "pivot_fraction": [
+    0.5,
+    0.08
+   ],
+   "alpha_fill": 0.798
+  },
+  "thigh_near": {
+   "file": "assets/side-rig-redraw/pieces/thigh_near.png",
+   "sha256": "cf3259cebf470fbbd1c0eeaef3a3dbc9e1f74a3e47f737066b1af17e50a4d59d",
+   "size": [
+    197,
+    472
+   ],
+   "target_height": 300,
+   "pivot_fraction": [
+    0.5,
+    0.06
+   ],
+   "alpha_fill": 0.758
+  },
+  "thigh_far": {
+   "file": "assets/side-rig-redraw/pieces/thigh_far.png",
+   "sha256": "cd92bb21cd2a88b9fce192f42323ca8c22ac759d96069047fa1ede379305f225",
+   "size": [
+    196,
+    473
+   ],
+   "target_height": 300,
+   "pivot_fraction": [
+    0.5,
+    0.06
+   ],
+   "alpha_fill": 0.759
+  },
+  "shin_boot_near": {
+   "file": "assets/side-rig-redraw/pieces/shin_boot_near.png",
+   "sha256": "9c23c1c1fa19b77772fa0064e05bbf61a24934fb8a8247c9e6f9b212bfe67e58",
+   "size": [
+    239,
+    499
+   ],
+   "target_height": 330,
+   "pivot_fraction": [
+    0.72,
+    0.07
+   ],
+   "alpha_fill": 0.476
+  },
+  "shin_boot_far": {
+   "file": "assets/side-rig-redraw/pieces/shin_boot_far.png",
+   "sha256": "cd37ae99c7480d5ec1fb007bbfbe16f44ebd1aadcd501f756e21bed46ee776ae",
+   "size": [
+    239,
+    499
+   ],
+   "target_height": 330,
+   "pivot_fraction": [
+    0.72,
+    0.07
+   ],
+   "alpha_fill": 0.473
+  }
+ },
+ "gate": {
+  "pieces": 14,
+  "blocklist_size": 5705,
+  "mirror_diff": 0,
+  "fails": [],
+  "result": "PASS"
+ }
+}
