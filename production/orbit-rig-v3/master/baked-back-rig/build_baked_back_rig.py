@@ -1,13 +1,13 @@
 #!/usr/bin/env python3
-"""Complete Nov1 back fixed rig: computed scale/placement, FK joints baked exact connection.
-Existing pieces only (back-pack-base-20261101), byte-identical. Golden law, no square/band/partition/crossfade.
-— Muse Cape (back rig complete lane)"""
+"""Back rig owner fix Dec25: legs +25% lowered 50 shins apart +5, arms attached exact balls, head down10 cape down25 layer keep.
+Existing pieces only, byte-identical. Golden law, no square/band/partition/crossfade.
+— Muse Cape (back rig fix lane)"""
 from PIL import Image, ImageDraw
 import math, os, json, hashlib, shutil, subprocess, zipfile
 ROOT=os.path.expanduser("~/workspace/cape-jones-rig"); HERE=os.path.join(ROOT,"master/baked-back-rig")
 PIECES=os.path.join(HERE,"pieces"); PROOF=os.path.join(ROOT,"proof/baked-back-rig")
 os.makedirs(PIECES,exist_ok=True); os.makedirs(PROOF,exist_ok=True)
-W,H=800,1200
+W,H=800,1350  # extended: owner leg +25%/lower50 puts feet ~1297, no crop
 # Nov1 assembled placements (scale,x,y on 1400x1600) -> 800x1200 factor .75, centre x400
 SRC={
  "cape":("back_cape_PRIMARY_Row4_1_CONTACTSHEET.png",2.6,420,180),
@@ -20,9 +20,16 @@ SRC={
  "forearm_R":("back_forearm_gauntlet_hand_right.png",1.35,855,650),
  "head":("back_cowl_head.png",1.5,575,70)}
 # Joints: exact connection points measured on Nov assembled + alpha rows (see doc). Shared parent/child.
-JOINTS={"waist":(400,595),"neck":(400,300),"cape_top":(400,175),
- "shoulder_L":(242,335),"shoulder_R":(558,335),"elbow_L":(218,518),"elbow_R":(582,518),
- "hip_L":(332,745),"hip_R":(460,745),"knee_L":(328,938),"knee_R":(456,938)}
+JOINTS={"waist":(400,595),"neck":(400,300),"cape_top":(400,200),
+ "shoulder_L":(286,333),"shoulder_R":(512,333),"elbow_L":(208,497),"elbow_R":(590,497),
+ "hip_L":(340,762),"hip_R":(441,762),"knee_L":(305,983),"knee_R":(455,983)}
+# Owner fix overrides (neutral box x,y; render scale multiplier). Arms: upper in/down to torso cap,
+# forearm ball centre onto upper-arm bottom centre. Legs: scale x1.25 about centre, lowered 50,
+# shin knee ball onto thigh knee ball, whole legs spread 2.5/side = shins +5 space. Head +10y, cape +25y.
+BOX_OVERRIDE={"cape":(190.12,170.0),"head":(306.19,72.5),
+ "upper_arm_L":(170,300),"upper_arm_R":(502,300),"forearm_L":(125,482),"forearm_R":(569,482),
+ "thigh_L":(257,730),"thigh_R":(394,730),"shin_L":(240,958),"shin_R":(413,958)}
+SCALE_MULT={"thigh_L":1.25,"thigh_R":1.25,"shin_L":1.25,"shin_R":1.25}
 PIVOT={"cape":"cape_top","thigh_L":"hip_L","thigh_R":"hip_R","shin_L":"knee_L","shin_R":"knee_R",
  "upper_arm_L":"shoulder_L","upper_arm_R":"shoulder_R","pelvis":"waist","torso":"waist","neck":"neck",
  "forearm_L":"elbow_L","forearm_R":"elbow_R","head":"neck"}
@@ -31,8 +38,9 @@ pieces={}
 for name,(fn,s,x,y) in SRC.items():
     src=os.path.join("/tmp/backpack2",fn); dst=os.path.join(PIECES,name+".png")
     if os.path.exists(src): shutil.copyfile(src,dst)
-    im=Image.open(dst).convert("RGBA"); sc=s*0.75; nw,nh=round(im.width*sc),round(im.height*sc)
+    im=Image.open(dst).convert("RGBA"); sc=s*0.75*SCALE_MULT.get(name,1); nw,nh=round(im.width*sc),round(im.height*sc)
     cx=400+(x+im.width*s/2-700)*0.75; top=y*0.75+10; box=(cx-nw/2,top,nw,nh)
+    if name in BOX_OVERRIDE: box=(BOX_OVERRIDE[name][0],BOX_OVERRIDE[name][1],nw,nh)
     j=JOINTS[PIVOT[name]]; piv=((j[0]-box[0])/nw,(j[1]-box[1])/nh)
     pieces[name]=dict(file=f"pieces/{name}.png",source=f"back-pack-base-20261101/{fn}",
       sha256=hashlib.sha256(open(dst,'rb').read()).hexdigest(),source_size=list(im.size),
@@ -91,15 +99,15 @@ if __name__=="__main__":
         if i>=48: fr=fr.transpose(Image.FLIP_LEFT_RIGHT)
         frames.append(fr.convert("RGB"))
     sel=[frames[i] for i in (0,9,18,27,36,45,54,63)]
-    sheet=Image.new("RGB",(1600,1200),(38,38,48))
-    for i,fr in enumerate(sel): sheet.paste(fr.resize((400,600)),((i%4)*400,(i//4)*600))
+    sheet=Image.new("RGB",(1600,1350),(38,38,48))
+    for i,fr in enumerate(sel): sheet.paste(fr.resize((400,675)),((i%4)*400,(i//4)*675))
     sheet.save(f"{PROOF}/contact-sheet.jpg",quality=90)
     mir=neutral.transpose(Image.FLIP_LEFT_RIGHT)
-    pair=Image.new("RGB",(800,600),(38,38,48)); pair.paste(neutral.convert("RGB").resize((400,600)),(0,0)); pair.paste(mir.convert("RGB").resize((400,600)),(400,0))
+    pair=Image.new("RGB",(800,675),(38,38,48)); pair.paste(neutral.convert("RGB").resize((400,675)),(0,0)); pair.paste(mir.convert("RGB").resize((400,675)),(400,0))
     pair.save(f"{PROOF}/mirror-pair.jpg",quality=90)
     # closeups: shoulder/elbow/hip/knee/waist/neck from guides render
     g=render(dict(arm_L=18,elbow_L=-25,leg_R=14,knee_R=20,torso=4),guides=True).convert("RGB")
-    crops={"closeup-shoulder-elbow.jpg":(90,240,390,600),"closeup-hip-knee.jpg":(190,540,620,1010),"closeup-neck-waist.jpg":(220,90,600,660)}
+    crops={"closeup-shoulder-elbow.jpg":(80,230,720,800),"closeup-hip-knee.jpg":(170,560,640,1120),"closeup-neck-waist.jpg":(220,40,600,660),"closeup-legs.jpg":(180,700,640,1350)}
     for fn,box in crops.items(): g.crop(box).save(f"{PROOF}/{fn}",quality=92)
     proc=subprocess.Popen(["ffmpeg","-y","-f","rawvideo","-pix_fmt","rgb24","-s",f"{W}x{H}","-r","24","-i","-","-c:v","libx264","-pix_fmt","yuv420p","-crf","18",f"{PROOF}/movement-mirror-proof.mp4"],stdin=subprocess.PIPE,stdout=subprocess.DEVNULL,stderr=subprocess.DEVNULL)
     for fr in frames: proc.stdin.write(fr.tobytes())
@@ -129,19 +137,19 @@ if __name__=="__main__":
         corners=[im.getpixel((0,0))[3],im.getpixel((im.width-1,0))[3],im.getpixel((0,im.height-1))[3],im.getpixel((im.width-1,im.height-1))[3]]
         gate.append(dict(piece=name,blocklisted=pc['sha256'] in hashes,corners_alpha=corners))
     manifest=dict(name="cape-jones-back-rig-baked",version="2026-12-25",
-      status="candidate verdict owed NOT owner-approved (bake per owner instruction, verdict on proof)",
+      status="owner-fix candidate verdict owed NOT owner-approved",
       base="back-pack-base-20261101 Nov1 back fixed (close/incomplete: FK pivots/gates owed, cape hem hip)",
       law="GOLDEN-RIG-METHOD-LAW: existing drawn pieces byte-identical, no partition/square/band/crossfade, pivots exact connection",
-      compute=dict(canvas=[W,H],method="Nov1 assembled placements 1400x1600 scaled x0.75 to 800x1200 centre400; cross-checked baked front shoulder+-96 hip+-58 (x0.8) vs Nov shoulder+-176 hip+-66 at .75 — Nov back wider shoulder caps kept (back torso piece), side/seated segment lengths: upper216 fore276 thigh218 shin271 head233",
+      compute=dict(canvas=[W,H],method="Owner fix Dec25 on Nov1 back: thigh+calf/shin scale x1.25 lowered 50px (canvas 800x1350 so feet ~1297 not cropped), shins apart +5px space (legs spread 2.5/side, knee balls coincident), upper arms in/down shoulder ball pegged into torso cap, forearm elbow ball centre onto upper-arm bottom centre (hand fused forearm kept), head down 10px, cape down 25px layer unchanged (cape behind torso). Joints = measured ball/bottom connection centres.",
         joints=JOINTS,layer_order_back_to_front=LAYER,mirror_rule="exact flip x'=800-x L/R swap"),
       baked=dict(pieces={k:{kk:vv for kk,vv in v.items() if kk!='im'} for k,v in pieces.items()},
         joint_graph="waist->torso->neck/head, waist->torso->shoulder->elbow->forearm(hand fused), waist->pelvis->hip->thigh->knee->shin(boot fused), waist->cape_top->cape; child pivot = shared joint, FK rotations only, no free offsets"),
       runtime=["pose angles","bob","cape lag","timing","hand swap owed (hand fused forearm)","separate belt owed (belt fused pelvis)"],
       gate=dict(pieces=gate,blocklisted_count=sum(g['blocklisted'] for g in gate),joint_gap_max_px=round(maxgap,6),sweep="101 poses torso/pelvis/arm/leg"),
-      defects=["primary cape contact-sheet-scale copy (native A08 Row4_1 not located Nov1), hem ends ~824 hip/thigh not feet",
+      defects=["primary cape contact-sheet-scale copy (native A08 Row4_1 not located Nov1), hem ends ~849 after down25",
         "belt fused pelvis, hand fused forearm, boot fused shin — separate swaps owed",
         "cape behind torso per Nov1 layer (back torso/pelvis visible), not over"],
-      signature="— Muse Cape (back rig complete lane)")
+      signature="— Muse Cape (back rig fix lane)")
     json.dump(manifest,open(os.path.join(HERE,"baked-back-rig.json"),"w"),indent=1)
     # FLA/XFL registration at baked pivots
     fla=os.path.join(HERE,"fla","cape-jones-baked-back"); shutil.rmtree(os.path.join(HERE,"fla"),ignore_errors=True)
@@ -151,7 +159,7 @@ if __name__=="__main__":
         media+=f'<DOMBitmapItem name="media/{f}" href="media/{f}"/>'; ax,ay=pieces[name]["registration_px"]
         sym=(f'<?xml version="1.0" encoding="UTF-8"?>\n<DOMSymbolItem xmlns="http://ns.adobe.com/xfl/2008/" name="pieces/{name}" symbolType="graphic"><timeline><DOMTimeline name="pieces/{name}"><layers><DOMLayer name="art"><frames><DOMFrame index="0" duration="1" name="{name}" labelType="name"><elements><DOMBitmapInstance libraryItemName="media/{f}"><matrix><Matrix tx="{-ax}" ty="{-ay}"/></matrix></DOMBitmapInstance></elements></DOMFrame></frames></DOMLayer></layers></DOMTimeline></timeline></DOMSymbolItem>')
         open(os.path.join(fla,"LIBRARY",name+".xml"),"w").write(sym); symbols+=f'<Include href="{name}.xml"/>'
-    dom=(f'<?xml version="1.0" encoding="UTF-8"?>\n<DOMDocument xmlns="http://ns.adobe.com/xfl/2008/" width="800" height="1200" frameRate="24" backgroundColor="#26262e"><media>{media}</media><symbols>{symbols}</symbols><timelines><DOMTimeline name="cape-jones-baked-back"><layers><DOMLayer name="rig"><frames><DOMFrame index="0" duration="1"/></frames></DOMLayer></layers></DOMTimeline></timelines></DOMDocument>')
+    dom=(f'<?xml version="1.0" encoding="UTF-8"?>\n<DOMDocument xmlns="http://ns.adobe.com/xfl/2008/" width="800" height="1350" frameRate="24" backgroundColor="#26262e"><media>{media}</media><symbols>{symbols}</symbols><timelines><DOMTimeline name="cape-jones-baked-back"><layers><DOMLayer name="rig"><frames><DOMFrame index="0" duration="1"/></frames></DOMLayer></layers></DOMTimeline></timelines></DOMDocument>')
     open(os.path.join(fla,"DOMDocument.xml"),"w").write(dom); open(os.path.join(fla,"META-INF","mimetype"),"w").write("application/vnd.adobe.xfl")
     with zipfile.ZipFile(os.path.join(HERE,"cape-jones-baked-back.fla"),"w",zipfile.ZIP_DEFLATED) as z:
         for root,_,files in os.walk(fla):
