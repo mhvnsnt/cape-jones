@@ -1,4 +1,4 @@
-# Back 3Q rig — Dec 26 candidate, verdict owed NOT locked
+# Back 3Q rig — Dec 26 candidate, NEEDS WORK / decent start, NOT good enough, NOT locked
 
 Golden method: reference approved back `ff00ea81` + seated 3Q `9aeab9a0` + 360 keys.
 Pieces drawn separate complete (existing `assets/drawn-pieces-8dir/3qBR`, reused
@@ -16,3 +16,9 @@ Proof: proof/back-3q-rig/neutral-pose.jpg, joints-overlay.jpg,
 movement-proof.mp4 (48f/24fps exact frames).
 
 — Muse Cape (back 3Q rig lane)
+
+## Owner verdict Dec 26 12:19 CST — saved, needs work, continue later
+
+Owner: close but not good enough; decent start, wasn't good enough at all. Save to repo as needs-work-to-continue. Status: NEEDS WORK, not approved, not locked, do not ship/use as approved base. Continue from this candidate fixing defects above (far arm/hand, near thigh top, boots pair, fused arm/leg splits) under golden method, owner verdict before any lock.
+
+— Muse Cape (back 3Q needs work lane)
