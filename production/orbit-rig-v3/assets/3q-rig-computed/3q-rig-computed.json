@@ -1,8 +1,8 @@
 {
  "name": "cape-jones-3q-rig-computed",
  "version": "2026-12-25",
- "status": "CANDIDATE verdict owed NOT baked",
- "method": "front baked (1100x1500 scale.95) normalized to 800x1200, averaged t=0.5 with baked side skeleton; far shoulder/hip pulled toward centre for 3Q depth",
+ "status": "CANDIDATE placement/scale recomputed verdict owed NOT baked",
+ "method": "front+side segment lengths: arm shoulder->wrist at hip level 305/295 (was 385/365, hands at knees), torso 290 pelvis 160 belt widths matched, legs 482/472 hips under pelvis, cape 520 not cropped, head behind collar/torso layering, hands SWAPPED left/right (near=hand_far source, far=hand_near), whole legs SWAPPED sides (near=leg_far, far=leg_near), arms unchanged",
  "front_joints_norm": {
   "shoulder_L": [
    313,
@@ -53,61 +53,63 @@
    294
   ],
   "shoulder_near": [
-   444,
-   328
+   452,
+   332
   ],
   "shoulder_far": [
-   325,
-   330
+   330,
+   334
   ],
   "waist": [
-   414,
-   558
+   412,
+   556
   ],
   "hip_near": [
-   430,
-   620
+   428,
+   634
   ],
   "hip_far": [
-   358,
-   621
+   370,
+   636
   ],
   "cape_top": [
-   411,
-   285
+   430,
+   292
   ],
   "torso_top": [
-   405,
-   294
+   400,
+   300
   ],
-  "head_centre": [
-   415,
-   180
+  "head_base": [
+   412,
+   302
   ]
  },
  "target_heights": {
-  "cape": 610,
-  "head": 205,
-  "collar": 105,
-  "torso": 305,
-  "pelvis": 155,
-  "arm_near": 385,
-  "arm_far": 365,
-  "hand_near": 92,
-  "hand_far": 88,
-  "leg_near": 505,
-  "leg_far": 485
+  "cape": 520,
+  "head": 210,
+  "collar": 92,
+  "torso": 290,
+  "pelvis": 160,
+  "arm_near": 305,
+  "arm_far": 295,
+  "hand_near": 88,
+  "hand_far": 84,
+  "leg_near": 482,
+  "leg_far": 472
  },
  "layer_order_back_to_front": [
-  "arm_far+hand_far",
-  "leg_far",
+  "hand_far",
+  "arm_far",
+  "leg_far(whole leg_near source)",
   "cape",
   "pelvis",
-  "leg_near",
+  "leg_near(whole leg_far source)",
+  "head",
   "torso",
   "collar",
-  "head",
-  "arm_near+hand_near"
+  "hand_near",
+  "arm_near"
  ],
  "pieces": {
   "cape": {
@@ -146,24 +148,28 @@
    "blocklisted": false
   },
   "hand_near": {
-   "source": "assets/drawn-pieces-8dir/3qR/hand_near.png",
-   "sha256": "686226901b93ab48084d29349a311e40b1cf30be849e8510ee2cbe7a177a78ba",
-   "blocklisted": false
-  },
-  "hand_far": {
    "source": "assets/drawn-pieces-8dir/3qR/hand_far.png",
    "sha256": "ca6fa7493e625ed3313a238c289491d564652bd0b1886bb2a56f06fd9206a80a",
-   "blocklisted": false
+   "blocklisted": false,
+   "swapped_side": true
+  },
+  "hand_far": {
+   "source": "assets/drawn-pieces-8dir/3qR/hand_near.png",
+   "sha256": "686226901b93ab48084d29349a311e40b1cf30be849e8510ee2cbe7a177a78ba",
+   "blocklisted": false,
+   "swapped_side": true
   },
   "leg_near": {
-   "source": "assets/drawn-pieces-8dir/3qR/leg_near.png",
-   "sha256": "897100eba4604e315fa3b0c62ca0f9692c18ffece85134d838bcc755a8a84ec1",
-   "blocklisted": false
-  },
-  "leg_far": {
    "source": "assets/drawn-pieces-8dir/3qR/leg_far.png",
    "sha256": "91e0a0c53c3a787ef88538a51e1dd3fdb194b6e3319dd56dfd4562767dee6c47",
-   "blocklisted": false
+   "blocklisted": false,
+   "swapped_side": true
+  },
+  "leg_far": {
+   "source": "assets/drawn-pieces-8dir/3qR/leg_near.png",
+   "sha256": "897100eba4604e315fa3b0c62ca0f9692c18ffece85134d838bcc755a8a84ec1",
+   "blocklisted": false,
+   "swapped_side": true
   }
  },
  "excluded": {
@@ -172,11 +178,10 @@
   "eyes_face_3qR": "not needed with front head"
  },
  "defects": [
-  "head front-facing interim, true 3Q head piece missing/redraw owed",
-  "whole arm/leg pieces: shoulder/hip rotation only, elbow/knee split owed",
-  "far arm mostly occluded",
-  "cape cropped left edge in neutral",
-  "knee-cap ovals read large"
+  "head front-facing interim true 3Q head owed",
+  "whole arm/leg pieces elbow/knee split owed",
+  "drawn leg piece proportions wide vs front/side, height/width compromise",
+  "far hand partly occluded"
  ],
  "mirror_rule": "exact flip x=800-x",
  "signature": "\u2014 Muse Cape (3Q compute lane)"
