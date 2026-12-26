@@ -286,7 +286,7 @@
   },
   "hand_far": {
    "file": "assets/side-rig-aligned/pieces/hand_far.png",
-   "sha256": "47df1f86cc4b5749c794e5cd2d7f6850d7deb2d3a5d260e33e5105c29004f2ad"
+   "sha256": "38029512d200d653f7f6892091c7a2274459abd779f0b8e76b2c7110f99c33db"
   },
   "thigh_near": {
    "file": "assets/side-rig-aligned/pieces/thigh_near.png",
@@ -371,13 +371,13 @@
   "near arm"
  ],
  "far_hand": {
-  "rule": "far side LEFT hand = EXISTING FLA piece Hand_2_FistBack exact approved bytes, no new drawn hand; back/opposite side, curled fingers visible",
-  "source": "assets/fla-pieces/hands/Hand_2_FistBack.png",
-  "library": "assets/libraries/libraries.json hands Hand_2_FistBack type actual-source",
-  "sha256": "47df1f86cc4b5749c794e5cd2d7f6850d7deb2d3a5d260e33e5105c29004f2ad",
+  "rule": "far hand = owner pick puppet hand library #5 hand-fist-pump exact piece, no new drawn hand",
+  "source": "assets/puppet-v8/hands-cape/pieces/hand-fist-pump.png",
+  "library": "puppet v8 hand library 16, #5 hand-fist-pump",
+  "sha256": "38029512d200d653f7f6892091c7a2274459abd779f0b8e76b2c7110f99c33db",
   "byte_identical_copy": "assets/side-rig-aligned/pieces/hand_far.png",
   "placement": "wrist pivot fraction (0.50,0.95) source cuff, base-rotated 180 so wrist aligns forearm end and fingers hang down; target_height 90",
-  "replaced_drawn_sha256": "689ab7af47f6b963b4a60552c9ac35c02ef3f9ecdafa77b41b2340fa87cf1479",
+  "replaced_sha256": "47df1f86cc4b5749c794e5cd2d7f6850d7deb2d3a5d260e33e5105c29004f2ad",
   "proof": "proof/side-rig-aligned/closeup-hands.jpg + neutral-pose.jpg + walk.mp4"
  },
  "layer_cape_fix": "far arm + far leg behind cape furthest back layer; cape_top 392,248->412,272 closer to body and lower aligned shoulders/neck; walk natural swing leg17 arm13 knee16 bob cape lag; belts/head/forearms exact unchanged"
