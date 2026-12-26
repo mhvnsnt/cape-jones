@@ -185,9 +185,9 @@
    ]
   },
   "hand_near": {
-   "target_height": 90,
+   "target_height": 99,
    "pivot_fraction": [
-    0.35,
+    0.29,
     0.05
    ],
    "end_fraction": null
@@ -369,7 +369,7 @@
   "near leg+hip_near",
   "torso",
   "head",
-  "near arm"
+  "near arm (fist behind forearm)"
  ],
  "far_hand": {
   "rule": "far hand = owner pick puppet hand library #5 hand-fist-pump exact piece, no new drawn hand",
@@ -398,6 +398,12 @@
   "rule": "front/near close fist too far left; compute wrist flush move right measured; far fist exact unchanged",
   "measured": "forearm_near visual wrist centre frac x0.671 (alpha x48-93/105 @y0.95) vs old end 0.59 = 8.5px right rendered; gauntlet junction row y609 x383-417 c400, hand cuff row y610 x374-414 c394 (6px left)",
   "fix": "forearm_near end_fraction x 0.59->0.671, hand_near moved right 8.5px neutral in forearm local axis (holds through swing), no up/down, no scale, piece bytes exact; hand_far/forearm_far untouched exact",
+  "proof": "proof/side-rig-aligned/closeup-wrist-near.jpg + neutral-pose.jpg + walk.mp4"
+ },
+ "near_fist_scale": {
+  "rule": "near fist move a bit more right + scale up ~10%, one layer back behind forearm; wrist flush kept, far fist exact",
+  "measured": "before: hand target_h 90, cuff centre x403, gauntlet junction centre x406, wrist x403.9",
+  "fix": "target_h 90->99 (+10%), pivot frac x 0.35->0.29 (+5px right rendered), render order upper_arm_near -> hand_near -> forearm_near (fist behind forearm, cuff tucked under gauntlet), piece bytes exact, hand_far/forearm_far untouched exact",
   "proof": "proof/side-rig-aligned/closeup-wrist-near.jpg + neutral-pose.jpg + walk.mp4"
  },
  "layer_cape_fix": "far arm + far leg behind cape furthest back layer; cape_top 392,248->412,272 closer to body and lower aligned shoulders/neck; walk natural swing leg17 arm13 knee16 bob cape lag; belts/head/forearms exact unchanged"
