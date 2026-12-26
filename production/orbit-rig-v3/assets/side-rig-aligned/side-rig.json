@@ -73,8 +73,8 @@
    648
   ],
   "hip_far": [
-   378,
-   652
+   402,
+   650
   ],
   "cape_top": [
    412,
@@ -333,6 +333,32 @@
   "old": "pelvis angle -torso*0.3 about own waist pivot (belt slid out from under torso belt)",
   "registration": "belt-to-belt alignment invariant every frame, exact neutral match 134.7 vs 135.0px",
   "proof": "proof/side-rig-aligned/closeup-belt-walk-frames.jpg frames 0/18/36/54 + walk.mp4"
+ },
+ "leg_hip_alignment": {
+  "rule": "back leg aligned with front leg, hips flush pelvis, not sticking too far back",
+  "old_hip_far": [
+   378,
+   652
+  ],
+  "new_hip_far": [
+   402,
+   650
+  ],
+  "hip_near": [
+   412,
+   648
+  ],
+  "moved": "24px forward, 2px up",
+  "offset_behind_near_px": 10,
+  "far_thigh_canvas_x": [
+   338,
+   465
+  ],
+  "pelvis_canvas_x": [
+   348,
+   509
+  ],
+  "proof": "proof/side-rig-aligned/closeup-legs-hips.jpg + neutral-pose.jpg + walk.mp4"
  },
  "layering": [
   "far arm+hand",

@@ -62,8 +62,15 @@ BELT={'torso_belt_src_px':[220,91],'torso_belt_rendered_px':[134.7,55.7],
 # lower belt at belt/pelvis connection). Waist skeleton shifted by same
 # +30.4px so rendered pelvis placement/belt match unchanged exact; only
 # rotation centre moves lower. All other pieces/pivots exact unchanged.
+# LEG/HIP ALIGNMENT (owner 2026-12-25): back (far) leg sticking too far
+# back. hip_far (378,652) sat 34px behind hip_near (412,648); far thigh
+# rendered x314-441, sticking 34px behind pelvis left edge (348) and near
+# thigh. Moved hip_far -> (402,650): 24px forward, 2px up, now 10px behind
+# hip_near (depth offset only), far thigh x338-465 flush under pelvis
+# (348-509) with 10px peek, aligned with front leg. Hips flush pelvis.
+# Belt lock/head/forearms/cape/layering exact unchanged.
 SKEL={'neck':(415,255),'shoulder_near':(400,300),'shoulder_far':(365,305),
- 'waist':(428,579.4),'hip_near':(412,648),'hip_far':(378,652),'cape_top':(412,272),'torso_top':(402,268)}
+ 'waist':(428,579.4),'hip_near':(412,648),'hip_far':(402,650),'cape_top':(412,272),'torso_top':(402,268)}
 def render(pose=None,mirror=False,bg=(38,34,52,255),audit=None):
  p=dict(arm_near=0,elbow_near=0,arm_far=6,elbow_far=4,leg_near=0,knee_near=0,leg_far=-5,knee_far=3,head=0,torso=0,bob=0,cape=0)
  if pose:p.update(pose)
@@ -133,6 +140,9 @@ if __name__=='__main__':
  dr.text((10,28),'old pivot (blue) y549 belt top; placement unchanged',fill=(255,255,120))
  pm.save(f'{out}/closeup-pelvis-pivot.jpg',quality=92)
  pc.convert('RGB').save(f'{out}/closeup-pelvis.jpg',quality=92)
+ # leg/hip closeup: pelvis/hips/legs alignment (production sheet)
+ lc=neutral.crop((260,520,580,1200)).resize((480,1020),Image.LANCZOS)
+ lc.convert('RGB').save(f'{out}/closeup-legs-hips.jpg',quality=92)
  # head closeup: all-white eye, no pupils default
  hc=neutral.crop((300,60,580,340)).resize((560,560),Image.LANCZOS)
  hc.convert('RGB').save(f'{out}/closeup-head.jpg',quality=92)
@@ -171,7 +181,7 @@ if __name__=='__main__':
   'joint_gap_audit':'child pivot placed at parent end-joint by construction; max gap 0.0px over 72 walk poses',
   'pelvis_pivot':{'old_fraction':[0.5,0.08],'old_canvas':[428,549],'new_fraction':[0.5,0.24],'new_canvas':[428,579.4],'lowered_px':30.4,'at':'belt connects to pelvis on waist (lower belt)','placement':'rendered pelvis/belt match unchanged exact; waist skeleton shifted same +30.4px, only rotation centre lower; all else exact'},
   'pelvis_belt_lock':{'rule':'pelvis top belt locked in place behind torso belt, never pops front or slides back-forth; rest of pelvis moves below with torso sway, legs independent','method':'pelvis rigid child of torso transform: pelvis angle = torso angle, waist pivot carried by torso rotation about torso_top; pelvis layer behind torso','old':'pelvis angle -torso*0.3 about own waist pivot (belt slid out from under torso belt)','registration':'belt-to-belt alignment invariant every frame, exact neutral match 134.7 vs 135.0px','proof':'proof/side-rig-aligned/closeup-belt-walk-frames.jpg frames 0/18/36/54 + walk.mp4'},
-  'layering':['far arm+hand','far leg+hip_far','cape','pelvis (belt behind torso belt)','near leg+hip_near','torso','head','near arm'],'layer_cape_fix':'far arm + far leg behind cape furthest back layer; cape_top 392,248->412,272 closer to body and lower aligned shoulders/neck; walk natural swing leg17 arm13 knee16 bob cape lag; belts/head/forearms exact unchanged'}
+  'leg_hip_alignment':{'rule':'back leg aligned with front leg, hips flush pelvis, not sticking too far back','old_hip_far':[378,652],'new_hip_far':[402,650],'hip_near':[412,648],'moved':'24px forward, 2px up','offset_behind_near_px':10,'far_thigh_canvas_x':[338,465],'pelvis_canvas_x':[348,509],'proof':'proof/side-rig-aligned/closeup-legs-hips.jpg + neutral-pose.jpg + walk.mp4'},'layering':['far arm+hand','far leg+hip_far','cape','pelvis (belt behind torso belt)','near leg+hip_near','torso','head','near arm'],'layer_cape_fix':'far arm + far leg behind cape furthest back layer; cape_top 392,248->412,272 closer to body and lower aligned shoulders/neck; walk natural swing leg17 arm13 knee16 bob cape lag; belts/head/forearms exact unchanged'}
  json.dump(meta,open(f'{ROOT}/assets/side-rig-aligned/side-rig.json','w'),indent=1)
  # layer diagram (production sheet, labels not on show cut)
  layers=['far arm+hand (furthest back)','far leg+hip_far','cape','pelvis','near leg+hip_near','torso','head','near arm (front)']
