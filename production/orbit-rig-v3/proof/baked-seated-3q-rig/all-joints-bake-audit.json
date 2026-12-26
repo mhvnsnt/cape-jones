@@ -1,0 +1,209 @@
+{
+ "joint_anchors_baked": {
+  "neck": [
+   700,
+   392
+  ],
+  "shoulderL": [
+   548,
+   428
+  ],
+  "shoulderR": [
+   852,
+   448
+  ],
+  "elbowL": [
+   496.5,
+   611.5
+  ],
+  "elbowR": [
+   806.5,
+   641.5
+  ],
+  "wristL": [
+   566,
+   752
+  ],
+  "wristR": [
+   662,
+   786
+  ],
+  "waist": [
+   678,
+   682
+  ],
+  "hipL": [
+   542,
+   732
+  ],
+  "hipR": [
+   706,
+   756
+  ],
+  "kneeL": [
+   417,
+   932
+  ],
+  "kneeR": [
+   597,
+   997
+  ],
+  "cape_collar": [
+   700,
+   400
+  ]
+ },
+ "segment_fk": {
+  "torso": [
+   null,
+   null,
+   0
+  ],
+  "neck": [
+   "torso",
+   "neck",
+   0
+  ],
+  "head": [
+   "neck",
+   "neck",
+   0
+  ],
+  "cape": [
+   "torso",
+   "cape_collar",
+   0
+  ],
+  "upperArmL": [
+   "torso",
+   "shoulderL",
+   -8
+  ],
+  "elbowCapL": [
+   "upperArmL",
+   "elbowL",
+   0
+  ],
+  "forearmL": [
+   "upperArmL",
+   "elbowL",
+   23
+  ],
+  "handL": [
+   "forearmL",
+   "wristL",
+   31
+  ],
+  "upperArmR": [
+   "torso",
+   "shoulderR",
+   -12
+  ],
+  "elbowCapR": [
+   "upperArmR",
+   "elbowR",
+   0
+  ],
+  "forearmR": [
+   "upperArmR",
+   "elbowR",
+   -33
+  ],
+  "handR": [
+   "forearmR",
+   "wristR",
+   -25
+  ],
+  "pelvis": [
+   "torso",
+   "waist",
+   0
+  ],
+  "thighL": [
+   "pelvis",
+   "hipL",
+   -35
+  ],
+  "kneeL": [
+   "thighL",
+   "kneeL",
+   0
+  ],
+  "shinL": [
+   "thighL",
+   "kneeL",
+   35
+  ],
+  "thighR": [
+   "pelvis",
+   "hipR",
+   -30
+  ],
+  "kneeR": [
+   "thighR",
+   "kneeR",
+   0
+  ],
+  "shinR": [
+   "thighR",
+   "kneeR",
+   40
+  ]
+ },
+ "mask_contact_audit_seated_px": {
+  "neck-torso": 0.0,
+  "head-neck": 0.0,
+  "shoulderL": 0.0,
+  "shoulderR": 0.0,
+  "elbowL ball-upper": 0.0,
+  "elbowL forearm": 0.0,
+  "elbowR ball-upper": 0.0,
+  "elbowR forearm": 0.0,
+  "wristL": 0.0,
+  "wristR": 0.0,
+  "waist-pelvis": 0.0,
+  "hipL": 0.0,
+  "hipR": 0.0,
+  "kneeL ball-thigh": 0.0,
+  "kneeL shin": 0.0,
+  "kneeR ball-thigh": 0.0,
+  "kneeR shin": 0.0,
+  "cape collar-torso": 0.0
+ },
+ "mask_contact_audit_stand_px": {
+  "neck-torso": 0.0,
+  "head-neck": 0.0,
+  "shoulderL": 0.0,
+  "shoulderR": 0.0,
+  "elbowL ball-upper": 0.0,
+  "elbowL forearm": 0.0,
+  "elbowR ball-upper": 0.0,
+  "elbowR forearm": 0.0,
+  "wristL": 0.0,
+  "wristR": 0.0,
+  "waist-pelvis": 0.0,
+  "hipL": 0.0,
+  "hipR": 0.0,
+  "kneeL ball-thigh": 0.0,
+  "kneeL shin": 0.0,
+  "kneeR ball-thigh": 0.0,
+  "kneeR shin": 0.0,
+  "cape collar-torso": 0.0
+ },
+ "closeup_order": [
+  "neck",
+  "shoulderL",
+  "shoulderR",
+  "elbowL",
+  "elbowR",
+  "wristL",
+  "wristR",
+  "waist",
+  "hipL",
+  "hipR",
+  "kneeL",
+  "kneeR",
+  "cape_collar"
+ ],
+ "signature": "\u2014 Muse Cape (bake audit all joints lane)"
+}

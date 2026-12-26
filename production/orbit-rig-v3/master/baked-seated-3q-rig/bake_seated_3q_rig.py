@@ -136,7 +136,7 @@ def render(pose=None, torso_dy=0.0, cape_dx=0.0, cape_dy=0.0, seated_pin=True):
     return canvas
 
 def grey(canvas):
-    bg = Image.new("RGBA", (W, H), (126, 126, 126, 255)); bg.alpha_composite(canvas)
+    bg = Image.new("RGBA", canvas.size, (126, 126, 126, 255)); bg.alpha_composite(canvas)
     return bg.convert("RGB")
 
 def breathing_pose(f, on=True):
@@ -219,6 +219,101 @@ def joint_gap_audit():
             worst[joint] = max(worst.get(joint, 0.0), round(gap, 6))
     return worst
 
+# ---- ANCHOR FK (bake audit fix, owner 2026-12-25) ----
+# MISSED BEFORE: audit measured piece-pivot offsets (tautological 0.0), but
+# piece pivots are NOT anatomical joints (shin pivot 70/74px from knee centre,
+# forearm/hand/shoulder/neck/waist/hip pivots likewise offset), so rotating
+# about pivots swung shins off knees, forearms off elbow balls, hands off
+# wrists. Cape was absent from graph; torso root unanchored; breathing used
+# free offsets. FIX: baked anatomical joint anchors (seated world px, read
+# off approved V6 pose: ball/socket centres); every segment rotates ABOUT
+# its joint anchor, children inherit parent transform. Anchor coincidence
+# exact by construction AND verified by alpha-mask contact distance.
+JOINT_ANCHORS = {  # joint: seated world (x,y)
+ "neck": (700,392), "shoulderL": (548,428), "shoulderR": (852,448),
+ "elbowL": (496.5,611.5), "elbowR": (806.5,641.5),
+ "wristL": (566,752), "wristR": (662,786),
+ "waist": (678,682), "hipL": (542,732), "hipR": (706,756),
+ "kneeL": (417,932), "kneeR": (597,997), "cape_collar": (700,400)}
+# segment -> (parent segment, joint anchor, stand relative rotation deg)
+SEGMENTS = {
+ "torso": (None, None, 0), "neck": ("torso","neck",0), "head": ("neck","neck",0),
+ "cape": ("torso","cape_collar",0),
+ "upperArmL": ("torso","shoulderL",-8), "elbowCapL": ("upperArmL","elbowL",0),
+ "forearmL": ("upperArmL","elbowL",23), "handL": ("forearmL","wristL",31),
+ "upperArmR": ("torso","shoulderR",-12), "elbowCapR": ("upperArmR","elbowR",0),
+ "forearmR": ("upperArmR","elbowR",-33), "handR": ("forearmR","wristR",-25),
+ "pelvis": ("torso","waist",0),
+ "thighL": ("pelvis","hipL",-35), "kneeL": ("thighL","kneeL",0),
+ "shinL": ("thighL","kneeL",35),
+ "thighR": ("pelvis","hipR",-30), "kneeR": ("thighR","kneeR",0),
+ "shinR": ("thighR","kneeR",40)}
+def _M_rot_about(anchor, deg):
+    r=math.radians(deg); c,sn=math.cos(r),math.sin(r); ax,ay=anchor
+    return np.array([[c,-sn,ax-c*ax+sn*ay],[sn,c,ay-sn*ax-c*ay],[0,0,1.0]])
+def _M_trans(dx,dy): return np.array([[1,0,dx],[0,1,dy],[0,0,1.0]])
+def segment_transforms(t,scale=1.0):
+    s=t*t*(3-2*t); out={}
+    def build(pid):
+        if pid in out: return out[pid]
+        parent,joint,ang=SEGMENTS[pid]
+        base=_M_trans(0,ROOT_RISE*s*scale) if parent is None else build(parent)
+        out[pid]=base if joint is None else base @ _M_rot_about((JOINT_ANCHORS[joint][0]*scale,JOINT_ANCHORS[joint][1]*scale),ang*s)
+        return out[pid]
+    for pid in SEGMENTS: build(pid)
+    return out,s
+_LAYER={}
+def seated_layer(pid,scale=1.0):
+    key=(pid,scale)
+    if key not in _LAYER:
+        c=Image.new("RGBA",(W,H),(0,0,0,0))
+        d={x[0]:x for x in DEFS}[pid]
+        paste_piece(c,pid,d[2],d[3],d[5],d[4],d[6])
+        if scale!=1.0: c=c.resize((int(W*scale),int(H*scale)),Image.LANCZOS)
+        _LAYER[key]=c
+    return _LAYER[key]
+def render_fk(t, return_layers=False, scale=1.0):
+    """Stand/sit render rotating about baked joint anchors. t=0 == seated."""
+    mats,s=segment_transforms(t,scale)
+    canvas=Image.new("RGBA",(int(W*scale),int(H*scale)),(0,0,0,0)); layers={}
+    for pid,src,size,pivot,xy,rot,flip in DEFS:
+        if pid=="cape":
+            layer=cape_layer(0,0,ROOT_RISE*s,seated_pin=(t==0))
+            if scale!=1.0: layer=layer.resize((int(W*scale),int(H*scale)),Image.LANCZOS)
+        else:
+            inv=np.linalg.inv(mats[pid])
+            layer=seated_layer(pid,scale).transform((int(W*scale),int(H*scale)),Image.AFFINE,
+                (inv[0,0],inv[0,1],inv[0,2],inv[1,0],inv[1,1],inv[1,2]),
+                resample=Image.BICUBIC)
+        layers[pid]=layer; canvas.alpha_composite(layer)
+    return (canvas,layers,mats) if return_layers else canvas
+def anchor_world(mats,joint,parent_pid):
+    a=np.array([JOINT_ANCHORS[joint][0],JOINT_ANCHORS[joint][1],1.0])
+    p=mats[parent_pid]@a; return (float(p[0]),float(p[1]))
+_AUDIT_CACHE={}
+def mask_contact_audit(t=1.0):
+    if t in _AUDIT_CACHE: return _AUDIT_CACHE[t]
+    """Visual contact: min alpha-mask distance px between connected pieces.
+    0 = masks overlap/touch (connected). This is the audit that was missed."""
+    _,layers,_=render_fk(t,return_layers=True)
+    pairs=[("neck-torso","neck","torso"),("head-neck","head","neck"),
+     ("shoulderL","upperArmL","torso"),("shoulderR","upperArmR","torso"),
+     ("elbowL ball-upper","elbowCapL","upperArmL"),("elbowL forearm","forearmL","elbowCapL"),
+     ("elbowR ball-upper","elbowCapR","upperArmR"),("elbowR forearm","forearmR","elbowCapR"),
+     ("wristL","handL","forearmL"),("wristR","handR","forearmR"),
+     ("waist-pelvis","pelvis","torso"),("hipL","thighL","pelvis"),("hipR","thighR","pelvis"),
+     ("kneeL ball-thigh","kneeL","thighL"),("kneeL shin","shinL","kneeL"),
+     ("kneeR ball-thigh","kneeR","thighR"),("kneeR shin","shinR","kneeR"),
+     ("cape collar-torso","cape","torso")]
+    from scipy.ndimage import distance_transform_edt
+    masks={p:np.array(l)[:,:,3]>16 for p,l in layers.items()}
+    out={}
+    for name,a,b in pairs:
+        if (masks[a]&masks[b]).any(): out[name]=0.0
+        else:
+            dt=distance_transform_edt(~masks[b]); out[name]=round(float(dt[masks[a]].min()),2)
+    _AUDIT_CACHE[t]=out; return out
+
 def hip_gap_audit():
     a = joint_gap_audit(); return max(a["hipL"], a["hipR"])
 
@@ -247,6 +342,11 @@ def main():
                     zip(_pivot_seated(k), _pivot_seated(v[0]))]}
                 for k, v in JOINT_GRAPH.items()},
             "joint_gap_audit_max_px": joint_gap_audit(),
+            "joint_anchors_baked_seated_world": {k:list(v) for k,v in JOINT_ANCHORS.items()},
+            "segment_fk": {k:{"parent":v[0],"joint_anchor":v[1],"stand_rel_rot_deg":v[2]} for k,v in SEGMENTS.items()},
+            "audit_correction": "pivot-offset audit below is tautological and SUPERSEDED; anatomical anchor FK + alpha-mask contact audit is the bake lock",
+            "mask_contact_audit_stand_px": mask_contact_audit(1.0),
+            "mask_contact_audit_seated_px": mask_contact_audit(0.0),
             "joint_audit_rule": "every connection wrist-forearm-elbow ball-upper-"
                 "shoulder-torso, hip-thigh-knee ball-shin-ankle rigid in shin_boot, "
                 "neck-head, waist-pelvis; FK-derived child pivots, t=0..1 101 steps",
@@ -254,7 +354,7 @@ def main():
         "runtime": {
             "breathing_idle": "toggle on/off; params baked above, switch runtime",
             "pose": "per-piece (dx,dy,drot) offsets from baked seated base",
-            "stand": "FK stand rotations STAND_ROT, translations derived parent-child; candidate, verdict owed",
+            "stand": "anchor FK: segments rotate about baked JOINT_ANCHORS, children inherit; candidate, verdict owed",
             "cape_pin": "seated_pin true seated, false standing (whole cape moves)",
         },
         "regression_gate": "gate_baked_seated_3q_rig.py: hashes, blocklist, placements vs "
@@ -297,7 +397,7 @@ def main():
     seated.save(os.path.join(PROOF, "seated-baked.png"))
     grey(seated).save(os.path.join(PROOF, "seated-baked-on-grey.jpg"), quality=90)
     # breathing ON 48f + OFF check frame
-    frames_dir = "/tmp/baked-seated-3q-frames"; shutil.rmtree(frames_dir, ignore_errors=True)
+    frames_dir = os.path.join(PROOF, ".frames-tmp"); shutil.rmtree(frames_dir, ignore_errors=True)
     os.makedirs(frames_dir)
     for f in range(48):
         pose, bob = breathing_pose(f, on=True)
@@ -307,19 +407,18 @@ def main():
     pose_on, bob12 = breathing_pose(12, on=True)
     grey(render(pose_on, torso_dy=bob12)).save(os.path.join(PROOF, "breathing-on-frame12.jpg"), quality=90)
     # stand straight + sit-to-stand 72f (hold seated 12, rise 48, hold stand 12)
-    spose, _ = stand_pose(1.0)
-    stand = render(spose, cape_dy=-190, seated_pin=False)
+    stand = render_fk(1.0)
     grey(stand).save(os.path.join(PROOF, "stand-straight.jpg"), quality=90)
     stand.save(os.path.join(PROOF, "stand-straight.png"))
     for f in range(72):
         t = 0 if f < 12 else 1 if f >= 60 else (f-12)/48.0
-        p, s = stand_pose(t)
-        grey(render(p, cape_dy=round(-190*s/10)*10, seated_pin=(t == 0))).resize((700, 800)).save(f"{frames_dir}/s{f:03d}.png")
+        grey(render_fk(t,scale=0.5)).save(f"{frames_dir}/s{f:03d}.png")
     for name, pat in [("breathing-idle-toggle-on.mp4", "b%03d.png"),
                       ("sit-to-stand-straight.mp4", "s%03d.png")]:
         subprocess.check_call(["ffmpeg", "-y", "-v", "error", "-framerate", "24",
                                "-i", f"{frames_dir}/{pat}", "-c:v", "libx264",
                                "-pix_fmt", "yuv420p", os.path.join(PROOF, name)])
+    shutil.rmtree(frames_dir, ignore_errors=True)
     # contact sheet: seated / breathing on / stand (no burned labels)
     imgs = [grey(seated), grey(render(pose_on, torso_dy=bob12)), grey(stand)]
     sheet = Image.new("RGB", (1050, 800), (126, 126, 126))
@@ -332,6 +431,34 @@ def main():
     hip_sheet.paste(grey(seated).crop((350, 600, 850, 1100)), (0, 0))
     hip_sheet.paste(grey(stand).crop((350, 600, 850, 1100)), (500, 0))
     hip_sheet.save(os.path.join(PROOF, "hip-pivot-lock-closeup.jpg"), quality=92)
+    # closeups EVERY joint seated|stand around baked anchors (no labels burned;
+    # order in BAKE-AUDIT doc): neck,shoulderL/R,elbowL/R,wristL/R,waist,
+    # hipL/R,kneeL/R,cape collar
+    _,_,mats1=render_fk(1.0,return_layers=True)
+    parent_of={"neck":"torso","shoulderL":"torso","shoulderR":"torso","elbowL":"upperArmL",
+      "elbowR":"upperArmR","wristL":"forearmL","wristR":"forearmR","waist":"torso",
+      "hipL":"pelvis","hipR":"pelvis","kneeL":"thighL","kneeR":"thighR","cape_collar":"torso"}
+    joints_order=list(JOINT_ANCHORS.keys())
+    sheet=Image.new("RGB",(4*360,4*150),(126,126,126))
+    for i,j in enumerate(joints_order):
+        ax,ay=JOINT_ANCHORS[j]
+        crop=grey(seated).crop((int(ax-90),int(ay-75),int(ax+90),int(ay+75))).resize((180,150))
+        wx,wy=anchor_world(mats1,j,parent_of[j])
+        crop2=grey(stand).crop((int(wx-90),int(wy-75),int(wx+90),int(wy+75))).resize((180,150))
+        x,y=(i%4)*360,(i//4)*150; sheet.paste(crop,(x,y)); sheet.paste(crop2,(x+180,y))
+    sheet.save(os.path.join(PROOF,"all-joints-closeups-seated-stand.jpg"),quality=92)
+    marked=grey(seated); md=ImageDraw.Draw(marked)
+    for j,(ax,ay) in JOINT_ANCHORS.items():
+        md.ellipse([ax-14,ay-14,ax+14,ay+14],outline=(255,0,0),width=4)
+        md.line([ax-22,ay,ax+22,ay],fill=(255,0,0),width=3)
+        md.line([ax,ay-22,ax,ay+22],fill=(255,0,0),width=3)
+    marked.save(os.path.join(PROOF,"joint-anchors-seated-marked.jpg"),quality=92)
+    json.dump({"joint_anchors_baked":JOINT_ANCHORS,"segment_fk":{k:list(v) for k,v in SEGMENTS.items()},
+               "mask_contact_audit_seated_px":mask_contact_audit(0.0),
+               "mask_contact_audit_stand_px":mask_contact_audit(1.0),
+               "closeup_order":joints_order,
+               "signature":"— Muse Cape (bake audit all joints lane)"},
+              open(os.path.join(PROOF,"all-joints-bake-audit.json"),"w"),indent=1)
     json.dump({"hip_pivot_lock": HIP_LOCK, "audit_max_gap_px": round(hip_gap_audit(), 4),
                "sweep": "sit->stand t=0..1, 101 steps",
                "joint_gap_audit_max_px": joint_gap_audit(),

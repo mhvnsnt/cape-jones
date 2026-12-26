@@ -935,12 +935,204 @@
    "kneeL-shin/ankleL rigid": 0.0,
    "kneeR-shin/ankleR rigid": 0.0
   },
+  "joint_anchors_baked_seated_world": {
+   "neck": [
+    700,
+    392
+   ],
+   "shoulderL": [
+    548,
+    428
+   ],
+   "shoulderR": [
+    852,
+    448
+   ],
+   "elbowL": [
+    496.5,
+    611.5
+   ],
+   "elbowR": [
+    806.5,
+    641.5
+   ],
+   "wristL": [
+    566,
+    752
+   ],
+   "wristR": [
+    662,
+    786
+   ],
+   "waist": [
+    678,
+    682
+   ],
+   "hipL": [
+    542,
+    732
+   ],
+   "hipR": [
+    706,
+    756
+   ],
+   "kneeL": [
+    417,
+    932
+   ],
+   "kneeR": [
+    597,
+    997
+   ],
+   "cape_collar": [
+    700,
+    400
+   ]
+  },
+  "segment_fk": {
+   "torso": {
+    "parent": null,
+    "joint_anchor": null,
+    "stand_rel_rot_deg": 0
+   },
+   "neck": {
+    "parent": "torso",
+    "joint_anchor": "neck",
+    "stand_rel_rot_deg": 0
+   },
+   "head": {
+    "parent": "neck",
+    "joint_anchor": "neck",
+    "stand_rel_rot_deg": 0
+   },
+   "cape": {
+    "parent": "torso",
+    "joint_anchor": "cape_collar",
+    "stand_rel_rot_deg": 0
+   },
+   "upperArmL": {
+    "parent": "torso",
+    "joint_anchor": "shoulderL",
+    "stand_rel_rot_deg": -8
+   },
+   "elbowCapL": {
+    "parent": "upperArmL",
+    "joint_anchor": "elbowL",
+    "stand_rel_rot_deg": 0
+   },
+   "forearmL": {
+    "parent": "upperArmL",
+    "joint_anchor": "elbowL",
+    "stand_rel_rot_deg": 23
+   },
+   "handL": {
+    "parent": "forearmL",
+    "joint_anchor": "wristL",
+    "stand_rel_rot_deg": 31
+   },
+   "upperArmR": {
+    "parent": "torso",
+    "joint_anchor": "shoulderR",
+    "stand_rel_rot_deg": -12
+   },
+   "elbowCapR": {
+    "parent": "upperArmR",
+    "joint_anchor": "elbowR",
+    "stand_rel_rot_deg": 0
+   },
+   "forearmR": {
+    "parent": "upperArmR",
+    "joint_anchor": "elbowR",
+    "stand_rel_rot_deg": -33
+   },
+   "handR": {
+    "parent": "forearmR",
+    "joint_anchor": "wristR",
+    "stand_rel_rot_deg": -25
+   },
+   "pelvis": {
+    "parent": "torso",
+    "joint_anchor": "waist",
+    "stand_rel_rot_deg": 0
+   },
+   "thighL": {
+    "parent": "pelvis",
+    "joint_anchor": "hipL",
+    "stand_rel_rot_deg": -35
+   },
+   "kneeL": {
+    "parent": "thighL",
+    "joint_anchor": "kneeL",
+    "stand_rel_rot_deg": 0
+   },
+   "shinL": {
+    "parent": "thighL",
+    "joint_anchor": "kneeL",
+    "stand_rel_rot_deg": 35
+   },
+   "thighR": {
+    "parent": "pelvis",
+    "joint_anchor": "hipR",
+    "stand_rel_rot_deg": -30
+   },
+   "kneeR": {
+    "parent": "thighR",
+    "joint_anchor": "kneeR",
+    "stand_rel_rot_deg": 0
+   },
+   "shinR": {
+    "parent": "thighR",
+    "joint_anchor": "kneeR",
+    "stand_rel_rot_deg": 40
+   }
+  },
+  "audit_correction": "pivot-offset audit below is tautological and SUPERSEDED; anatomical anchor FK + alpha-mask contact audit is the bake lock",
+  "mask_contact_audit_stand_px": {
+   "neck-torso": 0.0,
+   "head-neck": 0.0,
+   "shoulderL": 0.0,
+   "shoulderR": 0.0,
+   "elbowL ball-upper": 0.0,
+   "elbowL forearm": 0.0,
+   "elbowR ball-upper": 0.0,
+   "elbowR forearm": 0.0,
+   "wristL": 0.0,
+   "wristR": 0.0,
+   "waist-pelvis": 0.0,
+   "hipL": 0.0,
+   "hipR": 0.0,
+   "kneeL ball-thigh": 0.0,
+   "kneeL shin": 0.0,
+   "kneeR ball-thigh": 0.0,
+   "kneeR shin": 0.0,
+   "cape collar-torso": 0.0
+  },
+  "mask_contact_audit_seated_px": {
+   "neck-torso": 0.0,
+   "head-neck": 0.0,
+   "shoulderL": 0.0,
+   "shoulderR": 0.0,
+   "elbowL ball-upper": 0.0,
+   "elbowL forearm": 0.0,
+   "elbowR ball-upper": 0.0,
+   "elbowR forearm": 0.0,
+   "wristL": 0.0,
+   "wristR": 0.0,
+   "waist-pelvis": 0.0,
+   "hipL": 0.0,
+   "hipR": 0.0,
+   "kneeL ball-thigh": 0.0,
+   "kneeL shin": 0.0,
+   "kneeR ball-thigh": 0.0,
+   "kneeR shin": 0.0,
+   "cape collar-torso": 0.0
+  },
   "joint_audit_rule": "every connection wrist-forearm-elbow ball-upper-shoulder-torso, hip-thigh-knee ball-shin-ankle rigid in shin_boot, neck-head, waist-pelvis; FK-derived child pivots, t=0..1 101 steps"
  },
  "runtime": {
   "breathing_idle": "toggle on/off; params baked above, switch runtime",
   "pose": "per-piece (dx,dy,drot) offsets from baked seated base",
-  "stand": "FK stand rotations STAND_ROT, translations derived parent-child; candidate, verdict owed",
+  "stand": "anchor FK: segments rotate about baked JOINT_ANCHORS, children inherit; candidate, verdict owed",
   "cape_pin": "seated_pin true seated, false standing (whole cape moves)"
  },
  "regression_gate": "gate_baked_seated_3q_rig.py: hashes, blocklist, placements vs V6 constants, seated render diff vs approved V6 pose, preset on/off diff, FLA entries",
