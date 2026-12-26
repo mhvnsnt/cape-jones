@@ -34,6 +34,8 @@ addEventListener('keydown', (e) => {
 addEventListener('keyup', (e) => held.delete(e.key.toLowerCase()));
 const axis = (a, b) => (held.has(a[0]) || held.has(a[1]) ? 1 : 0) - (held.has(b[0]) || held.has(b[1]) ? 1 : 0);
 const pressed = () => { const p = held.has(' ') || held.has('e'); if (p) { held.delete(' '); held.delete('e'); } return p; };
+// Wave 2: K saves the slot, L loads it (room/light/presses/hour).
+const slotKey = (k) => { const p = held.has(k); if (p) held.delete(k); return p; };
 const paint = (c) => { swatch.style.background = c; swatch.style.color = c; };
 
 if (view === '2d') {
@@ -79,6 +81,7 @@ if (view === '2d') {
   renderer.setAnimationLoop((now) => {
     const dt = Math.min(0.05, (now - last) / 1000); last = now;
     game.input({ move: readMove(), press: pressed() });
+    game.input({ save: slotKey('k'), load: slotKey('l') });
     game.step(dt);
     cam.update(dt);
     paint(world.state.show.remote.getStyle());

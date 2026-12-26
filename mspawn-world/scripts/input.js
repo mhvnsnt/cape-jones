@@ -4,4 +4,7 @@ export function onInput(ctx, ev) {
   const i = ctx.world.state.input;
   if (ev.move) { i.move.x = ev.move.x; i.move.z = ev.move.z; }
   if (ev.press) i.press = true;
+  // Wave 2 save/load slot (K/L in index.html); no-op where unwired (2D view).
+  if (ev.save) ctx.world.saveGame?.();
+  if (ev.load) ctx.world.loadGame?.();
 }
