@@ -1,0 +1,260 @@
+{
+ "name": "cape-jones-back-3q-rig",
+ "status": "CANDIDATE verdict owed NOT locked NOT owner-approved",
+ "law": "GOLDEN-RIG-METHOD-LAW drawn separate pieces, no partition/square/band/crossfade/computed assembly",
+ "reference": "approved back ff00ea81 + seated 3Q 9aeab9a0 + 360 keys; pieces assets/drawn-pieces-8dir/3qBR drawn separate, contamination component removed + magenta fringe despill flagged",
+ "canvas": [
+  900,
+  1400
+ ],
+ "placements": {
+  "leg_far": [
+   330,
+   700,
+   1.25,
+   1.25,
+   0
+  ],
+  "arm_far": [
+   200,
+   330,
+   1.2,
+   1.2,
+   0
+  ],
+  "hand_far": [
+   205,
+   695,
+   1.1,
+   1.1,
+   0
+  ],
+  "pelvis": [
+   320,
+   610,
+   1.5,
+   1.5,
+   0
+  ],
+  "torso": [
+   295,
+   235,
+   1.55,
+   1.55,
+   0
+  ],
+  "leg_near": [
+   475,
+   715,
+   1.32,
+   1.32,
+   0
+  ],
+  "cape": [
+   175,
+   225,
+   1.75,
+   1.68,
+   0
+  ],
+  "head_cowl": [
+   385,
+   55,
+   1.35,
+   1.35,
+   0
+  ],
+  "arm_near": [
+   555,
+   265,
+   1.35,
+   1.35,
+   0
+  ],
+  "hand_near": [
+   615,
+   720,
+   1.15,
+   1.15,
+   0
+  ],
+  "boots": [
+   340,
+   1175,
+   0.95,
+   0.95,
+   0
+  ]
+ },
+ "layer_order_back_to_front": [
+  "leg_far",
+  "arm_far",
+  "hand_far",
+  "pelvis",
+  "torso",
+  "leg_near",
+  "cape",
+  "head_cowl",
+  "arm_near",
+  "hand_near",
+  "boots"
+ ],
+ "joints": {
+  "neck": [
+   470,
+   260
+  ],
+  "shoulder_near": [
+   625,
+   305
+  ],
+  "elbow_near": [
+   645,
+   505
+  ],
+  "wrist_near": [
+   635,
+   745
+  ],
+  "shoulder_far": [
+   275,
+   335
+  ],
+  "elbow_far": [
+   255,
+   500
+  ],
+  "wrist_far": [
+   260,
+   705
+  ],
+  "waist": [
+   465,
+   665
+  ],
+  "hip_near": [
+   540,
+   770
+  ],
+  "knee_near": [
+   545,
+   1010
+  ],
+  "hip_far": [
+   405,
+   765
+  ],
+  "knee_far": [
+   400,
+   990
+  ],
+  "cape_top": [
+   465,
+   250
+  ]
+ },
+ "defects": [
+  "far arm pointed top, far hand hidden behind cape",
+  "near thigh top square-ish",
+  "boots pair piece not separate swaps",
+  "arm pieces fused upper+forearm elbow ball, no separate elbow split",
+  "leg pieces fused thigh+shin knee ball",
+  "generation redraw blocked Dec26, reused drawn 3qBR pieces"
+ ],
+ "signature": "\u2014 Muse Cape (back 3Q rig lane)",
+ "pieces": {
+  "leg_far": {
+   "file": "assets/back-3q-rig/pieces/leg_far.png",
+   "sha256": "a5b2c173507905d0cbd2997ab895c87ca6ca225103530d120d6319febc401fd9",
+   "size": [
+    100,
+    406
+   ]
+  },
+  "arm_far": {
+   "file": "assets/back-3q-rig/pieces/arm_far.png",
+   "sha256": "03bc92fb2a315491b7b29f756ea1a9290ac356b1227376d23c38343b8471a532",
+   "size": [
+    94,
+    309
+   ]
+  },
+  "hand_far": {
+   "file": "assets/back-3q-rig/pieces/hand_far.png",
+   "sha256": "4098e96fd6708bd12e7de0753fbeed144232b591c28fac902317bfadbebf4158",
+   "size": [
+    92,
+    104
+   ]
+  },
+  "pelvis": {
+   "file": "assets/back-3q-rig/pieces/pelvis.png",
+   "sha256": "a9724cfb3f4f8380612828740a1a217d599a6382dbc62f9bd8eac6793a7002e9",
+   "size": [
+    169,
+    157
+   ]
+  },
+  "torso": {
+   "file": "assets/back-3q-rig/pieces/torso.png",
+   "sha256": "6e9a34ab27ac72c12fed7d800eec5509e697c8695a9c933094252cc5c0afa8ee",
+   "size": [
+    190,
+    279
+   ]
+  },
+  "leg_near": {
+   "file": "assets/back-3q-rig/pieces/leg_near.png",
+   "sha256": "858cac3a90fdb25f0d54329e75657c12d617149493cfa5837f0a397d2e3f05c4",
+   "size": [
+    116,
+    425
+   ]
+  },
+  "cape": {
+   "file": "assets/back-3q-rig/pieces/cape.png",
+   "sha256": "2daec178303fcfb0461dc4b5b054a33b7e95d418c51ba5e40848a2d27ef2fe91",
+   "size": [
+    239,
+    490
+   ]
+  },
+  "head_cowl": {
+   "file": "assets/back-3q-rig/pieces/head_cowl.png",
+   "sha256": "14061e32c4a96fd33f83ad56bde8e0e45bcf6713fdc6e01c118705ce136717c2",
+   "size": [
+    112,
+    144
+   ]
+  },
+  "arm_near": {
+   "file": "assets/back-3q-rig/pieces/arm_near.png",
+   "sha256": "ad71fe2150e61f2f6d3ae6d30a522a27799aabdcfbc60f52044ff607f99f6ccf",
+   "size": [
+    123,
+    347
+   ]
+  },
+  "hand_near": {
+   "file": "assets/back-3q-rig/pieces/hand_near.png",
+   "sha256": "9515d9a1bc94730be7c641a06b18cec40f54d1fe9709b8ca9b630732b2d9c112",
+   "size": [
+    94,
+    117
+   ]
+  },
+  "boots": {
+   "file": "assets/back-3q-rig/pieces/boots.png",
+   "sha256": "9c9c58b61b2edfe1fbd0023c7551de2b19671a35fef7e3c2d162483a6a0d31e8",
+   "size": [
+    232,
+    168
+   ]
+  }
+ },
+ "gate": {
+  "blocklisted": [],
+  "pieces": 11,
+  "clean_alpha_corners": true
+ }
+}
