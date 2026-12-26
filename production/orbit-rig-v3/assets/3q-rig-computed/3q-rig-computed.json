@@ -1,0 +1,183 @@
+{
+ "name": "cape-jones-3q-rig-computed",
+ "version": "2026-12-25",
+ "status": "CANDIDATE verdict owed NOT baked",
+ "method": "front baked (1100x1500 scale.95) normalized to 800x1200, averaged t=0.5 with baked side skeleton; far shoulder/hip pulled toward centre for 3Q depth",
+ "front_joints_norm": {
+  "shoulder_L": [
+   313,
+   356
+  ],
+  "shoulder_R": [
+   487,
+   356
+  ],
+  "hip_L": [
+   342,
+   592
+  ],
+  "hip_R": [
+   447,
+   592
+  ]
+ },
+ "side_joints": {
+  "shoulder_near": [
+   400,
+   300
+  ],
+  "shoulder_far": [
+   365,
+   305
+  ],
+  "hip_near": [
+   412,
+   648
+  ],
+  "hip_far": [
+   402,
+   650
+  ],
+  "waist": [
+   428,
+   579.4
+  ],
+  "neck": [
+   415,
+   255
+  ]
+ },
+ "computed_skeleton": {
+  "neck": [
+   408,
+   294
+  ],
+  "shoulder_near": [
+   444,
+   328
+  ],
+  "shoulder_far": [
+   325,
+   330
+  ],
+  "waist": [
+   414,
+   558
+  ],
+  "hip_near": [
+   430,
+   620
+  ],
+  "hip_far": [
+   358,
+   621
+  ],
+  "cape_top": [
+   411,
+   285
+  ],
+  "torso_top": [
+   405,
+   294
+  ],
+  "head_centre": [
+   415,
+   180
+  ]
+ },
+ "target_heights": {
+  "cape": 610,
+  "head": 205,
+  "collar": 105,
+  "torso": 305,
+  "pelvis": 155,
+  "arm_near": 385,
+  "arm_far": 365,
+  "hand_near": 92,
+  "hand_far": 88,
+  "leg_near": 505,
+  "leg_far": 485
+ },
+ "layer_order_back_to_front": [
+  "arm_far+hand_far",
+  "leg_far",
+  "cape",
+  "pelvis",
+  "leg_near",
+  "torso",
+  "collar",
+  "head",
+  "arm_near+hand_near"
+ ],
+ "pieces": {
+  "cape": {
+   "source": "assets/drawn-pieces-8dir/3qR/cape.png",
+   "sha256": "c3a83d9e7490cd0c3a4fe09d244c63596edf8388958b603a4cf6871cd9bfffcd",
+   "blocklisted": false
+  },
+  "head": {
+   "source": "master/baked-rig/pieces/Head_Front.png",
+   "sha256": "071b0dc7ad9b2cb2ea14f0c5b74ee3f57e3b8ccebe3b9ac40052630e3fe47353",
+   "blocklisted": false
+  },
+  "collar": {
+   "source": "master/baked-rig/pieces/Cape_Collar.png",
+   "sha256": "961ac88186186c1dd2dccddecb61e2aecaea00c99a849cfda4a31f99fce84946",
+   "blocklisted": false
+  },
+  "torso": {
+   "source": "assets/drawn-pieces-8dir/3qR/torso.png",
+   "sha256": "9e6fecf28ac8fceab79d1ef303a25d1809f135503ea4f1ffc309a8c201b4ce90",
+   "blocklisted": false
+  },
+  "pelvis": {
+   "source": "assets/drawn-pieces-8dir/3qR/pelvis.png",
+   "sha256": "e31a36e90410c48b388815a22362ba55d9c048c6de70a48d88edc6e9ce384cb1",
+   "blocklisted": false
+  },
+  "arm_near": {
+   "source": "assets/drawn-pieces-8dir/3qR/arm_near.png",
+   "sha256": "598a360ae58b149a0bb60676ebdfed2514b08fe9bad2a69c1ad667cc1fbf7de1",
+   "blocklisted": false
+  },
+  "arm_far": {
+   "source": "assets/drawn-pieces-8dir/3qR/arm_far.png",
+   "sha256": "2bb8a826b9851926490c4f7087c9597d13ee31f2acb34202168f0165a870348f",
+   "blocklisted": false
+  },
+  "hand_near": {
+   "source": "assets/drawn-pieces-8dir/3qR/hand_near.png",
+   "sha256": "686226901b93ab48084d29349a311e40b1cf30be849e8510ee2cbe7a177a78ba",
+   "blocklisted": false
+  },
+  "hand_far": {
+   "source": "assets/drawn-pieces-8dir/3qR/hand_far.png",
+   "sha256": "ca6fa7493e625ed3313a238c289491d564652bd0b1886bb2a56f06fd9206a80a",
+   "blocklisted": false
+  },
+  "leg_near": {
+   "source": "assets/drawn-pieces-8dir/3qR/leg_near.png",
+   "sha256": "897100eba4604e315fa3b0c62ca0f9692c18ffece85134d838bcc755a8a84ec1",
+   "blocklisted": false
+  },
+  "leg_far": {
+   "source": "assets/drawn-pieces-8dir/3qR/leg_far.png",
+   "sha256": "91e0a0c53c3a787ef88538a51e1dd3fdb194b6e3319dd56dfd4562767dee6c47",
+   "blocklisted": false
+  }
+ },
+ "excluded": {
+  "boots_3qR": "duplicate tiny boots, legs already include feet",
+  "head_cowl_3qR": "pupils baked + mask hole, violates no-pupils default; front baked head reused interim",
+  "eyes_face_3qR": "not needed with front head"
+ },
+ "defects": [
+  "head front-facing interim, true 3Q head piece missing/redraw owed",
+  "whole arm/leg pieces: shoulder/hip rotation only, elbow/knee split owed",
+  "far arm mostly occluded",
+  "cape cropped left edge in neutral",
+  "knee-cap ovals read large"
+ ],
+ "mirror_rule": "exact flip x=800-x",
+ "signature": "\u2014 Muse Cape (3Q compute lane)"
+}
