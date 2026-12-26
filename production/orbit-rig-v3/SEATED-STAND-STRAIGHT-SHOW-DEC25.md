@@ -1,0 +1,22 @@
+# Seated 3Q — standing straight only (owner positioning)
+
+Owner 2026-12-25 23:17 CST: stand him up straight, show just standing
+straight so owner can position legs/pivots standing. No other pose.
+
+- Rig: seated 3Q rig-34 V6 baked anchor FK, t=1.0 standing straight neutral.
+- Clean: `proof/baked-seated-3q-rig/standing-straight-neutral.jpg` (+ .png alpha)
+- Joint anchors overlay (red crosses, no burned labels):
+  `proof/baked-seated-3q-rig/joint-anchors-standing-straight-marked.jpg`
+- Coordinates: `proof/baked-seated-3q-rig/standing-straight-joint-anchors.json`
+  canvas 1400×1600 px. Standing anchors: neck (700,202), shoulderL (548,238),
+  shoulderR (852,258), elbowL (522.5,426.9), elbowR (847.7,456.7),
+  wristL (553.3,580.6), wristR (847.7,661.1), waist (678,492),
+  hipL (542,542), hipR (706,566), kneeL (554.3,777.5), kneeR (732.1,829.2),
+  cape_collar (700,210).
+- Alpha-mask contact audit standing: 0.0px all 18 connections.
+- Honest defects unchanged: chair-bent thigh art rotated straight, pelvis
+  briefs visible, cape ends at knees standing, knee balls prominent,
+  ankle rigid in shin_boot. Standing NOT owner-approved — verdict/positioning
+  owner's.
+
+— Muse Cape (seated stand straight show lane)
