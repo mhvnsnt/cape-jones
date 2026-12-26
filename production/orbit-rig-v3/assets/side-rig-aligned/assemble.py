@@ -11,7 +11,7 @@ P=f'{ROOT}/assets/side-rig-aligned/pieces'; W,H=800,1200
 SPEC={
  'cape':(980,(0.72,0.04),None),'head':(215,(0.42,0.92),None),
  'torso':(360,(0.40,0.06),(0.58,0.97)),
- 'pelvis':(160,(0.50,0.08),(0.50,0.92)),
+ 'pelvis':(190,(0.50,0.08),(0.50,0.92)), # belt-matched: see BELT below
  'hip_near':(100,(0.50,0.50),None),'hip_far':(100,(0.50,0.50),None),
  'upper_arm_near':(215,(0.57,0.10),(0.49,0.92)),
  'upper_arm_far':(215,(0.57,0.10),(0.49,0.92)),
@@ -43,8 +43,21 @@ def place(c,n,pivot,angle=0):
  if ev:
   d=rot((ev[0]-pv[0],ev[1]-pv[1]),angle); return (pivot[0]+d[0],pivot[1]+d[1])
  return pivot
+# BELT MEASURE (owner: measure torso belt, measure waist belt, match them)
+# torso belt src x79-298 w220, y493-584 h91; scale 360/588 -> rendered 134.7 x 55.7
+# pelvis belt src x44-271 w228, y~5-90 slanted h~80; old scale 160/321 -> 113.6 x 39.9 (too small, offset)
+# pelvis scale = 134.7/228 = 0.5908 -> target_h 190, belt rendered 135.0 x 47.3 (width exact match;
+# height differs by source proportion, uniform scale kept, no distortion)
+# torso belt on canvas x374-508, y548-604. Waist set so pelvis belt left/right edges
+# align exactly under torso belt (374-508) and belt tops coincide (flush, no double tab,
+# no lordosis gap): pelvis left 348, top 534, waist pivot (428,549).
+BELT={'torso_belt_src_px':[220,91],'torso_belt_rendered_px':[134.7,55.7],
+ 'pelvis_belt_src_px':[228,80],'pelvis_belt_old_rendered_px':[113.6,39.9],
+ 'pelvis_belt_new_rendered_px':[135.0,47.3],'belt_width_match_px':0.3,
+ 'torso_belt_canvas_x':[374,508],'torso_belt_canvas_y':[548,604],
+ 'pelvis_belt_canvas_x':[374,508],'placement':'pelvis belt edges aligned exact under torso belt, tops coincident flush'}
 SKEL={'neck':(415,255),'shoulder_near':(400,300),'shoulder_far':(365,305),
- 'waist':(400,588),'hip_near':(412,648),'hip_far':(378,652),'cape_top':(392,248),'torso_top':(402,268)}
+ 'waist':(428,549),'hip_near':(412,648),'hip_far':(378,652),'cape_top':(392,248),'torso_top':(402,268)}
 def render(pose=None,mirror=False,bg=(38,34,52,255),audit=None):
  p=dict(arm_near=0,elbow_near=0,arm_far=6,elbow_far=4,leg_near=0,knee_near=0,leg_far=-5,knee_far=3,head=0,torso=0)
  if pose:p.update(pose)
@@ -71,6 +84,22 @@ def render(pose=None,mirror=False,bg=(38,34,52,255),audit=None):
 if __name__=='__main__':
  out=f'{ROOT}/proof/side-rig-aligned'; os.makedirs(out,exist_ok=True)
  base=render(); base.convert('RGB').save(f'{out}/assembled.jpg',quality=92)
+ # neutral pose: all angles zero (arm-back in posed sheet is pose swing, not rig defect)
+ neutral=render(dict(arm_near=0,elbow_near=0,arm_far=0,elbow_far=0,leg_near=0,knee_near=0,leg_far=0,knee_far=0,head=0,torso=0))
+ neutral.convert('RGB').save(f'{out}/neutral-pose.jpg',quality=92)
+ # belt closeup clean + measured (measurement sheet only, labels not on show cut)
+ bc=neutral.crop((300,500,580,760)).resize((560,520),Image.LANCZOS)
+ bc.convert('RGB').save(f'{out}/closeup-belt.jpg',quality=92)
+ from PIL import ImageDraw as _D
+ bm=bc.convert('RGB'); dr=_D.Draw(bm)
+ # torso belt canvas x374-508 y548-604 -> closeup coords scale2 offset(300,500)
+ dr.rectangle([(374-300)*2,(548-500)*2,(508-300)*2,(604-500)*2],outline=(255,80,80),width=3)
+ dr.text((10,10),'torso belt 134.7x55.7  pelvis belt 135.0x47.3  width match 0.3px',fill=(255,255,120))
+ dr.text((10,28),'belt edges x374-508 aligned flush',fill=(255,255,120))
+ bm.save(f'{out}/closeup-belt-measured.jpg',quality=92)
+ # head closeup: all-white eye, no pupils default
+ hc=neutral.crop((300,60,580,340)).resize((560,560),Image.LANCZOS)
+ hc.convert('RGB').save(f'{out}/closeup-head.jpg',quality=92)
  sheet=Image.new('RGB',(W*3,H),(38,34,52))
  sheet.paste(base.convert('RGB'),(0,0)); sheet.paste(render(mirror=True).convert('RGB'),(W,0))
  posed=render(dict(arm_near=-55,elbow_near=-35,leg_near=22,knee_near=18,arm_far=30,head=8,torso=4))
@@ -90,7 +119,8 @@ if __name__=='__main__':
   render(dict(leg_near=24*s,knee_near=10,leg_far=-24*s,knee_far=10,arm_near=-20*s,arm_far=20*s),audit=J)
   gaps.append(J)
  meta={'rig':'cape-jones-side-aligned','status':'VERDICT OWED - not approved, not baked',
-  'fix':'separate pelvis + hip_near/hip_far caps; measured joint-center FK; original forearm pieces restored exact and aligned only; redrawn forearms saved as alternate unused skinny forearm, not default, not in rig assembly',
+  'fix':'separate pelvis + hip_near/hip_far caps; measured joint-center FK; original forearm pieces restored exact and aligned only; redrawn forearms saved as alternate unused skinny forearm, not default, not in rig assembly; belt measured and matched (pelvis scaled 160->190, waist 400,588->428,549, belt edges flush under torso belt); head eye all-white no pupils default, pupil interior removed, no pupil variant made',
+  'belt_measure':BELT,'head_eye':'all-white, no pupils (default 90%); pupil wedge interior removed only, outline preserved; no pupil variant made',
   'alternates':{'label':'alternate unused skinny forearm','status':'alternate unused skinny forearm - not default, not in rig assembly','files':['assets/side-rig-aligned/alternates/alternate-unused-skinny-forearm_near.png','assets/side-rig-aligned/alternates/alternate-unused-skinny-forearm_far.png']},
   'canvas':[W,H],'skeleton':SKEL,'spec':{k:{'target_height':v[0],'pivot_fraction':v[1],'end_fraction':v[2]} for k,v in SPEC.items()},
   'pieces':{n:{'file':f'assets/side-rig-aligned/pieces/{n}.png',

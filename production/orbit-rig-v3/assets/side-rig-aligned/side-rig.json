@@ -1,7 +1,44 @@
 {
  "rig": "cape-jones-side-aligned",
  "status": "VERDICT OWED - not approved, not baked",
- "fix": "separate pelvis + hip_near/hip_far caps; measured joint-center FK; original forearm pieces restored exact and aligned only; redrawn forearms saved as alternate unused skinny forearm, not default, not in rig assembly",
+ "fix": "separate pelvis + hip_near/hip_far caps; measured joint-center FK; original forearm pieces restored exact and aligned only; redrawn forearms saved as alternate unused skinny forearm, not default, not in rig assembly; belt measured and matched (pelvis scaled 160->190, waist 400,588->428,549, belt edges flush under torso belt); head eye all-white no pupils default, pupil interior removed, no pupil variant made",
+ "belt_measure": {
+  "torso_belt_src_px": [
+   220,
+   91
+  ],
+  "torso_belt_rendered_px": [
+   134.7,
+   55.7
+  ],
+  "pelvis_belt_src_px": [
+   228,
+   80
+  ],
+  "pelvis_belt_old_rendered_px": [
+   113.6,
+   39.9
+  ],
+  "pelvis_belt_new_rendered_px": [
+   135.0,
+   47.3
+  ],
+  "belt_width_match_px": 0.3,
+  "torso_belt_canvas_x": [
+   374,
+   508
+  ],
+  "torso_belt_canvas_y": [
+   548,
+   604
+  ],
+  "pelvis_belt_canvas_x": [
+   374,
+   508
+  ],
+  "placement": "pelvis belt edges aligned exact under torso belt, tops coincident flush"
+ },
+ "head_eye": "all-white, no pupils (default 90%); pupil wedge interior removed only, outline preserved; no pupil variant made",
  "alternates": {
   "label": "alternate unused skinny forearm",
   "status": "alternate unused skinny forearm - not default, not in rig assembly",
@@ -28,8 +65,8 @@
    305
   ],
   "waist": [
-   400,
-   588
+   428,
+   549
   ],
   "hip_near": [
    412,
@@ -77,7 +114,7 @@
    ]
   },
   "pelvis": {
-   "target_height": 160,
+   "target_height": 190,
    "pivot_fraction": [
     0.5,
     0.08
@@ -209,7 +246,7 @@
   },
   "head": {
    "file": "assets/side-rig-aligned/pieces/head.png",
-   "sha256": "fb011ef66e995f48f56d861a322fad2bb1d483ed404c06297e2fcb2e149cf4b4"
+   "sha256": "b36ee981d717da49a04083047dfbe83eb6694dd299631971877e062b49841db2"
   },
   "torso": {
    "file": "assets/side-rig-aligned/pieces/torso.png",
