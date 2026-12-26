@@ -1,7 +1,7 @@
 {
  "name": "cape-jones-back-rig-baked",
  "version": "2026-12-25",
- "status": "forearm-layer candidate verdict owed NOT owner-approved",
+ "status": "pelvis-scale candidate verdict owed NOT owner-approved",
  "base": "back-pack-base-20261101 Nov1 back fixed (close/incomplete: FK pivots/gates owed, cape hem hip)",
  "law": "GOLDEN-RIG-METHOD-LAW: existing drawn pieces byte-identical, no partition/square/band/crossfade, pivots exact connection",
  "compute": {
@@ -9,7 +9,7 @@
    800,
    1350
   ],
-  "method": "Owner forearm layer Dec25 on layer/spread 486cbaee: forearms to layer behind biceps/upper arms, biceps on top of forearms (was biceps behind forearm); all placements/joints/pieces exact. Prior layer/spread: calf/shin behind thigh in front cape, biceps in front torso/neck, head down 10px more (box y72.5->82.5), legs spread thighs+calves +10px space middle (5px/side, hip/knee joints+boxes moved outward, knee balls coincident). Prior: thigh+calf x1.25 lowered50, arms attached exact balls, cape down 100px more (box y170->270, cape_top 200->300) behind torso. Joints = measured ball/bottom connection centres.",
+  "method": "Owner pelvis/cape scale Dec25 on forearm layer 10d4403e: pelvis scale down 25% (owner said about 50% or about 25% - chose 25%, flagged for verdict, 50% not applied) centred x400 waist-anchored then up 25px (pelvis_top 595->570, box 274x228->206x171), thighs+calves up 25px with it (hip 762->737, knee 983->958, boxes -25y) NO leg scale down; cape scale EXACT unchanged owner follow-up: box 419x679 at (190.12,270), cape_top (400,300), hem ~949. Prior forearm layer: forearms to layer behind biceps/upper arms, biceps on top of forearms (was biceps behind forearm); all placements/joints/pieces exact. Prior layer/spread: calf/shin behind thigh in front cape, biceps in front torso/neck, head down 10px more (box y72.5->82.5), legs spread thighs+calves +10px space middle (5px/side, hip/knee joints+boxes moved outward, knee balls coincident). Prior: thigh+calf x1.25 lowered50, arms attached exact balls, cape down 100px more (box y170->270, cape_top 200->300) behind torso. Joints = measured ball/bottom connection centres.",
   "joints": {
    "waist": [
     400,
@@ -41,19 +41,23 @@
    ],
    "hip_L": [
     335,
-    762
+    737
    ],
    "hip_R": [
     446,
-    762
+    737
    ],
    "knee_L": [
     300,
-    983
+    958
    ],
    "knee_R": [
     460,
-    983
+    958
+   ],
+   "pelvis_top": [
+    400,
+    570
    ]
   },
   "layer_order_back_to_front": [
@@ -121,7 +125,7 @@
     ],
     "neutral_box": [
      252,
-     730,
+     705,
      130,
      272
     ],
@@ -151,7 +155,7 @@
     ],
     "neutral_box": [
      399,
-     730,
+     705,
      129,
      272
     ],
@@ -181,7 +185,7 @@
     ],
     "neutral_box": [
      235,
-     958,
+     933,
      128,
      339
     ],
@@ -211,7 +215,7 @@
     ],
     "neutral_box": [
      418,
-     958,
+     933,
      127,
      339
     ],
@@ -294,24 +298,24 @@
      160
     ],
     "nov_scale": 1.9,
-    "render_scale": 1.4249999999999998,
+    "render_scale": 1.0687499999999999,
     "render_size": [
-     274,
-     228
+     205,
+     171
     ],
     "neutral_box": [
-     263.3,
-     580.0,
-     274,
-     228
+     297.47,
+     558.75,
+     205,
+     171
     ],
-    "pivot_joint": "waist",
+    "pivot_joint": "pelvis_top",
     "pivot_fraction": [
-     0.4989,
+     0.5001,
      0.0658
     ],
     "registration_px": [
-     95.79,
+     96.03,
      10.53
     ]
    },
@@ -614,9 +618,9 @@
   "sweep": "101 poses torso/pelvis/arm/leg"
  },
  "defects": [
-  "primary cape contact-sheet-scale copy (native A08 Row4_1 not located Nov1), hem ends ~949 after cape down100 more",
+  "primary cape contact-sheet-scale copy (native A08 Row4_1 not located Nov1), hem ends ~949 cape scale exact unchanged",
   "belt fused pelvis, hand fused forearm, boot fused shin \u2014 separate swaps owed",
   "cape behind torso per Nov1 layer (back torso/pelvis visible), not over"
  ],
- "signature": "\u2014 Muse Cape (back forearm layer lane)"
+ "signature": "\u2014 Muse Cape (back pelvis cape scale lane)"
 }
