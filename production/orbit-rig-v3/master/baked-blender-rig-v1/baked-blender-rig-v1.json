@@ -1,0 +1,98 @@
+{
+ "rig": "Cape Jones Blender rig",
+ "version": "v1",
+ "label": "number one first approved Blender rig",
+ "status": "BAKED / APPROVED / DO NOT MESS WITH \u2014 any future change is a different version (v2+), never an edit to v1",
+ "owner_approval": "V, 2026-12-25: decent/alright, bake as number one first approved Blender rig, saved as-is not to be messed with, future change = different version",
+ "source_dir": "blender523-rig-fixed-20261101/",
+ "blend": "cape_jones_toon_blender523_FIXED.blend",
+ "blender_version": "5.2.3 LTS",
+ "built": "2026-11-01 (report 12:52 CST correction)",
+ "provenance": "Front rig of 4 complete rigs around 2026-11-01 (RIG-INVENTORY-NOV-DEC25.md). Refined/motion-snap dirs are separate later versions, not v1, untouched by this bake.",
+ "rig_facts": {
+  "peg_count": 17,
+  "drawing_count": 11,
+  "fk_chains": 6,
+  "gate": "PASS (gate-result.json, 12/12 checks)",
+  "parents_ok": true
+ },
+ "art_changed_by_bake": false,
+ "bake_method": "Hash-lock only: every source file sha256+bytes frozen below; proof renders are byte-identical copies of the rig's own Nov 1 renders. No Blender re-render (no Blender binary on VM), no art/piece/peg edits.",
+ "files": [
+  {
+   "path": "blender523-rig-fixed-20261101/BLENDER-RIG-FIXED-REPORT-20261101.md",
+   "bytes": 8308,
+   "sha256": "572f04ee9adb753bb928f1bf8f29330c910ec8a227ec879e76ba6c715a2e13ce"
+  },
+  {
+   "path": "blender523-rig-fixed-20261101/before-after-pose-crossed-chest-snap.png",
+   "bytes": 973836,
+   "sha256": "b2152299c8b935143f8f497a4050391fbb1b68fece85463aa6a2de04533dbf1d"
+  },
+  {
+   "path": "blender523-rig-fixed-20261101/before-after-pose-flex-obtuse.png",
+   "bytes": 961652,
+   "sha256": "a019ba07ad6e69baf3c1ed11c1e6dbba470f46a4f46aa505dd4d7bcaa4806a32"
+  },
+  {
+   "path": "blender523-rig-fixed-20261101/before-after-pose-rest.png",
+   "bytes": 964691,
+   "sha256": "8b57d1b345a8c14020adee281c948ff29d1cafa310c674454d209bd1769fc517"
+  },
+  {
+   "path": "blender523-rig-fixed-20261101/blender523-fixed-verify.json",
+   "bytes": 1490,
+   "sha256": "d50187b797ae10eec55e58e2c1a631698ccf851bb019bbb2c18efb2d18a99504"
+  },
+  {
+   "path": "blender523-rig-fixed-20261101/build_blender523_rig_fixed.py",
+   "bytes": 14758,
+   "sha256": "ab9fa557f2e6a80804282cb66849f5de5f48331cc40243aa68b249e207409485"
+  },
+  {
+   "path": "blender523-rig-fixed-20261101/cape_jones_toon_blender523_FIXED.blend",
+   "bytes": 114612,
+   "sha256": "920dfc6f5483e7c717402763cd69a688a60651b8e3cc5afd460849401bd4cd2a"
+  },
+  {
+   "path": "blender523-rig-fixed-20261101/gate-result.json",
+   "bytes": 535,
+   "sha256": "f8437ce8462dc15dc1e9e2b239296430c740aaab93c7fba931bbce4893e93687"
+  },
+  {
+   "path": "blender523-rig-fixed-20261101/pose-table.json",
+   "bytes": 894,
+   "sha256": "beea5f3acd2ec71f9d1f0d4922ab26f0914933d617167710a1dce3860918116e"
+  },
+  {
+   "path": "blender523-rig-fixed-20261101/renders/pose-crossed-chest-snap.png",
+   "bytes": 689962,
+   "sha256": "70dc5af8bc684ef95b2dfaa66720f8f6f6d86a4f940ba5824491b304079d27b9"
+  },
+  {
+   "path": "blender523-rig-fixed-20261101/renders/pose-flex-obtuse.png",
+   "bytes": 632183,
+   "sha256": "fafe890e92373bc1ea82e3cc2a2475808613524992287c2b0280fc10cd232c61"
+  },
+  {
+   "path": "blender523-rig-fixed-20261101/renders/pose-rest.png",
+   "bytes": 681446,
+   "sha256": "4a2d4451bc83e0a47e4a122d2d43e610e70ac7b1293b97c6adb998942f49d7d7"
+  },
+  {
+   "path": "blender523-rig-fixed-20261101/renders/test-blips.wav",
+   "bytes": 264678,
+   "sha256": "6daf31179f11a66cf0fbcc4d57ed62276f53f88c549068f645572b4cfaf13fd4"
+  },
+  {
+   "path": "blender523-rig-fixed-20261101/renders/toon-blender523-FIXED-test-clip-SFX.mp4",
+   "bytes": 86511,
+   "sha256": "14ef87bee5513057cfdd84de08deac6e0a5d8ec87c14c1dacab6637b713c56fa"
+  },
+  {
+   "path": "blender523-rig-fixed-20261101/renders/toon-blender523-FIXED-test-clip.mp4",
+   "bytes": 81230,
+   "sha256": "a3df8fa2c318fd4954952eced0f9a20da32b290bc080ae4ddedfa973f5114dbb"
+  }
+ ]
+}
