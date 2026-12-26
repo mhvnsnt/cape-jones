@@ -260,6 +260,12 @@ def _M_trans(dx,dy): return np.array([[1,0,dx],[0,1,dy],[0,0,1.0]])
 # so net shin rotation vs seated = thighR -30 + shinR 30 = 0 (no right
 # diagonal). Seated baked anchors unchanged; shift scales with stand s.
 STANDING_HIPR_SHIFT_PX = 15.0
+# Owner 2026-12-25 23:30 CST standing legs shift: left leg down 25px;
+# right leg left 15px (net x shift 0 vs pre-23:19, undoing +15) and down
+# 25px. Whole leg shifts: knee ball + shin inherit thigh transform, knee
+# pivot stays connected to shin. Seated baked anchors unchanged; shifts
+# scale with stand s (seated t=0 exact approved pose).
+STANDING_LEG_SHIFT_PX = {"thighL": (0.0, 25.0), "thighR": (0.0, 25.0)}
 def segment_transforms(t,scale=1.0):
     s=t*t*(3-2*t); out={}
     def build(pid):
@@ -267,7 +273,9 @@ def segment_transforms(t,scale=1.0):
         parent,joint,ang=SEGMENTS[pid]
         base=_M_trans(0,ROOT_RISE*s*scale) if parent is None else build(parent)
         out[pid]=base if joint is None else base @ _M_rot_about((JOINT_ANCHORS[joint][0]*scale,JOINT_ANCHORS[joint][1]*scale),ang*s)
-        if pid=="thighR": out[pid]=_M_trans(STANDING_HIPR_SHIFT_PX*s*scale,0) @ out[pid]
+        if pid in STANDING_LEG_SHIFT_PX:
+            dx,dy=STANDING_LEG_SHIFT_PX[pid]
+            out[pid]=_M_trans(dx*s*scale,dy*s*scale) @ out[pid]
         return out[pid]
     for pid in SEGMENTS: build(pid)
     return out,s
@@ -361,7 +369,14 @@ def main():
                 "direction": "outward right, right leg right side",
                 "shinR_rel_rot_deg": 30, "shinR_net_rot_deg": 0,
                 "rule": "kneeR ball + shinR inherit thighR; knee pivot connected to shin; seated anchors unchanged",
-                "layer": "thighR on top of pelvis (DEFS order)"},
+                "layer": "thighR on top of pelvis (DEFS order)",
+                "superseded_x_by_standing_legs_shift": "owner 23:30 right leg left 15px: net hipR x shift 0"},
+            "standing_legs_shift_owner_20261225": {
+                "thighL_shift_px_standing": list(STANDING_LEG_SHIFT_PX["thighL"]),
+                "thighR_shift_px_standing": list(STANDING_LEG_SHIFT_PX["thighR"]),
+                "owner_words": "left leg down 25px; right leg left 15px and down 25px",
+                "hipL_standing": [542.0, 567.0], "hipR_standing": [706.0, 591.0],
+                "rule": "whole legs shift; knee balls + shins inherit thigh transforms, knee pivots connected to shins; seated anchors unchanged; thighR layer on top of pelvis kept"},
             "joint_audit_rule": "every connection wrist-forearm-elbow ball-upper-"
                 "shoulder-torso, hip-thigh-knee ball-shin-ankle rigid in shin_boot, "
                 "neck-head, waist-pelvis; FK-derived child pivots, t=0..1 101 steps",
@@ -425,6 +440,30 @@ def main():
     stand = render_fk(1.0)
     grey(stand).save(os.path.join(PROOF, "stand-straight.jpg"), quality=90)
     stand.save(os.path.join(PROOF, "stand-straight.png"))
+    # standing straight neutral only (owner positioning) + anchors overlay/json
+    grey(stand).save(os.path.join(PROOF, "standing-straight-neutral.jpg"), quality=90)
+    stand.save(os.path.join(PROOF, "standing-straight-neutral.png"))
+    _,_,_m1 = render_fk(1.0, return_layers=True)
+    _parent = {"neck":"torso","shoulderL":"torso","shoulderR":"torso","elbowL":"upperArmL",
+      "elbowR":"upperArmR","wristL":"forearmL","wristR":"forearmR","waist":"torso",
+      "hipL":"thighL","hipR":"thighR","kneeL":"thighL","kneeR":"thighR","cape_collar":"torso"}
+    _standing = {j: [round(v,1) for v in anchor_world(_m1, j, _parent[j])] for j in JOINT_ANCHORS}
+    _marked = grey(stand); _md = ImageDraw.Draw(_marked)
+    for _ax,_ay in _standing.values():
+        _md.ellipse([_ax-14,_ay-14,_ax+14,_ay+14], outline=(255,0,0), width=4)
+        _md.line([_ax-22,_ay,_ax+22,_ay], fill=(255,0,0), width=3)
+        _md.line([_ax,_ay-22,_ax,_ay+22], fill=(255,0,0), width=3)
+    _marked.save(os.path.join(PROOF, "joint-anchors-standing-straight-marked.jpg"), quality=92)
+    json.dump({"pose": "standing straight neutral only, seated 3Q rig-34 V6 baked anchor FK t=1.0, owner standing legs shift 2026-12-25 23:30 CST",
+      "canvas": [W,H], "joint_anchors_standing_world_px": _standing,
+      "joint_anchors_baked_seated_world_px": {k:list(v) for k,v in JOINT_ANCHORS.items()},
+      "owner_standing_legs_shift": {"left_leg": "down 25px", "right_leg": "left 15px, down 25px",
+        "hipL_standing": _standing["hipL"], "hipR_standing": _standing["hipR"],
+        "kneeL_standing": _standing["kneeL"], "kneeR_standing": _standing["kneeR"],
+        "rule": "whole legs shift; knee balls + shins inherit thigh transforms, knee pivots connected; seated anchors unchanged"},
+      "mask_contact_audit_stand_px": mask_contact_audit(1.0),
+      "signature": "— Muse Cape (standing legs shift lane)"},
+      open(os.path.join(PROOF, "standing-straight-joint-anchors.json"), "w"), indent=1)
     for f in range(72):
         t = 0 if f < 12 else 1 if f >= 60 else (f-12)/48.0
         grey(render_fk(t,scale=0.5)).save(f"{frames_dir}/s{f:03d}.png")

@@ -77,37 +77,6 @@
      390
     ]
    },
-   "thighR": {
-    "file": "pieces/thighR.png",
-    "source_path": "cape-jones-rig/sitting-rig-34-20261101/pieces/thigh_bent_R.png",
-    "sha256": "018bbeadb0f8e1f86d239b5b43b21ac758598ffdb8b1b3d1bf3fe1c383dc3eca",
-    "source_size": [
-     168,
-     230
-    ],
-    "render_size": [
-     218,
-     299
-    ],
-    "pivot_fraction": [
-     0.5,
-     0
-    ],
-    "pivot_px_render": [
-     109.0,
-     0
-    ],
-    "seated_xy": [
-     590,
-     750
-    ],
-    "seated_rot_deg": 6,
-    "flip_x": false,
-    "pivot_world_seated": [
-     699.0,
-     750
-    ]
-   },
    "thighL": {
     "file": "pieces/thighL.png",
     "source_path": "cape-jones-rig/sitting-rig-34-20261101/pieces/thigh_bent_L.png",
@@ -199,6 +168,37 @@
     "pivot_world_seated": [
      674.0,
      740.5
+    ]
+   },
+   "thighR": {
+    "file": "pieces/thighR.png",
+    "source_path": "cape-jones-rig/sitting-rig-34-20261101/pieces/thigh_bent_R.png",
+    "sha256": "018bbeadb0f8e1f86d239b5b43b21ac758598ffdb8b1b3d1bf3fe1c383dc3eca",
+    "source_size": [
+     168,
+     230
+    ],
+    "render_size": [
+     218,
+     299
+    ],
+    "pivot_fraction": [
+     0.5,
+     0
+    ],
+    "pivot_px_render": [
+     109.0,
+     0
+    ],
+    "seated_xy": [
+     590,
+     750
+    ],
+    "seated_rot_deg": 6,
+    "flip_x": false,
+    "pivot_world_seated": [
+     699.0,
+     750
     ]
    },
    "kneeL": {
@@ -635,10 +635,6 @@
     552.5,
     390
    ],
-   "thighR": [
-    699.0,
-    750
-   ],
    "thighL": [
     515.0,
     710
@@ -650,6 +646,10 @@
    "pelvis": [
     674.0,
     740.5
+   ],
+   "thighR": [
+    699.0,
+    750
    ],
    "kneeL": [
     417.0,
@@ -1133,7 +1133,28 @@
    "shinR_rel_rot_deg": 30,
    "shinR_net_rot_deg": 0,
    "rule": "kneeR ball + shinR inherit thighR; knee pivot connected to shin; seated anchors unchanged",
-   "layer": "thighR on top of pelvis (DEFS order)"
+   "layer": "thighR on top of pelvis (DEFS order)",
+   "superseded_x_by_standing_legs_shift": "owner 23:30 right leg left 15px: net hipR x shift 0"
+  },
+  "standing_legs_shift_owner_20261225": {
+   "thighL_shift_px_standing": [
+    0.0,
+    25.0
+   ],
+   "thighR_shift_px_standing": [
+    0.0,
+    25.0
+   ],
+   "owner_words": "left leg down 25px; right leg left 15px and down 25px",
+   "hipL_standing": [
+    542.0,
+    567.0
+   ],
+   "hipR_standing": [
+    706.0,
+    591.0
+   ],
+   "rule": "whole legs shift; knee balls + shins inherit thigh transforms, knee pivots connected to shins; seated anchors unchanged; thighR layer on top of pelvis kept"
   },
   "joint_audit_rule": "every connection wrist-forearm-elbow ball-upper-shoulder-torso, hip-thigh-knee ball-shin-ankle rigid in shin_boot, neck-head, waist-pelvis; FK-derived child pivots, t=0..1 101 steps"
  },

@@ -34,3 +34,20 @@ straight so owner can position legs/pivots standing. No other pose.
   connections. Standing NOT owner-approved — verdict owed.
 
 — Muse Cape (standing right leg lane)
+
+## Owner standing legs shift 2026-12-25 23:30 CST
+- Left leg down 25px standing: hipL (542,542) -> (542,567); kneeL
+  (554.3,777.5) -> (554.3,802.5).
+- Right leg left 15px and down 25px standing: hipR (721,566) -> (706,591)
+  (net x shift 0 vs pre-23:19); kneeR (747.1,829.2) -> (732.1,854.2).
+- Whole legs shift: knee balls + shins inherit thigh transforms, knee
+  pivots stay connected to shins; thighR layer on top of pelvis kept;
+  seated baked anchors unchanged (shifts scale with stand s, seated t=0
+  exact). Joints rebaked in manifest `standing_legs_shift_owner_20261225`.
+- Alpha-mask contact audit standing 0.0px all 18 connections. Gate: all
+  PASS except pre-existing seated-render-vs-approved-v6 (max 255,
+  frac>8 0.000114) from owner-ordered thighR-over-pelvis layer change in
+  prior lane; seated render unchanged by this lane. Standing NOT
+  owner-approved — verdict owed.
+
+— Muse Cape (standing legs shift lane)
