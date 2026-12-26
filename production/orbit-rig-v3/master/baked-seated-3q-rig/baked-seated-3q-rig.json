@@ -1173,6 +1173,348 @@
    ],
    "rule": "whole right leg shifts; kneeR ball + shinR inherit thighR transform, knee pivot connected to shin; seated anchors unchanged; thighR layer on top of pelvis kept"
   },
+  "bake_all_lock": {
+   "owner_lock_20261225_2353_cst": "lock that in and bake everything that needs to bake so nothing drifts when he stands up and so it doesn't regress",
+   "locked_base_main": "94def025",
+   "canvas": [
+    1400,
+    1600
+   ],
+   "pieces_hash_scale_placement_pivot": "baked.pieces (19 sha256, source/render size, pivot fraction+px, seated xy/rot/flip, pivot world seated)",
+   "layer_order_back_to_front": [
+    "cape",
+    "upperArmL",
+    "thighL",
+    "forearmL",
+    "pelvis",
+    "thighR",
+    "kneeL",
+    "elbowCapL",
+    "shinL",
+    "shinR",
+    "kneeR",
+    "torso",
+    "upperArmR",
+    "forearmR",
+    "elbowCapR",
+    "neck",
+    "head",
+    "handL",
+    "handR"
+   ],
+   "joint_anchors_seated_world_px": {
+    "neck": [
+     700,
+     392
+    ],
+    "shoulderL": [
+     548,
+     428
+    ],
+    "shoulderR": [
+     852,
+     448
+    ],
+    "elbowL": [
+     496.5,
+     611.5
+    ],
+    "elbowR": [
+     806.5,
+     641.5
+    ],
+    "wristL": [
+     566,
+     752
+    ],
+    "wristR": [
+     662,
+     786
+    ],
+    "waist": [
+     678,
+     682
+    ],
+    "hipL": [
+     542,
+     732
+    ],
+    "hipR": [
+     706,
+     756
+    ],
+    "kneeL": [
+     417,
+     932
+    ],
+    "kneeR": [
+     597,
+     997
+    ],
+    "cape_collar": [
+     700,
+     400
+    ]
+   },
+   "joint_anchors_standing_world_px": {
+    "neck": [
+     700.0,
+     202.0
+    ],
+    "shoulderL": [
+     548.0,
+     238.0
+    ],
+    "shoulderR": [
+     852.0,
+     258.0
+    ],
+    "elbowL": [
+     522.5,
+     426.9
+    ],
+    "elbowR": [
+     847.7,
+     456.7
+    ],
+    "wristL": [
+     553.3,
+     580.6
+    ],
+    "wristR": [
+     847.7,
+     661.1
+    ],
+    "waist": [
+     678.0,
+     492.0
+    ],
+    "hipL": [
+     542.0,
+     567.0
+    ],
+    "hipR": [
+     681.0,
+     591.0
+    ],
+    "kneeL": [
+     554.3,
+     802.5
+    ],
+    "kneeR": [
+     707.1,
+     854.2
+    ],
+    "cape_collar": [
+     700.0,
+     210.0
+    ]
+   },
+   "segment_fk_parent_joint_stand_rot": {
+    "torso": {
+     "parent": null,
+     "joint_anchor": null,
+     "stand_rel_rot_deg": 0
+    },
+    "neck": {
+     "parent": "torso",
+     "joint_anchor": "neck",
+     "stand_rel_rot_deg": 0
+    },
+    "head": {
+     "parent": "neck",
+     "joint_anchor": "neck",
+     "stand_rel_rot_deg": 0
+    },
+    "cape": {
+     "parent": "torso",
+     "joint_anchor": "cape_collar",
+     "stand_rel_rot_deg": 0
+    },
+    "upperArmL": {
+     "parent": "torso",
+     "joint_anchor": "shoulderL",
+     "stand_rel_rot_deg": -8
+    },
+    "elbowCapL": {
+     "parent": "upperArmL",
+     "joint_anchor": "elbowL",
+     "stand_rel_rot_deg": 0
+    },
+    "forearmL": {
+     "parent": "upperArmL",
+     "joint_anchor": "elbowL",
+     "stand_rel_rot_deg": 23
+    },
+    "handL": {
+     "parent": "forearmL",
+     "joint_anchor": "wristL",
+     "stand_rel_rot_deg": 31
+    },
+    "upperArmR": {
+     "parent": "torso",
+     "joint_anchor": "shoulderR",
+     "stand_rel_rot_deg": -12
+    },
+    "elbowCapR": {
+     "parent": "upperArmR",
+     "joint_anchor": "elbowR",
+     "stand_rel_rot_deg": 0
+    },
+    "forearmR": {
+     "parent": "upperArmR",
+     "joint_anchor": "elbowR",
+     "stand_rel_rot_deg": -33
+    },
+    "handR": {
+     "parent": "forearmR",
+     "joint_anchor": "wristR",
+     "stand_rel_rot_deg": -25
+    },
+    "pelvis": {
+     "parent": "torso",
+     "joint_anchor": "waist",
+     "stand_rel_rot_deg": 0
+    },
+    "thighL": {
+     "parent": "pelvis",
+     "joint_anchor": "hipL",
+     "stand_rel_rot_deg": -35
+    },
+    "kneeL": {
+     "parent": "thighL",
+     "joint_anchor": "kneeL",
+     "stand_rel_rot_deg": 0
+    },
+    "shinL": {
+     "parent": "thighL",
+     "joint_anchor": "kneeL",
+     "stand_rel_rot_deg": 35
+    },
+    "thighR": {
+     "parent": "pelvis",
+     "joint_anchor": "hipR",
+     "stand_rel_rot_deg": -30
+    },
+    "kneeR": {
+     "parent": "thighR",
+     "joint_anchor": "kneeR",
+     "stand_rel_rot_deg": 0
+    },
+    "shinR": {
+     "parent": "thighR",
+     "joint_anchor": "kneeR",
+     "stand_rel_rot_deg": 30
+    }
+   },
+   "standing_leg_shifts_px": {
+    "thighL": [
+     0.0,
+     25.0
+    ],
+    "thighR": [
+     -25.0,
+     25.0
+    ]
+   },
+   "root_rise_px": -190,
+   "cape_warp": {
+    "collar_dx": -10,
+    "collar_dy": 20,
+    "full_zone_y_max": 450,
+    "pinned_zone_y_min": 950,
+    "gradient": "smoothstep 450-950",
+    "seated_bottom_pinned": true,
+    "rule": "collar/top moves with shoulders (torso_dy), seated bottom pinned (sitting on it)"
+   },
+   "breathing_idle_preset": {
+    "name": "breathing_idle",
+    "toggleable": true,
+    "default": "on",
+    "fps": 24,
+    "frames": 48,
+    "loop": true,
+    "bob_px": "round(3*sin(2*pi*f/48))",
+    "bob_amplitude_px": 3,
+    "head_tilt_deg": "round(2*sin(2*pi*f/48))",
+    "head_tilt_amplitude_deg": 2,
+    "moves": [
+     "torso",
+     "upperArmL",
+     "upperArmR",
+     "forearmL",
+     "forearmR",
+     "elbowCapL",
+     "elbowCapR",
+     "handL",
+     "handR",
+     "neck",
+     "head"
+    ],
+    "cape": "collar follows torso_dy via baked warp; seated bottom pinned",
+    "static": [
+     "cape_bottom",
+     "pelvis",
+     "thighL",
+     "thighR",
+     "kneeL",
+     "kneeR",
+     "shinL",
+     "shinR"
+    ],
+    "off_state": "exact baked seated pose, zero offset every frame",
+    "source": "V6 sit-idle approved 2026-11-01 (48f@24fps)"
+   },
+   "mask_contact_audit_seated_px": {
+    "neck-torso": 0.0,
+    "head-neck": 0.0,
+    "shoulderL": 0.0,
+    "shoulderR": 0.0,
+    "elbowL ball-upper": 0.0,
+    "elbowL forearm": 0.0,
+    "elbowR ball-upper": 0.0,
+    "elbowR forearm": 0.0,
+    "wristL": 0.0,
+    "wristR": 0.0,
+    "waist-pelvis": 0.0,
+    "hipL": 0.0,
+    "hipR": 0.0,
+    "kneeL ball-thigh": 0.0,
+    "kneeL shin": 0.0,
+    "kneeR ball-thigh": 0.0,
+    "kneeR shin": 0.0,
+    "cape collar-torso": 0.0
+   },
+   "mask_contact_audit_stand_px": {
+    "neck-torso": 0.0,
+    "head-neck": 0.0,
+    "shoulderL": 0.0,
+    "shoulderR": 0.0,
+    "elbowL ball-upper": 0.0,
+    "elbowL forearm": 0.0,
+    "elbowR ball-upper": 0.0,
+    "elbowR forearm": 0.0,
+    "wristL": 0.0,
+    "wristR": 0.0,
+    "waist-pelvis": 0.0,
+    "hipL": 0.0,
+    "hipR": 0.0,
+    "kneeL ball-thigh": 0.0,
+    "kneeL shin": 0.0,
+    "kneeR ball-thigh": 0.0,
+    "kneeR shin": 0.0,
+    "cape collar-torso": 0.0
+   },
+   "fla": "cape-jones-baked-seated-3q.fla XFL: 19 symbols registration at baked pivot (source-px offset), timeline 19 layers top-first reverse layer order, instance matrix = render scale/flip/seated rot at pivot world seated; Animate open owed",
+   "runtime_free_only": [
+    "pose angles from baked anchors",
+    "breathing toggle (params baked)",
+    "timing",
+    "cape lag within baked warp"
+   ],
+   "rule": "any baked piece/joint/pivot/placement/layer/scale/idle change = new version, never edit locked base; seated t=0 exact, standing t=1 anchors above, no free offsets, children inherit parent FK",
+   "verdict": "owner locked standing positioning 2026-12-25 23:53 CST; gate PASS != final approval, verdict owed on locked proof"
+  },
   "joint_audit_rule": "every connection wrist-forearm-elbow ball-upper-shoulder-torso, hip-thigh-knee ball-shin-ankle rigid in shin_boot, neck-head, waist-pelvis; FK-derived child pivots, t=0..1 101 steps"
  },
  "runtime": {
@@ -1182,5 +1524,5 @@
   "cape_pin": "seated_pin true seated, false standing (whole cape moves)"
  },
  "regression_gate": "gate_baked_seated_3q_rig.py: hashes, blocklist, placements vs V6 constants, seated render diff vs approved V6 pose, preset on/off diff, FLA entries",
- "signature": "\u2014 Muse Cape (bake seated 3Q lane)"
+ "signature": "\u2014 Muse Cape (lock bake seated standing lane)"
 }

@@ -340,6 +340,11 @@ def hip_gap_audit():
 def main():
     pieces = extract_pieces()
     joints = {pid: pieces[pid]["pivot_world_seated"] for pid in pieces}
+    _mats1, _ = segment_transforms(1.0)
+    _aparent = {"neck":"torso","shoulderL":"torso","shoulderR":"torso","elbowL":"upperArmL",
+      "elbowR":"upperArmR","wristL":"forearmL","wristR":"forearmR","waist":"torso",
+      "hipL":"thighL","hipR":"thighR","kneeL":"thighL","kneeR":"thighR","cape_collar":"torso"}
+    standing_anchors = {j: [round(v,1) for v in anchor_world(_mats1, j, _aparent[j])] for j in JOINT_ANCHORS}
     manifest = {
         "name": "cape-jones-baked-seated-3q-rig-34-v6", "version": "2026-12-25",
         "owner_base": "rig-34 V6 official/default owner-approved 2026-11-01 08:17 CST; "
@@ -386,6 +391,25 @@ def main():
                 "owner_words": "right leg thigh and shin moved over to the left 25 more pixels",
                 "hipR_standing": [681.0, 591.0], "kneeR_standing": [707.1, 854.2],
                 "rule": "whole right leg shifts; kneeR ball + shinR inherit thighR transform, knee pivot connected to shin; seated anchors unchanged; thighR layer on top of pelvis kept"},
+            "bake_all_lock": {
+                "owner_lock_20261225_2353_cst": "lock that in and bake everything that needs to bake so nothing drifts when he stands up and so it doesn't regress",
+                "locked_base_main": "94def025",
+                "canvas": [W, H],
+                "pieces_hash_scale_placement_pivot": "baked.pieces (19 sha256, source/render size, pivot fraction+px, seated xy/rot/flip, pivot world seated)",
+                "layer_order_back_to_front": [d[0] for d in DEFS],
+                "joint_anchors_seated_world_px": {k:list(v) for k,v in JOINT_ANCHORS.items()},
+                "joint_anchors_standing_world_px": standing_anchors,
+                "segment_fk_parent_joint_stand_rot": {k:{"parent":v[0],"joint_anchor":v[1],"stand_rel_rot_deg":v[2]} for k,v in SEGMENTS.items()},
+                "standing_leg_shifts_px": {k:list(v) for k,v in STANDING_LEG_SHIFT_PX.items()},
+                "root_rise_px": ROOT_RISE,
+                "cape_warp": CAPE_WARP,
+                "breathing_idle_preset": BREATHING,
+                "mask_contact_audit_seated_px": mask_contact_audit(0.0),
+                "mask_contact_audit_stand_px": mask_contact_audit(1.0),
+                "fla": "cape-jones-baked-seated-3q.fla XFL: 19 symbols registration at baked pivot (source-px offset), timeline 19 layers top-first reverse layer order, instance matrix = render scale/flip/seated rot at pivot world seated; Animate open owed",
+                "runtime_free_only": ["pose angles from baked anchors", "breathing toggle (params baked)", "timing", "cape lag within baked warp"],
+                "rule": "any baked piece/joint/pivot/placement/layer/scale/idle change = new version, never edit locked base; seated t=0 exact, standing t=1 anchors above, no free offsets, children inherit parent FK",
+                "verdict": "owner locked standing positioning 2026-12-25 23:53 CST; gate PASS != final approval, verdict owed on locked proof"},
             "joint_audit_rule": "every connection wrist-forearm-elbow ball-upper-"
                 "shoulder-torso, hip-thigh-knee ball-shin-ankle rigid in shin_boot, "
                 "neck-head, waist-pelvis; FK-derived child pivots, t=0..1 101 steps",
@@ -399,7 +423,7 @@ def main():
         "regression_gate": "gate_baked_seated_3q_rig.py: hashes, blocklist, placements vs "
                            "V6 constants, seated render diff vs approved V6 pose, preset "
                            "on/off diff, FLA entries",
-        "signature": "— Muse Cape (bake seated 3Q lane)",
+        "signature": "— Muse Cape (lock bake seated standing lane)",
     }
     json.dump(manifest, open(os.path.join(HERE, "baked-seated-3q-rig.json"), "w"), indent=1)
 
@@ -411,7 +435,8 @@ def main():
     for pid in sorted(pieces):
         f = pid + ".png"; shutil.copy(os.path.join(PIECES, f), os.path.join(fla, "LIBRARY", "media", f))
         media += f'<DOMBitmapItem name="media/{f}" href="media/{f}"/>'
-        ax, ay = pieces[pid]["pivot_px_render"]
+        ax = pieces[pid]["pivot_fraction"][0]*pieces[pid]["source_size"][0]
+        ay = pieces[pid]["pivot_fraction"][1]*pieces[pid]["source_size"][1]
         sym = (f'<?xml version="1.0" encoding="UTF-8"?>\n<DOMSymbolItem xmlns="http://ns.adobe.com/xfl/2008/" '
                f'name="pieces/{pid}" symbolType="graphic"><timeline><DOMTimeline name="pieces/{pid}"><layers>'
                f'<DOMLayer name="art"><frames><DOMFrame index="0" duration="1" name="{pid}" labelType="name"><elements>'
@@ -419,11 +444,20 @@ def main():
                f'</DOMBitmapInstance></elements></DOMFrame></frames></DOMLayer></layers></DOMTimeline></timeline></DOMSymbolItem>')
         open(os.path.join(fla, "LIBRARY", pid + ".xml"), "w").write(sym)
         symbols += f'<Include href="{pid}.xml"/>'
+    layers = ""
+    for pid, src, size, pivot, xy, rot, flip in reversed(DEFS):  # Animate list top-first
+        p = pieces[pid]; sx = size[0]/p["source_size"][0] * (-1 if flip else 1)
+        sy = size[1]/p["source_size"][1]; r = math.radians(rot)
+        a, b, c, d = sx*math.cos(r), sx*math.sin(r), -sy*math.sin(r), sy*math.cos(r)
+        tx, ty = p["pivot_world_seated"]
+        layers += (f'<DOMLayer name="{pid}"><frames><DOMFrame index="0" duration="1"><elements>'
+                   f'<DOMSymbolInstance libraryItemName="pieces/{pid}" symbolType="graphic">'
+                   f'<matrix><Matrix a="{a:.6f}" b="{b:.6f}" c="{c:.6f}" d="{d:.6f}" tx="{tx}" ty="{ty}"/></matrix>'
+                   f'</DOMSymbolInstance></elements></DOMFrame></frames></DOMLayer>')
     dom = (f'<?xml version="1.0" encoding="UTF-8"?>\n<DOMDocument xmlns="http://ns.adobe.com/xfl/2008/" '
            f'width="{W}" height="{H}" frameRate="24" backgroundColor="#7e7e7e"><media>{media}</media>'
            f'<symbols>{symbols}</symbols><timelines><DOMTimeline name="cape-jones-baked-seated-3q"><layers>'
-           f'<DOMLayer name="rig"><frames><DOMFrame index="0" duration="1"/></frames></DOMLayer></layers>'
-           f'</DOMTimeline></timelines></DOMDocument>')
+           f'{layers}</layers></DOMTimeline></timelines></DOMDocument>')
     open(os.path.join(fla, "DOMDocument.xml"), "w").write(dom)
     open(os.path.join(fla, "META-INF", "mimetype"), "w").write("application/vnd.adobe.xfl")
     with zipfile.ZipFile(os.path.join(HERE, "cape-jones-baked-seated-3q.fla"), "w", zipfile.ZIP_DEFLATED) as z:
