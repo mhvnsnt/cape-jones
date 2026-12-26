@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
-"""Back rig owner fix Dec25: legs +25% lowered 50 shins apart +5, arms attached exact balls, head down10 cape down25 layer keep.
+"""Back rig layer/spread Dec25: calf further back layer, biceps closer top layer, head down 10 more, cape down 100 more, legs spread +10 middle.
 Existing pieces only, byte-identical. Golden law, no square/band/partition/crossfade.
-— Muse Cape (back rig fix lane)"""
+— Muse Cape (back layer spread lane)"""
 from PIL import Image, ImageDraw
 import math, os, json, hashlib, shutil, subprocess, zipfile
 ROOT=os.path.expanduser("~/workspace/cape-jones-rig"); HERE=os.path.join(ROOT,"master/baked-back-rig")
@@ -20,20 +20,20 @@ SRC={
  "forearm_R":("back_forearm_gauntlet_hand_right.png",1.35,855,650),
  "head":("back_cowl_head.png",1.5,575,70)}
 # Joints: exact connection points measured on Nov assembled + alpha rows (see doc). Shared parent/child.
-JOINTS={"waist":(400,595),"neck":(400,300),"cape_top":(400,200),
+JOINTS={"waist":(400,595),"neck":(400,300),"cape_top":(400,300),
  "shoulder_L":(286,333),"shoulder_R":(512,333),"elbow_L":(208,497),"elbow_R":(590,497),
- "hip_L":(340,762),"hip_R":(441,762),"knee_L":(305,983),"knee_R":(455,983)}
+ "hip_L":(335,762),"hip_R":(446,762),"knee_L":(300,983),"knee_R":(460,983)}
 # Owner fix overrides (neutral box x,y; render scale multiplier). Arms: upper in/down to torso cap,
 # forearm ball centre onto upper-arm bottom centre. Legs: scale x1.25 about centre, lowered 50,
 # shin knee ball onto thigh knee ball, whole legs spread 2.5/side = shins +5 space. Head +10y, cape +25y.
-BOX_OVERRIDE={"cape":(190.12,170.0),"head":(306.19,72.5),
+BOX_OVERRIDE={"cape":(190.12,270.0),"head":(306.19,82.5),
  "upper_arm_L":(170,300),"upper_arm_R":(502,300),"forearm_L":(125,482),"forearm_R":(569,482),
- "thigh_L":(257,730),"thigh_R":(394,730),"shin_L":(240,958),"shin_R":(413,958)}
+ "thigh_L":(252,730),"thigh_R":(399,730),"shin_L":(235,958),"shin_R":(418,958)}
 SCALE_MULT={"thigh_L":1.25,"thigh_R":1.25,"shin_L":1.25,"shin_R":1.25}
 PIVOT={"cape":"cape_top","thigh_L":"hip_L","thigh_R":"hip_R","shin_L":"knee_L","shin_R":"knee_R",
  "upper_arm_L":"shoulder_L","upper_arm_R":"shoulder_R","pelvis":"waist","torso":"waist","neck":"neck",
  "forearm_L":"elbow_L","forearm_R":"elbow_R","head":"neck"}
-LAYER=["cape","thigh_L","thigh_R","shin_L","shin_R","upper_arm_L","upper_arm_R","pelvis","torso","neck","forearm_L","forearm_R","head"]
+LAYER=["cape","shin_L","shin_R","thigh_L","thigh_R","pelvis","torso","neck","upper_arm_L","upper_arm_R","forearm_L","forearm_R","head"]
 pieces={}
 for name,(fn,s,x,y) in SRC.items():
     src=os.path.join("/tmp/backpack2",fn); dst=os.path.join(PIECES,name+".png")
@@ -105,6 +105,12 @@ if __name__=="__main__":
     mir=neutral.transpose(Image.FLIP_LEFT_RIGHT)
     pair=Image.new("RGB",(800,675),(38,38,48)); pair.paste(neutral.convert("RGB").resize((400,675)),(0,0)); pair.paste(mir.convert("RGB").resize((400,675)),(400,0))
     pair.save(f"{PROOF}/mirror-pair.jpg",quality=90)
+    # layer diagram: neutral with numbered back->front order
+    ld=neutral.convert("RGB").copy(); d=ImageDraw.Draw(ld)
+    d.rectangle([8,8,330,8+22*len(LAYER)+28],fill=(20,20,28))
+    d.text((16,14),"LAYER back -> front (closer)",fill=(255,255,0))
+    for i,n in enumerate(LAYER): d.text((16,38+i*22),f"{i+1:2d}. {n}",fill=(255,255,255))
+    ld.save(f"{PROOF}/layer-diagram.jpg",quality=92)
     # closeups: shoulder/elbow/hip/knee/waist/neck from guides render
     g=render(dict(arm_L=18,elbow_L=-25,leg_R=14,knee_R=20,torso=4),guides=True).convert("RGB")
     crops={"closeup-shoulder-elbow.jpg":(80,230,720,800),"closeup-hip-knee.jpg":(170,560,640,1120),"closeup-neck-waist.jpg":(220,40,600,660),"closeup-legs.jpg":(180,700,640,1350)}
@@ -137,19 +143,19 @@ if __name__=="__main__":
         corners=[im.getpixel((0,0))[3],im.getpixel((im.width-1,0))[3],im.getpixel((0,im.height-1))[3],im.getpixel((im.width-1,im.height-1))[3]]
         gate.append(dict(piece=name,blocklisted=pc['sha256'] in hashes,corners_alpha=corners))
     manifest=dict(name="cape-jones-back-rig-baked",version="2026-12-25",
-      status="owner-fix candidate verdict owed NOT owner-approved",
+      status="layer-spread candidate verdict owed NOT owner-approved",
       base="back-pack-base-20261101 Nov1 back fixed (close/incomplete: FK pivots/gates owed, cape hem hip)",
       law="GOLDEN-RIG-METHOD-LAW: existing drawn pieces byte-identical, no partition/square/band/crossfade, pivots exact connection",
-      compute=dict(canvas=[W,H],method="Owner fix Dec25 on Nov1 back: thigh+calf/shin scale x1.25 lowered 50px (canvas 800x1350 so feet ~1297 not cropped), shins apart +5px space (legs spread 2.5/side, knee balls coincident), upper arms in/down shoulder ball pegged into torso cap, forearm elbow ball centre onto upper-arm bottom centre (hand fused forearm kept), head down 10px, cape down 25px layer unchanged (cape behind torso). Joints = measured ball/bottom connection centres.",
+      compute=dict(canvas=[W,H],method="Owner layer/spread Dec25 on back rig fix daf0ac6c: calf/shin to further back layer (behind thigh, in front cape), both biceps/upper arms to closer top layer (in front torso/neck, behind forearm), head down 10px more (box y72.5->82.5), legs spread thighs+calves +10px space middle (5px/side, hip/knee joints+boxes moved outward, knee balls coincident). Prior: thigh+calf x1.25 lowered50, arms attached exact balls, cape down 100px more (box y170->270, cape_top 200->300) behind torso. Joints = measured ball/bottom connection centres.",
         joints=JOINTS,layer_order_back_to_front=LAYER,mirror_rule="exact flip x'=800-x L/R swap"),
       baked=dict(pieces={k:{kk:vv for kk,vv in v.items() if kk!='im'} for k,v in pieces.items()},
         joint_graph="waist->torso->neck/head, waist->torso->shoulder->elbow->forearm(hand fused), waist->pelvis->hip->thigh->knee->shin(boot fused), waist->cape_top->cape; child pivot = shared joint, FK rotations only, no free offsets"),
       runtime=["pose angles","bob","cape lag","timing","hand swap owed (hand fused forearm)","separate belt owed (belt fused pelvis)"],
       gate=dict(pieces=gate,blocklisted_count=sum(g['blocklisted'] for g in gate),joint_gap_max_px=round(maxgap,6),sweep="101 poses torso/pelvis/arm/leg"),
-      defects=["primary cape contact-sheet-scale copy (native A08 Row4_1 not located Nov1), hem ends ~849 after down25",
+      defects=["primary cape contact-sheet-scale copy (native A08 Row4_1 not located Nov1), hem ends ~949 after cape down100 more",
         "belt fused pelvis, hand fused forearm, boot fused shin — separate swaps owed",
         "cape behind torso per Nov1 layer (back torso/pelvis visible), not over"],
-      signature="— Muse Cape (back rig fix lane)")
+      signature="— Muse Cape (back layer spread lane)")
     json.dump(manifest,open(os.path.join(HERE,"baked-back-rig.json"),"w"),indent=1)
     # FLA/XFL registration at baked pivots
     fla=os.path.join(HERE,"fla","cape-jones-baked-back"); shutil.rmtree(os.path.join(HERE,"fla"),ignore_errors=True)

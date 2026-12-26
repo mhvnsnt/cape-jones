@@ -1,7 +1,7 @@
 {
  "name": "cape-jones-back-rig-baked",
  "version": "2026-12-25",
- "status": "owner-fix candidate verdict owed NOT owner-approved",
+ "status": "layer-spread candidate verdict owed NOT owner-approved",
  "base": "back-pack-base-20261101 Nov1 back fixed (close/incomplete: FK pivots/gates owed, cape hem hip)",
  "law": "GOLDEN-RIG-METHOD-LAW: existing drawn pieces byte-identical, no partition/square/band/crossfade, pivots exact connection",
  "compute": {
@@ -9,7 +9,7 @@
    800,
    1350
   ],
-  "method": "Owner fix Dec25 on Nov1 back: thigh+calf/shin scale x1.25 lowered 50px (canvas 800x1350 so feet ~1297 not cropped), shins apart +5px space (legs spread 2.5/side, knee balls coincident), upper arms in/down shoulder ball pegged into torso cap, forearm elbow ball centre onto upper-arm bottom centre (hand fused forearm kept), head down 10px, cape down 25px layer unchanged (cape behind torso). Joints = measured ball/bottom connection centres.",
+  "method": "Owner layer/spread Dec25 on back rig fix daf0ac6c: calf/shin to further back layer (behind thigh, in front cape), both biceps/upper arms to closer top layer (in front torso/neck, behind forearm), head down 10px more (box y72.5->82.5), legs spread thighs+calves +10px space middle (5px/side, hip/knee joints+boxes moved outward, knee balls coincident). Prior: thigh+calf x1.25 lowered50, arms attached exact balls, cape down 100px more (box y170->270, cape_top 200->300) behind torso. Joints = measured ball/bottom connection centres.",
   "joints": {
    "waist": [
     400,
@@ -21,7 +21,7 @@
    ],
    "cape_top": [
     400,
-    200
+    300
    ],
    "shoulder_L": [
     286,
@@ -40,33 +40,33 @@
     497
    ],
    "hip_L": [
-    340,
+    335,
     762
    ],
    "hip_R": [
-    441,
+    446,
     762
    ],
    "knee_L": [
-    305,
+    300,
     983
    ],
    "knee_R": [
-    455,
+    460,
     983
    ]
   },
   "layer_order_back_to_front": [
    "cape",
-   "thigh_L",
-   "thigh_R",
    "shin_L",
    "shin_R",
-   "upper_arm_L",
-   "upper_arm_R",
+   "thigh_L",
+   "thigh_R",
    "pelvis",
    "torso",
    "neck",
+   "upper_arm_L",
+   "upper_arm_R",
    "forearm_L",
    "forearm_R",
    "head"
@@ -91,7 +91,7 @@
     ],
     "neutral_box": [
      190.12,
-     170.0,
+     270.0,
      419,
      679
     ],
@@ -120,7 +120,7 @@
      272
     ],
     "neutral_box": [
-     257,
+     252,
      730,
      130,
      272
@@ -150,7 +150,7 @@
      272
     ],
     "neutral_box": [
-     394,
+     399,
      730,
      129,
      272
@@ -180,7 +180,7 @@
      339
     ],
     "neutral_box": [
-     240,
+     235,
      958,
      128,
      339
@@ -210,7 +210,7 @@
      339
     ],
     "neutral_box": [
-     413,
+     418,
      958,
      127,
      339
@@ -451,18 +451,18 @@
     ],
     "neutral_box": [
      306.19,
-     72.5,
+     82.5,
      188,
      233
     ],
     "pivot_joint": "neck",
     "pivot_fraction": [
      0.499,
-     0.9764
+     0.9335
     ],
     "registration_px": [
      83.33,
-     202.11
+     193.23
     ]
    }
   },
@@ -614,9 +614,9 @@
   "sweep": "101 poses torso/pelvis/arm/leg"
  },
  "defects": [
-  "primary cape contact-sheet-scale copy (native A08 Row4_1 not located Nov1), hem ends ~849 after down25",
+  "primary cape contact-sheet-scale copy (native A08 Row4_1 not located Nov1), hem ends ~949 after cape down100 more",
   "belt fused pelvis, hand fused forearm, boot fused shin \u2014 separate swaps owed",
   "cape behind torso per Nov1 layer (back torso/pelvis visible), not over"
  ],
- "signature": "\u2014 Muse Cape (back rig fix lane)"
+ "signature": "\u2014 Muse Cape (back layer spread lane)"
 }
