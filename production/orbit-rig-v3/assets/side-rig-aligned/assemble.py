@@ -17,7 +17,7 @@ SPEC={
  'upper_arm_far':(215,(0.57,0.10),(0.49,0.92)),
  'forearm_near':(150,(0.55,0.08),(0.59,0.95)),
  'forearm_far':(150,(0.55,0.08),(0.59,0.95)),
- 'hand_near':(90,(0.35,0.05),None),'hand_far':(90,(0.48,0.02),None), # LEFT hand far OPPOSITE/back side: four curled finger segments stacked visible, thumb front edge; wrist pivot top-centre
+ 'hand_near':(90,(0.35,0.05),None),'hand_far':(90,(0.50,0.95),None), # EXISTING FLA Hand_2_FistBack exact bytes (assets/fla-pieces/hands/), no new drawn hand; source wrist cuff bottom, base-rotated 180 in placement so wrist top/fingers hang down, back side curled fingers visible
  'thigh_near':(320,(0.50,0.10),(0.50,0.92)),
  'thigh_far':(320,(0.50,0.10),(0.50,0.92)),
  'shin_boot_near':(330,(0.57,0.07),None),'shin_boot_far':(330,(0.57,0.07),None),
@@ -81,7 +81,7 @@ def render(pose=None,mirror=False,bg=(38,34,52,255),audit=None):
  def arm(side):
   sh=SK(f'shoulder_{side}'); a=p[f'arm_{side}']; e=a+p[f'elbow_{side}']
   el=place(c,f'upper_arm_{side}',sh,a); wr=place(c,f'forearm_{side}',el,e)
-  place(c,f'hand_{side}',wr,e); J[f'elbow_{side}']=el; J[f'wrist_{side}']=wr
+  place(c,f'hand_{side}',wr,e+(180 if side=='far' else 0)); # far = existing FLA FistBack base rotation J[f'elbow_{side}']=el; J[f'wrist_{side}']=wr
  def leg(side):
   hip=SK(f'hip_{side}'); a=p[f'leg_{side}']
   place(c,f'hip_{side}',hip,0)
@@ -181,15 +181,17 @@ if __name__=='__main__':
   'joint_gap_audit':'child pivot placed at parent end-joint by construction; max gap 0.0px over 72 walk poses',
   'pelvis_pivot':{'old_fraction':[0.5,0.08],'old_canvas':[428,549],'new_fraction':[0.5,0.24],'new_canvas':[428,579.4],'lowered_px':30.4,'at':'belt connects to pelvis on waist (lower belt)','placement':'rendered pelvis/belt match unchanged exact; waist skeleton shifted same +30.4px, only rotation centre lower; all else exact'},
   'pelvis_belt_lock':{'rule':'pelvis top belt locked in place behind torso belt, never pops front or slides back-forth; rest of pelvis moves below with torso sway, legs independent','method':'pelvis rigid child of torso transform: pelvis angle = torso angle, waist pivot carried by torso rotation about torso_top; pelvis layer behind torso','old':'pelvis angle -torso*0.3 about own waist pivot (belt slid out from under torso belt)','registration':'belt-to-belt alignment invariant every frame, exact neutral match 134.7 vs 135.0px','proof':'proof/side-rig-aligned/closeup-belt-walk-frames.jpg frames 0/18/36/54 + walk.mp4'},
-  'leg_hip_alignment':{'rule':'back leg aligned with front leg, hips flush pelvis, not sticking too far back','old_hip_far':[378,652],'new_hip_far':[402,650],'hip_near':[412,648],'moved':'24px forward, 2px up','offset_behind_near_px':10,'far_thigh_canvas_x':[338,465],'pelvis_canvas_x':[348,509],'proof':'proof/side-rig-aligned/closeup-legs-hips.jpg + neutral-pose.jpg + walk.mp4'},'layering':['far arm+hand','far leg+hip_far','cape','pelvis (belt behind torso belt)','near leg+hip_near','torso','head','near arm'],'far_hand':{'rule':'far side LEFT hand viewed from OPPOSITE/back side (not near angle, not palm-front): four individual curled finger segments stacked clearly visible, thumb segment along front edge correct for opposite view; near right hand unchanged; no two right hands','old_sha256':'21b6d32e21acaad6a9aaa86f91f7aed932aab397a4798c488083eb51f1354e44','method':'drawn separate on magenta, ONE magenta key, tight clean alpha, grey far shading, wrist pivot (0.48,0.02) aligned to forearm end','proof':'proof/side-rig-aligned/closeup-hands.jpg + neutral-pose.jpg + walk.mp4'},'layer_cape_fix':'far arm + far leg behind cape furthest back layer; cape_top 392,248->412,272 closer to body and lower aligned shoulders/neck; walk natural swing leg17 arm13 knee16 bob cape lag; belts/head/forearms exact unchanged'}
+  'leg_hip_alignment':{'rule':'back leg aligned with front leg, hips flush pelvis, not sticking too far back','old_hip_far':[378,652],'new_hip_far':[402,650],'hip_near':[412,648],'moved':'24px forward, 2px up','offset_behind_near_px':10,'far_thigh_canvas_x':[338,465],'pelvis_canvas_x':[348,509],'proof':'proof/side-rig-aligned/closeup-legs-hips.jpg + neutral-pose.jpg + walk.mp4'},'layering':['far arm+hand','far leg+hip_far','cape','pelvis (belt behind torso belt)','near leg+hip_near','torso','head','near arm'],'far_hand':{'rule':'far side LEFT hand = EXISTING FLA piece Hand_2_FistBack exact approved bytes, no new drawn hand; back/opposite side, curled fingers visible','source':'assets/fla-pieces/hands/Hand_2_FistBack.png','library':'assets/libraries/libraries.json hands Hand_2_FistBack type actual-source','sha256':'47df1f86cc4b5749c794e5cd2d7f6850d7deb2d3a5d260e33e5105c29004f2ad','byte_identical_copy':'assets/side-rig-aligned/pieces/hand_far.png','placement':'wrist pivot fraction (0.50,0.95) source cuff, base-rotated 180 so wrist aligns forearm end and fingers hang down; target_height 90','replaced_drawn_sha256':'689ab7af47f6b963b4a60552c9ac35c02ef3f9ecdafa77b41b2340fa87cf1479','proof':'proof/side-rig-aligned/closeup-hands.jpg + neutral-pose.jpg + walk.mp4'},'layer_cape_fix':'far arm + far leg behind cape furthest back layer; cape_top 392,248->412,272 closer to body and lower aligned shoulders/neck; walk natural swing leg17 arm13 knee16 bob cape lag; belts/head/forearms exact unchanged'}
  json.dump(meta,open(f'{ROOT}/assets/side-rig-aligned/side-rig.json','w'),indent=1)
  # hands closeup: near right vs far LEFT fist (production sheet)
  _hc=Image.new('RGB',(720,420),(38,34,52))
  for _k,_n in enumerate(['hand_near','hand_far']):
-  _im=Image.open(f'{P}/{_n}.png').convert('RGBA'); _im.thumbnail((320,360))
+  _im=Image.open(f'{P}/{_n}.png').convert('RGBA')
+  if _n=='hand_far': _im=_im.rotate(180,expand=True) # placement orientation; source bytes exact
+  _im=_im.resize((round(_im.width*360/_im.height),360),Image.LANCZOS)
   _hc.paste(_im,(20+_k*360,30),_im)
  from PIL import ImageDraw as _D4; _dr=_D4.Draw(_hc)
- _dr.text((20,8),'NEAR right fist',fill=(255,255,120)); _dr.text((380,8),'FAR LEFT fist opposite side - curled fingers stacked visible',fill=(255,255,120))
+ _dr.text((20,8),'NEAR right fist',fill=(255,255,120)); _dr.text((380,8),'FAR LEFT existing FLA Hand_2_FistBack exact',fill=(255,255,120))
  _hc.save(f'{out}/closeup-hands.jpg',quality=92)
  # layer diagram (production sheet, labels not on show cut)
  layers=['far arm+hand (furthest back)','far leg+hip_far','cape','pelvis','near leg+hip_near','torso','head','near arm (front)']
