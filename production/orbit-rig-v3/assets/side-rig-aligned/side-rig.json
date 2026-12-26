@@ -77,8 +77,8 @@
    652
   ],
   "cape_top": [
-   392,
-   248
+   412,
+   272
   ],
   "torso_top": [
    402,
@@ -307,12 +307,14 @@
  },
  "joint_gap_audit": "child pivot placed at parent end-joint by construction; max gap 0.0px over 72 walk poses",
  "layering": [
+  "far arm+hand",
+  "far leg+hip_far",
   "cape",
-  "far arm/leg+hip_far",
   "pelvis",
   "near leg+hip_near",
   "torso",
   "head",
   "near arm"
- ]
+ ],
+ "layer_cape_fix": "far arm + far leg behind cape furthest back layer; cape_top 392,248->412,272 closer to body and lower aligned shoulders/neck; walk natural swing leg17 arm13 knee16 bob cape lag; belts/head/forearms exact unchanged"
 }

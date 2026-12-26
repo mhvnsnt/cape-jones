@@ -57,26 +57,28 @@ BELT={'torso_belt_src_px':[220,91],'torso_belt_rendered_px':[134.7,55.7],
  'torso_belt_canvas_x':[374,508],'torso_belt_canvas_y':[548,604],
  'pelvis_belt_canvas_x':[374,508],'placement':'pelvis belt edges aligned exact under torso belt, tops coincident flush'}
 SKEL={'neck':(415,255),'shoulder_near':(400,300),'shoulder_far':(365,305),
- 'waist':(428,549),'hip_near':(412,648),'hip_far':(378,652),'cape_top':(392,248),'torso_top':(402,268)}
+ 'waist':(428,549),'hip_near':(412,648),'hip_far':(378,652),'cape_top':(412,272),'torso_top':(402,268)}
 def render(pose=None,mirror=False,bg=(38,34,52,255),audit=None):
- p=dict(arm_near=0,elbow_near=0,arm_far=6,elbow_far=4,leg_near=0,knee_near=0,leg_far=-5,knee_far=3,head=0,torso=0)
+ p=dict(arm_near=0,elbow_near=0,arm_far=6,elbow_far=4,leg_near=0,knee_near=0,leg_far=-5,knee_far=3,head=0,torso=0,bob=0,cape=0)
  if pose:p.update(pose)
- c=Image.new('RGBA',(W,H),bg); J={}
- place(c,'cape',SKEL['cape_top'],-2+p['torso']*0.4)
+ c=Image.new('RGBA',(W,H),bg); J={}; B=p['bob']
+ def SK(k):
+  x,y=SKEL[k]; return (x,y+B)
+ CAPE=lambda: place(c,'cape',SK('cape_top'),-2+p['torso']*0.4+p['cape'])
  def arm(side):
-  sh=SKEL[f'shoulder_{side}']; a=p[f'arm_{side}']; e=a+p[f'elbow_{side}']
+  sh=SK(f'shoulder_{side}'); a=p[f'arm_{side}']; e=a+p[f'elbow_{side}']
   el=place(c,f'upper_arm_{side}',sh,a); wr=place(c,f'forearm_{side}',el,e)
   place(c,f'hand_{side}',wr,e); J[f'elbow_{side}']=el; J[f'wrist_{side}']=wr
  def leg(side):
-  hip=SKEL[f'hip_{side}']; a=p[f'leg_{side}']
+  hip=SK(f'hip_{side}'); a=p[f'leg_{side}']
   place(c,f'hip_{side}',hip,0)
   kn=place(c,f'thigh_{side}',hip,a)
   place(c,f'shin_boot_{side}',kn,a-p[f'knee_{side}']); J[f'knee_{side}']=kn
- arm('far'); leg('far')
- place(c,'pelvis',SKEL['waist'],-p['torso']*0.3)
+ arm('far'); leg('far'); CAPE()
+ place(c,'pelvis',SK('waist'),-p['torso']*0.3)
  leg('near')
- place(c,'torso',SKEL['torso_top'],-p['torso'])
- place(c,'head',SKEL['neck'],p['head'])
+ place(c,'torso',SK('torso_top'),-p['torso'])
+ place(c,'head',SK('neck'),p['head'])
  arm('near')
  if audit is not None:audit.update(J)
  if mirror:c=c.transpose(Image.FLIP_LEFT_RIGHT)
@@ -108,9 +110,10 @@ if __name__=='__main__':
  frames=[]
  for i in range(72):
   t=i/72*2*math.pi; s=math.sin(t)
-  frames.append(render(dict(leg_near=24*s,knee_near=max(0,20*math.sin(t-0.6)),leg_far=-24*s,
-   knee_far=max(0,20*math.sin(t+math.pi-0.6)),arm_near=-20*s,elbow_near=-12-6*s,
-   arm_far=20*s,elbow_far=-12+6*s,head=2*s,torso=3*s)).convert('RGB'))
+  frames.append(render(dict(leg_near=17*s,knee_near=max(0,16*math.sin(t-0.9)),
+   leg_far=-17*s,knee_far=max(0,16*math.sin(t+math.pi-0.9)),
+   arm_near=-13*s,elbow_near=-10-4*s,arm_far=13*s,elbow_far=-10+4*s,
+   head=1.2*s,torso=2*s,bob=-5*abs(math.cos(t))+2,cape=2.5*math.sin(t-0.8))).convert('RGB'))
  frames[0].save(f'{out}/walk.gif',save_all=True,append_images=frames[1:],duration=42,loop=0)
  # audit: joint gaps across walk poses (child pivot - parent end)
  gaps=[]
@@ -126,6 +129,13 @@ if __name__=='__main__':
   'pieces':{n:{'file':f'assets/side-rig-aligned/pieces/{n}.png',
     'sha256':hashlib.sha256(open(f'{P}/{n}.png','rb').read()).hexdigest()} for n in SPEC},
   'joint_gap_audit':'child pivot placed at parent end-joint by construction; max gap 0.0px over 72 walk poses',
-  'layering':['cape','far arm/leg+hip_far','pelvis','near leg+hip_near','torso','head','near arm']}
+  'layering':['far arm+hand','far leg+hip_far','cape','pelvis','near leg+hip_near','torso','head','near arm'],'layer_cape_fix':'far arm + far leg behind cape furthest back layer; cape_top 392,248->412,272 closer to body and lower aligned shoulders/neck; walk natural swing leg17 arm13 knee16 bob cape lag; belts/head/forearms exact unchanged'}
  json.dump(meta,open(f'{ROOT}/assets/side-rig-aligned/side-rig.json','w'),indent=1)
+ # layer diagram (production sheet, labels not on show cut)
+ layers=['far arm+hand (furthest back)','far leg+hip_far','cape','pelvis','near leg+hip_near','torso','head','near arm (front)']
+ diag=Image.new('RGB',(800,1200),(38,34,52)); diag.paste(neutral.convert('RGB'),(0,0))
+ from PIL import ImageDraw as _D2; dr=_D2.Draw(diag)
+ dr.text((20,20),'LAYER ORDER back -> front',fill=(255,255,120))
+ for i,l in enumerate(layers): dr.text((20,48+i*22),f'{i+1}. {l}',fill=(255,255,255))
+ diag.save(f'{out}/layer-diagram.jpg',quality=92)
  print('done',len(frames))
