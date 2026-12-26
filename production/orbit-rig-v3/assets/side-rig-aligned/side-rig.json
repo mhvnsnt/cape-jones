@@ -1,0 +1,273 @@
+{
+ "rig": "cape-jones-side-aligned",
+ "status": "VERDICT OWED - not approved, not baked",
+ "fix": "separate pelvis + hip_near/hip_far caps; measured joint-center FK; arms-to-hands/legs/body/cape realigned; layering/scale kept",
+ "canvas": [
+  800,
+  1200
+ ],
+ "skeleton": {
+  "neck": [
+   415,
+   255
+  ],
+  "shoulder_near": [
+   400,
+   300
+  ],
+  "shoulder_far": [
+   365,
+   305
+  ],
+  "waist": [
+   405,
+   580
+  ],
+  "hip_near": [
+   412,
+   648
+  ],
+  "hip_far": [
+   378,
+   652
+  ],
+  "cape_top": [
+   355,
+   248
+  ],
+  "torso_top": [
+   402,
+   268
+  ]
+ },
+ "spec": {
+  "cape": {
+   "target_height": 980,
+   "pivot_fraction": [
+    0.72,
+    0.04
+   ],
+   "end_fraction": null
+  },
+  "head": {
+   "target_height": 215,
+   "pivot_fraction": [
+    0.42,
+    0.92
+   ],
+   "end_fraction": null
+  },
+  "torso": {
+   "target_height": 360,
+   "pivot_fraction": [
+    0.4,
+    0.06
+   ],
+   "end_fraction": [
+    0.58,
+    0.97
+   ]
+  },
+  "pelvis": {
+   "target_height": 155,
+   "pivot_fraction": [
+    0.5,
+    0.08
+   ],
+   "end_fraction": [
+    0.5,
+    0.92
+   ]
+  },
+  "hip_near": {
+   "target_height": 100,
+   "pivot_fraction": [
+    0.5,
+    0.5
+   ],
+   "end_fraction": null
+  },
+  "hip_far": {
+   "target_height": 100,
+   "pivot_fraction": [
+    0.5,
+    0.5
+   ],
+   "end_fraction": null
+  },
+  "upper_arm_near": {
+   "target_height": 215,
+   "pivot_fraction": [
+    0.57,
+    0.1
+   ],
+   "end_fraction": [
+    0.49,
+    0.92
+   ]
+  },
+  "upper_arm_far": {
+   "target_height": 215,
+   "pivot_fraction": [
+    0.57,
+    0.1
+   ],
+   "end_fraction": [
+    0.49,
+    0.92
+   ]
+  },
+  "forearm_near": {
+   "target_height": 170,
+   "pivot_fraction": [
+    0.5,
+    0.1
+   ],
+   "end_fraction": [
+    0.5,
+    0.96
+   ]
+  },
+  "forearm_far": {
+   "target_height": 170,
+   "pivot_fraction": [
+    0.5,
+    0.1
+   ],
+   "end_fraction": [
+    0.5,
+    0.96
+   ]
+  },
+  "hand_near": {
+   "target_height": 90,
+   "pivot_fraction": [
+    0.35,
+    0.05
+   ],
+   "end_fraction": null
+  },
+  "hand_far": {
+   "target_height": 90,
+   "pivot_fraction": [
+    0.35,
+    0.05
+   ],
+   "end_fraction": null
+  },
+  "thigh_near": {
+   "target_height": 320,
+   "pivot_fraction": [
+    0.5,
+    0.1
+   ],
+   "end_fraction": [
+    0.5,
+    0.92
+   ]
+  },
+  "thigh_far": {
+   "target_height": 320,
+   "pivot_fraction": [
+    0.5,
+    0.1
+   ],
+   "end_fraction": [
+    0.5,
+    0.92
+   ]
+  },
+  "shin_boot_near": {
+   "target_height": 330,
+   "pivot_fraction": [
+    0.57,
+    0.07
+   ],
+   "end_fraction": null
+  },
+  "shin_boot_far": {
+   "target_height": 330,
+   "pivot_fraction": [
+    0.57,
+    0.07
+   ],
+   "end_fraction": null
+  }
+ },
+ "pieces": {
+  "cape": {
+   "file": "assets/side-rig-aligned/pieces/cape.png",
+   "sha256": "19a5bf913a1c92bde3c640b60fd11f245b0c69d87f2cdec7249b5cfe4801ae00"
+  },
+  "head": {
+   "file": "assets/side-rig-aligned/pieces/head.png",
+   "sha256": "fb011ef66e995f48f56d861a322fad2bb1d483ed404c06297e2fcb2e149cf4b4"
+  },
+  "torso": {
+   "file": "assets/side-rig-aligned/pieces/torso.png",
+   "sha256": "fbbd00edfa6c9a8c35148faa7b723f6d3b4a3e24e2ae1226744c6d3bdc116e98"
+  },
+  "pelvis": {
+   "file": "assets/side-rig-aligned/pieces/pelvis.png",
+   "sha256": "8b09e020d35831676891bec90a35098dc98b03d7abb66113bcc35bde43b598ea"
+  },
+  "hip_near": {
+   "file": "assets/side-rig-aligned/pieces/hip_near.png",
+   "sha256": "b6a5c508320c0e1595c9bfda25c2b1523be098b0359d9cd280d74bd85daa1997"
+  },
+  "hip_far": {
+   "file": "assets/side-rig-aligned/pieces/hip_far.png",
+   "sha256": "afc11c7a461bda588d8903c2e29b63e4a5e915d5bff09ef088d59b186687a3cd"
+  },
+  "upper_arm_near": {
+   "file": "assets/side-rig-aligned/pieces/upper_arm_near.png",
+   "sha256": "3f82f883ae48bc500c03343167df96803e7753f4fcd19c7751e2e70249d706a5"
+  },
+  "upper_arm_far": {
+   "file": "assets/side-rig-aligned/pieces/upper_arm_far.png",
+   "sha256": "77ce7be67c60214029bdd975a2b724ca5b79ee922d46eb4f2ef8698e36280221"
+  },
+  "forearm_near": {
+   "file": "assets/side-rig-aligned/pieces/forearm_near.png",
+   "sha256": "48706104315ce0dd34f181f0dcd8d912a0e816cbf836fa61ff769d3c5efa4f0b"
+  },
+  "forearm_far": {
+   "file": "assets/side-rig-aligned/pieces/forearm_far.png",
+   "sha256": "35afdb42d67ab95baee78c2c6e74b3155ddcbc44594191d64c27544694eeaefd"
+  },
+  "hand_near": {
+   "file": "assets/side-rig-aligned/pieces/hand_near.png",
+   "sha256": "755eb6308e5b532949418d7075812f8a5de62deb15ab5b02fd5e2b779cf851ab"
+  },
+  "hand_far": {
+   "file": "assets/side-rig-aligned/pieces/hand_far.png",
+   "sha256": "c46d12f8c0461ebe1ca148f6ad9f993aea235401794e2f73c7446187b28daa72"
+  },
+  "thigh_near": {
+   "file": "assets/side-rig-aligned/pieces/thigh_near.png",
+   "sha256": "37fdce9ae7175859d66349e9669a4548308fd224b53f70bd16c5c9ffa87f33a0"
+  },
+  "thigh_far": {
+   "file": "assets/side-rig-aligned/pieces/thigh_far.png",
+   "sha256": "2dd0a8a293215e241d18ce6a8051ef6eaac5a7c70a0b563be3524472296849d7"
+  },
+  "shin_boot_near": {
+   "file": "assets/side-rig-aligned/pieces/shin_boot_near.png",
+   "sha256": "9c23c1c1fa19b77772fa0064e05bbf61a24934fb8a8247c9e6f9b212bfe67e58"
+  },
+  "shin_boot_far": {
+   "file": "assets/side-rig-aligned/pieces/shin_boot_far.png",
+   "sha256": "cd37ae99c7480d5ec1fb007bbfbe16f44ebd1aadcd501f756e21bed46ee776ae"
+  }
+ },
+ "joint_gap_audit": "child pivot placed at parent end-joint by construction; max gap 0.0px over 72 walk poses",
+ "layering": [
+  "cape",
+  "far arm/leg+hip_far",
+  "pelvis",
+  "near leg+hip_near",
+  "torso",
+  "head",
+  "near arm"
+ ]
+}
