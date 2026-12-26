@@ -1,7 +1,7 @@
 {
  "name": "cape-jones-back-rig-baked",
  "version": "2026-12-25",
- "status": "head-down10 candidate verdict owed NOT owner-approved",
+ "status": "cape-top-layer bake-all candidate verdict owed NOT owner-approved",
  "base": "back-pack-base-20261101 Nov1 back fixed (close/incomplete: FK pivots/gates owed, cape hem hip)",
  "law": "GOLDEN-RIG-METHOD-LAW: existing drawn pieces byte-identical, no partition/square/band/crossfade, pivots exact connection",
  "compute": {
@@ -9,7 +9,7 @@
    800,
    1350
   ],
-  "method": "Owner head down10 Dec25 on legs-up10 main 07eea1aa: head down 10px (head box y 82.5->92.5, neck joint (400,300) exact connection unchanged, head pivot fraction/registration rebaked), joints rebaked exact connection, all else exact. Prior legs up10 Dec25 on legs-shift main 01b31dba: thighs+shins up 10 more px (thigh boxes 257/404,680->257/404,670; shin boxes 240/423,908->240/423,898; hip joints 340/451,712->340/451,702; knee joints 305/465,933->305/465,923), joints rebaked exact connection, all else exact. Prior legs shift on pelvis scale 737dd6b2: shins+thighs both right 5px up 25px (thigh boxes 252/399,705->257/404,680; shin boxes 235/418,933->240/423,908; hip joints 335/446,737->340/451,712; knee joints 300/460,958->305/465,933), joints rebaked exact connection, all else exact. Prior pelvis/cape scale on forearm layer 10d4403e: pelvis scale down 25% (owner said about 50% or about 25% - chose 25%, flagged for verdict, 50% not applied) centred x400 waist-anchored then up 25px (pelvis_top 595->570, box 274x228->206x171), thighs+calves up 25px with it (hip 762->737, knee 983->958, boxes -25y) NO leg scale down; cape scale EXACT unchanged owner follow-up: box 419x679 at (190.12,270), cape_top (400,300), hem ~949. Prior forearm layer: forearms to layer behind biceps/upper arms, biceps on top of forearms (was biceps behind forearm); all placements/joints/pieces exact. Prior layer/spread: calf/shin behind thigh in front cape, biceps in front torso/neck, head down 10px more (box y72.5->82.5), legs spread thighs+calves +10px space middle (5px/side, hip/knee joints+boxes moved outward, knee balls coincident). Prior: thigh+calf x1.25 lowered50, arms attached exact balls, cape down 100px more (box y170->270, cape_top 200->300) behind torso. Joints = measured ball/bottom connection centres.",
+  "method": "Owner cape top layer + bake all Dec25 on head-down10 main 41e18155: cape moved rearmost->closest/top layer (frontmost, after head), all placements/joints/scale/pieces exact; then BAKE ALL no-regress lock: every joint/pivot exact connection, placements, layer order, render scale, sha256 hashes, FLA registration+timeline placement baked in manifest/FLA (see baked.bake_all_lock). Prior head down10 on legs-up10 main 07eea1aa: head down 10px (head box y 82.5->92.5, neck joint (400,300) exact connection unchanged, head pivot fraction/registration rebaked), joints rebaked exact connection, all else exact. Prior legs up10 Dec25 on legs-shift main 01b31dba: thighs+shins up 10 more px (thigh boxes 257/404,680->257/404,670; shin boxes 240/423,908->240/423,898; hip joints 340/451,712->340/451,702; knee joints 305/465,933->305/465,923), joints rebaked exact connection, all else exact. Prior legs shift on pelvis scale 737dd6b2: shins+thighs both right 5px up 25px (thigh boxes 252/399,705->257/404,680; shin boxes 235/418,933->240/423,908; hip joints 335/446,737->340/451,712; knee joints 300/460,958->305/465,933), joints rebaked exact connection, all else exact. Prior pelvis/cape scale on forearm layer 10d4403e: pelvis scale down 25% (owner said about 50% or about 25% - chose 25%, flagged for verdict, 50% not applied) centred x400 waist-anchored then up 25px (pelvis_top 595->570, box 274x228->206x171), thighs+calves up 25px with it (hip 762->737, knee 983->958, boxes -25y) NO leg scale down; cape scale EXACT unchanged owner follow-up: box 419x679 at (190.12,270), cape_top (400,300), hem ~949. Prior forearm layer: forearms to layer behind biceps/upper arms, biceps on top of forearms (was biceps behind forearm); all placements/joints/pieces exact. Prior layer/spread: calf/shin behind thigh in front cape, biceps in front torso/neck, head down 10px more (box y72.5->82.5), legs spread thighs+calves +10px space middle (5px/side, hip/knee joints+boxes moved outward, knee balls coincident). Prior: thigh+calf x1.25 lowered50, arms attached exact balls, cape down 100px more (box y170->270, cape_top 200->300) behind torso. Joints = measured ball/bottom connection centres.",
   "joints": {
    "waist": [
     400,
@@ -61,7 +61,6 @@
    ]
   },
   "layer_order_back_to_front": [
-   "cape",
    "shin_L",
    "shin_R",
    "thigh_L",
@@ -73,7 +72,8 @@
    "forearm_R",
    "upper_arm_L",
    "upper_arm_R",
-   "head"
+   "head",
+   "cape"
   ],
   "mirror_rule": "exact flip x'=800-x L/R swap"
  },
@@ -470,7 +470,555 @@
     ]
    }
   },
-  "joint_graph": "waist->torso->neck/head, waist->torso->shoulder->elbow->forearm(hand fused), waist->pelvis->hip->thigh->knee->shin(boot fused), waist->cape_top->cape; child pivot = shared joint, FK rotations only, no free offsets"
+  "joint_graph": "waist->torso->neck/head, waist->torso->shoulder->elbow->forearm(hand fused), waist->pelvis->hip->thigh->knee->shin(boot fused), waist->cape_top->cape; child pivot = shared joint, FK rotations only, no free offsets",
+  "bake_all_lock": {
+   "rule": "BAKE ALL no-regress: baked = pieces+sha256, source/render scale+size, neutral placement box, layer order (cape top), canvas, every joint coordinate, every pivot (joint+fraction+registration), parent-child connection graph, mirror rule, FLA registration+timeline placement. Runtime free only: pose angles, bob, cape lag, timing. Any change = new version, never edit baked values silently.",
+   "canvas": [
+    800,
+    1350
+   ],
+   "layer_order_back_to_front": [
+    "shin_L",
+    "shin_R",
+    "thigh_L",
+    "thigh_R",
+    "pelvis",
+    "torso",
+    "neck",
+    "forearm_L",
+    "forearm_R",
+    "upper_arm_L",
+    "upper_arm_R",
+    "head",
+    "cape"
+   ],
+   "cape_layer": "closest/top (frontmost, last)",
+   "joints": {
+    "waist": [
+     400,
+     595
+    ],
+    "neck": [
+     400,
+     300
+    ],
+    "cape_top": [
+     400,
+     300
+    ],
+    "shoulder_L": [
+     286,
+     333
+    ],
+    "shoulder_R": [
+     512,
+     333
+    ],
+    "elbow_L": [
+     208,
+     497
+    ],
+    "elbow_R": [
+     590,
+     497
+    ],
+    "hip_L": [
+     340,
+     702
+    ],
+    "hip_R": [
+     451,
+     702
+    ],
+    "knee_L": [
+     305,
+     923
+    ],
+    "knee_R": [
+     465,
+     923
+    ],
+    "pelvis_top": [
+     400,
+     570
+    ]
+   },
+   "connections": [
+    {
+     "joint": "waist",
+     "parent": "pelvis_top/pelvis",
+     "child": "torso",
+     "at": [
+      400,
+      595
+     ]
+    },
+    {
+     "joint": "pelvis_top",
+     "parent": "waist/torso",
+     "child": "pelvis",
+     "at": [
+      400,
+      570
+     ]
+    },
+    {
+     "joint": "neck",
+     "parent": "torso",
+     "child": "neck+head",
+     "at": [
+      400,
+      300
+     ]
+    },
+    {
+     "joint": "cape_top",
+     "parent": "torso/waist",
+     "child": "cape (top layer)",
+     "at": [
+      400,
+      300
+     ]
+    },
+    {
+     "joint": "shoulder_L",
+     "parent": "torso",
+     "child": "upper_arm_L (bicep)",
+     "at": [
+      286,
+      333
+     ]
+    },
+    {
+     "joint": "shoulder_R",
+     "parent": "torso",
+     "child": "upper_arm_R (bicep)",
+     "at": [
+      512,
+      333
+     ]
+    },
+    {
+     "joint": "elbow_L",
+     "parent": "upper_arm_L",
+     "child": "forearm_L (hand fused)",
+     "at": [
+      208,
+      497
+     ]
+    },
+    {
+     "joint": "elbow_R",
+     "parent": "upper_arm_R",
+     "child": "forearm_R (hand fused)",
+     "at": [
+      590,
+      497
+     ]
+    },
+    {
+     "joint": "hip_L",
+     "parent": "pelvis",
+     "child": "thigh_L",
+     "at": [
+      340,
+      702
+     ]
+    },
+    {
+     "joint": "hip_R",
+     "parent": "pelvis",
+     "child": "thigh_R",
+     "at": [
+      451,
+      702
+     ]
+    },
+    {
+     "joint": "knee_L",
+     "parent": "thigh_L",
+     "child": "shin_L (boot fused)",
+     "at": [
+      305,
+      923
+     ]
+    },
+    {
+     "joint": "knee_R",
+     "parent": "thigh_R",
+     "child": "shin_R (boot fused)",
+     "at": [
+      465,
+      923
+     ]
+    }
+   ],
+   "pivots": {
+    "cape": {
+     "joint": "cape_top",
+     "at": [
+      400,
+      300
+     ],
+     "fraction": [
+      0.5009,
+      0.0442
+     ],
+     "registration_px": [
+      107.69,
+      15.38
+     ],
+     "neutral_box": [
+      190.12,
+      270.0,
+      419,
+      679
+     ],
+     "render_scale": 1.9500000000000002,
+     "render_size": [
+      419,
+      679
+     ],
+     "sha256": "fd134d0a521ea341819821e267df80400d9d29fddff85267edef74a4fe721755"
+    },
+    "thigh_L": {
+     "joint": "hip_L",
+     "at": [
+      340,
+      702
+     ],
+     "fraction": [
+      0.6385,
+      0.1176
+     ],
+     "registration_px": [
+      74.06,
+      28.47
+     ],
+     "neutral_box": [
+      257,
+      670,
+      130,
+      272
+     ],
+     "render_scale": 1.125,
+     "render_size": [
+      130,
+      272
+     ],
+     "sha256": "a3fc0c6c7bf903171efe4a3e4410b57f91d3c6c5bc33208629654971efff71b2"
+    },
+    "thigh_R": {
+     "joint": "hip_R",
+     "at": [
+      451,
+      702
+     ],
+     "fraction": [
+      0.3643,
+      0.1176
+     ],
+     "registration_px": [
+      41.9,
+      28.47
+     ],
+     "neutral_box": [
+      404,
+      670,
+      129,
+      272
+     ],
+     "render_scale": 1.125,
+     "render_size": [
+      129,
+      272
+     ],
+     "sha256": "8768af6337c61cbfece85e10d866db4422a05a718d17b4431971c00c50dd847a"
+    },
+    "shin_L": {
+     "joint": "knee_L",
+     "at": [
+      305,
+      923
+     ],
+     "fraction": [
+      0.5078,
+      0.0737
+     ],
+     "registration_px": [
+      57.89,
+      22.2
+     ],
+     "neutral_box": [
+      240,
+      898,
+      128,
+      339
+     ],
+     "render_scale": 1.125,
+     "render_size": [
+      128,
+      339
+     ],
+     "sha256": "9a8b59ac2b68abcf4f7f2ccc54d3cc27eaf2adae6e16834602403a59f44b90a9"
+    },
+    "shin_R": {
+     "joint": "knee_R",
+     "at": [
+      465,
+      923
+     ],
+     "fraction": [
+      0.3307,
+      0.0737
+     ],
+     "registration_px": [
+      37.37,
+      22.2
+     ],
+     "neutral_box": [
+      423,
+      898,
+      127,
+      339
+     ],
+     "render_scale": 1.125,
+     "render_size": [
+      127,
+      339
+     ],
+     "sha256": "da75b3970de8dc168e11f21e1af35a76ba7c050446a6ec577861bb82ce54b826"
+    },
+    "upper_arm_L": {
+     "joint": "shoulder_L",
+     "at": [
+      286,
+      333
+     ],
+     "fraction": [
+      0.9062,
+      0.1528
+     ],
+     "registration_px": [
+      114.19,
+      32.54
+     ],
+     "neutral_box": [
+      170,
+      300,
+      128,
+      216
+     ],
+     "render_scale": 1.0125000000000002,
+     "render_size": [
+      128,
+      216
+     ],
+     "sha256": "e932ea6352d0c172831e7f4e9fe55606e5d51ca0acdff56c380a9715a1d5ae65"
+    },
+    "upper_arm_R": {
+     "joint": "shoulder_R",
+     "at": [
+      512,
+      333
+     ],
+     "fraction": [
+      0.0781,
+      0.1528
+     ],
+     "registration_px": [
+      9.84,
+      32.54
+     ],
+     "neutral_box": [
+      502,
+      300,
+      128,
+      216
+     ],
+     "render_scale": 1.0125000000000002,
+     "render_size": [
+      128,
+      216
+     ],
+     "sha256": "72ca16cbffa730dd0c998687e15a25babe6be877f336d521a2ee514e697e6de4"
+    },
+    "pelvis": {
+     "joint": "pelvis_top",
+     "at": [
+      400,
+      570
+     ],
+     "fraction": [
+      0.5001,
+      0.0658
+     ],
+     "registration_px": [
+      96.03,
+      10.53
+     ],
+     "neutral_box": [
+      297.47,
+      558.75,
+      205,
+      171
+     ],
+     "render_scale": 1.0687499999999999,
+     "render_size": [
+      205,
+      171
+     ],
+     "sha256": "fe7e6e5df586971de0be37a24dd1c71417fe872b879aeec5c9889fbefa559085"
+    },
+    "torso": {
+     "joint": "waist",
+     "at": [
+      400,
+      595
+     ],
+     "fraction": [
+      0.4972,
+      1.036
+     ],
+     "registration_px": [
+      180.0,
+      306.67
+     ],
+     "neutral_box": [
+      197.62,
+      250.0,
+      407,
+      333
+     ],
+     "render_scale": 1.125,
+     "render_size": [
+      407,
+      333
+     ],
+     "sha256": "baaa5083746e4d5598eb06ff553fc7d7288cb6f3e4b88f5320dfc29d28aefdf6"
+    },
+    "neck": {
+     "joint": "neck",
+     "at": [
+      400,
+      300
+     ],
+     "fraction": [
+      0.501,
+      0.7812
+     ],
+     "registration_px": [
+      82.67,
+      110.94
+     ],
+     "neutral_box": [
+      306.81,
+      175.0,
+      186,
+      160
+     ],
+     "render_scale": 1.125,
+     "render_size": [
+      186,
+      160
+     ],
+     "sha256": "b8d44f37a7e725bf5e4eaa94823253b2905d4084e6af843bbdfce4220fd544ce"
+    },
+    "forearm_L": {
+     "joint": "elbow_L",
+     "at": [
+      208,
+      497
+     ],
+     "fraction": [
+      0.7981,
+      0.0543
+     ],
+     "registration_px": [
+      82.2,
+      14.84
+     ],
+     "neutral_box": [
+      125,
+      482,
+      104,
+      276
+     ],
+     "render_scale": 1.0125000000000002,
+     "render_size": [
+      104,
+      276
+     ],
+     "sha256": "4b4f1a8ecc4f4678e66418e09db9c0f88401d1ea4d1e279e557422126c4ba483"
+    },
+    "forearm_R": {
+     "joint": "elbow_R",
+     "at": [
+      590,
+      497
+     ],
+     "fraction": [
+      0.2019,
+      0.0543
+     ],
+     "registration_px": [
+      20.8,
+      14.84
+     ],
+     "neutral_box": [
+      569,
+      482,
+      104,
+      276
+     ],
+     "render_scale": 1.0125000000000002,
+     "render_size": [
+      104,
+      276
+     ],
+     "sha256": "295aa85fdd344738f688b3e5283817ef95f3a0a14379a4d6b5a7cbd8d83b2c58"
+    },
+    "head": {
+     "joint": "neck",
+     "at": [
+      400,
+      300
+     ],
+     "fraction": [
+      0.499,
+      0.8906
+     ],
+     "registration_px": [
+      83.33,
+      184.35
+     ],
+     "neutral_box": [
+      306.19,
+      92.5,
+      188,
+      233
+     ],
+     "render_scale": 1.125,
+     "render_size": [
+      188,
+      233
+     ],
+     "sha256": "5888df36b3feaffb90fc8f73919efd117c02b07a137d297c259594967f0fc0f2"
+    }
+   },
+   "runtime_free": [
+    "pose angles",
+    "bob",
+    "cape lag",
+    "timing"
+   ],
+   "owed_not_baked": [
+    "hand swap (hand fused forearm)",
+    "separate belt (belt fused pelvis)",
+    "boot swap (boot fused shin)",
+    "Animate open verification"
+   ]
+  }
  },
  "runtime": [
   "pose angles",
@@ -620,7 +1168,7 @@
  "defects": [
   "primary cape contact-sheet-scale copy (native A08 Row4_1 not located Nov1), hem ends ~949 cape scale exact unchanged",
   "belt fused pelvis, hand fused forearm, boot fused shin \u2014 separate swaps owed",
-  "cape behind torso per Nov1 layer (back torso/pelvis visible), not over"
+  "cape closest/top layer owner Dec25 (frontmost over head/torso/legs), hem ~949"
  ],
- "signature": "\u2014 Muse Cape (back head down10 lane)"
+ "signature": "\u2014 Muse Cape (back cape top bake all lane)"
 }

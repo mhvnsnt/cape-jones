@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
-"""Back rig head down10 Dec25: head down 10px from legs-up10 main 07eea1aa, joints rebaked.
+"""Back rig cape top layer + bake all Dec25: cape closest/top layer from head-down10 main 41e18155, then bake everything (joints/pivots exact connection all, placements/layer/scale/hash manifest/FLA) so model does not regress.
 Existing pieces only, byte-identical. Golden law, no square/band/partition/crossfade.
-— Muse Cape (back head down10 lane)"""
+— Muse Cape (back cape top bake all lane)"""
 from PIL import Image, ImageDraw
 import math, os, json, hashlib, shutil, subprocess, zipfile
 ROOT=os.path.expanduser("~/workspace/cape-jones-rig"); HERE=os.path.join(ROOT,"master/baked-back-rig")
@@ -33,7 +33,7 @@ SCALE_MULT={"thigh_L":1.25,"thigh_R":1.25,"shin_L":1.25,"shin_R":1.25,"pelvis":0
 PIVOT={"cape":"cape_top","thigh_L":"hip_L","thigh_R":"hip_R","shin_L":"knee_L","shin_R":"knee_R",
  "upper_arm_L":"shoulder_L","upper_arm_R":"shoulder_R","pelvis":"pelvis_top","torso":"waist","neck":"neck",
  "forearm_L":"elbow_L","forearm_R":"elbow_R","head":"neck"}
-LAYER=["cape","shin_L","shin_R","thigh_L","thigh_R","pelvis","torso","neck","forearm_L","forearm_R","upper_arm_L","upper_arm_R","head"]
+LAYER=["shin_L","shin_R","thigh_L","thigh_R","pelvis","torso","neck","forearm_L","forearm_R","upper_arm_L","upper_arm_R","head","cape"]  # cape closest/top layer (owner Dec25)
 pieces={}
 for name,(fn,s,x,y) in SRC.items():
     src=os.path.join("/tmp/backpack2",fn); dst=os.path.join(PIECES,name+".png")
@@ -143,19 +143,39 @@ if __name__=="__main__":
         corners=[im.getpixel((0,0))[3],im.getpixel((im.width-1,0))[3],im.getpixel((0,im.height-1))[3],im.getpixel((im.width-1,im.height-1))[3]]
         gate.append(dict(piece=name,blocklisted=pc['sha256'] in hashes,corners_alpha=corners))
     manifest=dict(name="cape-jones-back-rig-baked",version="2026-12-25",
-      status="head-down10 candidate verdict owed NOT owner-approved",
+      status="cape-top-layer bake-all candidate verdict owed NOT owner-approved",
       base="back-pack-base-20261101 Nov1 back fixed (close/incomplete: FK pivots/gates owed, cape hem hip)",
       law="GOLDEN-RIG-METHOD-LAW: existing drawn pieces byte-identical, no partition/square/band/crossfade, pivots exact connection",
-      compute=dict(canvas=[W,H],method="Owner head down10 Dec25 on legs-up10 main 07eea1aa: head down 10px (head box y 82.5->92.5, neck joint (400,300) exact connection unchanged, head pivot fraction/registration rebaked), joints rebaked exact connection, all else exact. Prior legs up10 Dec25 on legs-shift main 01b31dba: thighs+shins up 10 more px (thigh boxes 257/404,680->257/404,670; shin boxes 240/423,908->240/423,898; hip joints 340/451,712->340/451,702; knee joints 305/465,933->305/465,923), joints rebaked exact connection, all else exact. Prior legs shift on pelvis scale 737dd6b2: shins+thighs both right 5px up 25px (thigh boxes 252/399,705->257/404,680; shin boxes 235/418,933->240/423,908; hip joints 335/446,737->340/451,712; knee joints 300/460,958->305/465,933), joints rebaked exact connection, all else exact. Prior pelvis/cape scale on forearm layer 10d4403e: pelvis scale down 25% (owner said about 50% or about 25% - chose 25%, flagged for verdict, 50% not applied) centred x400 waist-anchored then up 25px (pelvis_top 595->570, box 274x228->206x171), thighs+calves up 25px with it (hip 762->737, knee 983->958, boxes -25y) NO leg scale down; cape scale EXACT unchanged owner follow-up: box 419x679 at (190.12,270), cape_top (400,300), hem ~949. Prior forearm layer: forearms to layer behind biceps/upper arms, biceps on top of forearms (was biceps behind forearm); all placements/joints/pieces exact. Prior layer/spread: calf/shin behind thigh in front cape, biceps in front torso/neck, head down 10px more (box y72.5->82.5), legs spread thighs+calves +10px space middle (5px/side, hip/knee joints+boxes moved outward, knee balls coincident). Prior: thigh+calf x1.25 lowered50, arms attached exact balls, cape down 100px more (box y170->270, cape_top 200->300) behind torso. Joints = measured ball/bottom connection centres.",
+      compute=dict(canvas=[W,H],method="Owner cape top layer + bake all Dec25 on head-down10 main 41e18155: cape moved rearmost->closest/top layer (frontmost, after head), all placements/joints/scale/pieces exact; then BAKE ALL no-regress lock: every joint/pivot exact connection, placements, layer order, render scale, sha256 hashes, FLA registration+timeline placement baked in manifest/FLA (see baked.bake_all_lock). Prior head down10 on legs-up10 main 07eea1aa: head down 10px (head box y 82.5->92.5, neck joint (400,300) exact connection unchanged, head pivot fraction/registration rebaked), joints rebaked exact connection, all else exact. Prior legs up10 Dec25 on legs-shift main 01b31dba: thighs+shins up 10 more px (thigh boxes 257/404,680->257/404,670; shin boxes 240/423,908->240/423,898; hip joints 340/451,712->340/451,702; knee joints 305/465,933->305/465,923), joints rebaked exact connection, all else exact. Prior legs shift on pelvis scale 737dd6b2: shins+thighs both right 5px up 25px (thigh boxes 252/399,705->257/404,680; shin boxes 235/418,933->240/423,908; hip joints 335/446,737->340/451,712; knee joints 300/460,958->305/465,933), joints rebaked exact connection, all else exact. Prior pelvis/cape scale on forearm layer 10d4403e: pelvis scale down 25% (owner said about 50% or about 25% - chose 25%, flagged for verdict, 50% not applied) centred x400 waist-anchored then up 25px (pelvis_top 595->570, box 274x228->206x171), thighs+calves up 25px with it (hip 762->737, knee 983->958, boxes -25y) NO leg scale down; cape scale EXACT unchanged owner follow-up: box 419x679 at (190.12,270), cape_top (400,300), hem ~949. Prior forearm layer: forearms to layer behind biceps/upper arms, biceps on top of forearms (was biceps behind forearm); all placements/joints/pieces exact. Prior layer/spread: calf/shin behind thigh in front cape, biceps in front torso/neck, head down 10px more (box y72.5->82.5), legs spread thighs+calves +10px space middle (5px/side, hip/knee joints+boxes moved outward, knee balls coincident). Prior: thigh+calf x1.25 lowered50, arms attached exact balls, cape down 100px more (box y170->270, cape_top 200->300) behind torso. Joints = measured ball/bottom connection centres.",
         joints=JOINTS,layer_order_back_to_front=LAYER,mirror_rule="exact flip x'=800-x L/R swap"),
       baked=dict(pieces={k:{kk:vv for kk,vv in v.items() if kk!='im'} for k,v in pieces.items()},
-        joint_graph="waist->torso->neck/head, waist->torso->shoulder->elbow->forearm(hand fused), waist->pelvis->hip->thigh->knee->shin(boot fused), waist->cape_top->cape; child pivot = shared joint, FK rotations only, no free offsets"),
+        joint_graph="waist->torso->neck/head, waist->torso->shoulder->elbow->forearm(hand fused), waist->pelvis->hip->thigh->knee->shin(boot fused), waist->cape_top->cape; child pivot = shared joint, FK rotations only, no free offsets",
+        bake_all_lock=dict(
+          rule="BAKE ALL no-regress: baked = pieces+sha256, source/render scale+size, neutral placement box, layer order (cape top), canvas, every joint coordinate, every pivot (joint+fraction+registration), parent-child connection graph, mirror rule, FLA registration+timeline placement. Runtime free only: pose angles, bob, cape lag, timing. Any change = new version, never edit baked values silently.",
+          canvas=[W,H],layer_order_back_to_front=LAYER,cape_layer="closest/top (frontmost, last)",
+          joints=JOINTS,
+          connections=[
+            dict(joint="waist",parent="pelvis_top/pelvis",child="torso",at=JOINTS["waist"]),
+            dict(joint="pelvis_top",parent="waist/torso",child="pelvis",at=JOINTS["pelvis_top"]),
+            dict(joint="neck",parent="torso",child="neck+head",at=JOINTS["neck"]),
+            dict(joint="cape_top",parent="torso/waist",child="cape (top layer)",at=JOINTS["cape_top"]),
+            dict(joint="shoulder_L",parent="torso",child="upper_arm_L (bicep)",at=JOINTS["shoulder_L"]),
+            dict(joint="shoulder_R",parent="torso",child="upper_arm_R (bicep)",at=JOINTS["shoulder_R"]),
+            dict(joint="elbow_L",parent="upper_arm_L",child="forearm_L (hand fused)",at=JOINTS["elbow_L"]),
+            dict(joint="elbow_R",parent="upper_arm_R",child="forearm_R (hand fused)",at=JOINTS["elbow_R"]),
+            dict(joint="hip_L",parent="pelvis",child="thigh_L",at=JOINTS["hip_L"]),
+            dict(joint="hip_R",parent="pelvis",child="thigh_R",at=JOINTS["hip_R"]),
+            dict(joint="knee_L",parent="thigh_L",child="shin_L (boot fused)",at=JOINTS["knee_L"]),
+            dict(joint="knee_R",parent="thigh_R",child="shin_R (boot fused)",at=JOINTS["knee_R"])],
+          pivots={k:dict(joint=v["pivot_joint"],at=JOINTS[v["pivot_joint"]],fraction=v["pivot_fraction"],registration_px=v["registration_px"],neutral_box=v["neutral_box"],render_scale=v["render_scale"],render_size=v["render_size"],sha256=v["sha256"]) for k,v in pieces.items()},
+          runtime_free=["pose angles","bob","cape lag","timing"],
+          owed_not_baked=["hand swap (hand fused forearm)","separate belt (belt fused pelvis)","boot swap (boot fused shin)","Animate open verification"])),
       runtime=["pose angles","bob","cape lag","timing","hand swap owed (hand fused forearm)","separate belt owed (belt fused pelvis)"],
       gate=dict(pieces=gate,blocklisted_count=sum(g['blocklisted'] for g in gate),joint_gap_max_px=round(maxgap,6),sweep="101 poses torso/pelvis/arm/leg"),
       defects=["primary cape contact-sheet-scale copy (native A08 Row4_1 not located Nov1), hem ends ~949 cape scale exact unchanged",
         "belt fused pelvis, hand fused forearm, boot fused shin — separate swaps owed",
-        "cape behind torso per Nov1 layer (back torso/pelvis visible), not over"],
-      signature="— Muse Cape (back head down10 lane)")
+        "cape closest/top layer owner Dec25 (frontmost over head/torso/legs), hem ~949"],
+      signature="— Muse Cape (back cape top bake all lane)")
     json.dump(manifest,open(os.path.join(HERE,"baked-back-rig.json"),"w"),indent=1)
     # FLA/XFL registration at baked pivots
     fla=os.path.join(HERE,"fla","cape-jones-baked-back"); shutil.rmtree(os.path.join(HERE,"fla"),ignore_errors=True)
@@ -165,9 +185,25 @@ if __name__=="__main__":
         media+=f'<DOMBitmapItem name="media/{f}" href="media/{f}"/>'; ax,ay=pieces[name]["registration_px"]
         sym=(f'<?xml version="1.0" encoding="UTF-8"?>\n<DOMSymbolItem xmlns="http://ns.adobe.com/xfl/2008/" name="pieces/{name}" symbolType="graphic"><timeline><DOMTimeline name="pieces/{name}"><layers><DOMLayer name="art"><frames><DOMFrame index="0" duration="1" name="{name}" labelType="name"><elements><DOMBitmapInstance libraryItemName="media/{f}"><matrix><Matrix tx="{-ax}" ty="{-ay}"/></matrix></DOMBitmapInstance></elements></DOMFrame></frames></DOMLayer></layers></DOMTimeline></timeline></DOMSymbolItem>')
         open(os.path.join(fla,"LIBRARY",name+".xml"),"w").write(sym); symbols+=f'<Include href="{name}.xml"/>'
-    dom=(f'<?xml version="1.0" encoding="UTF-8"?>\n<DOMDocument xmlns="http://ns.adobe.com/xfl/2008/" width="800" height="1350" frameRate="24" backgroundColor="#26262e"><media>{media}</media><symbols>{symbols}</symbols><timelines><DOMTimeline name="cape-jones-baked-back"><layers><DOMLayer name="rig"><frames><DOMFrame index="0" duration="1"/></frames></DOMLayer></layers></DOMTimeline></timelines></DOMDocument>')
+    layers=""
+    for name in reversed(LAYER):  # Animate layer list top->bottom; cape first = closest/top
+        jx,jy=JOINTS[PIVOT[name]]; sc=pieces[name]["render_scale"]
+        layers+=f'<DOMLayer name="{name}"><frames><DOMFrame index="0" duration="1"><elements><DOMSymbolInstance libraryItemName="pieces/{name}" symbolType="graphic"><matrix><Matrix a="{sc}" d="{sc}" tx="{jx}" ty="{jy}"/></matrix></DOMSymbolInstance></elements></DOMFrame></frames></DOMLayer>'
+    dom=(f'<?xml version="1.0" encoding="UTF-8"?>\n<DOMDocument xmlns="http://ns.adobe.com/xfl/2008/" width="800" height="1350" frameRate="24" backgroundColor="#26262e"><media>{media}</media><symbols>{symbols}</symbols><timelines><DOMTimeline name="cape-jones-baked-back"><layers>{layers}</layers></DOMTimeline></timelines></DOMDocument>')
     open(os.path.join(fla,"DOMDocument.xml"),"w").write(dom); open(os.path.join(fla,"META-INF","mimetype"),"w").write("application/vnd.adobe.xfl")
     with zipfile.ZipFile(os.path.join(HERE,"cape-jones-baked-back.fla"),"w",zipfile.ZIP_DEFLATED) as z:
         for root,_,files in os.walk(fla):
             for f in files: z.write(os.path.join(root,f),os.path.relpath(os.path.join(root,f),fla))
+    # BAKE-ALL verification: hashes, pivot math, layer, FLA registration+timeline
+    assert LAYER[-1]=="cape" and len(LAYER)==13 and set(LAYER)==set(pieces)
+    for name,pc in pieces.items():
+        assert hashlib.sha256(open(os.path.join(PIECES,name+".png"),'rb').read()).hexdigest()==pc['sha256'],name
+        j=JOINTS[pc['pivot_joint']]; bx,by,nw,nh=pc['neutral_box']
+        assert abs((j[0]-bx)/nw-pc['pivot_fraction'][0])<0.001 and abs((j[1]-by)/nh-pc['pivot_fraction'][1])<0.001,name
+        sym=open(os.path.join(fla,"LIBRARY",name+".xml")).read()
+        assert f'tx="{-pc["registration_px"][0]}"' in sym and f'ty="{-pc["registration_px"][1]}"' in sym,name
+    domtxt=open(os.path.join(fla,"DOMDocument.xml")).read()
+    assert domtxt.index('name="cape"')<domtxt.index('name="head"')  # cape top layer first in Animate list
+    for name in LAYER: assert f'libraryItemName="pieces/{name}"' in domtxt,name
+    print("bake_all_verify PASS cape_top hashes pivots fla_timeline")
     print("pieces",len(pieces),"maxgap",maxgap,"blocklisted",manifest['gate']['blocklisted_count'],"fla",os.path.getsize(os.path.join(HERE,"cape-jones-baked-back.fla")))
