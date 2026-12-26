@@ -1,7 +1,7 @@
 {
  "name": "cape-jones-back-rig-baked",
  "version": "2026-12-25",
- "status": "arms-in5 candidate verdict owed NOT owner-approved",
+ "status": "OWNER-APPROVED Dec25 thumbs-up + Dec26 owner confirmed approved; bake verified Dec26, approved base ff00ea81, do not regress",
  "base": "back-pack-base-20261101 Nov1 back fixed (close/incomplete: FK pivots/gates owed, cape hem hip)",
  "law": "GOLDEN-RIG-METHOD-LAW: existing drawn pieces byte-identical, no partition/square/band/crossfade, pivots exact connection",
  "compute": {
@@ -1170,5 +1170,50 @@
   "belt fused pelvis, hand fused forearm, boot fused shin \u2014 separate swaps owed",
   "cape closest/top layer owner Dec25 (frontmost over head/torso/legs), hem ~949"
  ],
- "signature": "\u2014 Muse Cape (back arms in5 lane)"
+ "signature": "\u2014 Muse Cape (back arms in5 lane)",
+ "bake_verify_dec26": {
+  "approved_base": "ff00ea81",
+  "verified_on_main_includes_seated_lock": "9aeab9a0",
+  "method": "independent alpha-mask contact audit neutral pose + pivot math + sha256 + own-eyes neutral/joints overlay",
+  "pieces_hash_ok": 13,
+  "pivot_err_max_px": 0.02,
+  "connections_overlap_px": {
+   "waist_torso_pelvis": 3699,
+   "neck_torso_neck": 10790,
+   "neck_head": 17201,
+   "cape_neck": 5756,
+   "cape_torso": 72899,
+   "shoulder_L": 9025,
+   "shoulder_R": 9485,
+   "elbow_L": 1331,
+   "elbow_R": 1383,
+   "hip_L": 2322,
+   "hip_R": 2828,
+   "knee_L": 2505,
+   "knee_R": 2501
+  },
+  "floating_joints": 0,
+  "note": "waist and cape_top pivots sit at piece edge/scoop (joint disc 0 in torso/cape mask) but parent-child alpha overlap is thousands of px - connected, not floating. No placement changed, approved preserved exact.",
+  "layer_order_back_to_front": [
+   "shin_L",
+   "shin_R",
+   "thigh_L",
+   "thigh_R",
+   "pelvis",
+   "torso",
+   "neck",
+   "forearm_L",
+   "forearm_R",
+   "upper_arm_L",
+   "upper_arm_R",
+   "head",
+   "cape"
+  ],
+  "owed_not_baked": [
+   "hand swap fused forearm",
+   "separate belt fused pelvis",
+   "boot swap fused shin",
+   "Animate open verification"
+  ]
+ }
 }
