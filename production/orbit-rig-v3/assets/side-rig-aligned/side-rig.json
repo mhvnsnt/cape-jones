@@ -169,7 +169,7 @@
     0.08
    ],
    "end_fraction": [
-    0.59,
+    0.671,
     0.95
    ]
   },
@@ -393,6 +393,12 @@
   "fix": "hand scale 90->93 (cuff w48->50, junction diff 4->2px; full gauntlet-mouth match would need 1.27x oversize fist, rejected), shift right 1px centre offset->0.5px, up 6px cuff tucked under gauntlet; pivot frac (0.525,0.95)->(0.537,0.8855) so offset rotates with forearm, flush holds through walk",
   "result": "max cuff gap 0px all cuff columns x346-392, overlap 489px hidden behind gauntlet (farthest layer), piece bytes exact",
   "proof": "proof/side-rig-aligned/closeup-wrist-far.jpg + neutral-pose.jpg + walk.mp4"
+ },
+ "near_wrist_flush": {
+  "rule": "front/near close fist too far left; compute wrist flush move right measured; far fist exact unchanged",
+  "measured": "forearm_near visual wrist centre frac x0.671 (alpha x48-93/105 @y0.95) vs old end 0.59 = 8.5px right rendered; gauntlet junction row y609 x383-417 c400, hand cuff row y610 x374-414 c394 (6px left)",
+  "fix": "forearm_near end_fraction x 0.59->0.671, hand_near moved right 8.5px neutral in forearm local axis (holds through swing), no up/down, no scale, piece bytes exact; hand_far/forearm_far untouched exact",
+  "proof": "proof/side-rig-aligned/closeup-wrist-near.jpg + neutral-pose.jpg + walk.mp4"
  },
  "layer_cape_fix": "far arm + far leg behind cape furthest back layer; cape_top 392,248->412,272 closer to body and lower aligned shoulders/neck; walk natural swing leg17 arm13 knee16 bob cape lag; belts/head/forearms exact unchanged"
 }
