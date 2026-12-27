@@ -1,0 +1,23 @@
+# Pantera: his real 3D show rig, classic (default) attire — purple tights, black
+# panther mask, red trunks (characters/pantera/show-rig/README.md). Spawned in the
+# 3D world at the Wave 3 placed body (src/chimera-wave3/tuning.js npcBodiesAt:
+# lot_ground stand x1.2 z11.4 at night, back_fence x-2.0 z20.6 after midnight);
+# the script hides him when the schedule has him elsewhere. Native 1.75 m, feet
+# at y=0, faces +Z in the GLB: never rescaled. Clips are his own baked show clips
+# in the same GLB. Eye-check Dec 26: 'neutral' (1.0 s, grounded fighting
+# stance) is the stand idle and lowercase 'walk' (0.33 s) the walk; 'Idle' is a
+# traveling show clip (arcs 0.35 m off the ground, drifts 1 m) and 'Walk'/'Run'
+# are static T-poses, so neither is used here. 3D view only: the 2D view stays the
+# 2D rig on 2D plates (check_2d gate), Pantera's 2D-show composite is the
+# show-rig render pipeline, not this world.
+id: pantera
+kind: model
+src: ../characters/pantera/show-rig/glb/classic.glb
+body: character
+radius: 0.3
+views: ['3d']
+script: scripts/objects/pantera.js
+clips: {idle: neutral, walk: walk}
+# Walk speed matched to the Walk clip's stride so feet do not slide; measured
+# from the clip's foot travel in the Dec 26 eye-check (see proof/pantera-spawn-dec26).
+walk_speed: 1.3
