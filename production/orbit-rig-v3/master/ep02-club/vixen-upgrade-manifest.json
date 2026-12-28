@@ -1,0 +1,37 @@
+{
+  "club": "VIXEN",
+  "status": "VERDICT OWED not approved",
+  "key_card_preserved": {
+    "file": "proof/ep02-club/key-card-wide-vixen-magenta.jpg",
+    "sha256": "ab59a6ab0bd56d2bf7d5f7e3da9860b2262159d9e204920a4795da600b901166"
+  },
+  "proof": "proof/ep02-club/vixen-layered-upgrade-proof.mp4 144f/24fps 1280x720 ffprobe verified",
+  "layers": [
+    {
+      "file": "FX-disco-ball-piece.png",
+      "sha256": "4c39a9a7a93a365731adda9f3a9ad9335fe5271fd4c26c6e94953a259c7cf86f"
+    },
+    {
+      "file": "FX-money-bill-painted.png",
+      "sha256": "46d95659a873a0db99f780c728cb6b7b4d68ecb87e411495149cb30496ee8b6e"
+    },
+    {
+      "file": "FX-neon-sign-glow.png",
+      "sha256": "f02a5e8d96bd880cdb6ccd70aa5a07bef47f045722b590469b0353d6c91b7f5d"
+    },
+    {
+      "file": "L0-cleanplate-no-baked-money.png",
+      "sha256": "8837df3d67b6562225dd79c76420318217922ab2d02afda0694da66cd131c073"
+    },
+    {
+      "file": "L1-midground-stage-bar-booths.png",
+      "sha256": "c88a9d80575520c7d650b6abdc5364395ed0e3555a0345dbca1b9fcda433a0d2"
+    },
+    {
+      "file": "L2-foreground-railing-truegap.png",
+      "sha256": "1b7c98358b569fe8a6bea9a0ce5fdad3361dbc3c86f43eeb72057ff9e961b379"
+    }
+  ],
+  "doc": "VIXEN-UPGRADE-DEC28.md",
+  "signature": "\u2014 Muse Cape (VIXEN upgrade all lane)"
+}
