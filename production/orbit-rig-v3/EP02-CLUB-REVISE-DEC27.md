@@ -148,3 +148,8 @@ detail; BROTHERMAN in Ep2 or held for Ep4/5; first key card WIDE-CLUB
 go/no-go.
 
 — Muse Cape (club ep2 revise lane)
+
+## Research correction Dec 27-28
+See CLUB-RESEARCH-FINISH-DEC27.md for citations. Vault=nightclub not strip club; mezzanine/VIP/DJ=Vault-inspired, stage/money/booths/bar=Jack-inspired. Sheet proof/ep02-club/key-cards-plan-corrected.jpg is schematic floor plan, not background art.
+
+— Muse Cape (club research finish lane)
