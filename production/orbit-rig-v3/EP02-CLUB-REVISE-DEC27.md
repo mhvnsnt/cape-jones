@@ -160,3 +160,11 @@ See CLUB-RESEARCH-FINISH-DEC27.md for citations. Vault=nightclub not strip club;
 **Club name LOCKED: VIXEN** — owner pick V, 2026-12-27 23:16 CST (tapped VIXEN over HEROIN / The Flying Cape). Not a working name; do not rename without V. Manifest: master/ep02-club/club-manifest.json
 
 — Muse Cape (VIXEN club name lane)
+
+## Owner picks locked Dec 27 23:19 CST
+- **Girls locked: Saville, Roxy, Velvet** — the three dancing girls who work at VIXEN. Owner exact names; do not rename.
+- **BROTHERMAN Ep2 locked:** he shows up in Ep2 for the rival-regular money-throw contest. Ep4/5 is NOT his debut; Ep4/5 is a side episode going into side-character backstory/history.
+- **House Lights plot explained in a full sentence:** The VIXEN club is running perfectly under magenta neon, then the ugly bright house lights get stuck on and kill the mood, so Cape treats it like an attack on the night itself and puts on a huge show under the bad lights until the perfect club lighting comes back. **Owner approved: this plot can work — LOCKED Dec 27.**
+- **First key card made:** WIDE-CLUB x CLUB-MAGENTA, wide VIXEN interior, magenta/purple/neon-pink Vice City colourways and grading, money in air, mezzanine railing foreground, stage/bar/DJ/VIP. Proof: proof/ep02-club/key-card-wide-vixen-magenta.jpg (2048x1152, sha256 ab59a6ab0bd56d2bf7d5f7e3da9860b2262159d9e204920a4795da600b901166). **Verdict owed — not approved/locked art until V says so.** No people in card; character grade/layer cutout proof still owed.
+
+— Muse Cape (VIXEN picks key card lane)
