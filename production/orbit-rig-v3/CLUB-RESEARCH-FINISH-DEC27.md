@@ -80,7 +80,11 @@ schematic only, NOT background art, NOT a painted key card.
 Layers: bg LED/glow -> stage -> characters -> tables/booths ->
 railing FG clean alpha -> haze/money/glow. Light grades OVER characters.
 
-Owner picks still owed: club name, House Lights yes/no/change, girls
+Club name LOCKED: **VIXEN** (owner pick 2026-12-27 23:16 CST). Owner picks still owed: House Lights yes/no/change, girls
 names, BROTHERMAN Ep2 or Ep4/5, first painted key card go.
 
 — Muse Cape (club research finish lane)
+
+Club name locked **VIXEN**, owner pick 2026-12-27 23:16 CST.
+
+— Muse Cape (VIXEN club name lane)

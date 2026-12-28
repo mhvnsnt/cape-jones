@@ -1,6 +1,7 @@
 # Cape Jones Ep2 — Club Episode REVISED (Dec 27, 2026)
 
-**Status: DRAFT PROPOSALS — owner pick. Not canon until V picks.**
+**Status: DRAFT PROPOSALS — owner pick. Not canon until V picks, EXCEPT club name below (locked).**
+**Club name LOCKED: VIXEN** — owner pick V, 2026-12-27 23:16 CST (tapped VIXEN over HEROIN / The Flying Cape). Not a working name; do not rename without V.
 Supersedes the tip-jar-centered Ep2 in EP02-UNIVERSE-LANGUAGE-DEC27.md.
 Owner corrections Dec 27 22:56 CST, verbatim intent:
 - Missing tip jar = the three dancing girls' side gag, small-gig level,
@@ -22,7 +23,8 @@ Owner corrections Dec 27 22:56 CST, verbatim intent:
 
 ## 1. The club (original, GTA VI-inspired combined)
 
-Working name proposal: **THE CAPE VAULT** (owner pick/rename).
+**Club name LOCKED: VIXEN** — owner pick V, 2026-12-27 23:16 CST (tapped VIXEN over HEROIN / The Flying Cape). Not a working name; do not rename without V.
+(Superseded working-name proposal: THE CAPE VAULT — not picked.)
 Combined layout, one room the camera can live in all episode:
 - **Main floor:** circular main stage center, pole, money-throw zone around
   it (bills in air = particle layer, never a jar), low tables + booths ring.
@@ -143,7 +145,7 @@ girls/AfroBeatz/Jerome/BROTHERMAN club pose sets only as boards demand,
 light-state grade presets. Back-3Q finish only if a boarded shot needs it.
 
 ## 8. Owner picks owed
-Club name; Ep2 title/premise "House Lights" yes/no/change; girls names/roles
+Club name: **VIXEN — LOCKED, owner pick 2026-12-27.** Remaining: Ep2 title/premise "House Lights" yes/no/change; girls names/roles
 detail; BROTHERMAN in Ep2 or held for Ep4/5; first key card WIDE-CLUB
 go/no-go.
 
@@ -153,3 +155,8 @@ go/no-go.
 See CLUB-RESEARCH-FINISH-DEC27.md for citations. Vault=nightclub not strip club; mezzanine/VIP/DJ=Vault-inspired, stage/money/booths/bar=Jack-inspired. Sheet proof/ep02-club/key-cards-plan-corrected.jpg is schematic floor plan, not background art.
 
 — Muse Cape (club research finish lane)
+
+## Club name locked Dec 27
+**Club name LOCKED: VIXEN** — owner pick V, 2026-12-27 23:16 CST (tapped VIXEN over HEROIN / The Flying Cape). Not a working name; do not rename without V. Manifest: master/ep02-club/club-manifest.json
+
+— Muse Cape (VIXEN club name lane)
