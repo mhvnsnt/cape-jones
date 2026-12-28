@@ -1,0 +1,25 @@
+{
+ "pantera_BEFORE_v26cfg": {
+  "mesh_front_ang_deg_XZ": 132.1,
+  "opponent_ang": -90,
+  "mesh_front_vs_opponent_deg": 137.9,
+  "namedLeftToe_ang": -43.5,
+  "namedRightToe_ang": -9.1,
+  "pelvis_namedL_to_R_ang": 42.1
+ },
+ "pantera_AFTER_v27cfg": {
+  "mesh_front_ang_deg_XZ": -47.9,
+  "opponent_ang": -90,
+  "mesh_front_vs_opponent_deg": 42.1,
+  "namedLeftToe_ang": -8.8,
+  "namedRightToe_ang": -44.4,
+  "pelvis_namedL_to_R_ang": -137.9
+ },
+ "cloth_rest": {
+  "max_struct_stretch": 0.0431,
+  "mean_struct_stretch": 0.0066,
+  "hem_y": 0.296,
+  "max_dev_from_rigid_m": 0.8,
+  "mean_dev_from_rigid_m": 0.321
+ }
+}
