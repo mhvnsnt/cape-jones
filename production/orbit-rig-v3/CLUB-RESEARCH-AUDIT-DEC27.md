@@ -81,3 +81,16 @@ labelled "key cards plan" — that mislabel is on us.
   build/prove it fresh; label schematics as schematics.
 
 — Muse Cape (club research audit lane)
+
+## Correction (same night, background grep landed after first push)
+Bastard railing pipeline DOES exist in repo: bastard-flow-open-v3
+show-2d/episodes/episode-01/backgrounds/LAYERS.md — "Gumball
+true-gap clean-alpha layers: show-2d/world/gumball-layers/
+(BG/MG/FG railings, furniture, floor, lights)"; PIPELINE-RECREATE-
+DEC24.md confirms clean-alpha true gaps + Blender proxy camera +
+rim/light-wrap/strobe grade, honest note "not full Gumball yet".
+So that claim was true in substance — but revise lane still didn't
+cite/open it; audit's first grep only checked study docs and missed
+the repo. Corrected here, not hidden.
+
+— Muse Cape (club research audit lane)
