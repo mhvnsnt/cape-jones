@@ -1,0 +1,127 @@
+{
+  "club": "VIXEN",
+  "key_card_preserved": {
+    "file": "proof/ep02-club/key-card-wide-vixen-magenta.jpg",
+    "sha256": "ab59a6ab0bd56d2bf7d5f7e3da9860b2262159d9e204920a4795da600b901166",
+    "status": "owner liked good start Dec27, preserved exact"
+  },
+  "areas": [],
+  "layers": [
+    {
+      "file": "L0-back-wall-cleanplate.png",
+      "sha256": "28aa6ceee1999eaf6e55c9a7c24d4077af83d046850208d1d4b92f094377f6e6",
+      "size": [
+        2048,
+        1152
+      ],
+      "alpha_corners": [
+        255,
+        255,
+        255,
+        255
+      ]
+    },
+    {
+      "file": "L1-midground-stage-bar-booths.png",
+      "sha256": "369eb49a7dae16d49956bfdd44705a0d4c5e7bf3743a78c4294d2a1cd4b41de7",
+      "size": [
+        2048,
+        1152
+      ],
+      "alpha_corners": [
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "file": "L2-foreground-railing-tables.png",
+      "sha256": "3b73a4c53591b15b1644daacba5d599c446fb77045d376565bafbde89ea33e1c",
+      "size": [
+        2048,
+        1152
+      ],
+      "alpha_corners": [
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "file": "FX-light-beams.png",
+      "sha256": "871278fc362e2e3001327428d8a989d82857d357afb5540fbe4948cab627f210",
+      "size": [
+        2048,
+        1152
+      ],
+      "alpha_corners": [
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "file": "FX-disco-sparkles.png",
+      "sha256": "87a020f1263efc1605d0bf8ecf4ec1692a3d96b8887e8398b95ce0ff19effac6",
+      "size": [
+        2048,
+        1152
+      ],
+      "alpha_corners": [
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "file": "FX-haze.png",
+      "sha256": "31a578f3babfc9ccf8ca651de4c12cecb9d302d691a80aba82a70ef5f4dcc1bd",
+      "size": [
+        2048,
+        1152
+      ],
+      "alpha_corners": [
+        0,
+        0,
+        2,
+        2
+      ]
+    },
+    {
+      "file": "FX-money-bill-sprite.png",
+      "sha256": "b14a8f71327e6ef5c6306fdac8f5cff0bd25a6335164cc89a1f5b3a129e66eb0",
+      "size": [
+        220,
+        110
+      ],
+      "alpha_corners": [
+        0,
+        0,
+        0,
+        0
+      ]
+    }
+  ],
+  "depth_order_back_to_front": [
+    "L0 back wall",
+    "L1 midground stage/bar/booths",
+    "FX beams/haze",
+    "money behind",
+    "character (grade per light state)",
+    "L2 fg railing/tables",
+    "money front",
+    "FX disco"
+  ],
+  "light_states": [
+    "CLUB-MAGENTA",
+    "CLUB-CYAN",
+    "HOUSE-UP",
+    "CLUB-MAGENTA return"
+  ],
+  "status": "VERDICT OWED not approved",
+  "signature": "\u2014 Muse Cape (VIXEN gumball bg lane)"
+}
