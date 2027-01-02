@@ -1,0 +1,2640 @@
+{
+ "summary": {
+  "frames": 90,
+  "backward_frames": 0,
+  "footY_L_range": [
+   0.116,
+   0.2
+  ],
+  "footY_R_range": [
+   0.111,
+   0.178
+  ],
+  "foot_alternation_corr": -0.739,
+  "velocity": [
+   -1.67,
+   0
+  ],
+  "clip_travel_axis_yaw180": [
+   -1,
+   0
+  ],
+  "facing_dot_velocity": 1.0,
+  "hips_x_start_end": [
+   2.29,
+   -2.664
+  ]
+ },
+ "rows": [
+  {
+   "frame": 0,
+   "hips": [
+    2.29,
+    0.962,
+    0.979
+   ],
+   "footY_L": 0.116,
+   "footY_R": 0.135,
+   "backward": 0,
+   "joints": {
+    "Leftknee": {
+     "ang": 40.8,
+     "backward": false
+    },
+    "Leftelbow": {
+     "ang": 77.4,
+     "backward": false
+    },
+    "Rightknee": {
+     "ang": 45.2,
+     "backward": false
+    },
+    "Rightelbow": {
+     "ang": 67.0,
+     "backward": false
+    }
+   }
+  },
+  {
+   "frame": 1,
+   "hips": [
+    2.234,
+    0.962,
+    0.979
+   ],
+   "footY_L": 0.116,
+   "footY_R": 0.135,
+   "backward": 0,
+   "joints": {
+    "Leftknee": {
+     "ang": 40.8,
+     "backward": false
+    },
+    "Leftelbow": {
+     "ang": 77.4,
+     "backward": false
+    },
+    "Rightknee": {
+     "ang": 45.2,
+     "backward": false
+    },
+    "Rightelbow": {
+     "ang": 67.0,
+     "backward": false
+    }
+   }
+  },
+  {
+   "frame": 2,
+   "hips": [
+    2.179,
+    0.949,
+    0.979
+   ],
+   "footY_L": 0.116,
+   "footY_R": 0.164,
+   "backward": 0,
+   "joints": {
+    "Leftknee": {
+     "ang": 43.5,
+     "backward": false
+    },
+    "Leftelbow": {
+     "ang": 78.2,
+     "backward": false
+    },
+    "Rightknee": {
+     "ang": 56.6,
+     "backward": false
+    },
+    "Rightelbow": {
+     "ang": 65.5,
+     "backward": false
+    }
+   }
+  },
+  {
+   "frame": 3,
+   "hips": [
+    2.123,
+    0.927,
+    0.979
+   ],
+   "footY_L": 0.124,
+   "footY_R": 0.178,
+   "backward": 0,
+   "joints": {
+    "Leftknee": {
+     "ang": 48.9,
+     "backward": false
+    },
+    "Leftelbow": {
+     "ang": 79.5,
+     "backward": false
+    },
+    "Rightknee": {
+     "ang": 61.8,
+     "backward": false
+    },
+    "Rightelbow": {
+     "ang": 63.5,
+     "backward": false
+    }
+   }
+  },
+  {
+   "frame": 4,
+   "hips": [
+    2.067,
+    0.901,
+    0.979
+   ],
+   "footY_L": 0.143,
+   "footY_R": 0.161,
+   "backward": 0,
+   "joints": {
+    "Leftknee": {
+     "ang": 55.6,
+     "backward": false
+    },
+    "Leftelbow": {
+     "ang": 80.7,
+     "backward": false
+    },
+    "Rightknee": {
+     "ang": 55.5,
+     "backward": false
+    },
+    "Rightelbow": {
+     "ang": 62.3,
+     "backward": false
+    }
+   }
+  },
+  {
+   "frame": 5,
+   "hips": [
+    2.012,
+    0.877,
+    0.979
+   ],
+   "footY_L": 0.17,
+   "footY_R": 0.138,
+   "backward": 0,
+   "joints": {
+    "Leftknee": {
+     "ang": 60.8,
+     "backward": false
+    },
+    "Leftelbow": {
+     "ang": 81.2,
+     "backward": false
+    },
+    "Rightknee": {
+     "ang": 44.9,
+     "backward": false
+    },
+    "Rightelbow": {
+     "ang": 63.4,
+     "backward": false
+    }
+   }
+  },
+  {
+   "frame": 6,
+   "hips": [
+    1.956,
+    0.866,
+    0.979
+   ],
+   "footY_L": 0.189,
+   "footY_R": 0.118,
+   "backward": 0,
+   "joints": {
+    "Leftknee": {
+     "ang": 60.9,
+     "backward": false
+    },
+    "Leftelbow": {
+     "ang": 82.1,
+     "backward": false
+    },
+    "Rightknee": {
+     "ang": 40.2,
+     "backward": false
+    },
+    "Rightelbow": {
+     "ang": 68.8,
+     "backward": false
+    }
+   }
+  },
+  {
+   "frame": 7,
+   "hips": [
+    1.9,
+    0.875,
+    0.979
+   ],
+   "footY_L": 0.2,
+   "footY_R": 0.111,
+   "backward": 0,
+   "joints": {
+    "Leftknee": {
+     "ang": 61.2,
+     "backward": false
+    },
+    "Leftelbow": {
+     "ang": 83.5,
+     "backward": false
+    },
+    "Rightknee": {
+     "ang": 45.9,
+     "backward": false
+    },
+    "Rightelbow": {
+     "ang": 74.7,
+     "backward": false
+    }
+   }
+  },
+  {
+   "frame": 8,
+   "hips": [
+    1.845,
+    0.896,
+    0.979
+   ],
+   "footY_L": 0.197,
+   "footY_R": 0.113,
+   "backward": 0,
+   "joints": {
+    "Leftknee": {
+     "ang": 61.3,
+     "backward": false
+    },
+    "Leftelbow": {
+     "ang": 85.5,
+     "backward": false
+    },
+    "Rightknee": {
+     "ang": 50.0,
+     "backward": false
+    },
+    "Rightelbow": {
+     "ang": 79.0,
+     "backward": false
+    }
+   }
+  },
+  {
+   "frame": 9,
+   "hips": [
+    1.789,
+    0.922,
+    0.979
+   ],
+   "footY_L": 0.178,
+   "footY_R": 0.114,
+   "backward": 0,
+   "joints": {
+    "Leftknee": {
+     "ang": 59.7,
+     "backward": false
+    },
+    "Leftelbow": {
+     "ang": 87.8,
+     "backward": false
+    },
+    "Rightknee": {
+     "ang": 48.7,
+     "backward": false
+    },
+    "Rightelbow": {
+     "ang": 81.3,
+     "backward": false
+    }
+   }
+  },
+  {
+   "frame": 10,
+   "hips": [
+    1.733,
+    0.941,
+    0.979
+   ],
+   "footY_L": 0.139,
+   "footY_R": 0.116,
+   "backward": 0,
+   "joints": {
+    "Leftknee": {
+     "ang": 54.1,
+     "backward": false
+    },
+    "Leftelbow": {
+     "ang": 89.1,
+     "backward": false
+    },
+    "Rightknee": {
+     "ang": 46.5,
+     "backward": false
+    },
+    "Rightelbow": {
+     "ang": 82.5,
+     "backward": false
+    }
+   }
+  },
+  {
+   "frame": 11,
+   "hips": [
+    1.678,
+    0.962,
+    0.979
+   ],
+   "footY_L": 0.116,
+   "footY_R": 0.135,
+   "backward": 0,
+   "joints": {
+    "Leftknee": {
+     "ang": 40.8,
+     "backward": false
+    },
+    "Leftelbow": {
+     "ang": 77.4,
+     "backward": false
+    },
+    "Rightknee": {
+     "ang": 45.2,
+     "backward": false
+    },
+    "Rightelbow": {
+     "ang": 67.0,
+     "backward": false
+    }
+   }
+  },
+  {
+   "frame": 12,
+   "hips": [
+    1.622,
+    0.949,
+    0.979
+   ],
+   "footY_L": 0.116,
+   "footY_R": 0.164,
+   "backward": 0,
+   "joints": {
+    "Leftknee": {
+     "ang": 43.5,
+     "backward": false
+    },
+    "Leftelbow": {
+     "ang": 78.2,
+     "backward": false
+    },
+    "Rightknee": {
+     "ang": 56.6,
+     "backward": false
+    },
+    "Rightelbow": {
+     "ang": 65.5,
+     "backward": false
+    }
+   }
+  },
+  {
+   "frame": 13,
+   "hips": [
+    1.566,
+    0.927,
+    0.979
+   ],
+   "footY_L": 0.124,
+   "footY_R": 0.178,
+   "backward": 0,
+   "joints": {
+    "Leftknee": {
+     "ang": 48.9,
+     "backward": false
+    },
+    "Leftelbow": {
+     "ang": 79.5,
+     "backward": false
+    },
+    "Rightknee": {
+     "ang": 61.8,
+     "backward": false
+    },
+    "Rightelbow": {
+     "ang": 63.5,
+     "backward": false
+    }
+   }
+  },
+  {
+   "frame": 14,
+   "hips": [
+    1.511,
+    0.901,
+    0.979
+   ],
+   "footY_L": 0.143,
+   "footY_R": 0.161,
+   "backward": 0,
+   "joints": {
+    "Leftknee": {
+     "ang": 55.6,
+     "backward": false
+    },
+    "Leftelbow": {
+     "ang": 80.7,
+     "backward": false
+    },
+    "Rightknee": {
+     "ang": 55.5,
+     "backward": false
+    },
+    "Rightelbow": {
+     "ang": 62.3,
+     "backward": false
+    }
+   }
+  },
+  {
+   "frame": 15,
+   "hips": [
+    1.455,
+    0.877,
+    0.979
+   ],
+   "footY_L": 0.17,
+   "footY_R": 0.138,
+   "backward": 0,
+   "joints": {
+    "Leftknee": {
+     "ang": 60.8,
+     "backward": false
+    },
+    "Leftelbow": {
+     "ang": 81.2,
+     "backward": false
+    },
+    "Rightknee": {
+     "ang": 44.9,
+     "backward": false
+    },
+    "Rightelbow": {
+     "ang": 63.4,
+     "backward": false
+    }
+   }
+  },
+  {
+   "frame": 16,
+   "hips": [
+    1.399,
+    0.866,
+    0.979
+   ],
+   "footY_L": 0.189,
+   "footY_R": 0.118,
+   "backward": 0,
+   "joints": {
+    "Leftknee": {
+     "ang": 60.9,
+     "backward": false
+    },
+    "Leftelbow": {
+     "ang": 82.1,
+     "backward": false
+    },
+    "Rightknee": {
+     "ang": 40.2,
+     "backward": false
+    },
+    "Rightelbow": {
+     "ang": 68.8,
+     "backward": false
+    }
+   }
+  },
+  {
+   "frame": 17,
+   "hips": [
+    1.344,
+    0.875,
+    0.979
+   ],
+   "footY_L": 0.2,
+   "footY_R": 0.111,
+   "backward": 0,
+   "joints": {
+    "Leftknee": {
+     "ang": 61.2,
+     "backward": false
+    },
+    "Leftelbow": {
+     "ang": 83.5,
+     "backward": false
+    },
+    "Rightknee": {
+     "ang": 45.9,
+     "backward": false
+    },
+    "Rightelbow": {
+     "ang": 74.7,
+     "backward": false
+    }
+   }
+  },
+  {
+   "frame": 18,
+   "hips": [
+    1.288,
+    0.896,
+    0.979
+   ],
+   "footY_L": 0.197,
+   "footY_R": 0.113,
+   "backward": 0,
+   "joints": {
+    "Leftknee": {
+     "ang": 61.3,
+     "backward": false
+    },
+    "Leftelbow": {
+     "ang": 85.5,
+     "backward": false
+    },
+    "Rightknee": {
+     "ang": 50.0,
+     "backward": false
+    },
+    "Rightelbow": {
+     "ang": 79.0,
+     "backward": false
+    }
+   }
+  },
+  {
+   "frame": 19,
+   "hips": [
+    1.232,
+    0.922,
+    0.979
+   ],
+   "footY_L": 0.178,
+   "footY_R": 0.114,
+   "backward": 0,
+   "joints": {
+    "Leftknee": {
+     "ang": 59.7,
+     "backward": false
+    },
+    "Leftelbow": {
+     "ang": 87.8,
+     "backward": false
+    },
+    "Rightknee": {
+     "ang": 48.7,
+     "backward": false
+    },
+    "Rightelbow": {
+     "ang": 81.3,
+     "backward": false
+    }
+   }
+  },
+  {
+   "frame": 20,
+   "hips": [
+    1.177,
+    0.941,
+    0.979
+   ],
+   "footY_L": 0.139,
+   "footY_R": 0.116,
+   "backward": 0,
+   "joints": {
+    "Leftknee": {
+     "ang": 54.1,
+     "backward": false
+    },
+    "Leftelbow": {
+     "ang": 89.1,
+     "backward": false
+    },
+    "Rightknee": {
+     "ang": 46.5,
+     "backward": false
+    },
+    "Rightelbow": {
+     "ang": 82.5,
+     "backward": false
+    }
+   }
+  },
+  {
+   "frame": 21,
+   "hips": [
+    1.121,
+    0.962,
+    0.979
+   ],
+   "footY_L": 0.116,
+   "footY_R": 0.135,
+   "backward": 0,
+   "joints": {
+    "Leftknee": {
+     "ang": 40.8,
+     "backward": false
+    },
+    "Leftelbow": {
+     "ang": 77.4,
+     "backward": false
+    },
+    "Rightknee": {
+     "ang": 45.2,
+     "backward": false
+    },
+    "Rightelbow": {
+     "ang": 67.0,
+     "backward": false
+    }
+   }
+  },
+  {
+   "frame": 22,
+   "hips": [
+    1.065,
+    0.949,
+    0.979
+   ],
+   "footY_L": 0.116,
+   "footY_R": 0.164,
+   "backward": 0,
+   "joints": {
+    "Leftknee": {
+     "ang": 43.5,
+     "backward": false
+    },
+    "Leftelbow": {
+     "ang": 78.2,
+     "backward": false
+    },
+    "Rightknee": {
+     "ang": 56.6,
+     "backward": false
+    },
+    "Rightelbow": {
+     "ang": 65.5,
+     "backward": false
+    }
+   }
+  },
+  {
+   "frame": 23,
+   "hips": [
+    1.01,
+    0.927,
+    0.979
+   ],
+   "footY_L": 0.124,
+   "footY_R": 0.178,
+   "backward": 0,
+   "joints": {
+    "Leftknee": {
+     "ang": 48.9,
+     "backward": false
+    },
+    "Leftelbow": {
+     "ang": 79.5,
+     "backward": false
+    },
+    "Rightknee": {
+     "ang": 61.8,
+     "backward": false
+    },
+    "Rightelbow": {
+     "ang": 63.5,
+     "backward": false
+    }
+   }
+  },
+  {
+   "frame": 24,
+   "hips": [
+    0.954,
+    0.901,
+    0.979
+   ],
+   "footY_L": 0.143,
+   "footY_R": 0.161,
+   "backward": 0,
+   "joints": {
+    "Leftknee": {
+     "ang": 55.6,
+     "backward": false
+    },
+    "Leftelbow": {
+     "ang": 80.7,
+     "backward": false
+    },
+    "Rightknee": {
+     "ang": 55.5,
+     "backward": false
+    },
+    "Rightelbow": {
+     "ang": 62.3,
+     "backward": false
+    }
+   }
+  },
+  {
+   "frame": 25,
+   "hips": [
+    0.898,
+    0.877,
+    0.979
+   ],
+   "footY_L": 0.17,
+   "footY_R": 0.138,
+   "backward": 0,
+   "joints": {
+    "Leftknee": {
+     "ang": 60.8,
+     "backward": false
+    },
+    "Leftelbow": {
+     "ang": 81.2,
+     "backward": false
+    },
+    "Rightknee": {
+     "ang": 44.9,
+     "backward": false
+    },
+    "Rightelbow": {
+     "ang": 63.4,
+     "backward": false
+    }
+   }
+  },
+  {
+   "frame": 26,
+   "hips": [
+    0.843,
+    0.866,
+    0.979
+   ],
+   "footY_L": 0.189,
+   "footY_R": 0.118,
+   "backward": 0,
+   "joints": {
+    "Leftknee": {
+     "ang": 60.9,
+     "backward": false
+    },
+    "Leftelbow": {
+     "ang": 82.1,
+     "backward": false
+    },
+    "Rightknee": {
+     "ang": 40.2,
+     "backward": false
+    },
+    "Rightelbow": {
+     "ang": 68.8,
+     "backward": false
+    }
+   }
+  },
+  {
+   "frame": 27,
+   "hips": [
+    0.787,
+    0.875,
+    0.979
+   ],
+   "footY_L": 0.2,
+   "footY_R": 0.111,
+   "backward": 0,
+   "joints": {
+    "Leftknee": {
+     "ang": 61.2,
+     "backward": false
+    },
+    "Leftelbow": {
+     "ang": 83.5,
+     "backward": false
+    },
+    "Rightknee": {
+     "ang": 45.9,
+     "backward": false
+    },
+    "Rightelbow": {
+     "ang": 74.7,
+     "backward": false
+    }
+   }
+  },
+  {
+   "frame": 28,
+   "hips": [
+    0.731,
+    0.896,
+    0.979
+   ],
+   "footY_L": 0.197,
+   "footY_R": 0.113,
+   "backward": 0,
+   "joints": {
+    "Leftknee": {
+     "ang": 61.3,
+     "backward": false
+    },
+    "Leftelbow": {
+     "ang": 85.5,
+     "backward": false
+    },
+    "Rightknee": {
+     "ang": 50.0,
+     "backward": false
+    },
+    "Rightelbow": {
+     "ang": 79.0,
+     "backward": false
+    }
+   }
+  },
+  {
+   "frame": 29,
+   "hips": [
+    0.676,
+    0.922,
+    0.979
+   ],
+   "footY_L": 0.178,
+   "footY_R": 0.114,
+   "backward": 0,
+   "joints": {
+    "Leftknee": {
+     "ang": 59.7,
+     "backward": false
+    },
+    "Leftelbow": {
+     "ang": 87.8,
+     "backward": false
+    },
+    "Rightknee": {
+     "ang": 48.7,
+     "backward": false
+    },
+    "Rightelbow": {
+     "ang": 81.3,
+     "backward": false
+    }
+   }
+  },
+  {
+   "frame": 30,
+   "hips": [
+    0.62,
+    0.941,
+    0.979
+   ],
+   "footY_L": 0.139,
+   "footY_R": 0.116,
+   "backward": 0,
+   "joints": {
+    "Leftknee": {
+     "ang": 54.1,
+     "backward": false
+    },
+    "Leftelbow": {
+     "ang": 89.1,
+     "backward": false
+    },
+    "Rightknee": {
+     "ang": 46.5,
+     "backward": false
+    },
+    "Rightelbow": {
+     "ang": 82.5,
+     "backward": false
+    }
+   }
+  },
+  {
+   "frame": 31,
+   "hips": [
+    0.564,
+    0.962,
+    0.979
+   ],
+   "footY_L": 0.116,
+   "footY_R": 0.135,
+   "backward": 0,
+   "joints": {
+    "Leftknee": {
+     "ang": 40.8,
+     "backward": false
+    },
+    "Leftelbow": {
+     "ang": 77.4,
+     "backward": false
+    },
+    "Rightknee": {
+     "ang": 45.2,
+     "backward": false
+    },
+    "Rightelbow": {
+     "ang": 67.0,
+     "backward": false
+    }
+   }
+  },
+  {
+   "frame": 32,
+   "hips": [
+    0.509,
+    0.949,
+    0.979
+   ],
+   "footY_L": 0.116,
+   "footY_R": 0.164,
+   "backward": 0,
+   "joints": {
+    "Leftknee": {
+     "ang": 43.5,
+     "backward": false
+    },
+    "Leftelbow": {
+     "ang": 78.2,
+     "backward": false
+    },
+    "Rightknee": {
+     "ang": 56.6,
+     "backward": false
+    },
+    "Rightelbow": {
+     "ang": 65.5,
+     "backward": false
+    }
+   }
+  },
+  {
+   "frame": 33,
+   "hips": [
+    0.453,
+    0.927,
+    0.979
+   ],
+   "footY_L": 0.124,
+   "footY_R": 0.178,
+   "backward": 0,
+   "joints": {
+    "Leftknee": {
+     "ang": 48.9,
+     "backward": false
+    },
+    "Leftelbow": {
+     "ang": 79.5,
+     "backward": false
+    },
+    "Rightknee": {
+     "ang": 61.8,
+     "backward": false
+    },
+    "Rightelbow": {
+     "ang": 63.5,
+     "backward": false
+    }
+   }
+  },
+  {
+   "frame": 34,
+   "hips": [
+    0.397,
+    0.901,
+    0.979
+   ],
+   "footY_L": 0.143,
+   "footY_R": 0.161,
+   "backward": 0,
+   "joints": {
+    "Leftknee": {
+     "ang": 55.6,
+     "backward": false
+    },
+    "Leftelbow": {
+     "ang": 80.7,
+     "backward": false
+    },
+    "Rightknee": {
+     "ang": 55.5,
+     "backward": false
+    },
+    "Rightelbow": {
+     "ang": 62.3,
+     "backward": false
+    }
+   }
+  },
+  {
+   "frame": 35,
+   "hips": [
+    0.342,
+    0.877,
+    0.979
+   ],
+   "footY_L": 0.17,
+   "footY_R": 0.138,
+   "backward": 0,
+   "joints": {
+    "Leftknee": {
+     "ang": 60.8,
+     "backward": false
+    },
+    "Leftelbow": {
+     "ang": 81.2,
+     "backward": false
+    },
+    "Rightknee": {
+     "ang": 44.9,
+     "backward": false
+    },
+    "Rightelbow": {
+     "ang": 63.4,
+     "backward": false
+    }
+   }
+  },
+  {
+   "frame": 36,
+   "hips": [
+    0.286,
+    0.866,
+    0.979
+   ],
+   "footY_L": 0.189,
+   "footY_R": 0.118,
+   "backward": 0,
+   "joints": {
+    "Leftknee": {
+     "ang": 60.9,
+     "backward": false
+    },
+    "Leftelbow": {
+     "ang": 82.1,
+     "backward": false
+    },
+    "Rightknee": {
+     "ang": 40.2,
+     "backward": false
+    },
+    "Rightelbow": {
+     "ang": 68.8,
+     "backward": false
+    }
+   }
+  },
+  {
+   "frame": 37,
+   "hips": [
+    0.23,
+    0.875,
+    0.979
+   ],
+   "footY_L": 0.2,
+   "footY_R": 0.111,
+   "backward": 0,
+   "joints": {
+    "Leftknee": {
+     "ang": 61.2,
+     "backward": false
+    },
+    "Leftelbow": {
+     "ang": 83.5,
+     "backward": false
+    },
+    "Rightknee": {
+     "ang": 45.9,
+     "backward": false
+    },
+    "Rightelbow": {
+     "ang": 74.7,
+     "backward": false
+    }
+   }
+  },
+  {
+   "frame": 38,
+   "hips": [
+    0.175,
+    0.896,
+    0.979
+   ],
+   "footY_L": 0.197,
+   "footY_R": 0.113,
+   "backward": 0,
+   "joints": {
+    "Leftknee": {
+     "ang": 61.3,
+     "backward": false
+    },
+    "Leftelbow": {
+     "ang": 85.5,
+     "backward": false
+    },
+    "Rightknee": {
+     "ang": 50.0,
+     "backward": false
+    },
+    "Rightelbow": {
+     "ang": 79.0,
+     "backward": false
+    }
+   }
+  },
+  {
+   "frame": 39,
+   "hips": [
+    0.119,
+    0.922,
+    0.979
+   ],
+   "footY_L": 0.178,
+   "footY_R": 0.114,
+   "backward": 0,
+   "joints": {
+    "Leftknee": {
+     "ang": 59.7,
+     "backward": false
+    },
+    "Leftelbow": {
+     "ang": 87.8,
+     "backward": false
+    },
+    "Rightknee": {
+     "ang": 48.7,
+     "backward": false
+    },
+    "Rightelbow": {
+     "ang": 81.3,
+     "backward": false
+    }
+   }
+  },
+  {
+   "frame": 40,
+   "hips": [
+    0.063,
+    0.941,
+    0.979
+   ],
+   "footY_L": 0.139,
+   "footY_R": 0.116,
+   "backward": 0,
+   "joints": {
+    "Leftknee": {
+     "ang": 54.1,
+     "backward": false
+    },
+    "Leftelbow": {
+     "ang": 89.1,
+     "backward": false
+    },
+    "Rightknee": {
+     "ang": 46.5,
+     "backward": false
+    },
+    "Rightelbow": {
+     "ang": 82.5,
+     "backward": false
+    }
+   }
+  },
+  {
+   "frame": 41,
+   "hips": [
+    0.008,
+    0.962,
+    0.979
+   ],
+   "footY_L": 0.116,
+   "footY_R": 0.135,
+   "backward": 0,
+   "joints": {
+    "Leftknee": {
+     "ang": 40.8,
+     "backward": false
+    },
+    "Leftelbow": {
+     "ang": 77.4,
+     "backward": false
+    },
+    "Rightknee": {
+     "ang": 45.2,
+     "backward": false
+    },
+    "Rightelbow": {
+     "ang": 67.0,
+     "backward": false
+    }
+   }
+  },
+  {
+   "frame": 42,
+   "hips": [
+    -0.048,
+    0.949,
+    0.979
+   ],
+   "footY_L": 0.116,
+   "footY_R": 0.164,
+   "backward": 0,
+   "joints": {
+    "Leftknee": {
+     "ang": 43.5,
+     "backward": false
+    },
+    "Leftelbow": {
+     "ang": 78.2,
+     "backward": false
+    },
+    "Rightknee": {
+     "ang": 56.6,
+     "backward": false
+    },
+    "Rightelbow": {
+     "ang": 65.5,
+     "backward": false
+    }
+   }
+  },
+  {
+   "frame": 43,
+   "hips": [
+    -0.104,
+    0.927,
+    0.979
+   ],
+   "footY_L": 0.124,
+   "footY_R": 0.178,
+   "backward": 0,
+   "joints": {
+    "Leftknee": {
+     "ang": 48.9,
+     "backward": false
+    },
+    "Leftelbow": {
+     "ang": 79.5,
+     "backward": false
+    },
+    "Rightknee": {
+     "ang": 61.8,
+     "backward": false
+    },
+    "Rightelbow": {
+     "ang": 63.5,
+     "backward": false
+    }
+   }
+  },
+  {
+   "frame": 44,
+   "hips": [
+    -0.159,
+    0.901,
+    0.979
+   ],
+   "footY_L": 0.143,
+   "footY_R": 0.161,
+   "backward": 0,
+   "joints": {
+    "Leftknee": {
+     "ang": 55.6,
+     "backward": false
+    },
+    "Leftelbow": {
+     "ang": 80.7,
+     "backward": false
+    },
+    "Rightknee": {
+     "ang": 55.5,
+     "backward": false
+    },
+    "Rightelbow": {
+     "ang": 62.3,
+     "backward": false
+    }
+   }
+  },
+  {
+   "frame": 45,
+   "hips": [
+    -0.215,
+    0.877,
+    0.979
+   ],
+   "footY_L": 0.17,
+   "footY_R": 0.138,
+   "backward": 0,
+   "joints": {
+    "Leftknee": {
+     "ang": 60.8,
+     "backward": false
+    },
+    "Leftelbow": {
+     "ang": 81.2,
+     "backward": false
+    },
+    "Rightknee": {
+     "ang": 44.9,
+     "backward": false
+    },
+    "Rightelbow": {
+     "ang": 63.4,
+     "backward": false
+    }
+   }
+  },
+  {
+   "frame": 46,
+   "hips": [
+    -0.271,
+    0.866,
+    0.979
+   ],
+   "footY_L": 0.189,
+   "footY_R": 0.118,
+   "backward": 0,
+   "joints": {
+    "Leftknee": {
+     "ang": 60.9,
+     "backward": false
+    },
+    "Leftelbow": {
+     "ang": 82.1,
+     "backward": false
+    },
+    "Rightknee": {
+     "ang": 40.2,
+     "backward": false
+    },
+    "Rightelbow": {
+     "ang": 68.8,
+     "backward": false
+    }
+   }
+  },
+  {
+   "frame": 47,
+   "hips": [
+    -0.326,
+    0.875,
+    0.979
+   ],
+   "footY_L": 0.2,
+   "footY_R": 0.111,
+   "backward": 0,
+   "joints": {
+    "Leftknee": {
+     "ang": 61.2,
+     "backward": false
+    },
+    "Leftelbow": {
+     "ang": 83.5,
+     "backward": false
+    },
+    "Rightknee": {
+     "ang": 45.9,
+     "backward": false
+    },
+    "Rightelbow": {
+     "ang": 74.7,
+     "backward": false
+    }
+   }
+  },
+  {
+   "frame": 48,
+   "hips": [
+    -0.382,
+    0.896,
+    0.979
+   ],
+   "footY_L": 0.197,
+   "footY_R": 0.113,
+   "backward": 0,
+   "joints": {
+    "Leftknee": {
+     "ang": 61.3,
+     "backward": false
+    },
+    "Leftelbow": {
+     "ang": 85.5,
+     "backward": false
+    },
+    "Rightknee": {
+     "ang": 50.0,
+     "backward": false
+    },
+    "Rightelbow": {
+     "ang": 79.0,
+     "backward": false
+    }
+   }
+  },
+  {
+   "frame": 49,
+   "hips": [
+    -0.438,
+    0.922,
+    0.979
+   ],
+   "footY_L": 0.178,
+   "footY_R": 0.114,
+   "backward": 0,
+   "joints": {
+    "Leftknee": {
+     "ang": 59.7,
+     "backward": false
+    },
+    "Leftelbow": {
+     "ang": 87.8,
+     "backward": false
+    },
+    "Rightknee": {
+     "ang": 48.7,
+     "backward": false
+    },
+    "Rightelbow": {
+     "ang": 81.3,
+     "backward": false
+    }
+   }
+  },
+  {
+   "frame": 50,
+   "hips": [
+    -0.493,
+    0.941,
+    0.979
+   ],
+   "footY_L": 0.139,
+   "footY_R": 0.116,
+   "backward": 0,
+   "joints": {
+    "Leftknee": {
+     "ang": 54.1,
+     "backward": false
+    },
+    "Leftelbow": {
+     "ang": 89.1,
+     "backward": false
+    },
+    "Rightknee": {
+     "ang": 46.5,
+     "backward": false
+    },
+    "Rightelbow": {
+     "ang": 82.5,
+     "backward": false
+    }
+   }
+  },
+  {
+   "frame": 51,
+   "hips": [
+    -0.549,
+    0.962,
+    0.979
+   ],
+   "footY_L": 0.116,
+   "footY_R": 0.135,
+   "backward": 0,
+   "joints": {
+    "Leftknee": {
+     "ang": 40.8,
+     "backward": false
+    },
+    "Leftelbow": {
+     "ang": 77.4,
+     "backward": false
+    },
+    "Rightknee": {
+     "ang": 45.2,
+     "backward": false
+    },
+    "Rightelbow": {
+     "ang": 67.0,
+     "backward": false
+    }
+   }
+  },
+  {
+   "frame": 52,
+   "hips": [
+    -0.605,
+    0.949,
+    0.979
+   ],
+   "footY_L": 0.116,
+   "footY_R": 0.164,
+   "backward": 0,
+   "joints": {
+    "Leftknee": {
+     "ang": 43.5,
+     "backward": false
+    },
+    "Leftelbow": {
+     "ang": 78.2,
+     "backward": false
+    },
+    "Rightknee": {
+     "ang": 56.6,
+     "backward": false
+    },
+    "Rightelbow": {
+     "ang": 65.5,
+     "backward": false
+    }
+   }
+  },
+  {
+   "frame": 53,
+   "hips": [
+    -0.66,
+    0.927,
+    0.979
+   ],
+   "footY_L": 0.124,
+   "footY_R": 0.178,
+   "backward": 0,
+   "joints": {
+    "Leftknee": {
+     "ang": 48.9,
+     "backward": false
+    },
+    "Leftelbow": {
+     "ang": 79.5,
+     "backward": false
+    },
+    "Rightknee": {
+     "ang": 61.8,
+     "backward": false
+    },
+    "Rightelbow": {
+     "ang": 63.5,
+     "backward": false
+    }
+   }
+  },
+  {
+   "frame": 54,
+   "hips": [
+    -0.716,
+    0.901,
+    0.979
+   ],
+   "footY_L": 0.143,
+   "footY_R": 0.161,
+   "backward": 0,
+   "joints": {
+    "Leftknee": {
+     "ang": 55.6,
+     "backward": false
+    },
+    "Leftelbow": {
+     "ang": 80.7,
+     "backward": false
+    },
+    "Rightknee": {
+     "ang": 55.5,
+     "backward": false
+    },
+    "Rightelbow": {
+     "ang": 62.3,
+     "backward": false
+    }
+   }
+  },
+  {
+   "frame": 55,
+   "hips": [
+    -0.772,
+    0.877,
+    0.979
+   ],
+   "footY_L": 0.17,
+   "footY_R": 0.138,
+   "backward": 0,
+   "joints": {
+    "Leftknee": {
+     "ang": 60.8,
+     "backward": false
+    },
+    "Leftelbow": {
+     "ang": 81.2,
+     "backward": false
+    },
+    "Rightknee": {
+     "ang": 44.9,
+     "backward": false
+    },
+    "Rightelbow": {
+     "ang": 63.4,
+     "backward": false
+    }
+   }
+  },
+  {
+   "frame": 56,
+   "hips": [
+    -0.827,
+    0.866,
+    0.979
+   ],
+   "footY_L": 0.189,
+   "footY_R": 0.118,
+   "backward": 0,
+   "joints": {
+    "Leftknee": {
+     "ang": 60.9,
+     "backward": false
+    },
+    "Leftelbow": {
+     "ang": 82.1,
+     "backward": false
+    },
+    "Rightknee": {
+     "ang": 40.2,
+     "backward": false
+    },
+    "Rightelbow": {
+     "ang": 68.8,
+     "backward": false
+    }
+   }
+  },
+  {
+   "frame": 57,
+   "hips": [
+    -0.883,
+    0.875,
+    0.979
+   ],
+   "footY_L": 0.2,
+   "footY_R": 0.111,
+   "backward": 0,
+   "joints": {
+    "Leftknee": {
+     "ang": 61.2,
+     "backward": false
+    },
+    "Leftelbow": {
+     "ang": 83.5,
+     "backward": false
+    },
+    "Rightknee": {
+     "ang": 45.9,
+     "backward": false
+    },
+    "Rightelbow": {
+     "ang": 74.7,
+     "backward": false
+    }
+   }
+  },
+  {
+   "frame": 58,
+   "hips": [
+    -0.939,
+    0.896,
+    0.979
+   ],
+   "footY_L": 0.197,
+   "footY_R": 0.113,
+   "backward": 0,
+   "joints": {
+    "Leftknee": {
+     "ang": 61.3,
+     "backward": false
+    },
+    "Leftelbow": {
+     "ang": 85.5,
+     "backward": false
+    },
+    "Rightknee": {
+     "ang": 50.0,
+     "backward": false
+    },
+    "Rightelbow": {
+     "ang": 79.0,
+     "backward": false
+    }
+   }
+  },
+  {
+   "frame": 59,
+   "hips": [
+    -0.994,
+    0.922,
+    0.979
+   ],
+   "footY_L": 0.178,
+   "footY_R": 0.114,
+   "backward": 0,
+   "joints": {
+    "Leftknee": {
+     "ang": 59.7,
+     "backward": false
+    },
+    "Leftelbow": {
+     "ang": 87.8,
+     "backward": false
+    },
+    "Rightknee": {
+     "ang": 48.7,
+     "backward": false
+    },
+    "Rightelbow": {
+     "ang": 81.3,
+     "backward": false
+    }
+   }
+  },
+  {
+   "frame": 60,
+   "hips": [
+    -1.05,
+    0.941,
+    0.979
+   ],
+   "footY_L": 0.139,
+   "footY_R": 0.116,
+   "backward": 0,
+   "joints": {
+    "Leftknee": {
+     "ang": 54.1,
+     "backward": false
+    },
+    "Leftelbow": {
+     "ang": 89.1,
+     "backward": false
+    },
+    "Rightknee": {
+     "ang": 46.5,
+     "backward": false
+    },
+    "Rightelbow": {
+     "ang": 82.5,
+     "backward": false
+    }
+   }
+  },
+  {
+   "frame": 61,
+   "hips": [
+    -1.106,
+    0.962,
+    0.979
+   ],
+   "footY_L": 0.116,
+   "footY_R": 0.135,
+   "backward": 0,
+   "joints": {
+    "Leftknee": {
+     "ang": 40.8,
+     "backward": false
+    },
+    "Leftelbow": {
+     "ang": 77.4,
+     "backward": false
+    },
+    "Rightknee": {
+     "ang": 45.2,
+     "backward": false
+    },
+    "Rightelbow": {
+     "ang": 67.0,
+     "backward": false
+    }
+   }
+  },
+  {
+   "frame": 62,
+   "hips": [
+    -1.161,
+    0.949,
+    0.979
+   ],
+   "footY_L": 0.116,
+   "footY_R": 0.164,
+   "backward": 0,
+   "joints": {
+    "Leftknee": {
+     "ang": 43.5,
+     "backward": false
+    },
+    "Leftelbow": {
+     "ang": 78.2,
+     "backward": false
+    },
+    "Rightknee": {
+     "ang": 56.6,
+     "backward": false
+    },
+    "Rightelbow": {
+     "ang": 65.5,
+     "backward": false
+    }
+   }
+  },
+  {
+   "frame": 63,
+   "hips": [
+    -1.217,
+    0.927,
+    0.979
+   ],
+   "footY_L": 0.124,
+   "footY_R": 0.178,
+   "backward": 0,
+   "joints": {
+    "Leftknee": {
+     "ang": 48.9,
+     "backward": false
+    },
+    "Leftelbow": {
+     "ang": 79.5,
+     "backward": false
+    },
+    "Rightknee": {
+     "ang": 61.8,
+     "backward": false
+    },
+    "Rightelbow": {
+     "ang": 63.5,
+     "backward": false
+    }
+   }
+  },
+  {
+   "frame": 64,
+   "hips": [
+    -1.273,
+    0.901,
+    0.979
+   ],
+   "footY_L": 0.143,
+   "footY_R": 0.161,
+   "backward": 0,
+   "joints": {
+    "Leftknee": {
+     "ang": 55.6,
+     "backward": false
+    },
+    "Leftelbow": {
+     "ang": 80.7,
+     "backward": false
+    },
+    "Rightknee": {
+     "ang": 55.5,
+     "backward": false
+    },
+    "Rightelbow": {
+     "ang": 62.3,
+     "backward": false
+    }
+   }
+  },
+  {
+   "frame": 65,
+   "hips": [
+    -1.328,
+    0.877,
+    0.979
+   ],
+   "footY_L": 0.17,
+   "footY_R": 0.138,
+   "backward": 0,
+   "joints": {
+    "Leftknee": {
+     "ang": 60.8,
+     "backward": false
+    },
+    "Leftelbow": {
+     "ang": 81.2,
+     "backward": false
+    },
+    "Rightknee": {
+     "ang": 44.9,
+     "backward": false
+    },
+    "Rightelbow": {
+     "ang": 63.4,
+     "backward": false
+    }
+   }
+  },
+  {
+   "frame": 66,
+   "hips": [
+    -1.384,
+    0.866,
+    0.979
+   ],
+   "footY_L": 0.189,
+   "footY_R": 0.118,
+   "backward": 0,
+   "joints": {
+    "Leftknee": {
+     "ang": 60.9,
+     "backward": false
+    },
+    "Leftelbow": {
+     "ang": 82.1,
+     "backward": false
+    },
+    "Rightknee": {
+     "ang": 40.2,
+     "backward": false
+    },
+    "Rightelbow": {
+     "ang": 68.8,
+     "backward": false
+    }
+   }
+  },
+  {
+   "frame": 67,
+   "hips": [
+    -1.44,
+    0.875,
+    0.979
+   ],
+   "footY_L": 0.2,
+   "footY_R": 0.111,
+   "backward": 0,
+   "joints": {
+    "Leftknee": {
+     "ang": 61.2,
+     "backward": false
+    },
+    "Leftelbow": {
+     "ang": 83.5,
+     "backward": false
+    },
+    "Rightknee": {
+     "ang": 45.9,
+     "backward": false
+    },
+    "Rightelbow": {
+     "ang": 74.7,
+     "backward": false
+    }
+   }
+  },
+  {
+   "frame": 68,
+   "hips": [
+    -1.495,
+    0.896,
+    0.979
+   ],
+   "footY_L": 0.197,
+   "footY_R": 0.113,
+   "backward": 0,
+   "joints": {
+    "Leftknee": {
+     "ang": 61.3,
+     "backward": false
+    },
+    "Leftelbow": {
+     "ang": 85.5,
+     "backward": false
+    },
+    "Rightknee": {
+     "ang": 50.0,
+     "backward": false
+    },
+    "Rightelbow": {
+     "ang": 79.0,
+     "backward": false
+    }
+   }
+  },
+  {
+   "frame": 69,
+   "hips": [
+    -1.551,
+    0.922,
+    0.979
+   ],
+   "footY_L": 0.178,
+   "footY_R": 0.114,
+   "backward": 0,
+   "joints": {
+    "Leftknee": {
+     "ang": 59.7,
+     "backward": false
+    },
+    "Leftelbow": {
+     "ang": 87.8,
+     "backward": false
+    },
+    "Rightknee": {
+     "ang": 48.7,
+     "backward": false
+    },
+    "Rightelbow": {
+     "ang": 81.3,
+     "backward": false
+    }
+   }
+  },
+  {
+   "frame": 70,
+   "hips": [
+    -1.607,
+    0.941,
+    0.979
+   ],
+   "footY_L": 0.139,
+   "footY_R": 0.116,
+   "backward": 0,
+   "joints": {
+    "Leftknee": {
+     "ang": 54.1,
+     "backward": false
+    },
+    "Leftelbow": {
+     "ang": 89.1,
+     "backward": false
+    },
+    "Rightknee": {
+     "ang": 46.5,
+     "backward": false
+    },
+    "Rightelbow": {
+     "ang": 82.5,
+     "backward": false
+    }
+   }
+  },
+  {
+   "frame": 71,
+   "hips": [
+    -1.662,
+    0.962,
+    0.979
+   ],
+   "footY_L": 0.116,
+   "footY_R": 0.135,
+   "backward": 0,
+   "joints": {
+    "Leftknee": {
+     "ang": 40.8,
+     "backward": false
+    },
+    "Leftelbow": {
+     "ang": 77.4,
+     "backward": false
+    },
+    "Rightknee": {
+     "ang": 45.2,
+     "backward": false
+    },
+    "Rightelbow": {
+     "ang": 67.0,
+     "backward": false
+    }
+   }
+  },
+  {
+   "frame": 72,
+   "hips": [
+    -1.718,
+    0.949,
+    0.979
+   ],
+   "footY_L": 0.116,
+   "footY_R": 0.164,
+   "backward": 0,
+   "joints": {
+    "Leftknee": {
+     "ang": 43.5,
+     "backward": false
+    },
+    "Leftelbow": {
+     "ang": 78.2,
+     "backward": false
+    },
+    "Rightknee": {
+     "ang": 56.6,
+     "backward": false
+    },
+    "Rightelbow": {
+     "ang": 65.5,
+     "backward": false
+    }
+   }
+  },
+  {
+   "frame": 73,
+   "hips": [
+    -1.774,
+    0.927,
+    0.979
+   ],
+   "footY_L": 0.124,
+   "footY_R": 0.178,
+   "backward": 0,
+   "joints": {
+    "Leftknee": {
+     "ang": 48.9,
+     "backward": false
+    },
+    "Leftelbow": {
+     "ang": 79.5,
+     "backward": false
+    },
+    "Rightknee": {
+     "ang": 61.8,
+     "backward": false
+    },
+    "Rightelbow": {
+     "ang": 63.5,
+     "backward": false
+    }
+   }
+  },
+  {
+   "frame": 74,
+   "hips": [
+    -1.829,
+    0.901,
+    0.979
+   ],
+   "footY_L": 0.143,
+   "footY_R": 0.161,
+   "backward": 0,
+   "joints": {
+    "Leftknee": {
+     "ang": 55.6,
+     "backward": false
+    },
+    "Leftelbow": {
+     "ang": 80.7,
+     "backward": false
+    },
+    "Rightknee": {
+     "ang": 55.5,
+     "backward": false
+    },
+    "Rightelbow": {
+     "ang": 62.3,
+     "backward": false
+    }
+   }
+  },
+  {
+   "frame": 75,
+   "hips": [
+    -1.885,
+    0.877,
+    0.979
+   ],
+   "footY_L": 0.17,
+   "footY_R": 0.138,
+   "backward": 0,
+   "joints": {
+    "Leftknee": {
+     "ang": 60.8,
+     "backward": false
+    },
+    "Leftelbow": {
+     "ang": 81.2,
+     "backward": false
+    },
+    "Rightknee": {
+     "ang": 44.9,
+     "backward": false
+    },
+    "Rightelbow": {
+     "ang": 63.4,
+     "backward": false
+    }
+   }
+  },
+  {
+   "frame": 76,
+   "hips": [
+    -1.941,
+    0.866,
+    0.979
+   ],
+   "footY_L": 0.189,
+   "footY_R": 0.118,
+   "backward": 0,
+   "joints": {
+    "Leftknee": {
+     "ang": 60.9,
+     "backward": false
+    },
+    "Leftelbow": {
+     "ang": 82.1,
+     "backward": false
+    },
+    "Rightknee": {
+     "ang": 40.2,
+     "backward": false
+    },
+    "Rightelbow": {
+     "ang": 68.8,
+     "backward": false
+    }
+   }
+  },
+  {
+   "frame": 77,
+   "hips": [
+    -1.996,
+    0.875,
+    0.979
+   ],
+   "footY_L": 0.2,
+   "footY_R": 0.111,
+   "backward": 0,
+   "joints": {
+    "Leftknee": {
+     "ang": 61.2,
+     "backward": false
+    },
+    "Leftelbow": {
+     "ang": 83.5,
+     "backward": false
+    },
+    "Rightknee": {
+     "ang": 45.9,
+     "backward": false
+    },
+    "Rightelbow": {
+     "ang": 74.7,
+     "backward": false
+    }
+   }
+  },
+  {
+   "frame": 78,
+   "hips": [
+    -2.052,
+    0.896,
+    0.979
+   ],
+   "footY_L": 0.197,
+   "footY_R": 0.113,
+   "backward": 0,
+   "joints": {
+    "Leftknee": {
+     "ang": 61.3,
+     "backward": false
+    },
+    "Leftelbow": {
+     "ang": 85.5,
+     "backward": false
+    },
+    "Rightknee": {
+     "ang": 50.0,
+     "backward": false
+    },
+    "Rightelbow": {
+     "ang": 79.0,
+     "backward": false
+    }
+   }
+  },
+  {
+   "frame": 79,
+   "hips": [
+    -2.108,
+    0.922,
+    0.979
+   ],
+   "footY_L": 0.178,
+   "footY_R": 0.114,
+   "backward": 0,
+   "joints": {
+    "Leftknee": {
+     "ang": 59.7,
+     "backward": false
+    },
+    "Leftelbow": {
+     "ang": 87.8,
+     "backward": false
+    },
+    "Rightknee": {
+     "ang": 48.7,
+     "backward": false
+    },
+    "Rightelbow": {
+     "ang": 81.3,
+     "backward": false
+    }
+   }
+  },
+  {
+   "frame": 80,
+   "hips": [
+    -2.163,
+    0.941,
+    0.979
+   ],
+   "footY_L": 0.139,
+   "footY_R": 0.116,
+   "backward": 0,
+   "joints": {
+    "Leftknee": {
+     "ang": 54.1,
+     "backward": false
+    },
+    "Leftelbow": {
+     "ang": 89.1,
+     "backward": false
+    },
+    "Rightknee": {
+     "ang": 46.5,
+     "backward": false
+    },
+    "Rightelbow": {
+     "ang": 82.5,
+     "backward": false
+    }
+   }
+  },
+  {
+   "frame": 81,
+   "hips": [
+    -2.219,
+    0.962,
+    0.979
+   ],
+   "footY_L": 0.116,
+   "footY_R": 0.135,
+   "backward": 0,
+   "joints": {
+    "Leftknee": {
+     "ang": 40.8,
+     "backward": false
+    },
+    "Leftelbow": {
+     "ang": 77.4,
+     "backward": false
+    },
+    "Rightknee": {
+     "ang": 45.2,
+     "backward": false
+    },
+    "Rightelbow": {
+     "ang": 67.0,
+     "backward": false
+    }
+   }
+  },
+  {
+   "frame": 82,
+   "hips": [
+    -2.275,
+    0.949,
+    0.979
+   ],
+   "footY_L": 0.116,
+   "footY_R": 0.164,
+   "backward": 0,
+   "joints": {
+    "Leftknee": {
+     "ang": 43.5,
+     "backward": false
+    },
+    "Leftelbow": {
+     "ang": 78.2,
+     "backward": false
+    },
+    "Rightknee": {
+     "ang": 56.6,
+     "backward": false
+    },
+    "Rightelbow": {
+     "ang": 65.5,
+     "backward": false
+    }
+   }
+  },
+  {
+   "frame": 83,
+   "hips": [
+    -2.33,
+    0.927,
+    0.979
+   ],
+   "footY_L": 0.124,
+   "footY_R": 0.178,
+   "backward": 0,
+   "joints": {
+    "Leftknee": {
+     "ang": 48.9,
+     "backward": false
+    },
+    "Leftelbow": {
+     "ang": 79.5,
+     "backward": false
+    },
+    "Rightknee": {
+     "ang": 61.8,
+     "backward": false
+    },
+    "Rightelbow": {
+     "ang": 63.5,
+     "backward": false
+    }
+   }
+  },
+  {
+   "frame": 84,
+   "hips": [
+    -2.386,
+    0.901,
+    0.979
+   ],
+   "footY_L": 0.143,
+   "footY_R": 0.161,
+   "backward": 0,
+   "joints": {
+    "Leftknee": {
+     "ang": 55.6,
+     "backward": false
+    },
+    "Leftelbow": {
+     "ang": 80.7,
+     "backward": false
+    },
+    "Rightknee": {
+     "ang": 55.5,
+     "backward": false
+    },
+    "Rightelbow": {
+     "ang": 62.3,
+     "backward": false
+    }
+   }
+  },
+  {
+   "frame": 85,
+   "hips": [
+    -2.442,
+    0.877,
+    0.979
+   ],
+   "footY_L": 0.17,
+   "footY_R": 0.138,
+   "backward": 0,
+   "joints": {
+    "Leftknee": {
+     "ang": 60.8,
+     "backward": false
+    },
+    "Leftelbow": {
+     "ang": 81.2,
+     "backward": false
+    },
+    "Rightknee": {
+     "ang": 44.9,
+     "backward": false
+    },
+    "Rightelbow": {
+     "ang": 63.4,
+     "backward": false
+    }
+   }
+  },
+  {
+   "frame": 86,
+   "hips": [
+    -2.497,
+    0.866,
+    0.979
+   ],
+   "footY_L": 0.189,
+   "footY_R": 0.118,
+   "backward": 0,
+   "joints": {
+    "Leftknee": {
+     "ang": 60.9,
+     "backward": false
+    },
+    "Leftelbow": {
+     "ang": 82.1,
+     "backward": false
+    },
+    "Rightknee": {
+     "ang": 40.2,
+     "backward": false
+    },
+    "Rightelbow": {
+     "ang": 68.8,
+     "backward": false
+    }
+   }
+  },
+  {
+   "frame": 87,
+   "hips": [
+    -2.553,
+    0.875,
+    0.979
+   ],
+   "footY_L": 0.2,
+   "footY_R": 0.111,
+   "backward": 0,
+   "joints": {
+    "Leftknee": {
+     "ang": 61.2,
+     "backward": false
+    },
+    "Leftelbow": {
+     "ang": 83.5,
+     "backward": false
+    },
+    "Rightknee": {
+     "ang": 45.9,
+     "backward": false
+    },
+    "Rightelbow": {
+     "ang": 74.7,
+     "backward": false
+    }
+   }
+  },
+  {
+   "frame": 88,
+   "hips": [
+    -2.609,
+    0.896,
+    0.979
+   ],
+   "footY_L": 0.197,
+   "footY_R": 0.113,
+   "backward": 0,
+   "joints": {
+    "Leftknee": {
+     "ang": 61.3,
+     "backward": false
+    },
+    "Leftelbow": {
+     "ang": 85.5,
+     "backward": false
+    },
+    "Rightknee": {
+     "ang": 50.0,
+     "backward": false
+    },
+    "Rightelbow": {
+     "ang": 79.0,
+     "backward": false
+    }
+   }
+  },
+  {
+   "frame": 89,
+   "hips": [
+    -2.664,
+    0.922,
+    0.979
+   ],
+   "footY_L": 0.178,
+   "footY_R": 0.114,
+   "backward": 0,
+   "joints": {
+    "Leftknee": {
+     "ang": 59.7,
+     "backward": false
+    },
+    "Leftelbow": {
+     "ang": 87.8,
+     "backward": false
+    },
+    "Rightknee": {
+     "ang": 48.7,
+     "backward": false
+    },
+    "Rightelbow": {
+     "ang": 81.3,
+     "backward": false
+    }
+   }
+  }
+ ]
+}
