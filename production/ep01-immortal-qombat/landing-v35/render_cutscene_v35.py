@@ -1,0 +1,167 @@
+"""Cape Ep1 V34 cutscene - Muse Fringe Jan 1 2027.
+LOCK perfect walk/idle exact, never modify walk; transitions around
+locked walk only. Root causes: Pantera GLB 'Idle' broken (feet
+-0.10..+0.47, hips 0.77..1.33, bend sign opposite King clips) swapped
+out for held King 'neutral' idle exact. V33 hips-lock/clamp/overlay
+crushed root motion into limbs = backward knees/elbows. V34 clips play
+EXACT authored; placement only (anchor+yaw+root-drift compensation).
+Walk facing=velocity: Pantera travel -X entrance, Cape toe +Z.
+Gate every frame knee/elbow flexion sign+limits, ground, height, jump.
+Dark Awakens, verbatim only, no combo, HUD pop. Arena temple_v34."""
+import os, sys, subprocess, time, math, json
+import numpy as np
+from PIL import Image, ImageDraw, ImageFont
+V34 = os.path.expanduser('~/workspace/cape-ep1-v35-jan1'); sys.path.insert(0, V34)
+from wh_anim_applier import Rig, qnorm
+from glb_anim import GlbAnims, place
+from render_smooth import skinned_parts, cape_cloth_parts
+from render_v34 import render_v34, shadow_disc
+from temple_v34 import parts as arena_parts
+from collision_v35 import CollisionState, solve as collision_solve, ground_height
+from cape_cloth import CapeCloth, body_capsules, fast_patch
+fast_patch()
+PAN = os.path.expanduser('~/workspace/chimera-eyecheck-dec26/cape-jones-repo/characters/pantera/show-rig/glb-round8/classic_V6_warpfix.glb')
+CAPE = os.path.expanduser('~/workspace/cape-walk-frontfix-dec19/cape-jones-spawn-walkmasc-capecloth-frontfix.glb')
+pan, cape = Rig(PAN), Rig(CAPE); pa, ca = GlbAnims(PAN), GlbAnims(CAPE)
+ARENA = arena_parts(); cloth = CapeCloth(cape); FPS = 30
+os.makedirs(V34 + '/cut_frames', exist_ok=True)
+out = 0; t0 = time.time(); metrics = []
+def root_i(rig): return [i for i in range(len(rig.nodes)) if i not in rig.parent][0]
+_offset = {}
+def pose(rig, anims, clip, t, anchor, yaw, loop=True):
+    key = (id(rig), clip, yaw)
+    if key not in _offset:
+        anims.apply(rig, clip, 0, loop=False); place(rig, (0, 0), yaw)
+        hp = rig.world_mats()[rig.name2i['Hips']][:3, 3]; _offset[key] = (hp[0], hp[2])
+    anims.apply(rig, clip, t, loop=loop); place(rig, anchor, yaw)
+    hp = rig.world_mats()[rig.name2i['Hips']][:3, 3]
+    rig.lt[root_i(rig)][0] += anchor[0] + _offset[key][0] - hp[0]
+    rig.lt[root_i(rig)][2] += anchor[1] + _offset[key][1] - hp[2]
+def capture(rig): return [q.copy() for q in rig.lq]
+def blend_bones(rig, saved_q, k):
+    ri = root_i(rig)
+    for i in range(len(rig.nodes)):
+        if i == ri: continue
+        q0, q1 = saved_q[i], rig.lq[i]
+        if np.dot(q0, q1) < 0: q1 = -q1
+        rig.lq[i] = qnorm(q0*(1-k) + q1*k)
+SIGN = {'pan': {'knee': 1, 'elbow': -1}, 'cape': {'knee': -1, 'elbow': 1}}
+def gate(rig, label, prev_hips):
+    W = rig.world_mats(); P = lambda n: W[rig.name2i[n]][:3, 3]
+    lat = P('RightUpLeg') - P('LeftUpLeg'); lat /= max(np.linalg.norm(lat), 1e-9)
+    joints = {}
+    for S in ('Left', 'Right'):
+        for kind, a, b, c in (('knee', S+'UpLeg', S+'Leg', S+'Foot'),
+                              ('elbow', S+'Arm', S+'ForeArm', S+'Hand')):
+            u = P(b)-P(a); u /= max(np.linalg.norm(u), 1e-9)
+            v = P(c)-P(b); v /= max(np.linalg.norm(v), 1e-9)
+            ang = math.degrees(math.acos(np.clip(u @ v, -1, 1)))
+            sign = float(np.cross(u, v) @ lat)
+            joints[S+kind] = {'ang': round(ang, 1), 'sign': round(sign, 3),
+                'backward': bool(ang > 12 and sign*SIGN[label][kind] < -0.08)}
+    footy = min(P(n)[1] for n in ('LeftFoot', 'RightFoot')); hp = P('Hips')
+    m = {'frame': out, 'who': label, 'footY': round(float(footy), 3),
+         'h': round(float(P('Head')[1] + 0.28 - max(footy-0.12, 0)), 3),
+         'hipsJump': round(float(np.linalg.norm(hp-prev_hips)) if prev_hips is not None else 0.0, 3),
+         'joints': joints, 'backward_count': sum(j['backward'] for j in joints.values())}
+    metrics.append(m); return hp, m
+def hud(img):
+    dr = ImageDraw.Draw(img)
+    font = ImageFont.truetype('/usr/share/fonts/truetype/dejavu/DejaVuSans-Bold.ttf', 26)
+    dr.rectangle([28, 24, 548, 52], fill=(20, 20, 24), outline=(230, 230, 230), width=2)
+    dr.rectangle([30, 26, 546, 50], fill=(46, 204, 84))
+    dr.rectangle([732, 24, 1252, 52], fill=(20, 20, 24), outline=(230, 230, 230), width=2)
+    dr.rectangle([734, 26, 1250, 50], fill=(224, 49, 49))
+    dr.rectangle([596, 18, 684, 66], fill=(12, 12, 16), outline=(230, 230, 230), width=2)
+    tw = dr.textlength('60', font=font); dr.text((640-tw/2, 26), '60', fill=(255, 255, 255), font=font)
+    return img
+ANCH = {}
+def emit(center, cam, dist, subtitle=None, show_hud=False):
+    global out
+    cloth.step(body_capsules(cape, pan), dt=1/FPS, substeps=3); cloth.apply_to_bones()
+    if os.environ.get('PARITY') and out % 2 != int(os.environ['PARITY']):
+        out += 1; return
+    if os.path.exists(f'{V34}/cut_frames/{out:04d}.jpg'):
+        out += 1; return
+    img = render_v34(ARENA + [shadow_disc(*ANCH['cape'], y=ground_height(*ANCH['cape'])+0.012), shadow_disc(*ANCH['pan'], y=ground_height(*ANCH['pan'])+0.012),
+        skinned_parts(cape, skip_meshes=(1,)), cape_cloth_parts(cape, 1), skinned_parts(pan)],
+        center, cam, W=1280, H=720, dist=dist)
+    if subtitle:
+        dr = ImageDraw.Draw(img, 'RGBA')
+        font = ImageFont.truetype('/usr/share/fonts/truetype/dejavu/DejaVuSans-Bold.ttf', 30)
+        tw = dr.textlength(subtitle, font=font)
+        dr.rectangle([640-tw/2-18, 636, 640+tw/2+18, 692], fill=(0, 0, 0, 170))
+        dr.text((640-tw/2, 648), subtitle, fill=(255, 255, 255), font=font)
+    if show_hud: img = hud(img)
+    img.save(f'{V34}/cut_frames/{out:04d}.jpg', quality=90); out += 1
+    if out % 60 == 0: print(out, round(time.time()-t0, 1), flush=True)
+prev_hips = {id(cape): None, id(pan): None}; shot_start_q = {}
+coll_state = {id(cape): CollisionState(), id(pan): CollisionState()}; coll_rows = []
+def shot(seconds, cape_spec, pan_spec, center, cam0, cam1, dist0, dist1, subs=(), hud_from=None):
+    global prev_hips
+    shot_start_q[id(cape)] = capture(cape); shot_start_q[id(pan)] = capture(pan)
+    prev_hips = {id(cape): None, id(pan): None}
+    n = int(round(seconds*FPS))
+    for f in range(n):
+        t = f/FPS; k = f/max(n-1, 1); e = k*k*(3-2*k)
+        bk = min(1.0, (f+1)/8); bk = bk*bk*(3-2*bk)
+        for rig, anims, spec, label in ((cape, ca, cape_spec, 'cape'), (pan, pa, pan_spec, 'pan')):
+            clip, ts, loop, a0, a1, yaw = spec
+            kk = k if 'walk' in clip else e
+            anchor = (a0[0]+(a1[0]-a0[0])*kk, a0[1]+(a1[1]-a0[1])*kk)
+            ANCH[label] = anchor
+            pose(rig, anims, clip, ts+t, anchor, yaw, loop)
+            if bk < 1.0: blend_bones(rig, shot_start_q[id(rig)], bk)
+            ci = collision_solve(rig, anchor, coll_state[id(rig)])
+            coll_rows.append({'frame': out, 'who': label, **ci})
+            prev_hips[id(rig)], _ = gate(rig, label, prev_hips[id(rig)])
+        cam = [cam0[i]+(cam1[i]-cam0[i])*e for i in range(3)]
+        sub = next((s[2] for s in subs if s[0] <= t < s[1]), None)
+        emit(center, cam, dist0+(dist1-dist0)*e, sub, show_hud=(hud_from is not None and t >= hud_from))
+pose(cape, ca, 'idle_default_masc', 0, (0, -2.2), 180)
+pose(pan, pa, 'neutral', 0, (2.3, 0.95), 180); cloth.reset()
+for _ in range(40): cloth.step(body_capsules(cape, pan), dt=1/FPS, substeps=3)
+IDLE_C = ('idle_default_masc', 0, True); IDLE_P = ('neutral', 0, True); WALK_P = ('walk', 0, True)
+shot(3.0, ('walk_default_masc', 0, True, (0, -2.3), (0, -0.95), 180),
+     (*IDLE_P, (2.3, 0.95), (2.3, 0.95), 180), [0, 0.92, -0.9], [-1, 0.20, 0.55], [-1, 0.14, 0.15], 3.4, 3.0)
+shot(2.2, (*IDLE_C, (0, -0.95), (0, -0.95), 155),
+     (*IDLE_P, (2.3, 0.95), (2.3, 0.95), 180), [0, 1.0, -0.95], [-1, 0.10, 0.45], [-0.92, 0.16, 0.30], 2.3, 1.95)
+shot(1.4, (*IDLE_C, (0, -0.95), (0, -0.9), 180),
+     (*WALK_P, (2.3, 0.95), (0.0, 0.95), 180), [0.4, 0.92, 0], [-0.9, 0.26, -0.35], [-1, 0.16, 0.05], 3.2, 3.35)
+shot(1.2, (*IDLE_C, (0, -0.9), (0, -0.9), 180),
+     (*IDLE_P, (0, 0.95), (0, 0.95), 180), [0, 0.92, 0], [-1, 0.16, 0.05], [-0.95, 0.14, -0.2], 3.35, 2.9)
+shot(2.88, (*IDLE_C, (0, -0.9), (0, -0.9), 180),
+     ('intro_b', 0, False, (0, 0.95), (0, 0.95), 180), [0, 1.02, 0.55], [-1, 0.14, -0.30], [-0.92, 0.20, -0.40], 2.5, 2.1)
+shot(4.0, ('talk_gesture', 0, False, (0, -0.9), (0, -0.86), 180),
+     (*IDLE_P, (0, 0.95), (0, 0.95), 180), [0, 1.02, -0.55], [-1, 0.10, 0.38], [-0.90, 0.16, 0.48], 2.25, 1.9,
+     subs=((0.4, 3.7, "hey I'm a big fan you seem like a pretty strong guy"),))
+shot(3.21, (*IDLE_C, (0, -0.86), (0, -0.86), 180),
+     ('intro_c', 0, False, (0, 0.95), (0, 0.92), 180), [0, 1.05, 0.55], [-1, 0.12, -0.32], [-0.92, 0.18, -0.42], 2.25, 1.95,
+     subs=((0.35, 1.75, "I've never seen you before"), (1.85, 3.1, "You look pretty strong yourself")))
+shot(2.0, (*IDLE_C, (0, -0.86), (0, -0.98), 180),
+     (*IDLE_P, (0, 0.92), (0, 0.92), 180), [0, 1.0, -0.6], [-1, 0.12, 0.35], [-0.94, 0.18, 0.42], 2.1, 1.85)
+shot(3.2, (*IDLE_C, (0, -0.98), (0, -0.98), 180),
+     ('intro_a', 0, False, (0, 0.92), (0, 0.92), 180), [0, 1.08, 0.5], [-1, 0.14, -0.28], [-0.90, 0.22, -0.38], 2.15, 1.7,
+     subs=((0.5, 2.9, "time to go down"),))
+shot(2.4, ('walk_default_masc', 0, True, (0, -0.98), (0, -0.78), 180),
+     (*WALK_P, (0.55, 0.78), (0.0, 0.78), 180), [0, 0.88, 0], [-0.85, 0.30, 0.40], [-1, 0.16, 0.10], 3.1, 3.35, hud_from=1.9)
+fails = [m for m in metrics if m['backward_count'] > 0 or m['hipsJump'] > 0.09 or not (1.35 <= m['h'] <= 2.1)]
+summary = {'frames': out, 'gate_records': len(metrics), 'fail_count': len(fails),
+    'backward_frames': sum(1 for m in metrics if m['backward_count']),
+    'footY_range': [min(m['footY'] for m in metrics), max(m['footY'] for m in metrics)],
+    'h_range': [min(m['h'] for m in metrics), max(m['h'] for m in metrics)],
+    'max_hips_jump': max(m['hipsJump'] for m in metrics),
+    'max_knee_ang': max(j['ang'] for m in metrics for k, j in m['joints'].items() if 'knee' in k),
+    'max_elbow_ang': max(j['ang'] for m in metrics for k, j in m['joints'].items() if 'elbow' in k)}
+summary['collision_max_sole_penetration'] = max(r['max_penetration'] for r in coll_rows)
+summary['collision_frames_pen_over_2cm'] = sum(1 for r in coll_rows if r['max_penetration'] > 0.02)
+json.dump({'summary': summary, 'fails': fails[:40], 'metrics': metrics, 'collision': coll_rows}, open(V34+'/gate-v35-cutscene.json', 'w'), indent=1)
+print('GATE', json.dumps(summary))
+subprocess.run(['ffmpeg', '-y', '-framerate', '30', '-i', V34+'/cut_frames/%04d.jpg', '-c:v', 'libx264',
+    '-pix_fmt', 'yuv420p', '-movflags', '+faststart', V34+'/cutscene-v35.mp4'], check=True, capture_output=True)
+idx = [int(out*q) for q in (0.06, 0.20, 0.34, 0.48, 0.62, 0.76, 0.88, 0.98)]
+sheet = Image.new('RGB', (640*4, 360*2))
+for i, fi in enumerate(idx):
+    sheet.paste(Image.open(f'{V34}/cut_frames/{fi:04d}.jpg').resize((640, 360)), ((i%4)*640, (i//4)*360))
+sheet.save(V34+'/proof-cutscene-v35.jpg', quality=92)
+print('done cutscene', out)
